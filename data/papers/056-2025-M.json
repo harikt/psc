@@ -1,0 +1,3767 @@
+{
+  "paper": {
+    "code": "56/2025-M",
+    "exam": "Degree Prelims (stage)",
+    "post": "Graduate Level Preliminary (SI of Police, RFO, Excise Inspector etc.) Stage I",
+    "category_codes": [],
+    "date_of_test": "2025-05-24",
+    "medium": "Malayalam",
+    "booklet": "A",
+    "answer_key_status": "final",
+    "sources": {
+      "question_paper": "https://www.keralapsc.gov.in/sites/default/files/2025-05/056-2025-M-A.pdf",
+      "answer_key": "https://www.keralapsc.gov.in/sites/default/files/2025-06/finalkeyforomr_56_25m.pdf"
+    }
+  },
+  "questions": [
+    {
+      "id": "056-2025-M-A-001",
+      "number": 1,
+      "topic": "World History – Cold War",
+      "question_ml": "താഴെ കൊടുത്തിരിക്കുന്ന സംഭവങ്ങളിൽ ഏതെല്ലാമാണ് ശീത യുദ്ധവുമായി ബന്ധപ്പെട്ടിരിക്കുന്നത്?",
+      "question_en": "Which among the following events is/are associated with the Cold War?",
+      "statements": [
+        "(i) ക്യൂബൻ മിസൈൽ പ്രതിസന്ധി",
+        "(ii) പേൾ ഹാർബർ ആക്രമണം",
+        "(iii) വിയറ്റ്നാം യുദ്ധം",
+        "(iv) നാറ്റോയുടെ രൂപീകരണം",
+        "(v) മ്യൂണിക് സമ്മേളനം"
+      ],
+      "statements_en": [
+        "(i) Cuban Missile Crisis",
+        "(ii) Pearl Harbor Attack",
+        "(iii) Vietnam War",
+        "(iv) The formation of NATO",
+        "(v) The Munich Conference"
+      ],
+      "options": {
+        "A": "(i), (iii), (iv) മാത്രം",
+        "B": "(i), (ii), (v) മാത്രം",
+        "C": "(i), (iii), (v) മാത്രം",
+        "D": "(i), (ii), (iv) മാത്രം"
+      },
+      "options_en": {
+        "A": "Only (i), (iii) and (iv)",
+        "B": "Only (i), (ii) and (v)",
+        "C": "Only (i), (iii) and (v)",
+        "D": "Only (i), (ii) and (iv)"
+      },
+      "answer": "A",
+      "deleted": false,
+      "explanation": {
+        "en": "The Cuban Missile Crisis (1962), the Vietnam War (1955–75) and the formation of NATO (1949) all belong to the US–USSR Cold War period. Pearl Harbor (1941) and the Munich Conference (1938) belong to the Second World War era.",
+        "ml": "ക്യൂബൻ മിസൈൽ പ്രതിസന്ധി (1962), വിയറ്റ്നാം യുദ്ധം (1955–75), നാറ്റോ രൂപീകരണം (1949) എന്നിവ അമേരിക്ക–സോവിയറ്റ് ശീതയുദ്ധകാലത്തെ സംഭവങ്ങളാണ്. പേൾ ഹാർബർ (1941), മ്യൂണിക് സമ്മേളനം (1938) എന്നിവ രണ്ടാം ലോകയുദ്ധകാലവുമായി ബന്ധപ്പെട്ടവയാണ്."
+      },
+      "facts": [
+        {
+          "en": "Pearl Harbor (7 Dec 1941): Japan's attack on the US naval base in Hawaii brought the USA into the Second World War.",
+          "ml": "പേൾ ഹാർബർ (1941 ഡിസംബർ 7): ഹവായിയിലെ അമേരിക്കൻ നാവികത്താവളത്തിൽ ജപ്പാൻ നടത്തിയ ആക്രമണം; ഇതോടെ അമേരിക്ക രണ്ടാം ലോകയുദ്ധത്തിൽ ചേർന്നു."
+        },
+        {
+          "en": "Munich Conference (1938): Britain and France let Hitler take the Sudetenland – the symbol of the 'appeasement' policy.",
+          "ml": "മ്യൂണിക് സമ്മേളനം (1938): സുഡെറ്റൻലാൻഡ് ഹിറ്റ്ലർക്ക് വിട്ടുകൊടുത്തു – 'പ്രീണന നയ'ത്തിന്റെ പ്രതീകം."
+        },
+        {
+          "en": "The term 'Cold War' was popularised by Bernard Baruch and Walter Lippmann (1947).",
+          "ml": "'ശീതയുദ്ധം' എന്ന പദം പ്രചാരത്തിലാക്കിയത് ബർണാഡ് ബറൂക്കും വാൾട്ടർ ലിപ്മാനുമാണ് (1947)."
+        }
+      ],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "056-2025-M-A-002",
+      "number": 2,
+      "topic": "Indian History – Mughal Architecture",
+      "question_ml": "മുഗൾ വാസ്തുവിദ്യയെക്കുറിച്ചുള്ള താഴെ പറയുന്ന പ്രസ്താവനകളിൽ ഏതാണ് ശരി?",
+      "question_en": "Which of the following statements is/are correct about the Mughal Architecture?",
+      "statements": [
+        "(i) ഫത്തേപൂർ സിക്രിയിൽ കോട്ട സമുച്ചയം സ്ഥാപിച്ചത് ഷാജഹാനാണ്",
+        "(ii) ചെങ്കോട്ടയിലേക്കുള്ള ഉയർന്ന കവാടം ബുലന്ദ് ദർവാസ എന്നറിയപ്പെടുന്നു",
+        "(iii) ഡൽഹിയിലെ മോത്തി മസ്ജിദ് നിർമ്മിച്ചത് ജഹാംഗീർ ആണ്"
+      ],
+      "statements_en": [
+        "(i) Shajahan founded the fort complex at Fatehpur Sikri.",
+        "(ii) The lofty gateway to the Red Fort is known as Buland Darwaza.",
+        "(iii) Moti Masjid in Delhi was built by Jahangir."
+      ],
+      "options": {
+        "A": "എല്ലാം ശരിയാണ്",
+        "B": "(i), (ii) മാത്രം ശരിയാണ്",
+        "C": "(i), (iii) മാത്രം ശരിയാണ്",
+        "D": "തന്നിരിക്കുന്നവയിൽ ഒന്നും ശരിയല്ല"
+      },
+      "options_en": {
+        "A": "All the above",
+        "B": "Only (i) and (ii)",
+        "C": "Only (i) and (iii)",
+        "D": "None of the above"
+      },
+      "answer": "D",
+      "deleted": false,
+      "explanation": {
+        "en": "All three are wrong: Fatehpur Sikri was founded by Akbar; the Buland Darwaza is the gateway of the Jama Masjid at Fatehpur Sikri, not the Red Fort; the Moti Masjid inside Delhi's Red Fort was built by Aurangzeb.",
+        "ml": "മൂന്നും തെറ്റാണ്: ഫത്തേപൂർ സിക്രി സ്ഥാപിച്ചത് അക്ബർ; ബുലന്ദ് ദർവാസ ഫത്തേപൂർ സിക്രിയിലെ ജുമാ മസ്ജിദിന്റെ കവാടമാണ്, ചെങ്കോട്ടയുടേതല്ല; ഡൽഹി ചെങ്കോട്ടയിലെ മോത്തി മസ്ജിദ് പണിതത് ഔറംഗസേബ്."
+      },
+      "facts": [
+        {
+          "en": "Buland Darwaza was built by Akbar (c. 1575) to commemorate his Gujarat victory.",
+          "ml": "ഗുജറാത്ത് വിജയത്തിന്റെ സ്മാരകമായി അക്ബർ പണിതതാണ് ബുലന്ദ് ദർവാസ (ഏകദേശം 1575)."
+        },
+        {
+          "en": "The Red Fort, Delhi was built by Shah Jahan; its main gates are the Lahori Gate and Delhi Gate.",
+          "ml": "ഡൽഹി ചെങ്കോട്ട പണിതത് ഷാജഹാൻ; പ്രധാന കവാടങ്ങൾ ലാഹോറി ഗേറ്റും ഡൽഹി ഗേറ്റും."
+        },
+        {
+          "en": "The Moti Masjid in Agra Fort was built by Shah Jahan; the one in Delhi's Red Fort by Aurangzeb.",
+          "ml": "ആഗ്ര കോട്ടയിലെ മോത്തി മസ്ജിദ് ഷാജഹാനും ഡൽഹി ചെങ്കോട്ടയിലേത് ഔറംഗസേബും പണിതു."
+        }
+      ],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "056-2025-M-A-003",
+      "number": 3,
+      "topic": "Indian National Movement – Indian Independence Act",
+      "question_ml": "താഴെ പറയുന്നവയിൽ ഏതാണ് 1947-ലെ ഇന്ത്യൻ സ്വാതന്ത്ര്യ നിയമത്തിന്റെ ഭാഗമല്ലാത്തത്?",
+      "question_en": "Which of the following provisions is/are not part of the Indian Independence Act, 1947?",
+      "statements": [
+        "(i) മൗണ്ട് ബാറ്റൺ പദ്ധതിയുടെ അടിസ്ഥാനത്തിലാണ് 1947-ലെ ഇന്ത്യൻ സ്വാതന്ത്ര്യ നിയമം പാസ്സാക്കിയത്",
+        "(ii) 1947 ഓഗസ്റ്റ് 15 മുതൽ ഇന്ത്യയെ സ്വതന്ത്രവും പരമാധികാരവുമായ ഒരു രാജ്യമായി പ്രഖ്യാപിച്ച നിയമമാണിത്",
+        "(iii) ബ്രിട്ടീഷ് രാജാവ് നിയമിക്കേണ്ട ഗവർണ്ണർ ജനറലിന്റെ ഓഫീസ് ഈ നിയമം സ്ഥാപിച്ചു",
+        "(iv) ഇന്ത്യൻ നാട്ടുരാജ്യങ്ങൾ ഇന്ത്യൻ ഡൊമിനിയനിൽ ചേരണമെന്ന് ഈ നിയമം നിർബന്ധിച്ചു"
+      ],
+      "statements_en": [
+        "(i) The Indian Independence Act of 1947 was based on the Mountbatten Plan.",
+        "(ii) The Act declared India an independent and sovereign state from August 15, 1947",
+        "(iii) The Act instituted the office of Governor General, who was to be appointed by the British King.",
+        "(iv) The Act insisted that the Indian Princely states join the Dominion of India."
+      ],
+      "options": {
+        "A": "(i) മാത്രം",
+        "B": "(iii) മാത്രം",
+        "C": "(iv) മാത്രം",
+        "D": "(i), (iii), (iv) മാത്രം"
+      },
+      "options_en": {
+        "A": "Only (i)",
+        "B": "Only (iii)",
+        "C": "Only (iv)",
+        "D": "Only (i), (iii) and (iv)"
+      },
+      "answer": "C",
+      "deleted": false,
+      "explanation": {
+        "en": "The Act ended British paramountcy over the princely states; they were free to join India or Pakistan or stay independent. It did not force them to join India, so (iv) is not part of the Act. (i)–(iii) are correct: it implemented the Mountbatten (3 June) Plan, created two independent dominions from 15 August 1947, and provided a Governor-General for each dominion appointed by the King.",
+        "ml": "ഈ നിയമം നാട്ടുരാജ്യങ്ങളുടെ മേലുള്ള ബ്രിട്ടീഷ് പരമാധികാരം അവസാനിപ്പിച്ചു; ഇന്ത്യയിലോ പാകിസ്ഥാനിലോ ചേരാനോ സ്വതന്ത്രമായി നിൽക്കാനോ അവർക്ക് സ്വാതന്ത്ര്യം ഉണ്ടായിരുന്നു. ഇന്ത്യയിൽ ചേരാൻ നിർബന്ധിച്ചില്ല; അതിനാൽ (iv) ആണ് നിയമത്തിന്റെ ഭാഗമല്ലാത്തത്. (i)–(iii) ശരി: മൗണ്ട് ബാറ്റൺ പദ്ധതി (ജൂൺ 3) നടപ്പാക്കി, 1947 ഓഗസ്റ്റ് 15 മുതൽ രണ്ട് സ്വതന്ത്ര ഡൊമിനിയനുകൾ, ഓരോന്നിനും രാജാവ് നിയമിക്കുന്ന ഗവർണർ ജനറൽ."
+      },
+      "facts": [
+        {
+          "en": "The Indian Independence Act received royal assent on 18 July 1947.",
+          "ml": "ഇന്ത്യൻ സ്വാതന്ത്ര്യ നിയമത്തിന് രാജകീയ അനുമതി ലഭിച്ചത് 1947 ജൂലൈ 18-നാണ്."
+        },
+        {
+          "en": "The Mountbatten Plan (3 June 1947) is also called the 'Dickie Bird Plan'.",
+          "ml": "മൗണ്ട് ബാറ്റൺ പദ്ധതി (1947 ജൂൺ 3) 'ഡിക്കി ബേർഡ് പ്ലാൻ' എന്നും അറിയപ്പെടുന്നു."
+        },
+        {
+          "en": "Princely states joined India by signing the Instrument of Accession, a process led by Sardar Patel and V.P. Menon.",
+          "ml": "സർദാർ പട്ടേലിന്റെയും വി.പി. മേനോന്റെയും നേതൃത്വത്തിൽ 'ഇൻസ്ട്രുമെന്റ് ഓഫ് അക്സഷൻ' ഒപ്പുവെച്ചാണ് നാട്ടുരാജ്യങ്ങൾ ഇന്ത്യയിൽ ചേർന്നത്."
+        }
+      ],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "056-2025-M-A-004",
+      "number": 4,
+      "topic": "Kerala History – Vaikom Satyagraha",
+      "question_ml": "താഴെപറയുന്നവരിൽ ആരൊക്കെയായിരുന്നു വൈക്കം സത്യാഗ്രഹത്തിലെ പ്രധാന നേതാക്കൾ?",
+      "question_en": "Which among the following were the important leaders of the Vaikom Satyagraha?",
+      "statements": [
+        "(i) ടി.കെ. മാധവൻ",
+        "(ii) കെ.പി. കേശവ മേനോൻ",
+        "(iii) മന്നത്തു പത്മനാഭൻ",
+        "(iv) ചങ്ങനാശ്ശേരി പരമേശ്വരൻ പിള്ള",
+        "(v) സി.വി. കുഞ്ഞിരാമൻ"
+      ],
+      "statements_en": [
+        "(i) T.K. Madhavan",
+        "(ii) K.P. Kesava Menon",
+        "(iii) Mannathu Padmanabhan",
+        "(iv) Changanacherry Parameshwaran Pillai",
+        "(v) C.V. Kunjiraman"
+      ],
+      "options": {
+        "A": "(i), (ii), (iii) മാത്രം",
+        "B": "(i), (ii), (iv), (v) മാത്രം",
+        "C": "(i), (iii), (iv), (v) മാത്രം",
+        "D": "മുകളിൽ പറഞ്ഞവരെല്ലാം"
+      },
+      "options_en": {
+        "A": "Only (i), (ii) and (iii)",
+        "B": "Only (i), (ii), (iv) and (v)",
+        "C": "Only (i), (iii), (iv) and (v)",
+        "D": "All the above"
+      },
+      "answer": "D",
+      "deleted": false,
+      "explanation": {
+        "en": "All five were leaders of the Vaikom Satyagraha (1924–25): T.K. Madhavan and K.P. Kesava Menon were among its chief organisers, Mannathu Padmanabhan led the Savarna Jatha, and Changanacherry Parameswaran Pillai and C.V. Kunjiraman were also prominent supporters and leaders.",
+        "ml": "അഞ്ചുപേരും വൈക്കം സത്യാഗ്രഹത്തിന്റെ (1924–25) നേതാക്കളായിരുന്നു: ടി.കെ. മാധവനും കെ.പി. കേശവമേനോനും മുഖ്യ സംഘാടകർ; മന്നത്ത് പത്മനാഭൻ സവർണ്ണജാഥ നയിച്ചു; ചങ്ങനാശ്ശേരി പരമേശ്വരൻ പിള്ളയും സി.വി. കുഞ്ഞിരാമനും പ്രധാന നേതാക്കളായിരുന്നു."
+      },
+      "facts": [
+        {
+          "en": "The Vaikom Satyagraha began on 30 March 1924; Kunjappi, Bahuleyan and Govinda Panicker were the first satyagrahis.",
+          "ml": "വൈക്കം സത്യാഗ്രഹം 1924 മാർച്ച് 30-ന് ആരംഭിച്ചു; കുഞ്ഞപ്പി, ബാഹുലേയൻ, ഗോവിന്ദപ്പണിക്കർ എന്നിവരായിരുന്നു ആദ്യ സത്യാഗ്രഹികൾ."
+        },
+        {
+          "en": "The Savarna Jatha led by Mannathu Padmanabhan went from Vaikom to Thiruvananthapuram (Nov 1924).",
+          "ml": "മന്നത്ത് പത്മനാഭൻ നയിച്ച സവർണ്ണജാഥ വൈക്കത്തുനിന്ന് തിരുവനന്തപുരത്തേക്ക് (1924 നവംബർ)."
+        },
+        {
+          "en": "Periyar E.V. Ramasamy joined the satyagraha and is called 'Vaikom Veeran'.",
+          "ml": "സമരത്തിൽ പങ്കെടുത്ത ഇ.വി. രാമസ്വാമി നായ്ക്കർ 'വൈക്കം വീരർ' എന്നറിയപ്പെടുന്നു."
+        }
+      ],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "056-2025-M-A-005",
+      "number": 5,
+      "topic": "World History – Russian Revolution",
+      "question_ml": "റഷ്യൻ വിപ്ലവത്തെക്കുറിച്ചുള്ള ഈ പ്രസ്താവനകളിൽ ഏതൊക്കെയാണ് ശരി?",
+      "question_en": "Which of these statements on the Russian Revolution is/are true?",
+      "statements": [
+        "(i) പണിമുടക്കുകൾ നടത്താൻ രൂപീകരിച്ച തൊഴിലാളി പ്രതിനിധികളുടെ ഒരു സംഘമായിരുന്നു 'സോവിയറ്റ്'",
+        "(ii) ബോൾഷെവിക്കുകളുടെ അന്തിമ ലക്ഷ്യം സോഷ്യലിസം സ്ഥാപിക്കുക എന്നതല്ല, മറിച്ച് ഒരു റിപ്പബ്ലിക് സ്ഥാപിക്കുക എന്നതായിരുന്നു",
+        "(iii) ലെനിൻ സർക്കാരിന്റെ ആദ്യ പ്രവൃത്തി സമാധാന ഉത്തരവ് അംഗീകരിച്ചതായിരുന്നു. അതിലൂടെ റഷ്യ ഒന്നാം ലോകമഹായുദ്ധത്തിൽ നിന്ന് പിന്മാറി, റഷ്യക്ക് പല പ്രദേശങ്ങളും നഷ്ടപ്പെട്ടു",
+        "(iv) ഒന്നാം ലോകമഹായുദ്ധസമയത്ത് വീണുപോയ ഒരേയൊരു രാജവംശമായിരുന്നു റോമനോവ് രാജവംശം"
+      ],
+      "statements_en": [
+        "(i) The 'Soviet' was a body of workers' representatives set upto conduct strikes.",
+        "(ii) The final goal of the Bolsheviks was not the establishment of socialism but the establishment of a republic.",
+        "(iii) The first act of the Lenin government was the adoption of the Decree on Peace by which Russia withdrew from the First World War at the cost of losing many of her territories.",
+        "(iv) The Romanovs were the only dynasty to fall during the First World War."
+      ],
+      "options": {
+        "A": "(i), (ii) മാത്രം",
+        "B": "(i), (iii) മാത്രം",
+        "C": "(i), (iv) മാത്രം",
+        "D": "തന്നിരിക്കുന്നവയിൽ ഒന്നും ശരിയല്ല"
+      },
+      "options_en": {
+        "A": "Only (i) and (ii)",
+        "B": "Only (i) and (iii)",
+        "C": "Only (i) and (iv)",
+        "D": "None of the above"
+      },
+      "answer": "B",
+      "deleted": false,
+      "explanation": {
+        "en": "(i) Soviets began (1905) as councils of workers' deputies organising strikes. (iii) The Bolshevik government's first act was the Decree on Peace (Nov 1917); Russia left the war by the Treaty of Brest-Litovsk (1918), losing large territories. (ii) is wrong – the Bolsheviks aimed at socialism. (iv) is wrong – the Habsburg, Hohenzollern and Ottoman dynasties also fell.",
+        "ml": "(i) തൊഴിലാളി പ്രതിനിധികളുടെ സമിതികളായാണ് സോവിയറ്റുകൾ (1905) രൂപപ്പെട്ടത്. (iii) ബോൾഷെവിക് സർക്കാരിന്റെ ആദ്യ നടപടി സമാധാന ഉത്തരവ് (1917 നവംബർ); ബ്രെസ്റ്റ്-ലിറ്റോവ്സ്ക് സന്ധിയിലൂടെ (1918) റഷ്യ യുദ്ധം വിട്ടു, ധാരാളം പ്രദേശങ്ങൾ നഷ്ടമായി. (ii) തെറ്റ് – സോഷ്യലിസമായിരുന്നു ബോൾഷെവിക്കുകളുടെ ലക്ഷ്യം. (iv) തെറ്റ് – ഹാബ്സ്ബർഗ്, ഹോഹൻസോളേൺ, ഓട്ടോമൻ രാജവംശങ്ങളും വീണു."
+      },
+      "facts": [
+        {
+          "en": "The Bolsheviks were led by Lenin; the Mensheviks were the minority faction of the Russian Social Democratic Labour Party.",
+          "ml": "ബോൾഷെവിക്കുകളെ നയിച്ചത് ലെനിൻ; റഷ്യൻ സോഷ്യൽ ഡെമോക്രാറ്റിക് ലേബർ പാർട്ടിയിലെ ന്യൂനപക്ഷ വിഭാഗമായിരുന്നു മെൻഷെവിക്കുകൾ."
+        },
+        {
+          "en": "In WWI, the German (Hohenzollern), Austro-Hungarian (Habsburg) and Ottoman empires also collapsed.",
+          "ml": "ഒന്നാം ലോകയുദ്ധത്തിൽ ജർമ്മൻ (ഹോഹൻസോളേൺ), ഓസ്ട്രിയ-ഹംഗറി (ഹാബ്സ്ബർഗ്), ഓട്ടോമൻ സാമ്രാജ്യങ്ങളും തകർന്നു."
+        }
+      ],
+      "memory_tip": {
+        "en": "Lenin's first two decrees: Peace and Land.",
+        "ml": "ലെനിന്റെ ആദ്യ രണ്ട് ഉത്തരവുകൾ: സമാധാനം, ഭൂമി."
+      },
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "056-2025-M-A-006",
+      "number": 6,
+      "topic": "Kerala History – Sources",
+      "question_ml": "കേരള ചരിത്രത്തെക്കുറിച്ചുള്ള സ്രോതസ്സുകളെക്കുറിച്ചുള്ള ഈ പ്രസ്താവനകളിൽ ഏതാണ് ശരിയല്ലാത്തത്?",
+      "question_en": "Which of these statements about the literary sources on Kerala History is not true?",
+      "statements": [
+        "(i) ഷെയ്ഖ് സൈനുദ്ദീൻ രചിച്ച തുഹ്ഫത്തുൽ മുജാഹിദീൻ പോർച്ചുഗീസ് കാലഘട്ടത്തിലെ രാഷ്ട്രീയ ചരിത്രമാണ് കൈകാര്യം ചെയ്യുന്നത്",
+        "(ii) കേരളത്തെക്കുറിച്ചുള്ള പരാമർശം ഉൾക്കൊള്ളുന്ന ആദ്യ സംസ്കൃത കൃതിയാണ് കൗടില്യന്റെ അർത്ഥശാസ്ത്രം",
+        "(iii) ഗുരുവായൂർ ക്ഷേത്രത്തിൽ ദിവസേനയുള്ള പൂജകൾ നടത്തുന്നതിനായി ടിപ്പു സുൽത്താൻ വാർഷിക ഗ്രാന്റ് അനുവദിച്ചതായി ക്ഷേത്രരേഖകൾ തെളിയിക്കുന്നു",
+        "(iv) പതിനാലാം നൂറ്റാണ്ടിൽ കൊല്ലം സന്ദർശിച്ച സ്പാനിഷ് സഞ്ചാരികളായിരുന്നു മാർക്കോപോളോയും നിക്കോളോ കോണ്ടിയും"
+      ],
+      "statements_en": [
+        "(i) Tuhfat-ul-Mujahideen, authored by Sheikh Zainuddin, deals with the Political history of the Portuguese Period.",
+        "(ii) Kautilya's Arthasastra is the earliest Sanskrit work which contains a reference to Kerala.",
+        "(iii) The Guruvayur Temple records prove that Tipu Sultan ordered an annual grant to the temple for the conduct of daily pujas.",
+        "(iv) Marco Polo and Nicolo Conti were Spanish Travelers who visited Quilon during the 14th century."
+      ],
+      "options": {
+        "A": "(i), (iii) മാത്രം",
+        "B": "(ii), (iv) മാത്രം",
+        "C": "(i), (iv) മാത്രം",
+        "D": "(ii), (iii) മാത്രം"
+      },
+      "options_en": {
+        "A": "Only (i) and (iii)",
+        "B": "Only (ii) and (iv)",
+        "C": "Only (i) and (iv)",
+        "D": "Only (ii) and (iii)"
+      },
+      "answer": null,
+      "deleted": true,
+      "explanation": {
+        "en": "PSC deleted this question. Likely reason: no option fits cleanly. (iv) is clearly false (Marco Polo and Nicolo Conti were Venetians/Italians; Marco Polo came in the late 13th century and Conti in the 15th). Whether (ii) is false is debatable – Katyayana's Vartika (c. 4th century BCE) is often cited as the earliest Sanskrit reference to Kerala, while some textbooks credit the Arthasastra. Sources also differ on what the Guruvayur records show about Tipu's grant.",
+        "ml": "PSC ഈ ചോദ്യം റദ്ദാക്കി. സാധ്യതയുള്ള കാരണം: ഒരു ഓപ്ഷനും വ്യക്തമായി ശരിയാകുന്നില്ല. (iv) തീർച്ചയായും തെറ്റാണ് (മാർക്കോപോളോയും നിക്കോളോ കോണ്ടിയും വെനീസുകാർ/ഇറ്റലിക്കാർ; മാർക്കോപോളോ 13-ാം നൂറ്റാണ്ടിന്റെ അവസാനവും കോണ്ടി 15-ാം നൂറ്റാണ്ടിലും വന്നു). (ii) തർക്കവിഷയമാണ് – കേരളത്തെക്കുറിച്ചുള്ള ആദ്യ സംസ്കൃത പരാമർശം കാത്യായനന്റെ വാർത്തികത്തിലാണെന്ന് (ബി.സി. 4-ാം നൂറ്റാണ്ട്) പൊതുവെ പറയുന്നു; ചില പാഠപുസ്തകങ്ങൾ അർത്ഥശാസ്ത്രം എന്ന് പറയുന്നു. ടിപ്പുവിന്റെ ഗ്രാന്റിനെക്കുറിച്ചും സ്രോതസ്സുകൾ ഭിന്നമാണ്."
+      },
+      "facts": [
+        {
+          "en": "Tuhfat-ul-Mujahideen (Arabic, 16th c.) by Sheikh Zainuddin Makhdoom II describes the Portuguese period and Kunjali Marakkar resistance.",
+          "ml": "ഷെയ്ഖ് സൈനുദ്ദീൻ മഖ്ദൂം രണ്ടാമൻ (16-ാം നൂറ്റാണ്ട്) അറബിയിൽ രചിച്ച തുഹ്ഫത്തുൽ മുജാഹിദീൻ പോർച്ചുഗീസ് കാലവും കുഞ്ഞാലി മരക്കാരുടെ ചെറുത്തുനിൽപ്പും വിവരിക്കുന്നു."
+        },
+        {
+          "en": "Kautilya's Arthasastra mentions 'Churni' (Periyar) river and Kerala pearls.",
+          "ml": "കൗടില്യന്റെ അർത്ഥശാസ്ത്രത്തിൽ 'ചൂർണി' (പെരിയാർ) നദിയെയും കേരളത്തിലെ മുത്തിനെയും പരാമർശിക്കുന്നു."
+        },
+        {
+          "en": "Ibn Battuta (Moroccan, 14th c.) and Nicolo Conti (Venetian, 15th c.) both described Kollam.",
+          "ml": "ഇബ്നു ബത്തൂത്ത (മൊറോക്കോ, 14-ാം നൂറ്റാണ്ട്), നിക്കോളോ കോണ്ടി (വെനീസ്, 15-ാം നൂറ്റാണ്ട്) എന്നിവർ കൊല്ലത്തെക്കുറിച്ച് എഴുതി."
+        }
+      ],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "056-2025-M-A-007",
+      "number": 7,
+      "topic": "Indian National Movement – Non-Cooperation Movement",
+      "question_ml": "നിസ്സഹകരണ പ്രസ്ഥാനത്തെക്കുറിച്ചുള്ള താഴെ പറയുന്ന പ്രസ്താവനകളിൽ ഏതാണ് ശരി?",
+      "question_en": "Which of the following statements about the Non-Cooperation Movement is/are correct?",
+      "statements": [
+        "(i) 1920 ഓഗസ്റ്റ് 1 ന് ഗാന്ധിജി നിസ്സഹകരണ പ്രസ്ഥാനം ആരംഭിച്ചു",
+        "(ii) ഹിന്ദുക്കൾക്കിടയിലെ തൊട്ടുകൂടായ്മ നീക്കം ചെയ്യലും ഹിന്ദു-മുസ്ലീം ഐക്യം പ്രോത്സാഹിപ്പിക്കലും പരിപാടികളുടെ ഭാഗമായിരുന്നു",
+        "(iii) ഏതു വിധേനയും സ്വയംഭരണം നേടിയെടുക്കുക എന്നതായിരുന്നു നിസ്സഹകരണ പ്രസ്ഥാനത്തിന്റെ ലക്ഷ്യം",
+        "(iv) ചൗരി ചൗര സംഭവം നിസ്സഹകരണ പ്രസ്ഥാനം നിർത്തിവയ്ക്കുന്നതിലേക്ക് നയിച്ചു"
+      ],
+      "statements_en": [
+        "(i) The Non-Cooperation movement was started by Gandhi on 1st August 1920.",
+        "(ii) Removal of untouchability among the Hindus and promotion of Hindu-Muslim unity were part of the programs.",
+        "(iii) The goal of the Non-Cooperation movement was the attainment of self-government through any means.",
+        "(iv) The Chauri Chaura incident led to the suspension of the Non-Cooperation Movement."
+      ],
+      "options": {
+        "A": "(i), (ii), (iv) മാത്രം",
+        "B": "(ii), (iii), (iv) മാത്രം",
+        "C": "(i), (iii), (iv) മാത്രം",
+        "D": "മുകളിൽ പറഞ്ഞവയെല്ലാം"
+      },
+      "options_en": {
+        "A": "Only (i), (ii) and (iv)",
+        "B": "Only (ii), (iii) and (iv)",
+        "C": "Only (i), (iii) and (iv)",
+        "D": "All the above"
+      },
+      "answer": "A",
+      "deleted": false,
+      "explanation": {
+        "en": "(i) The movement was launched on 1 August 1920 (the day Tilak died). (ii) Removal of untouchability and Hindu–Muslim unity were part of its constructive programme. (iv) Gandhi called it off after the Chauri Chaura violence (5 Feb 1922). (iii) is wrong: the goal was swaraj by peaceful and legitimate (non-violent) means, not 'any means'.",
+        "ml": "(i) 1920 ഓഗസ്റ്റ് 1-ന് (തിലകൻ അന്തരിച്ച ദിവസം) പ്രസ്ഥാനം ആരംഭിച്ചു. (ii) തൊട്ടുകൂടായ്മ നിർമ്മാർജ്ജനവും ഹിന്ദു–മുസ്ലിം ഐക്യവും പരിപാടിയുടെ ഭാഗമായിരുന്നു. (iv) ചൗരി ചൗര സംഭവത്തെ (1922 ഫെബ്രുവരി 5) തുടർന്ന് ഗാന്ധിജി സമരം നിർത്തി. (iii) തെറ്റ്: സമാധാനപരവും നിയമാനുസൃതവുമായ (അഹിംസാത്മക) മാർഗ്ഗത്തിലൂടെ സ്വരാജ് നേടുകയായിരുന്നു ലക്ഷ്യം, 'ഏതു വിധേനയും' അല്ല."
+      },
+      "facts": [
+        {
+          "en": "The Non-Cooperation programme was approved at the Calcutta special session (Sept 1920) and ratified at Nagpur (Dec 1920).",
+          "ml": "നിസ്സഹകരണ പരിപാടി കൊൽക്കത്ത പ്രത്യേക സമ്മേളനത്തിൽ (1920 സെപ്റ്റംബർ) അംഗീകരിച്ചു, നാഗ്പൂർ സമ്മേളനത്തിൽ (1920 ഡിസംബർ) ഉറപ്പിച്ചു."
+        },
+        {
+          "en": "Chauri Chaura is in Gorakhpur district, Uttar Pradesh; 22 policemen were killed.",
+          "ml": "ചൗരി ചൗര ഉത്തർപ്രദേശിലെ ഗോരഖ്പൂർ ജില്ലയിൽ; 22 പോലീസുകാർ കൊല്ലപ്പെട്ടു."
+        }
+      ],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "056-2025-M-A-008",
+      "number": 8,
+      "topic": "International Organisations – UNO",
+      "question_ml": "താഴെ പറയുന്നവയിൽ ഏതാണ് ഐക്യരാഷ്ട്രസഭയുടെ ലക്ഷ്യം?",
+      "question_en": "Which among the following is/are the aim of the UNO?",
+      "statements": [
+        "(i) അന്താരാഷ്ട്ര സമാധാനവും സുരക്ഷയും നിലനിർത്തുക",
+        "(ii) രാഷ്ട്രങ്ങൾക്കിടയിൽ സൗഹൃദബന്ധം വളർത്തിയെടുക്കുക",
+        "(iii) അന്താരാഷ്ട്ര പ്രശ്നങ്ങൾ പരിഹരിക്കുന്നതിൽ അന്താരാഷ്ട്ര സഹകരണം ഉറപ്പു വരുത്തുക",
+        "(iv) മനുഷ്യാവകാശങ്ങളോടും മൗലിക സ്വാതന്ത്ര്യങ്ങളും പ്രോത്സാഹിപ്പിക്കുക"
+      ],
+      "statements_en": [
+        "(i) To maintain international peace and security.",
+        "(ii) To develop friendly relations among nations.",
+        "(iii) To achieve international cooperation in solving international problems.",
+        "(iv) Promoting respect for human rights and fundamental freedoms."
+      ],
+      "options": {
+        "A": "(i), (ii), (iii) മാത്രം",
+        "B": "(ii), (iii), (iv) മാത്രം",
+        "C": "(i), (iii), (iv) മാത്രം",
+        "D": "മുകളിൽ പറഞ്ഞവയെല്ലാം"
+      },
+      "options_en": {
+        "A": "Only (i), (ii) and (iii)",
+        "B": "Only (ii), (iii) and (iv)",
+        "C": "Only (i), (iii) and (iv)",
+        "D": "All the above"
+      },
+      "answer": "D",
+      "deleted": false,
+      "explanation": {
+        "en": "Article 1 of the UN Charter lists all four purposes: international peace and security, friendly relations among nations, international cooperation in solving economic, social, cultural and humanitarian problems (including respect for human rights and fundamental freedoms), and being a centre for harmonising nations' actions.",
+        "ml": "യുഎൻ ചാർട്ടറിന്റെ ആർട്ടിക്കിൾ 1 നാലു ലക്ഷ്യങ്ങളും പറയുന്നു: അന്താരാഷ്ട്ര സമാധാനവും സുരക്ഷയും, രാഷ്ട്രങ്ങൾ തമ്മിലുള്ള സൗഹൃദം, സാമ്പത്തിക-സാമൂഹിക-സാംസ്കാരിക-മാനുഷിക പ്രശ്നങ്ങൾ പരിഹരിക്കുന്നതിൽ അന്താരാഷ്ട്ര സഹകരണം (മനുഷ്യാവകാശങ്ങളോടും മൗലിക സ്വാതന്ത്ര്യങ്ങളോടുമുള്ള ബഹുമാനം ഉൾപ്പെടെ), രാഷ്ട്രങ്ങളുടെ പ്രവർത്തനങ്ങൾ ഏകോപിപ്പിക്കുന്ന കേന്ദ്രമാകൽ."
+      },
+      "facts": [
+        {
+          "en": "The UN Charter was signed at San Francisco on 26 June 1945; the UN came into existence on 24 October 1945.",
+          "ml": "യുഎൻ ചാർട്ടർ 1945 ജൂൺ 26-ന് സാൻ ഫ്രാൻസിസ്കോയിൽ ഒപ്പുവെച്ചു; യുഎൻ നിലവിൽ വന്നത് 1945 ഒക്ടോബർ 24-ന്."
+        },
+        {
+          "en": "The UN has six principal organs: General Assembly, Security Council, ECOSOC, Trusteeship Council, ICJ and Secretariat.",
+          "ml": "യുഎന്നിന് ആറ് പ്രധാന ഘടകങ്ങൾ: പൊതുസഭ, രക്ഷാസമിതി, ECOSOC, ട്രസ്റ്റീഷിപ്പ് കൗൺസിൽ, അന്താരാഷ്ട്ര നീതിന്യായ കോടതി, സെക്രട്ടേറിയറ്റ്."
+        }
+      ],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "056-2025-M-A-009",
+      "number": 9,
+      "topic": "Kerala History – Social Reform",
+      "question_ml": "കേരളത്തിലെ സാമൂഹിക-മത നവീകരണ പ്രസ്ഥാനത്തെക്കുറിച്ചുള്ള ഇനിപ്പറയുന്ന പ്രസ്താവനകളിൽ ഏതാണ് തെറ്റ്?",
+      "question_en": "Which of the following statements about the Socio-religious Reform Movement in Kerala is incorrect?",
+      "options": {
+        "A": "1903-ൽ ശ്രീനാരായണ ഗുരുവിന്റെ ആഭിമുഖ്യത്തിൽ എസ്എൻഡിപി യോഗം രൂപീകരിച്ചു",
+        "B": "1905-ൽ ഡോ. പൽപു ആണ് സാധുജനപരിപാലന സഭ സ്ഥാപിച്ചത്",
+        "C": "1908-ൽ യോഗ ക്ഷേമ സഭ സ്ഥാപിതമായി",
+        "D": "1914-ൽ മന്നത്തു പത്മനാഭനാണ് എൻഎസ്എസ് സ്ഥാപിച്ചത്"
+      },
+      "options_en": {
+        "A": "The SNDP Yogam was formed in 1903 under the auspices of Sree Narayana Guru.",
+        "B": "The Sadhujana Paripalana Sabha was founded by Dr. Palpu in 1905.",
+        "C": "The Yoga Kshema Sabha was founded in 1908.",
+        "D": "The NSS was founded in 1914 by Mannathu Padmanabhan"
+      },
+      "answer": "B",
+      "deleted": false,
+      "explanation": {
+        "en": "The Sadhu Jana Paripalana Sangham was founded by Ayyankali in 1907, not by Dr. Palpu in 1905. The other statements are correct: SNDP Yogam 1903, Yogakshema Sabha 1908, NSS 1914.",
+        "ml": "സാധുജന പരിപാലന സംഘം സ്ഥാപിച്ചത് അയ്യങ്കാളിയാണ് (1907); ഡോ. പൽപു 1905-ൽ അല്ല. മറ്റുള്ളവ ശരി: എസ്എൻഡിപി യോഗം 1903, യോഗക്ഷേമ സഭ 1908, എൻഎസ്എസ് 1914."
+      },
+      "facts": [
+        {
+          "en": "Dr. Palpu was the moving force behind the SNDP Yogam and the Ezhava Memorial (1896); he is called the 'political father of the Ezhavas'.",
+          "ml": "എസ്എൻഡിപി യോഗത്തിനും ഈഴവ മെമ്മോറിയലിനും (1896) പിന്നിലെ പ്രേരകശക്തി ഡോ. പൽപുവായിരുന്നു; 'ഈഴവരുടെ രാഷ്ട്രീയ പിതാവ്' എന്നറിയപ്പെടുന്നു."
+        },
+        {
+          "en": "Yogakshema Sabha (Namboothiri reform body) was founded in 1908; V.T. Bhattathiripad was a leading figure.",
+          "ml": "നമ്പൂതിരി സമുദായ നവീകരണ സംഘടനയായ യോഗക്ഷേമ സഭ 1908-ൽ സ്ഥാപിതമായി; വി.ടി. ഭട്ടതിരിപ്പാട് പ്രമുഖ നേതാവ്."
+        },
+        {
+          "en": "The NSS was founded on 31 October 1914 as the Nair Bhritya Jana Sangham; renamed Nair Service Society in 1915.",
+          "ml": "എൻഎസ്എസ് 1914 ഒക്ടോബർ 31-ന് 'നായർ ഭൃത്യജന സംഘം' ആയി സ്ഥാപിതമായി; 1915-ൽ നായർ സർവീസ് സൊസൈറ്റി എന്ന് പേര് മാറ്റി."
+        }
+      ],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "056-2025-M-A-010",
+      "number": 10,
+      "topic": "Indian National Movement – Revolt of 1857",
+      "question_ml": "താഴെപ്പറയുന്നവയിൽ ഏതാണ് 1857-ലെ കലാപത്തിന്റെ ഫലമായി ഉണ്ടായത്?",
+      "question_en": "Which of the following was/were the result of the Revolt of 1857?",
+      "statements": [
+        "(i) ബ്രിട്ടീഷ് പാർലമെന്റ് ബെറ്റർ ഗവണ്മെന്റ് ഓഫ് ഇന്ത്യ ആക്ട് പാസ്സാക്കി",
+        "(ii) ഈസ്റ്റ് ഇന്ത്യാ കമ്പനിയുടെ ഭരണം അവസാനിച്ചു, ഇന്ത്യ ബ്രിട്ടീഷ് രാജ്ഞി ഏറ്റെടുത്തു",
+        "(iii) ഇന്ത്യയുടെ സെക്രട്ടറി ഓഫ് സ്റ്റേറ്റ് എന്ന ഓഫീസ് സൃഷ്ടിക്കപ്പെട്ടു",
+        "(iv) സാമുദായിക പ്രാതിനിധ്യവും ഡയാർക്കിയും നിലവിൽ വന്നു"
+      ],
+      "statements_en": [
+        "(i) The British Parliament passed the Better Government of India Act.",
+        "(ii) The rule of the East India Company ended, and India was taken over by the British Crown.",
+        "(iii) The office of the Secretary of State for India was created.",
+        "(iv) Communal representation and diarchy were introduced."
+      ],
+      "options": {
+        "A": "(i), (ii), (iv) മാത്രം",
+        "B": "(ii), (iii), (iv) മാത്രം",
+        "C": "(i), (ii), (iii) മാത്രം",
+        "D": "മുകളിൽ പറഞ്ഞവയെല്ലാം"
+      },
+      "options_en": {
+        "A": "Only (i), (ii) and (iv)",
+        "B": "Only (ii), (iii) and (iv)",
+        "C": "Only (i), (ii) and (iii)",
+        "D": "All the above"
+      },
+      "answer": "C",
+      "deleted": false,
+      "explanation": {
+        "en": "After the revolt, the Government of India Act 1858 (the 'Act for the Better Government of India') ended Company rule, transferred India to the Crown and created the post of Secretary of State for India. Communal representation came with the Morley-Minto Reforms (1909) and dyarchy in the provinces with the Montagu-Chelmsford Reforms (1919), so (iv) is wrong.",
+        "ml": "കലാപത്തിനുശേഷം 1858-ലെ ഗവൺമെന്റ് ഓഫ് ഇന്ത്യ ആക്ട് ('ആക്ട് ഫോർ ദി ബെറ്റർ ഗവൺമെന്റ് ഓഫ് ഇന്ത്യ') കമ്പനി ഭരണം അവസാനിപ്പിച്ചു, ഇന്ത്യയെ ബ്രിട്ടീഷ് കിരീടത്തിന് കീഴിലാക്കി, ഇന്ത്യയുടെ സെക്രട്ടറി ഓഫ് സ്റ്റേറ്റ് പദവി സൃഷ്ടിച്ചു. സാമുദായിക പ്രാതിനിധ്യം മിന്റോ-മോർലി പരിഷ്കാരങ്ങളിലൂടെയും (1909) പ്രവിശ്യകളിലെ ദ്വിഭരണം മൊണ്ടേഗു-ചെംസ്ഫോർഡ് പരിഷ്കാരങ്ങളിലൂടെയും (1919) ആണ് വന്നത്; അതിനാൽ (iv) തെറ്റ്."
+      },
+      "facts": [
+        {
+          "en": "Queen Victoria's Proclamation was read by Lord Canning at Allahabad on 1 November 1858; Canning became the first Viceroy.",
+          "ml": "വിക്ടോറിയ രാജ്ഞിയുടെ വിളംബരം 1858 നവംബർ 1-ന് അലഹബാദിൽ കാനിംഗ് പ്രഭു വായിച്ചു; കാനിംഗ് ആദ്യ വൈസ്രോയിയായി."
+        },
+        {
+          "en": "The first Secretary of State for India was Lord Stanley, assisted by a 15-member India Council.",
+          "ml": "ആദ്യ സെക്രട്ടറി ഓഫ് സ്റ്റേറ്റ് ഫോർ ഇന്ത്യ സ്റ്റാൻലി പ്രഭു; 15 അംഗ ഇന്ത്യാ കൗൺസിൽ സഹായിച്ചു."
+        },
+        {
+          "en": "Separate electorates for Muslims: Indian Councils Act 1909 (Morley-Minto). Provincial dyarchy: Government of India Act 1919.",
+          "ml": "മുസ്ലീങ്ങൾക്ക് പ്രത്യേക നിയോജകമണ്ഡലം: 1909-ലെ ഇന്ത്യൻ കൗൺസിൽസ് ആക്ട് (മിന്റോ-മോർലി). പ്രവിശ്യാ ദ്വിഭരണം: 1919-ലെ ഗവൺമെന്റ് ഓഫ് ഇന്ത്യ ആക്ട്."
+        }
+      ],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "056-2025-M-A-011",
+      "number": 11,
+      "topic": "Geography – Topographic Maps",
+      "question_ml": "താഴെ പറയുന്ന പ്രസ്താവനകളിൽ ഏതാണ് വലിയ തോതിലുള്ള ദുരന്ത നിവാരണ ആസൂത്രണത്തിൽ ടോപ്പോഗ്രാഫിക് മാപ്പുകളുടെ ഒരു പ്രധാന പരിമിതിയെ ഏറ്റവും നന്നായി വിവരിക്കുന്നത്?",
+      "question_en": "Which of the following statements best describes a critical limitation of topographic maps in large-scale disaster management planning?",
+      "options": {
+        "A": "അവ കൃത്യമായ ഉയരത്തിന്റെ വിശദാംശങ്ങൾ നൽകുന്നു. എന്നാൽ പ്രകൃതി ദുരന്തങ്ങൾ കാരണം ഭൂപ്രദേശത്തുണ്ടാകുന്ന തത്സമയ മാറ്റങ്ങൾ കണക്കിലെടുക്കാൻ അവയ്ക്ക് കഴിഞ്ഞേക്കില്ല",
+        "B": "അവ ഉയരം ചിത്രീകരിക്കുന്നതിന് സ്റ്റാൻഡേർഡ് കോണ്ടൂർ ലൈനുകൾ ഉപയോഗിക്കുന്നു. ഇത് നഗര, ഗ്രാമീണ ഭൂപ്രകൃതികളെ വേർതിരിച്ചറിയാൻ അനുയോജ്യമല്ലാതാക്കുന്നു",
+        "C": "ടോപ്പോഗ്രാഫിക് മാപ്പുകൾ ജലശാസ്ത്രപരമായ സവിശേഷതകളെക്കുറിച്ച് വിപുലമായ വിവരങ്ങൾ നൽകുന്നു. എന്നാൽ മനുഷ്യനിർമ്മിത അടിസ്ഥാന സൗകര്യങ്ങളെക്കുറിച്ചുള്ള വിവരങ്ങൾ ഉൾപ്പെടുത്തുന്നതിൽ പരാജയപ്പെടുന്നു",
+        "D": "ടോപ്പോഗ്രാഫിക് മാപ്പുകൾ സ്ഥിരമായ ഭൂപ്രദേശ വിശകലനത്തിനായി രൂപകൽപ്പന ചെയ്തിട്ടുള്ളതിനാൽ നഗരപ്രദേശങ്ങളിലെ അടിസ്ഥാന സൗകര്യ ആസൂത്രണത്തിന് അവ ഉപയോഗിക്കാൻ കഴിയില്ല"
+      },
+      "options_en": {
+        "A": "They provide precise elevation details but may not account for real-time changes in terrain due to natural disasters.",
+        "B": "They use standardized contour lines for elevation representation, making them unsuitable for differentiating between urban and rural landscapes.",
+        "C": "Topographic maps offer extensive information on hydrological features but fail to include data on man-made infrastructure.",
+        "D": "Since topographic maps are designed for static landform analysis, they cannot be used for infrastructure planning in urban environments."
+      },
+      "answer": "A",
+      "deleted": false,
+      "explanation": {
+        "en": "Topographic maps give accurate relief (contours, spot heights) but are static snapshots revised only periodically, so they cannot show real-time changes such as landslides, floods or river-course shifts during a disaster – that needs satellite imagery/GIS updates. B, C and D are false: topographic maps do show settlements, roads and other man-made features and are widely used in planning.",
+        "ml": "ടോപ്പോഗ്രാഫിക് മാപ്പുകൾ കൃത്യമായ ഉയരവിവരങ്ങൾ (കോണ്ടൂർ രേഖകൾ, സ്പോട്ട് ഹൈറ്റ്) നൽകുന്നു; പക്ഷേ ഇടയ്ക്കിടെ മാത്രം പുതുക്കുന്ന സ്ഥിര ചിത്രങ്ങളായതിനാൽ ദുരന്തസമയത്തെ മണ്ണിടിച്ചിൽ, വെള്ളപ്പൊക്കം, നദീഗതി മാറ്റം തുടങ്ങിയ തത്സമയ മാറ്റങ്ങൾ കാണിക്കാനാവില്ല – അതിന് ഉപഗ്രഹചിത്രങ്ങളും GIS-ഉം വേണം. B, C, D തെറ്റ്: ടോപ്പോഷീറ്റുകൾ ജനവാസകേന്ദ്രങ്ങൾ, റോഡുകൾ തുടങ്ങിയ മനുഷ്യനിർമ്മിത സവിശേഷതകളും കാണിക്കുന്നു, ആസൂത്രണത്തിന് വ്യാപകമായി ഉപയോഗിക്കുന്നു."
+      },
+      "facts": [
+        {
+          "en": "In India, topographic maps (toposheets) are prepared by the Survey of India, headquartered at Dehradun.",
+          "ml": "ഇന്ത്യയിൽ ടോപ്പോഗ്രാഫിക് മാപ്പുകൾ (ടോപ്പോഷീറ്റുകൾ) തയ്യാറാക്കുന്നത് ഡെറാഡൂൺ ആസ്ഥാനമായ സർവേ ഓഫ് ഇന്ത്യയാണ്."
+        },
+        {
+          "en": "Contour lines join points of equal height; closely spaced contours indicate steep slopes.",
+          "ml": "ഒരേ ഉയരമുള്ള സ്ഥലങ്ങളെ യോജിപ്പിക്കുന്ന രേഖകളാണ് കോണ്ടൂർ രേഖകൾ; അടുത്തടുത്തുള്ള കോണ്ടൂറുകൾ കുത്തനെയുള്ള ചരിവിനെ സൂചിപ്പിക്കുന്നു."
+        }
+      ],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "056-2025-M-A-012",
+      "number": 12,
+      "topic": "Geography – Geomorphology",
+      "question_ml": "ഭൂമിശാസ്ത്രപരമായ സമയപരിധിക്കുള്ളിൽ ഒരു ഭൂപ്രദേശത്തെ രൂപപ്പെടുത്തുന്നതിൽ കാലാവസ്ഥയും ഭൂരൂപീകരണ പ്രക്രിയകളും (geomorphic processes) തമ്മിലുള്ള പരസ്പരബന്ധം ഏറ്റവും നന്നായി വ്യക്തമാക്കുന്ന സാഹചര്യം താഴെ പറയുന്നവയിൽ ഏതാണ്?",
+      "question_en": "Which of the following scenarios best illustrates the interplay between climate and geomorphic processes in shaping a landscape over geological timescales?",
+      "options": {
+        "A": "കാര്യമായ അപക്ഷയം (weathering) ഇല്ലാതിരുന്നിട്ടും, വേഗത്തിലുള്ള നദീജന്യ മണ്ണൊലിപ്പ് (fluvial erosion) പ്രബലമായ, ഈർപ്പമുള്ള ഉഷ്ണമേഖലാ പ്രദേശം",
+        "B": "ഒരു പെരിഗ്ലേഷ്യൽ (periglacial) പ്രദേശം, അവിടെ ആവർത്തിച്ചുള്ള തണുത്തുറയലും ഉരുകലും (freeze-thaw cycles) വസ്തുക്കളുടെ സ്ഥാനചലനത്തിനും (mass wasting) ക്രമീകൃത ഭൂതല രൂപീകരണത്തിനും (patterned ground formation) കാരണമാകുന്നു.",
+        "C": "ഉയർന്ന താപനിലയും വരണ്ട സാഹചര്യങ്ങളും കാരണം രാസപരമായ അപക്ഷയം (Chemical weathering) ഭൗതിക അപക്ഷയത്തെ (Mechanical weathering) മറികടക്കുന്ന ഒരു മരുഭൂമി പരിസ്ഥിതി",
+        "D": "സമുദ്ര നിരപ്പ് ഉയരുകയും കൊടുങ്കാറ്റ് പ്രവർത്തനം വർദ്ധിക്കുകയും ചെയ്തിട്ടും തുടർച്ചയായ നിക്ഷേപം (deposition) അനുഭവപ്പെടുന്ന ഒരു തീരപ്രദേശം"
+      },
+      "options_en": {
+        "A": "A humid tropical region where rapid fluvial erosion dominates despite the absence of significant weathering.",
+        "B": "A periglacial region where repeated freeze-thaw cycles contribute to mass wasting and patterned ground formation.",
+        "C": "A desert environment where chemical weathering outpaces mechanical weathering due to high temperatures and arid conditions.",
+        "D": "A coastal region experiencing continuous deposition despite rising sea levels and increased storm activity."
+      },
+      "answer": "B",
+      "deleted": false,
+      "explanation": {
+        "en": "In periglacial regions the cold climate drives freeze-thaw (frost) action, which causes solifluction/mass wasting and patterned ground – a direct climate-to-landform link. A is wrong because humid tropics have intense (deep chemical) weathering; C is wrong because in deserts mechanical weathering dominates (little water for chemical reactions); D is self-contradictory, since rising seas and storms favour coastal erosion.",
+        "ml": "പെരിഗ്ലേഷ്യൽ പ്രദേശങ്ങളിൽ തണുത്ത കാലാവസ്ഥ കാരണം ആവർത്തിച്ചുള്ള ഉറയലും ഉരുകലും നടക്കുന്നു; ഇത് മണ്ണിന്റെ സ്ഥാനചലനത്തിനും (solifluction/mass wasting) ക്രമീകൃത ഭൂതലത്തിനും കാരണമാകുന്നു – കാലാവസ്ഥയും ഭൂരൂപവും തമ്മിലുള്ള നേരിട്ടുള്ള ബന്ധം. A തെറ്റ്: ഈർപ്പമുള്ള ഉഷ്ണമേഖലയിൽ തീവ്രമായ രാസ അപക്ഷയമുണ്ട്. C തെറ്റ്: മരുഭൂമിയിൽ ഭൗതിക അപക്ഷയമാണ് പ്രബലം (രാസപ്രവർത്തനത്തിന് ജലം കുറവ്). D പരസ്പരവിരുദ്ധം: സമുദ്രനിരപ്പ് ഉയർച്ചയും കൊടുങ്കാറ്റും തീരശോഷണം കൂട്ടുന്നു."
+      },
+      "facts": [
+        {
+          "en": "Chemical weathering is most intense in hot, humid climates (e.g. laterite formation in Kerala).",
+          "ml": "ചൂടും ഈർപ്പവുമുള്ള കാലാവസ്ഥയിലാണ് രാസ അപക്ഷയം ഏറ്റവും തീവ്രം (ഉദാ: കേരളത്തിലെ ലാറ്ററൈറ്റ് രൂപീകരണം)."
+        },
+        {
+          "en": "In hot deserts, large day-night temperature changes cause exfoliation – a form of mechanical weathering.",
+          "ml": "ചൂടുള്ള മരുഭൂമികളിൽ പകലും രാത്രിയും തമ്മിലുള്ള വലിയ താപവ്യത്യാസം 'എക്സ്ഫോളിയേഷൻ' എന്ന ഭൗതിക അപക്ഷയത്തിന് കാരണമാകുന്നു."
+        }
+      ],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "056-2025-M-A-013",
+      "number": 13,
+      "topic": "Geography – Indian Monsoon",
+      "question_ml": "ഭാരതത്തിന്റെ ഭൂമിശാസ്ത്രാത്മക സവിശേഷതകൾ മൺസൂൺ കാലാവസ്ഥയെ എങ്ങനെ സ്വാധീനിക്കുന്നു എന്നതിനെ ഏറ്റവും നല്ല രീതിയിൽ വിശദീകരിക്കുന്നത് ഏത് പ്രസ്താവനയാണ്?",
+      "question_en": "Which of the following statements best explains how India's geographical features influence the monsoon climate?",
+      "options": {
+        "A": "ഹിമാലയങ്ങൾ തെക്ക്-പടിഞ്ഞാറൻ മൺസൂൺ കാറ്റുകൾ വടക്കോട്ട് കടന്നുപോകുന്നത് തടഞ്ഞ് അവയെ നദീതീരപ്രദേശങ്ങളിൽ വൃഷ്ടി ചെയ്യാൻ പ്രേരിപ്പിക്കുന്നു. എന്നാൽ ഡെക്കാൻ പീഠഭൂമിക്ക് മൺസൂൺ വിതരണം ചെയ്യുന്നതിൽ യാതൊരു പങ്കുമില്ല",
+        "B": "പടിഞ്ഞാറൻ ഘട്ടങ്ങൾ, കിഴക്കൻ ഘട്ടങ്ങൾ, ഹിമാലയങ്ങൾ, ഡെക്കാൻ പീഠഭൂമി എന്നിവ ഒരുമിച്ചു കൂടിയുള്ള ഓറോഗ്രാഫിക് ഫലങ്ങൾ, കാറ്റിന്റെ വഴിതിരിവ്, മഴ നിഴൽ മേഖല എന്നിവ വഴി മൺസൂൺ മഴയുടെ പടർപ്പിനെ സ്വാധീനിക്കുന്നു. ഇത് പ്രാദേശിക വ്യത്യാസങ്ങൾ സൃഷ്ടിക്കുന്നു",
+        "C": "ഭാരതത്തിന്റെ അർദ്ധദ്വീപ് ആകൃതിക്ക് മൺസൂണിനെ നേരത്തെ സ്വാധീനിക്കാനാകില്ല, കാരണം മൺസൂൺ കാറ്റുകൾ പ്രധാനമായും എൽ നിനോ-ദക്ഷിണ ദേശാവലനം (ENSO) അന്തർട്രോപ്പിക്കൽ കോൺവർജൻസ് സോൺ (ITCZ) എന്നിവ പോലുള്ള ആഗോള ഘടകങ്ങൾ നിയന്ത്രിക്കുന്നു",
+        "D": "താർ മരുഭൂമി ഒരു ഉയർന്ന മർദ്ദ മേഖല സൃഷ്ടിച്ച് ഈർപ്പമുള്ള കാറ്റുകൾ ആകർഷിക്കുകയും എല്ലാ ഭാഗങ്ങളിലും ഒരേ രീതിയിലുള്ള മഴ ലഭ്യമാകുന്നതിനും സഹായിക്കുന്നു"
+      },
+      "options_en": {
+        "A": "The Himalayas act as a barrier that prevents the southwest monsoon winds from escaping northward, forcing them to shed moisture over the subcontinent, while the Deccan Plateau has no role in monsoon distribution.",
+        "B": "The Western Ghats, Eastern Ghats, Himalayas and the Deccan Plateau together influence monsoon rainfall patterns through orographic effects, wind deflection and rain shadow formation, creating regional variations in monsoon intensity.",
+        "C": "India's peninsular shape has minimal influence on the monsoon, as the winds are primarily controlled by global factors such as the El Niño-Southern Oscillation (ENSO) and the Intertropical Convergence Zone (ITCZ).",
+        "D": "The Thar Desert enhances monsoon strength by creating a high-pressure system that attracts moisture-laden winds, ensuring uniform rainfall across all parts of India."
+      },
+      "version_diff": {
+        "en": "Option A: the English says the winds shed moisture 'over the subcontinent'; the Malayalam says 'over river-bank regions' (നദീതീരപ്രദേശങ്ങളിൽ). Option C: English 'minimal influence', Malayalam 'cannot influence earlier/directly' (നേരത്തെ സ്വാധീനിക്കാനാകില്ല).",
+        "ml": "ഓപ്ഷൻ A: ഇംഗ്ലീഷിൽ 'ഉപഭൂഖണ്ഡത്തിൽ' (over the subcontinent) മഴ പെയ്യിക്കുന്നു എന്ന്; മലയാളത്തിൽ 'നദീതീരപ്രദേശങ്ങളിൽ' എന്ന്. ഓപ്ഷൻ C: ഇംഗ്ലീഷിൽ 'വളരെ കുറഞ്ഞ സ്വാധീനം' (minimal influence); മലയാളത്തിൽ 'നേരത്തെ സ്വാധീനിക്കാനാകില്ല'."
+      },
+      "answer": "B",
+      "deleted": false,
+      "explanation": {
+        "en": "Relief features jointly shape monsoon rainfall: the Western Ghats force orographic rain on the windward west coast and create a rain-shadow on the Deccan; the Himalayas block the winds and deflect them along the Ganga plain; the Eastern Ghats and plateau shape distribution further. This produces strong regional variation. A wrongly denies the plateau's role, C wrongly minimises relief, and D is false – the Thar develops a low-pressure area in summer and rainfall in India is very uneven.",
+        "ml": "ഭൂപ്രകൃതി ഘടകങ്ങൾ ഒരുമിച്ച് മൺസൂൺ മഴയെ രൂപപ്പെടുത്തുന്നു: പശ്ചിമഘട്ടം കാറ്റിനഭിമുഖമായ പടിഞ്ഞാറൻ തീരത്ത് പർവ്വതവൃഷ്ടി (orographic rain) ഉണ്ടാക്കുകയും ഡെക്കാനിൽ മഴനിഴൽ സൃഷ്ടിക്കുകയും ചെയ്യുന്നു; ഹിമാലയം കാറ്റിനെ തടഞ്ഞ് ഗംഗാസമതലത്തിലൂടെ തിരിച്ചുവിടുന്നു. ഇതുമൂലം പ്രാദേശിക വ്യത്യാസങ്ങൾ ഉണ്ടാകുന്നു. A പീഠഭൂമിയുടെ പങ്ക് നിഷേധിക്കുന്നു; C ഭൂപ്രകൃതിയുടെ പങ്ക് കുറച്ചുകാണുന്നു; D തെറ്റ് – വേനലിൽ താർ മരുഭൂമിയിൽ ന്യൂനമർദ്ദമാണ് രൂപപ്പെടുന്നത്, ഇന്ത്യയിലെ മഴ ഒട്ടും ഏകരൂപമല്ല."
+      },
+      "facts": [
+        {
+          "en": "The summer low-pressure area over north-west India (Thar) helps draw in the south-west monsoon winds.",
+          "ml": "വടക്കുപടിഞ്ഞാറൻ ഇന്ത്യയിലെ (താർ) വേനൽക്കാല ന്യൂനമർദ്ദമേഖല തെക്കുപടിഞ്ഞാറൻ മൺസൂൺ കാറ്റുകളെ ആകർഷിക്കാൻ സഹായിക്കുന്നു."
+        },
+        {
+          "en": "Mawsynram (Meghalaya) receives among the highest rainfall in the world, while the Thar gets very little.",
+          "ml": "മൗസിൻറാം (മേഘാലയ) ലോകത്തിലെ ഏറ്റവും കൂടുതൽ മഴ ലഭിക്കുന്ന സ്ഥലങ്ങളിലൊന്ന്; താറിൽ വളരെ കുറച്ച് മാത്രം."
+        }
+      ],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "056-2025-M-A-014",
+      "number": 14,
+      "topic": "Geography – Indian Monsoon",
+      "question_ml": "ഭാരതീയ മൺസൂണിന്റെ തീവ്രതയും വ്യത്യാസവുമെന്താണ് നിർണ്ണയിക്കുന്നത്? താഴെപ്പറയുന്നവയിൽ ഏതാണ് ഏറ്റവും ഉചിതമായ വിശദീകരണം?",
+      "question_en": "Which of the following best explains the complex interplay of factors influencing the variability and intensity of the Indian monsoon?",
+      "options": {
+        "A": "ഭാരതീയ മൺസൂൺ സമുദ്രത്തിലും കരയിലും ഉള്ള താപനില വ്യത്യാസത്താൽ മാത്രമാണ് നിയന്ത്രിക്കപ്പെടുന്നത്, ആഗോള കാലാവസ്ഥാ സംഭവങ്ങൾ ഇതിൽ ബാധചെയ്യുന്നില്ല",
+        "B": "അന്തർട്രോപ്പിക്കൽ കോൺവർജൻസ് സോൺ (ITCZ) എന്നതിന്റെ സ്ഥാനമാറ്റം, ജെറ്റ് സ്ട്രീം, ഭൗമശാസ്ത്ര പ്രതിഘാതങ്ങൾ (ഒറോഗ്രഫിക് എഫക്റ്റ്), ENSO സംഭവങ്ങൾ (എൽ നിനോ, ലാ നിനാ) എന്നിവയുടെ സംയുക്ത സ്വാധീനമാണ് ഭാരതീയ മൺസൂൺ രൂപപ്പെടുത്തുന്നത്",
+        "C": "തെക്കുപടിഞ്ഞാറൻ മൺസൂണും വടക്കുകിഴക്കൻ മൺസൂണും പരസ്പരം ബന്ധമില്ലാത്ത വ്യത്യസ്തമായ പ്രതിഭാസങ്ങളാണ്, അവ പ്രാദേശിക കാറ്റ് സിസ്റ്റത്തിനനുസരിച്ച് മാത്രമേ പ്രവർത്തിക്കൂ",
+        "D": "പശ്ചിമഘട്ടവും ഹിമാലയങ്ങളും മഴയുടെ തീവ്രത വർദ്ധിപ്പിക്കുന്ന ഒരു കാരണമാത്രമാണ്, ഇവ വേനൽക്കാല വരൾച്ചയ്ക്കോ പ്രാദേശിക വ്യത്യാസങ്ങൾക്കോ കാരണമാകില്ല"
+      },
+      "options_en": {
+        "A": "The Indian monsoon is solely driven by the temperature contrast between land and sea, with no impact from global climatic phenomena.",
+        "B": "The shifting Intertropical Convergence Zone (ITCZ), along with factors like jet streams, orographic effects, and ENSO events, governs the seasonal strength and distribution of monsoon rainfall.",
+        "C": "The southwest and northeast monsoons are independent systems with no interconnection, operating purely based on regional wind patterns.",
+        "D": "Orographic barriers like the Western Ghats and the Himalayas only intensify monsoon rainfall, without contributing to dry spells or regional disparities."
+      },
+      "answer": "B",
+      "deleted": false,
+      "explanation": {
+        "en": "The modern explanation of the monsoon combines the northward shift of the ITCZ, the subtropical westerly and tropical easterly jet streams, relief (orographic) effects and ENSO/Indian Ocean Dipole events. The other options use 'solely', 'independent' or 'only', which are false – land–sea contrast is only one factor, the two monsoons are linked by the seasonal ITCZ shift, and mountains also cause rain-shadow dry areas.",
+        "ml": "മൺസൂണിന്റെ ആധുനിക വിശദീകരണം ITCZ-ന്റെ വടക്കോട്ടുള്ള നീക്കം, ഉപോഷ്ണ പശ്ചിമ ജെറ്റ് സ്ട്രീം, ഉഷ്ണമേഖലാ കിഴക്കൻ ജെറ്റ് സ്ട്രീം, ഭൂപ്രകൃതി (ഓറോഗ്രാഫിക്) ഫലം, ENSO / ഇന്ത്യൻ ഓഷ്യൻ ഡൈപോൾ എന്നിവ ചേർന്നതാണ്. മറ്റ് ഓപ്ഷനുകളിലെ 'മാത്രം', 'ബന്ധമില്ലാത്ത' തുടങ്ങിയ അവകാശവാദങ്ങൾ തെറ്റാണ് – കര-കടൽ താപവ്യത്യാസം ഒരു ഘടകം മാത്രം; ITCZ-ന്റെ കാലിക നീക്കം രണ്ട് മൺസൂണുകളെയും ബന്ധിപ്പിക്കുന്നു; പർവ്വതങ്ങൾ മഴനിഴൽ വരണ്ട പ്രദേശങ്ങളും സൃഷ്ടിക്കുന്നു."
+      },
+      "facts": [
+        {
+          "en": "El Niño (warm Pacific waters) usually weakens the Indian monsoon; La Niña usually strengthens it.",
+          "ml": "എൽ നിനോ (ശാന്തസമുദ്രം ചൂടാകൽ) സാധാരണ ഇന്ത്യൻ മൺസൂണിനെ ദുർബലമാക്കുന്നു; ലാ നിനാ ശക്തിപ്പെടുത്തുന്നു."
+        },
+        {
+          "en": "The north-east (retreating) monsoon brings most of Tamil Nadu's rainfall in October–December.",
+          "ml": "വടക്കുകിഴക്കൻ (പിൻവാങ്ങുന്ന) മൺസൂൺ ഒക്ടോബർ–ഡിസംബറിൽ തമിഴ്നാടിന് കൂടുതൽ മഴ നൽകുന്നു."
+        }
+      ],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "056-2025-M-A-015",
+      "number": 15,
+      "topic": "Geography – Palakkad Gap",
+      "question_ml": "പാലക്കാട് ചുരത്തിന്റെ പ്രാദേശിക കാലാവസ്ഥയിലും മനുഷ്യ പ്രവർത്തനങ്ങളിലും ഉള്ള വിപുലമായ സ്വാധീനം ഏറ്റവും ഉചിതമായി വിശദീകരിക്കുന്നത് താഴെ പറയുന്നവയിൽ ഏതാണ്?",
+      "question_en": "Which of the following statements best explains the multifaceted impact of the Palakkad Gap on regional climate and human activities?",
+      "options": {
+        "A": "ഇത് തെക്കുപടിഞ്ഞാറൻ മൺസൂൺ കാറ്റുകൾ തമിഴ്നാട്ടിലേക്കു പ്രവേശിക്കുന്നത് തടയുന്നു, അതിനാൽ അവിടം വരണ്ട പ്രദേശമായി മാറുന്നു",
+        "B": "ഇത് ജൈവവൈവിധ്യത്തിന് ഒരു തടസമായി പ്രവർത്തിക്കുന്നു. പശ്ചിമഘട്ടത്തെയും ഡക്കാൻ പീഠഭൂമിയെയും തമ്മിൽ വേർതിരിച്ചു പറക്കുന്ന സസ്യജാലത്തിൻറെയും ജീവജാലത്തിന്റെയും പ്രചാരണം നിയന്ത്രിക്കുന്നു",
+        "C": "ഇത് കാലാവസ്ഥാ ഗേറ്റുവേയായി പ്രവർത്തിക്കുന്നു. ഈർപ്പമുള്ള കാറ്റുകൾ മഴ വിതരണത്തെ സ്വാധീനിക്കാനും, അതോടൊപ്പം സാമ്പത്തികവും ചരിത്രപരവുമായ ബന്ധങ്ങൾ രൂപപ്പെടുത്താനും സഹായിക്കുന്നു",
+        "D": "ഇതിന്റെ പ്രധാന പ്രസക്തി ഗതാഗതവുമായി ബന്ധപ്പെട്ടതാണ്, കാലാവസ്ഥയിലോ ജൈവവൈവിധ്യത്തിലോ അത്ര പ്രധാന സ്വാധീനം ഇല്ല"
+      },
+      "options_en": {
+        "A": "It prevents the penetration of the southwest monsoon winds into Tamil Nadu, leading to arid conditions in the region.",
+        "B": "It serves as a biodiversity barrier, limiting the movement of flora and fauna between the Western Ghats and the Deccan Plateau.",
+        "C": "It acts as a climatic gateway, allowing moisture-laden winds to influence rainfall patterns while also shaping economic and historical connectivity.",
+        "D": "It is primarily significant for transportation, with minimal influence on climate and biodiversity in the Western Ghats."
+      },
+      "answer": "C",
+      "deleted": false,
+      "explanation": {
+        "en": "The Palakkad Gap (about 30–40 km wide) is the main break in the Western Ghats. South-west monsoon winds pass through it into the Coimbatore region (giving it some rain and a moderate climate), and dry easterly winds from Tamil Nadu enter Palakkad. It has long been the main trade, road and rail link between Kerala and Tamil Nadu. A is the opposite of the truth; B and D miss its climatic role.",
+        "ml": "പശ്ചിമഘട്ടത്തിലെ ഏറ്റവും പ്രധാന വിടവാണ് പാലക്കാട് ചുരം (ഏകദേശം 30–40 കി.മീ. വീതി). തെക്കുപടിഞ്ഞാറൻ മൺസൂൺ കാറ്റുകൾ ഇതിലൂടെ കോയമ്പത്തൂർ ഭാഗത്തേക്ക് കടന്ന് അവിടെ മഴയും മിതമായ കാലാവസ്ഥയും നൽകുന്നു; തമിഴ്നാട്ടിൽ നിന്നുള്ള വരണ്ട കാറ്റ് പാലക്കാട്ടേക്കും എത്തുന്നു. കേരളവും തമിഴ്നാടും തമ്മിലുള്ള പ്രധാന വ്യാപാര, റോഡ്, റെയിൽ പാതയുമാണിത്. A സത്യത്തിന് വിപരീതം; B, D കാലാവസ്ഥാ പങ്ക് അവഗണിക്കുന്നു."
+      },
+      "facts": [
+        {
+          "en": "The Palakkad Gap lies between the Nilgiri hills (north) and the Anamalai hills (south); the Bharathapuzha flows through it.",
+          "ml": "പാലക്കാട് ചുരം വടക്ക് നീലഗിരി കുന്നുകൾക്കും തെക്ക് ആനമല കുന്നുകൾക്കും ഇടയിലാണ്; ഭാരതപ്പുഴ ഇതിലൂടെ ഒഴുകുന്നു."
+        },
+        {
+          "en": "The Palakkad Gap is also a known biogeographic barrier separating some Western Ghats species populations – but this is not its main 'multifaceted' impact asked here.",
+          "ml": "ചില പശ്ചിമഘട്ട ജീവിവർഗ്ഗങ്ങളുടെ ജനസംഖ്യയെ വേർതിരിക്കുന്ന ജൈവഭൂമിശാസ്ത്രപരമായ അതിരായും പാലക്കാട് ചുരം അറിയപ്പെടുന്നു – എന്നാൽ ചോദ്യം ചോദിക്കുന്ന ബഹുമുഖ സ്വാധീനം അതല്ല."
+        }
+      ],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "056-2025-M-A-016",
+      "number": 16,
+      "topic": "Indian Economy – National Income",
+      "question_ml": "താഴെപ്പറയുന്നവയിൽ ഏതാണ് ദേശീയ വരുമാനം എന്നറിയപ്പെടുന്നത്?",
+      "question_en": "Which one of the following concept is also known as National Income?",
+      "options": {
+        "A": "മൊത്ത ആഭ്യന്തര ഉൽപ്പന്നം (GDP)",
+        "B": "മൊത്ത ദേശീയ ഉൽപ്പന്നം (GNP)",
+        "C": "ഘടകമൂല്യത്തിൽ അറ്റ ദേശീയ ഉൽപ്പന്നം (NNP at factor cost)",
+        "D": "വ്യക്തിഗത വരുമാനം (Personal Income)"
+      },
+      "options_en": {
+        "A": "Gross Domestic Product (GDP)",
+        "B": "Gross National Product (GNP)",
+        "C": "Net National Product (NNP) at Factor Cost",
+        "D": "Personal Income (PI)"
+      },
+      "answer": "C",
+      "deleted": false,
+      "explanation": {
+        "en": "National Income, in the strict sense, is the Net National Product at factor cost: NNP at market price minus indirect taxes plus subsidies. It is the total factor income (wages, rent, interest, profit) earned by a country's residents.",
+        "ml": "സാങ്കേതികമായി ദേശീയ വരുമാനം എന്നത് ഘടകച്ചെലവിലുള്ള അറ്റ ദേശീയ ഉൽപ്പന്നമാണ് (NNP at factor cost): വിപണിവിലയിലുള്ള NNP – പരോക്ഷ നികുതി + സബ്സിഡി. ഒരു രാജ്യത്തെ നിവാസികൾ നേടുന്ന ആകെ ഘടക വരുമാനമാണിത് (വേതനം, പാട്ടം, പലിശ, ലാഭം)."
+      },
+      "facts": [
+        {
+          "en": "GNP = GDP + net factor income from abroad.",
+          "ml": "GNP = GDP + വിദേശത്തുനിന്നുള്ള അറ്റ ഘടകവരുമാനം."
+        },
+        {
+          "en": "NNP = GNP − depreciation.",
+          "ml": "NNP = GNP − തേയ്മാനം (depreciation)."
+        },
+        {
+          "en": "Personal Income is income actually received by households; Disposable Income = Personal Income − direct taxes.",
+          "ml": "കുടുംബങ്ങൾക്ക് യഥാർത്ഥത്തിൽ ലഭിക്കുന്ന വരുമാനമാണ് വ്യക്തിഗത വരുമാനം; ചെലവാക്കാവുന്ന വരുമാനം = വ്യക്തിഗത വരുമാനം − പ്രത്യക്ഷ നികുതി."
+        }
+      ],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "056-2025-M-A-017",
+      "number": 17,
+      "topic": "Indian Economy – Five-Year Plans",
+      "question_ml": "ഏത് പഞ്ചവത്സര പദ്ധതിയാണ് 'ഗരിബി ഹടാവോ' (ദാരിദ്ര്യ നിർമ്മാർജനം) ലക്ഷ്യമിട്ടത്?",
+      "question_en": "Which Five-Year Plan aimed at achieving 'Garibi Hatao' (Eradication of Poverty)?",
+      "options": {
+        "A": "മൂന്നാമത്തെ പഞ്ചവത്സര പദ്ധതി",
+        "B": "നാലാമത്തെ പഞ്ചവത്സര പദ്ധതി",
+        "C": "ആറാമത്തെ പഞ്ചവത്സര പദ്ധതി",
+        "D": "അഞ്ചാമത്തെ പഞ്ചവത്സര പദ്ധതി"
+      },
+      "options_en": {
+        "A": "Third Five-Year Plan",
+        "B": "Fourth Five-Year Plan",
+        "C": "Sixth Five-Year Plan",
+        "D": "Fifth Five-Year Plan"
+      },
+      "answer": "D",
+      "deleted": false,
+      "explanation": {
+        "en": "The Fifth Five-Year Plan (1974–79) had removal of poverty (Garibi Hatao) and attainment of self-reliance as its main objectives. The slogan itself was raised by Indira Gandhi in the 1971 election campaign.",
+        "ml": "അഞ്ചാം പഞ്ചവത്സര പദ്ധതിയുടെ (1974–79) പ്രധാന ലക്ഷ്യങ്ങൾ ദാരിദ്ര്യ നിർമ്മാർജ്ജനവും (ഗരീബി ഹഠാവോ) സ്വാശ്രയത്വവും ആയിരുന്നു. 1971-ലെ തിരഞ്ഞെടുപ്പ് പ്രചാരണത്തിൽ ഇന്ദിരാഗാന്ധിയാണ് ഈ മുദ്രാവാക്യം ഉയർത്തിയത്."
+      },
+      "facts": [
+        {
+          "en": "The Third Plan (1961–66) aimed at a self-reliant, self-generating economy; it failed due to wars and drought.",
+          "ml": "മൂന്നാം പദ്ധതി (1961–66) സ്വാശ്രയ സമ്പദ്‌വ്യവസ്ഥ ലക്ഷ്യമിട്ടു; യുദ്ധങ്ങളും വരൾച്ചയും കാരണം പരാജയപ്പെട്ടു."
+        },
+        {
+          "en": "The Fourth Plan (1969–74) aimed at 'growth with stability' and 'progressive achievement of self-reliance'.",
+          "ml": "നാലാം പദ്ധതി (1969–74) 'സ്ഥിരതയോടുകൂടിയ വളർച്ച', 'സ്വാശ്രയത്വം' എന്നിവ ലക്ഷ്യമിട്ടു."
+        },
+        {
+          "en": "The Sixth Plan (1980–85) focused on poverty removal and employment generation; it launched IRDP.",
+          "ml": "ആറാം പദ്ധതി (1980–85) ദാരിദ്ര്യ നിർമ്മാർജ്ജനത്തിലും തൊഴിൽ സൃഷ്ടിയിലും ശ്രദ്ധിച്ചു; IRDP ആരംഭിച്ചു."
+        }
+      ],
+      "memory_tip": {
+        "en": "Fifth Plan = Garibi Hatao (it ended a year early, in 1978, under the Janata government).",
+        "ml": "അഞ്ചാം പദ്ധതി = ഗരീബി ഹഠാവോ (ജനതാ സർക്കാർ 1978-ൽ ഒരു വർഷം മുമ്പേ അവസാനിപ്പിച്ചു)."
+      },
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "056-2025-M-A-018",
+      "number": 18,
+      "topic": "Indian Economy – NITI Aayog",
+      "question_ml": "നീതി ആയോഗിന്റെ ഘടനയെക്കുറിച്ചുള്ള സത്യമായ പ്രസ്താവന ഏതൊക്കെയാണ്?",
+      "question_en": "Which of the following statements is true about the composition of NITI Aayog?",
+      "statements": [
+        "(i) ഭാരതത്തിന്റെ പ്രധാനമന്ത്രി നീതി ആയോഗിന്റെ ചെയർമാനാണ്",
+        "(ii) പ്ലാനിംഗ് കമ്മീഷനെ പോലെ നീതി ആയോഗിനും സ്ഥിരമായ അഞ്ച് വർഷത്തെ കാലാവധി ഉണ്ട്",
+        "(iii) നീതി ആയോഗിന്റെ ഭരണസമിതിയിൽ എല്ലാ സംസ്ഥാനങ്ങളുടെയും മുഖ്യമന്ത്രിമാർ ഉൾപ്പെടുന്നു",
+        "(iv) നീതി ആയോഗ് ഒരു സ്വയംഭരണ ഭരണഘടനാ സ്ഥാപനമാണ്"
+      ],
+      "statements_en": [
+        "(i) The Prime Minister of India is the Chairman of NITI Aayog.",
+        "(ii) NITI Aayog has a fixed five-year tenure like the Planning Commission.",
+        "(iii) The governing body of NITI Aayog includes the Chief Ministers of all states.",
+        "(iv) NITI Aayog is an autonomous constitutional body."
+      ],
+      "options": {
+        "A": "(i) മാത്രം",
+        "B": "(i), (iii) മാത്രം",
+        "C": "(i), (iii), (iv) മാത്രം",
+        "D": "(iii), (iv) മാത്രം"
+      },
+      "options_en": {
+        "A": "Only (i)",
+        "B": "Only (i) and (iii)",
+        "C": "Only (i), (iii) and (iv)",
+        "D": "Only (iii) and (iv)"
+      },
+      "answer": "B",
+      "deleted": false,
+      "explanation": {
+        "en": "The Prime Minister is the ex-officio Chairperson, and the Governing Council includes the Chief Ministers of all states (and of UTs with legislatures) plus Lt. Governors of other UTs. (ii) is wrong – neither NITI Aayog nor the Planning Commission is a body with a fixed five-year tenure. (iv) is wrong – NITI Aayog was created by an executive resolution of the Union Cabinet (1 January 2015); it is neither constitutional nor statutory.",
+        "ml": "പ്രധാനമന്ത്രിയാണ് എക്സ്-ഒഫീഷ്യോ ചെയർപേഴ്സൺ; ഗവേണിംഗ് കൗൺസിലിൽ എല്ലാ സംസ്ഥാനങ്ങളുടെയും (നിയമസഭയുള്ള കേന്ദ്രഭരണ പ്രദേശങ്ങളുടെയും) മുഖ്യമന്ത്രിമാരും മറ്റ് കേന്ദ്രഭരണ പ്രദേശങ്ങളുടെ ലെഫ്റ്റനന്റ് ഗവർണർമാരും ഉൾപ്പെടുന്നു. (ii) തെറ്റ് – നീതി ആയോഗിനോ ആസൂത്രണ കമ്മീഷനോ നിശ്ചിത അഞ്ചുവർഷ കാലാവധിയില്ല. (iv) തെറ്റ് – കേന്ദ്രമന്ത്രിസഭയുടെ എക്സിക്യൂട്ടീവ് പ്രമേയത്തിലൂടെയാണ് (2015 ജനുവരി 1) നീതി ആയോഗ് രൂപീകരിച്ചത്; ഭരണഘടനാ സ്ഥാപനമോ നിയമാധിഷ്ഠിത സ്ഥാപനമോ അല്ല."
+      },
+      "facts": [
+        {
+          "en": "NITI = National Institution for Transforming India; it replaced the Planning Commission (1950).",
+          "ml": "NITI = നാഷണൽ ഇൻസ്റ്റിറ്റ്യൂഷൻ ഫോർ ട്രാൻസ്ഫോർമിംഗ് ഇന്ത്യ; ആസൂത്രണ കമ്മീഷനെ (1950) മാറ്റിസ്ഥാപിച്ചു."
+        },
+        {
+          "en": "The first Vice-Chairman of NITI Aayog was Arvind Panagariya.",
+          "ml": "നീതി ആയോഗിന്റെ ആദ്യ വൈസ് ചെയർമാൻ അരവിന്ദ് പനഗരിയ."
+        }
+      ],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "056-2025-M-A-019",
+      "number": 19,
+      "topic": "Indian Economy – Public Finance",
+      "question_ml": "നികുതി വരുമാനവും നികുതിയേതര വരുമാനവും സംബന്ധിച്ച ശരിയായ പ്രസ്താവന ഏത്?",
+      "question_en": "Identify the correct statement regarding tax and non-tax revenue:",
+      "statements": [
+        "(i) നികുതി വരുമാനം വ്യക്തികളിൽ നിന്നും ബിസിനസ്സുകളിൽ നിന്നുമാണ് ഈടാക്കുന്നത്, എന്നാൽ നികുതിയേതര വരുമാനം ബിസിനസ്സുകളിൽ നിന്ന് മാത്രമാണ് ഈടാക്കുന്നത്",
+        "(ii) നികുതി വരുമാനം സർക്കാർ നിർബന്ധിതമായി ഈടാക്കുന്ന നികുതികളിലൂടെ ലഭിക്കുന്ന വരുമാനമാണ്, അതേ സമയം നികുതിയേതര വരുമാനം സർക്കാർ സേവനങ്ങൾ, ഫീസ്, നിക്ഷേപങ്ങൾ എന്നിവ വഴി ലഭിക്കുന്നതാണ്",
+        "(iii) നികുതി വരുമാനവും നികുതിയേതര വരുമാനവും സർക്കാറിലേക്കുള്ള നിർബന്ധിത പേയ്മെന്റ്സ്കളാണ്",
+        "(iv) നികുതിയേതര വരുമാനത്തിൽ പിഴകളിൽ നിന്നും ശിക്ഷകളിൽ നിന്നും കിട്ടുന്ന വരുമാനം ഉൾപ്പെടുന്നു. എന്നാൽ പലിശ വരുമാനം ഉൾപ്പെടുന്നില്ല"
+      ],
+      "statements_en": [
+        "(i) Tax revenue is collected from both individuals and businesses, while non-tax revenue is collected only from businesses.",
+        "(ii) Tax revenue is collected by imposing compulsory levies, while non-tax revenue comes from government services, fees and investments.",
+        "(iii) Both tax and non-tax revenue are compulsory payments to the government.",
+        "(iv) Non-tax revenue includes penalties and fines, but not interest receipts."
+      ],
+      "options": {
+        "A": "(i) മാത്രം",
+        "B": "(ii) മാത്രം",
+        "C": "(ii), (iv) മാത്രം",
+        "D": "(i), (ii), (iv) മാത്രം"
+      },
+      "options_en": {
+        "A": "Only (i)",
+        "B": "Only (ii)",
+        "C": "Only (ii) and (iv)",
+        "D": "Only (i), (ii) and (iv)"
+      },
+      "answer": "B",
+      "deleted": false,
+      "explanation": {
+        "en": "Only (ii) is correct: taxes are compulsory levies, while non-tax revenue comes from fees, charges for services, dividends/profits of public enterprises and interest. (i) is wrong – non-tax revenue also comes from individuals (fees, fines). (iii) is wrong – non-tax revenue is not a compulsory payment in the same sense; it is usually tied to a service. (iv) is wrong – interest receipts are a major part of non-tax revenue.",
+        "ml": "(ii) മാത്രം ശരി: നികുതി നിർബന്ധിത പിരിവാണ്; നികുതിയേതര വരുമാനം ഫീസ്, സേവന നിരക്കുകൾ, പൊതുമേഖലാ സ്ഥാപനങ്ങളുടെ ലാഭവിഹിതം, പലിശ എന്നിവയിൽ നിന്ന് ലഭിക്കുന്നു. (i) തെറ്റ് – വ്യക്തികളിൽ നിന്നും (ഫീസ്, പിഴ) നികുതിയേതര വരുമാനം ലഭിക്കുന്നു. (iii) തെറ്റ് – നികുതിയേതര വരുമാനം സാധാരണ ഒരു സേവനത്തിനുള്ള പ്രതിഫലമാണ്, നികുതി പോലെ നിർബന്ധിത പേയ്മെന്റല്ല. (iv) തെറ്റ് – പലിശ വരുമാനം നികുതിയേതര വരുമാനത്തിന്റെ പ്രധാന ഭാഗമാണ്."
+      },
+      "facts": [
+        {
+          "en": "Examples of Union non-tax revenue: interest receipts, dividends and profits, fiscal services, fees from telecom spectrum, etc.",
+          "ml": "കേന്ദ്രത്തിന്റെ നികുതിയേതര വരുമാനത്തിന് ഉദാഹരണങ്ങൾ: പലിശ, ലാഭവിഹിതം, സ്പെക്ട്രം ഫീസ് മുതലായവ."
+        },
+        {
+          "en": "A tax has no direct quid pro quo; a fee is paid in return for a specific service.",
+          "ml": "നികുതിക്ക് നേരിട്ടുള്ള പ്രതിഫലമില്ല; ഒരു പ്രത്യേക സേവനത്തിനുള്ള പ്രതിഫലമായാണ് ഫീസ് നൽകുന്നത്."
+        }
+      ],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "056-2025-M-A-020",
+      "number": 20,
+      "topic": "Indian Economy – Budget Deficits",
+      "question_ml": "വരുമാന കമ്മിയും ധനക്കമ്മിയും തമ്മിലുള്ള വ്യത്യാസം ശരിയായി വ്യക്തമാക്കുന്ന പ്രസ്താവന ഏത്?",
+      "question_en": "Which of the following statements correctly differentiates Revenue Deficit and Fiscal Deficit?",
+      "options": {
+        "A": "റവന്യൂകമ്മി ഉണ്ടാകുന്നത് റവന്യൂ വരുമാനം റവന്യൂ ചിലവിനേക്കാൾ കുറവാകുമ്പോഴാണ്. അതേസമയം ധനകമ്മി പ്രതിനിധീകരിക്കുന്നത് കടബാധ്യത കൂടാതെയുള്ള ആകെവരവിൽ നിന്ന് അധികമായി വരുന്ന ആകെ ചിലവാണ്.",
+        "B": "റവന്യൂകമ്മി ആകെ വരുമാനത്തിനും ആകെ ചെലവിനുമിടയിലുള്ള വ്യത്യാസമാണ്, അതേസമയം ധനകമ്മി പൊതുകടം ഒഴിച്ചുള്ള നികുതി വരവുമായി മാത്രം ബന്ധപ്പെട്ടിരിക്കുന്നു",
+        "C": "വരുമാനകമ്മിയിൽ കടബാദ്ധ്യതയില്ലാത്ത മൂലധന ചെലവുകൾ ഉൾപ്പെടുന്നു. അതേസമയം ധനക്കമ്മിയിൽ റവന്യൂചെലവുകളും മൂലധന ചെലവുകളും ഉൾപ്പെടുന്നു",
+        "D": "റവന്യൂകമ്മി എന്നത് റവന്യൂ ചിലവും നിന്നു റവന്യൂ വരുമാനവും തമ്മിലുള്ള വ്യത്യാസമാണ്. അതേസമയം ധനകമ്മി എന്നത് കടബാദ്ധ്യതയോടുകൂടിയ ആകെ വരുമാനത്തിൽനിന്നു അധികമായി വരുന്ന ചിലവാണ്"
+      },
+      "options_en": {
+        "A": "Revenue deficit occurs when revenue receipts are less than revenue expenditure, whereas fiscal deficit represents the excess of total expenditure over total revenue, excluding borrowings.",
+        "B": "Revenue deficit refers to the difference between total revenue and total expenditure, while fiscal deficit is only related to tax collections excluding public borrowings.",
+        "C": "Revenue deficit includes capital expenditures excluding borrowings, while fiscal deficit includes revenue and capital expenditures.",
+        "D": "Revenue deficit is the difference between revenue receipts and revenue expenditure, whereas fiscal deficit represents the excess of total expenditure over total revenue, including borrowings."
+      },
+      "answer": "A",
+      "deleted": false,
+      "explanation": {
+        "en": "Revenue deficit = revenue expenditure − revenue receipts. Fiscal deficit = total expenditure − total receipts excluding borrowings (and other liabilities); it equals the government's borrowing requirement. D is wrong because it says 'including borrowings' – if borrowings were counted as receipts there would be no gap.",
+        "ml": "റവന്യൂ കമ്മി = റവന്യൂ ചെലവ് − റവന്യൂ വരവ്. ധനക്കമ്മി = ആകെ ചെലവ് − കടമെടുപ്പ് ഒഴികെയുള്ള ആകെ വരവ്; ഇത് സർക്കാരിന് കടമെടുക്കേണ്ടിവരുന്ന തുകയ്ക്ക് തുല്യമാണ്. D തെറ്റ്: 'കടം ഉൾപ്പെടെ' എന്ന് പറയുന്നു – കടവും വരവായി കണക്കാക്കിയാൽ വിടവ് ഉണ്ടാകില്ല."
+      },
+      "facts": [
+        {
+          "en": "Primary deficit = fiscal deficit − interest payments.",
+          "ml": "പ്രാഥമിക കമ്മി (Primary deficit) = ധനക്കമ്മി − പലിശ അടവ്."
+        },
+        {
+          "en": "Effective revenue deficit = revenue deficit − grants for creation of capital assets.",
+          "ml": "ഫലപ്രദ റവന്യൂ കമ്മി = റവന്യൂ കമ്മി − മൂലധന ആസ്തി സൃഷ്ടിക്കാനുള്ള ഗ്രാന്റുകൾ."
+        }
+      ],
+      "memory_tip": {
+        "en": "Fiscal deficit = how much the government must borrow.",
+        "ml": "ധനക്കമ്മി = സർക്കാർ കടമെടുക്കേണ്ട തുക."
+      },
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "056-2025-M-A-021",
+      "number": 21,
+      "topic": "Office Procedure – e-Governance",
+      "question_ml": "എല്ലാ സർക്കാർ സേവനങ്ങളും ഇലക്ട്രോണിക് മാധ്യമങ്ങൾ വഴി ഇന്ത്യയിലെ പൗരന്മാർക്ക് ലഭ്യമാക്കുക എന്ന ലക്ഷ്യത്തോടെ ഇന്ത്യാ ഗവണ്മെന്റ് ആരംഭിച്ച ഒരു സംരംഭമാണ് നാഷണൽ ഇ-ഗവേണൻസ് പ്ലാൻ (NeGP). താഴെപ്പറയുന്ന ഏത് വകുപ്പുകളാണ് നാഷണൽ ഇ-ഗവേണൻസ് പ്ലാൻ (NeGP) രൂപീകരിച്ചത്?",
+      "question_en": "The National e-Governance Plan (NeGP) is an initiative of the Government of India to make all government services available to the citizens of India via electronic media. NeGP was formulated by the following departments:",
+      "statements": [
+        "(i) ഇലക്ട്രോണിക്സ് ആൻഡ് ഇൻഫർമേഷൻ ടെക്നോളജി",
+        "(ii) ഭരണ പരിഷ്കാരങ്ങളുടെയും പൊതുപരാതികളുടെയും വകുപ്പ്",
+        "(iii) കേന്ദ്ര ഇ-ഗവേണൻസ് വകുപ്പ്",
+        "(iv) ഇന്ത്യൻ ഇൻഫർമേഷൻ ടെക്നോളജി ഓഫീസ്"
+      ],
+      "statements_en": [
+        "(i) Electronics and Information Technology",
+        "(ii) Department of Administrative Reforms and Public Grievances",
+        "(iii) Central e-Governance Department",
+        "(iv) Office of the Information Technology of India"
+      ],
+      "options": {
+        "A": "Only (i)",
+        "B": "Only (i) & (ii)",
+        "C": "Only (iii)",
+        "D": "All of the above"
+      },
+      "options_en": {
+        "A": "Only (i)",
+        "B": "Only (i) and (ii)",
+        "C": "Only (iii)",
+        "D": "All of the above"
+      },
+      "answer": "B",
+      "deleted": false,
+      "explanation": {
+        "en": "NeGP (approved in May 2006, with 27 – later 31 – Mission Mode Projects) was formulated by the Department of Electronics and Information Technology (DeitY) and the Department of Administrative Reforms and Public Grievances (DARPG). There is no 'Central e-Governance Department' or 'Office of the Information Technology of India'.",
+        "ml": "NeGP (2006 മേയിൽ അംഗീകരിച്ചു; 27, പിന്നീട് 31 മിഷൻ മോഡ് പ്രോജക്ടുകൾ) രൂപീകരിച്ചത് ഇലക്ട്രോണിക്സ് ആൻഡ് ഇൻഫർമേഷൻ ടെക്നോളജി വകുപ്പും (DeitY) ഭരണപരിഷ്കാര-പൊതുപരാതി വകുപ്പും (DARPG) ചേർന്നാണ്. 'കേന്ദ്ര ഇ-ഗവേണൻസ് വകുപ്പ്', 'ഇന്ത്യൻ ഐടി ഓഫീസ്' എന്നിവ നിലവിലില്ല."
+      },
+      "facts": [
+        {
+          "en": "NeGP's vision: make all government services accessible to the common man in his locality through common service delivery outlets (CSCs).",
+          "ml": "NeGP-യുടെ ദർശനം: പൊതുസേവന കേന്ദ്രങ്ങൾ (CSC) വഴി എല്ലാ സർക്കാർ സേവനങ്ങളും സാധാരണക്കാരന് അവന്റെ പ്രദേശത്ത് ലഭ്യമാക്കുക."
+        },
+        {
+          "en": "NeGP was later subsumed into the Digital India programme (2015).",
+          "ml": "NeGP പിന്നീട് ഡിജിറ്റൽ ഇന്ത്യ പരിപാടിയിൽ (2015) ലയിപ്പിച്ചു."
+        }
+      ],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "056-2025-M-A-022",
+      "number": 22,
+      "topic": "Laws – Right to Information Act",
+      "question_ml": "വിവരാവകാശ നിയമത്തിലെ സെക്ഷൻ 24 പ്രകാരം, കേരള സർക്കാർ ചില സംഘടനകളെ നിയമത്തിന്റെ പരിധിയിൽ നിന്ന് ഒഴിവാക്കിയിട്ടുണ്ട്. എന്നാൽ താഴെപ്പറയുന്ന സാഹചര്യങ്ങളിൽ വിവരങ്ങൾ നൽകാൻ അവർ ബാധ്യസ്ഥരാണ്",
+      "question_en": "Under section 24 of the Right to Information (RTI) Act, the Government of Kerala has exempted certain organizations from the Act's purview. But the following circumstances they are responsible to provide the information :",
+      "statements": [
+        "(i) പോലീസിംഗ്",
+        "(ii) അഴിമതി",
+        "(iii) മനുഷ്യാവകാശ ലംഘനങ്ങൾ",
+        "(iv) അഭിമാനക്കൊലകൾ"
+      ],
+      "statements_en": [
+        "(i) Policing",
+        "(ii) Corruption",
+        "(iii) Human Rights Violations",
+        "(iv) Honour Killings"
+      ],
+      "options": {
+        "A": "Only (i)",
+        "B": "Only (ii) & (iii)",
+        "C": "Only (iii)",
+        "D": "All of the above"
+      },
+      "options_en": {
+        "A": "Only (i)",
+        "B": "Only (ii) and (iii)",
+        "C": "Only (iii)",
+        "D": "All of the above"
+      },
+      "answer": "B",
+      "deleted": false,
+      "explanation": {
+        "en": "Section 24 lets the Central and State Governments exempt intelligence and security organisations, but its proviso says information relating to allegations of corruption and human rights violations must still be given. For human rights violations, information is provided only with the approval of the Information Commission, within 45 days.",
+        "ml": "രഹസ്യാന്വേഷണ, സുരക്ഷാ സംഘടനകളെ ഒഴിവാക്കാൻ സെക്ഷൻ 24 കേന്ദ്ര-സംസ്ഥാന സർക്കാരുകളെ അനുവദിക്കുന്നു. എന്നാൽ അഴിമതി, മനുഷ്യാവകാശ ലംഘനം എന്നീ ആരോപണങ്ങളുമായി ബന്ധപ്പെട്ട വിവരങ്ങൾ നൽകണമെന്ന് അതിന്റെ പ്രൊവിസോ പറയുന്നു. മനുഷ്യാവകാശ ലംഘനവുമായി ബന്ധപ്പെട്ട വിവരം വിവരാവകാശ കമ്മീഷന്റെ അനുമതിയോടെ 45 ദിവസത്തിനകം നൽകണം."
+      },
+      "facts": [
+        {
+          "en": "Exempted Central organisations are listed in the Second Schedule of the RTI Act (e.g. IB, RAW, BSF, CRPF).",
+          "ml": "ഒഴിവാക്കപ്പെട്ട കേന്ദ്ര സ്ഥാപനങ്ങൾ വിവരാവകാശ നിയമത്തിന്റെ രണ്ടാം പട്ടികയിൽ (ഉദാ: IB, RAW, BSF, CRPF)."
+        },
+        {
+          "en": "The RTI Act, 2005 came fully into force on 12 October 2005; normal time limit for a reply is 30 days (48 hours if life or liberty is involved).",
+          "ml": "വിവരാവകാശ നിയമം 2005 ഒക്ടോബർ 12-ന് പൂർണ്ണമായി നിലവിൽ വന്നു; മറുപടിക്ക് സാധാരണ സമയപരിധി 30 ദിവസം (ജീവനോ സ്വാതന്ത്ര്യമോ ഉൾപ്പെട്ടാൽ 48 മണിക്കൂർ)."
+        }
+      ],
+      "memory_tip": {
+        "en": "Section 24 exceptions: 'C & H' – Corruption and Human rights.",
+        "ml": "സെക്ഷൻ 24 അപവാദങ്ങൾ: അഴിമതിയും മനുഷ്യാവകാശ ലംഘനവും."
+      },
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "056-2025-M-A-023",
+      "number": 23,
+      "topic": "Indian Constitution – Anti-Defection Law",
+      "question_ml": "താഴെ പറയുന്ന പ്രസ്താവനകളിൽ ഏതാണ് കൂറുമാറ്റ നിരോധന നിയമവുമായി ബന്ധപ്പെട്ട് ശരിയുള്ളത്?",
+      "question_en": "Which of the following statements are/is true to Anti-Defection Law?",
+      "statements": [
+        "(i) 1985-ൽ ഭരണഘടനയിൽ ചേർത്തു",
+        "(ii) 52-ാം ഭേദഗതി നിയമം",
+        "(iii) 10-ാം ഷെഡ്യൂളിൽ ഉൾപ്പെടുത്തിയിട്ടുണ്ട്"
+      ],
+      "statements_en": [
+        "(i) Added to the Constitution in 1985",
+        "(ii) 52nd Amendment Act",
+        "(iii) Inserted in the 10th Schedule"
+      ],
+      "options": {
+        "A": "Only (i)",
+        "B": "Only (i) and (ii)",
+        "C": "Only (iii)",
+        "D": "All of the above"
+      },
+      "options_en": {
+        "A": "Only (i)",
+        "B": "Only (i) and (ii)",
+        "C": "Only (iii)",
+        "D": "All of the above"
+      },
+      "answer": "D",
+      "deleted": false,
+      "explanation": {
+        "en": "The anti-defection law was added by the 52nd Constitutional Amendment Act, 1985 (Rajiv Gandhi government), which inserted the Tenth Schedule. All three statements are correct.",
+        "ml": "1985-ലെ 52-ാം ഭരണഘടനാ ഭേദഗതിയിലൂടെയാണ് (രാജീവ് ഗാന്ധി സർക്കാർ) കൂറുമാറ്റ നിരോധന നിയമം ചേർത്തത്; ഇത് പത്താം പട്ടിക കൂട്ടിച്ചേർത്തു. മൂന്ന് പ്രസ്താവനകളും ശരി."
+      },
+      "facts": [
+        {
+          "en": "The 91st Amendment (2003) removed the 'split' exception (one-third) and kept only merger with two-thirds support; it also capped the size of the Council of Ministers at 15%.",
+          "ml": "91-ാം ഭേദഗതി (2003) 'പിളർപ്പ്' (മൂന്നിലൊന്ന്) ഇളവ് ഒഴിവാക്കി, മൂന്നിൽ രണ്ട് പിന്തുണയുള്ള ലയനം മാത്രം അനുവദിച്ചു; മന്ത്രിസഭയുടെ വലിപ്പം 15% ആയി പരിമിതപ്പെടുത്തി."
+        },
+        {
+          "en": "Disqualification under the Tenth Schedule is decided by the Speaker/Chairman (Kihoto Hollohan case, 1992, made it subject to judicial review).",
+          "ml": "പത്താം പട്ടിക പ്രകാരമുള്ള അയോഗ്യത തീരുമാനിക്കുന്നത് സ്പീക്കർ/ചെയർമാൻ; കിഹോട്ടോ ഹോളോഹാൻ കേസ് (1992) ഇതിനെ ജുഡീഷ്യൽ റിവ്യൂവിന് വിധേയമാക്കി."
+        }
+      ],
+      "memory_tip": {
+        "en": "Anti-defection: 52nd Amendment, 1985 → Tenth Schedule.",
+        "ml": "കൂറുമാറ്റ നിരോധനം: 52-ാം ഭേദഗതി, 1985 → പത്താം പട്ടിക."
+      },
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "056-2025-M-A-024",
+      "number": 24,
+      "topic": "Office Procedure – Departmentalisation",
+      "question_ml": "വകുപ്പുവൽക്കരണത്തിന്റെ നാല് അടിസ്ഥാനങ്ങൾ \"4Ps\" എന്നറിയപ്പെടുന്നു. അവ ഏതെല്ലാം?",
+      "question_en": "The four basis of departmentalisation is popularly known as \"4Ps\", they are",
+      "statements": [
+        "(i) ഉദ്ദേശ്യം",
+        "(ii) സ്ഥാനക്കയറ്റം",
+        "(iii) പ്രക്രിയ",
+        "(iv) വ്യക്തികളും സ്ഥലവും"
+      ],
+      "statements_en": [
+        "(i) Purpose",
+        "(ii) Promotion",
+        "(iii) Process",
+        "(iv) Persons and Place"
+      ],
+      "options": {
+        "A": "Only (i)",
+        "B": "Only (iii)",
+        "C": "Only (i), (iii) & (iv)",
+        "D": "All of the above"
+      },
+      "options_en": {
+        "A": "Only (i)",
+        "B": "Only (iii)",
+        "C": "Only (i), (iii) and (iv)",
+        "D": "All of the above"
+      },
+      "answer": "C",
+      "deleted": false,
+      "explanation": {
+        "en": "Luther Gulick's four bases of departmentalisation (the '4 Ps') are Purpose (function), Process, Persons (clientele) and Place (area). Promotion is not one of them.",
+        "ml": "ലൂഥർ ഗുലിക്കിന്റെ വകുപ്പുവൽക്കരണത്തിന്റെ നാല് അടിസ്ഥാനങ്ങൾ ('4 P'): ഉദ്ദേശ്യം (Purpose), പ്രക്രിയ (Process), വ്യക്തികൾ/ഉപഭോക്താക്കൾ (Persons), സ്ഥലം (Place). സ്ഥാനക്കയറ്റം (Promotion) അതിലില്ല."
+      },
+      "facts": [
+        {
+          "en": "Gulick also coined POSDCORB – Planning, Organising, Staffing, Directing, Co-ordinating, Reporting, Budgeting.",
+          "ml": "POSDCORB (Planning, Organising, Staffing, Directing, Co-ordinating, Reporting, Budgeting) എന്ന പദവും ഗുലിക്കിന്റേതാണ്."
+        },
+        {
+          "en": "Examples: Ministry of Defence (purpose), Department of Posts (process/technique), Ministry of Tribal Affairs (persons), Ministry of DoNER (place).",
+          "ml": "ഉദാഹരണങ്ങൾ: പ്രതിരോധ മന്ത്രാലയം (ഉദ്ദേശ്യം), തപാൽ വകുപ്പ് (പ്രക്രിയ), ആദിവാസി കാര്യ മന്ത്രാലയം (വ്യക്തികൾ), DoNER മന്ത്രാലയം (സ്ഥലം)."
+        }
+      ],
+      "memory_tip": {
+        "en": "Gulick's 4 Ps: Purpose, Process, Persons, Place.",
+        "ml": "ഗുലിക്കിന്റെ 4 P: Purpose, Process, Persons, Place."
+      },
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "056-2025-M-A-025",
+      "number": 25,
+      "topic": "Current Affairs – Important Days",
+      "question_ml": "2024-ലെ മനുഷ്യാവകാശ ദിനത്തിന്റെ പ്രമേയം",
+      "question_en": "The Human Rights Day 2024 theme is",
+      "statements": [
+        "(i) \"നമ്മുടെ അവകാശങ്ങൾ, നമ്മുടെ ഭാവി, ഇപ്പോൾ\"",
+        "(ii) \"എല്ലാവർക്കും സ്വാതന്ത്ര്യം, സമത്വം, നീതി\"",
+        "(iii) \"എല്ലാവർക്കും അന്തസ്സ്, സ്വാതന്ത്ര്യം, നീതി\"",
+        "(iv) \"സമത്വം - അസമത്വങ്ങൾ കുറയ്ക്കൽ, മനുഷ്യാവകാശങ്ങൾ മുന്നോട്ട് കൊണ്ടുപോകൽ\""
+      ],
+      "statements_en": [
+        "(i) \"Our Rights, Our Future, Right Now\"",
+        "(ii) \"Freedom, Equality and Justice for All\"",
+        "(iii) \"Dignity, Freedom and Justice for All\"",
+        "(iv) \"EQUALITY – Reducing inequalities, advancing human rights\""
+      ],
+      "options": {
+        "A": "Only (i)",
+        "B": "Only (ii)",
+        "C": "Only (iii)",
+        "D": "Only (iv)"
+      },
+      "options_en": {
+        "A": "Only (i)",
+        "B": "Only (ii)",
+        "C": "Only (iii)",
+        "D": "Only (iv)"
+      },
+      "answer": "A",
+      "deleted": false,
+      "explanation": {
+        "en": "The UN theme for Human Rights Day, 10 December 2024, was 'Our Rights, Our Future, Right Now'.",
+        "ml": "2024 ഡിസംബർ 10-ലെ മനുഷ്യാവകാശ ദിനത്തിന്റെ യുഎൻ പ്രമേയം 'Our Rights, Our Future, Right Now' (നമ്മുടെ അവകാശങ്ങൾ, നമ്മുടെ ഭാവി, ഇപ്പോൾ തന്നെ) ആയിരുന്നു."
+      },
+      "facts": [
+        {
+          "en": "2023 theme (75th anniversary of the UDHR): 'Dignity, Freedom and Justice for All'.",
+          "ml": "2023-ലെ പ്രമേയം (UDHR-ന്റെ 75-ാം വാർഷികം): 'Dignity, Freedom and Justice for All'."
+        },
+        {
+          "en": "2021 theme: 'EQUALITY – Reducing inequalities, advancing human rights'.",
+          "ml": "2021-ലെ പ്രമേയം: 'EQUALITY – Reducing inequalities, advancing human rights'."
+        },
+        {
+          "en": "Human Rights Day marks the adoption of the Universal Declaration of Human Rights on 10 December 1948.",
+          "ml": "1948 ഡിസംബർ 10-ന് സാർവത്രിക മനുഷ്യാവകാശ പ്രഖ്യാപനം അംഗീകരിച്ചതിന്റെ ഓർമ്മയ്ക്കാണ് മനുഷ്യാവകാശ ദിനം."
+        }
+      ],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "056-2025-M-A-026",
+      "number": 26,
+      "topic": "Indian Constitution – Panchayati Raj",
+      "question_ml": "73-ാം ഭേദഗതി നിയമം നേരിട്ട് ബാധകമല്ലാത്ത സംസ്ഥാനം/സംസ്ഥാനങ്ങൾ തിരിച്ചറിയുക",
+      "question_en": "Identify the State/s where 73rd Amendment Act does not apply, normally",
+      "statements": [
+        "(i) നാഗാലാന്റ്",
+        "(ii) മിസോറം",
+        "(iii) ജമ്മു & കാശ്മീർ",
+        "(iv) മേഘാലയ"
+      ],
+      "statements_en": [
+        "(i) Nagaland",
+        "(ii) Mizoram",
+        "(iii) Jammu and Kashmir",
+        "(iv) Meghalaya"
+      ],
+      "options": {
+        "A": "(i) & (ii)",
+        "B": "(i), (ii) & (iv)",
+        "C": "(ii) & (iii)",
+        "D": "(i), (ii), (iii) & (iv)"
+      },
+      "options_en": {
+        "A": "(i) and (ii)",
+        "B": "(i), (ii) and (iv)",
+        "C": "(ii) and (iii)",
+        "D": "(i), (ii), (iii) and (iv)"
+      },
+      "answer": "B",
+      "deleted": false,
+      "explanation": {
+        "en": "Article 243M(2) says Part IX (Panchayats) does not apply to Nagaland, Meghalaya and Mizoram, nor to certain hill areas of Manipur and Scheduled/Tribal Areas. Jammu & Kashmir (now a Union Territory) is not in this exempted list today.",
+        "ml": "ആർട്ടിക്കിൾ 243M(2) പ്രകാരം ഭാഗം IX (പഞ്ചായത്തുകൾ) നാഗാലാൻഡ്, മേഘാലയ, മിസോറം എന്നീ സംസ്ഥാനങ്ങൾക്കും മണിപ്പൂരിലെ ചില മലയോര പ്രദേശങ്ങൾക്കും ഷെഡ്യൂൾഡ്/ഗോത്ര പ്രദേശങ്ങൾക്കും ബാധകമല്ല. ജമ്മു-കാശ്മീർ (ഇപ്പോൾ കേന്ദ്രഭരണ പ്രദേശം) ഈ ഒഴിവാക്കിയ പട്ടികയിലില്ല."
+      },
+      "facts": [
+        {
+          "en": "The 73rd Amendment (1992) came into force on 24 April 1993 – observed as National Panchayati Raj Day.",
+          "ml": "73-ാം ഭേദഗതി (1992) 1993 ഏപ്രിൽ 24-ന് നിലവിൽ വന്നു – ദേശീയ പഞ്ചായത്തീരാജ് ദിനം."
+        },
+        {
+          "en": "PESA Act, 1996 extends Panchayat provisions to Fifth Schedule areas with modifications.",
+          "ml": "PESA നിയമം (1996) പഞ്ചായത്ത് വ്യവസ്ഥകൾ മാറ്റങ്ങളോടെ അഞ്ചാം പട്ടിക പ്രദേശങ്ങളിലേക്ക് വ്യാപിപ്പിക്കുന്നു."
+        },
+        {
+          "en": "Before 2019, J&K had its own Panchayati Raj Act (1989) because of Article 370.",
+          "ml": "2019-ന് മുമ്പ് ആർട്ടിക്കിൾ 370 കാരണം ജമ്മു-കാശ്മീരിന് സ്വന്തം പഞ്ചായത്തീരാജ് നിയമം (1989) ഉണ്ടായിരുന്നു."
+        }
+      ],
+      "memory_tip": {
+        "en": "Exempted states: 'N-M-M' – Nagaland, Meghalaya, Mizoram.",
+        "ml": "ഒഴിവാക്കിയ സംസ്ഥാനങ്ങൾ: നാഗാലാൻഡ്, മേഘാലയ, മിസോറം."
+      },
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "056-2025-M-A-027",
+      "number": 27,
+      "topic": "Indian Constitution – Making of the Constitution",
+      "question_ml": "ഇന്ത്യൻ ഭരണഘടന അംഗീകരിക്കപ്പെടുകയും നടപ്പിലാക്കുകയും ചെയ്തത്",
+      "question_en": "The Constitution of India was adopted and enacted and came into force on",
+      "options": {
+        "A": "ഓഗസ്റ്റ് 15, 1947/ജനുവരി 26, 1949",
+        "B": "ഓഗസ്റ്റ് 15, 1947/ജനുവരി 26, 1950",
+        "C": "നവംബർ 26, 1949/ജനുവരി 26, 1950",
+        "D": "നവംബർ 26, 1949/നവംബർ 26, 1950"
+      },
+      "options_en": {
+        "A": "August 15, 1947/January 26, 1949",
+        "B": "August 15, 1947/January 26, 1950",
+        "C": "November 26, 1949/January 26, 1950",
+        "D": "November 26, 1949/November 26, 1950"
+      },
+      "answer": "C",
+      "deleted": false,
+      "explanation": {
+        "en": "The Constituent Assembly adopted and enacted the Constitution on 26 November 1949 (now Constitution Day); it came into force on 26 January 1950 (Republic Day).",
+        "ml": "ഭരണഘടനാ നിർമ്മാണ സഭ 1949 നവംബർ 26-ന് ഭരണഘടന അംഗീകരിച്ചു (ഇപ്പോൾ ഭരണഘടനാ ദിനം); 1950 ജനുവരി 26-ന് നിലവിൽ വന്നു (റിപ്പബ്ലിക് ദിനം)."
+      },
+      "facts": [
+        {
+          "en": "26 January was chosen because the Purna Swaraj resolution was celebrated on 26 January 1930.",
+          "ml": "1930 ജനുവരി 26-ന് പൂർണ്ണസ്വരാജ് ദിനം ആചരിച്ചതിന്റെ ഓർമ്മയ്ക്കാണ് ജനുവരി 26 തിരഞ്ഞെടുത്തത്."
+        },
+        {
+          "en": "Some provisions (citizenship, elections, provisional Parliament) came into force on 26 November 1949 itself.",
+          "ml": "പൗരത്വം, തിരഞ്ഞെടുപ്പ്, താൽക്കാലിക പാർലമെന്റ് തുടങ്ങിയ ചില വ്യവസ്ഥകൾ 1949 നവംബർ 26-ന് തന്നെ നിലവിൽ വന്നു."
+        }
+      ],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "056-2025-M-A-028",
+      "number": 28,
+      "topic": "Indian Constitution – Emergency Provisions",
+      "question_ml": "ഭരണഘടനാ സംവിധാനത്തിന്റെ പരാജയത്തിന്റെ പേരിൽ ഒരു സംസ്ഥാനത്ത് രാഷ്ട്രപതി ഭരണം നടപ്പിലാക്കാനുള്ള വകുപ്പ്",
+      "question_en": "President's rule can be imposed in a state on account of the failure of constitutional machinery under -",
+      "options": {
+        "A": "ആർട്ടിക്കിൾ 352",
+        "B": "ആർട്ടിക്കിൾ 356",
+        "C": "ആർട്ടിക്കിൾ 360",
+        "D": "ആർട്ടിക്കിൾ 368"
+      },
+      "options_en": {
+        "A": "Article 352",
+        "B": "Article 356",
+        "C": "Article 360",
+        "D": "Article 368"
+      },
+      "answer": "B",
+      "deleted": false,
+      "explanation": {
+        "en": "Article 356 provides for President's Rule (State Emergency) when the constitutional machinery in a state fails.",
+        "ml": "ഒരു സംസ്ഥാനത്ത് ഭരണഘടനാ സംവിധാനം തകരുമ്പോൾ രാഷ്ട്രപതി ഭരണം (സംസ്ഥാന അടിയന്തരാവസ്ഥ) ഏർപ്പെടുത്താനുള്ള വ്യവസ്ഥ ആർട്ടിക്കിൾ 356 ആണ്."
+      },
+      "facts": [
+        {
+          "en": "Article 352: National Emergency (war, external aggression, armed rebellion).",
+          "ml": "ആർട്ടിക്കിൾ 352: ദേശീയ അടിയന്തരാവസ്ഥ (യുദ്ധം, ബാഹ്യ ആക്രമണം, സായുധ കലാപം)."
+        },
+        {
+          "en": "Article 360: Financial Emergency – never imposed so far.",
+          "ml": "ആർട്ടിക്കിൾ 360: സാമ്പത്തിക അടിയന്തരാവസ്ഥ – ഇതുവരെ പ്രഖ്യാപിച്ചിട്ടില്ല."
+        },
+        {
+          "en": "Article 368: Power of Parliament to amend the Constitution.",
+          "ml": "ആർട്ടിക്കിൾ 368: ഭരണഘടന ഭേദഗതി ചെയ്യാനുള്ള പാർലമെന്റിന്റെ അധികാരം."
+        }
+      ],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "056-2025-M-A-029",
+      "number": 29,
+      "topic": "Indian Constitution – Amendments",
+      "question_ml": "ഇന്ത്യൻ ഭരണഘടനയിലെ മിനി റിവിഷൻ എന്നറിയപ്പെടുന്ന ഭേദഗതി",
+      "question_en": "The amendment to Indian Constitution known as Mini Revision was",
+      "options": {
+        "A": "24-ാം ഭേദഗതി",
+        "B": "25-ാം ഭേദഗതി",
+        "C": "42-ാം ഭേദഗതി",
+        "D": "44-ാം ഭേദഗതി"
+      },
+      "options_en": {
+        "A": "24th Amendment",
+        "B": "25th Amendment",
+        "C": "42nd Amendment",
+        "D": "44th Amendment"
+      },
+      "answer": null,
+      "deleted": true,
+      "explanation": {
+        "en": "PSC deleted this question. Likely reason: the standard nickname is 'Mini Constitution' for the 42nd Amendment (1976); 'Mini Revision' is not a settled term, and some writers apply 'revision'-type labels to the 44th Amendment (1978), which undid many 42nd Amendment changes – so the question was ambiguous. Learn: 42nd Amendment = 'Mini Constitution'.",
+        "ml": "PSC ഈ ചോദ്യം റദ്ദാക്കി. സാധ്യതയുള്ള കാരണം: 42-ാം ഭേദഗതിയുടെ (1976) പ്രചാരത്തിലുള്ള വിളിപ്പേര് 'മിനി കോൺസ്റ്റിറ്റ്യൂഷൻ' (ചെറു ഭരണഘടന) ആണ്; 'മിനി റിവിഷൻ' എന്നത് ഉറച്ച പദമല്ല. 42-ാം ഭേദഗതിയിലെ പല മാറ്റങ്ങളും റദ്ദാക്കിയ 44-ാം ഭേദഗതിയെയും (1978) ചിലർ ഇങ്ങനെ വിശേഷിപ്പിക്കുന്നതിനാൽ ചോദ്യം അവ്യക്തമായി. ഓർക്കുക: 42-ാം ഭേദഗതി = 'മിനി കോൺസ്റ്റിറ്റ്യൂഷൻ'."
+      },
+      "facts": [
+        {
+          "en": "The 42nd Amendment (1976) added 'Socialist', 'Secular' and 'Integrity' to the Preamble and added Fundamental Duties (Part IVA).",
+          "ml": "42-ാം ഭേദഗതി (1976) ആമുഖത്തിൽ 'സോഷ്യലിസ്റ്റ്', 'മതേതര', 'അഖണ്ഡത' എന്നിവ ചേർത്തു; മൗലിക കർത്തവ്യങ്ങൾ (ഭാഗം IVA) ചേർത്തു."
+        },
+        {
+          "en": "The 44th Amendment (1978) removed the Right to Property from Fundamental Rights and replaced 'internal disturbance' with 'armed rebellion' in Article 352.",
+          "ml": "44-ാം ഭേദഗതി (1978) സ്വത്തവകാശം മൗലികാവകാശങ്ങളിൽ നിന്ന് നീക്കി; ആർട്ടിക്കിൾ 352-ൽ 'ആഭ്യന്തര കലാപം' എന്നതിനു പകരം 'സായുധ കലാപം' ചേർത്തു."
+        },
+        {
+          "en": "The 24th Amendment (1971) affirmed Parliament's power to amend any part including Fundamental Rights; the 25th (1971) curtailed the right to property and added Article 31C.",
+          "ml": "24-ാം ഭേദഗതി (1971) മൗലികാവകാശങ്ങൾ ഉൾപ്പെടെ ഭേദഗതി ചെയ്യാനുള്ള പാർലമെന്റിന്റെ അധികാരം ഉറപ്പിച്ചു; 25-ാം ഭേദഗതി (1971) സ്വത്തവകാശം പരിമിതപ്പെടുത്തി, ആർട്ടിക്കിൾ 31C ചേർത്തു."
+        }
+      ],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "056-2025-M-A-030",
+      "number": 30,
+      "topic": "Indian Constitution – Fundamental Rights",
+      "question_ml": "ഇന്ത്യൻ ഭരണഘടനയുടെ ആർട്ടിക്കിൾ 17 താഴെ പറയുന്നതിൽ ഏതുമായി ബന്ധപ്പെട്ടിരിക്കുന്നു?",
+      "question_en": "Article 17 of the Indian Constitution is related to",
+      "options": {
+        "A": "തൊട്ടുകൂടായ്മ നിർത്തലാക്കൽ",
+        "B": "തുല്യ അവസരത്തിനുള്ള അവകാശം",
+        "C": "പദവികൾ നിർത്തലാക്കൽ",
+        "D": "ചൂഷണത്തിനെതിരായ അവകാശം"
+      },
+      "options_en": {
+        "A": "Abolition of Untouchability",
+        "B": "Right to Equal Opportunity",
+        "C": "Abolition of Titles",
+        "D": "Right against Exploitation"
+      },
+      "answer": "A",
+      "deleted": false,
+      "explanation": {
+        "en": "Article 17 abolishes untouchability and forbids its practice in any form; enforcing any disability arising from it is a punishable offence.",
+        "ml": "ആർട്ടിക്കിൾ 17 തൊട്ടുകൂടായ്മ നിർത്തലാക്കുകയും ഏതുരൂപത്തിലുള്ള ആചരണവും നിരോധിക്കുകയും ചെയ്യുന്നു; അതിന്റെ പേരിലുള്ള വിവേചനം ശിക്ഷാർഹമായ കുറ്റമാണ്."
+      },
+      "facts": [
+        {
+          "en": "Article 16: Equality of opportunity in public employment.",
+          "ml": "ആർട്ടിക്കിൾ 16: പൊതുനിയമനങ്ങളിൽ അവസര സമത്വം."
+        },
+        {
+          "en": "Article 18: Abolition of titles (except military and academic distinctions).",
+          "ml": "ആർട്ടിക്കിൾ 18: പദവികൾ നിർത്തലാക്കൽ (സൈനിക, അക്കാദമിക ബഹുമതികൾ ഒഴികെ)."
+        },
+        {
+          "en": "Articles 23–24: Right against Exploitation (no forced labour, no child labour in hazardous work).",
+          "ml": "ആർട്ടിക്കിൾ 23–24: ചൂഷണത്തിനെതിരായ അവകാശം (നിർബന്ധിത തൊഴിൽ, അപകടകരമായ ജോലിയിലെ ബാലവേല എന്നിവയുടെ നിരോധനം)."
+        }
+      ],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "056-2025-M-A-031",
+      "number": 31,
+      "topic": "Malayalam Literature – Kumaranasan",
+      "question_ml": "\"മാറ്റുവിൻ ചട്ടങ്ങളെ സ്വയ-മല്ലെങ്കിൽ മാറ്റുമതുകളീ നിങ്ങളെത്താൻ\" - കുമാരനാശാന്റെ ഏത് കൃതിയിലെ വരികളാണിത്?",
+      "question_en": "\"Mattuvin chattangale swaya, mallengkil Mattumathukalee ningalethan\" - These are the lines from which work of Kumaranasan?",
+      "options": {
+        "A": "ദുരവസ്ഥ",
+        "B": "കരുണ",
+        "C": "ചണ്ഡാലഭിക്ഷുകി",
+        "D": "വീണപൂവ്"
+      },
+      "options_en": {
+        "A": "Duravastha",
+        "B": "Karuna",
+        "C": "Chandalabhikshuki",
+        "D": "Veenapoovu"
+      },
+      "answer": "A",
+      "deleted": false,
+      "explanation": {
+        "en": "These famous lines calling for old customs to be changed – 'change the rules yourselves, or they will change you' – are from Kumaranasan's 'Duravastha' (1922), set against the backdrop of the Malabar rebellion and dealing with the love of Savitri, a Namboothiri girl, and Chathan, a Pulaya youth.",
+        "ml": "'ചട്ടങ്ങളെ നിങ്ങൾ സ്വയം മാറ്റുക, അല്ലെങ്കിൽ അവ നിങ്ങളെത്തന്നെ മാറ്റും' എന്ന പ്രസിദ്ധ വരികൾ കുമാരനാശാന്റെ 'ദുരവസ്ഥ'യിലേതാണ് (1922). മലബാർ കലാപപശ്ചാത്തലത്തിൽ നമ്പൂതിരി യുവതി സാവിത്രിയുടെയും പുലയ യുവാവ് ചാത്തന്റെയും പ്രണയമാണ് പ്രമേയം."
+      },
+      "facts": [
+        {
+          "en": "Karuna (1923) – Asan's last major work, about the Buddhist monk Upagupta and the courtesan Vasavadatta.",
+          "ml": "കരുണ (1923) – ആശാന്റെ അവസാന പ്രധാന കൃതി; ബുദ്ധഭിക്ഷു ഉപഗുപ്തന്റെയും വാസവദത്തയുടെയും കഥ."
+        },
+        {
+          "en": "Chandalabhikshuki (1922) – a Buddhist monk Ananda accepts water from a Chandala girl, Matangi.",
+          "ml": "ചണ്ഡാലഭിക്ഷുകി (1922) – ബുദ്ധശിഷ്യൻ ആനന്ദൻ ചണ്ഡാലയുവതി മാതംഗിയിൽ നിന്ന് വെള്ളം സ്വീകരിക്കുന്ന കഥ."
+        },
+        {
+          "en": "Veenapoovu (1907) – Asan's first notable poem, published in Mithavadi.",
+          "ml": "വീണപൂവ് (1907) – ആശാന്റെ ആദ്യ ശ്രദ്ധേയ കവിത; 'മിതവാദി'യിൽ പ്രസിദ്ധീകരിച്ചു."
+        }
+      ],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "056-2025-M-A-032",
+      "number": 32,
+      "topic": "Kerala Culture – Ritual Arts",
+      "question_ml": "ഏത് അനുഷ്ഠാനകലയുമായി ബന്ധപ്പെട്ടാണ് \"കടമ്മനിട്ട\" എന്ന സ്ഥലം പ്രശസ്തമായത്?",
+      "question_en": "The place \"Kadammanitta\" is famous for which ritual art?",
+      "options": {
+        "A": "തെയ്യം",
+        "B": "പൂരം",
+        "C": "പടയണി",
+        "D": "ഗരുഡൻതൂക്കം"
+      },
+      "options_en": {
+        "A": "Theyyam",
+        "B": "Pooram",
+        "C": "Patayani",
+        "D": "Garudanthookkam"
+      },
+      "answer": "C",
+      "deleted": false,
+      "explanation": {
+        "en": "Kadammanitta in Pathanamthitta district is famous for Padayani, the ritual art of central Travancore temples dedicated to Bhadrakali, performed with huge painted kolams made of areca-palm sheaths.",
+        "ml": "പത്തനംതിട്ട ജില്ലയിലെ കടമ്മനിട്ട പടയണിക്ക് പ്രസിദ്ധമാണ്. ഭദ്രകാളി ക്ഷേത്രങ്ങളിൽ കമുകിൻ പാളയിൽ തീർത്ത കോലങ്ങളുമായി അവതരിപ്പിക്കുന്ന മധ്യതിരുവിതാംകൂറിലെ അനുഷ്ഠാനകലയാണ് പടയണി."
+      },
+      "facts": [
+        {
+          "en": "Theyyam is the ritual art of North Malabar (Kannur, Kasaragod).",
+          "ml": "തെയ്യം ഉത്തരമലബാറിലെ (കണ്ണൂർ, കാസർകോട്) അനുഷ്ഠാനകലയാണ്."
+        },
+        {
+          "en": "Garudan Thookkam is performed in Bhadrakali temples of south and central Kerala.",
+          "ml": "ഗരുഡൻതൂക്കം തെക്കൻ-മധ്യ കേരളത്തിലെ ഭദ്രകാളി ക്ഷേത്രങ്ങളിൽ അവതരിപ്പിക്കുന്നു."
+        },
+        {
+          "en": "Poet Kadammanitta Ramakrishnan drew on Padayani rhythms in his poetry.",
+          "ml": "കവി കടമ്മനിട്ട രാമകൃഷ്ണൻ തന്റെ കവിതകളിൽ പടയണി താളം ഉപയോഗിച്ചു."
+        }
+      ],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "056-2025-M-A-033",
+      "number": 33,
+      "topic": "Kerala History – Social Reform",
+      "question_ml": "കേരളനവോത്ഥാനവുമായി ബന്ധപ്പെട്ട് \"സമത്വസമാജം\" എന്ന സാമുദായിക സംഘടന ആരംഭിച്ച നവോത്ഥാന നായകൻ ആര്?",
+      "question_en": "Who was the Renaissance leader who started the Community organization \"Samathwa Samajam\" in connection with the Kerala renaissance?",
+      "options": {
+        "A": "ചട്ടമ്പി സ്വാമികൾ",
+        "B": "വാഗ്ഭടാനന്ദൻ",
+        "C": "തൈക്കാട് അയ്യാവു",
+        "D": "അയ്യാ വൈകുണ്ഠസ്വാമികൾ"
+      },
+      "options_en": {
+        "A": "Chattampi Swamikal",
+        "B": "Vagbhatanandan",
+        "C": "Thykkaattu Ayyavu",
+        "D": "Ayya Vykundta Swaamikal"
+      },
+      "answer": "D",
+      "deleted": false,
+      "explanation": {
+        "en": "Ayya Vaikunda Swamikal founded the Samathwa Samajam in 1836 at Swamithoppe – considered the first socio-religious organisation of Kerala's renaissance.",
+        "ml": "അയ്യാ വൈകുണ്ഠ സ്വാമികൾ 1836-ൽ സ്വാമിത്തോപ്പിൽ സമത്വസമാജം സ്ഥാപിച്ചു – കേരള നവോത്ഥാനത്തിലെ ആദ്യ സാമൂഹിക-മത സംഘടനയായി കണക്കാക്കപ്പെടുന്നു."
+      },
+      "facts": [
+        {
+          "en": "Vagbhatananda founded the Atmavidya Sangham (1917).",
+          "ml": "വാഗ്ഭടാനന്ദൻ ആത്മവിദ്യാസംഘം (1917) സ്ഥാപിച്ചു."
+        },
+        {
+          "en": "Thycaud Ayya was a guru of both Sree Narayana Guru and Chattampi Swamikal; associated with 'Panthibhojanam'.",
+          "ml": "തൈക്കാട് അയ്യാ ശ്രീനാരായണ ഗുരുവിന്റെയും ചട്ടമ്പി സ്വാമികളുടെയും ഗുരുവായിരുന്നു; പന്തിഭോജനവുമായി ബന്ധപ്പെട്ടിരിക്കുന്നു."
+        },
+        {
+          "en": "Chattampi Swamikal wrote 'Vedadhikara Nirupanam' and 'Pracheena Malayalam'.",
+          "ml": "ചട്ടമ്പി സ്വാമികൾ 'വേദാധികാര നിരൂപണം', 'പ്രാചീന മലയാളം' എന്നിവ രചിച്ചു."
+        }
+      ],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "056-2025-M-A-034",
+      "number": 34,
+      "topic": "Kerala Culture – Cinema",
+      "question_ml": "മികച്ച നടനുള്ള ദേശീയപുരസ്കാരം ആദ്യമായി മലയാളത്തിന് നേടിത്തന്നത് ശ്രീ. പി.ജെ. ആന്റണിയാണ്. സിനിമ ഏത്?",
+      "question_en": "Sri. P.J. Antony was the first Malayalam film actor to win the National Award for Best Actor. Which is the film?",
+      "options": {
+        "A": "പിറവി",
+        "B": "പൊന്തൻമാട",
+        "C": "നിർമ്മാല്യം",
+        "D": "നെയ്ത്തുകാരൻ"
+      },
+      "options_en": {
+        "A": "Piravi",
+        "B": "Ponthanmata",
+        "C": "Nirmalyam",
+        "D": "Neythukaran"
+      },
+      "answer": "C",
+      "deleted": false,
+      "explanation": {
+        "en": "P.J. Antony won the National Award for Best Actor (Bharat Award) for playing the velichappadu in M.T. Vasudevan Nair's 'Nirmalyam' (1973).",
+        "ml": "എം.ടി. വാസുദേവൻ നായരുടെ 'നിർമ്മാല്യം' (1973) എന്ന ചിത്രത്തിലെ വെളിച്ചപ്പാടിന്റെ വേഷത്തിനാണ് പി.ജെ. ആന്റണി മികച്ച നടനുള്ള ദേശീയ പുരസ്കാരം (ഭരത് അവാർഡ്) നേടിയത്."
+      },
+      "facts": [
+        {
+          "en": "Ponthan Mada (1994): Mammootty won Best Actor (also for Vidheyan).",
+          "ml": "പൊന്തൻമാട (1994): മമ്മൂട്ടിക്ക് മികച്ച നടനുള്ള ദേശീയ അവാർഡ് (വിധേയനും ചേർത്ത്)."
+        },
+        {
+          "en": "Neythukaran (2002): Murali won Best Actor.",
+          "ml": "നെയ്ത്തുകാരൻ (2002): മുരളിക്ക് മികച്ച നടനുള്ള ദേശീയ അവാർഡ്."
+        },
+        {
+          "en": "Piravi (1988), directed by Shaji N. Karun, won the National Award for Best Film.",
+          "ml": "ഷാജി എൻ. കരുൺ സംവിധാനം ചെയ്ത 'പിറവി' (1988) മികച്ച ചിത്രത്തിനുള്ള ദേശീയ പുരസ്കാരം നേടി."
+        }
+      ],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "056-2025-M-A-035",
+      "number": 35,
+      "topic": "Malayalam Literature – Novels",
+      "question_ml": "'അംബ' കേന്ദ്രകഥാപാത്രമായി വരുന്ന സമകാലീന മലയാള നോവൽ ഏത്?",
+      "question_en": "Which contemporary Malayalam Novel features 'Amba' as the central character?",
+      "options": {
+        "A": "സമുദ്രശില",
+        "B": "ഉല",
+        "C": "ആരാച്ചാർ",
+        "D": "നിങ്ങൾ"
+      },
+      "options_en": {
+        "A": "Samudrashila",
+        "B": "Ula",
+        "C": "Arachar",
+        "D": "Ningal"
+      },
+      "answer": "A",
+      "deleted": false,
+      "explanation": {
+        "en": "Subhash Chandran's novel 'Samudrashila' (2019) centres on Amba, a woman who echoes the Mahabharata's Amba, caring for her disabled son.",
+        "ml": "സുഭാഷ് ചന്ദ്രന്റെ 'സമുദ്രശില' (2019) എന്ന നോവലിലെ കേന്ദ്രകഥാപാത്രമാണ് അംബ; ഭിന്നശേഷിക്കാരനായ മകനെ പരിചരിക്കുന്ന അംബയുടെ ജീവിതം മഹാഭാരതത്തിലെ അംബയെ ഓർമ്മിപ്പിക്കുന്നു."
+      },
+      "facts": [
+        {
+          "en": "Aarachar (Hangwoman) by K.R. Meera – central character Chetna Grddha Mullick, a woman executioner in Kolkata.",
+          "ml": "കെ.ആർ. മീരയുടെ 'ആരാച്ചാർ' – കൊൽക്കത്തയിലെ വനിതാ ആരാച്ചാർ ചേതന ഗൃദ്ധാ മല്ലിക് കേന്ദ്രകഥാപാത്രം."
+        },
+        {
+          "en": "'Ningal' is a novel by M. Mukundan.",
+          "ml": "'നിങ്ങൾ' എം. മുകുന്ദന്റെ നോവലാണ്."
+        },
+        {
+          "en": "Subhash Chandran's first novel 'Manushyanu Oru Aamukham' won the Kerala Sahitya Akademi and Vayalar awards.",
+          "ml": "സുഭാഷ് ചന്ദ്രന്റെ ആദ്യ നോവൽ 'മനുഷ്യന് ഒരു ആമുഖം' കേരള സാഹിത്യ അക്കാദമി, വയലാർ അവാർഡുകൾ നേടി."
+        }
+      ],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "056-2025-M-A-036",
+      "number": 36,
+      "topic": "Kerala Culture – Places of Worship",
+      "question_ml": "ഇന്ത്യയിലെ ആദ്യത്തെ മുസ്ലീം പള്ളിയായ \"ചേരമാൻ ജൂമാ മസ്ജിദ്\" സ്ഥിതിചെയ്യുന്ന സ്ഥലം ഏത്?",
+      "question_en": "Where is the first Muslim Mosque in India, \"Cheraman Juma Masjid\", located?",
+      "options": {
+        "A": "ബീമാപള്ളി",
+        "B": "കൊടുങ്ങല്ലൂർ",
+        "C": "മലപ്പുറം",
+        "D": "കോഴിക്കോട്"
+      },
+      "options_en": {
+        "A": "Beemappalli",
+        "B": "Kodungallur",
+        "C": "Malappuram",
+        "D": "Calicut"
+      },
+      "answer": "B",
+      "deleted": false,
+      "explanation": {
+        "en": "The Cheraman Juma Masjid, traditionally believed to be the first mosque in India (c. 629 CE, linked to Malik Ibn Dinar), is at Methala near Kodungallur in Thrissur district.",
+        "ml": "ഇന്ത്യയിലെ ആദ്യ മുസ്ലിം പള്ളിയായി കരുതപ്പെടുന്ന ചേരമാൻ ജുമാ മസ്ജിദ് (ഏകദേശം എ.ഡി. 629, മാലിക് ഇബ്നു ദിനാറുമായി ബന്ധപ്പെട്ടത്) തൃശ്ശൂർ ജില്ലയിലെ കൊടുങ്ങല്ലൂരിനടുത്ത് മേത്തലയിലാണ്."
+      },
+      "facts": [
+        {
+          "en": "Beemapally is a famous mosque/dargah in Thiruvananthapuram.",
+          "ml": "ബീമാപള്ളി തിരുവനന്തപുരത്തെ പ്രസിദ്ധമായ പള്ളി/ദർഗയാണ്."
+        },
+        {
+          "en": "Kodungallur (ancient Muziris) is also linked with the arrival of St. Thomas (52 CE) and with early Jewish settlement.",
+          "ml": "കൊടുങ്ങല്ലൂർ (പുരാതന മുസിരിസ്) സെന്റ് തോമസിന്റെ വരവുമായും (എ.ഡി. 52) ആദ്യകാല ജൂത കുടിയേറ്റവുമായും ബന്ധപ്പെട്ടിരിക്കുന്നു."
+        }
+      ],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "056-2025-M-A-037",
+      "number": 37,
+      "topic": "Kerala History – Newspapers",
+      "question_ml": "\"ഭയകൗടില്യലോഭങ്ങൾ വളർക്കില്ലൊരു നാടിനെ\" എന്ന മുദ്രാവാക്യം ഉയർത്തിപ്പിടിച്ച മലയാള ദിനപത്രം ഏത്?",
+      "question_en": "\"Bhayakoutilya lobhangal Valarkkilloru naatine\" - Which Malayalam daily newspaper has raised the slogan?",
+      "options": {
+        "A": "ദേശാഭിമാനി",
+        "B": "മാതൃഭൂമി",
+        "C": "കേസരി",
+        "D": "സ്വദേശാഭിമാനി"
+      },
+      "options_en": {
+        "A": "Deshabhimani",
+        "B": "Mathrubhoomi",
+        "C": "Kesari",
+        "D": "Swadeshabhimani"
+      },
+      "answer": "D",
+      "deleted": false,
+      "explanation": {
+        "en": "'Fear, deceit and greed will never make a nation prosper' was the motto of Swadeshabhimani, founded by Vakkom Abdul Khader Moulavi in 1905 and made famous by its editor K. Ramakrishna Pillai.",
+        "ml": "'ഭയം, കൗടില്യം, ലോഭം എന്നിവ ഒരു നാടിനെ വളർത്തില്ല' എന്നത് 1905-ൽ വക്കം അബ്ദുൾ ഖാദർ മൗലവി ആരംഭിച്ച 'സ്വദേശാഭിമാനി'യുടെ മുദ്രാവാക്യമായിരുന്നു; പത്രാധിപർ കെ. രാമകൃഷ്ണപിള്ള."
+      },
+      "facts": [
+        {
+          "en": "Swadeshabhimani was banned and K. Ramakrishna Pillai was exiled from Travancore in 1910.",
+          "ml": "1910-ൽ സ്വദേശാഭിമാനി നിരോധിക്കുകയും കെ. രാമകൃഷ്ണപിള്ളയെ തിരുവിതാംകൂറിൽ നിന്ന് നാടുകടത്തുകയും ചെയ്തു."
+        },
+        {
+          "en": "Mathrubhumi (1923) was started with K.P. Kesava Menon as its first editor.",
+          "ml": "മാതൃഭൂമി (1923) – ആദ്യ പത്രാധിപർ കെ.പി. കേശവമേനോൻ."
+        },
+        {
+          "en": "Kesari (Malayalam) was edited by A. Balakrishna Pillai (Kesari Balakrishna Pillai).",
+          "ml": "മലയാളത്തിലെ 'കേസരി'യുടെ പത്രാധിപർ എ. ബാലകൃഷ്ണപിള്ള (കേസരി ബാലകൃഷ്ണപിള്ള)."
+        }
+      ],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "056-2025-M-A-038",
+      "number": 38,
+      "topic": "Sports – Olympics",
+      "question_ml": "ഒളിമ്പിക്സ് സത്യപ്രതിജ്ഞ ആദ്യമായി നടത്തിയ വർഷം",
+      "question_en": "In which year the Olympic Oath was taken for first time?",
+      "options": {
+        "A": "1920",
+        "B": "1944",
+        "C": "1936",
+        "D": "1928"
+      },
+      "options_en": {
+        "A": "1920",
+        "B": "1944",
+        "C": "1936",
+        "D": "1928"
+      },
+      "answer": "A",
+      "deleted": false,
+      "explanation": {
+        "en": "The athletes' Olympic Oath was first taken at the 1920 Antwerp Olympics, by Belgian fencer/water polo player Victor Boin.",
+        "ml": "കായികതാരങ്ങളുടെ ഒളിമ്പിക് പ്രതിജ്ഞ ആദ്യമായി എടുത്തത് 1920-ലെ ആന്റ്‌വെർപ്പ് ഒളിമ്പിക്സിലാണ് – ബെൽജിയൻ താരം വിക്ടർ ബോയിൻ."
+      },
+      "facts": [
+        {
+          "en": "The Olympic flag (five rings) was also first flown at Antwerp 1920.",
+          "ml": "ഒളിമ്പിക് പതാക (അഞ്ച് വളയങ്ങൾ) ആദ്യമായി ഉയർത്തിയതും 1920 ആന്റ്‌വെർപ്പിലാണ്."
+        },
+        {
+          "en": "The Olympic flame was first lit at Amsterdam 1928; the torch relay began at Berlin 1936.",
+          "ml": "ഒളിമ്പിക് ദീപം ആദ്യമായി തെളിച്ചത് 1928 ആംസ്റ്റർഡാമിൽ; ദീപശിഖാ പ്രയാണം തുടങ്ങിയത് 1936 ബെർലിനിൽ."
+        },
+        {
+          "en": "No Olympics were held in 1940 and 1944 because of the Second World War.",
+          "ml": "രണ്ടാം ലോകയുദ്ധം കാരണം 1940, 1944 ഒളിമ്പിക്സുകൾ നടന്നില്ല."
+        }
+      ],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "056-2025-M-A-039",
+      "number": 39,
+      "topic": "Sports – Terms",
+      "question_ml": "\"ലിബറോ\" എന്ന പദം ഏത് കളിയുമായി ബന്ധപ്പെട്ടിരിക്കുന്നു?",
+      "question_en": "The term 'Libero' is associated with which game?",
+      "options": {
+        "A": "ബാസ്കറ്റ്ബോൾ",
+        "B": "റഗ്ബി",
+        "C": "വോളിബോൾ",
+        "D": "ഐസ് ഹോക്കി"
+      },
+      "options_en": {
+        "A": "Basketball",
+        "B": "Rugby",
+        "C": "Volleyball",
+        "D": "Ice Hockey"
+      },
+      "answer": "C",
+      "deleted": false,
+      "explanation": {
+        "en": "In volleyball, the libero is a defensive back-row specialist who wears a different-coloured jersey and cannot attack above the net height or serve in most competitions. (The term is also used for a sweeper in football.)",
+        "ml": "വോളിബോളിൽ പിൻനിരയിൽ പ്രതിരോധത്തിനായുള്ള പ്രത്യേക കളിക്കാരനാണ് ലിബറോ; വ്യത്യസ്ത നിറമുള്ള ജേഴ്സി ധരിക്കുന്നു. (ഫുട്ബോളിൽ 'സ്വീപ്പർ' എന്ന അർത്ഥത്തിലും ഈ പദം ഉപയോഗിക്കുന്നു.)"
+      },
+      "facts": [
+        {
+          "en": "Basketball terms: dribble, rebound, slam dunk, free throw.",
+          "ml": "ബാസ്കറ്റ്ബോൾ പദങ്ങൾ: ഡ്രിബിൾ, റീബൗണ്ട്, സ്ലാം ഡങ്ക്, ഫ്രീ ത്രോ."
+        },
+        {
+          "en": "Rugby terms: scrum, try, line-out.",
+          "ml": "റഗ്ബി പദങ്ങൾ: സ്ക്രം, ട്രൈ, ലൈൻ-ഔട്ട്."
+        },
+        {
+          "en": "Ice hockey terms: puck, face-off, power play.",
+          "ml": "ഐസ് ഹോക്കി പദങ്ങൾ: പക്ക്, ഫേസ്-ഓഫ്, പവർ പ്ലേ."
+        }
+      ],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "056-2025-M-A-040",
+      "number": 40,
+      "topic": "Sports – National Games",
+      "question_ml": "ബംഗ്ലാദേശിന്റെ ദേശീയ കളി ഏത്?",
+      "question_en": "Which is the National game of Bangladesh?",
+      "options": {
+        "A": "ക്രിക്കറ്റ്",
+        "B": "ഫുട്ബോൾ",
+        "C": "ഖോ-ഖോ",
+        "D": "കബഡി"
+      },
+      "options_en": {
+        "A": "Cricket",
+        "B": "Football",
+        "C": "Kho-Kho",
+        "D": "Kabaddi"
+      },
+      "answer": "D",
+      "deleted": false,
+      "explanation": {
+        "en": "Kabaddi (locally 'Ha-du-du') is the national game of Bangladesh.",
+        "ml": "ബംഗ്ലാദേശിന്റെ ദേശീയ കളി കബഡിയാണ് (പ്രാദേശികമായി 'ഹാ-ഡു-ഡു')."
+      },
+      "facts": [
+        {
+          "en": "Kabaddi is also the state game of Tamil Nadu, Punjab, Andhra Pradesh, Bihar and others.",
+          "ml": "തമിഴ്‌നാട്, പഞ്ചാബ്, ആന്ധ്രാപ്രദേശ്, ബിഹാർ തുടങ്ങിയവയുടെ സംസ്ഥാന കളിയും കബഡിയാണ്."
+        },
+        {
+          "en": "Pakistan's national game is field hockey; Sri Lanka's is volleyball.",
+          "ml": "പാകിസ്ഥാന്റെ ദേശീയ കളി ഹോക്കി; ശ്രീലങ്കയുടേത് വോളിബോൾ."
+        }
+      ],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "056-2025-M-A-041",
+      "number": 41,
+      "topic": "Computer Science – Software",
+      "question_ml": "താഴെ പറയുന്നവയിൽ സ്പ്രെഡ്ഷീറ്റ് അല്ലാത്തവ ഏതാണ്?",
+      "question_en": "Which of the following is not a Spreadsheet Software?",
+      "statements": [
+        "(i) ലിബ്രെ ഓഫീസ് കാൽക്ക്",
+        "(ii) മൈക്രോസോഫ്റ്റ് എക്സൽ",
+        "(iii) ആപ്പിൾ നമ്പേഴ്സ്",
+        "(iv) ഗൂഗിൾ ഷീറ്റ്സ്"
+      ],
+      "statements_en": [
+        "(i) LibreOffice Calc",
+        "(ii) Microsoft Excel",
+        "(iii) Apple Numbers",
+        "(iv) Google Sheets"
+      ],
+      "options": {
+        "A": "(i) ഉം (iii) ഉം മാത്രം",
+        "B": "(ii) ഉം (iv) ഉം മാത്രം",
+        "C": "(i) ഉം (iii) ഉം (iv) ഉം മാത്രം",
+        "D": "മുകളിൽ പറയുന്നവ ഒന്നും അല്ല"
+      },
+      "options_en": {
+        "A": "Only (i) and (iii)",
+        "B": "Only (ii) and (iv)",
+        "C": "Only (i), (iii) and (iv)",
+        "D": "None of the above"
+      },
+      "answer": "D",
+      "deleted": false,
+      "explanation": {
+        "en": "All four are spreadsheet programs: LibreOffice Calc (free/open-source), Microsoft Excel, Apple Numbers (iWork) and Google Sheets (web-based). So none of them is 'not a spreadsheet'.",
+        "ml": "നാലും സ്പ്രെഡ്ഷീറ്റ് സോഫ്റ്റ്‌വെയറുകളാണ്: ലിബ്രെ ഓഫീസ് കാൽക് (സൗജന്യ/ഓപ്പൺ സോഴ്സ്), മൈക്രോസോഫ്റ്റ് എക്സൽ, ആപ്പിൾ നമ്പേഴ്സ് (iWork), ഗൂഗിൾ ഷീറ്റ്സ് (വെബ് അധിഷ്ഠിതം). അതിനാൽ ഉത്തരം 'ഒന്നും അല്ല'."
+      },
+      "facts": [
+        {
+          "en": "VisiCalc (1979) was the first spreadsheet program for personal computers.",
+          "ml": "പേഴ്സണൽ കമ്പ്യൂട്ടറുകൾക്കുള്ള ആദ്യ സ്പ്രെഡ്ഷീറ്റ് പ്രോഗ്രാം VisiCalc (1979) ആണ്."
+        },
+        {
+          "en": "LibreOffice Writer is a word processor and Impress is presentation software.",
+          "ml": "ലിബ്രെ ഓഫീസ് റൈറ്റർ വേഡ് പ്രോസസറും ഇംപ്രസ് പ്രസന്റേഷൻ സോഫ്റ്റ്‌വെയറുമാണ്."
+        }
+      ],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "056-2025-M-A-042",
+      "number": 42,
+      "topic": "Computer Science – Storage Devices",
+      "question_ml": "ഹാർഡ് ഡിസ്ക് എന്ന സെക്കന്ററി സ്റ്റോറേജ് ഡിവൈസ്",
+      "question_en": "The secondary storage device, namely, hard disk is a",
+      "options": {
+        "A": "മാഗ്നെറ്റിക് സ്റ്റോറേജ് ഡിവൈസ് ആണ്",
+        "B": "ഒപ്റ്റിക്കൽ സ്റ്റോറേജ് ഡിവൈസ് ആണ്",
+        "C": "ഫ്ലാഷ് മെമ്മറി ഡിവൈസ് ആണ്",
+        "D": "മുകളിൽ പറഞ്ഞവ ഒന്നും അല്ല"
+      },
+      "options_en": {
+        "A": "Magnetic Storage Device",
+        "B": "Optical Storage Device",
+        "C": "Flash Memory Device",
+        "D": "None of the above"
+      },
+      "answer": "A",
+      "deleted": false,
+      "explanation": {
+        "en": "A hard disk drive stores data magnetically on spinning platters coated with magnetic material, read and written by moving heads.",
+        "ml": "കാന്തിക പദാർത്ഥം പൂശിയ കറങ്ങുന്ന പ്ലാറ്ററുകളിൽ കാന്തികമായി ഡാറ്റ സൂക്ഷിക്കുന്ന ഉപകരണമാണ് ഹാർഡ് ഡിസ്ക്; റീഡ്/റൈറ്റ് ഹെഡുകൾ ഉപയോഗിച്ച് വായിക്കുകയും എഴുതുകയും ചെയ്യുന്നു."
+      },
+      "facts": [
+        {
+          "en": "Optical storage: CD, DVD, Blu-ray (read by laser).",
+          "ml": "ഒപ്റ്റിക്കൽ സ്റ്റോറേജ്: CD, DVD, ബ്ലൂ-റേ (ലേസർ ഉപയോഗിച്ച് വായിക്കുന്നു)."
+        },
+        {
+          "en": "Flash memory: pen drives, memory cards and SSDs (no moving parts).",
+          "ml": "ഫ്ലാഷ് മെമ്മറി: പെൻ ഡ്രൈവ്, മെമ്മറി കാർഡ്, SSD (ചലിക്കുന്ന ഭാഗങ്ങളില്ല)."
+        },
+        {
+          "en": "Magnetic tape and floppy disks are also magnetic storage.",
+          "ml": "മാഗ്നറ്റിക് ടേപ്പും ഫ്ലോപ്പി ഡിസ്കും കാന്തിക സംഭരണ ഉപകരണങ്ങളാണ്."
+        }
+      ],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "056-2025-M-A-043",
+      "number": 43,
+      "topic": "Computer Science – Internet Applications",
+      "question_ml": "താഴെ പറയുന്നവയിൽ ഏതു പ്ലാറ്റ്ഫോം ആണ് വീഡിയോ കോൺഫറൻസിനു ഉപയോഗിക്കുന്നത്?",
+      "question_en": "Which of the following platform is/are used for video conferencing?",
+      "statements": [
+        "(i) മൈക്രോസോഫ്റ്റ് ടീംസ്",
+        "(ii) ഗൂഗിൾ മീറ്റ്",
+        "(iii) സൂം",
+        "(iv) ഗൂഗിൾ ക്ലൗഡ്"
+      ],
+      "statements_en": [
+        "(i) Microsoft Teams",
+        "(ii) Google Meet",
+        "(iii) Zoom",
+        "(iv) Google Cloud"
+      ],
+      "options": {
+        "A": "(i) ഉം, (iii) ഉം, (iv) ഉം മാത്രം",
+        "B": "(i) ഉം, (ii) ഉം, (iii) ഉം മാത്രം",
+        "C": "(ii) ഉം (iii) ഉം (iv) ഉം മാത്രം",
+        "D": "(i) ഉം (ii) ഉം (iv) ഉം മാത്രം"
+      },
+      "options_en": {
+        "A": "Only (i), (iii) and (iv)",
+        "B": "Only (i), (ii) and (iii)",
+        "C": "Only (ii), (iii) and (iv)",
+        "D": "Only (i), (ii) and (iv)"
+      },
+      "answer": "B",
+      "deleted": false,
+      "explanation": {
+        "en": "Microsoft Teams, Google Meet and Zoom are video-conferencing platforms. Google Cloud is a cloud-computing platform (storage, computing, AI services), not a video-conferencing tool.",
+        "ml": "മൈക്രോസോഫ്റ്റ് ടീംസ്, ഗൂഗിൾ മീറ്റ്, സൂം എന്നിവ വീഡിയോ കോൺഫറൻസിംഗ് പ്ലാറ്റ്ഫോമുകളാണ്. ഗൂഗിൾ ക്ലൗഡ് ഒരു ക്ലൗഡ് കമ്പ്യൂട്ടിംഗ് പ്ലാറ്റ്ഫോമാണ് (സംഭരണം, കമ്പ്യൂട്ടിംഗ്, AI സേവനങ്ങൾ); വീഡിയോ കോൺഫറൻസിംഗ് ഉപകരണമല്ല."
+      },
+      "facts": [
+        {
+          "en": "Other video-conferencing tools: Cisco Webex, Skype, Jitsi Meet.",
+          "ml": "മറ്റ് വീഡിയോ കോൺഫറൻസിംഗ് ഉപകരണങ്ങൾ: സിസ്കോ വെബെക്സ്, സ്കൈപ്പ്, ജിറ്റ്സി മീറ്റ്."
+        },
+        {
+          "en": "Other cloud platforms: Amazon Web Services (AWS), Microsoft Azure.",
+          "ml": "മറ്റ് ക്ലൗഡ് പ്ലാറ്റ്ഫോമുകൾ: ആമസോൺ വെബ് സർവീസസ് (AWS), മൈക്രോസോഫ്റ്റ് അഷ്വർ."
+        }
+      ],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "056-2025-M-A-044",
+      "number": 44,
+      "topic": "Computer Science – Cyber Crimes",
+      "question_ml": "ഓൺലൈൻ ഹരാസ്മെന്റ് ഏത് വിഭാഗത്തിൽ പെടുന്നു?",
+      "question_en": "Online harassment most accurately comes under",
+      "options": {
+        "A": "ഫിഷിംഗ്",
+        "B": "സ്പാമിങ്ങ്",
+        "C": "സൈബർ ബുള്ളിയിങ്ങ്",
+        "D": "ഹാക്കിംഗ്"
+      },
+      "options_en": {
+        "A": "Phishing",
+        "B": "Spamming",
+        "C": "Cyberbullying",
+        "D": "Hacking"
+      },
+      "answer": "C",
+      "deleted": false,
+      "explanation": {
+        "en": "Cyberbullying is using digital platforms (social media, messages, games) to harass, threaten, shame or intimidate someone – i.e. online harassment.",
+        "ml": "ഡിജിറ്റൽ മാധ്യമങ്ങൾ (സോഷ്യൽ മീഡിയ, സന്ദേശങ്ങൾ, ഗെയിമുകൾ) ഉപയോഗിച്ച് ഒരാളെ ഉപദ്രവിക്കുക, ഭീഷണിപ്പെടുത്തുക, അപമാനിക്കുക എന്നിവയാണ് സൈബർ ബുള്ളിയിംഗ് – അതായത് ഓൺലൈൻ ഹരാസ്മെന്റ്."
+      },
+      "facts": [
+        {
+          "en": "Phishing: fraudulent messages or websites that trick users into revealing passwords or bank details.",
+          "ml": "ഫിഷിംഗ്: വ്യാജ സന്ദേശങ്ങളിലൂടെയോ വെബ്സൈറ്റുകളിലൂടെയോ പാസ്‌വേഡ്, ബാങ്ക് വിവരങ്ങൾ എന്നിവ കൈക്കലാക്കൽ."
+        },
+        {
+          "en": "Spamming: sending unsolicited bulk messages/emails.",
+          "ml": "സ്പാമിംഗ്: ആവശ്യപ്പെടാത്ത കൂട്ട സന്ദേശങ്ങൾ/ഇമെയിലുകൾ അയയ്ക്കൽ."
+        },
+        {
+          "en": "Hacking: unauthorised access to a computer system – punishable under Section 66 of the IT Act, 2000.",
+          "ml": "ഹാക്കിംഗ്: കമ്പ്യൂട്ടർ സംവിധാനത്തിൽ അനധികൃതമായി പ്രവേശിക്കൽ – ഐടി നിയമം 2000-ലെ സെക്ഷൻ 66 പ്രകാരം ശിക്ഷാർഹം."
+        }
+      ],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "056-2025-M-A-045",
+      "number": 45,
+      "topic": "Computer Science – Networking",
+      "question_ml": "LAN, WAN എന്നിവയെ സംബന്ധിച്ച് ശരിയായത് ഏതെല്ലാമാണ്?",
+      "question_en": "Which of the following are true about LAN and WAN?",
+      "statements": [
+        "(i) WAN, LAN നേക്കാൾ കൂടുതൽ പ്രദേശം ഉൾക്കൊള്ളുന്നു",
+        "(ii) LAN നു WAN നേക്കാൾ വേഗത ഉണ്ട്",
+        "(iii) WAN നു LAN നേക്കാൾ വില കുറവാണ്",
+        "(iv) LAN ന്റെ പൂർണ്ണനാമം ലാർജ് ഏരിയ നെറ്റ് വർക്ക് എന്നതാണ്"
+      ],
+      "statements_en": [
+        "(i) WAN covers more area than LAN",
+        "(ii) LAN is faster than WAN",
+        "(iii) WAN is cheaper than LAN",
+        "(iv) LAN stands for Large Area Network"
+      ],
+      "options": {
+        "A": "(i) ഉം, (ii) ഉം മാത്രം",
+        "B": "(ii) ഉം, (iii) ഉം മാത്രം",
+        "C": "(iii) ഉം (iv) ഉം മാത്രം",
+        "D": "(i) ഉം (iv) ഉം മാത്രം"
+      },
+      "options_en": {
+        "A": "Only (i) and (ii)",
+        "B": "Only (ii) and (iii)",
+        "C": "Only (iii) and (iv)",
+        "D": "Only (i) and (iv)"
+      },
+      "answer": "A",
+      "deleted": false,
+      "explanation": {
+        "en": "A WAN (Wide Area Network) spans cities/countries, so it covers more area than a LAN; a LAN is generally faster (higher data rates, less delay). (iii) is wrong – WANs are costlier to set up and maintain. (iv) is wrong – LAN means Local Area Network.",
+        "ml": "WAN (വൈഡ് ഏരിയ നെറ്റ്‌വർക്ക്) നഗരങ്ങളിലേക്കും രാജ്യങ്ങളിലേക്കും വ്യാപിക്കുന്നതിനാൽ LAN-നേക്കാൾ കൂടുതൽ പ്രദേശം ഉൾക്കൊള്ളുന്നു; LAN പൊതുവെ കൂടുതൽ വേഗതയുള്ളതാണ്. (iii) തെറ്റ് – WAN സ്ഥാപിക്കാനും പരിപാലിക്കാനും ചെലവ് കൂടുതലാണ്. (iv) തെറ്റ് – LAN = ലോക്കൽ ഏരിയ നെറ്റ്‌വർക്ക്."
+      },
+      "facts": [
+        {
+          "en": "Network sizes in increasing order: PAN < LAN < MAN < WAN.",
+          "ml": "വലിപ്പത്തിന്റെ ക്രമത്തിൽ: PAN < LAN < MAN < WAN."
+        },
+        {
+          "en": "The Internet is the largest example of a WAN.",
+          "ml": "WAN-ന്റെ ഏറ്റവും വലിയ ഉദാഹരണം ഇന്റർനെറ്റ് ആണ്."
+        }
+      ],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "056-2025-M-A-046",
+      "number": 46,
+      "topic": "Current Affairs – Space",
+      "question_ml": "ഇന്ത്യയുടെ ദേശീയ ബഹിരാകാശ ദിനാഘോഷത്തെ സംബന്ധിച്ച ശരിയായ വാക്യം/വാക്യങ്ങൾ തെരഞ്ഞെടുക്കുക",
+      "question_en": "Choose the correct statement/statements with respect to the National Space Day celebration of India:",
+      "statements": [
+        "(i) എല്ലാ വർഷവും ആഗസ്റ്റ് 23 ന് ആചരിച്ചു വരുന്നു",
+        "(ii) 'ചന്ദ്രനെ തൊടുമ്പോൾ ജീവിതങ്ങളെ സ്പർശിക്കൽ : ഇന്ത്യയുടെ ബഹിരാകാശ സാഗ' എന്നതാണ് ദേശീയ ബഹിരാകാശ ദിനം - 2025-ലെ പതിപാദം",
+        "(iii) ഇത് ചന്ദ്രയാൻ ചന്ദ്രനിൽ വിജയകരമായി ഇറങ്ങിയതിന്റെ സ്മരണക്കായി ഏർപ്പെടുത്തിയതാണ്",
+        "(iv) ഇത് ചൊവ്വ ഭ്രമണപഥദൗത്യത്തിന്റെ വിജയസൂചകമായുള്ള ആചരണമാണ്",
+        "(v) ഇത് ഇന്ത്യയുടെ ബഹിരാകാശ ദൗത്യങ്ങളെക്കുറിച്ച് പൗരന്മാർക്കിടയിൽ വർദ്ധിച്ച ആവേശവും അവബോധവും സൃഷ്ടിക്കുന്നു"
+      ],
+      "statements_en": [
+        "(i) It is celebrated on 23rd August of every year",
+        "(ii) \"Touching Lives while Touching the Moon : India's Space Saga\" is the theme for National Space Day 2025",
+        "(iii) It commemorates the successful landing of Chandrayaan-3 on the Moon",
+        "(iv) It was announced to celebrate the successful Mars Orbiter Mission",
+        "(v) It builds greater awareness and enthusiasm among citizens about India's space journey"
+      ],
+      "options": {
+        "A": "എല്ലാ വാക്യങ്ങളും ശരിയാണ്",
+        "B": "(i), (iii) & (v) എന്നിവ ശരിയാണ്",
+        "C": "(iii) മാത്രം ശരിയാണ്",
+        "D": "(ii) & (iii) മാത്രം ശരിയാണ്"
+      },
+      "options_en": {
+        "A": "All the statements are correct",
+        "B": "Only (i), (iii) and (v) are correct",
+        "C": "Only (iii) is correct",
+        "D": "Only (ii) and (iii) are correct"
+      },
+      "answer": "B",
+      "deleted": false,
+      "explanation": {
+        "en": "National Space Day is observed on 23 August to commemorate Chandrayaan-3's Vikram lander touching down near the lunar south pole (23 August 2023), and aims to build public awareness and enthusiasm about India's space journey. (ii) is wrong: 'Touching Lives while Touching the Moon: India's Space Saga' was the theme of the first National Space Day, 2024 (the 2025 theme was 'Aryabhata to Gaganyaan: Ancient Wisdom to Infinite Possibilities'). (iv) is wrong – it is not linked to the Mars Orbiter Mission.",
+        "ml": "ചന്ദ്രയാൻ-3-ന്റെ വിക്രം ലാൻഡർ ചന്ദ്രന്റെ ദക്ഷിണധ്രുവത്തിനടുത്ത് ഇറങ്ങിയതിന്റെ (2023 ഓഗസ്റ്റ് 23) ഓർമ്മയ്ക്കായി ഓഗസ്റ്റ് 23-ന് ദേശീയ ബഹിരാകാശ ദിനം ആചരിക്കുന്നു; ഇന്ത്യയുടെ ബഹിരാകാശ യാത്രയെക്കുറിച്ച് ജനങ്ങളിൽ അവബോധവും ആവേശവും വളർത്തുകയാണ് ലക്ഷ്യം. (ii) തെറ്റ്: 'Touching Lives while Touching the Moon: India's Space Saga' ആദ്യ ദേശീയ ബഹിരാകാശ ദിനത്തിന്റെ (2024) പ്രമേയമായിരുന്നു (2025-ലെ പ്രമേയം 'Aryabhata to Gaganyaan: Ancient Wisdom to Infinite Possibilities'). (iv) തെറ്റ് – മംഗൾയാനുമായി ബന്ധമില്ല."
+      },
+      "facts": [
+        {
+          "en": "The Chandrayaan-3 landing site was named 'Shiv Shakti Point'; the Chandrayaan-2 crash site is 'Tiranga Point'.",
+          "ml": "ചന്ദ്രയാൻ-3 ഇറങ്ങിയ സ്ഥലം 'ശിവശക്തി പോയിന്റ്' എന്നും ചന്ദ്രയാൻ-2 പതിച്ച സ്ഥലം 'തിരംഗ പോയിന്റ്' എന്നും അറിയപ്പെടുന്നു."
+        },
+        {
+          "en": "Mars Orbiter Mission (Mangalyaan) entered Mars orbit on 24 September 2014 – India was the first to succeed in its maiden attempt.",
+          "ml": "മംഗൾയാൻ 2014 സെപ്റ്റംബർ 24-ന് ചൊവ്വാ ഭ്രമണപഥത്തിലെത്തി – ആദ്യ ശ്രമത്തിൽ തന്നെ വിജയിച്ച ആദ്യ രാജ്യം ഇന്ത്യ."
+        }
+      ],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "056-2025-M-A-047",
+      "number": 47,
+      "topic": "Science – Physics",
+      "question_ml": "പ്രപഞ്ചത്തിലെ ഓരോ കണികയും മറ്റെല്ലാ കണികകളെയും F = G m1 m2 / r² എന്ന ശക്തിയോടെ ആകർഷിക്കുന്നു എന്ന് ന്യൂട്ടന്റെ സാർവ്വത്രിക ഗുരുത്വാകർഷണ നിയമം പ്രസ്താവിക്കുന്നു. ഇത് 'G' & 'r' എന്നിവ യഥാക്രമം ______ ആകുന്നു.",
+      "question_en": "Newton's law of universal gravitation states that every particle attracts every other particle in the universe with a force, F = G m1 m2 / r². Here 'G' and 'r' are respectively",
+      "options": {
+        "A": "ന്യൂട്ടോണിയൻ ഗുരുത്വാകർഷണ സ്ഥിരാങ്കം (6.674 × 10⁻¹¹ m³.kg⁻¹.s⁻²) & പിണ്ഡ കേന്ദ്രങ്ങൾ തമ്മിലുള്ള ദൂരം",
+        "B": "ഗുരുത്വാകർഷണം മൂലമുള്ള ത്വരണം (9.8 ms⁻²) & കണികൾ തമ്മിലുള്ള ദൂരം",
+        "C": "ഗുരുത്വാകർഷണ സ്ഥിരാങ്കം (6.674 × 10⁻¹¹ m³.kg⁻¹.s⁻²) & കണികയുടെ ആരം",
+        "D": "ഗുരുത്വാകർഷണം മൂലമുള്ള ത്വരണം (9.8 ms⁻²) & കണങ്ങളുടെ ആരങ്ങളുടെ ഗുണനഫലം"
+      },
+      "options_en": {
+        "A": "Newtonian constant of gravitation (6.674 × 10⁻¹¹ m³.kg⁻¹.s⁻²) and distance between the centres of masses",
+        "B": "Acceleration due to gravity, 9.8 ms⁻² and the distance between the particles",
+        "C": "Gravitation constant (6.674 × 10⁻¹¹ m³.kg⁻¹.s⁻²) and the radius of the particle",
+        "D": "Acceleration due to gravity, 9.8 ms⁻² and the product of radii of the particles"
+      },
+      "answer": "A",
+      "deleted": false,
+      "explanation": {
+        "en": "G is the universal gravitational constant, 6.674 × 10⁻¹¹ N m² kg⁻² (= m³ kg⁻¹ s⁻²), and r is the distance between the centres of the two masses. g = 9.8 m s⁻² is the acceleration due to gravity at Earth's surface, a different quantity.",
+        "ml": "G സാർവ്വത്രിക ഗുരുത്വാകർഷണ സ്ഥിരാങ്കമാണ്, 6.674 × 10⁻¹¹ N m² kg⁻² (= m³ kg⁻¹ s⁻²); r രണ്ട് പിണ്ഡങ്ങളുടെയും കേന്ദ്രങ്ങൾ തമ്മിലുള്ള ദൂരം. g = 9.8 m s⁻² ഭൂമിയുടെ ഉപരിതലത്തിലെ ഗുരുത്വാകർഷണ ത്വരണമാണ് – അത് വേറൊരു അളവാണ്."
+      },
+      "facts": [
+        {
+          "en": "G was first measured by Henry Cavendish (1798) using a torsion balance.",
+          "ml": "ടോർഷൻ ബാലൻസ് ഉപയോഗിച്ച് G ആദ്യമായി അളന്നത് ഹെൻറി കാവൻഡിഷ് (1798)."
+        },
+        {
+          "en": "g = GM/R²; g varies with altitude, depth and latitude, while G is the same everywhere.",
+          "ml": "g = GM/R²; ഉയരം, ആഴം, അക്ഷാംശം എന്നിവ അനുസരിച്ച് g മാറുന്നു; G എല്ലായിടത്തും ഒന്നുതന്നെ."
+        }
+      ],
+      "memory_tip": {
+        "en": "Capital G = universal constant; small g = local acceleration.",
+        "ml": "വലിയ G = സാർവ്വത്രിക സ്ഥിരാങ്കം; ചെറിയ g = പ്രാദേശിക ത്വരണം."
+      },
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "056-2025-M-A-048",
+      "number": 48,
+      "topic": "Science – Environment",
+      "question_ml": "ആഗോള താപന സാധ്യത (Global Warming Potential, GWP) സംബന്ധിച്ച ശരിയായ പ്രസ്താവന/കൾ തിരഞ്ഞെടുക്കുക",
+      "question_en": "Pick the correct statement/s with respect to Global Warming Potential (GWP) :",
+      "statements": [
+        "(i) കാർബൺ ഡൈ ഓക്സൈഡിനെ അപേക്ഷിച്ച് അന്തരീക്ഷത്തിൽ ഒരു ഹരിതഗൃഹ വാതകം കുടുക്കുന്ന താപത്തിന്റെ അളവിനെ സൂചിപ്പിക്കുന്നു",
+        "(ii) ഒരു വാതകത്തിന്റെ GWP അതിന്റെ വികിരണ കാര്യക്ഷമതയെ മാത്രം ആശ്രയിച്ചിരിക്കുന്നു",
+        "(iii) GWP കണക്കാക്കാൻ റഫറൻസായി ഉപയോഗിക്കുന്ന വാതകമാണ് മീഥേൻ (CH₄)",
+        "(iv) GWP പലപ്പോഴും നൂറു വർഷത്തെ കാലയളവിലാണ് കണക്കാക്കുന്നത്",
+        "(v) ഒന്നിലധികം ഹരിതഗൃഹവാതകങ്ങളുടെ ആവാസവ്യവസ്ഥയിലെ കൈമാറ്റങ്ങൾ സന്തുലിതമാക്കുന്നതിനും ഹരിതഗൃഹവാതകങ്ങളുടെ ഉദ്‌വമനം കുറക്കുന്നതിനുള്ള തന്ത്രങ്ങൾ വികസിപ്പിക്കുന്നതിനും GWP ആശയം ഉപയോഗിക്കുന്നു"
+      ],
+      "statements_en": [
+        "(i) Refers to the quantity of heat trapped by a greenhouse gas in the atmosphere compared to carbon dioxide.",
+        "(ii) GWP of a gas depends on its radiative efficiency only",
+        "(iii) Methane is the gas used as reference to calculate the GWP",
+        "(iv) GWP is often calculated over a 100-year period",
+        "(v) GWP concept is used to balance the ecosystem exchanges of multiple greenhouse gases and for developing strategies to reduce greenhouse gas emissions"
+      ],
+      "options": {
+        "A": "എല്ലാ വാക്യങ്ങളും ശരിയാണ്",
+        "B": "(ii) & (iii) മാത്രം ശരിയാണ്",
+        "C": "(i), (iv) & (v) എന്നിവ ശരിയാണ്",
+        "D": "(ii), (iii) & (v) എന്നിവ ശരിയാണ്"
+      },
+      "options_en": {
+        "A": "All the statements are correct",
+        "B": "Only (ii) and (iii) are correct",
+        "C": "Only (i), (iv) and (v) are correct",
+        "D": "Only (ii), (iii) and (v) are correct"
+      },
+      "answer": "C",
+      "deleted": false,
+      "explanation": {
+        "en": "GWP compares how much heat a greenhouse gas traps relative to the same mass of CO₂ (CO₂ = 1), usually over a 100-year horizon (GWP100), and is used to put different gases on a common 'CO₂-equivalent' scale for emission policies. (ii) is wrong – GWP depends on both radiative efficiency and the gas's atmospheric lifetime. (iii) is wrong – the reference gas is CO₂, not methane.",
+        "ml": "ഒരു ഹരിതഗൃഹ വാതകം അതേ പിണ്ഡം CO₂-നെ അപേക്ഷിച്ച് എത്ര താപം കുടുക്കുന്നു എന്നതാണ് GWP (CO₂ = 1); സാധാരണയായി 100 വർഷ കാലയളവിൽ (GWP100) കണക്കാക്കുന്നു. വിവിധ വാതകങ്ങളെ 'CO₂-തുല്യത' എന്ന പൊതു അളവിലാക്കി ഉദ്‌വമന നയങ്ങൾ രൂപപ്പെടുത്താൻ ഉപയോഗിക്കുന്നു. (ii) തെറ്റ് – വികിരണ കാര്യക്ഷമതയും അന്തരീക്ഷത്തിൽ നിലനിൽക്കുന്ന കാലവും GWP-യെ സ്വാധീനിക്കുന്നു. (iii) തെറ്റ് – റഫറൻസ് വാതകം CO₂ ആണ്, മീഥേൻ അല്ല."
+      },
+      "facts": [
+        {
+          "en": "Approximate GWP100: methane about 28, nitrous oxide about 265 (IPCC AR5); some fluorinated gases are thousands of times higher.",
+          "ml": "ഏകദേശ GWP100: മീഥേൻ ഏകദേശം 28, നൈട്രസ് ഓക്സൈഡ് ഏകദേശം 265 (IPCC AR5); ചില ഫ്ലൂറിനേറ്റഡ് വാതകങ്ങൾക്ക് ആയിരക്കണക്കിന് മടങ്ങ്."
+        },
+        {
+          "en": "Sulphur hexafluoride (SF₆) has one of the highest known GWPs.",
+          "ml": "ഏറ്റവും ഉയർന്ന GWP ഉള്ള വാതകങ്ങളിലൊന്നാണ് സൾഫർ ഹെക്സാഫ്ലൂറൈഡ് (SF₆)."
+        }
+      ],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "056-2025-M-A-049",
+      "number": 49,
+      "topic": "Current Affairs – Science & Technology",
+      "question_ml": "IUPAC രസതന്ത്രത്തിലെ മികച്ച പത്ത് സാങ്കേതിക വിദ്യകൾ 2024-ലെ പ്രഖ്യാപനത്തെ അടിസ്ഥാനമാക്കി ശരിയായ ഗ്രൂപ്പിംഗുകൾ തിരിച്ചറിയുക",
+      "question_en": "Identify the correct groupings based on the announcement regarding IUPAC Top Ten Technologies in Chemistry 2024",
+      "options": {
+        "A": "ആക്റ്റീവ് അഡ്സോർപ്ഷൻ, അപ്ടാമേർസ്, എംഎക്സീൻസ്, ട്രൈബോഇലക്ട്രിക്ക് നാനോ ജനറേറ്റേർസ്",
+        "B": "കൃത്രിമ പേശികൾ, അപ്ടാമേർസ്, ഫോട്ടോകാറ്റലിറ്റിക്ക് ഹൈഡ്രജൻ, ട്രൈബോ ഇലക്ട്രിക്ക് നാനോ ജനറേറ്റേർസ്",
+        "C": "ആക്റ്റീവ് അഡ്സോർപ്ഷൻ, എറോജൽ, എംഎക്സീൻസ്, സോഡിയം അയോൺ ബാറ്ററി",
+        "D": "ഏറോജൽ, നാനോസയൻസ്, സോഡിയം അയോൺ ബാറ്ററി, സോളാർ ഇന്ധനങ്ങൾ"
+      },
+      "options_en": {
+        "A": "Active adsorption, Aptamers, MXenes, Triboelectric nanogenerators",
+        "B": "Artificial muscles, Aptamers, Photocatalytic hydrogen, Triboelectric nanogenerators",
+        "C": "Active adsorption, Aerogels, MXenes, Sodium-ion battery",
+        "D": "Aerogels, Nanozymes, Sodium-ion battery, Solar fuels"
+      },
+      "version_diff": {
+        "en": "Option D: the English lists 'Nanozymes'; the Malayalam prints 'നാനോസയൻസ്' (nanoscience).",
+        "ml": "ഓപ്ഷൻ D: ഇംഗ്ലീഷിൽ 'Nanozymes' (നാനോസൈമുകൾ); മലയാളത്തിൽ 'നാനോസയൻസ്'."
+      },
+      "answer": "A",
+      "deleted": false,
+      "explanation": {
+        "en": "PSC's key: active adsorption, aptamers, MXenes and triboelectric nanogenerators are the group named in IUPAC's 2024 'Top Ten Emerging Technologies in Chemistry'. The other groupings mix in technologies that were not on the 2024 list. (Exact membership of the list could not be verified here.)",
+        "ml": "PSC ഉത്തരസൂചിക പ്രകാരം ആക്റ്റീവ് അഡ്സോർപ്ഷൻ, അപ്ടാമറുകൾ, എംഎക്സീനുകൾ, ട്രൈബോഇലക്ട്രിക് നാനോജനറേറ്ററുകൾ എന്നിവയാണ് IUPAC-ന്റെ 2024-ലെ 'രസതന്ത്രത്തിലെ പത്ത് ഉയർന്നുവരുന്ന സാങ്കേതികവിദ്യകൾ' പട്ടികയിൽ നിന്നുള്ള ശരിയായ ഗ്രൂപ്പ്. മറ്റ് ഓപ്ഷനുകളിൽ 2024 പട്ടികയിലില്ലാത്തവ കലർന്നിരിക്കുന്നു. (പട്ടികയിലെ കൃത്യമായ ഇനങ്ങൾ ഇവിടെ സ്ഥിരീകരിക്കാനായില്ല.)"
+      },
+      "facts": [
+        {
+          "en": "IUPAC (International Union of Pure and Applied Chemistry) has published an annual 'Top Ten Emerging Technologies in Chemistry' list since 2019.",
+          "ml": "IUPAC (ഇന്റർനാഷണൽ യൂണിയൻ ഓഫ് പ്യുവർ ആൻഡ് അപ്ലൈഡ് കെമിസ്ട്രി) 2019 മുതൽ 'രസതന്ത്രത്തിലെ പത്ത് ഉയർന്നുവരുന്ന സാങ്കേതികവിദ്യകൾ' വാർഷിക പട്ടിക പ്രസിദ്ധീകരിക്കുന്നു."
+        },
+        {
+          "en": "MXenes are two-dimensional transition-metal carbides/nitrides; triboelectric nanogenerators turn mechanical motion into electricity.",
+          "ml": "MXene-കൾ ദ്വിമാന ട്രാൻസിഷൻ ലോഹ കാർബൈഡുകൾ/നൈട്രൈഡുകൾ ആണ്; ട്രൈബോഇലക്ട്രിക് നാനോജനറേറ്ററുകൾ യാന്ത്രിക ചലനത്തെ വൈദ്യുതിയാക്കുന്നു."
+        }
+      ],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "needs_check"
+    },
+    {
+      "id": "056-2025-M-A-050",
+      "number": 50,
+      "topic": "Science – Chemistry",
+      "question_ml": "2016-ൽ ആധുനിക ആവർത്തനപ്പട്ടികയിൽ നാലു പുതിയ മൂലകങ്ങൾ ചേർക്കപ്പെട്ടു. അങ്ങനെ ആവർത്തനപ്പട്ടികയിലെ ഏഴാമത്തെ പിരീഡ് പൂർത്തിയായി. താഴെക്കൊടുത്തിരിക്കുന്ന മൂലകങ്ങളിൽ നിന്ന് പുതുതായിച്ചേർത്ത മൂലകങ്ങളുടെ പട്ടികയിൽ ഉൾപ്പെടാത്ത ഒറ്റ മൂലകം തിരഞ്ഞെടുക്കുക",
+      "question_en": "In 2016, four new elements were added to the modern periodic table, thus completing the seventh period of the periodic table. Choose the odd one among the below elements that does not belong to the list of newly added elements :",
+      "options": {
+        "A": "മോസ്കോവിയം",
+        "B": "ടെന്നസിൻ",
+        "C": "ഒഗനെസൺ",
+        "D": "ലിവർമോറിയം"
+      },
+      "options_en": {
+        "A": "Moscovium",
+        "B": "Tennessine",
+        "C": "Oganesson",
+        "D": "Livermorium"
+      },
+      "answer": "D",
+      "deleted": false,
+      "explanation": {
+        "en": "The four elements named in 2016 were Nihonium (113), Moscovium (115), Tennessine (117) and Oganesson (118). Livermorium (116) was named earlier, in 2012.",
+        "ml": "2016-ൽ പേരിട്ട നാല് മൂലകങ്ങൾ: നിഹോണിയം (113), മോസ്കോവിയം (115), ടെന്നസിൻ (117), ഒഗനെസൺ (118). ലിവർമോറിയം (116) 2012-ൽ തന്നെ പേരിട്ടതാണ്."
+      },
+      "facts": [
+        {
+          "en": "Nihonium (113) is the first element discovered in an Asian country (Japan).",
+          "ml": "ഏഷ്യൻ രാജ്യത്ത് (ജപ്പാൻ) കണ്ടെത്തിയ ആദ്യ മൂലകമാണ് നിഹോണിയം (113)."
+        },
+        {
+          "en": "Oganesson (118), named after Yuri Oganessian, is the heaviest known element and lies in Group 18.",
+          "ml": "യൂറി ഒഗനേസിയന്റെ പേരിലുള്ള ഒഗനെസൺ (118) ആണ് അറിയപ്പെടുന്ന ഏറ്റവും ഭാരമേറിയ മൂലകം; ഗ്രൂപ്പ് 18-ൽ."
+        },
+        {
+          "en": "Flerovium (114) and Livermorium (116) were named in 2012.",
+          "ml": "ഫ്ലെറോവിയം (114), ലിവർമോറിയം (116) എന്നിവയ്ക്ക് 2012-ൽ പേര് നൽകി."
+        }
+      ],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "056-2025-M-A-051",
+      "number": 51,
+      "topic": "Mathematics – Ages",
+      "question_ml": "ഇപ്പോൾ ഹെലന് 41 വയസ്സും മകൾക്ക് 9 വയസ്സുമാണ്. എത്ര വർഷം കഴിഞ്ഞ് ഹെലന് മകളുടെ മൂന്നിരട്ടി പ്രായം ഉണ്ടാകും?",
+      "question_en": "Helen is 41 years old and her daughter is 9 years old. How many years from now will Helen be three times as old as her daughter?",
+      "options": {
+        "A": "3",
+        "B": "5",
+        "C": "7",
+        "D": "9"
+      },
+      "options_en": {
+        "A": "3",
+        "B": "5",
+        "C": "7",
+        "D": "9"
+      },
+      "answer": "C",
+      "deleted": false,
+      "explanation": {
+        "en": "After x years: 41 + x = 3(9 + x) → 41 + x = 27 + 3x → 2x = 14 → x = 7. Check: 48 = 3 × 16.",
+        "ml": "x വർഷം കഴിഞ്ഞ്: 41 + x = 3(9 + x) → 41 + x = 27 + 3x → 2x = 14 → x = 7. പരിശോധന: 48 = 3 × 16."
+      },
+      "facts": [],
+      "memory_tip": {
+        "en": "Shortcut: the age difference (32) never changes. When mother = 3 × daughter, the difference = 2 × daughter's age, so daughter = 16 → 16 − 9 = 7 years.",
+        "ml": "എളുപ്പവഴി: പ്രായവ്യത്യാസം (32) മാറില്ല. അമ്മ = 3 × മകൾ ആകുമ്പോൾ വ്യത്യാസം = 2 × മകളുടെ പ്രായം; അതായത് മകൾക്ക് 16 → 16 − 9 = 7 വർഷം."
+      },
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "056-2025-M-A-052",
+      "number": 52,
+      "topic": "Mathematics – Percentage",
+      "question_ml": "ഒരു ഗണിത പരീക്ഷയിൽ വിജയശതമാനം 87.5% ആയിരുന്നു. ആകെ 7 വിദ്യാർത്ഥികൾ പരാജയപ്പെട്ടാൽ എത്ര വിദ്യാർത്ഥികൾ പരീക്ഷ എഴുതിയിട്ടുണ്ടാകും?",
+      "question_en": "In a Mathematics examination, the pass percentage was 87.5%. If 7 students failed, how many students appeared for the exam?",
+      "options": {
+        "A": "48",
+        "B": "56",
+        "C": "46",
+        "D": "54"
+      },
+      "options_en": {
+        "A": "48",
+        "B": "56",
+        "C": "46",
+        "D": "54"
+      },
+      "answer": "B",
+      "deleted": false,
+      "explanation": {
+        "en": "Fail % = 100 − 87.5 = 12.5% = 1/8. So 1/8 of the total = 7 → total = 56.",
+        "ml": "പരാജയ ശതമാനം = 100 − 87.5 = 12.5% = 1/8. ആകെയുള്ളതിന്റെ 1/8 = 7 → ആകെ = 56."
+      },
+      "facts": [],
+      "memory_tip": {
+        "en": "Remember: 12.5% = 1/8, 87.5% = 7/8.",
+        "ml": "ഓർക്കുക: 12.5% = 1/8, 87.5% = 7/8."
+      },
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "056-2025-M-A-053",
+      "number": 53,
+      "topic": "Mathematics – Time and Work",
+      "question_ml": "5 പുരുഷന്മാരോ 12 സ്ത്രീകളോ അടങ്ങുന്ന ഒരു സംഘത്തിന് ഒരു പ്രത്യേക ജോലി 78 ദിവസം കൊണ്ട് പൂർത്തിയാക്കാൻ കഴിയുമെങ്കിൽ 5 പുരുഷന്മാരും 12 സ്ത്രീകളും ഒരുമിച്ച് പ്രവർത്തിച്ചാൽ അതേ ജോലി പൂർത്തിയാക്കാൻ എത്ര സമയമെടുക്കും?",
+      "question_en": "A group of 5 men or 12 women can complete a particular task in 78 days. How long will it take for 5 men and 12 women working together to finish the same task?",
+      "options": {
+        "A": "44",
+        "B": "39",
+        "C": "36",
+        "D": "ഇതൊന്നുമല്ല"
+      },
+      "options_en": {
+        "A": "44",
+        "B": "39",
+        "C": "36",
+        "D": "None of these"
+      },
+      "answer": "B",
+      "deleted": false,
+      "explanation": {
+        "en": "5 men and 12 women each finish the work in 78 days, so the two groups together are twice as strong: 78 ÷ 2 = 39 days.",
+        "ml": "5 പുരുഷന്മാരും 12 സ്ത്രീകളും ഓരോ സംഘവും 78 ദിവസം കൊണ്ട് ജോലി തീർക്കും. രണ്ടു സംഘവും ഒന്നിച്ചാൽ ഇരട്ടി ശേഷി: 78 ÷ 2 = 39 ദിവസം."
+      },
+      "facts": [],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "056-2025-M-A-054",
+      "number": 54,
+      "topic": "Mathematics – Progressions",
+      "question_ml": "ഒരു ജോമെട്രിക് പ്രോഗ്രഷന്റെ അഞ്ചാമത്തെ പദവും എട്ടാമത്തെ പദവും യഥാക്രമം 27 ഉം 729 ഉം ആണ്. അതിന്റെ പതിനൊന്നാമത്തെ പദം എന്താണ്?",
+      "question_en": "The fifth term and the eighth term of a geometric progression are 27 and 729 respectively. What is its 11th term?",
+      "options": {
+        "A": "19683",
+        "B": "59049",
+        "C": "6561",
+        "D": "27729"
+      },
+      "options_en": {
+        "A": "19683",
+        "B": "59049",
+        "C": "6561",
+        "D": "27729"
+      },
+      "answer": "A",
+      "deleted": false,
+      "explanation": {
+        "en": "t8/t5 = r³ = 729/27 = 27 → r = 3. t11 = t8 × r³ = 729 × 27 = 19683.",
+        "ml": "t8/t5 = r³ = 729/27 = 27 → r = 3. t11 = t8 × r³ = 729 × 27 = 19683."
+      },
+      "facts": [
+        {
+          "en": "In a GP, terms equally spaced form a GP too: 27, 729, 19683 (each × 27). Also t8² = t5 × t11.",
+          "ml": "ഒരു GP-യിൽ തുല്യ അകലത്തിലുള്ള പദങ്ങളും GP ആയിരിക്കും: 27, 729, 19683 (ഓരോന്നും × 27). കൂടാതെ t8² = t5 × t11."
+        }
+      ],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "056-2025-M-A-055",
+      "number": 55,
+      "topic": "Mathematics – Decimals",
+      "question_ml": "0.004 നെക്കാൾ എത്ര മടങ്ങ് വലുതാണ് 0.18?",
+      "question_en": "How many times greater is 0.18 than 0.004?",
+      "options": {
+        "A": "35",
+        "B": "40",
+        "C": "50",
+        "D": "45"
+      },
+      "options_en": {
+        "A": "35",
+        "B": "40",
+        "C": "50",
+        "D": "45"
+      },
+      "answer": "D",
+      "deleted": false,
+      "explanation": {
+        "en": "0.18 ÷ 0.004 = 180 ÷ 4 = 45.",
+        "ml": "0.18 ÷ 0.004 = 180 ÷ 4 = 45."
+      },
+      "facts": [],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "056-2025-M-A-056",
+      "number": 56,
+      "topic": "Mathematics – Linear Equations",
+      "question_ml": "ഒരു വാട്ടർ ബോട്ടിലിന് 15 രൂപ വിലയുണ്ട്. അതിൽ കുപ്പിയുടെയും വെള്ളത്തിന്റെയും വില ഉൾപ്പെടുന്നു. വെള്ളത്തിന് കുപ്പിയേക്കാൾ 12 രൂപ കൂടുതലാണെങ്കിൽ, കുപ്പിയുടെ വില എത്രയാണ്?",
+      "question_en": "A water bottle is priced at Rs. 15/- which includes the cost of both the bottle and the water. If the water costs Rs. 12/- more than that of the bottle, what is the cost of the bottle?",
+      "options": {
+        "A": "Rs. 1.50",
+        "B": "Rs. 2.00",
+        "C": "Rs. 2.50",
+        "D": "Rs. 3.00"
+      },
+      "options_en": {
+        "A": "Rs. 1.50",
+        "B": "Rs. 2.00",
+        "C": "Rs. 2.50",
+        "D": "Rs. 3.00"
+      },
+      "answer": "A",
+      "deleted": false,
+      "explanation": {
+        "en": "Bottle = b, water = b + 12. b + (b + 12) = 15 → 2b = 3 → b = Rs. 1.50 (water Rs. 13.50).",
+        "ml": "കുപ്പി = b, വെള്ളം = b + 12. b + (b + 12) = 15 → 2b = 3 → b = 1.50 രൂപ (വെള്ളം 13.50 രൂപ)."
+      },
+      "facts": [],
+      "memory_tip": {
+        "en": "Rs. 3 is the trap: then water would be only Rs. 12, which is just Rs. 9 more than the bottle.",
+        "ml": "3 രൂപ എന്നത് കെണിയാണ്: അപ്പോൾ വെള്ളത്തിന് 12 രൂപ മാത്രം, കുപ്പിയേക്കാൾ 9 രൂപ മാത്രം കൂടുതൽ."
+      },
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "056-2025-M-A-057",
+      "number": 57,
+      "topic": "Mathematics – Compound Interest",
+      "question_ml": "ജോൺ സോണിക്ക് 5% വാർഷിക കൂട്ടുപലിശ നിരക്കിൽ മൂന്ന് വർഷത്തേക്ക് 6 ലക്ഷം രൂപ കടം കൊടുത്തു. 3 വർഷത്തിനുശേഷം ജോണിന് എത്ര തുക ലഭിക്കും?",
+      "question_en": "John lent Rs. 6 lakhs to Sony for three years at a compound interest rate of 5% per annum. What amount will John receive after 3 years?",
+      "options": {
+        "A": "Rs. 6,61,500",
+        "B": "Rs. 6,94,575",
+        "C": "Rs. 6,97,500",
+        "D": "Rs. 7,02,450"
+      },
+      "options_en": {
+        "A": "Rs. 6,61,500",
+        "B": "Rs. 6,94,575",
+        "C": "Rs. 6,97,500",
+        "D": "Rs. 7,02,450"
+      },
+      "answer": "B",
+      "deleted": false,
+      "explanation": {
+        "en": "A = 6,00,000 × (1.05)³ = 6,00,000 × 1.157625 = Rs. 6,94,575.",
+        "ml": "A = 6,00,000 × (1.05)³ = 6,00,000 × 1.157625 = 6,94,575 രൂപ."
+      },
+      "facts": [
+        {
+          "en": "Year by year: 6,30,000 → 6,61,500 (option A is the amount after 2 years) → 6,94,575.",
+          "ml": "ഓരോ വർഷവും: 6,30,000 → 6,61,500 (ഓപ്ഷൻ A രണ്ടു വർഷത്തിനുശേഷമുള്ള തുകയാണ്) → 6,94,575."
+        },
+        {
+          "en": "Simple interest for the same would give 6,00,000 + 90,000 = Rs. 6,90,000.",
+          "ml": "സാധാരണ പലിശയാണെങ്കിൽ 6,00,000 + 90,000 = 6,90,000 രൂപ."
+        }
+      ],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "056-2025-M-A-058",
+      "number": 58,
+      "topic": "Mathematics – Profit and Loss",
+      "question_ml": "ഒരു വസ്തുവിന്റെ പകുതി ഭാഗം ഇരട്ടി വിലയ്ക്ക് വിൽക്കുമ്പോൾ ലാഭശതമാനം എത്രയാണ്?",
+      "question_en": "What is the profit percentage when half the quantity of an article is sold at double the price?",
+      "options": {
+        "A": "200%",
+        "B": "250%",
+        "C": "300%",
+        "D": "400%"
+      },
+      "options_en": {
+        "A": "200%",
+        "B": "250%",
+        "C": "300%",
+        "D": "400%"
+      },
+      "answer": null,
+      "deleted": true,
+      "explanation": {
+        "en": "PSC deleted this question. It is ambiguous and none of the options fits: if half the quantity is sold at double the cost price, that half earns 100% profit (SP = 2 × CP); measured against the cost of the whole quantity, the money received only equals the cost, i.e. 0% profit.",
+        "ml": "PSC ഈ ചോദ്യം റദ്ദാക്കി. ചോദ്യം അവ്യക്തമാണ്; ഒരു ഓപ്ഷനും ശരിയാകുന്നില്ല: പകുതി ഭാഗം വാങ്ങിയ വിലയുടെ ഇരട്ടിക്ക് വിറ്റാൽ ആ ഭാഗത്തിന് 100% ലാഭം (വിറ്റവില = 2 × വാങ്ങിയവില); മുഴുവൻ സാധനത്തിന്റെ വിലയുമായി താരതമ്യം ചെയ്താൽ കിട്ടുന്ന തുക മുതലിനു തുല്യം മാത്രം, അതായത് 0% ലാഭം."
+      },
+      "facts": [
+        {
+          "en": "Profit % = (SP − CP)/CP × 100. Selling at double the cost price always means 100% profit.",
+          "ml": "ലാഭശതമാനം = (വിറ്റവില − വാങ്ങിയവില)/വാങ്ങിയവില × 100. വാങ്ങിയ വിലയുടെ ഇരട്ടിക്ക് വിറ്റാൽ എപ്പോഴും 100% ലാഭം."
+        }
+      ],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "056-2025-M-A-059",
+      "number": 59,
+      "topic": "Mathematics – Average",
+      "question_ml": "വിരമിച്ച ഒമ്പത് പേരടങ്ങുന്ന ഒരു ഗ്രൂപ്പിന്റെ ശരാശരി പ്രായം 64 ആണ്. ഒരു അംഗം ഗ്രൂപ്പ് വിടുമ്പോൾ, ശരാശരി പ്രായം 62 ആയി കുറയുന്നു. എങ്കിൽ പോയ വ്യക്തിയുടെ പ്രായം എത്രയാണ്?",
+      "question_en": "The average age of a group of nine retired persons is 64. When one member leaves the group, the average age drops to 62. What is the age of the person who left?",
+      "options": {
+        "A": "68",
+        "B": "72",
+        "C": "74",
+        "D": "80"
+      },
+      "options_en": {
+        "A": "68",
+        "B": "72",
+        "C": "74",
+        "D": "80"
+      },
+      "answer": "D",
+      "deleted": false,
+      "explanation": {
+        "en": "Total of 9 = 9 × 64 = 576. Total of remaining 8 = 8 × 62 = 496. Person who left = 576 − 496 = 80.",
+        "ml": "9 പേരുടെ ആകെ = 9 × 64 = 576. ബാക്കി 8 പേരുടെ ആകെ = 8 × 62 = 496. പോയ ആളുടെ പ്രായം = 576 − 496 = 80."
+      },
+      "facts": [],
+      "memory_tip": {
+        "en": "Shortcut: old average + (members remaining × fall in average) = 64 + 8 × 2 = 80.",
+        "ml": "എളുപ്പവഴി: പഴയ ശരാശരി + (ബാക്കിയുള്ളവരുടെ എണ്ണം × ശരാശരിയിലെ കുറവ്) = 64 + 8 × 2 = 80."
+      },
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "056-2025-M-A-060",
+      "number": 60,
+      "topic": "Mathematics – Mensuration",
+      "question_ml": "5.25 മീറ്റർ നീളത്തിലും 5.10 മീറ്റർ വീതിയിലുമായി, ചതുരാകൃതിയിലുള്ള ഒരു തറ പൂർണ്ണമായും മൂടാൻ ആവശ്യമായ ഏറ്റവും കുറഞ്ഞ ചതുര ടൈലുകളുടെ എണ്ണം എത്രയാണ്?",
+      "question_en": "What is the minimum number of square tiles required to completely cover a rectangular floor measuring 5.25 m by 5.10 m?",
+      "options": {
+        "A": "1190",
+        "B": "1180",
+        "C": "1860",
+        "D": "None of these"
+      },
+      "options_en": {
+        "A": "1190",
+        "B": "1180",
+        "C": "1860",
+        "D": "None of these"
+      },
+      "answer": "D",
+      "deleted": false,
+      "explanation": {
+        "en": "The key gives D (None of these). Possible key error: the largest square tile that fits exactly has side HCF(525 cm, 510 cm) = 15 cm, giving (525/15) × (510/15) = 35 × 34 = 1190 tiles, which is option A.",
+        "ml": "ഉത്തരസൂചിക D (None of these) ആണ് നൽകുന്നത്. സൂചികയിൽ പിഴവുണ്ടാകാം: കൃത്യമായി യോജിക്കുന്ന ഏറ്റവും വലിയ ചതുര ടൈലിന്റെ വശം = HCF(525 സെ.മീ., 510 സെ.മീ.) = 15 സെ.മീ.; ടൈലുകളുടെ എണ്ണം = (525/15) × (510/15) = 35 × 34 = 1190, അതായത് ഓപ്ഷൻ A."
+      },
+      "facts": [
+        {
+          "en": "Method: minimum number of square tiles = area of floor ÷ (HCF of the sides)².",
+          "ml": "രീതി: ഏറ്റവും കുറഞ്ഞ ചതുര ടൈലുകളുടെ എണ്ണം = തറയുടെ വിസ്തീർണ്ണം ÷ (വശങ്ങളുടെ HCF)²."
+        }
+      ],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "needs_check",
+      "correct_answer": "A",
+      "correction": {
+        "en": "Convert to centimetres: 525 cm by 510 cm. The largest square tile that fits exactly has side HCF(525, 510) = 15 cm. Number of tiles = (525/15) x (510/15) = 35 x 34 = 1190, which is option A. PSC's key gives D.",
+        "ml": "സെന്റിമീറ്ററിൽ: 525 cm x 510 cm. കൃത്യമായി ചേരുന്ന ഏറ്റവും വലിയ ചതുര ടൈലിന്റെ വശം HCF(525, 510) = 15 cm. ടൈലുകളുടെ എണ്ണം = (525/15) x (510/15) = 35 x 34 = 1190, അതായത് ഓപ്ഷൻ A. PSC സൂചിക D നൽകുന്നു."
+      }
+    },
+    {
+      "id": "056-2025-M-A-061",
+      "number": 61,
+      "topic": "Mathematics – Linear Equations",
+      "question_ml": "ഒരു ക്ലാസ്സിലെ വിദ്യാർത്ഥികളെ തുല്യ നിരകളിൽ നിർത്തുന്നു. ഓരോ വരിയിലും 3 കുട്ടികൾ കൂടുതലാണെങ്കിൽ, ഒരു വരി കുറവായിരിക്കും. ഓരോ വരിയിലും 3 കുട്ടികൾ കുറവാണെങ്കിൽ, 2 വരികൾകൂടി ഉണ്ടാകും. അപ്പോൾ ക്ലാസ്സിലെ വിദ്യാർത്ഥികളുടെ എണ്ണം",
+      "question_en": "The students of a class are made to stand equally in rows. If 3 students are extra in each row, there would be 1 row less. If 3 students are less in a row, there would be 2 more rows. Then the number of students in the class would be",
+      "options": {
+        "A": "24",
+        "B": "36",
+        "C": "48",
+        "D": "72"
+      },
+      "options_en": {
+        "A": "24",
+        "B": "36",
+        "C": "48",
+        "D": "72"
+      },
+      "answer": "B",
+      "deleted": false,
+      "explanation": {
+        "en": "Let x students per row and y rows. (x + 3)(y − 1) = xy gives x = 3y − 3. (x − 3)(y + 2) = xy gives 2x − 3y = 6. Substituting: 6y − 6 − 3y = 6 → y = 4, x = 9. Students = 9 × 4 = 36.",
+        "ml": "ഒരു വരിയിൽ x കുട്ടികൾ, y വരികൾ എന്നിരിക്കട്ടെ. (x + 3)(y − 1) = xy → x = 3y − 3. (x − 3)(y + 2) = xy → 2x − 3y = 6. പകരം വെച്ചാൽ 6y − 6 − 3y = 6 → y = 4, x = 9. ആകെ = 9 × 4 = 36."
+      },
+      "facts": [
+        {
+          "en": "Check: 12 × 3 = 36 (one row less) and 6 × 6 = 36 (two rows more).",
+          "ml": "പരിശോധന: 12 × 3 = 36 (ഒരു വരി കുറവ്), 6 × 6 = 36 (രണ്ടു വരി കൂടുതൽ)."
+        }
+      ],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "056-2025-M-A-062",
+      "number": 62,
+      "topic": "Mathematics – Number System",
+      "question_ml": "85 × 87 × 89 × 91 × 95 × 96 നെ 100 കൊണ്ട് ഹരിക്കുമ്പോൾ ശിഷ്ടം എത്രയാണ്?",
+      "question_en": "What is the remainder when 85 × 87 × 89 × 91 × 95 × 96 is divided by 100?",
+      "options": {
+        "A": "0",
+        "B": "1",
+        "C": "2",
+        "D": "4"
+      },
+      "options_en": {
+        "A": "0",
+        "B": "1",
+        "C": "2",
+        "D": "4"
+      },
+      "answer": "A",
+      "deleted": false,
+      "explanation": {
+        "en": "100 = 2² × 5². 85 and 95 each give a factor 5 (so 5²), and 96 = 2⁵ × 3 gives 2². The product is a multiple of 100, so the remainder is 0.",
+        "ml": "100 = 2² × 5². 85-ഉം 95-ഉം ഓരോ 5 ഘടകം തരുന്നു (5²), 96 = 2⁵ × 3 ൽ 2² ഉണ്ട്. ഗുണനഫലം 100-ന്റെ ഗുണിതമാണ്; ശിഷ്ടം 0."
+      },
+      "facts": [],
+      "memory_tip": {
+        "en": "Look for enough 2s and 5s first: if the product has 2² and 5², the last two digits are 00.",
+        "ml": "ആദ്യം 2-ന്റെയും 5-ന്റെയും ഘടകങ്ങൾ നോക്കുക: 2²-ഉം 5²-ഉം ഉണ്ടെങ്കിൽ അവസാന രണ്ടക്കം 00."
+      },
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "056-2025-M-A-063",
+      "number": 63,
+      "topic": "Mathematics – Number System",
+      "question_ml": "ABC, DEF എന്നീ രണ്ട് മൂന്നക്ക സംഖ്യകളിൽ A, B, C, D, E, F എന്നിവ വ്യത്യസ്തമായ പൂജ്യമല്ലാത്ത അക്കങ്ങൾ ആണ്, കൂടാതെ ABC + DEF = 1111, എങ്കിൽ A + B + C + D + E + F ന്റെ മൂല്യം എന്താണ്?",
+      "question_en": "If ABC and DEF are both 3-digit numbers such that A, B, C, D, E and F are distinct non-zero digits such that ABC + DEF = 1111, then what is the value of A + B + C + D + E + F",
+      "options": {
+        "A": "28",
+        "B": "29",
+        "C": "30",
+        "D": "31"
+      },
+      "options_en": {
+        "A": "28",
+        "B": "29",
+        "C": "30",
+        "D": "31"
+      },
+      "answer": "D",
+      "deleted": false,
+      "explanation": {
+        "en": "Units: C + F ends in 1 and cannot be 1 (non-zero distinct digits), so C + F = 11, carry 1. Tens: B + E + 1 = 11 → B + E = 10, carry 1. Hundreds: A + D + 1 = 11 → A + D = 10. Total = 11 + 10 + 10 = 31.",
+        "ml": "ഒറ്റയുടെ സ്ഥാനം: C + F അവസാനിക്കുന്നത് 1-ൽ; 1 ആകാൻ കഴിയില്ല, അതിനാൽ C + F = 11, ശേഷിപ്പ് 1. പത്ത്: B + E + 1 = 11 → B + E = 10. നൂറ്: A + D + 1 = 11 → A + D = 10. ആകെ = 11 + 10 + 10 = 31."
+      },
+      "facts": [
+        {
+          "en": "Example: 124 + 987 = 1111; 1 + 2 + 4 + 9 + 8 + 7 = 31.",
+          "ml": "ഉദാഹരണം: 124 + 987 = 1111; 1 + 2 + 4 + 9 + 8 + 7 = 31."
+        }
+      ],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "056-2025-M-A-064",
+      "number": 64,
+      "topic": "Reasoning – Clock",
+      "question_ml": "കൃത്യമായ ഒരു ക്ലോക്ക് രാവിലെ 8 മണി കാണിക്കുന്നു. ഉച്ചകഴിഞ്ഞ് 2 മണി കാണിക്കുമ്പോൾ മണിക്കൂർ സൂചി എത്ര ഡിഗ്രി കറങ്ങും?",
+      "question_en": "An accurate clock shows 8 O' clock in the morning. Through how many degrees will the hour hand rotate when the clock shows 2 O'clock in the afternoon?",
+      "options": {
+        "A": "144°",
+        "B": "150°",
+        "C": "168°",
+        "D": "180°"
+      },
+      "options_en": {
+        "A": "144°",
+        "B": "150°",
+        "C": "168°",
+        "D": "180°"
+      },
+      "answer": "D",
+      "deleted": false,
+      "explanation": {
+        "en": "8 a.m. to 2 p.m. is 6 hours. The hour hand moves 30° per hour: 6 × 30° = 180°.",
+        "ml": "രാവിലെ 8 മുതൽ ഉച്ചകഴിഞ്ഞ് 2 വരെ 6 മണിക്കൂർ. മണിക്കൂർ സൂചി ഒരു മണിക്കൂറിൽ 30° നീങ്ങും: 6 × 30° = 180°."
+      },
+      "facts": [
+        {
+          "en": "Hour hand: 30° per hour, 0.5° per minute. Minute hand: 6° per minute.",
+          "ml": "മണിക്കൂർ സൂചി: മണിക്കൂറിൽ 30°, മിനിറ്റിൽ 0.5°. മിനിറ്റ് സൂചി: മിനിറ്റിൽ 6°."
+        }
+      ],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "056-2025-M-A-065",
+      "number": 65,
+      "topic": "Reasoning – Clock",
+      "question_ml": "ഒരു ക്ലോക്കിൽ 5 മണിയടിക്കാൻ 8 സെക്കന്റ് എടുക്കും. അതേ ക്ലോക്കിൽ 10 മണിയടിക്കാൻ എത്ര സെക്കന്റ് എടുക്കും?",
+      "question_en": "It takes 8 seconds for a clock to strike 5. How many seconds does it take for the same clock to strike 10?",
+      "options": {
+        "A": "16",
+        "B": "8",
+        "C": "18",
+        "D": "10"
+      },
+      "options_en": {
+        "A": "16",
+        "B": "8",
+        "C": "18",
+        "D": "10"
+      },
+      "answer": "C",
+      "deleted": false,
+      "explanation": {
+        "en": "5 strikes have 4 gaps: 8 ÷ 4 = 2 s per gap. 10 strikes have 9 gaps: 9 × 2 = 18 s.",
+        "ml": "5 അടികൾക്കിടയിൽ 4 ഇടവേളകൾ: 8 ÷ 4 = 2 സെക്കന്റ്. 10 അടികൾക്കിടയിൽ 9 ഇടവേളകൾ: 9 × 2 = 18 സെക്കന്റ്."
+      },
+      "facts": [],
+      "memory_tip": {
+        "en": "Count the gaps, not the strikes: n strikes → (n − 1) gaps. 16 is the trap.",
+        "ml": "അടികളല്ല, ഇടവേളകൾ എണ്ണുക: n അടി → (n − 1) ഇടവേള. 16 കെണിയാണ്."
+      },
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "056-2025-M-A-066",
+      "number": 66,
+      "topic": "Reasoning – Ranking",
+      "question_ml": "ഒരു ക്യൂ തുടങ്ങുമ്പോൾ നിങ്ങൾ രണ്ടു അറ്റത്തുനിന്നും 9-ാമത്തെ വ്യക്തിയാണ് എങ്കിൽ ആ ക്യൂവിൽ ആകെ എത്ര പേരുണ്ട്?",
+      "question_en": "If you are the 9th person from either end of a queue, how many people are there in that queue?",
+      "options": {
+        "A": "10",
+        "B": "19",
+        "C": "17",
+        "D": "18"
+      },
+      "options_en": {
+        "A": "10",
+        "B": "19",
+        "C": "17",
+        "D": "18"
+      },
+      "answer": "C",
+      "deleted": false,
+      "explanation": {
+        "en": "Total = position from front + position from back − 1 = 9 + 9 − 1 = 17 (8 people on each side of you).",
+        "ml": "ആകെ = മുന്നിൽ നിന്നുള്ള സ്ഥാനം + പിന്നിൽ നിന്നുള്ള സ്ഥാനം − 1 = 9 + 9 − 1 = 17 (നിങ്ങളുടെ ഇരുവശത്തും 8 പേർ വീതം)."
+      },
+      "facts": [],
+      "memory_tip": {
+        "en": "Subtract 1 because you are counted from both ends.",
+        "ml": "രണ്ടറ്റത്തുനിന്നും നിങ്ങളെ എണ്ണുന്നതിനാൽ 1 കുറയ്ക്കുക."
+      },
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "056-2025-M-A-067",
+      "number": 67,
+      "topic": "Reasoning – Number Counting",
+      "question_ml": "ആദ്യ 100 എണ്ണൽ സംഖ്യകൾ എഴുതിയാൽ 8 എത്ര തവണ ആവർത്തിക്കും?",
+      "question_en": "If you write down the first 100 natural numbers, how many times will 8 be repeated?",
+      "options": {
+        "A": "10",
+        "B": "8",
+        "C": "19",
+        "D": "20"
+      },
+      "options_en": {
+        "A": "10",
+        "B": "8",
+        "C": "19",
+        "D": "20"
+      },
+      "answer": "C",
+      "deleted": false,
+      "explanation": {
+        "en": "The key gives 19, the number of numbers from 1 to 100 that contain the digit 8: 8, 18, 28, 38, 48, 58, 68, 78, 98 (9) plus 80–89 (10). Possible key error: if every written digit 8 is counted, 88 has two 8s, giving 10 (units place) + 10 (tens place) = 20 (option D).",
+        "ml": "1 മുതൽ 100 വരെ 8 എന്ന അക്കം ഉള്ള സംഖ്യകളുടെ എണ്ണമായ 19 ആണ് ഉത്തരസൂചിക നൽകുന്നത്: 8, 18, 28, 38, 48, 58, 68, 78, 98 (9) കൂടാതെ 80–89 (10). സൂചികയിൽ പിഴവുണ്ടാകാം: എഴുതുന്ന ഓരോ 8-ഉം എണ്ണിയാൽ 88-ൽ രണ്ട് 8 ഉണ്ട്; ഒറ്റയുടെ സ്ഥാനത്ത് 10 + പത്തിന്റെ സ്ഥാനത്ത് 10 = 20 (ഓപ്ഷൻ D)."
+      },
+      "facts": [
+        {
+          "en": "For any non-zero digit 1–9 written from 1 to 100, the digit appears 20 times (digit 1 appears 21 times because of 100).",
+          "ml": "1 മുതൽ 100 വരെ എഴുതുമ്പോൾ 1–9 വരെയുള്ള ഏത് അക്കവും 20 തവണ വരും (100 കാരണം 1 എന്ന അക്കം 21 തവണ)."
+        }
+      ],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "needs_check",
+      "correct_answer": "D",
+      "correction": {
+        "en": "In the units place, 8 appears in 8, 18, 28, ..., 98, which is 10 times. In the tens place, it appears in 80 to 89, another 10 times. The number 88 has two 8s, so the digit is written 20 times in all. 19 counts the numbers that contain an 8, not the times the digit is written. PSC's key gives C.",
+        "ml": "ഒറ്റയുടെ സ്ഥാനത്ത് 8, 18, 28, ..., 98 എന്നിങ്ങനെ 10 തവണ. പത്തിന്റെ സ്ഥാനത്ത് 80 മുതൽ 89 വരെ വീണ്ടും 10 തവണ. 88-ൽ രണ്ട് 8 ഉള്ളതിനാൽ ആകെ 20 തവണ. 19 എന്നത് 8 അടങ്ങിയ സംഖ്യകളുടെ എണ്ണമാണ്, അക്കം എഴുതുന്ന തവണകളല്ല. PSC സൂചിക C നൽകുന्നു."
+      }
+    },
+    {
+      "id": "056-2025-M-A-068",
+      "number": 68,
+      "topic": "Reasoning – Odd One Out",
+      "question_ml": "ഇതിൽ കൂട്ടത്തിൽ കൂടാത്ത സംഖ്യയേത്?\n253, 136, 352, 460, 324, 631, 244",
+      "question_en": "Find the odd man out\n253, 136, 352, 460, 324, 631, 244",
+      "options": {
+        "A": "136",
+        "B": "324",
+        "C": "352",
+        "D": "631"
+      },
+      "options_en": {
+        "A": "136",
+        "B": "324",
+        "C": "352",
+        "D": "631"
+      },
+      "answer": null,
+      "deleted": true,
+      "explanation": {
+        "en": "PSC deleted this question, probably because more than one rule can be applied to the list. By digit sum, every number except 324 adds up to 10 (2+5+3, 1+3+6, 3+5+2, 4+6+0, 6+3+1, 2+4+4), while 3+2+4 = 9, so 324 is the usual intended answer.",
+        "ml": "ഒന്നിലധികം നിയമങ്ങൾ ബാധകമാക്കാൻ കഴിയുന്നതിനാലാകാം PSC ഈ ചോദ്യം റദ്ദാക്കിയത്. അക്കങ്ങളുടെ തുക നോക്കിയാൽ 324 ഒഴികെ എല്ലാം 10 ആണ് (2+5+3, 1+3+6, 3+5+2, 4+6+0, 6+3+1, 2+4+4); 3+2+4 = 9. അതിനാൽ 324 ആണ് സാധാരണ ഉദ്ദേശിക്കുന്ന ഉത്തരം."
+      },
+      "facts": [
+        {
+          "en": "In odd-one-out number questions, check digit sum, digit product, divisibility and perfect squares/cubes first.",
+          "ml": "കൂട്ടത്തിൽ കൂടാത്ത സംഖ്യ ചോദ്യങ്ങളിൽ ആദ്യം അക്കത്തുക, അക്കഗുണനഫലം, ഹരണക്ഷമത, പൂർണ്ണവർഗ്ഗം/ഘനം എന്നിവ നോക്കുക."
+        }
+      ],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "056-2025-M-A-069",
+      "number": 69,
+      "topic": "Mathematics – Fractions",
+      "question_ml": "ടാങ്കിന്റെ 1/4 ഭാഗത്തിൽ 135 ലിറ്റർ വെള്ളം ഉൾക്കൊള്ളാൻ കഴിയും. 180 ലിറ്റർ വെള്ളം ഉണ്ടെങ്കിൽ ടാങ്കിന്റെ എത്ര ഭാഗമാണ് നിറഞ്ഞിരിക്കുന്നത്?",
+      "question_en": "1/4 of a tank holds 135 litres of water. What part of the tank is full if it contains 180 litres of water?",
+      "options": {
+        "A": "1/6",
+        "B": "1/3",
+        "C": "2/3",
+        "D": "2/5"
+      },
+      "options_en": {
+        "A": "1/6",
+        "B": "1/3",
+        "C": "2/3",
+        "D": "2/5"
+      },
+      "answer": "B",
+      "deleted": false,
+      "explanation": {
+        "en": "Full tank = 135 × 4 = 540 litres. 180/540 = 1/3.",
+        "ml": "മുഴുവൻ ടാങ്ക് = 135 × 4 = 540 ലിറ്റർ. 180/540 = 1/3."
+      },
+      "facts": [],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "056-2025-M-A-070",
+      "number": 70,
+      "topic": "Reasoning – Number Series",
+      "question_ml": "ശ്രേണിയിലെ അടുത്ത സംഖ്യ കണ്ടെത്തുക\n1, 6, 13, 24, 41, ?",
+      "question_en": "Find the next number in the sequence : 1, 6, 13, 24, 41, ?",
+      "options": {
+        "A": "77",
+        "B": "62",
+        "C": "66",
+        "D": "61"
+      },
+      "options_en": {
+        "A": "77",
+        "B": "62",
+        "C": "66",
+        "D": "61"
+      },
+      "answer": "C",
+      "deleted": false,
+      "explanation": {
+        "en": "Differences: 5, 7, 11, 17; their differences are 2, 4, 6, so the next is 8. Next difference = 17 + 8 = 25, and 41 + 25 = 66.",
+        "ml": "വ്യത്യാസങ്ങൾ: 5, 7, 11, 17; ഇവയുടെ വ്യത്യാസം 2, 4, 6, അടുത്തത് 8. അടുത്ത വ്യത്യാസം = 17 + 8 = 25; 41 + 25 = 66."
+      },
+      "facts": [],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "056-2025-M-A-071",
+      "number": 71,
+      "topic": "English Grammar – Question Forms",
+      "question_ml": "__________ supposed to complete these assignments by afternoon?",
+      "statements": [
+        "(i) Should I",
+        "(ii) Aren't I",
+        "(iii) Am I"
+      ],
+      "options": {
+        "A": "Only (i)",
+        "B": "Only (ii)",
+        "C": "Both (ii) and (iii)",
+        "D": "Only (iii)"
+      },
+      "answer": "C",
+      "deleted": false,
+      "explanation": {
+        "en": "Answer C: 'Both (ii) and (iii)' — 'Supposed to' follows the verb be: 'Am I supposed to…?' and the negative 'Aren't I supposed to…?' are both correct. 'Should I supposed to' is wrong (it would need 'Should I be supposed…', which is not idiomatic).",
+        "ml": "ഉത്തരം C: 'Both (ii) and (iii)' — 'Supposed to' വരുന്നത് be ക്രിയയ്ക്കൊപ്പമാണ്: 'Am I supposed to…?', നിഷേധരൂപം 'Aren't I supposed to…?' രണ്ടും ശരി. 'Should I supposed to' തെറ്റാണ്."
+      },
+      "facts": [
+        {
+          "en": "'Aren't I' is the accepted negative question form of 'am I' ('amn't I' is non-standard).",
+          "ml": "'am I' യുടെ അംഗീകൃത നിഷേധ ചോദ്യരൂപം 'Aren't I' ആണ് ('amn't I' സാധാരണ ഉപയോഗത്തിലില്ല)."
+        }
+      ],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "056-2025-M-A-072",
+      "number": 72,
+      "topic": "English Grammar – Prepositions",
+      "question_ml": "Students are advised to refrain _________ bad company.",
+      "options": {
+        "A": "of",
+        "B": "against",
+        "C": "for",
+        "D": "from"
+      },
+      "answer": "D",
+      "deleted": false,
+      "explanation": {
+        "en": "'Refrain' always takes 'from': refrain from doing something.",
+        "ml": "'Refrain' എന്ന ക്രിയയോടൊപ്പം എപ്പോഴും 'from' വരും: refrain from doing something."
+      },
+      "facts": [
+        {
+          "en": "Similar verbs with 'from': abstain from, desist from, prevent from, prohibit from.",
+          "ml": "'from' എടുക്കുന്ന സമാന ക്രിയകൾ: abstain from, desist from, prevent from, prohibit from."
+        }
+      ],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "056-2025-M-A-073",
+      "number": 73,
+      "topic": "English Grammar – Question Tags",
+      "question_ml": "A few workers participated in the strike, _________?",
+      "options": {
+        "A": "did they",
+        "B": "didn't they",
+        "C": "will they",
+        "D": "isn't it"
+      },
+      "answer": "B",
+      "deleted": false,
+      "explanation": {
+        "en": "'A few' is positive in meaning (some workers did take part), so the tag is negative: 'didn't they?'. The verb is past simple, so the auxiliary is 'did'.",
+        "ml": "'A few' ന് അനുകൂല അർത്ഥമാണ് (കുറച്ചുപേർ പങ്കെടുത്തു); അതിനാൽ ടാഗ് നിഷേധമാകും: 'didn't they?'. ക്രിയ past simple ആയതിനാൽ 'did'."
+      },
+      "facts": [
+        {
+          "en": "'Few' (without 'a') is negative in meaning, so it takes a positive tag: 'Few workers participated, did they?'",
+          "ml": "'a' ഇല്ലാത്ത 'Few' നിഷേധ അർത്ഥമാണ്; അതിന് അനുകൂല ടാഗ്: 'Few workers participated, did they?'"
+        }
+      ],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "056-2025-M-A-074",
+      "number": 74,
+      "topic": "English Grammar – Reported Speech",
+      "question_ml": "\"Where is the bus stand?\" said the young man. (Change into indirect speech).",
+      "options": {
+        "A": "The young man enquired where was the bus stand.",
+        "B": "The young man asked for the bus stand.",
+        "C": "The young man wanted to know where the bus stand was.",
+        "D": "The young man enquired about the bus stand."
+      },
+      "answer": "C",
+      "deleted": false,
+      "explanation": {
+        "en": "Answer C: 'The young man wanted to know where the bus stand was.' — In reported questions the word order becomes a statement (subject before verb) and the tense shifts back: 'where the bus stand was'. Option A keeps question order ('where was'), so it is wrong.",
+        "ml": "ഉത്തരം C: 'The young man wanted to know where the bus stand was.' — പരോക്ഷ ആഖ്യാനത്തിൽ ചോദ്യം വാക്യക്രമത്തിലാകും (കർത്താവ് ക്രിയയ്ക്കു മുമ്പ്), കാലം പിന്നോട്ടു മാറും: 'where the bus stand was'. ഓപ്ഷൻ A ചോദ്യക്രമം ('where was') നിലനിർത്തുന്നതിനാൽ തെറ്റാണ്."
+      },
+      "facts": [
+        {
+          "en": "Options B and D change the meaning: he did not ask 'for' the bus stand, he asked where it was.",
+          "ml": "ഓപ്ഷൻ B, D അർത്ഥം മാറ്റുന്നു: ബസ് സ്റ്റാൻഡ് എവിടെയാണ് എന്നാണ് ചോദിച്ചത്."
+        }
+      ],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "056-2025-M-A-075",
+      "number": 75,
+      "topic": "English Grammar – Adverb Order",
+      "question_ml": "The singer performed __________.",
+      "options": {
+        "A": "at the concert for two hours melodiously.",
+        "B": "melodiously for two hours at the concert.",
+        "C": "for two hours melodiously at the concert.",
+        "D": "melodiously at the concert for two hours."
+      },
+      "answer": "D",
+      "deleted": false,
+      "explanation": {
+        "en": "Answer D: 'melodiously at the concert for two hours.' — The usual order of adverbials after the verb is Manner → Place → Time (MPT): melodiously (manner) at the concert (place) for two hours (time).",
+        "ml": "ഉത്തരം D: 'melodiously at the concert for two hours.' — ക്രിയയ്ക്കു ശേഷം ക്രിയാവിശേഷണങ്ങളുടെ സാധാരണ ക്രമം: രീതി → സ്ഥലം → സമയം (MPT): melodiously (രീതി) at the concert (സ്ഥലം) for two hours (സമയം)."
+      },
+      "facts": [],
+      "memory_tip": {
+        "en": "MPT: Manner, Place, Time.",
+        "ml": "MPT: Manner, Place, Time (രീതി, സ്ഥലം, സമയം)."
+      },
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "056-2025-M-A-076",
+      "number": 76,
+      "topic": "English Grammar – Conjunctions",
+      "question_ml": "I expressed my strong desire to learn _________ kayaking ________ canoeing to know the differences.",
+      "options": {
+        "A": "either…or",
+        "B": "neither…nor",
+        "C": "both…and",
+        "D": "such…that"
+      },
+      "answer": "C",
+      "deleted": false,
+      "explanation": {
+        "en": "To know the differences, the speaker must learn both sports, so the correlative pair is 'both…and'.",
+        "ml": "വ്യത്യാസം അറിയാൻ രണ്ടും പഠിക്കണം; അതിനാൽ 'both…and'."
+      },
+      "facts": [
+        {
+          "en": "'Either…or' chooses one of two; 'neither…nor' rejects both; 'such…that' shows result.",
+          "ml": "'Either…or' രണ്ടിൽ ഒന്ന്; 'neither…nor' രണ്ടും അല്ല; 'such…that' ഫലം കാണിക്കുന്നു."
+        }
+      ],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "056-2025-M-A-077",
+      "number": 77,
+      "topic": "English Grammar – Sentence Correction",
+      "question_ml": "There are no less than fifty packets of noodles in the carton. (Correct the sentence)",
+      "options": {
+        "A": "There are not less than fifty packets of noodles in the carton.",
+        "B": "There are no fewer than fifty packets of noodles in the carton.",
+        "C": "There are not few than fifty packets of noodles in the carton.",
+        "D": "There are not lesser than fifty packets of noodles in the carton."
+      },
+      "answer": "B",
+      "deleted": false,
+      "explanation": {
+        "en": "Answer B: 'There are no fewer than fifty packets of noodles in the carton.' — 'Packets' is a countable plural noun, so 'fewer' is used, not 'less': 'no fewer than fifty packets'.",
+        "ml": "ഉത്തരം B: 'There are no fewer than fifty packets of noodles in the carton.' — 'Packets' എണ്ണാവുന്ന ബഹുവചന നാമമാണ്; അതിനാൽ 'less' അല്ല, 'fewer': 'no fewer than fifty packets'."
+      },
+      "facts": [
+        {
+          "en": "'Less' is for uncountable nouns (less water, less time); 'lesser' is an adjective meaning 'smaller in importance'.",
+          "ml": "'Less' എണ്ണാൻ കഴിയാത്തവയ്ക്ക് (less water, less time); 'lesser' = പ്രാധാന്യം കുറഞ്ഞ."
+        }
+      ],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "056-2025-M-A-078",
+      "number": 78,
+      "topic": "English Grammar – Tenses",
+      "question_ml": "Next year, I __________ guitar for twenty years.",
+      "options": {
+        "A": "will play",
+        "B": "will have been playing",
+        "C": "will have been played",
+        "D": "will not be playing"
+      },
+      "answer": "B",
+      "deleted": false,
+      "explanation": {
+        "en": "An action continuing up to a point in the future, with a duration ('for twenty years'), takes the future perfect continuous: 'will have been playing'.",
+        "ml": "ഭാവിയിലെ ഒരു സമയം വരെ തുടരുന്ന പ്രവൃത്തി, കാലദൈർഘ്യത്തോടെ ('for twenty years'), future perfect continuous: 'will have been playing'."
+      },
+      "facts": [
+        {
+          "en": "'Will have been played' is passive and does not fit an active subject 'I'.",
+          "ml": "'Will have been played' കർമ്മണിയാണ്; 'I' എന്ന കർത്താവിനോട് ചേരില്ല."
+        }
+      ],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "056-2025-M-A-079",
+      "number": 79,
+      "topic": "English Grammar – Voice",
+      "question_ml": "Are we not going to finish the lesson today? (Change into Passive voice)",
+      "options": {
+        "A": "Is the lesson going to be finished by us today?",
+        "B": "Will the lesson be finished today by us?",
+        "C": "We are not going to finish the lesson today.",
+        "D": "Will we finish the lesson today?"
+      },
+      "answer": "A",
+      "deleted": false,
+      "explanation": {
+        "en": "Answer A: 'Is the lesson going to be finished by us today?' — 'Are we going to finish…' becomes 'Is the lesson going to be finished by us…'. Option A keeps the 'going to' structure and the question form; strictly the passive of the negative question would be 'Is the lesson not going to be finished by us today?', but A is the closest option given.",
+        "ml": "ഉത്തരം A: 'Is the lesson going to be finished by us today?' — 'Are we going to finish…' കർമ്മണിയിൽ 'Is the lesson going to be finished by us…' ആകും. ഓപ്ഷൻ A 'going to' ഘടനയും ചോദ്യരൂപവും നിലനിർത്തുന്നു. കൃത്യമായി നിഷേധചോദ്യത്തിന്റെ കർമ്മണി 'Is the lesson not going to be finished by us today?' ആണ്; നൽകിയ ഓപ്ഷനുകളിൽ ഏറ്റവും അടുത്തത് A."
+      },
+      "facts": [
+        {
+          "en": "Option B changes 'going to' into 'will'; C and D are active sentences.",
+          "ml": "ഓപ്ഷൻ B 'going to' നെ 'will' ആക്കുന്നു; C, D കർത്തരി വാക്യങ്ങളാണ്."
+        }
+      ],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "056-2025-M-A-080",
+      "number": 80,
+      "topic": "English Grammar – Sentence Correction",
+      "question_ml": "His teacher tried at correct him by giving valuable advices. (Correct the sentence)",
+      "options": {
+        "A": "His teacher tried to correct him by giving valuable advices.",
+        "B": "His teacher tried to correct him by giving valuable advises.",
+        "C": "His teacher tried to correct him by giving valuable advice.",
+        "D": "His teacher tried at correct him by giving valuable advices."
+      },
+      "answer": "C",
+      "deleted": false,
+      "explanation": {
+        "en": "Answer C: 'His teacher tried to correct him by giving valuable advice.' — Two errors: 'tried at correct' should be 'tried to correct' (to-infinitive), and 'advice' is uncountable, so it has no plural 'advices'.",
+        "ml": "ഉത്തരം C: 'His teacher tried to correct him by giving valuable advice.' — രണ്ടു പിഴവുകൾ: 'tried at correct' എന്നത് 'tried to correct' ആകണം; 'advice' എണ്ണാൻ കഴിയാത്ത നാമമായതിനാൽ 'advices' എന്ന ബഹുവചനമില്ല."
+      },
+      "facts": [
+        {
+          "en": "'Advise' (with s) is the verb; 'advice' is the noun. Other uncountable nouns: information, furniture, luggage, news.",
+          "ml": "'Advise' ക്രിയയാണ്; 'advice' നാമം. എണ്ണാൻ കഴിയാത്ത മറ്റു നാമങ്ങൾ: information, furniture, luggage, news."
+        }
+      ],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "056-2025-M-A-081",
+      "number": 81,
+      "topic": "English Vocabulary – Word Usage",
+      "question_ml": "Yesterday Tim parked in a restricted area and the police _________ his truck. (Choose the word that best completes the sentence)",
+      "options": {
+        "A": "impounded",
+        "B": "imprisoned",
+        "C": "impaled",
+        "D": "interned"
+      },
+      "answer": "A",
+      "deleted": false,
+      "explanation": {
+        "en": "Answer A: 'impounded' — To 'impound' is to seize and hold property, such as a vehicle, by legal authority.",
+        "ml": "ഉത്തരം A: 'impounded' — നിയമാധികാരത്തോടെ വാഹനം പോലുള്ള വസ്തു പിടിച്ചെടുത്ത് സൂക്ഷിക്കുന്നതാണ് 'impound'."
+      },
+      "facts": [
+        {
+          "en": "Imprison = put a person in jail; impale = pierce with a sharp object; intern = confine people (e.g. enemy nationals) during war.",
+          "ml": "Imprison = ആളെ ജയിലിലടയ്ക്കുക; impale = കൂർത്ത വസ്തുകൊണ്ട് തുളയ്ക്കുക; intern = യുദ്ധകാലത്ത് ആളുകളെ തടവിൽ വയ്ക്കുക."
+        }
+      ],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "056-2025-M-A-082",
+      "number": 82,
+      "topic": "English Vocabulary – Idioms",
+      "question_ml": "I was _________ when they rang up and informed that I had won a lottery. (Choose the correct idiom)",
+      "options": {
+        "A": "flying off the handle",
+        "B": "on cloud nine",
+        "C": "at loggerheads",
+        "D": "red in the face"
+      },
+      "answer": "B",
+      "deleted": false,
+      "explanation": {
+        "en": "'On cloud nine' means extremely happy, which fits winning a lottery.",
+        "ml": "'On cloud nine' = അത്യധികം സന്തോഷത്തിൽ; ലോട്ടറി അടിച്ച സാഹചര്യത്തിന് ചേരും."
+      },
+      "facts": [
+        {
+          "en": "Fly off the handle = lose one's temper; at loggerheads = in strong disagreement; red in the face = embarrassed or angry.",
+          "ml": "Fly off the handle = പെട്ടെന്ന് ദേഷ്യപ്പെടുക; at loggerheads = കടുത്ത അഭിപ്രായഭിന്നതയിൽ; red in the face = ലജ്ജിച്ച് / ദേഷ്യത്തിൽ."
+        }
+      ],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "056-2025-M-A-083",
+      "number": 83,
+      "topic": "English Vocabulary – One Word Substitution",
+      "question_ml": "It was her first appearance in public as a performer in Bollywood movies. (Give one word for the words in italics)",
+      "options": {
+        "A": "Culmination",
+        "B": "Omnipresence",
+        "C": "Debut",
+        "D": "Masterpiece"
+      },
+      "answer": "C",
+      "deleted": false,
+      "explanation": {
+        "en": "A performer's first public appearance is a 'debut'. (The phrase 'first appearance in public as a performer' is in italics in the paper.)",
+        "ml": "ഒരു കലാകാരന്റെ ആദ്യ പൊതുപ്രകടനമാണ് 'debut'. (ചോദ്യത്തിൽ 'first appearance in public as a performer' ഇറ്റാലിക്സിലാണ്.)"
+      },
+      "facts": [
+        {
+          "en": "Culmination = the highest point or final stage; omnipresence = being present everywhere; masterpiece = an outstanding work.",
+          "ml": "Culmination = പാരമ്യം / അന്തിമഘട്ടം; omnipresence = സർവ്വവ്യാപിത്വം; masterpiece = മികച്ച സൃഷ്ടി."
+        }
+      ],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "056-2025-M-A-084",
+      "number": 84,
+      "topic": "English Vocabulary – Antonyms",
+      "question_ml": "The company celebrated the accomplishment of all their goals. (Choose the antonym of the underlined word)",
+      "options": {
+        "A": "Failure",
+        "B": "Fruition",
+        "C": "Execution",
+        "D": "Debacle"
+      },
+      "answer": null,
+      "deleted": true,
+      "explanation": {
+        "en": "PSC deleted this question, most likely because two options are antonyms of 'accomplishment' (the underlined word): 'failure' and 'debacle' (a sudden, complete failure). 'Fruition' and 'execution' are near-synonyms.",
+        "ml": "'Accomplishment' (അടിവരയിട്ട വാക്ക്) ന്റെ വിപരീതമായി രണ്ട് ഓപ്ഷനുകൾ ('failure', 'debacle' = പൂർണ്ണ പരാജയം) ശരിയാകുന്നതിനാലാകാം PSC ഈ ചോദ്യം റദ്ദാക്കിയത്. 'Fruition', 'execution' എന്നിവ സമാനാർത്ഥമുള്ളവയാണ്."
+      },
+      "facts": [
+        {
+          "en": "Fruition = realisation of a plan or hope ('the project came to fruition').",
+          "ml": "Fruition = ഒരു പദ്ധതിയോ പ്രതീക്ഷയോ യാഥാർത്ഥ്യമാകൽ ('the project came to fruition')."
+        }
+      ],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "056-2025-M-A-085",
+      "number": 85,
+      "topic": "English Vocabulary – Synonyms",
+      "question_ml": "The weather is suitable for sowing seeds. (Choose a similar word for the underlined word)",
+      "options": {
+        "A": "congenital",
+        "B": "congenial",
+        "C": "contagious",
+        "D": "converse"
+      },
+      "answer": "B",
+      "deleted": false,
+      "explanation": {
+        "en": "'Congenial' means pleasant or suitable (congenial weather, a congenial climate), so it is the synonym of 'suitable' (the underlined word).",
+        "ml": "'Congenial' = അനുകൂലമായ, ഇണങ്ങുന്ന (congenial weather); അടിവരയിട്ട 'suitable' എന്നതിന്റെ സമാനപദം."
+      },
+      "facts": [
+        {
+          "en": "Congenital = present from birth; contagious = spreading by contact; converse = opposite, or to talk.",
+          "ml": "Congenital = ജന്മനാ ഉള്ള; contagious = സമ്പർക്കത്തിലൂടെ പകരുന്ന; converse = വിപരീതം / സംസാരിക്കുക."
+        }
+      ],
+      "memory_tip": {
+        "en": "Congenital vs congenial: 'genital' relates to birth; 'genial' means friendly.",
+        "ml": "Congenital / congenial: 'genital' ജനനവുമായി; 'genial' സൗഹൃദപരം."
+      },
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "056-2025-M-A-086",
+      "number": 86,
+      "topic": "English Vocabulary – Spelling",
+      "question_ml": "Choose the word that is spelled incorrectly.",
+      "options": {
+        "A": "Bureaucrat",
+        "B": "Entrepreuneur",
+        "C": "Intelligentsia",
+        "D": "Septuagenarian"
+      },
+      "answer": "B",
+      "deleted": false,
+      "explanation": {
+        "en": "Answer B: 'Entrepreuneur' — The correct spelling is 'entrepreneur' (entre-pre-neur); option B adds an extra 'u'.",
+        "ml": "ഉത്തരം B: 'Entrepreuneur' — ശരിയായ സ്പെല്ലിംഗ് 'entrepreneur' (entre-pre-neur); ഓപ്ഷൻ B-യിൽ ഒരു 'u' കൂടുതലാണ്."
+      },
+      "facts": [
+        {
+          "en": "Septuagenarian = a person aged 70–79; octogenarian 80–89; nonagenarian 90–99.",
+          "ml": "Septuagenarian = 70–79 വയസ്സുള്ളയാൾ; octogenarian 80–89; nonagenarian 90–99."
+        }
+      ],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "056-2025-M-A-087",
+      "number": 87,
+      "topic": "English Vocabulary – Foreign Phrases",
+      "question_ml": "\"respondez s'il vous plait\" means __________.",
+      "options": {
+        "A": "Please serve on a silver plate",
+        "B": "Peace be with you",
+        "C": "You should be responsible",
+        "D": "Answer please"
+      },
+      "answer": "D",
+      "deleted": false,
+      "explanation": {
+        "en": "Answer D: 'Answer please' — 'Répondez s'il vous plaît' is French for 'please reply'; it is abbreviated RSVP on invitations.",
+        "ml": "ഉത്തരം D: 'Answer please' — 'Répondez s'il vous plaît' എന്ന ഫ്രഞ്ച് വാക്യത്തിന്റെ അർത്ഥം 'ദയവായി മറുപടി നൽകുക'; ക്ഷണക്കത്തുകളിൽ RSVP എന്നു ചുരുക്കുന്നു."
+      },
+      "facts": [],
+      "memory_tip": {
+        "en": "RSVP = Répondez S'il Vous Plaît.",
+        "ml": "RSVP = Répondez S'il Vous Plaît."
+      },
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "056-2025-M-A-088",
+      "number": 88,
+      "topic": "English Vocabulary – Phrasal Verbs",
+      "question_ml": "The thieves _________ the apartment while the family was on a vacation.",
+      "options": {
+        "A": "broke into",
+        "B": "broke down",
+        "C": "broke up",
+        "D": "broke away"
+      },
+      "answer": "A",
+      "deleted": false,
+      "explanation": {
+        "en": "Answer A: 'broke into' — 'Break into' means to enter a building by force, usually to steal.",
+        "ml": "ഉത്തരം A: 'broke into' — 'Break into' = മോഷ്ടിക്കാനായി ബലമായി കെട്ടിടത്തിൽ കടക്കുക."
+      },
+      "facts": [
+        {
+          "en": "Break down = stop working / collapse emotionally; break up = end a relationship; break away = escape or separate.",
+          "ml": "Break down = കേടാകുക / മാനസികമായി തളരുക; break up = ബന്ധം അവസാനിപ്പിക്കുക; break away = രക്ഷപ്പെടുക / വേർപിരിയുക."
+        }
+      ],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "056-2025-M-A-089",
+      "number": 89,
+      "topic": "English Vocabulary – Prefixes",
+      "question_ml": "Antennas ________ able cockroaches to sense their surroundings. (Choose the correct prefix)",
+      "options": {
+        "A": "dis -",
+        "B": "un -",
+        "C": "en -",
+        "D": "in -"
+      },
+      "answer": "C",
+      "deleted": false,
+      "explanation": {
+        "en": "'Enable' (en- + able) means to make able; the sentence needs a verb meaning 'make it possible for'.",
+        "ml": "'Enable' (en- + able) = സാധ്യമാക്കുക; വാക്യത്തിന് 'കഴിവ് നൽകുക' എന്ന അർത്ഥമുള്ള ക്രിയ വേണം."
+      },
+      "facts": [
+        {
+          "en": "'Disable' = make unable; 'unable' is an adjective (not a verb); 'inable' is not a word.",
+          "ml": "'Disable' = കഴിവില്ലാതാക്കുക; 'unable' വിശേഷണമാണ്, ക്രിയയല്ല; 'inable' എന്ന വാക്കില്ല."
+        }
+      ],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "056-2025-M-A-090",
+      "number": 90,
+      "topic": "English Grammar – Number",
+      "question_ml": "The phenomenon of glowing sea water signifies changes in the marine environment. (Identify the plural of the underlined word from the choices given.)",
+      "options": {
+        "A": "phenomenas",
+        "B": "phenomena",
+        "C": "phenomenal",
+        "D": "phenomenum"
+      },
+      "answer": "B",
+      "deleted": false,
+      "explanation": {
+        "en": "'Phenomenon' (the underlined word) is from Greek; its plural is 'phenomena'.",
+        "ml": "അടിവരയിട്ട 'phenomenon' ഗ്രീക്കിൽ നിന്നുള്ള വാക്കാണ്; ബഹുവചനം 'phenomena'."
+      },
+      "facts": [
+        {
+          "en": "Similar: criterion → criteria. Latin -um words: datum → data, medium → media. 'Phenomenal' is an adjective.",
+          "ml": "സമാനം: criterion → criteria. ലാറ്റിൻ -um: datum → data, medium → media. 'Phenomenal' വിശേഷണമാണ്."
+        }
+      ],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "056-2025-M-A-091",
+      "number": 91,
+      "topic": "Malayalam Vocabulary – Technical Terms",
+      "question_ml": "താഴെ കൊടുത്തവയിൽ Standard language എന്നതിന്റെ മലയാള പരിഭാഷയായ പദരൂപം ഏത്?",
+      "options": {
+        "A": "മാതൃഭാഷ",
+        "B": "മാനകഭാഷ",
+        "C": "ദേശീയഭാഷ",
+        "D": "കൃത്രിമഭാഷ"
+      },
+      "answer": "B",
+      "deleted": false,
+      "explanation": {
+        "en": "The official Malayalam term for 'standard language' is മാനകഭാഷ (മാനകം = standard).",
+        "ml": "'Standard language' എന്നതിന്റെ മലയാള പരിഭാഷ മാനകഭാഷ (മാനകം = നിലവാരം / standard)."
+      },
+      "facts": [
+        {
+          "en": "മാതൃഭാഷ = mother tongue; ദേശീയഭാഷ = national language; കൃത്രിമഭാഷ = artificial language (e.g. Esperanto).",
+          "ml": "മാതൃഭാഷ = mother tongue; ദേശീയഭാഷ = national language; കൃത്രിമഭാഷ = artificial language (ഉദാ: എസ്പരാന്തോ)."
+        }
+      ],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "056-2025-M-A-092",
+      "number": 92,
+      "topic": "Malayalam Grammar – Gender",
+      "question_ml": "പ്രേക്ഷകൻ എന്ന പദത്തിന്റെ സ്ത്രീലിംഗരൂപം തെരഞ്ഞെടുക്കുക",
+      "options": {
+        "A": "പ്രേക്ഷിക",
+        "B": "പ്രേക്ഷിത",
+        "C": "പ്രേക്ഷക",
+        "D": "പ്രേക്ഷകി"
+      },
+      "answer": "C",
+      "deleted": false,
+      "explanation": {
+        "en": "Sanskrit -അകൻ nouns take -അക in the feminine: പ്രേക്ഷകൻ → പ്രേക്ഷക (like നിരൂപകൻ → നിരൂപക).",
+        "ml": "-അകൻ എന്ന് അവസാനിക്കുന്ന സംസ്കൃതപദങ്ങൾക്ക് സ്ത്രീലിംഗം -അക: പ്രേക്ഷകൻ → പ്രേക്ഷക (നിരൂപകൻ → നിരൂപക പോലെ)."
+      },
+      "facts": [
+        {
+          "en": "PSC keys this pattern consistently: നിരൂപകൻ → നിരൂപക. Compare ഗായകൻ → ഗായിക, where the feminine is formed differently.",
+          "ml": "PSC ഈ രീതി സ്ഥിരമായി പിന്തുടരുന്നു: നിരൂപകൻ → നിരൂപക. ഗായകൻ → ഗായിക എന്നതിൽ സ്ത്രീലിംഗം വേറെ രീതിയിലാണ്."
+        }
+      ],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "056-2025-M-A-093",
+      "number": 93,
+      "topic": "Malayalam Grammar – Sandhi",
+      "question_ml": "'താക്കോൽ' എന്ന പദം പിരിച്ചെഴുതുന്നതെങ്ങനെ?",
+      "options": {
+        "A": "താ + കോൽ",
+        "B": "താഴ് + കോൽ",
+        "C": "താക് + കോൽ",
+        "D": "താ + ക്കോൽ"
+      },
+      "answer": "B",
+      "deleted": false,
+      "explanation": {
+        "en": "താക്കോൽ = താഴ് (lock) + കോൽ (rod): the key is the 'rod for the lock'. In joining, ഴ് assimilates to the following ക, giving ക്ക (ആദേശസന്ധി).",
+        "ml": "താക്കോൽ = താഴ് (പൂട്ട്) + കോൽ: പൂട്ടിന്റെ കോൽ. ചേരുമ്പോൾ ഴ് പിന്നാലെ വരുന്ന ക ആയി മാറി ക്ക ഉണ്ടാകുന്നു (ആദേശസന്ധി)."
+      },
+      "facts": [],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "056-2025-M-A-094",
+      "number": 94,
+      "topic": "Malayalam Grammar – Correct Spelling",
+      "question_ml": "താഴെ കൊടുത്തവയിൽ ശരിയായ പദരൂപം ഏത്?",
+      "options": {
+        "A": "വിധ്യാർത്ഥി",
+        "B": "വിദ്യാർത്തി",
+        "C": "വിദ്യാർദ്ധി",
+        "D": "വിദ്യാർത്ഥി"
+      },
+      "answer": "D",
+      "deleted": false,
+      "explanation": {
+        "en": "വിദ്യാർത്ഥി = വിദ്യ + അർത്ഥി (one who seeks learning). It is written with ദ്യ and ർത്ഥി.",
+        "ml": "വിദ്യാർത്ഥി = വിദ്യ + അർത്ഥി (വിദ്യ ആഗ്രഹിക്കുന്നവൻ). ദ്യ, ർത്ഥി എന്നിവ ചേർന്ന രൂപമാണ് ശരി."
+      },
+      "facts": [],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "056-2025-M-A-095",
+      "number": 95,
+      "topic": "Malayalam Grammar – Sentence Correction",
+      "question_ml": "ശരിയായ വാക്യം തെരഞ്ഞെടുക്കുക",
+      "options": {
+        "A": "അന്യരുടെ കുറ്റം പരസ്യമായി വെട്ടിത്തുറന്ന് പറയുന്നത് നല്ല നയമല്ലെന്ന കാര്യം എപ്പോഴും ഓർക്കണം",
+        "B": "അന്യരുടെ കുറ്റം പരസ്യമായി തുറന്ന് പറയുന്നത് നല്ല നയമല്ലെന്ന കാര്യം എപ്പോഴും ഓർക്കണം",
+        "C": "അന്യരുടെ കുറ്റം വെട്ടിത്തുറന്ന് പരസ്യമായി പറയുന്നത് നല്ല നയമല്ലെന്ന കാര്യം എപ്പോഴും ഓർക്കണം",
+        "D": "അന്യരുടെ കുറ്റം പരസ്യമായി പറയുന്നത് നല്ല നയമല്ലെന്ന കാര്യം എപ്പോഴും ഓർക്കണം"
+      },
+      "answer": "D",
+      "deleted": false,
+      "explanation": {
+        "en": "Options A, B and C repeat the same idea: 'പരസ്യമായി' (openly) already says what 'തുറന്ന്' / 'വെട്ടിത്തുറന്ന്' says. D avoids this redundancy (പുനരുക്തി).",
+        "ml": "A, B, C എന്നിവയിൽ ഒരേ ആശയം ആവർത്തിക്കുന്നു: 'പരസ്യമായി' എന്നതിന്റെ അർത്ഥം തന്നെയാണ് 'തുറന്ന്' / 'വെട്ടിത്തുറന്ന്'. ഈ പുനരുക്തി ഒഴിവാക്കിയ D ആണ് ശരി."
+      },
+      "facts": [],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "056-2025-M-A-096",
+      "number": 96,
+      "topic": "Malayalam Grammar – Number",
+      "question_ml": "താഴെ കൊടുത്തവയിൽ ബഹുവചനരൂപം അല്ലാത്തത് ഏത്?",
+      "options": {
+        "A": "മാരാർ",
+        "B": "അവർ",
+        "C": "ധീരർ",
+        "D": "ചിലർ"
+      },
+      "answer": "A",
+      "deleted": false,
+      "explanation": {
+        "en": "മാരാർ is a respectful title used for one person (പൂജകബഹുവചനം form, singular in meaning). അവർ, ധീരർ and ചിലർ are true plurals.",
+        "ml": "മാരാർ ഒരാളെ ബഹുമാനത്തോടെ സൂചിപ്പിക്കുന്ന പേര് (പൂജകബഹുവചനരൂപം; അർത്ഥത്തിൽ ഏകവചനം). അവർ, ധീരർ, ചിലർ എന്നിവ യഥാർത്ഥ ബഹുവചനങ്ങളാണ്."
+      },
+      "facts": [
+        {
+          "en": "Honorific plural forms used for one person (പൂജകബഹുവചനം): ഗുരുക്കൾ, തിരുമേനികൾ, നായർ, മാരാർ.",
+          "ml": "ഒരാളെ ബഹുമാനിച്ചു പറയുന്ന ബഹുവചനരൂപങ്ങൾ (പൂജകബഹുവചനം): ഗുരുക്കൾ, തിരുമേനികൾ, നായർ, മാരാർ."
+        }
+      ],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "056-2025-M-A-097",
+      "number": 97,
+      "topic": "Malayalam Grammar – Samasam",
+      "question_ml": "'പാർവ്വതീജാനി' എന്ന പദം ഘടകപദങ്ങളായി വേർതിരിക്കുന്നതെങ്ങനെ?",
+      "options": {
+        "A": "പാർവ്വതിയിൽ ജനിച്ചവൻ",
+        "B": "പാർവ്വതിയുടെ ജനനിയായിട്ടുള്ളവൾ",
+        "C": "പാർവ്വതി ജായയായിട്ടുള്ളവൻ",
+        "D": "പാർവ്വതിയുടെ ജനകനായിട്ടുള്ളവൻ"
+      },
+      "answer": "C",
+      "deleted": false,
+      "explanation": {
+        "en": "ജാനി = wife. പാർവ്വതീജാനി = one whose wife is Parvati, i.e. Shiva. The analysis 'പാർവ്വതി ജായയായിട്ടുള്ളവൻ' points to a third person, so it is a ബഹുവ്രീഹി samasam.",
+        "ml": "ജാനി = ഭാര്യ. പാർവ്വതീജാനി = പാർവ്വതി ഭാര്യയായിട്ടുള്ളവൻ, അതായത് ശിവൻ. മറ്റൊരാളെ കുറിക്കുന്നതിനാൽ ഇത് ബഹുവ്രീഹി സമാസമാണ്."
+      },
+      "facts": [
+        {
+          "en": "Similar ബഹുവ്രീഹി words: ചന്ദ്രശേഖരൻ (one who wears the moon on his head – Shiva), പീതാംബരൻ (one with yellow garments – Vishnu).",
+          "ml": "സമാന ബഹുവ്രീഹി: ചന്ദ്രശേഖരൻ (ചന്ദ്രനെ ശിരസ്സിൽ ധരിച്ചവൻ – ശിവൻ), പീതാംബരൻ (മഞ്ഞവസ്ത്രം ധരിച്ചവൻ – വിഷ്ണു)."
+        }
+      ],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "056-2025-M-A-098",
+      "number": 98,
+      "topic": "Malayalam Vocabulary – Nyayas",
+      "question_ml": "'സർപ്പന്യായം' എന്ന ശൈലിയുടെ അർത്ഥം തെരഞ്ഞെടുക്കുക",
+      "options": {
+        "A": "ഉള്ളിൽ വിദ്വേഷവും പുറമെ അനുകമ്പയും പ്രകടിപ്പിക്കുക",
+        "B": "വലിയവരെ പിന്താങ്ങുക",
+        "C": "അന്യരുടെ അധ്വാനത്തിന്റെ ഫലം തട്ടിയെടുത്ത് ജീവിക്കുക",
+        "D": "അധിക്ഷേപിച്ചു പറയുക"
+      },
+      "answer": "C",
+      "deleted": false,
+      "explanation": {
+        "en": "സർപ്പന്യായം: a snake does not build its own hole but lives in an anthill built by termites. So it means living off the fruit of others' labour.",
+        "ml": "പാമ്പ് സ്വന്തമായി മാളം ഉണ്ടാക്കാതെ ചിതലുണ്ടാക്കിയ പുറ്റിൽ താമസിക്കുന്നു. അതുപോലെ അന്യരുടെ അധ്വാനഫലം തട്ടിയെടുത്ത് ജീവിക്കുന്നതാണ് സർപ്പന്യായം."
+      },
+      "facts": [],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "056-2025-M-A-099",
+      "number": 99,
+      "topic": "Malayalam Grammar – Sandhi",
+      "question_ml": "പ്ര + മാനം എന്നീ ശബ്ദങ്ങൾ ചേർത്തെഴുതിയാൽ കിട്ടുന്ന രൂപം ഏത്?",
+      "options": {
+        "A": "പ്രമാനം",
+        "B": "പ്രമനം",
+        "C": "പ്രാമാണം",
+        "D": "പ്രമാണം"
+      },
+      "answer": "D",
+      "deleted": false,
+      "explanation": {
+        "en": "പ്ര + മാനം = പ്രമാണം. After ര (in പ്ര), the following ന changes to ണ (ണത്വസന്ധി).",
+        "ml": "പ്ര + മാനം = പ്രമാണം. ര (പ്ര-യിൽ) കഴിഞ്ഞു വരുന്ന ന ണ ആയി മാറുന്നു (ണത്വസന്ധി)."
+      },
+      "facts": [
+        {
+          "en": "Same rule: പരി + നാമം = പരിണാമം; പ്ര + നാമം = പ്രണാമം.",
+          "ml": "ഇതേ നിയമം: പരി + നാമം = പരിണാമം; പ്ര + നാമം = പ്രണാമം."
+        }
+      ],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "056-2025-M-A-100",
+      "number": 100,
+      "topic": "Malayalam Vocabulary – Proverbs",
+      "question_ml": "തുടക്കം തന്നെ ഒടുക്കവും ആയിത്തീരുന്ന അവസ്ഥയെ കുറിക്കുന്ന പഴഞ്ചൊല്ല് ഏത്?",
+      "options": {
+        "A": "കുല പഴുക്കുമ്പോൾ സംക്രാന്തി",
+        "B": "വീട്ടിലെ കാര്യവും വരമ്പത്തെ വീമ്പും",
+        "C": "കന്നിപറിക്കലും കടലാട്ടവും ഒരുമിച്ച്",
+        "D": "ഉറവുതന്നെ വിളയിൽ കൈവച്ചു"
+      },
+      "answer": "C",
+      "deleted": false,
+      "explanation": {
+        "en": "Per the key, 'കന്നിപറിക്കലും കടലാട്ടവും ഒരുമിച്ച്' describes a situation where the very first step and the end happen together, i.e. the beginning itself turns out to be the end.",
+        "ml": "ഉത്തരസൂചിക പ്രകാരം, ആദ്യ ചുവടും അവസാനവും ഒരുമിച്ച് സംഭവിക്കുന്ന അവസ്ഥ, അതായത് തുടക്കം തന്നെ ഒടുക്കമാകുന്നത്, കുറിക്കുന്ന പഴഞ്ചൊല്ലാണ് 'കന്നിപറിക്കലും കടലാട്ടവും ഒരുമിച്ച്'."
+      },
+      "facts": [],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "needs_check"
+    }
+  ]
+}

@@ -1,0 +1,3223 @@
+{
+  "paper": {
+    "code": "066/2026-M",
+    "exam": "10th Prelims (LGS/Storeman/LDC)",
+    "post": "LAST GRADE SERVANTS, STOREMAN, LOWER DIVISION CLERK 423/2025,",
+    "category_codes": [
+      "423/2025",
+      "618/2025",
+      "619/2025",
+      "620/2025"
+    ],
+    "date_of_test": "2026-07-18",
+    "medium": "Malayalam",
+    "booklet": "A",
+    "answer_key_status": "final",
+    "sources": {
+      "question_paper": "https://www.keralapsc.gov.in/sites/default/files/2026-07/66-26-M%20%28A%29.pdf",
+      "answer_key": "https://www.keralapsc.gov.in/sites/default/files/2026-08/fkey-66-26.pdf",
+      "provisional_answer_key": "https://www.keralapsc.gov.in/sites/default/files/2026-07/AnswerKey%2066-2026.pdf"
+    }
+  },
+  "questions": [
+    {
+      "id": "066-2026-M-A-001",
+      "number": 1,
+      "topic": "Sports – Museums",
+      "question_ml": "ഇന്ത്യയിലെ ആദ്യത്തെ സ്പോർട്ട്സ് മ്യൂസിയം സ്ഥിതി ചെയ്യുന്നതെവിടെ ?",
+      "options": {
+        "A": "കൊച്ചി",
+        "B": "കൊൽക്കത്ത",
+        "C": "ചെന്നൈ",
+        "D": "ഹൈദരാബാദ്"
+      },
+      "answer": "B",
+      "deleted": false,
+      "explanation": {
+        "en": "As per the key, India's first sports museum is in Kolkata, the city with India's oldest football clubs and Eden Gardens. Exact museum not verified.",
+        "ml": "ഉത്തരസൂചിക പ്രകാരം ഇന്ത്യയിലെ ആദ്യ സ്പോർട്സ് മ്യൂസിയം കൊൽക്കത്തയിലാണ്. ഇന്ത്യയിലെ ഏറ്റവും പഴയ ഫുട്ബോൾ ക്ലബ്ബുകളും ഈഡൻ ഗാർഡൻസും ഉള്ള നഗരമാണ് കൊൽക്കത്ത."
+      },
+      "facts": [
+        {
+          "en": "Kolkata's Eden Gardens is India's oldest cricket stadium (1864).",
+          "ml": "കൊൽക്കത്തയിലെ ഈഡൻ ഗാർഡൻസ് ഇന്ത്യയിലെ ഏറ്റവും പഴയ ക്രിക്കറ്റ് സ്റ്റേഡിയമാണ് (1864)."
+        }
+      ],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "needs_check"
+    },
+    {
+      "id": "066-2026-M-A-002",
+      "number": 2,
+      "topic": "Kerala History – Kochi",
+      "question_ml": "തൃശ്ശൂർ നഗരത്തിന്റെ ശില്പി എന്നറിയപ്പെടുന്ന ഭരണാധികാരി ആരായിരുന്നു ?",
+      "options": {
+        "A": "വീരകേരളവർമ്മ",
+        "B": "കേശവരാമവർമ്മ",
+        "C": "രാമവർമ്മ ശക്തൻ തമ്പുരാൻ",
+        "D": "മാർത്താണ്ഡവർമ്മ"
+      },
+      "answer": "C",
+      "deleted": false,
+      "explanation": {
+        "en": "Sakthan Thampuran (Rama Varma IX, Kochi, 1790-1805) planned Thrissur town around the Vadakkunnathan temple and started the Thrissur Pooram.",
+        "ml": "കൊച്ചി രാജാവായ ശക്തൻ തമ്പുരാൻ (രാമവർമ്മ IX, 1790-1805) വടക്കുന്നാഥ ക്ഷേത്രത്തിന് ചുറ്റുമായി തൃശ്ശൂർ നഗരം രൂപകൽപ്പന ചെയ്തു. തൃശ്ശൂർ പൂരം ആരംഭിച്ചതും അദ്ദേഹമാണ്."
+      },
+      "facts": [
+        {
+          "en": "Marthanda Varma (1729-58): 'Maker of modern Travancore'; won the Battle of Colachel (1741) against the Dutch.",
+          "ml": "മാർത്താണ്ഡവർമ്മ (1729-58): 'ആധുനിക തിരുവിതാംകൂറിന്റെ ശില്പി'; 1741-ൽ കുളച്ചൽ യുദ്ധത്തിൽ ഡച്ചുകാരെ തോൽപ്പിച്ചു."
+        },
+        {
+          "en": "Alappuzha town is credited to Raja Kesavadas, Dewan of Travancore.",
+          "ml": "ആലപ്പുഴ പട്ടണത്തിന്റെ ശില്പി തിരുവിതാംകൂർ ദിവാൻ രാജാ കേശവദാസ് ആണ്."
+        }
+      ],
+      "memory_tip": {
+        "en": "Sakthan → Thrissur → Pooram.",
+        "ml": "ശക്തൻ → തൃശ്ശൂർ → പൂരം."
+      },
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "066-2026-M-A-003",
+      "number": 3,
+      "topic": "Science – Chemistry",
+      "question_ml": "ലോഹങ്ങളുടെ രാജാവ്",
+      "options": {
+        "A": "സ്വർണ്ണം",
+        "B": "വെള്ളി",
+        "C": "മെർക്കുറി",
+        "D": "പ്ലാറ്റിനം"
+      },
+      "answer": "A",
+      "deleted": false,
+      "explanation": {
+        "en": "Gold is called the 'King of metals' because it is precious, does not corrode and is highly malleable and ductile.",
+        "ml": "വിലയേറിയതും തുരുമ്പിക്കാത്തതും ഏറ്റവും കൂടുതൽ അടിച്ചുപരത്താനും വലിച്ചുനീട്ടാനും കഴിയുന്നതുമായതിനാൽ സ്വർണ്ണത്തെ 'ലോഹങ്ങളുടെ രാജാവ്' എന്ന് വിളിക്കുന്നു."
+      },
+      "facts": [
+        {
+          "en": "Silver is the best conductor of heat and electricity.",
+          "ml": "താപത്തിന്റെയും വൈദ്യുതിയുടെയും ഏറ്റവും നല്ല ചാലകം വെള്ളിയാണ്."
+        },
+        {
+          "en": "Mercury is the only metal that is liquid at room temperature.",
+          "ml": "സാധാരണ താപനിലയിൽ ദ്രാവകാവസ്ഥയിലുള്ള ഏക ലോഹം മെർക്കുറിയാണ്."
+        },
+        {
+          "en": "Platinum is known as 'white gold'.",
+          "ml": "പ്ലാറ്റിനം 'വെള്ള സ്വർണ്ണം' എന്നറിയപ്പെടുന്നു."
+        }
+      ],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "066-2026-M-A-004",
+      "number": 4,
+      "topic": "Current Affairs – Events",
+      "question_ml": "ഇന്ത്യയിലെ ആദ്യത്തെ ദേശീയ ആർട്ടിഫിഷ്യൽ ഇന്റലിജൻസ്&ഡിജിറ്റൽ വാട്ടർ ഉച്ചകോടി-2026 നടന്നതെവിടെ ?",
+      "options": {
+        "A": "ബംഗളൂരു",
+        "B": "ന്യൂഡൽഹി",
+        "C": "ഗോവ",
+        "D": "അഹമ്മദാബാദ്"
+      },
+      "answer": "A",
+      "deleted": false,
+      "explanation": {
+        "en": "As per the key, India's first National AI & Digital Water Summit 2026 was held in Bengaluru. Recent event; not independently verified.",
+        "ml": "ഉത്തരസൂചിക പ്രകാരം ഇന്ത്യയിലെ ആദ്യ ദേശീയ എ.ഐ. & ഡിജിറ്റൽ വാട്ടർ ഉച്ചകോടി 2026 നടന്നത് ബംഗളൂരുവിലാണ്."
+      },
+      "facts": [
+        {
+          "en": "Bengaluru is known as the 'Silicon Valley of India'.",
+          "ml": "ബംഗളൂരു 'ഇന്ത്യയുടെ സിലിക്കൺ വാലി' എന്നറിയപ്പെടുന്നു."
+        }
+      ],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "needs_check"
+    },
+    {
+      "id": "066-2026-M-A-005",
+      "number": 5,
+      "topic": "Current Affairs – Awards",
+      "question_ml": "2025-ലെ ഓടക്കുഴൽ പുരസ്കാരത്തിന് അർഹനായത് ആര് ?",
+      "options": {
+        "A": "കെ. ആർ. മീര",
+        "B": "പ്രഭാവർമ",
+        "C": "എം. കെ. സാനു",
+        "D": "ഇ. പി. രാജഗോപാൽ"
+      },
+      "answer": "D",
+      "deleted": false,
+      "explanation": {
+        "en": "As per the key, the Odakkuzhal Award 2025 went to E.P. Rajagopalan. Recent award; not independently verified.",
+        "ml": "ഉത്തരസൂചിക പ്രകാരം 2025-ലെ ഓടക്കുഴൽ പുരസ്കാരം ഇ.പി. രാജഗോപാലന് ലഭിച്ചു."
+      },
+      "facts": [
+        {
+          "en": "The Odakkuzhal Award was instituted by G. Sankara Kurup (named after his work 'Odakkuzhal').",
+          "ml": "ഓടക്കുഴൽ പുരസ്കാരം ഏർപ്പെടുത്തിയത് ജി. ശങ്കരക്കുറുപ്പാണ് (അദ്ദേഹത്തിന്റെ 'ഓടക്കുഴൽ' എന്ന കൃതിയുടെ പേരിൽ)."
+        },
+        {
+          "en": "K.R. Meera: author of 'Aarachar' (Kendra Sahitya Akademi Award).",
+          "ml": "കെ.ആർ. മീര: 'ആരാച്ചാർ' (കേന്ദ്ര സാഹിത്യ അക്കാദമി പുരസ്കാരം)."
+        },
+        {
+          "en": "Prabha Varma: author of 'Shyamamadhavam'.",
+          "ml": "പ്രഭാവർമ: 'ശ്യാമമാധവം' എന്ന കൃതിയുടെ രചയിതാവ്."
+        }
+      ],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "needs_check",
+      "current": {
+        "en": "Still the latest: E.P. Rajagopalan received the 2025 Odakkuzhal Award (for the critical work 'Ulkkatha'), presented on 2 February 2026.",
+        "ml": "ഇപ്പോഴും ഏറ്റവും പുതിയത്: 2025-ലെ ഓടക്കുഴൽ പുരസ്കാരം ഇ. പി. രാജഗോപാലന് ('ഉൾക്കഥ' എന്ന നിരൂപണ ഗ്രന്ഥം); 2026 ഫെബ്രുവരി 2-ന് സമ്മാനിച്ചു.",
+        "as_of": "2026-12-10",
+        "changed": false,
+        "source_url": "https://currentaffairsplus.com/kerala-psc-odakkuzhal-award-e-p-rajagopalan/"
+      }
+    },
+    {
+      "id": "066-2026-M-A-006",
+      "number": 6,
+      "topic": "Sports – Awards",
+      "question_ml": "കേരള സർക്കാരിന്റെ പരമോന്നത കായിക ബഹുമതി ഏതാണ് ?",
+      "options": {
+        "A": "വള്ളത്തോൾ അവാർഡ്",
+        "B": "ജി. വി. രാജ അവാർഡ്",
+        "C": "ഇന്ദിരാഗാന്ധി ഗോൾഡ് കപ്പ്",
+        "D": "സന്തോഷ് ട്രോഫി"
+      },
+      "answer": "B",
+      "deleted": false,
+      "explanation": {
+        "en": "The G.V. Raja Award, named after Col. G.V. Raja (father of sports in Kerala), is the state's highest sports honour, given through the Kerala State Sports Council.",
+        "ml": "കേരള കായികരംഗത്തിന്റെ പിതാവ് കേണൽ ജി.വി. രാജയുടെ പേരിലുള്ള ജി.വി. രാജ അവാർഡാണ് സംസ്ഥാനത്തെ പരമോന്നത കായിക ബഹുമതി (കേരള സംസ്ഥാന സ്പോർട്സ് കൗൺസിൽ)."
+      },
+      "facts": [
+        {
+          "en": "Vallathol Award: a literary award.",
+          "ml": "വള്ളത്തോൾ അവാർഡ്: സാഹിത്യ പുരസ്കാരം."
+        },
+        {
+          "en": "Santosh Trophy: the national football championship for states.",
+          "ml": "സന്തോഷ് ട്രോഫി: സംസ്ഥാനങ്ങൾക്കായുള്ള ദേശീയ ഫുട്ബോൾ ചാമ്പ്യൻഷിപ്പ്."
+        }
+      ],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "066-2026-M-A-007",
+      "number": 7,
+      "topic": "Current Affairs – Kerala",
+      "question_ml": "പതിനാറാം കേരള നിയമസഭ തിരഞ്ഞെടുപ്പ് നടന്നതെന്ന് ?",
+      "options": {
+        "A": "2026 ഏപ്രിൽ 8",
+        "B": "2026 ഏപ്രിൽ 9",
+        "C": "2026 ഏപ്രിൽ 10",
+        "D": "2026 ഏപ്രിൽ 11"
+      },
+      "answer": "B",
+      "deleted": false,
+      "explanation": {
+        "en": "As per the key, polling for the 16th Kerala Legislative Assembly was held on 9 April 2026. Recent event; date not independently verified.",
+        "ml": "ഉത്തരസൂചിക പ്രകാരം പതിനാറാം കേരള നിയമസഭയിലേക്കുള്ള വോട്ടെടുപ്പ് 2026 ഏപ്രിൽ 9-നാണ് നടന്നത്."
+      },
+      "facts": [
+        {
+          "en": "The Kerala Legislative Assembly has 140 elected seats.",
+          "ml": "കേരള നിയമസഭയിൽ 140 തിരഞ്ഞെടുക്കപ്പെട്ട അംഗങ്ങളുണ്ട്."
+        }
+      ],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "needs_check"
+    },
+    {
+      "id": "066-2026-M-A-008",
+      "number": 8,
+      "topic": "Kerala History – Social Reformers",
+      "question_ml": "രണ്ടാം ബുദ്ധൻ എന്ന വിശേഷണമുള്ള സാമൂഹ്യപരിഷ്കർത്താവ്",
+      "options": {
+        "A": "അയ്യങ്കാളി",
+        "B": "ചട്ടമ്പിസ്വാമികൾ",
+        "C": "നടരാജഗുരു",
+        "D": "ശ്രീനാരായണഗുരു"
+      },
+      "answer": "D",
+      "deleted": false,
+      "explanation": {
+        "en": "Sree Narayana Guru is called the 'Second Buddha' for his message of equality, non-violence and 'One caste, one religion, one God for man'.",
+        "ml": "സമത്വവും അഹിംസയും 'ഒരു ജാതി, ഒരു മതം, ഒരു ദൈവം മനുഷ്യന്' എന്ന സന്ദേശവും കാരണം ശ്രീനാരായണഗുരുവിനെ 'രണ്ടാം ബുദ്ധൻ' എന്ന് വിശേഷിപ്പിക്കുന്നു."
+      },
+      "facts": [
+        {
+          "en": "Ayyankali: Gandhiji called him 'Pulaya Raja'; led the Villuvandi Samaram (1893).",
+          "ml": "അയ്യങ്കാളി: ഗാന്ധിജി 'പുലയരാജാവ്' എന്ന് വിളിച്ചു; വില്ലുവണ്ടി സമരം (1893)."
+        },
+        {
+          "en": "Chattampi Swamikal: known as 'Vidyadhiraja'.",
+          "ml": "ചട്ടമ്പിസ്വാമികൾ: 'വിദ്യാധിരാജൻ' എന്നറിയപ്പെടുന്നു."
+        },
+        {
+          "en": "Nataraja Guru: disciple of Sree Narayana Guru; founded the Narayana Gurukulam (1923).",
+          "ml": "നടരാജഗുരു: ശ്രീനാരായണഗുരുവിന്റെ ശിഷ്യൻ; നാരായണ ഗുരുകുലം സ്ഥാപിച്ചു (1923)."
+        }
+      ],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "066-2026-M-A-009",
+      "number": 9,
+      "topic": "Kerala History – Social Reformers",
+      "question_ml": "'പ്രാചീന മലയാളം' ആരുടെ രചനയാണ് ?",
+      "options": {
+        "A": "ചട്ടമ്പിസ്വാമികൾ",
+        "B": "സ്വാമി വിവേകാനന്ദൻ",
+        "C": "പണ്ഡിറ്റ് കെ. പി. കറുപ്പൻ",
+        "D": "മലയാറ്റൂർ രാമകൃഷ്ണൻ"
+      },
+      "answer": "A",
+      "deleted": false,
+      "explanation": {
+        "en": "'Prachina Malayalam' was written by Chattampi Swamikal; it challenged the Brahmin claims in Keralolpathi about ownership of Kerala's land.",
+        "ml": "'പ്രാചീന മലയാളം' ചട്ടമ്പിസ്വാമികളുടെ കൃതിയാണ്. കേരളത്തിന്റെ ഭൂമിയുടെ ഉടമസ്ഥതയെക്കുറിച്ചുള്ള കേരളോല്പത്തിയിലെ ബ്രാഹ്മണ അവകാശവാദങ്ങളെ ഇത് ചോദ്യം ചെയ്തു."
+      },
+      "facts": [
+        {
+          "en": "Other works of Chattampi Swamikal: 'Vedadhikara Nirupanam', 'Kristumatha Chedanam'.",
+          "ml": "ചട്ടമ്പിസ്വാമികളുടെ മറ്റ് കൃതികൾ: 'വേദാധികാര നിരൂപണം', 'ക്രിസ്തുമതച്ഛേദനം'."
+        },
+        {
+          "en": "Swami Vivekananda called Kerala a 'lunatic asylum' (1892).",
+          "ml": "സ്വാമി വിവേകാനന്ദൻ കേരളത്തെ 'ഭ്രാന്താലയം' എന്ന് വിശേഷിപ്പിച്ചു (1892)."
+        },
+        {
+          "en": "Pandit K.P. Karuppan: wrote 'Jathikkummi' and 'Balakalesam'.",
+          "ml": "പണ്ഡിറ്റ് കെ.പി. കറുപ്പൻ: 'ജാതിക്കുമ്മി', 'ബാലാകലേശം'."
+        },
+        {
+          "en": "Malayattoor Ramakrishnan: novels 'Yakshi' and 'Verukal'.",
+          "ml": "മലയാറ്റൂർ രാമകൃഷ്ണൻ: 'യക്ഷി', 'വേരുകൾ' എന്നീ നോവലുകൾ."
+        }
+      ],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "066-2026-M-A-010",
+      "number": 10,
+      "topic": "Indian Constitution – President",
+      "question_ml": "രാഷ്ട്രപതി ദ്രൗപതി മുർമു ഏതു സംസ്ഥാനത്തു നിന്നുള്ള വ്യക്തിയാണ് ?",
+      "options": {
+        "A": "മണിപ്പൂർ",
+        "B": "മേഘാലയ",
+        "C": "മിസോറാം",
+        "D": "ഒഡിഷ"
+      },
+      "answer": "D",
+      "deleted": false,
+      "explanation": {
+        "en": "Droupadi Murmu, India's 15th President (from July 2022), is from Mayurbhanj district, Odisha. She is the first tribal President of India.",
+        "ml": "ഇന്ത്യയുടെ 15-ാമത് രാഷ്ട്രപതി ദ്രൗപതി മുർമു (2022 ജൂലൈ മുതൽ) ഒഡിഷയിലെ മയൂർഭഞ്ജ് ജില്ലക്കാരിയാണ്. ആദ്യ ഗോത്രവർഗ രാഷ്ട്രപതിയാണ്."
+      },
+      "facts": [
+        {
+          "en": "Before becoming President, Murmu was Governor of Jharkhand.",
+          "ml": "രാഷ്ട്രപതിയാകുന്നതിന് മുമ്പ് മുർമു ജാർഖണ്ഡ് ഗവർണറായിരുന്നു."
+        },
+        {
+          "en": "Pratibha Patil was India's first woman President; Murmu is the second.",
+          "ml": "ആദ്യ വനിതാ രാഷ്ട്രപതി പ്രതിഭാ പാട്ടീൽ; രണ്ടാമത്തേത് ദ്രൗപതി മുർമു."
+        }
+      ],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "066-2026-M-A-011",
+      "number": 11,
+      "topic": "Geography – India",
+      "question_ml": "'മോളാസിസ് തടം' എന്ന് അറിയപ്പെടുന്ന ഇന്ത്യയിലെ സംസ്ഥാനം",
+      "options": {
+        "A": "മണിപ്പൂർ",
+        "B": "മിസോറാം",
+        "C": "മേഘാലയ",
+        "D": "നാഗാലാന്റ്"
+      },
+      "answer": "B",
+      "deleted": false,
+      "explanation": {
+        "en": "Mizoram is called the 'Molasses Basin' because it is made of soft, loose sedimentary rocks.",
+        "ml": "മൃദുവും ഉറപ്പില്ലാത്തതുമായ അവസാദശിലകളാൽ നിർമ്മിതമായതിനാൽ മിസോറാമിനെ 'മോളാസിസ് തടം' എന്ന് വിളിക്കുന്നു."
+      },
+      "facts": [
+        {
+          "en": "Manipur is called the 'Jewel of India'.",
+          "ml": "മണിപ്പൂർ 'ഇന്ത്യയുടെ രത്നം' എന്നറിയപ്പെടുന്നു."
+        },
+        {
+          "en": "Meghalaya means 'abode of clouds'; Mawsynram there is among the wettest places on Earth.",
+          "ml": "മേഘാലയ എന്നാൽ 'മേഘങ്ങളുടെ വാസസ്ഥലം'; ലോകത്ത് ഏറ്റവും കൂടുതൽ മഴ ലഭിക്കുന്ന സ്ഥലങ്ങളിലൊന്നായ മൗസിൻറം ഇവിടെയാണ്."
+        },
+        {
+          "en": "Nagaland: Hornbill Festival.",
+          "ml": "നാഗാലാന്റ്: ഹോൺബിൽ ഫെസ്റ്റിവൽ."
+        }
+      ],
+      "memory_tip": {
+        "en": "Molasses – Mizoram (both start with M).",
+        "ml": "മോളാസിസ് – മിസോറാം ('മ' കൊണ്ട് തുടക്കം)."
+      },
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "066-2026-M-A-012",
+      "number": 12,
+      "topic": "Geography – Transport",
+      "question_ml": "ഇന്ത്യയിലെ ഏറ്റവും വലിയ തുരങ്ക റയിൽ പാത",
+      "options": {
+        "A": "കൊങ്കൺ പാത",
+        "B": "സൻഗാൻഡൻ പാത",
+        "C": "പീർ പഞ്ചൽ പാത",
+        "D": "മാലി ഗുഡ പാത"
+      },
+      "answer": null,
+      "deleted": true,
+      "explanation": {
+        "en": "PSC deleted this question, likely because two options can be argued: the Pir Panjal tunnel (11.2 km) was long India's longest rail tunnel, but the Sangaldan tunnel (T-49, about 12.8 km) on the Udhampur–Srinagar–Baramulla line is now longer.",
+        "ml": "പി.എസ്.സി. ഈ ചോദ്യം ഒഴിവാക്കി. രണ്ട് ഉത്തരങ്ങൾ സാധ്യമായതാകാം കാരണം: ദീർഘകാലം ഏറ്റവും നീളമേറിയ റെയിൽ തുരങ്കം പീർ പഞ്ചൽ (11.2 കി.മീ.) ആയിരുന്നു; ഇപ്പോൾ ഉധംപൂർ–ശ്രീനഗർ–ബാരാമുള്ള പാതയിലെ സംഗൽദാൻ തുരങ്കം (T-49, ഏകദേശം 12.8 കി.മീ.) അതിനേക്കാൾ നീളമുള്ളതാണ്."
+      },
+      "facts": [
+        {
+          "en": "Pir Panjal rail tunnel (Banihal–Qazigund, Jammu & Kashmir) opened in 2013.",
+          "ml": "പീർ പഞ്ചൽ റെയിൽ തുരങ്കം (ബനിഹാൽ–ഖാസിഗുണ്ട്, ജമ്മു കശ്മീർ) 2013-ൽ തുറന്നു."
+        },
+        {
+          "en": "Konkan Railway (Roha–Thokur) runs through many tunnels along the west coast.",
+          "ml": "കൊങ്കൺ റെയിൽവേ (റോഹ–തോക്കൂർ) പടിഞ്ഞാറൻ തീരത്ത് നിരവധി തുരങ്കങ്ങളിലൂടെ കടന്നുപോകുന്നു."
+        }
+      ],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed",
+      "current": {
+        "en": "T-50 (12.77 km, Khari–Sumber section of the Udhampur–Srinagar–Baramulla line, opened February 2024) is India's longest operational rail tunnel. A longer tunnel on the Rishikesh–Karnaprayag line is not yet in service.",
+        "ml": "ഉധംപൂർ–ശ്രീനഗർ–ബാരാമുള്ള പാതയിലെ T-50 തുരങ്കമാണ് (12.77 കി.മീ., ഖാരി–സുംബർ, 2024 ഫെബ്രുവരിയിൽ തുറന്നു) ഇന്ത്യയിൽ പ്രവർത്തനത്തിലുള്ള ഏറ്റവും നീളം കൂടിയ റെയിൽ തുരങ്കം. ഋഷികേശ്–കർണപ്രയാഗ് പാതയിലെ കൂടുതൽ നീളമുള്ള തുരങ്കം ഇനിയും തുറന്നിട്ടില്ല.",
+        "as_of": "2026-12-10",
+        "changed": false,
+        "source_url": "https://telanganatoday.com/indias-longest-rail-tunnel-opens-in-jammu-on-udhampur-srinagar-baramula-rail-link-2"
+      }
+    },
+    {
+      "id": "066-2026-M-A-013",
+      "number": 13,
+      "topic": "Geography – Energy",
+      "question_ml": "ഇന്ത്യയിലെ വാതോർജ്ജ നിലയം",
+      "options": {
+        "A": "ലംബ",
+        "B": "മണികരൺ",
+        "C": "കാകര പാർ",
+        "D": "ഓഖ്ല"
+      },
+      "answer": "A",
+      "deleted": false,
+      "explanation": {
+        "en": "Lamba (Porbandar, Gujarat) is a wind power station, among India's earliest large wind farms.",
+        "ml": "ലംബ (പോർബന്തർ, ഗുജറാത്ത്) ഒരു വാതോർജ്ജ നിലയമാണ്; ഇന്ത്യയിലെ ആദ്യകാല വലിയ കാറ്റാടിപ്പാടങ്ങളിലൊന്ന്."
+      },
+      "facts": [
+        {
+          "en": "Manikaran (Himachal Pradesh): geothermal energy / hot springs.",
+          "ml": "മണികരൺ (ഹിമാചൽ പ്രദേശ്): ഭൗമതാപോർജ്ജം / ചൂടുനീരുറവകൾ."
+        },
+        {
+          "en": "Kakrapar (Gujarat): nuclear (atomic) power station.",
+          "ml": "കാക്രാപാർ (ഗുജറാത്ത്): ആണവ നിലയം."
+        },
+        {
+          "en": "Okhla (Delhi): waste-to-energy plant.",
+          "ml": "ഓഖ്ല (ഡൽഹി): മാലിന്യത്തിൽ നിന്ന് ഊർജ്ജം ഉൽപാദിപ്പിക്കുന്ന നിലയം."
+        }
+      ],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "066-2026-M-A-014",
+      "number": 14,
+      "topic": "Geography – Lakes",
+      "question_ml": "ഹിമാലയത്തിലെ ലവണജല തടാകം",
+      "options": {
+        "A": "ദാൽ",
+        "B": "ലോണാർ",
+        "C": "വൂളാർ",
+        "D": "രാകാസ്"
+      },
+      "answer": "D",
+      "deleted": false,
+      "explanation": {
+        "en": "Rakshastal (Rakas Tal), next to Lake Manasarovar in the Tibetan Himalaya, is a saltwater lake; Manasarovar is freshwater.",
+        "ml": "ടിബറ്റൻ ഹിമാലയത്തിൽ മാനസസരോവറിനടുത്തുള്ള രാക്ഷസ്താൾ (രാകാസ് താൾ) ലവണജല തടാകമാണ്; മാനസസരോവർ ശുദ്ധജല തടാകമാണ്."
+      },
+      "facts": [
+        {
+          "en": "Dal Lake: Srinagar; famous for houseboats and shikaras.",
+          "ml": "ദാൽ തടാകം: ശ്രീനഗർ; ഹൗസ്ബോട്ടുകൾക്കും ശിക്കാരകൾക്കും പ്രസിദ്ധം."
+        },
+        {
+          "en": "Lonar Lake (Maharashtra): a crater lake formed by a meteorite impact; not in the Himalaya.",
+          "ml": "ലോണാർ തടാകം (മഹാരാഷ്ട്ര): ഉൽക്കാപതനത്താൽ രൂപപ്പെട്ട തടാകം; ഹിമാലയത്തിലല്ല."
+        },
+        {
+          "en": "Wular Lake (J&K): India's largest freshwater lake.",
+          "ml": "വൂളാർ തടാകം (ജമ്മു കശ്മീർ): ഇന്ത്യയിലെ ഏറ്റവും വലിയ ശുദ്ധജല തടാകം."
+        }
+      ],
+      "memory_tip": {
+        "en": "Rakshas (demon) lake is salty; Manasarovar (holy) is fresh.",
+        "ml": "രാക്ഷസ് താൾ ഉപ്പ്; മാനസസരോവർ ശുദ്ധം."
+      },
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "066-2026-M-A-015",
+      "number": 15,
+      "topic": "Indian History – Medieval India",
+      "question_ml": "പ്രാചീനകാലത്ത് ബംഗാളിലെ സോനാർ താഴ്വരയെയും സിന്ധുതാഴ്വരയെയും ബന്ധിപ്പിച്ചിരുന്ന പാത",
+      "options": {
+        "A": "ഷാഹി പാത",
+        "B": "മുഗൾ പാത",
+        "C": "ജഹാനാരാ പാത",
+        "D": "ശുർകി പാത"
+      },
+      "answer": "A",
+      "deleted": false,
+      "explanation": {
+        "en": "The Shahi (royal) road, rebuilt by Sher Shah Suri as Sadak-e-Azam (later the Grand Trunk Road), ran from Sonargaon in Bengal to the Indus region in the north-west. The key gives Shahi path; the wording 'Sonar valley' is unusual.",
+        "ml": "ബംഗാളിലെ സോനാർഗാവ് മുതൽ വടക്കുപടിഞ്ഞാറ് സിന്ധു പ്രദേശം വരെ നീണ്ട ഷാഹി (രാജകീയ) പാത, ഷേർഷാ സൂരി 'സഡക്-ഇ-ആസം' ആയി പുനർനിർമ്മിച്ചു; ഇതാണ് പിന്നീട് ഗ്രാൻഡ് ട്രങ്ക് റോഡ്."
+      },
+      "facts": [
+        {
+          "en": "Sher Shah Suri (1540-45) also introduced the silver 'rupiya' and built sarais along the road.",
+          "ml": "ഷേർഷാ സൂരി (1540-45) വെള്ളി 'റുപ്പിയ' നാണയം ഏർപ്പെടുത്തി; പാതയോരത്ത് സത്രങ്ങൾ (സരായ്) നിർമ്മിച്ചു."
+        }
+      ],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "needs_check"
+    },
+    {
+      "id": "066-2026-M-A-016",
+      "number": 16,
+      "topic": "Geography – Industries",
+      "question_ml": "എണ്ണപ്പാടം അടിസ്ഥാനമാക്കിയുള്ള ഇന്ത്യയിലെ എണ്ണ ശുദ്ധീകരണശാല",
+      "options": {
+        "A": "മതുര",
+        "B": "ദിഗ്ബോയ്",
+        "C": "ബറൌണി",
+        "D": "പാണിപഥ്"
+      },
+      "answer": "B",
+      "deleted": false,
+      "explanation": {
+        "en": "Digboi refinery (Assam, 1901) is built right on the Digboi oilfield; it is India's oldest working refinery. The others process crude brought by pipeline.",
+        "ml": "ദിഗ്ബോയ് ശുദ്ധീകരണശാല (അസം, 1901) ദിഗ്ബോയ് എണ്ണപ്പാടത്തിൽ തന്നെയാണ്; ഇന്ത്യയിലെ ഏറ്റവും പഴയ പ്രവർത്തിക്കുന്ന റിഫൈനറി. മറ്റുള്ളവ പൈപ്പ്ലൈൻ വഴി എത്തുന്ന അസംസ്കൃത എണ്ണ ശുദ്ധീകരിക്കുന്നു."
+      },
+      "facts": [
+        {
+          "en": "Mathura refinery (UP, IOC): near the Taj Mahal, linked to the Taj Trapezium pollution concerns.",
+          "ml": "മഥുര റിഫൈനറി (യു.പി., ഐ.ഒ.സി.): താജ്മഹലിനടുത്ത്; താജ് ട്രപ്പീസിയം മലിനീകരണ പ്രശ്നവുമായി ബന്ധപ്പെട്ടത്."
+        },
+        {
+          "en": "Barauni refinery: Bihar.",
+          "ml": "ബറൗണി റിഫൈനറി: ബിഹാർ."
+        },
+        {
+          "en": "Panipat refinery: Haryana.",
+          "ml": "പാനിപ്പത്ത് റിഫൈനറി: ഹരിയാന."
+        }
+      ],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "066-2026-M-A-017",
+      "number": 17,
+      "topic": "Geography – Rivers",
+      "question_ml": "ഝലം നദി വക്രവലയങ്ങൾ രൂപപ്പെടുത്തുന്നതിന് കാരണമായി ഭവിച്ച തടാകം ഏതാണ് ?",
+      "options": {
+        "A": "വൂളാർ",
+        "B": "താർസാർ",
+        "C": "ദാൽ",
+        "D": "മാർസാർ"
+      },
+      "answer": "A",
+      "deleted": false,
+      "explanation": {
+        "en": "The Jhelum flows slowly through the flat Kashmir valley and Wular Lake, forming meanders; Wular acts as a natural reservoir for the river.",
+        "ml": "ഝലം നദി സമതലമായ കശ്മീർ താഴ്വരയിലൂടെയും വൂളാർ തടാകത്തിലൂടെയും സാവധാനം ഒഴുകി വക്രവലയങ്ങൾ (meanders) രൂപപ്പെടുത്തുന്നു; വൂളാർ നദിയുടെ സ്വാഭാവിക ജലസംഭരണിയാണ്."
+      },
+      "facts": [
+        {
+          "en": "Wular is India's largest freshwater lake.",
+          "ml": "ഇന്ത്യയിലെ ഏറ്റവും വലിയ ശുദ്ധജല തടാകമാണ് വൂളാർ."
+        },
+        {
+          "en": "Tarsar and Marsar: twin alpine lakes near Aru, Kashmir.",
+          "ml": "താർസാർ, മാർസാർ: കശ്മീരിലെ ആരുവിനടുത്തുള്ള ഇരട്ട ആൽപൈൻ തടാകങ്ങൾ."
+        }
+      ],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "066-2026-M-A-018",
+      "number": 18,
+      "topic": "Geography – Bridges",
+      "question_ml": "'സമാധാനത്തിന്റെ പാലം' എന്നറിയപ്പെടുന്നത്",
+      "options": {
+        "A": "രാം സേതു",
+        "B": "അട്ടൽ സേതു",
+        "C": "സുദർശൻ സേതു",
+        "D": "അമാൻ സേതു"
+      },
+      "answer": "D",
+      "deleted": false,
+      "explanation": {
+        "en": "Aman Setu ('Bridge of Peace') at Kaman Post, Uri, connects Jammu & Kashmir with Pakistan-occupied Kashmir (Muzaffarabad route).",
+        "ml": "ഉറിയിലെ കമാൻ പോസ്റ്റിലുള്ള അമാൻ സേതു ('സമാധാനത്തിന്റെ പാലം') ജമ്മു കശ്മീരിനെ പാക് അധീന കശ്മീരുമായി (മുസഫറാബാദ് പാത) ബന്ധിപ്പിക്കുന്നു."
+      },
+      "facts": [
+        {
+          "en": "Ram Setu (Adam's Bridge): chain of shoals between Rameswaram and Sri Lanka.",
+          "ml": "രാമസേതു (ആദംസ് ബ്രിഡ്ജ്): രാമേശ്വരത്തിനും ശ്രീലങ്കയ്ക്കുമിടയിലെ മണൽത്തിട്ടകൾ."
+        },
+        {
+          "en": "Atal Setu (Mumbai Trans Harbour Link, 2024): India's longest sea bridge.",
+          "ml": "അടൽ സേതു (മുംബൈ ട്രാൻസ് ഹാർബർ ലിങ്ക്, 2024): ഇന്ത്യയിലെ ഏറ്റവും നീളമേറിയ കടൽപ്പാലം."
+        },
+        {
+          "en": "Sudarshan Setu (2024): cable-stayed bridge from Okha to Beyt Dwarka, Gujarat.",
+          "ml": "സുദർശൻ സേതു (2024): ഗുജറാത്തിലെ ഓഖ–ബേട്ട് ദ്വാരക കേബിൾ പാലം."
+        }
+      ],
+      "memory_tip": {
+        "en": "Aman = peace (Urdu).",
+        "ml": "അമാൻ = സമാധാനം."
+      },
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "066-2026-M-A-019",
+      "number": 19,
+      "topic": "Geography – Himalaya",
+      "question_ml": "പഞ്ചപ്രയാഗ് സ്ഥിതി ചെയ്യുന്നത്",
+      "options": {
+        "A": "കാശ്മീർ ഹിമാലയം",
+        "B": "ഉത്തരാഖണ്ഡ് ഹിമാലയം",
+        "C": "ഡാർജലിങ് ഹിമാലയം",
+        "D": "അരുണാചൽ ഹിമാലയം"
+      },
+      "answer": "B",
+      "deleted": false,
+      "explanation": {
+        "en": "The Panch Prayag (five river confluences on the Alaknanda) are in the Uttarakhand (Kumaon/Garhwal) Himalaya: Vishnuprayag, Nandprayag, Karnaprayag, Rudraprayag and Devprayag.",
+        "ml": "അളകനന്ദ നദിയിലെ അഞ്ച് സംഗമസ്ഥാനങ്ങളായ പഞ്ചപ്രയാഗ് ഉത്തരാഖണ്ഡ് ഹിമാലയത്തിലാണ്: വിഷ്ണുപ്രയാഗ്, നന്ദപ്രയാഗ്, കർണപ്രയാഗ്, രുദ്രപ്രയാഗ്, ദേവപ്രയാഗ്."
+      },
+      "facts": [
+        {
+          "en": "At Devprayag, the Alaknanda and Bhagirathi join to form the Ganga.",
+          "ml": "ദേവപ്രയാഗിൽ അളകനന്ദയും ഭാഗീരഥിയും ചേർന്ന് ഗംഗയാകുന്നു."
+        }
+      ],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "066-2026-M-A-020",
+      "number": 20,
+      "topic": "Geography – Minerals",
+      "question_ml": "ഇന്ത്യയിൽ യുറേനിയം നിക്ഷേപം കാണപ്പെടുന്നത്",
+      "options": {
+        "A": "ഗോണ്ട്വാന ശിലകൾ",
+        "B": "ടെർഷ്യറി ശിലകൾ",
+        "C": "ധാർവാർ ശിലകൾ",
+        "D": "ലാറ്ററൈറ്റ് ശിലകൾ"
+      },
+      "answer": "C",
+      "deleted": false,
+      "explanation": {
+        "en": "Uranium in India occurs mainly in the ancient Dharwar rock system, e.g. Jaduguda in Singhbhum, Jharkhand.",
+        "ml": "ഇന്ത്യയിൽ യുറേനിയം പ്രധാനമായും പ്രാചീനമായ ധാർവാർ ശിലകളിലാണ് (ഉദാ: ജാർഖണ്ഡിലെ സിംഗ്ഭൂമിലെ ജാദുഗുഡ)."
+      },
+      "facts": [
+        {
+          "en": "Gondwana rocks: about 98% of India's coal.",
+          "ml": "ഗോണ്ട്വാന ശിലകൾ: ഇന്ത്യയിലെ കൽക്കരിയുടെ ഏകദേശം 98%."
+        },
+        {
+          "en": "Tertiary rocks: petroleum (Assam, Gujarat) and younger coal.",
+          "ml": "ടെർഷ്യറി ശിലകൾ: പെട്രോളിയം (അസം, ഗുജറാത്ത്)."
+        },
+        {
+          "en": "Laterite: source of bauxite (aluminium ore).",
+          "ml": "ലാറ്ററൈറ്റ്: ബോക്സൈറ്റിന്റെ (അലുമിനിയം അയിര്) ഉറവിടം."
+        }
+      ],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "066-2026-M-A-021",
+      "number": 21,
+      "topic": "Indian National Movement",
+      "question_ml": "ഏത് സത്യാഗ്രഹത്തിന്റെ പ്രചാരണ സമയത്താണ് നേതാവ് എന്നർത്ഥമുള്ള സർദാർ എന്ന വിളിപ്പേര് വല്ലഭായ്പട്ടേലിന് ലഭിച്ചത് ?",
+      "options": {
+        "A": "ദണ്ഡി സത്യാഗ്രഹം",
+        "B": "ഖേദ സത്യാഗ്രഹം",
+        "C": "ബർദ്ദോളി സത്യാഗ്രഹം",
+        "D": "ചമ്പാരൻ സത്യാഗ്രഹം"
+      },
+      "answer": "C",
+      "deleted": false,
+      "explanation": {
+        "en": "Vallabhbhai Patel got the title 'Sardar' from the women of Bardoli during the Bardoli Satyagraha (1928) against increased land revenue.",
+        "ml": "ഭൂനികുതി വർദ്ധനവിനെതിരെ നടന്ന ബർദോളി സത്യാഗ്രഹത്തിൽ (1928) ബർദോളിയിലെ സ്ത്രീകളാണ് വല്ലഭായ് പട്ടേലിന് 'സർദാർ' എന്ന പേര് നൽകിയത്."
+      },
+      "facts": [
+        {
+          "en": "Dandi March: 1930, salt law, Civil Disobedience.",
+          "ml": "ദണ്ഡി യാത്ര: 1930, ഉപ്പ് നിയമം, നിയമലംഘന പ്രസ്ഥാനം."
+        },
+        {
+          "en": "Kheda Satyagraha (1918): Gandhiji's first non-cooperation, with Patel taking part.",
+          "ml": "ഖേദ സത്യാഗ്രഹം (1918): പട്ടേൽ പങ്കെടുത്ത, ഗാന്ധിജിയുടെ ആദ്യ നിസ്സഹകരണ സമരം."
+        },
+        {
+          "en": "Champaran (1917): Gandhiji's first satyagraha in India, for indigo farmers.",
+          "ml": "ചമ്പാരൻ (1917): നീലം കർഷകർക്കായി ഇന്ത്യയിൽ ഗാന്ധിജിയുടെ ആദ്യ സത്യാഗ്രഹം."
+        }
+      ],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "066-2026-M-A-022",
+      "number": 22,
+      "topic": "Indian National Movement – 1857",
+      "question_ml": "ചപ്പാത്തി പ്രസ്ഥാനം സ്വാതന്ത്ര്യസമരത്തിലെ ഏത് സംഭവവുമായി ബന്ധപ്പെട്ടിരിക്കുന്നു ?",
+      "options": {
+        "A": "ക്വിറ്റ് ഇന്ത്യാസമരം",
+        "B": "ഒന്നാം സ്വാതന്ത്ര്യ സമരം",
+        "C": "ഗുരുവായൂർ സത്യാഗ്രഹം",
+        "D": "മലബാർ കലാപം"
+      },
+      "answer": "B",
+      "deleted": false,
+      "explanation": {
+        "en": "Before the Revolt of 1857 (First War of Independence), chapatis were mysteriously passed from village to village in north India; this is called the Chapati Movement.",
+        "ml": "1857-ലെ ഒന്നാം സ്വാതന്ത്ര്യസമരത്തിന് മുമ്പ് ഉത്തരേന്ത്യയിൽ ഗ്രാമങ്ങളിൽ നിന്ന് ഗ്രാമങ്ങളിലേക്ക് ചപ്പാത്തികൾ കൈമാറിയിരുന്നു; ഇതാണ് ചപ്പാത്തി പ്രസ്ഥാനം."
+      },
+      "facts": [
+        {
+          "en": "Quit India Movement: 8 August 1942, 'Do or Die'.",
+          "ml": "ക്വിറ്റ് ഇന്ത്യാ സമരം: 1942 ആഗസ്റ്റ് 8, 'പ്രവർത്തിക്കുക അല്ലെങ്കിൽ മരിക്കുക'."
+        },
+        {
+          "en": "Guruvayur Satyagraha: 1931-32, led by K. Kelappan.",
+          "ml": "ഗുരുവായൂർ സത്യാഗ്രഹം: 1931-32, നേതാവ് കെ. കേളപ്പൻ."
+        },
+        {
+          "en": "Malabar Rebellion: 1921.",
+          "ml": "മലബാർ കലാപം: 1921."
+        }
+      ],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "066-2026-M-A-023",
+      "number": 23,
+      "topic": "Indian Economy – Economists",
+      "question_ml": "ഡോ. കെ. എൻ. രാജുമായി ബന്ധപ്പെട്ട തെറ്റായ പ്രസ്താവന/കൾ ഏത് ?",
+      "statements": [
+        "i. പ്ലാനിങ്ങ് കമ്മീഷൻ ചെയർമാൻ.",
+        "ii. റിസർവ്വ് ബാങ്ക് ഗവർണർ.",
+        "iii. സെന്റർ ഫോർ ഡെവലപ്മെന്റ് സ്റ്റഡീസ് സ്ഥാപകൻ.",
+        "iv. 'ഓർഗനൈസേഷണൽ ഇഷ്യൂസ് ഇൻ ഇന്ത്യൻ അഗ്രികൾച്ചർ' രചിച്ചു."
+      ],
+      "options": {
+        "A": "i, iii",
+        "B": "ii, iv",
+        "C": "iii, iv",
+        "D": "i, ii"
+      },
+      "answer": "D",
+      "deleted": false,
+      "explanation": {
+        "en": "K.N. Raj was never Chairman of the Planning Commission (the PM is its chairman) or RBI Governor. He was a member of the Planning Commission, founded the Centre for Development Studies (CDS), Thiruvananthapuram (1971), and wrote 'Organisational Issues in Indian Agriculture'. So i and ii are wrong.",
+        "ml": "കെ.എൻ. രാജ് പ്ലാനിങ് കമ്മീഷൻ ചെയർമാനോ (ചെയർമാൻ പ്രധാനമന്ത്രിയാണ്) ആർ.ബി.ഐ. ഗവർണറോ ആയിരുന്നില്ല. അദ്ദേഹം പ്ലാനിങ് കമ്മീഷൻ അംഗമായിരുന്നു; തിരുവനന്തപുരത്തെ സെന്റർ ഫോർ ഡെവലപ്മെന്റ് സ്റ്റഡീസ് (1971) സ്ഥാപിച്ചു; 'ഓർഗനൈസേഷണൽ ഇഷ്യൂസ് ഇൻ ഇന്ത്യൻ അഗ്രികൾച്ചർ' രചിച്ചു. അതിനാൽ i, ii തെറ്റ്."
+      },
+      "facts": [
+        {
+          "en": "K.N. Raj helped draft the First Five Year Plan and was Vice-Chancellor of Delhi University.",
+          "ml": "ഒന്നാം പഞ്ചവത്സര പദ്ധതി തയ്യാറാക്കുന്നതിൽ കെ.എൻ. രാജ് പങ്കുവഹിച്ചു; ഡൽഹി സർവകലാശാല വൈസ് ചാൻസലറായിരുന്നു."
+        }
+      ],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "066-2026-M-A-024",
+      "number": 24,
+      "topic": "Indian National Movement – Quit India",
+      "question_ml": "ക്വിറ്റ് ഇന്ത്യാ സമരനായിക എന്നറിയപ്പെട്ടതാര് ?",
+      "options": {
+        "A": "താരാറാണി ശ്രീവാസ്തവ",
+        "B": "അരുണാ ആസഫലി",
+        "C": "മാതംഗി ഹസ്റ",
+        "D": "സരോജിനി നായിഡു"
+      },
+      "answer": "B",
+      "deleted": false,
+      "explanation": {
+        "en": "Aruna Asaf Ali, the 'Heroine of the Quit India Movement', hoisted the Congress flag at Gowalia Tank Maidan, Bombay, on 9 August 1942.",
+        "ml": "'ക്വിറ്റ് ഇന്ത്യാ സമരനായിക' അരുണാ ആസഫലി 1942 ആഗസ്റ്റ് 9-ന് ബോംബെയിലെ ഗോവാലിയ ടാങ്ക് മൈതാനത്ത് കോൺഗ്രസ് പതാക ഉയർത്തി."
+      },
+      "facts": [
+        {
+          "en": "Tara Rani Srivastava: hoisted the flag at Siwan police station (Bihar) in 1942 after her husband was shot.",
+          "ml": "താരാറാണി ശ്രീവാസ്തവ: 1942-ൽ ഭർത്താവ് വെടിയേറ്റിട്ടും ബിഹാറിലെ സിവാൻ പോലീസ് സ്റ്റേഷനിൽ പതാക ഉയർത്തി."
+        },
+        {
+          "en": "Matangini Hazra: 'Gandhi Buri', shot at Tamluk (Bengal) in 1942.",
+          "ml": "മാതംഗിനി ഹസ്ര: 'ഗാന്ധി ബുരി', 1942-ൽ ബംഗാളിലെ തംലുക്കിൽ വെടിയേറ്റു മരിച്ചു."
+        },
+        {
+          "en": "Sarojini Naidu: 'Nightingale of India'; first woman Governor (UP).",
+          "ml": "സരോജിനി നായിഡു: 'ഇന്ത്യയുടെ വാനമ്പാടി'; ആദ്യ വനിതാ ഗവർണർ (യു.പി.)."
+        }
+      ],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "066-2026-M-A-025",
+      "number": 25,
+      "topic": "Indian Economy – Planning",
+      "question_ml": "ബോംബെ പ്ലാനുമായി ബന്ധപ്പെട്ട തെറ്റായ പ്രസ്താവന/കൾ ഏത് ?",
+      "statements": [
+        "i. വ്യവസായികളും സംരഭകരും ആസൂത്രണത്തിനെതിരായിരുന്നു.",
+        "ii. വ്യാവസായികവും സാമ്പത്തികവുമായ നിക്ഷേപങ്ങളിൽ രാഷ്ട്രം മുൻകൈ എടുക്കണമെന്ന ആവശ്യമുന്നയിച്ചു.",
+        "iii. ആഗോളമൂലധന നിക്ഷേപത്തിനായി വാദിച്ചു.",
+        "iv. ആസൂത്രിത സമ്പദ്വ്യവസ്ഥക്കുള്ള നിർദ്ദേശങ്ങൾ തയ്യാറാക്കി."
+      ],
+      "options": {
+        "A": "ii, iv",
+        "B": "i, iii",
+        "C": "iii, iv",
+        "D": "i, ii"
+      },
+      "answer": "B",
+      "deleted": false,
+      "explanation": {
+        "en": "The Bombay Plan (1944) was prepared by leading industrialists themselves, so they were not against planning (i wrong). It asked the state to lead investment in industry and drafted proposals for a planned economy (ii, iv correct); it did not argue for global capital investment (iii wrong).",
+        "ml": "ബോംബെ പ്ലാൻ (1944) തയ്യാറാക്കിയത് പ്രമുഖ വ്യവസായികൾ തന്നെയാണ്; അതിനാൽ അവർ ആസൂത്രണത്തിനെതിരായിരുന്നില്ല (i തെറ്റ്). വ്യവസായ നിക്ഷേപത്തിൽ രാഷ്ട്രം മുൻകൈ എടുക്കണമെന്നും ആസൂത്രിത സമ്പദ്വ്യവസ്ഥയ്ക്കുള്ള നിർദ്ദേശങ്ങളും (ii, iv ശരി) അതിലുണ്ടായിരുന്നു; ആഗോള മൂലധനത്തിനായി വാദിച്ചില്ല (iii തെറ്റ്)."
+      },
+      "facts": [
+        {
+          "en": "Bombay Plan authors included J.R.D. Tata, G.D. Birla and Purshottamdas Thakurdas.",
+          "ml": "ബോംബെ പ്ലാൻ തയ്യാറാക്കിയവരിൽ ജെ.ആർ.ഡി. ടാറ്റ, ജി.ഡി. ബിർള, പുരുഷോത്തംദാസ് ഠാക്കൂർദാസ് എന്നിവർ ഉൾപ്പെടുന്നു."
+        }
+      ],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "066-2026-M-A-026",
+      "number": 26,
+      "topic": "Indian National Movement – INA",
+      "question_ml": "ഇന്ത്യൻ നാഷണൽ കോൺഗ്രസ് രൂപീകരിച്ച ഐ. എൻ. എ. സംരക്ഷണ സമിതിയിൽ അംഗമല്ലാതിരുന്നതാര് ?",
+      "options": {
+        "A": "ആസഫ് അലി",
+        "B": "ക്യാപ്റ്റൻ ലക്ഷ്മി",
+        "C": "തേജ് ബഹാദൂർ സപ്രു",
+        "D": "നെഹ്റു"
+      },
+      "answer": "B",
+      "deleted": false,
+      "explanation": {
+        "en": "The INA Defence Committee (1945) for the Red Fort trials included Bhulabhai Desai, Tej Bahadur Sapru, Asaf Ali, Jawaharlal Nehru and K.N. Katju. Captain Lakshmi was an INA officer herself, not a defence lawyer.",
+        "ml": "ചെങ്കോട്ട വിചാരണയ്ക്കായി കോൺഗ്രസ് രൂപീകരിച്ച ഐ.എൻ.എ. പ്രതിരോധ സമിതിയിൽ (1945) ഭൂലാഭായ് ദേശായി, തേജ് ബഹാദൂർ സപ്രു, ആസഫ് അലി, ജവഹർലാൽ നെഹ്റു, കെ.എൻ. കട്ജു എന്നിവരായിരുന്നു. ക്യാപ്റ്റൻ ലക്ഷ്മി ഐ.എൻ.എ. ഉദ്യോഗസ്ഥയായിരുന്നു."
+      },
+      "facts": [
+        {
+          "en": "Captain Lakshmi Sehgal led the Rani of Jhansi Regiment of the INA.",
+          "ml": "ക്യാപ്റ്റൻ ലക്ഷ്മി സെഹ്ഗൽ ഐ.എൻ.എ.യുടെ ഝാൻസി റാണി റെജിമെന്റിനെ നയിച്ചു."
+        },
+        {
+          "en": "The Red Fort trials tried Shah Nawaz Khan, Prem Sahgal and Gurbaksh Singh Dhillon.",
+          "ml": "ചെങ്കോട്ട വിചാരണ: ഷാ നവാസ് ഖാൻ, പ്രേം സെഹ്ഗൽ, ഗുർബക്ഷ് സിംഗ് ധില്ലൻ."
+        }
+      ],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "066-2026-M-A-027",
+      "number": 27,
+      "topic": "Indian History – Post-independence",
+      "question_ml": "സ്വതന്ത്ര ഭാരതത്തിലെ ആദ്യ മന്ത്രിസഭയിൽ വാർത്താവിനിമയ വകുപ്പ് മന്ത്രി ആരായിരുന്നു ?",
+      "options": {
+        "A": "രാജ്കുമാരി അമൃത് കൗർ",
+        "B": "മൗലാനാ അബ്ദുൾകലാം ആസാദ്",
+        "C": "റാഫി അഹമ്മദ് കിദ്വായി",
+        "D": "ജഗ്ജീവൻ റാം"
+      },
+      "answer": "C",
+      "deleted": false,
+      "explanation": {
+        "en": "Rafi Ahmed Kidwai was Minister of Communications in Nehru's first cabinet (1947).",
+        "ml": "നെഹ്റുവിന്റെ ആദ്യ മന്ത്രിസഭയിൽ (1947) വാർത്താവിനിമയ മന്ത്രി റാഫി അഹമ്മദ് കിദ്വായി ആയിരുന്നു."
+      },
+      "facts": [
+        {
+          "en": "Rajkumari Amrit Kaur: Health; first woman Cabinet minister.",
+          "ml": "രാജ്കുമാരി അമൃത് കൗർ: ആരോഗ്യം; ആദ്യ വനിതാ കേന്ദ്ര കാബിനറ്റ് മന്ത്രി."
+        },
+        {
+          "en": "Maulana Abul Kalam Azad: Education; his birthday (11 Nov) is National Education Day.",
+          "ml": "മൗലാനാ ആസാദ്: വിദ്യാഭ്യാസം; ജന്മദിനം (നവംബർ 11) ദേശീയ വിദ്യാഭ്യാസ ദിനം."
+        },
+        {
+          "en": "Jagjivan Ram: Labour.",
+          "ml": "ജഗ്ജീവൻ റാം: തൊഴിൽ."
+        }
+      ],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "066-2026-M-A-028",
+      "number": 28,
+      "topic": "Indian History – Post-independence",
+      "question_ml": "ഭാഷാടിസ്ഥാനത്തിൽ സംസ്ഥാനങ്ങൾ രൂപീകരിക്കുന്നതിനെ ഇന്ത്യയുടെ കേന്ദ്ര നേതൃത്വം ആദ്യം അംഗീകരിക്കാത്തതിന് കാരണമെന്ത് ?",
+      "statements": [
+        "i. ജനാധിപത്യം സംരക്ഷിക്കാൻ.",
+        "ii. വിഘടനവാദ ഭീഷണി ഇല്ലാതാക്കാൻ.",
+        "iii. രാജ്യത്തിന്റെ ഐക്യം കാത്തുസൂക്ഷിക്കാൻ.",
+        "iv. ആഭ്യന്തര സ്വയംഭരണം ഉറപ്പാക്കാൻ."
+      ],
+      "options": {
+        "A": "i, iv",
+        "B": "i, ii",
+        "C": "iii, iv",
+        "D": "ii, iii"
+      },
+      "answer": "D",
+      "deleted": false,
+      "explanation": {
+        "en": "Right after Partition, leaders feared linguistic states would encourage separatism and threaten national unity, so they first rejected the idea (e.g. JVP Committee, 1949).",
+        "ml": "വിഭജനത്തിന് തൊട്ടുപിന്നാലെ, ഭാഷാ സംസ്ഥാനങ്ങൾ വിഘടനവാദത്തിന് വഴിവെക്കുമെന്നും രാജ്യത്തിന്റെ ഐക്യം തകർക്കുമെന്നും നേതാക്കൾ ഭയന്നു. അതിനാൽ ആദ്യം ഈ ആശയം തള്ളി (ഉദാ: ജെ.വി.പി. കമ്മിറ്റി, 1949)."
+      },
+      "facts": [
+        {
+          "en": "Potti Sriramulu's death after a fast (1952) led to Andhra State (1953), the first linguistic state.",
+          "ml": "പൊട്ടി ശ്രീരാമുലുവിന്റെ നിരാഹാരമരണം (1952) ആന്ധ്ര സംസ്ഥാന രൂപീകരണത്തിലേക്ക് (1953) നയിച്ചു — ആദ്യ ഭാഷാ സംസ്ഥാനം."
+        },
+        {
+          "en": "States Reorganisation Commission (1953): Fazl Ali, K.M. Panikkar, H.N. Kunzru; States Reorganisation Act 1956.",
+          "ml": "സംസ്ഥാന പുനഃസംഘടനാ കമ്മീഷൻ (1953): ഫസൽ അലി, കെ.എം. പണിക്കർ, എച്ച്.എൻ. കുൻസ്രു; സംസ്ഥാന പുനഃസംഘടനാ നിയമം 1956."
+        }
+      ],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "066-2026-M-A-029",
+      "number": 29,
+      "topic": "Indian National Movement – Princely States",
+      "question_ml": "1939-ൽ നടന്ന അഖിലേന്ത്യാ നാട്ടുരാജ്യപ്രജാ സമ്മേളനവുമായി ബന്ധപ്പെട്ട ശരിയായ പ്രസ്താവന/കൾ ഏത് ?",
+      "statements": [
+        "i. ഇന്ത്യയുടെ ഐക്യമെന്ന സങ്കല്പത്തിന് കരുത്തേകി.",
+        "ii. പൗരാവകാശങ്ങൾ നാട്ടുരാജ്യങ്ങളിലെ പ്രജകൾക്ക് നൽകണമെന്ന് വാദിച്ചു.",
+        "iii. നാട്ടുരാജ്യങ്ങളുടെ സ്വാതന്ത്ര്യത്തിനുവേണ്ടി വാദിച്ചു.",
+        "iv. നാട്ടുരാജാക്കന്മാരുടെ കൂട്ടായ്മ നിലവിൽ വന്നു."
+      ],
+      "options": {
+        "A": "i, ii",
+        "B": "i, iv",
+        "C": "iii, iv",
+        "D": "i, iii"
+      },
+      "answer": "A",
+      "deleted": false,
+      "explanation": {
+        "en": "The 1939 Ludhiana session of the All India States People's Conference, presided over by Nehru, linked the princely-state peoples with the national movement (strengthening Indian unity) and demanded civil rights and responsible government for them. It did not seek independence for the states, and it was a body of the people, not of the princes.",
+        "ml": "നെഹ്റു അധ്യക്ഷനായ 1939-ലെ ലുധിയാന സമ്മേളനം നാട്ടുരാജ്യങ്ങളിലെ ജനങ്ങളെ ദേശീയ പ്രസ്ഥാനവുമായി ബന്ധിപ്പിച്ച് ഇന്ത്യയുടെ ഐക്യത്തിന് കരുത്തേകി; പ്രജകൾക്ക് പൗരാവകാശങ്ങളും ഉത്തരവാദ ഭരണവും ആവശ്യപ്പെട്ടു. നാട്ടുരാജ്യങ്ങളുടെ സ്വാതന്ത്ര്യം ആവശ്യപ്പെട്ടില്ല; ഇത് രാജാക്കന്മാരുടെയല്ല, ജനങ്ങളുടെ സംഘടനയായിരുന്നു."
+      },
+      "facts": [
+        {
+          "en": "The All India States People's Conference was formed in 1927.",
+          "ml": "അഖിലേന്ത്യാ നാട്ടുരാജ്യ പ്രജാ സമ്മേളനം രൂപീകരിച്ചത് 1927-ൽ."
+        },
+        {
+          "en": "The princes' body was the Chamber of Princes (Narendra Mandal), set up in 1921.",
+          "ml": "രാജാക്കന്മാരുടെ സംഘടന 1921-ൽ രൂപീകരിച്ച നരേന്ദ്രമണ്ഡലം (ചേംബർ ഓഫ് പ്രിൻസസ്) ആയിരുന്നു."
+        }
+      ],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "066-2026-M-A-030",
+      "number": 30,
+      "topic": "Indian Economy – Planning",
+      "question_ml": "താഴെപ്പറയുന്നവരിൽ കേന്ദ്രീകൃത ആസൂത്രണത്തിന്റെ വിമർശകനായിരുന്ന വ്യക്തിയാര് ?",
+      "options": {
+        "A": "ജവഹർലാൽ നെഹ്റു",
+        "B": "കെ. എൻ. രാജ്",
+        "C": "എം. വിശ്വേശ്വരയ്യ",
+        "D": "സി. രാജഗോപാലാചാരി"
+      },
+      "answer": "D",
+      "deleted": false,
+      "explanation": {
+        "en": "C. Rajagopalachari opposed centralised planning and the 'licence-permit raj', and founded the pro-free-market Swatantra Party in 1959.",
+        "ml": "സി. രാജഗോപാലാചാരി കേന്ദ്രീകൃത ആസൂത്രണത്തെയും 'ലൈസൻസ്-പെർമിറ്റ് രാജി'നെയും എതിർത്തു; 1959-ൽ സ്വതന്ത്ര പാർട്ടി സ്ഥാപിച്ചു."
+      },
+      "facts": [
+        {
+          "en": "Nehru was the first Chairman of the Planning Commission (1950).",
+          "ml": "പ്ലാനിങ് കമ്മീഷന്റെ (1950) ആദ്യ ചെയർമാൻ നെഹ്റു."
+        },
+        {
+          "en": "M. Visvesvaraya wrote 'Planned Economy for India' (1934).",
+          "ml": "എം. വിശ്വേശ്വരയ്യ 'പ്ലാൻഡ് ഇക്കോണമി ഫോർ ഇന്ത്യ' (1934) രചിച്ചു."
+        }
+      ],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "066-2026-M-A-031",
+      "number": 31,
+      "topic": "Indian Constitution – Fundamental Rights",
+      "question_ml": "'ചൂഷണത്തിൽ നിന്നും മോചനം നേടാനുള്ള അവകാശങ്ങൾ' – ഇതുമായി ബന്ധപ്പെട്ട ശരിയായ പ്രസ്താവന എഴുതുക.",
+      "statements": [
+        "i. ഇന്ത്യയിലെ ന്യൂനപക്ഷങ്ങളുടെ താത്പര്യം സംരക്ഷിക്കുന്നു.",
+        "ii. സ്ത്രീകൾക്കും കുട്ടികൾക്കും പ്രത്യേകം സംരക്ഷണം ഉറപ്പാക്കുന്നു.",
+        "iii. മൗലികാവകാശങ്ങൾ സ്ഥാപിച്ചു കിട്ടുന്നു.",
+        "iv. അടിമത്തം, തക്കതായ പ്രതിഫലം നൽകാതെ നിർബന്ധിച്ച് ജോലി ചെയ്യിക്കൽ എന്നിവ നിരോധിക്കപ്പെട്ടിരിക്കുന്നു."
+      ],
+      "options": {
+        "A": "i, ii",
+        "B": "ii, iii",
+        "C": "i, iii, iv",
+        "D": "ii, iv"
+      },
+      "answer": "D",
+      "deleted": false,
+      "explanation": {
+        "en": "Right against Exploitation (Articles 23-24) bans human trafficking, begar/forced labour (iv) and child labour in hazardous work, protecting women and children in particular (ii).",
+        "ml": "ചൂഷണത്തിനെതിരായ അവകാശം (അനുച്ഛേദം 23-24) മനുഷ്യക്കടത്ത്, ബേഗാർ/നിർബന്ധിത തൊഴിൽ (iv), അപകടകരമായ ജോലികളിലെ ബാലവേല എന്നിവ നിരോധിക്കുന്നു; സ്ത്രീകൾക്കും കുട്ടികൾക്കും പ്രത്യേക സംരക്ഷണം (ii)."
+      },
+      "facts": [
+        {
+          "en": "Protection of minorities' interests: Cultural and Educational Rights, Articles 29-30.",
+          "ml": "ന്യൂനപക്ഷ താത്പര്യ സംരക്ഷണം: സാംസ്കാരിക-വിദ്യാഭ്യാസ അവകാശങ്ങൾ, അനുച്ഛേദം 29-30."
+        },
+        {
+          "en": "Enforcing fundamental rights: Right to Constitutional Remedies, Article 32.",
+          "ml": "മൗലികാവകാശങ്ങൾ നടപ്പാക്കിക്കിട്ടാൻ: ഭരണഘടനാപരമായ പരിഹാരത്തിനുള്ള അവകാശം, അനുച്ഛേദം 32."
+        },
+        {
+          "en": "Article 24: no child below 14 in factories, mines or hazardous work.",
+          "ml": "അനുച്ഛേദം 24: 14 വയസ്സിൽ താഴെയുള്ള കുട്ടികളെ ഫാക്ടറി, ഖനി, അപകടകരമായ ജോലികളിൽ നിയോഗിക്കരുത്."
+        }
+      ],
+      "memory_tip": {
+        "en": "23 = trafficking & forced labour, 24 = child labour.",
+        "ml": "23 = മനുഷ്യക്കടത്ത്, നിർബന്ധിത തൊഴിൽ; 24 = ബാലവേല."
+      },
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "066-2026-M-A-032",
+      "number": 32,
+      "topic": "Indian Constitution – Fundamental Duties",
+      "question_ml": "ഇന്ത്യയുടെ ഭരണഘടനപ്രകാരം ഓരോ ഇന്ത്യൻ പൗരന്റെയും മൗലിക കർത്തവ്യങ്ങളിൽ ഉൾപ്പെടുന്നവ തിരഞ്ഞെടുത്ത് എഴുതുക.",
+      "statements": [
+        "i. ഭാരതത്തിന്റെ പരമാധികാരവും ഐക്യവും അഖണ്ഡതയും നിലനിർത്തുകയും സംരക്ഷിക്കുകയും ചെയ്യുക.",
+        "ii. നമ്മുടെ സംസ്കാര സമന്വയത്തിന്റെ സമ്പന്നമായ പാരമ്പര്യത്തെ വിലമതിക്കുകയും നിലനിർത്തുകയും ചെയ്യുക.",
+        "iii. ശാസ്ത്രീയമായ കാഴ്ചപ്പാടും മാനവികതയും അന്വേഷണത്തിനും പരിഷ്കരണത്തിനും ഉള്ള മനോഭാവവും വികസിപ്പിക്കുക.",
+        "iv. പൊതുസ്വത്ത് സംരക്ഷിക്കുകയും ശപഥം ചെയ്ത് അക്രമം ഉപേക്ഷിക്കുകയും ചെയ്യുക."
+      ],
+      "options": {
+        "A": "i, ii",
+        "B": "i, iii",
+        "C": "ii, iv",
+        "D": "i, ii, iii, iv"
+      },
+      "answer": "D",
+      "deleted": false,
+      "explanation": {
+        "en": "All four are Fundamental Duties under Article 51A: (c) sovereignty, unity, integrity; (f) composite culture; (h) scientific temper; (i) public property and abjuring violence.",
+        "ml": "നാലും അനുച്ഛേദം 51A പ്രകാരമുള്ള മൗലിക കർത്തവ്യങ്ങളാണ്: (c) പരമാധികാരം, ഐക്യം, അഖണ്ഡത; (f) സംസ്കാര സമന്വയം; (h) ശാസ്ത്രീയ മനോഭാവം; (i) പൊതുസ്വത്ത് സംരക്ഷണം, അക്രമം ഉപേക്ഷിക്കൽ."
+      },
+      "facts": [
+        {
+          "en": "Fundamental Duties were added by the 42nd Amendment (1976) on the Swaran Singh Committee's advice; the 11th duty (education of children 6-14) came with the 86th Amendment (2002).",
+          "ml": "സ്വരൺ സിംഗ് കമ്മിറ്റി ശുപാർശ പ്രകാരം 42-ാം ഭേദഗതി (1976) മൗലിക കർത്തവ്യങ്ങൾ ചേർത്തു; 11-ാമത്തേത് (6-14 വയസ്സുള്ള കുട്ടികളുടെ വിദ്യാഭ്യാസം) 86-ാം ഭേദഗതിയിലൂടെ (2002)."
+        }
+      ],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "066-2026-M-A-033",
+      "number": 33,
+      "topic": "Indian Constitution – Parts",
+      "question_ml": "ഭരണഘടനയുടെ ഭാഗം IVA പ്രതിപാദിക്കുന്നത് എന്തിനെക്കുറിച്ചാണ് ?",
+      "statements": [
+        "i. മൗലികാവകാശങ്ങൾ",
+        "ii. നിർദ്ദേശകതത്വങ്ങൾ",
+        "iii. മൗലിക കർത്തവ്യങ്ങൾ",
+        "iv. റിട്ടുകൾ"
+      ],
+      "options": {
+        "A": "i, ii",
+        "B": "iii",
+        "C": "ii",
+        "D": "ii, iv"
+      },
+      "answer": "B",
+      "deleted": false,
+      "explanation": {
+        "en": "Part IVA (Article 51A) deals with Fundamental Duties.",
+        "ml": "ഭാഗം IVA (അനുച്ഛേദം 51A) മൗലിക കർത്തവ്യങ്ങളെക്കുറിച്ചാണ്."
+      },
+      "facts": [
+        {
+          "en": "Part III: Fundamental Rights (Articles 12-35).",
+          "ml": "ഭാഗം III: മൗലികാവകാശങ്ങൾ (അനുച്ഛേദം 12-35)."
+        },
+        {
+          "en": "Part IV: Directive Principles of State Policy (Articles 36-51).",
+          "ml": "ഭാഗം IV: നിർദ്ദേശക തത്വങ്ങൾ (അനുച്ഛേദം 36-51)."
+        },
+        {
+          "en": "Writs: Supreme Court under Article 32, High Courts under Article 226.",
+          "ml": "റിട്ടുകൾ: സുപ്രീം കോടതി – അനുച്ഛേദം 32, ഹൈക്കോടതി – അനുച്ഛേദം 226."
+        }
+      ],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "066-2026-M-A-034",
+      "number": 34,
+      "topic": "Kerala History – Sree Narayana Guru",
+      "question_ml": "''വാദിക്കാനും ജയിക്കാനുമല്ല അറിയാനും അറിയിക്കാനുമാണ്'' എന്ന പ്രഖ്യാപനത്തോടെ ശ്രീനാരായണഗുരു സർവ്വമത സമ്മേളനം വിളിച്ചു ചേർത്തത് എവിടെ വച്ചാണ് ?",
+      "options": {
+        "A": "വർക്കല",
+        "B": "അരുവിപ്പുറം",
+        "C": "ആലുവ",
+        "D": "വൈക്കം"
+      },
+      "answer": "C",
+      "deleted": false,
+      "explanation": {
+        "en": "Sree Narayana Guru held the All-Religions Conference (Sarvamatha Sammelanam) at the Advaita Ashram, Aluva, in 1924, with the motto 'Not to argue and win, but to know and to make known'.",
+        "ml": "1924-ൽ ആലുവ അദ്വൈതാശ്രമത്തിൽ 'വാദിക്കാനും ജയിക്കാനുമല്ല, അറിയാനും അറിയിക്കാനുമാണ്' എന്ന സന്ദേശത്തോടെ ശ്രീനാരായണഗുരു സർവമത സമ്മേളനം നടത്തി."
+      },
+      "facts": [
+        {
+          "en": "Varkala (Sivagiri): Guru's samadhi (1928) and Sivagiri pilgrimage.",
+          "ml": "വർക്കല (ശിവഗിരി): ഗുരുവിന്റെ സമാധി (1928), ശിവഗിരി തീർത്ഥാടനം."
+        },
+        {
+          "en": "Aruvippuram: Shiva idol consecration, 1888.",
+          "ml": "അരുവിപ്പുറം: ശിവപ്രതിഷ്ഠ, 1888."
+        },
+        {
+          "en": "Vaikom: Vaikom Satyagraha, 1924-25.",
+          "ml": "വൈക്കം: വൈക്കം സത്യാഗ്രഹം, 1924-25."
+        }
+      ],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "066-2026-M-A-035",
+      "number": 35,
+      "topic": "Kerala History – Social Reformers",
+      "question_ml": "ആത്മവിദ്യാസംഘം സ്ഥാപിച്ചത് ആര് ?",
+      "options": {
+        "A": "വൈകുണ്ഠസ്വാമികൾ",
+        "B": "വി. ടി. ഭട്ടതിരിപ്പാട്",
+        "C": "പണ്ഡിറ്റ് കെ. പി. കറുപ്പൻ",
+        "D": "വാഗ്ഭടാനന്ദൻ"
+      },
+      "answer": "D",
+      "deleted": false,
+      "explanation": {
+        "en": "Vagbhatananda founded the Atmavidya Sangham (1917) in Malabar; he also started the journal 'Abhinava Keralam'.",
+        "ml": "വാഗ്ഭടാനന്ദൻ മലബാറിൽ ആത്മവിദ്യാസംഘം (1917) സ്ഥാപിച്ചു; 'അഭിനവ കേരളം' മാസികയും ആരംഭിച്ചു."
+      },
+      "facts": [
+        {
+          "en": "Vaikunda Swamikal: founded Samathwa Samajam (1836).",
+          "ml": "വൈകുണ്ഠസ്വാമികൾ: സമത്വ സമാജം (1836)."
+        },
+        {
+          "en": "V.T. Bhattathiripad: drama 'Adukkalayil Ninnu Arangathekku'; Yogakshema Sabha reformer.",
+          "ml": "വി.ടി. ഭട്ടതിരിപ്പാട്: 'അടുക്കളയിൽ നിന്ന് അരങ്ങത്തേക്ക്'; യോഗക്ഷേമസഭ."
+        },
+        {
+          "en": "Pandit K.P. Karuppan: founded the Araya Samajam for the fishing (Araya) community.",
+          "ml": "പണ്ഡിറ്റ് കെ.പി. കറുപ്പൻ: അരയ സമാജം സ്ഥാപിച്ചു."
+        }
+      ],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "066-2026-M-A-036",
+      "number": 36,
+      "topic": "International Organisations – Human Rights",
+      "question_ml": "അന്തർദേശീയ തലത്തിൽ പ്രശസ്തിനേടിയ മനുഷ്യാവകാശ സംഘടനകളിൽ ഉൾപ്പെടാത്തത് ഏത് ?",
+      "statements": [
+        "i. ആംനസ്റ്റി ഇന്റർനാഷണൽ",
+        "ii. ഹ്യൂമൻ റൈറ്റ്സ് വാച്ച്",
+        "iii. സിറ്റിസൺ ഫോർ ഡെമോക്രസി",
+        "iv. ഗ്ലോബൽ വാച്ച്"
+      ],
+      "options": {
+        "A": "iii",
+        "B": "ii, iii",
+        "C": "i",
+        "D": "i, iv"
+      },
+      "answer": "A",
+      "deleted": false,
+      "explanation": {
+        "en": "Citizens for Democracy is an Indian civil-liberties body founded by Jayaprakash Narayan (1974), not an international organisation.",
+        "ml": "സിറ്റിസൺസ് ഫോർ ഡെമോക്രസി ജയപ്രകാശ് നാരായൺ സ്ഥാപിച്ച (1974) ഇന്ത്യൻ പൗരാവകാശ സംഘടനയാണ്; അന്താരാഷ്ട്ര സംഘടനയല്ല."
+      },
+      "facts": [
+        {
+          "en": "Amnesty International: founded 1961, London; Nobel Peace Prize 1977.",
+          "ml": "ആംനസ്റ്റി ഇന്റർനാഷണൽ: 1961, ലണ്ടൻ; 1977-ലെ സമാധാന നോബൽ."
+        },
+        {
+          "en": "Human Rights Watch: founded 1978, headquarters New York.",
+          "ml": "ഹ്യൂമൻ റൈറ്റ്സ് വാച്ച്: 1978, ആസ്ഥാനം ന്യൂയോർക്ക്."
+        }
+      ],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "066-2026-M-A-037",
+      "number": 37,
+      "topic": "Laws – Right to Information",
+      "question_ml": "വിവരാവകാശകമ്മീഷനുമായി ബന്ധപ്പെട്ട തെറ്റായ പ്രസ്താവന ഏത് ?",
+      "statements": [
+        "i. രാജസ്ഥാനിലെ മസ്ദൂർ കിസാൻ ശക്തി സംഘാതൻ എന്ന സംഘടനയുടെ പ്രവർത്തനങ്ങളാണ് വിവരാവകാശ നിയമനിർമ്മാണത്തിലേക്ക് നയിച്ചത്.",
+        "ii. പൊതുസ്ഥാപനങ്ങളുടെ കൈവശമുള്ള വിവരങ്ങൾ ആവശ്യപ്പെടുന്ന പക്ഷം പൗരന്മാർക്ക് ലഭ്യമാക്കുന്നു.",
+        "iii. കോടതി പരിഗണനയിലുള്ള വിവരങ്ങൾ, വ്യക്തികളുടെ ജീവനും സുരക്ഷയ്ക്കും ഭീഷണിയാകുന്ന വിവരങ്ങൾ എന്നിവ വെളിപ്പെടുത്തുന്നു.",
+        "iv. ഉദ്യോഗസ്ഥർ തെറ്റായതോ തൃപ്തികരമല്ലാത്തതോ ആയ വിവരങ്ങൾ നൽകിയെന്ന് കമ്മീഷന് ബോധ്യപ്പെട്ടാൽ വിവരങ്ങൾ നൽകുന്നത് വരെ ഉദ്യോഗസ്ഥനിൽ നിന്ന് 150 രൂപ വീതം പിഴ ശിക്ഷ ചുമത്താവുന്നതാണ്."
+      ],
+      "options": {
+        "A": "i, iii",
+        "B": "ii, iii",
+        "C": "iii, iv",
+        "D": "i, ii, iii, iv"
+      },
+      "answer": "C",
+      "deleted": false,
+      "explanation": {
+        "en": "(iii) is wrong: information that would endanger a person's life or safety, or whose disclosure is forbidden by a court, is exempt under Section 8 of the RTI Act. (iv) is wrong: the penalty is Rs 250 per day, up to Rs 25,000 (Section 20).",
+        "ml": "(iii) തെറ്റ്: വ്യക്തികളുടെ ജീവനോ സുരക്ഷയോ അപകടപ്പെടുത്തുന്നതും കോടതി വിലക്കിയതുമായ വിവരങ്ങൾ വിവരാവകാശ നിയമം വകുപ്പ് 8 പ്രകാരം ഒഴിവാക്കപ്പെട്ടവയാണ്. (iv) തെറ്റ്: പിഴ പ്രതിദിനം 250 രൂപ, പരമാവധി 25,000 രൂപ (വകുപ്പ് 20)."
+      },
+      "facts": [
+        {
+          "en": "The RTI movement was led by MKSS (Aruna Roy) in Rajasthan; RTI Act 2005 came into force on 12 October 2005.",
+          "ml": "രാജസ്ഥാനിൽ എം.കെ.എസ്.എസ്. (അരുണ റോയ്) വിവരാവകാശ പ്രസ്ഥാനം നയിച്ചു; വിവരാവകാശ നിയമം 2005 ഒക്ടോബർ 12-ന് നിലവിൽ വന്നു."
+        },
+        {
+          "en": "Information must normally be given within 30 days; 48 hours if it concerns life or liberty.",
+          "ml": "സാധാരണ 30 ദിവസത്തിനുള്ളിൽ വിവരം നൽകണം; ജീവനോ സ്വാതന്ത്ര്യമോ സംബന്ധിച്ചതെങ്കിൽ 48 മണിക്കൂറിനുള്ളിൽ."
+        }
+      ],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "066-2026-M-A-038",
+      "number": 38,
+      "topic": "Laws – Human Rights Commission",
+      "question_ml": "മനുഷ്യാവകാശകമ്മീഷന്റെ അധികാരങ്ങളിൽ ഉൾപ്പെടുന്നത് ഏതെല്ലാം ?",
+      "statements": [
+        "i. തടവറകളിലെ അതിക്രമം തടയൽ.",
+        "ii. വനിതകളുടെയും കുട്ടികളുടെയും അവകാശ സംരക്ഷണം.",
+        "iii. ഭരണനിർവ്വഹണരംഗത്തെ പരിഷ്കരണങ്ങൾ.",
+        "iv. പട്ടികജാതി, പട്ടികവർഗ്ഗ വിഭാഗങ്ങളുടെ മനുഷ്യാവകാശ നിഷേധങ്ങൾ ഇല്ലാതാക്കൽ."
+      ],
+      "options": {
+        "A": "i, ii, iv",
+        "B": "iii, iv",
+        "C": "i, iii",
+        "D": "i, ii, iii, iv"
+      },
+      "answer": "D",
+      "deleted": false,
+      "explanation": {
+        "en": "As per the key, all four fall within the Human Rights Commission's functions under the Protection of Human Rights Act, 1993: it can visit jails, protect rights of women, children and SC/ST, and recommend reforms and safeguards to the government.",
+        "ml": "ഉത്തരസൂചിക പ്രകാരം നാലും മനുഷ്യാവകാശ സംരക്ഷണ നിയമം 1993 പ്രകാരം കമ്മീഷന്റെ ചുമതലകളിൽപ്പെടുന്നു: ജയിലുകൾ സന്ദർശിക്കൽ, സ്ത്രീകൾ, കുട്ടികൾ, പട്ടികജാതി-പട്ടികവർഗ്ഗക്കാരുടെ അവകാശ സംരക്ഷണം, സർക്കാരിന് പരിഷ്കരണ ശുപാർശകൾ നൽകൽ."
+      },
+      "facts": [
+        {
+          "en": "NHRC was set up on 12 October 1993; first chairman Justice Ranganath Misra.",
+          "ml": "ദേശീയ മനുഷ്യാവകാശ കമ്മീഷൻ 1993 ഒക്ടോബർ 12-ന് രൂപീകരിച്ചു; ആദ്യ ചെയർമാൻ ജസ്റ്റിസ് രംഗനാഥ് മിശ്ര."
+        },
+        {
+          "en": "Kerala State Human Rights Commission was formed in 1998.",
+          "ml": "കേരള സംസ്ഥാന മനുഷ്യാവകാശ കമ്മീഷൻ രൂപീകരിച്ചത് 1998-ൽ."
+        }
+      ],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "066-2026-M-A-039",
+      "number": 39,
+      "topic": "Indian Constitution – National Symbols",
+      "question_ml": "ഭരണഘടനാനിർമ്മാണസഭ ഔദ്യോഗികമായി ഇന്ത്യയുടെ ദേശീയ പതാക അംഗീകരിച്ച ദിവസം ഏത് ?",
+      "options": {
+        "A": "1947 ആഗസ്റ്റ് 15",
+        "B": "1950 ജനുവരി 26",
+        "C": "1947 ജൂലൈ 22",
+        "D": "1949 നവംബർ 26"
+      },
+      "answer": "C",
+      "deleted": false,
+      "explanation": {
+        "en": "The Constituent Assembly adopted the national flag on 22 July 1947.",
+        "ml": "ഭരണഘടനാ നിർമ്മാണ സഭ ദേശീയ പതാക അംഗീകരിച്ചത് 1947 ജൂലൈ 22-നാണ്."
+      },
+      "facts": [
+        {
+          "en": "15 August 1947: Independence Day.",
+          "ml": "1947 ആഗസ്റ്റ് 15: സ്വാതന്ത്ര്യ ദിനം."
+        },
+        {
+          "en": "26 November 1949: Constitution adopted (Constitution Day).",
+          "ml": "1949 നവംബർ 26: ഭരണഘടന അംഗീകരിച്ചു (ഭരണഘടനാ ദിനം)."
+        },
+        {
+          "en": "26 January 1950: Constitution came into force; national emblem adopted.",
+          "ml": "1950 ജനുവരി 26: ഭരണഘടന നിലവിൽ വന്നു; ദേശീയ ചിഹ്നം അംഗീകരിച്ചു."
+        },
+        {
+          "en": "The flag was designed by Pingali Venkayya.",
+          "ml": "പതാക രൂപകൽപ്പന ചെയ്തത് പിംഗലി വെങ്കയ്യ."
+        }
+      ],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "066-2026-M-A-040",
+      "number": 40,
+      "topic": "Current Affairs – Kerala",
+      "question_ml": "സംസ്ഥാന മുഖ്യ വിവരാവകാശ കമ്മീഷണർ",
+      "options": {
+        "A": "വി. ഹരി നായർ",
+        "B": "സിബി മാത്യൂസ്",
+        "C": "വിൻസൺ എം. പോൾ",
+        "D": "വിശ്വാസ് മേത്ത"
+      },
+      "answer": "A",
+      "deleted": false,
+      "explanation": {
+        "en": "As per the key, V. Hari Nair is Kerala's current State Chief Information Commissioner. Office holder at exam time; not independently verified.",
+        "ml": "ഉത്തരസൂചിക പ്രകാരം കേരളത്തിന്റെ ഇപ്പോഴത്തെ മുഖ്യ വിവരാവകാശ കമ്മീഷണർ വി. ഹരി നായർ ആണ്."
+      },
+      "facts": [
+        {
+          "en": "Sibi Mathews, Vinson M. Paul and Vishwas Mehta are former Chief Information Commissioners of Kerala.",
+          "ml": "സിബി മാത്യൂസ്, വിൻസൺ എം. പോൾ, വിശ്വാസ് മേത്ത എന്നിവർ കേരളത്തിന്റെ മുൻ മുഖ്യ വിവരാവകാശ കമ്മീഷണർമാരാണ്."
+        },
+        {
+          "en": "Kerala's first State Chief Information Commissioner was Palat Mohandas (2005).",
+          "ml": "കേരളത്തിന്റെ ആദ്യ മുഖ്യ വിവരാവകാശ കമ്മീഷണർ പാലാട്ട് മോഹൻദാസ് (2005)."
+        }
+      ],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "needs_check",
+      "current": {
+        "en": "Still valid as far as sources show: V. Hari Nair (sworn in March 2024) is Kerala's State Chief Information Commissioner; no change found after the May 2026 change of government.",
+        "ml": "ലഭ്യമായ സ്രോതസ്സുകൾ പ്രകാരം ഇപ്പോഴും ശരി: വി. ഹരി നായർ (2024 മാർച്ചിൽ ചുമതലയേറ്റു) ആണ് സംസ്ഥാന മുഖ്യ വിവരാവകാശ കമ്മീഷണർ; 2026 മേയിലെ ഭരണമാറ്റത്തിനു ശേഷവും മാറ്റമൊന്നും കണ്ടില്ല.",
+        "as_of": "2026-12-10",
+        "changed": false,
+        "source_url": "https://en.wikipedia.org/wiki/Kerala_State_Information_Commission"
+      }
+    },
+    {
+      "id": "066-2026-M-A-041",
+      "number": 41,
+      "topic": "Kerala – Tourism",
+      "question_ml": "കേരളത്തിലെ ആദ്യത്തെ ഇക്കോ-ടൂറിസ്റ്റ് കേന്ദ്രം",
+      "options": {
+        "A": "പൊൻമുടി",
+        "B": "തെന്മല",
+        "C": "ആനമുടി",
+        "D": "അടവി"
+      },
+      "answer": "B",
+      "deleted": false,
+      "explanation": {
+        "en": "Thenmala (Kollam) is India's first planned eco-tourism destination and Kerala's first eco-tourism centre.",
+        "ml": "തെന്മല (കൊല്ലം) ഇന്ത്യയിലെ ആദ്യ ആസൂത്രിത ഇക്കോ-ടൂറിസം കേന്ദ്രവും കേരളത്തിലെ ആദ്യ ഇക്കോ-ടൂറിസം കേന്ദ്രവുമാണ്."
+      },
+      "facts": [
+        {
+          "en": "Ponmudi: hill station in Thiruvananthapuram district.",
+          "ml": "പൊൻമുടി: തിരുവനന്തപുരം ജില്ലയിലെ സുഖവാസകേന്ദ്രം."
+        },
+        {
+          "en": "Anamudi (2695 m): highest peak in South India, in Eravikulam National Park.",
+          "ml": "ആനമുടി (2695 മീ.): ദക്ഷിണേന്ത്യയിലെ ഏറ്റവും ഉയർന്ന കൊടുമുടി, ഇരവികുളം ദേശീയോദ്യാനത്തിൽ."
+        },
+        {
+          "en": "Adavi: eco-tourism centre at Konni, Pathanamthitta, known for coracle (kutta vanchi) rides.",
+          "ml": "അടവി: പത്തനംതിട്ടയിലെ കോന്നിയിലുള്ള ഇക്കോ-ടൂറിസം കേന്ദ്രം; കുട്ടവഞ്ചി സവാരിക്ക് പ്രസിദ്ധം."
+        }
+      ],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "066-2026-M-A-042",
+      "number": 42,
+      "topic": "Kerala – Wildlife",
+      "question_ml": "തട്ടേക്കാട് പക്ഷിസങ്കേതം ഇതിൽ എവിടെയാണ് ?",
+      "options": {
+        "A": "ഇടുക്കി",
+        "B": "എറണാകുളം",
+        "C": "കൊല്ലം",
+        "D": "ആലപ്പുഴ"
+      },
+      "answer": "B",
+      "deleted": false,
+      "explanation": {
+        "en": "Thattekkad Bird Sanctuary (Salim Ali Bird Sanctuary), Kerala's first bird sanctuary (1983), is near Kothamangalam in Ernakulam district.",
+        "ml": "കേരളത്തിലെ ആദ്യ പക്ഷിസങ്കേതമായ തട്ടേക്കാട് (സലിം അലി പക്ഷിസങ്കേതം, 1983) എറണാകുളം ജില്ലയിലെ കോതമംഗലത്തിനടുത്താണ്."
+      },
+      "facts": [
+        {
+          "en": "Kumarakom bird sanctuary: Kottayam.",
+          "ml": "കുമരകം പക്ഷിസങ്കേതം: കോട്ടയം."
+        },
+        {
+          "en": "Chulannur peafowl sanctuary: Palakkad.",
+          "ml": "ചൂലന്നൂർ മയിൽ സങ്കേതം: പാലക്കാട്."
+        }
+      ],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "066-2026-M-A-043",
+      "number": 43,
+      "topic": "Kerala – Rivers",
+      "question_ml": "കേരളത്തിലെ ഏറ്റവും നീളം കൂടിയ നദി",
+      "options": {
+        "A": "ഭാരതപ്പുഴ",
+        "B": "പെരിയാർ",
+        "C": "പമ്പ",
+        "D": "ചാലിയാർ"
+      },
+      "answer": "B",
+      "deleted": false,
+      "explanation": {
+        "en": "Periyar (244 km) is Kerala's longest river; it is called the 'Lifeline of Kerala'.",
+        "ml": "പെരിയാർ (244 കി.മീ.) കേരളത്തിലെ ഏറ്റവും നീളം കൂടിയ നദിയാണ്; 'കേരളത്തിന്റെ ജീവരേഖ' എന്നറിയപ്പെടുന്നു."
+      },
+      "facts": [
+        {
+          "en": "Bharathapuzha (209 km): second longest; called 'Nila'.",
+          "ml": "ഭാരതപ്പുഴ (209 കി.മീ.): രണ്ടാമത്തെ നീളം കൂടിയ നദി; 'നിള'."
+        },
+        {
+          "en": "Pamba (176 km): third longest; 'Dakshina Bhageerathi'.",
+          "ml": "പമ്പ (176 കി.മീ.): മൂന്നാമത്; 'ദക്ഷിണ ഭാഗീരഥി'."
+        },
+        {
+          "en": "Chaliyar (169 km): fourth longest; flows past Beypore.",
+          "ml": "ചാലിയാർ (169 കി.മീ.): നാലാമത്; ബേപ്പൂരിലൂടെ കടലിൽ ചേരുന്നു."
+        }
+      ],
+      "memory_tip": {
+        "en": "Order: Periyar, Bharathapuzha, Pamba, Chaliyar (P-B-P-C).",
+        "ml": "ക്രമം: പെരിയാർ, ഭാരതപ്പുഴ, പമ്പ, ചാലിയാർ."
+      },
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "066-2026-M-A-044",
+      "number": 44,
+      "topic": "Kerala History – Ancient Kerala",
+      "question_ml": "അഞ്ചുവണ്ണം എന്നാൽ എന്ത് ?",
+      "options": {
+        "A": "പെരുമാറ്റച്ചട്ടം",
+        "B": "നഗരങ്ങൾ",
+        "C": "വാണിജ്യസംഘം",
+        "D": "സ്വരൂപങ്ങൾ"
+      },
+      "answer": "C",
+      "deleted": false,
+      "explanation": {
+        "en": "Anjuvannam was a merchant (trade) guild of West Asian traders in ancient Kerala, mentioned in the Jewish copper plates (Bhaskara Ravi Varma to Joseph Rabban) and the Tharisappally plates.",
+        "ml": "പ്രാചീന കേരളത്തിലെ പശ്ചിമേഷ്യൻ വ്യാപാരികളുടെ വാണിജ്യസംഘമായിരുന്നു അഞ്ചുവണ്ണം. ജൂത ചെപ്പേടിലും (ഭാസ്കര രവിവർമ്മ ജോസഫ് റബ്ബാന് നൽകിയത്) തരിസാപ്പള്ളി ശാസനത്തിലും പരാമർശമുണ്ട്."
+      },
+      "facts": [
+        {
+          "en": "Manigramam was the other major merchant guild (associated with Christian/local traders).",
+          "ml": "മണിഗ്രാമം ആയിരുന്നു മറ്റൊരു പ്രധാന വാണിജ്യസംഘം."
+        },
+        {
+          "en": "Swaroopams: the principalities that emerged after the Second Chera kingdom (e.g. Venad, Perumpadappu, Kolathu Swaroopam).",
+          "ml": "സ്വരൂപങ്ങൾ: രണ്ടാം ചേര സാമ്രാജ്യത്തിനു ശേഷം രൂപപ്പെട്ട നാട്ടുരാജ്യങ്ങൾ (വേണാട്, പെരുമ്പടപ്പ്, കോലത്തു സ്വരൂപം)."
+        }
+      ],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "066-2026-M-A-045",
+      "number": 45,
+      "topic": "Kerala Culture – Cinema",
+      "question_ml": "മലയാള സിനിമയുടെ പിതാവ് എന്ന് വിശേഷിപ്പിക്കുന്നത് ഇവരിൽ ആരെ ?",
+      "options": {
+        "A": "അരവിന്ദൻ",
+        "B": "രാമു കാര്യാട്ട്",
+        "C": "കുഞ്ചാക്കോ",
+        "D": "ജെ. സി. ഡാനിയേൽ"
+      },
+      "answer": "D",
+      "deleted": false,
+      "explanation": {
+        "en": "J.C. Daniel made the first Malayalam film 'Vigathakumaran' (1928) and is called the Father of Malayalam Cinema. Kerala's highest film award is named after him.",
+        "ml": "ആദ്യ മലയാള സിനിമയായ 'വിഗതകുമാരൻ' (1928) നിർമ്മിച്ച ജെ.സി. ഡാനിയേൽ മലയാള സിനിമയുടെ പിതാവാണ്. സംസ്ഥാനത്തെ പരമോന്നത ചലച്ചിത്ര പുരസ്കാരം അദ്ദേഹത്തിന്റെ പേരിലാണ്."
+      },
+      "facts": [
+        {
+          "en": "G. Aravindan: directed 'Uttarayanam', 'Kanchana Sita', 'Thampu'.",
+          "ml": "ജി. അരവിന്ദൻ: 'ഉത്തരായനം', 'കാഞ്ചനസീത', 'തമ്പ്'."
+        },
+        {
+          "en": "Ramu Kariat: directed 'Chemmeen' (1965), the first South Indian film to win the President's Gold Medal for best film.",
+          "ml": "രാമു കാര്യാട്ട്: 'ചെമ്മീൻ' (1965) — മികച്ച ചിത്രത്തിനുള്ള രാഷ്ട്രപതിയുടെ സ്വർണ്ണമെഡൽ നേടിയ ആദ്യ ദക്ഷിണേന്ത്യൻ ചിത്രം."
+        },
+        {
+          "en": "Kunchacko: founded Udaya Studios, Alappuzha.",
+          "ml": "കുഞ്ചാക്കോ: ആലപ്പുഴയിൽ ഉദയാ സ്റ്റുഡിയോ സ്ഥാപിച്ചു."
+        }
+      ],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "066-2026-M-A-046",
+      "number": 46,
+      "topic": "Kerala – State Symbols",
+      "question_ml": "കേരളത്തിന്റെ ഔദ്യോഗിക പുഷ്പം",
+      "options": {
+        "A": "കണിക്കൊന്ന",
+        "B": "താമര",
+        "C": "ചെമ്പരത്തി",
+        "D": "അരളി"
+      },
+      "answer": "A",
+      "deleted": false,
+      "explanation": {
+        "en": "Kanikkonna (Golden shower, Cassia fistula) is Kerala's state flower; it is central to the Vishu kani.",
+        "ml": "കണിക്കൊന്ന (കാസിയ ഫിസ്റ്റുല) കേരളത്തിന്റെ ഔദ്യോഗിക പുഷ്പമാണ്; വിഷുക്കണിയിലെ പ്രധാന ഇനം."
+      },
+      "facts": [
+        {
+          "en": "Lotus is India's national flower.",
+          "ml": "താമര ഇന്ത്യയുടെ ദേശീയ പുഷ്പമാണ്."
+        },
+        {
+          "en": "Other Kerala symbols: tree – coconut palm, bird – great hornbill, animal – elephant, fish – karimeen, fruit – jackfruit.",
+          "ml": "കേരളത്തിന്റെ മറ്റ് ഔദ്യോഗിക ചിഹ്നങ്ങൾ: വൃക്ഷം – തെങ്ങ്, പക്ഷി – മലമുഴക്കി വേഴാമ്പൽ, മൃഗം – ആന, മത്സ്യം – കരിമീൻ, ഫലം – ചക്ക."
+        }
+      ],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "066-2026-M-A-047",
+      "number": 47,
+      "topic": "Kerala History – Ancient Ports",
+      "question_ml": "പ്രാചീന തുറമുഖമായ മുസിരിസ്സ് ഇതിൽ ഏത് സ്ഥലമാണ് ?",
+      "options": {
+        "A": "പൊന്നാനി",
+        "B": "കൊടുങ്ങല്ലൂർ",
+        "C": "കൊല്ലം",
+        "D": "വർക്കല"
+      },
+      "answer": "B",
+      "deleted": false,
+      "explanation": {
+        "en": "Muziris, the ancient port of the Chera kingdom, is identified with the Kodungallur area (Pattanam excavations); it declined after the Periyar flood of 1341.",
+        "ml": "ചേര രാജ്യത്തിന്റെ പ്രാചീന തുറമുഖമായ മുസിരിസ് കൊടുങ്ങല്ലൂർ പ്രദേശമാണ് (പട്ടണം ഉത്ഖനനം); 1341-ലെ പെരിയാർ വെള്ളപ്പൊക്കത്തോടെ ക്ഷയിച്ചു."
+      },
+      "facts": [
+        {
+          "en": "Kollam (Quilon): ancient port; the Kollam Era (Kollavarsham) began in 825 AD.",
+          "ml": "കൊല്ലം: പ്രാചീന തുറമുഖം; കൊല്ലവർഷം ആരംഭിച്ചത് എ.ഡി. 825-ൽ."
+        }
+      ],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "066-2026-M-A-048",
+      "number": 48,
+      "topic": "Kerala – Geography",
+      "question_ml": "തമിഴ്നാടിനെ കേരളവുമായി ബന്ധിപ്പിക്കുന്ന ചുരം",
+      "options": {
+        "A": "താമരശ്ശേരി",
+        "B": "കുമളി",
+        "C": "പാലക്കാട്",
+        "D": "പേരമ്പാടി"
+      },
+      "answer": "C",
+      "deleted": false,
+      "explanation": {
+        "en": "The Palakkad Gap (about 30-40 km wide), the largest gap in the Western Ghats, links Kerala with Tamil Nadu (Coimbatore).",
+        "ml": "പശ്ചിമഘട്ടത്തിലെ ഏറ്റവും വലിയ ചുരമായ പാലക്കാട് ചുരം (ഏകദേശം 30-40 കി.മീ. വീതി) കേരളത്തെ തമിഴ്നാടുമായി (കോയമ്പത്തൂർ) ബന്ധിപ്പിക്കുന്നു."
+      },
+      "facts": [
+        {
+          "en": "Thamarassery Churam: connects Kozhikode with Wayanad (within Kerala).",
+          "ml": "താമരശ്ശേരി ചുരം: കോഴിക്കോടിനെ വയനാടുമായി ബന്ധിപ്പിക്കുന്നു (കേരളത്തിനുള്ളിൽ)."
+        },
+        {
+          "en": "Perambadi Churam: connects Kannur (Iritty) with Kodagu, Karnataka.",
+          "ml": "പേരമ്പാടി ചുരം: കണ്ണൂരിനെ (ഇരിട്ടി) കർണാടകയിലെ കുടകുമായി ബന്ധിപ്പിക്കുന്നു."
+        }
+      ],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "066-2026-M-A-049",
+      "number": 49,
+      "topic": "Current Affairs – Sports",
+      "question_ml": "അസ്സാമിൽ നടന്ന 79-ാം സന്തോഷ് ട്രോഫി കിരീടം നേടിയത്",
+      "options": {
+        "A": "കേരളം",
+        "B": "സർവീസസ്",
+        "C": "ബംഗാൾ",
+        "D": "പഞ്ചാബ്"
+      },
+      "answer": "B",
+      "deleted": false,
+      "explanation": {
+        "en": "As per the key, Services won the 79th Santosh Trophy held in Assam. Recent event; not independently verified.",
+        "ml": "ഉത്തരസൂചിക പ്രകാരം അസമിൽ നടന്ന 79-ാം സന്തോഷ് ട്രോഫി സർവീസസ് നേടി."
+      },
+      "facts": [
+        {
+          "en": "West Bengal has won the Santosh Trophy the most times; the 78th edition (Hyderabad, 2024-25) was won by West Bengal, beating Kerala in the final.",
+          "ml": "ഏറ്റവും കൂടുതൽ തവണ സന്തോഷ് ട്രോഫി നേടിയത് പശ്ചിമ ബംഗാൾ; 78-ാം പതിപ്പിൽ (ഹൈദരാബാദ്, 2024-25) ഫൈനലിൽ കേരളത്തെ തോൽപ്പിച്ച് ബംഗാൾ ജേതാക്കളായി."
+        }
+      ],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "needs_check",
+      "current": {
+        "en": "Still the latest: Services beat Kerala 1-0 (extra time) in the 79th Santosh Trophy final on 8 February 2026 in Assam, their 8th title. The 80th edition has not yet been held.",
+        "ml": "ഇപ്പോഴും ഏറ്റവും പുതിയത്: 2026 ഫെബ്രുവരി 8-ന് അസമിൽ നടന്ന 79-ാം സന്തോഷ് ട്രോഫി ഫൈനലിൽ സർവീസസ് കേരളത്തെ 1-0ന് (എക്സ്ട്രാ ടൈം) തോൽപ്പിച്ചു; അവരുടെ 8-ാം കിരീടം. 80-ാം പതിപ്പ് ഇതുവരെ നടന്നിട്ടില്ല.",
+        "as_of": "2026-12-10",
+        "changed": false,
+        "source_url": "https://www.the-aiff.com/article/services-defeat-kerala-to-clinch-eighth-santosh-trophy-title"
+      }
+    },
+    {
+      "id": "066-2026-M-A-050",
+      "number": 50,
+      "topic": "Kerala – Power Projects",
+      "question_ml": "കേരളത്തിലെ ആദ്യ ജലവൈദ്യുത പദ്ധതി",
+      "options": {
+        "A": "ഇടുക്കി",
+        "B": "ഇടമലയാർ",
+        "C": "പള്ളിവാസൽ",
+        "D": "പേപ്പാറ"
+      },
+      "answer": "C",
+      "deleted": false,
+      "explanation": {
+        "en": "Pallivasal (Idukki district, on the Muthirapuzha river), commissioned in 1940, is Kerala's first hydroelectric project.",
+        "ml": "ഇടുക്കി ജില്ലയിൽ മുതിരപ്പുഴയിലുള്ള പള്ളിവാസൽ (1940) കേരളത്തിലെ ആദ്യ ജലവൈദ്യുത പദ്ധതിയാണ്."
+      },
+      "facts": [
+        {
+          "en": "Idukki: Kerala's largest hydroelectric project, with an arch dam (commissioned 1976).",
+          "ml": "ഇടുക്കി: കേരളത്തിലെ ഏറ്റവും വലിയ ജലവൈദ്യുത പദ്ധതി; ആർച്ച് ഡാം (1976)."
+        },
+        {
+          "en": "Idamalayar: in Ernakulam district, on a tributary of the Periyar.",
+          "ml": "ഇടമലയാർ: എറണാകുളം ജില്ലയിൽ, പെരിയാറിന്റെ പോഷകനദിയിൽ."
+        },
+        {
+          "en": "Peppara dam: on the Karamana river, Thiruvananthapuram; mainly for drinking water.",
+          "ml": "പേപ്പാറ ഡാം: തിരുവനന്തപുരത്തെ കരമനയാറിൽ; പ്രധാനമായും കുടിവെള്ളത്തിന്."
+        }
+      ],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "066-2026-M-A-051",
+      "number": 51,
+      "topic": "Kerala History – Social Reform",
+      "question_ml": "സാധുജന പരിപാലന സംഘത്തിന്റെ സ്ഥാപകൻ ആര് ?",
+      "options": {
+        "A": "വൈകുണ്ഠ സ്വാമികൾ",
+        "B": "ടി. കെ. മാധവൻ",
+        "C": "അയ്യങ്കാളി",
+        "D": "കെ. കേളപ്പൻ"
+      },
+      "answer": "C",
+      "deleted": false,
+      "explanation": {
+        "en": "Ayyankali founded the Sadhu Jana Paripalana Sangham in 1907 to fight for the rights of the depressed classes.",
+        "ml": "1907-ൽ അയ്യങ്കാളിയാണ് സാധുജന പരിപാലന സംഘം സ്ഥാപിച്ചത്; അധഃസ്ഥിത വിഭാഗങ്ങളുടെ അവകാശങ്ങൾക്കായി."
+      },
+      "facts": [
+        {
+          "en": "Vaikunda Swamikal founded the Samatva Samajam (1836).",
+          "ml": "വൈകുണ്ഠ സ്വാമികൾ സ്ഥാപിച്ചത് സമത്വ സമാജം (1836)."
+        },
+        {
+          "en": "T.K. Madhavan: a leading organiser of the Vaikom Satyagraha (1924-25).",
+          "ml": "ടി.കെ. മാധവൻ: വൈക്കം സത്യാഗ്രഹത്തിന്റെ (1924-25) പ്രധാന സംഘാടകൻ."
+        },
+        {
+          "en": "K. Kelappan: led the Guruvayur Satyagraha (1931-32); called 'Kerala Gandhi'.",
+          "ml": "കെ. കേളപ്പൻ: ഗുരുവായൂർ സത്യാഗ്രഹത്തിന്റെ (1931-32) നേതാവ്; 'കേരള ഗാന്ധി'."
+        }
+      ],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "066-2026-M-A-052",
+      "number": 52,
+      "topic": "Kerala History – Social Reform",
+      "question_ml": "''ആഴമേറും നിൻ മഹസ്സാ-മാഴിയിൽ ഞങ്ങളാകവേ ആഴണം\nവാഴണം നിത്യം വാഴണം വാഴണം സുഖം'' – ഇത് ഏതിലെ വരികളാണ് ?",
+      "options": {
+        "A": "ആത്മോപദേശ ശതകം",
+        "B": "ദൈവദശകം",
+        "C": "ദർശന മാല",
+        "D": "ശിവ ശതകം"
+      },
+      "answer": "B",
+      "deleted": false,
+      "explanation": {
+        "en": "These lines are the closing verse of Daivadasakam (1914), Sree Narayana Guru's ten-verse universal prayer.",
+        "ml": "ശ്രീനാരായണഗുരുവിന്റെ പത്ത് ശ്ലോകങ്ങളുള്ള സാർവ്വലൗകിക പ്രാർത്ഥനയായ ദൈവദശകത്തിലെ (1914) അവസാന ശ്ലോകത്തിലെ വരികളാണിവ."
+      },
+      "facts": [
+        {
+          "en": "Atmopadesa Satakam: Guru's 100-verse philosophical work in Malayalam.",
+          "ml": "ആത്മോപദേശ ശതകം: ഗുരുവിന്റെ 100 ശ്ലോകങ്ങളുള്ള മലയാള ദാർശനിക കൃതി."
+        },
+        {
+          "en": "Darsanamala: Guru's philosophical work in Sanskrit.",
+          "ml": "ദർശനമാല: ഗുരുവിന്റെ സംസ്കൃത ദാർശനിക കൃതി."
+        },
+        {
+          "en": "Siva Satakam is also by Sree Narayana Guru.",
+          "ml": "ശിവശതകവും ശ്രീനാരായണഗുരുവിന്റെ കൃതിയാണ്."
+        }
+      ],
+      "memory_tip": {
+        "en": "Daiva-DASA-kam = DASA (ten) verses.",
+        "ml": "ദൈവ'ദശകം' = പത്ത് ശ്ലോകങ്ങൾ."
+      },
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "066-2026-M-A-053",
+      "number": 53,
+      "topic": "Kerala History – Social Reform",
+      "question_ml": "താഴെ തന്നിരിക്കുന്നവയിൽ ശരിയായ ജോഡി ഏത് ?",
+      "options": {
+        "A": "വി. ടി. ഭട്ടതിരിപ്പാട് – പ്രത്യക്ഷരക്ഷാ ദൈവസഭ",
+        "B": "കുമാര ഗുരുദേവൻ – അരയസമാജം",
+        "C": "ചട്ടമ്പിസ്വാമികൾ – വേദാധികാരനിരൂപണം",
+        "D": "പണ്ഡിറ്റ് കെ. പി. കറുപ്പൻ – അടുക്കളയിൽ നിന്ന് അരങ്ങത്തേക്ക്"
+      },
+      "answer": "C",
+      "deleted": false,
+      "explanation": {
+        "en": "Vedadhikara Nirupanam, which argued that all castes have the right to learn the Vedas, was written by Chattampi Swamikal.",
+        "ml": "എല്ലാ ജാതിക്കാർക്കും വേദം പഠിക്കാൻ അവകാശമുണ്ടെന്ന് വാദിച്ച 'വേദാധികാരനിരൂപണം' ചട്ടമ്പിസ്വാമികളുടെ കൃതിയാണ്."
+      },
+      "facts": [
+        {
+          "en": "Prathyaksha Raksha Daiva Sabha was founded by Poykayil Yohannan (Kumara Gurudevan), not V.T. Bhattathiripad.",
+          "ml": "പ്രത്യക്ഷരക്ഷാ ദൈവസഭ സ്ഥാപിച്ചത് പൊയ്കയിൽ യോഹന്നാൻ (കുമാര ഗുരുദേവൻ) ആണ്."
+        },
+        {
+          "en": "Araya Samajam was founded by Pandit K.P. Karuppan.",
+          "ml": "അരയസമാജം സ്ഥാപിച്ചത് പണ്ഡിറ്റ് കെ.പി. കറുപ്പൻ ആണ്."
+        },
+        {
+          "en": "'Adukkalayil Ninnu Arangathekku' is V.T. Bhattathiripad's play on the plight of Namboothiri women. Karuppan wrote 'Jathikummi'.",
+          "ml": "'അടുക്കളയിൽ നിന്ന് അരങ്ങത്തേക്ക്' വി.ടി. ഭട്ടതിരിപ്പാടിന്റെ നാടകമാണ്. കറുപ്പന്റെ കൃതി 'ജാതിക്കുമ്മി'."
+        }
+      ],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "066-2026-M-A-054",
+      "number": 54,
+      "topic": "Kerala History – Social Reform",
+      "question_ml": "സാമൂഹ്യ പരിഷ്കർത്താവായ ശ്രീനാരായണഗുരുവിനെ കുറിച്ചുള്ള തെറ്റായ പ്രസ്താവനകൾ",
+      "statements": [
+        "i. 1888 അരുവിപ്പുറത്ത് ശിവ പ്രതിഷ്ഠ നടത്തി.",
+        "ii. ശ്രീനാരായണഗുരുവിന്റെ പ്രസിദ്ധീകരണങ്ങൾ പ്രാചീന മലയാളം, ആദി ഭാഷ.",
+        "iii. ഒരു ജാതി, ഒരു മതം, ഒരു ദൈവം മനുഷ്യന് എന്ന പ്രസിദ്ധ വാക്യം ഉയർത്തി.",
+        "iv. സമത്വ സമാജത്തിന്റെ സ്ഥാപകൻ ശ്രീനാരായണഗുരുവാണ്."
+      ],
+      "options": {
+        "A": "i, iii",
+        "B": "ii, iii",
+        "C": "i, ii",
+        "D": "ii, iv"
+      },
+      "answer": "D",
+      "deleted": false,
+      "explanation": {
+        "en": "(ii) is wrong: Prachina Malayalam and Adi Bhasha are works of Chattampi Swamikal. (iv) is wrong: the Samatva Samajam was founded by Vaikunda Swamikal. (i) and (iii) are true of Sree Narayana Guru.",
+        "ml": "(ii) തെറ്റ്: പ്രാചീന മലയാളം, ആദി ഭാഷ എന്നിവ ചട്ടമ്പിസ്വാമികളുടെ കൃതികളാണ്. (iv) തെറ്റ്: സമത്വ സമാജം സ്ഥാപിച്ചത് വൈകുണ്ഠ സ്വാമികളാണ്. (i), (iii) ശ്രീനാരായണഗുരുവിനെ സംബന്ധിച്ച് ശരിയാണ്."
+      },
+      "facts": [
+        {
+          "en": "Aruvippuram Siva Pratishta: 1888, Sree Narayana Guru.",
+          "ml": "അരുവിപ്പുറം ശിവപ്രതിഷ്ഠ: 1888, ശ്രീനാരായണഗുരു."
+        },
+        {
+          "en": "'One caste, one religion, one God for man' is Sree Narayana Guru's famous message.",
+          "ml": "'ഒരു ജാതി, ഒരു മതം, ഒരു ദൈവം മനുഷ്യന്' – ശ്രീനാരായണഗുരുവിന്റെ സന്ദേശം."
+        }
+      ],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "066-2026-M-A-055",
+      "number": 55,
+      "topic": "Kerala History – Revolts",
+      "question_ml": "ബ്രിട്ടീഷുകാർക്കെതിരെ കേരളത്തിൽ നടന്ന ആദ്യത്തെ സംഘടിത ജനകീയ ചെറുത്തുനിൽപ്പ് കലാപം ഏത് ?",
+      "options": {
+        "A": "അഞ്ചുതെങ്ങ് കലാപം",
+        "B": "കുറിച്ച്യ കലാപം",
+        "C": "ആറ്റിങ്ങൽ കലാപം",
+        "D": "മാപ്പിള കലാപം"
+      },
+      "answer": "C",
+      "deleted": false,
+      "explanation": {
+        "en": "The Attingal Revolt (1721), in which local people killed a group of English traders on their way to the Attingal Rani, is regarded as the first organised revolt against the British in Kerala.",
+        "ml": "ആറ്റിങ്ങൽ റാണിയെ കാണാൻ പോയ ഇംഗ്ലീഷ് വ്യാപാരികളെ നാട്ടുകാർ വധിച്ച ആറ്റിങ്ങൽ കലാപം (1721) ആണ് കേരളത്തിൽ ബ്രിട്ടീഷുകാർക്കെതിരെ നടന്ന ആദ്യത്തെ സംഘടിത കലാപം."
+      },
+      "facts": [
+        {
+          "en": "Anchuthengu (Anjengo) Revolt, 1697: an earlier local clash with the English at Anchuthengu, but not counted as the first organised revolt.",
+          "ml": "അഞ്ചുതെങ്ങ് കലാപം (1697): ഇംഗ്ലീഷുകാർക്കെതിരായ ആദ്യകാല ഏറ്റുമുട്ടൽ; എന്നാൽ ആദ്യ സംഘടിത കലാപമായി കണക്കാക്കുന്നില്ല."
+        },
+        {
+          "en": "Kurichya Revolt: 1812, Wayanad, led by Rama Nambi.",
+          "ml": "കുറിച്ച്യ കലാപം: 1812, വയനാട്; നേതാവ് രാമൻ നമ്പി."
+        },
+        {
+          "en": "Mappila (Malabar) Rebellion: 1921.",
+          "ml": "മാപ്പിള (മലബാർ) കലാപം: 1921."
+        }
+      ],
+      "memory_tip": {
+        "en": "Attingal 1721 = first organised; Anchuthengu 1697 = earliest clash.",
+        "ml": "ആറ്റിങ്ങൽ 1721 = ആദ്യ സംഘടിത കലാപം; അഞ്ചുതെങ്ങ് 1697 = ആദ്യ ഏറ്റുമുട്ടൽ."
+      },
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "066-2026-M-A-056",
+      "number": 56,
+      "topic": "Kerala History – Travancore",
+      "question_ml": "കുളച്ചൽ യുദ്ധത്തിനുശേഷം തിരുവിതാംകൂർ സൈന്യത്തിന്റെ വലിയ കപ്പിത്താനായി മാറിയത് ആര് ?",
+      "options": {
+        "A": "ഡിലനോയ്",
+        "B": "പഴശ്ശിരാജ",
+        "C": "വേലുത്തമ്പി",
+        "D": "പാലിയത്തച്ചൻ"
+      },
+      "answer": "A",
+      "deleted": false,
+      "explanation": {
+        "en": "After Marthanda Varma defeated the Dutch at Colachel (1741), the captured Dutch officer Eustachius De Lannoy joined Travancore service, modernised its army and became its 'Valiya Kappithan' (chief commander). He built the Udayagiri fort.",
+        "ml": "1741-ലെ കുളച്ചൽ യുദ്ധത്തിൽ മാർത്താണ്ഡവർമ്മ ഡച്ചുകാരെ തോൽപ്പിച്ചശേഷം, പിടിക്കപ്പെട്ട ഡച്ച് സേനാനായകൻ ഡിലനോയ് തിരുവിതാംകൂർ സൈന്യത്തെ ആധുനികവൽക്കരിച്ച് 'വലിയ കപ്പിത്താൻ' ആയി. ഉദയഗിരി കോട്ട പണിതത് അദ്ദേഹമാണ്."
+      },
+      "facts": [
+        {
+          "en": "Pazhassi Raja: led revolts against the British in Malabar; died at Mavilathodu, 1805.",
+          "ml": "പഴശ്ശിരാജ: മലബാറിൽ ബ്രിട്ടീഷുകാർക്കെതിരെ പോരാടി; 1805-ൽ മാവിലത്തോടിൽ മരിച്ചു."
+        },
+        {
+          "en": "Velu Thampi Dalawa: Travancore Dalawa; issued the Kundara Proclamation, 1809.",
+          "ml": "വേലുത്തമ്പി ദളവ: തിരുവിതാംകൂർ ദളവ; 1809-ൽ കുണ്ടറ വിളംബരം."
+        },
+        {
+          "en": "Paliyath Achan: hereditary prime minister of Cochin; joined Velu Thampi against the British.",
+          "ml": "പാലിയത്തച്ചൻ: കൊച്ചിയിലെ പാരമ്പര്യ മന്ത്രി; വേലുത്തമ്പിയോടൊപ്പം ബ്രിട്ടീഷുകാർക്കെതിരെ നിന്നു."
+        }
+      ],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "066-2026-M-A-057",
+      "number": 57,
+      "topic": "Indian History – Tribal Revolts",
+      "question_ml": "ഇന്ത്യയിലെ പല ഭാഗങ്ങളിലും നടന്ന ഗോത്രവർഗ്ഗ കലാപങ്ങളിൽ പെടാത്തത്",
+      "options": {
+        "A": "പഹാരിയ കലാപം",
+        "B": "മാപ്പിള കലാപം",
+        "C": "സന്താൾ കലാപം",
+        "D": "കോൾ കലാപം"
+      },
+      "answer": "B",
+      "deleted": false,
+      "explanation": {
+        "en": "The Mappila revolts of Malabar were peasant/agrarian uprisings against landlords and the British, not tribal revolts.",
+        "ml": "മലബാറിലെ മാപ്പിള കലാപങ്ങൾ ജന്മിമാർക്കും ബ്രിട്ടീഷുകാർക്കുമെതിരായ കാർഷിക കലാപങ്ങളാണ്; ഗോത്രവർഗ്ഗ കലാപമല്ല."
+      },
+      "facts": [
+        {
+          "en": "Pahariya Revolt: by the Pahariyas of the Rajmahal Hills (Jharkhand), late 18th century.",
+          "ml": "പഹാരിയ കലാപം: രാജ്മഹൽ കുന്നുകളിലെ (ജാർഖണ്ഡ്) പഹാരിയ ഗോത്രക്കാർ, 18-ാം നൂറ്റാണ്ടിന്റെ അവസാനം."
+        },
+        {
+          "en": "Santhal Revolt (1855-56): led by Sidhu and Kanhu.",
+          "ml": "സന്താൾ കലാപം (1855-56): നേതാക്കൾ സിദ്ധു, കാൻഹു."
+        },
+        {
+          "en": "Kol Revolt (1831-32): Chota Nagpur region.",
+          "ml": "കോൾ കലാപം (1831-32): ഛോട്ടാനാഗ്പൂർ പ്രദേശം."
+        }
+      ],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "066-2026-M-A-058",
+      "number": 58,
+      "topic": "Kerala History – Revolts",
+      "question_ml": "പഴശ്ശി കലാപത്തിന്റെ പ്രധാന കാരണങ്ങളിൽ പെടുന്ന പ്രസ്താവന ഏത് ?",
+      "statements": [
+        "i. ബ്രിട്ടീഷുകാരുടെ തെറ്റായ നികുതി നയം.",
+        "ii. ബ്രിട്ടീഷുകാരുടെ പണമായുള്ള നികുതി പരിവ്.",
+        "iii. വയനാട് കയ്യടക്കാനുള്ള ബ്രിട്ടീഷുകാരുടെ നീക്കം.",
+        "iv. ബ്രിട്ടീഷുകാർ പഴശ്ശി രാജാവിന് കോട്ടയം പ്രദേശം പാട്ടത്തിന് നൽകിയത്."
+      ],
+      "options": {
+        "A": "i, iii",
+        "B": "i, iv",
+        "C": "ii, iv",
+        "D": "iii, iv"
+      },
+      "answer": "A",
+      "deleted": false,
+      "explanation": {
+        "en": "The Pazhassi revolts arose from the British revenue (tax) policy in Kottayam (Malabar) and, later, the British attempt to take control of Wayanad. Statement (iv) is wrong: the British leased Kottayam to Pazhassi's uncle, the Kurumbranad Raja, not to Pazhassi, which angered him.",
+        "ml": "കോട്ടയം (മലബാർ) പ്രദേശത്തെ ബ്രിട്ടീഷ് നികുതി നയവും പിന്നീട് വയനാട് കൈവശപ്പെടുത്താനുള്ള ബ്രിട്ടീഷ് ശ്രമവുമാണ് പഴശ്ശി കലാപങ്ങളുടെ കാരണം. (iv) തെറ്റ്: കോട്ടയം പാട്ടത്തിന് നൽകിയത് പഴശ്ശിയുടെ അമ്മാവനായ കുറുമ്പ്രനാട് രാജാവിനാണ്; ഇതാണ് പഴശ്ശിയെ പ്രകോപിപ്പിച്ചത്."
+      },
+      "facts": [
+        {
+          "en": "First Pazhassi revolt: 1793-97; second: 1800-05. Pazhassi died at Mavilathodu on 30 November 1805.",
+          "ml": "ഒന്നാം പഴശ്ശി കലാപം: 1793-97; രണ്ടാം കലാപം: 1800-05. 1805 നവംബർ 30-ന് മാവിലത്തോടിൽ പഴശ്ശി മരിച്ചു."
+        }
+      ],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "066-2026-M-A-059",
+      "number": 59,
+      "topic": "Kerala History – Revolts",
+      "question_ml": "താഴെ തന്നിരിക്കുന്നവയിൽ പരസ്പര ബന്ധമില്ലാത്തത്",
+      "statements": [
+        "i. മാവിലത്തോട് – വേലുത്തമ്പി ദളവ",
+        "ii. മണ്ണടി – പഴശ്ശിരാജ",
+        "iii. ക്വിറ്റ്ഇന്ത്യ – കീഴരിയൂർ ബോംബ് കേസ്",
+        "iv. മാപ്പിള ലഹള – കാർഷിക മുന്നേറ്റം"
+      ],
+      "options": {
+        "A": "i, iii",
+        "B": "iii, iv",
+        "C": "ii, iv",
+        "D": "i, ii"
+      },
+      "answer": "D",
+      "deleted": false,
+      "explanation": {
+        "en": "(i) and (ii) are swapped: Mavilathodu is where Pazhassi Raja died (1805), and Mannadi is where Velu Thampi Dalawa died (1809). (iii) and (iv) are correctly matched.",
+        "ml": "(i), (ii) പരസ്പരം മാറിയിരിക്കുന്നു: പഴശ്ശിരാജ മരിച്ചത് മാവിലത്തോടിൽ (1805), വേലുത്തമ്പി ദളവ മരിച്ചത് മണ്ണടിയിൽ (1809). (iii), (iv) ശരിയായ ജോഡികളാണ്."
+      },
+      "facts": [
+        {
+          "en": "Keezhariyur Bomb Case (1942, Kozhikode) was part of the Quit India Movement in Kerala.",
+          "ml": "കീഴരിയൂർ ബോംബ് കേസ് (1942, കോഴിക്കോട്) ക്വിറ്റ് ഇന്ത്യാ സമരത്തിന്റെ ഭാഗമാണ്."
+        },
+        {
+          "en": "The Mappila revolts are described as agrarian (peasant) uprisings.",
+          "ml": "മാപ്പിള ലഹളകൾ കാർഷിക മുന്നേറ്റങ്ങളായി വിലയിരുത്തപ്പെടുന്നു."
+        }
+      ],
+      "memory_tip": {
+        "en": "Mannadi (Pathanamthitta) = Velu Thampi; Mavilathodu (Wayanad) = Pazhassi.",
+        "ml": "മണ്ണടി = വേലുത്തമ്പി; മാവിലത്തോട് = പഴശ്ശി."
+      },
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "066-2026-M-A-060",
+      "number": 60,
+      "topic": "Kerala History – Revolts",
+      "question_ml": "താഴെക്കൊടുത്തിരിക്കുന്ന സംഭവങ്ങളുടെ ശരിയായ കാലഗണന ക്രമം",
+      "statements": [
+        "i. മൊറാഴ സമരം",
+        "ii. കുണ്ടറ വിളംബരം",
+        "iii. പൂക്കോട്ടൂർ കലാപം",
+        "iv. കുറിച്ച്യ കലാപം"
+      ],
+      "options": {
+        "A": "i, ii, iv, iii",
+        "B": "ii, iv, iii, i",
+        "C": "iv, ii, i, iii",
+        "D": "iii, iv, i, ii"
+      },
+      "answer": "B",
+      "deleted": false,
+      "explanation": {
+        "en": "Kundara Proclamation (1809) → Kurichya Revolt (1812) → Pookkottur Revolt (1921) → Morazha struggle (1940). So ii, iv, iii, i.",
+        "ml": "കുണ്ടറ വിളംബരം (1809) → കുറിച്ച്യ കലാപം (1812) → പൂക്കോട്ടൂർ കലാപം (1921) → മൊറാഴ സമരം (1940). അതായത് ii, iv, iii, i."
+      },
+      "facts": [
+        {
+          "en": "Kundara Proclamation: issued by Velu Thampi Dalawa on 11 January 1809.",
+          "ml": "കുണ്ടറ വിളംബരം: 1809 ജനുവരി 11-ന് വേലുത്തമ്പി ദളവ."
+        },
+        {
+          "en": "Pookkottur battle: August 1921, part of the Malabar Rebellion.",
+          "ml": "പൂക്കോട്ടൂർ യുദ്ധം: 1921 ഓഗസ്റ്റ്, മലബാർ കലാപത്തിന്റെ ഭാഗം."
+        },
+        {
+          "en": "Morazha (Kannur): 15 September 1940, protest day against repression; a police sub-inspector was killed.",
+          "ml": "മൊറാഴ (കണ്ണൂർ): 1940 സെപ്റ്റംബർ 15, മർദ്ദന വിരുദ്ധ ദിനാചരണം; ഒരു സബ് ഇൻസ്പെക്ടർ കൊല്ലപ്പെട്ടു."
+        }
+      ],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "066-2026-M-A-061",
+      "number": 61,
+      "topic": "Malayalam Literature – Autobiographies",
+      "question_ml": "''കണ്ടൽകാടുകൾക്കിടയിൽ എന്റെ ജീവിതം'' ആരുടെ ആത്മകഥയാണ് ?",
+      "options": {
+        "A": "മുരുകേശൻ ടി. പി.",
+        "B": "കല്ലേൻ പൊക്കുടൻ",
+        "C": "ഡോ. സി. രാധാകൃഷ്ണൻ",
+        "D": "ആനന്ദൻ പൈതലൻ"
+      },
+      "answer": "B",
+      "deleted": false,
+      "explanation": {
+        "en": "'Kandalkadukalkkidayil Ente Jeevitham' (My Life Among the Mangroves) is the autobiography of Kallen Pokkudan, the mangrove conservationist from Kannur who planted lakhs of mangrove saplings.",
+        "ml": "'കണ്ടൽക്കാടുകൾക്കിടയിൽ എന്റെ ജീവിതം' ലക്ഷക്കണക്കിന് കണ്ടൽ തൈകൾ നട്ടുപിടിപ്പിച്ച കണ്ണൂരിലെ പരിസ്ഥിതി പ്രവർത്തകൻ കല്ലേൻ പൊക്കുടന്റെ ആത്മകഥയാണ്."
+      },
+      "facts": [],
+      "memory_tip": {
+        "en": "Pokkudan = Kandal (mangrove) man of Kerala.",
+        "ml": "പൊക്കുടൻ = കണ്ടൽ മനുഷ്യൻ."
+      },
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "066-2026-M-A-062",
+      "number": 62,
+      "topic": "Science – Biology",
+      "question_ml": "മനുഷ്യ ശരീരത്തിൽ ഏതു ഹോർമോണിന്റെ ഏറ്റക്കുറച്ചിലുകളാണ് ദൈനംദിന ഉറക്കത്തെയും ഉണരലിനെയും സ്വാധീനിക്കുന്നത് ?",
+      "options": {
+        "A": "കോർട്ടിസോൾ",
+        "B": "പാരാതെർമോൺ",
+        "C": "മെലാടോണിൻ",
+        "D": "എപ്പിനെഫ്രിൻ"
+      },
+      "answer": "C",
+      "deleted": false,
+      "explanation": {
+        "en": "Melatonin, secreted by the pineal gland mainly in darkness, regulates the sleep-wake (circadian) cycle.",
+        "ml": "പ്രധാനമായും ഇരുട്ടിൽ പീനിയൽ ഗ്രന്ഥി സ്രവിക്കുന്ന മെലാടോണിൻ ആണ് ഉറക്ക-ഉണർവ് (സർക്കാഡിയൻ) ചക്രം നിയന്ത്രിക്കുന്നത്."
+      },
+      "facts": [
+        {
+          "en": "Cortisol: adrenal cortex; stress hormone.",
+          "ml": "കോർട്ടിസോൾ: അഡ്രീനൽ കോർട്ടെക്സ്; സമ്മർദ്ദ ഹോർമോൺ."
+        },
+        {
+          "en": "Parathormone: parathyroid gland; raises blood calcium.",
+          "ml": "പാരാതോർമോൺ: പാരാതൈറോയ്ഡ്; രക്തത്തിലെ കാൽസ്യം വർധിപ്പിക്കുന്നു."
+        },
+        {
+          "en": "Epinephrine (adrenaline): adrenal medulla; 'fight or flight' hormone.",
+          "ml": "എപ്പിനെഫ്രിൻ (അഡ്രിനാലിൻ): അഡ്രീനൽ മെഡുല്ല; 'ഫൈറ്റ് ഓർ ഫ്ലൈറ്റ്' ഹോർമോൺ."
+        }
+      ],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "066-2026-M-A-063",
+      "number": 63,
+      "topic": "Science – Diseases",
+      "question_ml": "\"DOTS\" ഏത് രോഗത്തിന്റെ ചികിത്സാ രീതിയാണ് ?",
+      "options": {
+        "A": "എലിപ്പനി",
+        "B": "AIDS",
+        "C": "ക്ഷയം",
+        "D": "കോളറ"
+      },
+      "answer": "C",
+      "deleted": false,
+      "explanation": {
+        "en": "DOTS (Directly Observed Treatment, Short-course) is the WHO-recommended treatment strategy for tuberculosis.",
+        "ml": "ക്ഷയരോഗ ചികിത്സയ്ക്കായി ലോകാരോഗ്യ സംഘടന നിർദ്ദേശിച്ച രീതിയാണ് DOTS (Directly Observed Treatment, Short-course)."
+      },
+      "facts": [
+        {
+          "en": "Leptospirosis (rat fever) is caused by the bacterium Leptospira.",
+          "ml": "എലിപ്പനിക്ക് കാരണം ലെപ്റ്റോസ്പൈറ ബാക്ടീരിയ."
+        },
+        {
+          "en": "AIDS is caused by HIV; treated with ART (antiretroviral therapy).",
+          "ml": "എയ്ഡ്സിന് കാരണം HIV; ചികിത്സ ART."
+        },
+        {
+          "en": "Cholera: Vibrio cholerae; treated with ORS.",
+          "ml": "കോളറ: വിബ്രിയോ കോളറ; ORS ഉപയോഗിക്കുന്നു."
+        }
+      ],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "066-2026-M-A-064",
+      "number": 64,
+      "topic": "Science & Technology – Biotechnology",
+      "question_ml": "രോഗങ്ങളെ പറ്റി പഠിക്കാൻ ലാബിൽ വളർത്തുന്ന ചെറുതും ത്രിമാന രൂപത്തിലുള്ള ടിഷ്യൂ മാതൃകകളാണ്",
+      "options": {
+        "A": "മൈക്രോ ഓർഗൻ",
+        "B": "വിത്തു കോശം",
+        "C": "സ്ഫിറോയിഡ്",
+        "D": "ഓർഗനോയിഡ്"
+      },
+      "answer": "D",
+      "deleted": false,
+      "explanation": {
+        "en": "Organoids are tiny 3-D tissue models grown in the lab from stem cells; they mimic the structure and function of real organs and are used to study diseases and test drugs.",
+        "ml": "വിത്തുകോശങ്ങളിൽ നിന്ന് ലാബിൽ വളർത്തുന്ന, യഥാർത്ഥ അവയവങ്ങളുടെ ഘടനയും പ്രവർത്തനവും അനുകരിക്കുന്ന ചെറിയ ത്രിമാന ടിഷ്യൂ മാതൃകകളാണ് ഓർഗനോയിഡുകൾ."
+      },
+      "facts": [
+        {
+          "en": "Stem cells (vithu kosham) are the unspecialised cells from which organoids are grown.",
+          "ml": "ഓർഗനോയിഡുകൾ വളർത്തുന്നത് വിത്തുകോശങ്ങളിൽ (stem cells) നിന്നാണ്."
+        },
+        {
+          "en": "Spheroids are simpler 3-D clumps of cells without organ-like structure.",
+          "ml": "സ്ഫിറോയിഡുകൾ അവയവസമാന ഘടനയില്ലാത്ത ലളിതമായ കോശക്കൂട്ടങ്ങളാണ്."
+        }
+      ],
+      "memory_tip": {
+        "en": "Organ + -oid (like) = organ-like.",
+        "ml": "ഓർഗൻ + ഓയിഡ് (പോലെയുള്ളത്) = അവയവം പോലെയുള്ളത്."
+      },
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "066-2026-M-A-065",
+      "number": 65,
+      "topic": "Science & Technology – Biotechnology",
+      "question_ml": "മലിനമായ മണ്ണ്, ജലം, വായു തുടങ്ങിയ ചുറ്റുപാടുകളിൽ നിന്ന് മാലിന്യങ്ങൾ നീക്കം ചെയ്യാൻ സൂക്ഷ്മാണുക്കളെയും സസ്യങ്ങളെയും ഉപയോഗിക്കുന്ന സാങ്കേതിക വിദ്യ ഏതാണ് ?",
+      "options": {
+        "A": "ബയോ ടെക്നോളജി",
+        "B": "ബയോ വെന്റിംഗ്",
+        "C": "ബയോ സ്പാർജിംഗ്",
+        "D": "ബയോ റെമഡിയേഷൻ"
+      },
+      "answer": "D",
+      "deleted": false,
+      "explanation": {
+        "en": "Bioremediation is the general term for using microbes and plants to clean up polluted soil, water and air (e.g. oil-eating bacteria at spills).",
+        "ml": "മലിനമായ മണ്ണ്, ജലം, വായു എന്നിവ സൂക്ഷ്മജീവികളെയും സസ്യങ്ങളെയും ഉപയോഗിച്ച് ശുദ്ധീകരിക്കുന്നതിന്റെ പൊതുനാമമാണ് ബയോ റെമഡിയേഷൻ (ഉദാ: എണ്ണ ചോർച്ച നീക്കാൻ ബാക്ടീരിയ)."
+      },
+      "facts": [
+        {
+          "en": "Bioventing and biosparging are specific bioremediation techniques that pump air into soil or groundwater to help microbes break down pollutants.",
+          "ml": "ബയോ വെന്റിംഗ്, ബയോ സ്പാർജിംഗ് എന്നിവ മണ്ണിലേക്കോ ഭൂഗർഭജലത്തിലേക്കോ വായു കടത്തിവിട്ട് സൂക്ഷ്മജീവികളെ സഹായിക്കുന്ന ബയോ റെമഡിയേഷന്റെ പ്രത്യേക രീതികളാണ്."
+        },
+        {
+          "en": "Using plants alone for this is called phytoremediation.",
+          "ml": "സസ്യങ്ങളെ മാത്രം ഉപയോഗിക്കുന്നത് ഫൈറ്റോ റെമഡിയേഷൻ."
+        }
+      ],
+      "memory_tip": {
+        "en": "Remedy = cure: bioremediation 'cures' polluted places.",
+        "ml": "റെമഡി = പ്രതിവിധി: മലിനീകരണത്തിനുള്ള ജൈവ പ്രതിവിധി."
+      },
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "066-2026-M-A-066",
+      "number": 66,
+      "topic": "Science – Agriculture",
+      "question_ml": "''ഭാഗ്യലക്ഷ്മി'' ഏത് സസ്യത്തിന്റെ സങ്കരയിനമാണ് ?",
+      "options": {
+        "A": "വെണ്ട",
+        "B": "പയർ",
+        "C": "നെല്ല്",
+        "D": "തെങ്ങ്"
+      },
+      "answer": "B",
+      "deleted": false,
+      "explanation": {
+        "en": "Bhagyalakshmi is a bush-type cowpea (payar) variety released by Kerala Agricultural University.",
+        "ml": "കേരള കാർഷിക സർവ്വകലാശാല പുറത്തിറക്കിയ കുറ്റിപ്പയർ ഇനമാണ് ഭാഗ്യലക്ഷ്മി."
+      },
+      "facts": [
+        {
+          "en": "Lakshadweep Ordinary, Chandrasankara and Kerasree are coconut varieties/hybrids.",
+          "ml": "ലക്ഷദ്വീപ് ഓർഡിനറി, ചന്ദ്രശങ്കര, കേരശ്രീ എന്നിവ തെങ്ങിനങ്ങൾ."
+        },
+        {
+          "en": "Jyothi, Annapoorna and Uma are rice varieties.",
+          "ml": "ജ്യോതി, അന്നപൂർണ്ണ, ഉമ എന്നിവ നെല്ലിനങ്ങൾ."
+        },
+        {
+          "en": "Kiran, Arka Anamika and Salkeerthi are okra (vendakka) varieties.",
+          "ml": "കിരൺ, അർക്ക അനാമിക, സൽകീർത്തി എന്നിവ വെണ്ട ഇനങ്ങൾ."
+        }
+      ],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "needs_check"
+    },
+    {
+      "id": "066-2026-M-A-067",
+      "number": 67,
+      "topic": "Science – Environment",
+      "question_ml": "വായു മലിനീകരണം അളക്കുന്നതിനും അന്തരീക്ഷത്തിലെ സൾഫർ ഡയോക്സൈഡിന്റെ സാന്നിധ്യം തിരിച്ചറിയുന്നതിനും സഹായിക്കുന്ന പ്രകൃതി ദത്ത സൂചകങ്ങൾ ഏതാണ് ?",
+      "options": {
+        "A": "ലൈക്കനുകൾ",
+        "B": "ആൽഗകൾ",
+        "C": "ഫേണുകൾ",
+        "D": "പൂപ്പലുകൾ"
+      },
+      "answer": "A",
+      "deleted": false,
+      "explanation": {
+        "en": "Lichens are very sensitive to sulphur dioxide and disappear where air is polluted, so they are natural indicators of air pollution.",
+        "ml": "ലൈക്കനുകൾ സൾഫർ ഡയോക്സൈഡിനോട് വളരെ സംവേദനക്ഷമമാണ്; മലിനമായ വായുവുള്ളിടത്ത് അവ വളരില്ല. അതിനാൽ അവ വായു മലിനീകരണത്തിന്റെ സൂചകങ്ങളാണ്."
+      },
+      "facts": [
+        {
+          "en": "A lichen is a symbiotic association of an alga and a fungus.",
+          "ml": "ആൽഗയും ഫംഗസും ചേർന്നുള്ള സഹജീവനമാണ് ലൈക്കൻ."
+        },
+        {
+          "en": "Excess algae (algal bloom) indicate nutrient pollution (eutrophication) in water.",
+          "ml": "ജലത്തിലെ ആൽഗകളുടെ അമിത വളർച്ച (ആൽഗൽ ബ്ലൂം) യൂട്രോഫിക്കേഷന്റെ സൂചനയാണ്."
+        }
+      ],
+      "memory_tip": {
+        "en": "Lichen = Lookout for SO₂.",
+        "ml": "ലൈക്കൻ = SO₂ സൂചകം."
+      },
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "066-2026-M-A-068",
+      "number": 68,
+      "topic": "Science – Biology",
+      "question_ml": "താഴെ നൽകിയിരിക്കുന്ന പ്രസ്താവനയും അതിനുള്ള കാരണവും ശ്രദ്ധാപൂർവ്വം വായിച്ച് ശരിയായ ഉത്തരം തിരഞ്ഞെടുക്കുക.",
+      "statements": [
+        "A) പ്രസ്താവന : മികച്ചയിനം വിത്തുകൾ ഉല്പാദിപ്പിക്കുന്നതിനായി ശാസ്ത്രജ്ഞരും കർഷകരും കൃത്രിമ പരാഗണം നടത്താറുണ്ട്.",
+        "R) കാരണം : ആൺപൂവിലെ പരാഗ രേണുക്കൾ അനുയോജ്യമായ പെൺപൂവിന്റെ തന്തുകത്തിൽ (Filament) വീഴുമ്പോഴാണ് മികച്ച ഫലങ്ങൾ ഉണ്ടാകുന്നത്."
+      ],
+      "options": {
+        "A": "A യും R ഉം ശരിയാണ്, R എന്നത് A യുടെ ശരിയായ വിശദീകരണമാണ്",
+        "B": "A യും R ഉം ശരിയാണ്, എന്നാൽ R എന്നത് A യുടെ ശരിയായ വിശദീകരണമല്ല",
+        "C": "A ശരിയാണ്, R തെറ്റാണ്",
+        "D": "A യും R ഉം തെറ്റാണ്"
+      },
+      "answer": "C",
+      "deleted": false,
+      "explanation": {
+        "en": "A is true: artificial pollination is used to produce better seeds. R is false: pollination succeeds when pollen falls on the stigma of the flower, not the filament (the filament is the stalk of the stamen, a male part).",
+        "ml": "A ശരി: മികച്ച വിത്തുകൾക്കായി കൃത്രിമ പരാഗണം നടത്താറുണ്ട്. R തെറ്റ്: പരാഗരേണു വീഴേണ്ടത് പെൺപൂവിന്റെ പരാഗണസ്ഥലത്താണ് (stigma), തന്തുകത്തിലല്ല. തന്തുകം (filament) കേസരത്തിന്റെ (ആൺഭാഗം) തണ്ടാണ്."
+      },
+      "facts": [
+        {
+          "en": "Stamen = anther + filament (male part); pistil = stigma + style + ovary (female part).",
+          "ml": "കേസരം = പരാഗി + തന്തുകം (ആൺഭാഗം); ജനി = പരാഗണസ്ഥലം + ജനിദണ്ഡ് + അണ്ഡാശയം (പെൺഭാഗം)."
+        }
+      ],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "066-2026-M-A-069",
+      "number": 69,
+      "topic": "Science – Human Body",
+      "question_ml": "താഴെ നൽകിയിരിക്കുന്ന പ്രസ്താവനകൾ ശ്രദ്ധാപൂർവ്വം വായിച്ച് ശരിയായ ഉത്തരം തിരഞ്ഞെടുക്കുക.",
+      "statements": [
+        "a. കട്ടി കൂടിയ ഭിത്തിയും ഉയർന്ന മർദ്ദത്തിൽ ഹൃദയത്തിൽ നിന്നും രക്തം വഹിക്കുന്ന രക്തക്കുഴലുകളുമാണ് ധമനികൾ.",
+        "b. ഒറ്റ നിര കോശങ്ങൾ മാത്രമുള്ളതും ഭിത്തിയുള്ളതും കുറഞ്ഞ മർദ്ദത്തിലും കുറഞ്ഞ വേഗത്തിലും രക്തം ഒഴുകുന്നതും ആയ രക്തക്കുഴലുകളാണ് സിരകൾ.",
+        "c. കട്ടി കുറഞ്ഞ ഭിത്തിയുള്ളതും വാൽവുകൾ കാണപ്പെടുന്നതും ഹൃദയത്തിലേക്ക് രക്തം വഹിക്കുന്നതുമായ കുഴലുകളാണ് ലോമികകൾ.",
+        "d. അവയവങ്ങളിൽ നിന്ന് അവയവങ്ങളിലേക്ക് രക്തത്തെ വഹിക്കുന്ന രക്തക്കുഴലുകളാണ് പോർട്ടൽ സിരകൾ."
+      ],
+      "options": {
+        "A": "a യും b യും ശരിയാണ്",
+        "B": "b യും c യും ശരിയാണ്",
+        "C": "c യും d യും ശരിയാണ്",
+        "D": "a യും d യും ശരിയാണ്"
+      },
+      "answer": "D",
+      "deleted": false,
+      "explanation": {
+        "en": "(a) Arteries have thick walls and carry blood from the heart at high pressure: true. (d) Portal veins carry blood from one organ to another (e.g. hepatic portal vein: intestine to liver): true. (b) describes capillaries, not veins, and (c) describes veins, not capillaries.",
+        "ml": "(a) ധമനികൾ കട്ടിയുള്ള ഭിത്തിയോടെ ഹൃദയത്തിൽ നിന്ന് ഉയർന്ന മർദ്ദത്തിൽ രക്തം വഹിക്കുന്നു: ശരി. (d) പോർട്ടൽ സിരകൾ ഒരു അവയവത്തിൽ നിന്ന് മറ്റൊന്നിലേക്ക് രക്തം വഹിക്കുന്നു (ഉദാ: ഹെപ്പാറ്റിക് പോർട്ടൽ സിര – കുടലിൽ നിന്ന് കരളിലേക്ക്): ശരി. (b) ലോമികകളുടെ വിവരണമാണ്, (c) സിരകളുടെ വിവരണമാണ്; രണ്ടും തെറ്റ്."
+      },
+      "facts": [
+        {
+          "en": "Capillaries: walls only one cell thick; exchange of gases and nutrients happens here.",
+          "ml": "ലോമികകൾ: ഒറ്റ നിര കോശങ്ങൾ മാത്രമുള്ള ഭിത്തി; വാതക-പോഷക കൈമാറ്റം ഇവിടെ."
+        },
+        {
+          "en": "Veins: thinner walls than arteries, have valves, carry blood to the heart at low pressure.",
+          "ml": "സിരകൾ: ധമനികളേക്കാൾ കട്ടി കുറഞ്ഞ ഭിത്തി, വാൽവുകൾ ഉണ്ട്, കുറഞ്ഞ മർദ്ദത്തിൽ ഹൃദയത്തിലേക്ക് രക്തം വഹിക്കുന്നു."
+        }
+      ],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "066-2026-M-A-070",
+      "number": 70,
+      "topic": "Science – Vitamins",
+      "question_ml": "മനുഷ്യ ശരീരത്തിൽ കാത്സ്യം ആഗിരണം ചെയ്യുന്നതിന് സഹായിക്കുന്ന വിറ്റാമിൻ ഏതാണ് ?",
+      "options": {
+        "A": "വിറ്റാമിൻ B12",
+        "B": "വിറ്റാമിൻ D",
+        "C": "വിറ്റാമിൻ E",
+        "D": "വിറ്റാമിൻ B2"
+      },
+      "answer": "B",
+      "deleted": false,
+      "explanation": {
+        "en": "Vitamin D (calciferol) helps the intestine absorb calcium; its deficiency causes rickets in children. The skin makes it in sunlight.",
+        "ml": "കുടലിൽ നിന്ന് കാത്സ്യം ആഗിരണം ചെയ്യാൻ സഹായിക്കുന്നത് വിറ്റാമിൻ D (കാൽസിഫെറോൾ) ആണ്; കുറവ് കുട്ടികളിൽ കണ (rickets) ഉണ്ടാക്കുന്നു. സൂര്യപ്രകാശത്തിൽ ത്വക്കിൽ ഇത് നിർമ്മിക്കപ്പെടുന്നു."
+      },
+      "facts": [
+        {
+          "en": "Vitamin B12 (cobalamin): contains cobalt; deficiency causes pernicious anaemia.",
+          "ml": "വിറ്റാമിൻ B12 (കോബാലമിൻ): കോബാൾട്ട് അടങ്ങിയത്; കുറവ് പെർണീഷ്യസ് അനീമിയ."
+        },
+        {
+          "en": "Vitamin E (tocopherol): antioxidant; linked to fertility.",
+          "ml": "വിറ്റാമിൻ E (ടോക്കോഫെറോൾ): ആന്റിഓക്സിഡന്റ്; പ്രത്യുൽപ്പാദനവുമായി ബന്ധം."
+        },
+        {
+          "en": "Vitamin B2 (riboflavin): deficiency causes cracks at the corners of the mouth (ariboflavinosis).",
+          "ml": "വിറ്റാമിൻ B2 (റൈബോഫ്ലാവിൻ): കുറവ് വായുടെ കോണുകളിൽ വിള്ളൽ."
+        }
+      ],
+      "memory_tip": {
+        "en": "D for Dairy calcium: Vitamin D absorbs it.",
+        "ml": "D = പാലിലെ കാത്സ്യത്തിന്റെ സഹായി."
+      },
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "066-2026-M-A-071",
+      "number": 71,
+      "topic": "Science – Physics",
+      "question_ml": "പവറിന്റെ SI യൂണിറ്റ് വാട്ട് (Watt) ആണ്. വാഹനങ്ങളുടെയും മോട്ടോറുകളുടെയും പവർ കുതിരശക്തി (HP)യിൽ സൂചിപ്പിക്കാറുണ്ട്. എന്നാൽ ഒരു കുതിരശക്തി = ________ വാട്ട് ആണ്.",
+      "options": {
+        "A": "546",
+        "B": "746",
+        "C": "946",
+        "D": "476"
+      },
+      "answer": "B",
+      "deleted": false,
+      "explanation": {
+        "en": "1 horsepower (HP) = 746 watts.",
+        "ml": "1 കുതിരശക്തി (HP) = 746 വാട്ട്."
+      },
+      "facts": [
+        {
+          "en": "1 kilowatt = 1000 W ≈ 1.34 HP.",
+          "ml": "1 കിലോവാട്ട് = 1000 W ≈ 1.34 HP."
+        }
+      ],
+      "memory_tip": {
+        "en": "7-4-6: 'Seven Forty-Six' like a Boeing 747 minus one.",
+        "ml": "746 – ബോയിങ് 747-നേക്കാൾ ഒന്ന് കുറവ്."
+      },
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "066-2026-M-A-072",
+      "number": 72,
+      "topic": "Science – Chemistry",
+      "question_ml": "ആൽക്കലൈൻ എർത്ത് ലോഹങ്ങളിൽ അറ്റോമിക മാസ് ഏറ്റവും കൂടുതലുള്ള മൂലകം",
+      "options": {
+        "A": "ബേരിയം (Ba)",
+        "B": "റേഡിയം (Ra)",
+        "C": "ബെറിലിയം (Be)",
+        "D": "കാൽസ്യം (Ca)"
+      },
+      "answer": "B",
+      "deleted": false,
+      "explanation": {
+        "en": "Alkaline earth metals (Group 2): Be, Mg, Ca, Sr, Ba, Ra. Radium is the last and heaviest (atomic number 88, atomic mass about 226).",
+        "ml": "ആൽക്കലൈൻ എർത്ത് ലോഹങ്ങൾ (ഗ്രൂപ്പ് 2): Be, Mg, Ca, Sr, Ba, Ra. ഇതിൽ ഏറ്റവും ഭാരമേറിയത് റേഡിയം (അറ്റോമിക നമ്പർ 88, അറ്റോമിക മാസ് ഏകദേശം 226)."
+      },
+      "facts": [
+        {
+          "en": "Beryllium is the lightest alkaline earth metal (atomic number 4).",
+          "ml": "ബെറിലിയം ഏറ്റവും ഭാരം കുറഞ്ഞ ആൽക്കലൈൻ എർത്ത് ലോഹം (അറ്റോമിക നമ്പർ 4)."
+        },
+        {
+          "en": "Radium is radioactive; discovered by Marie and Pierre Curie (1898).",
+          "ml": "റേഡിയം റേഡിയോ ആക്ടീവ്; കണ്ടെത്തിയത് മേരി ക്യൂറി, പിയറി ക്യൂറി (1898)."
+        }
+      ],
+      "memory_tip": {
+        "en": "Group 2 order: 'Be Mg Ca Sr Ba Ra' – Ra at the bottom is heaviest.",
+        "ml": "Be Mg Ca Sr Ba Ra – ഏറ്റവും താഴെയുള്ള Ra ഏറ്റവും ഭാരമേറിയത്."
+      },
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "066-2026-M-A-073",
+      "number": 73,
+      "topic": "Science – Chemistry",
+      "question_ml": "ഉൽക്കൃഷ്ട വാതകങ്ങൾ അല്ലാത്ത മൂലകം",
+      "options": {
+        "A": "ക്രിപ്റ്റോൺ",
+        "B": "ആർഗൺ",
+        "C": "സിലിക്കൺ",
+        "D": "നിയോൺ"
+      },
+      "answer": "C",
+      "deleted": false,
+      "explanation": {
+        "en": "Silicon is a solid metalloid (Group 14), not a noble gas. Noble gases (Group 18): He, Ne, Ar, Kr, Xe, Rn.",
+        "ml": "സിലിക്കൺ ഒരു ഖര ഉപലോഹമാണ് (ഗ്രൂപ്പ് 14); ഉൽക്കൃഷ്ട വാതകമല്ല. ഉൽക്കൃഷ്ട വാതകങ്ങൾ (ഗ്രൂപ്പ് 18): He, Ne, Ar, Kr, Xe, Rn."
+      },
+      "facts": [
+        {
+          "en": "Argon is the most abundant noble gas in air (about 0.93%).",
+          "ml": "വായുവിൽ ഏറ്റവും കൂടുതലുള്ള ഉൽക്കൃഷ്ട വാതകം ആർഗൺ (ഏകദേശം 0.93%)."
+        },
+        {
+          "en": "Neon is used in advertisement signs (red-orange glow).",
+          "ml": "നിയോൺ പരസ്യ വിളക്കുകളിൽ ഉപയോഗിക്കുന്നു."
+        },
+        {
+          "en": "Silicon is the second most abundant element in the Earth's crust, after oxygen.",
+          "ml": "ഭൂവൽക്കത്തിൽ ഓക്സിജൻ കഴിഞ്ഞാൽ ഏറ്റവും കൂടുതലുള്ള മൂലകം സിലിക്കൺ."
+        }
+      ],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "066-2026-M-A-074",
+      "number": 74,
+      "topic": "Science – Chemistry",
+      "question_ml": "കലാമിൻ ഏതു ലോഹത്തിന്റെ അയിര് ആണ് ?",
+      "options": {
+        "A": "അലുമിനിയം",
+        "B": "കോപ്പർ",
+        "C": "സിങ്ക്",
+        "D": "ഇരുമ്പ്"
+      },
+      "answer": "C",
+      "deleted": false,
+      "explanation": {
+        "en": "Calamine (zinc carbonate, ZnCO₃) is an ore of zinc. Zinc blende (ZnS) is another zinc ore.",
+        "ml": "കലാമിൻ (സിങ്ക് കാർബണേറ്റ്, ZnCO₃) സിങ്കിന്റെ അയിരാണ്. സിങ്ക് ബ്ലെൻഡ് (ZnS) മറ്റൊരു സിങ്ക് അയിര്."
+      },
+      "facts": [
+        {
+          "en": "Aluminium ore: bauxite.",
+          "ml": "അലുമിനിയത്തിന്റെ അയിര്: ബോക്സൈറ്റ്."
+        },
+        {
+          "en": "Copper ores: copper pyrites (chalcopyrite), cuprite.",
+          "ml": "കോപ്പറിന്റെ അയിരുകൾ: കോപ്പർ പൈറൈറ്റിസ്, ക്യൂപ്രൈറ്റ്."
+        },
+        {
+          "en": "Iron ores: haematite, magnetite, siderite.",
+          "ml": "ഇരുമ്പിന്റെ അയിരുകൾ: ഹേമറ്റൈറ്റ്, മാഗ്നറ്റൈറ്റ്, സിഡറൈറ്റ്."
+        }
+      ],
+      "memory_tip": {
+        "en": "CALamine – Zinc: 'Zinc CALls'.",
+        "ml": "കലാമിൻ – സിങ്ക്."
+      },
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "066-2026-M-A-075",
+      "number": 75,
+      "topic": "Science – Physics",
+      "question_ml": "താഴെ കൊടുത്തിരിക്കുന്നവയിൽ ഏത് ആവൃത്തിയിലുള്ള ശബ്ദമാണ് മനുഷ്യന് കേൾക്കാൻ സാധിക്കുന്നത് ?",
+      "options": {
+        "A": "5 Hz",
+        "B": "2000 Hz",
+        "C": "200 kHz",
+        "D": "2000 kHz"
+      },
+      "answer": "B",
+      "deleted": false,
+      "explanation": {
+        "en": "The human audible range is 20 Hz to 20,000 Hz (20 kHz). Only 2000 Hz lies in this range.",
+        "ml": "മനുഷ്യന്റെ ശ്രവണ പരിധി 20 Hz മുതൽ 20,000 Hz (20 kHz) വരെ. ഇതിൽ ഉൾപ്പെടുന്നത് 2000 Hz മാത്രം."
+      },
+      "facts": [
+        {
+          "en": "Below 20 Hz (e.g. 5 Hz) is infrasonic; elephants and whales use it.",
+          "ml": "20 Hz-ൽ താഴെ (ഉദാ: 5 Hz) ഇൻഫ്രാസോണിക്; ആന, തിമിംഗലം ഉപയോഗിക്കുന്നു."
+        },
+        {
+          "en": "Above 20 kHz (e.g. 200 kHz, 2000 kHz) is ultrasonic; used by bats, in SONAR and ultrasound scanning.",
+          "ml": "20 kHz-ന് മുകളിൽ (ഉദാ: 200 kHz, 2000 kHz) അൾട്രാസോണിക്; വവ്വാൽ, സോണാർ, അൾട്രാസൗണ്ട് സ്കാനിംഗ്."
+        }
+      ],
+      "memory_tip": {
+        "en": "20 to 20,000: humans hear between 'twenty and twenty thousand'.",
+        "ml": "20 മുതൽ 20,000 Hz വരെ."
+      },
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "066-2026-M-A-076",
+      "number": 76,
+      "topic": "Science – Chemistry",
+      "question_ml": "¹²C, ¹³C, ¹⁴C എന്നിവ കാർബണിന്റെ പ്രകൃതിദത്ത ഐസോടോപ്പുകളാണ്. ഇതിൽ സ്ഥിരതയുള്ളതും, ലഭ്യത കൂടിയതുമായ കാർബൺ ഐസോടോപ്പ് ഏതാണ് ?",
+      "options": {
+        "A": "¹²C",
+        "B": "¹³C",
+        "C": "¹⁴C",
+        "D": "എല്ലാ കാർബൺ ഐസോടോപ്പും ഒരു പോലെ സ്ഥിരതയുള്ളതും ലഭ്യതയും ഉള്ളതാണ്."
+      },
+      "answer": "A",
+      "deleted": false,
+      "explanation": {
+        "en": "Carbon-12 is stable and makes up about 98.9% of natural carbon. It is also the standard for atomic mass units.",
+        "ml": "കാർബൺ-12 സ്ഥിരതയുള്ളതും പ്രകൃതിയിലെ കാർബണിന്റെ ഏകദേശം 98.9% ഉം ആണ്. അറ്റോമിക മാസ് യൂണിറ്റിന്റെ മാനദണ്ഡവും ഇതാണ്."
+      },
+      "facts": [
+        {
+          "en": "Carbon-13 is also stable but makes up only about 1.1%.",
+          "ml": "കാർബൺ-13 സ്ഥിരതയുള്ളതാണെങ്കിലും ഏകദേശം 1.1% മാത്രം."
+        },
+        {
+          "en": "Carbon-14 is radioactive (half-life about 5730 years) and is used in carbon dating.",
+          "ml": "കാർബൺ-14 റേഡിയോ ആക്ടീവ് (അർധായുസ്സ് ഏകദേശം 5730 വർഷം); കാർബൺ ഡേറ്റിംഗിന് ഉപയോഗിക്കുന്നു."
+        }
+      ],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "066-2026-M-A-077",
+      "number": 77,
+      "topic": "Science – Physics",
+      "question_ml": "വസ്തുക്കൾക്ക് സ്ഥാനം മൂലമോ കോൺഫിഗറേഷൻ മൂലമോ ലഭിക്കുന്ന ഊർജ്ജമാണ്",
+      "options": {
+        "A": "സ്ഥിതികോർജ്ജം",
+        "B": "ഗതികോർജ്ജം",
+        "C": "വൈദ്യുതോർജ്ജം",
+        "D": "താപോർജ്ജം"
+      },
+      "answer": "A",
+      "deleted": false,
+      "explanation": {
+        "en": "Potential energy is energy due to position (e.g. water stored in a dam, PE = mgh) or configuration (e.g. a stretched spring or bow).",
+        "ml": "സ്ഥാനം (ഉദാ: അണക്കെട്ടിലെ ജലം, PE = mgh) മൂലമോ രൂപമാറ്റം (ഉദാ: വലിച്ചുനീട്ടിയ സ്പ്രിങ്, കുലച്ച വില്ല്) മൂലമോ ലഭിക്കുന്ന ഊർജ്ജമാണ് സ്ഥിതികോർജ്ജം."
+      },
+      "facts": [
+        {
+          "en": "Kinetic energy is energy due to motion: KE = ½mv².",
+          "ml": "ചലനം മൂലമുള്ള ഊർജ്ജം ഗതികോർജ്ജം: KE = ½mv²."
+        }
+      ],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "066-2026-M-A-078",
+      "number": 78,
+      "topic": "Science – Physics",
+      "question_ml": "ജലത്തിന്റെ സാന്ദ്രത ഏറ്റവും അധികം ആകുന്ന താപനില",
+      "options": {
+        "A": "100°C",
+        "B": "50°C",
+        "C": "4°C",
+        "D": "1°C"
+      },
+      "answer": "C",
+      "deleted": false,
+      "explanation": {
+        "en": "Water is densest at 4 °C. Below 4 °C it expands on cooling (anomalous expansion), which is why ice floats and lakes freeze from the top, letting aquatic life survive below.",
+        "ml": "ജലത്തിന്റെ സാന്ദ്രത ഏറ്റവും കൂടുതൽ 4°C-ലാണ്. 4°C-ന് താഴെ തണുക്കുമ്പോൾ ജലം വികസിക്കുന്നു (അസംഗത വികാസം). അതിനാലാണ് ഐസ് പൊങ്ങിക്കിടക്കുന്നതും തടാകങ്ങൾ മുകളിൽ നിന്ന് തണുത്തുറയുന്നതും."
+      },
+      "facts": [
+        {
+          "en": "Water boils at 100 °C at normal atmospheric pressure.",
+          "ml": "സാധാരണ അന്തരീക്ഷ മർദ്ദത്തിൽ ജലം തിളയ്ക്കുന്നത് 100°C-ൽ."
+        }
+      ],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "066-2026-M-A-079",
+      "number": 79,
+      "topic": "Science – Chemistry",
+      "question_ml": "ഇവയിൽ ഏതാണ് പ്രകൃതിദത്ത പോളിമെർ ?",
+      "options": {
+        "A": "പോളിഥീൻ",
+        "B": "സെല്ലുലോസ്",
+        "C": "നൈലോൺ",
+        "D": "ബേക്കലൈറ്റ്"
+      },
+      "answer": "B",
+      "deleted": false,
+      "explanation": {
+        "en": "Cellulose, a polymer of glucose that forms plant cell walls, is a natural polymer. The other three are synthetic.",
+        "ml": "സസ്യകോശഭിത്തിയിലെ ഗ്ലൂക്കോസ് പോളിമറായ സെല്ലുലോസ് പ്രകൃതിദത്ത പോളിമറാണ്. മറ്റു മൂന്നും കൃത്രിമ പോളിമറുകളാണ്."
+      },
+      "facts": [
+        {
+          "en": "Polythene: polymer of ethene; used for plastic bags.",
+          "ml": "പോളിഥീൻ: ഈഥീന്റെ പോളിമർ; പ്ലാസ്റ്റിക് ബാഗുകൾ."
+        },
+        {
+          "en": "Nylon: the first fully synthetic fibre.",
+          "ml": "നൈലോൺ: ആദ്യത്തെ പൂർണ്ണ കൃത്രിമ നാര്."
+        },
+        {
+          "en": "Bakelite: thermosetting plastic used in electrical switches.",
+          "ml": "ബേക്കലൈറ്റ്: തെർമോസെറ്റിംഗ് പ്ലാസ്റ്റിക്; ഇലക്ട്രിക് സ്വിച്ചുകളിൽ."
+        }
+      ],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "066-2026-M-A-080",
+      "number": 80,
+      "topic": "Science – Chemistry",
+      "question_ml": "ഖര വസ്തുക്കൾ ചൂടാക്കുമ്പോൾ അവ നേരിട്ട് വാതകമായി മാറുന്ന പ്രക്രിയയാണ്",
+      "options": {
+        "A": "ഉത്പതനം",
+        "B": "ദ്രവീകരണം",
+        "C": "ബാഷ്പീകരണം",
+        "D": "ഇവയൊന്നുമല്ല"
+      },
+      "answer": "A",
+      "deleted": false,
+      "explanation": {
+        "en": "Sublimation (uthpathanam) is the direct change of a solid into a gas on heating, without becoming a liquid. Examples: camphor, naphthalene, iodine, dry ice.",
+        "ml": "ഖരം ദ്രാവകമാകാതെ നേരിട്ട് വാതകമാകുന്ന പ്രക്രിയയാണ് ഉത്പതനം. ഉദാ: കർപ്പൂരം, നാഫ്തലിൻ, അയഡിൻ, ഡ്രൈ ഐസ്."
+      },
+      "facts": [
+        {
+          "en": "Dravikaranam: change into a liquid (melting or condensation).",
+          "ml": "ദ്രവീകരണം: ദ്രാവകമായി മാറൽ."
+        },
+        {
+          "en": "Bashpeekaranam (evaporation): liquid changing into vapour.",
+          "ml": "ബാഷ്പീകരണം: ദ്രാവകം നീരാവിയാകൽ."
+        }
+      ],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "066-2026-M-A-081",
+      "number": 81,
+      "topic": "Mathematics – LCM",
+      "question_ml": "8, 12, 16 എന്നീ സംഖ്യകൾ കൊണ്ട് ഹരിച്ചാൽ 3 ശിഷ്ടം വരുന്ന ഏറ്റവും ചെറിയ സംഖ്യ ഏത് ?",
+      "options": {
+        "A": "48",
+        "B": "51",
+        "C": "40",
+        "D": "50"
+      },
+      "answer": "B",
+      "deleted": false,
+      "explanation": {
+        "en": "LCM of 8, 12, 16 = 48. Smallest number leaving remainder 3 = 48 + 3 = 51.",
+        "ml": "8, 12, 16 എന്നിവയുടെ ലസാഗു = 48. ശിഷ്ടം 3 വരുന്ന ഏറ്റവും ചെറിയ സംഖ്യ = 48 + 3 = 51."
+      },
+      "facts": [],
+      "memory_tip": {
+        "en": "Same remainder r for all divisors → LCM + r.",
+        "ml": "എല്ലാ ഹാരകങ്ങൾക്കും ഒരേ ശിഷ്ടം r → ലസാഗു + r."
+      },
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "066-2026-M-A-082",
+      "number": 82,
+      "topic": "Mathematics – Fractions",
+      "question_ml": "2(1/2) + 3(1/4) − 4(1/5) =",
+      "question_tr_ml": "വില കാണുക: 2(1/2) + 3(1/4) − 4(1/5) =",
+      "options": {
+        "A": "1(11/20)",
+        "B": "2(11/20)",
+        "C": "1(19/20)",
+        "D": "2(19/20)"
+      },
+      "answer": "A",
+      "deleted": false,
+      "explanation": {
+        "en": "Whole parts: 2 + 3 − 4 = 1. Fractions: 1/2 + 1/4 − 1/5 = 10/20 + 5/20 − 4/20 = 11/20. Answer 1(11/20).",
+        "ml": "പൂർണ്ണസംഖ്യകൾ: 2 + 3 − 4 = 1. ഭിന്നങ്ങൾ: 1/2 + 1/4 − 1/5 = 10/20 + 5/20 − 4/20 = 11/20. ഉത്തരം 1(11/20)."
+      },
+      "facts": [],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "066-2026-M-A-083",
+      "number": 83,
+      "topic": "Mathematics – Surds",
+      "question_ml": "2√2 + 3√2 − √8 =",
+      "question_tr_ml": "വില കാണുക: 2√2 + 3√2 − √8 =",
+      "options": {
+        "A": "2√2",
+        "B": "3√2",
+        "C": "4√2",
+        "D": "√2"
+      },
+      "answer": "B",
+      "deleted": false,
+      "explanation": {
+        "en": "√8 = √(4 × 2) = 2√2. So 2√2 + 3√2 − 2√2 = 3√2.",
+        "ml": "√8 = √(4 × 2) = 2√2. അതിനാൽ 2√2 + 3√2 − 2√2 = 3√2."
+      },
+      "facts": [],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "066-2026-M-A-084",
+      "number": 84,
+      "topic": "Mathematics – Average",
+      "question_ml": "ഒരു ക്ലാസ്സിലെ 25 കുട്ടികളുടെ ശരാശരി വയസ്സ് 13. ടീച്ചറുടെ വയസ്സുകൂടി ചേർത്തപ്പോൾ ശരാശരി 14 വയസ്സ് ആയി. എങ്കിൽ ടീച്ചറുടെ വയസ്സ് എത്ര ?",
+      "options": {
+        "A": "37",
+        "B": "38",
+        "C": "39",
+        "D": "40"
+      },
+      "answer": "C",
+      "deleted": false,
+      "explanation": {
+        "en": "Total of 25 students = 25 × 13 = 325. Total of 26 = 26 × 14 = 364. Teacher = 364 − 325 = 39.",
+        "ml": "25 കുട്ടികളുടെ ആകെ വയസ്സ് = 25 × 13 = 325. 26 പേരുടെ ആകെ = 26 × 14 = 364. ടീച്ചറുടെ വയസ്സ് = 364 − 325 = 39."
+      },
+      "facts": [],
+      "memory_tip": {
+        "en": "Shortcut: new average + (old count × increase) = 14 + 25 × 1 = 39.",
+        "ml": "എളുപ്പവഴി: പുതിയ ശരാശരി + (പഴയ എണ്ണം × വർധന) = 14 + 25 × 1 = 39."
+      },
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "066-2026-M-A-085",
+      "number": 85,
+      "topic": "Reasoning – Number Series",
+      "question_ml": "അടുത്ത പദം ഏത് ?\n3, 7, 15, 31, ....",
+      "options": {
+        "A": "35",
+        "B": "60",
+        "C": "63",
+        "D": "46"
+      },
+      "answer": "C",
+      "deleted": false,
+      "explanation": {
+        "en": "Each term = previous × 2 + 1: 31 × 2 + 1 = 63. (Also 2² − 1, 2³ − 1, ... 2⁶ − 1 = 63.)",
+        "ml": "ഓരോ പദവും = മുൻപദം × 2 + 1: 31 × 2 + 1 = 63. (2² − 1, 2³ − 1, ... 2⁶ − 1 = 63.)"
+      },
+      "facts": [],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "066-2026-M-A-086",
+      "number": 86,
+      "topic": "Mathematics – BODMAS",
+      "question_ml": "16 + 8 ÷ 2 × 6 − 20 =",
+      "question_tr_ml": "വില കാണുക: 16 + 8 ÷ 2 × 6 − 20 =",
+      "options": {
+        "A": "10",
+        "B": "20",
+        "C": "30",
+        "D": "40"
+      },
+      "answer": "B",
+      "deleted": false,
+      "explanation": {
+        "en": "BODMAS: 8 ÷ 2 = 4, 4 × 6 = 24. Then 16 + 24 − 20 = 20.",
+        "ml": "BODMAS: 8 ÷ 2 = 4, 4 × 6 = 24. തുടർന്ന് 16 + 24 − 20 = 20."
+      },
+      "facts": [],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "066-2026-M-A-087",
+      "number": 87,
+      "topic": "Reasoning – Clock",
+      "question_ml": "ക്ലോക്കിലെ സമയം 3 മണി 20 മിനിറ്റ് ആണെങ്കിൽ സൂചികൾ തമ്മിലുള്ള ഡിഗ്രിയളവ് എത്ര ?",
+      "options": {
+        "A": "30°",
+        "B": "10°",
+        "C": "20°",
+        "D": "25°"
+      },
+      "answer": "C",
+      "deleted": false,
+      "explanation": {
+        "en": "Angle = |30H − 5.5M| = |30 × 3 − 5.5 × 20| = |90 − 110| = 20°.",
+        "ml": "കോൺ = |30H − 5.5M| = |30 × 3 − 5.5 × 20| = |90 − 110| = 20°."
+      },
+      "facts": [],
+      "memory_tip": {
+        "en": "Clock angle formula: |30H − 11M/2|.",
+        "ml": "ക്ലോക്ക് കോൺ സൂത്രം: |30H − 11M/2|."
+      },
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "066-2026-M-A-088",
+      "number": 88,
+      "topic": "Mathematics – Exponents",
+      "question_ml": "5^(x − 1) × 5³ × 5² = 3125 എങ്കിൽ 'x' ന്റെ വില",
+      "options": {
+        "A": "0",
+        "B": "1",
+        "C": "2",
+        "D": "3"
+      },
+      "answer": "B",
+      "deleted": false,
+      "explanation": {
+        "en": "3125 = 5⁵. Adding powers: (x − 1) + 3 + 2 = 5, so x + 4 = 5, x = 1.",
+        "ml": "3125 = 5⁵. ഘാതങ്ങൾ കൂട്ടുമ്പോൾ: (x − 1) + 3 + 2 = 5, അതായത് x + 4 = 5, x = 1."
+      },
+      "facts": [],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "066-2026-M-A-089",
+      "number": 89,
+      "topic": "Mathematics – Time and Work",
+      "question_ml": "60 ആളുകൾ 10 ദിവസം കൊണ്ട് തീർക്കുന്ന ജോലി 6 ദിവസം കൊണ്ട് തീർക്കാൻ എത്ര ആളുകൾ അധികം വേണ്ടിവരും ?",
+      "options": {
+        "A": "10",
+        "B": "20",
+        "C": "30",
+        "D": "40"
+      },
+      "answer": "D",
+      "deleted": false,
+      "explanation": {
+        "en": "Work = 60 × 10 = 600 man-days. In 6 days: 600 ÷ 6 = 100 people. Extra = 100 − 60 = 40.",
+        "ml": "ജോലി = 60 × 10 = 600 ആൾ-ദിവസം. 6 ദിവസത്തിൽ: 600 ÷ 6 = 100 പേർ. അധികം = 100 − 60 = 40."
+      },
+      "facts": [],
+      "memory_tip": {
+        "en": "Watch the word 'adhikam' (extra): the total needed is 100, but the answer asked is 40.",
+        "ml": "'അധികം' എന്ന വാക്ക് ശ്രദ്ധിക്കുക: ആകെ 100 പേർ, ചോദിച്ചത് അധികമുള്ള 40."
+      },
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "066-2026-M-A-090",
+      "number": 90,
+      "topic": "Mathematics – Profit and Loss",
+      "question_ml": "ഒരു കച്ചവടക്കാരൻ 110 രൂപയ്ക്ക് വാങ്ങിയ ഒരു പുസ്തകം 132 രൂപയ്ക്ക് വിറ്റാൽ ലാഭം എത്ര ശതമാനം ?",
+      "options": {
+        "A": "10%",
+        "B": "20%",
+        "C": "30%",
+        "D": "25%"
+      },
+      "answer": "B",
+      "deleted": false,
+      "explanation": {
+        "en": "Profit = 132 − 110 = 22. Profit % = 22/110 × 100 = 20%.",
+        "ml": "ലാഭം = 132 − 110 = 22. ലാഭ ശതമാനം = 22/110 × 100 = 20%."
+      },
+      "facts": [],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "066-2026-M-A-091",
+      "number": 91,
+      "topic": "Reasoning – Number Series",
+      "question_ml": "1, 1, 2, 3, 5, 8, ... എന്ന ശ്രേണിയുടെ അടുത്ത പദം ഏത് ?",
+      "options": {
+        "A": "12",
+        "B": "13",
+        "C": "14",
+        "D": "11"
+      },
+      "answer": "B",
+      "deleted": false,
+      "explanation": {
+        "en": "Fibonacci series: each term is the sum of the previous two. 5 + 8 = 13.",
+        "ml": "ഫിബൊനാച്ചി ശ്രേണി: ഓരോ പദവും മുൻപുള്ള രണ്ട് പദങ്ങളുടെ തുക. 5 + 8 = 13."
+      },
+      "facts": [],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "066-2026-M-A-092",
+      "number": 92,
+      "topic": "Reasoning – Coding",
+      "question_ml": "3 * 2 = 9, 4 * 3 = 13, 5 * 4 = 17, ആയാൽ 6 * 5 = ?",
+      "options": {
+        "A": "23",
+        "B": "19",
+        "C": "22",
+        "D": "21"
+      },
+      "answer": "D",
+      "deleted": false,
+      "explanation": {
+        "en": "Rule: a * b = a + 3b. 3 + 6 = 9, 4 + 9 = 13, 5 + 12 = 17. So 6 * 5 = 6 + 15 = 21.",
+        "ml": "നിയമം: a * b = a + 3b. 3 + 6 = 9, 4 + 9 = 13, 5 + 12 = 17. അതിനാൽ 6 * 5 = 6 + 15 = 21."
+      },
+      "facts": [],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "066-2026-M-A-093",
+      "number": 93,
+      "topic": "Reasoning – Number Series",
+      "question_ml": "താഴെ തന്നിരിക്കുന്നവയിൽ ഏതാണ് 3, 6, 11, 18, ... എന്ന ശ്രേണിയിൽ ഉൾപ്പെടാത്തത് ?",
+      "options": {
+        "A": "51",
+        "B": "37",
+        "C": "66",
+        "D": "38"
+      },
+      "answer": "B",
+      "deleted": false,
+      "explanation": {
+        "en": "Terms are n² + 2: 3, 6, 11, 18, 27, 38, 51, 66, ... (differences 3, 5, 7, 9, ...). 38, 51 and 66 appear; 37 does not.",
+        "ml": "പദങ്ങൾ n² + 2: 3, 6, 11, 18, 27, 38, 51, 66, ... (വ്യത്യാസം 3, 5, 7, 9, ...). 38, 51, 66 ഉണ്ട്; 37 ഇല്ല."
+      },
+      "facts": [],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "066-2026-M-A-094",
+      "number": 94,
+      "topic": "Reasoning – Direction",
+      "question_ml": "സുരേഷ് 7 കിലോമീറ്റർ കിഴക്കോട്ട് സഞ്ചരിച്ചു. അവിടെ നിന്ന് വലത്തോട്ടുതിരിഞ്ഞ് 4 കിലോമീറ്റർ സഞ്ചരിച്ചു. അതിനുശേഷം വലത്തോട്ടു തിരിഞ്ഞ് 7 കിലോമീറ്റർ കൂടി സഞ്ചരിച്ചു. ഇപ്പോൾ അയാൾ യാത്ര തുടങ്ങിയ സ്ഥലത്തു നിന്നും എവിടെയായിരിക്കും?",
+      "options": {
+        "A": "4 കിലോമീറ്റർ തെക്ക്",
+        "B": "7 കിലോമീറ്റർ പടിഞ്ഞാറ്",
+        "C": "4 കിലോമീറ്റർ വടക്ക്",
+        "D": "7 കിലോമീറ്റർ കിഴക്ക്"
+      },
+      "answer": "A",
+      "deleted": false,
+      "explanation": {
+        "en": "7 km east; a right turn from east faces south: 4 km south; another right turn faces west: 7 km west cancels the 7 km east. He is 4 km south of the start.",
+        "ml": "7 കി.മീ. കിഴക്ക്; കിഴക്കു നിന്ന് വലത്തോട്ട് = തെക്ക്: 4 കി.മീ.; വീണ്ടും വലത്തോട്ട് = പടിഞ്ഞാറ്: 7 കി.മീ. കിഴക്കോട്ടുള്ള 7 കി.മീ. റദ്ദാകുന്നു. തുടങ്ങിയിടത്തു നിന്ന് 4 കി.മീ. തെക്ക്."
+      },
+      "facts": [],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "066-2026-M-A-095",
+      "number": 95,
+      "topic": "Mathematics – BODMAS",
+      "question_ml": "7 + 8 ÷ 4 − 2 × 3 + 1 = ?",
+      "question_tr_ml": "വില കാണുക: 7 + 8 ÷ 4 − 2 × 3 + 1 = ?",
+      "options": {
+        "A": "34",
+        "B": "20",
+        "C": "4",
+        "D": "1"
+      },
+      "answer": "C",
+      "deleted": false,
+      "explanation": {
+        "en": "BODMAS: 8 ÷ 4 = 2, 2 × 3 = 6. Then 7 + 2 − 6 + 1 = 4.",
+        "ml": "BODMAS: 8 ÷ 4 = 2, 2 × 3 = 6. തുടർന്ന് 7 + 2 − 6 + 1 = 4."
+      },
+      "facts": [],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "066-2026-M-A-096",
+      "number": 96,
+      "topic": "Mathematics – Ages",
+      "question_ml": "3 വർഷം മുമ്പ് മത്തായിക്ക് മകൻ ജോണിന്റെ വയസ്സിന്റെ 4 മടങ്ങ് പ്രായമുണ്ട്. 2 വർഷം കഴിയുമ്പോൾ മത്തായിയുടെ പ്രായം ജോണിന്റെ പ്രായത്തിന്റെ 3 മടങ്ങാകും. എന്നാൽ ഇപ്പോൾ മത്തായിയുടെ പ്രായം എത്ര ?",
+      "options": {
+        "A": "40",
+        "B": "43",
+        "C": "30",
+        "D": "37"
+      },
+      "answer": "B",
+      "deleted": false,
+      "explanation": {
+        "en": "Let present ages be M and J. M − 3 = 4(J − 3) → M = 4J − 9. M + 2 = 3(J + 2) → 4J − 7 = 3J + 6 → J = 13, M = 43. Check: 40 = 4 × 10; 45 = 3 × 15.",
+        "ml": "ഇപ്പോഴത്തെ പ്രായം M, J. M − 3 = 4(J − 3) → M = 4J − 9. M + 2 = 3(J + 2) → 4J − 7 = 3J + 6 → J = 13, M = 43. പരിശോധന: 40 = 4 × 10; 45 = 3 × 15."
+      },
+      "facts": [],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "066-2026-M-A-097",
+      "number": 97,
+      "topic": "Reasoning – Clock",
+      "question_ml": "ഒരു ക്ലോക്കിൽ സമയം 4 മണിയാകുമ്പോൾ മിനിട്ടു സൂചിക്കും മണിക്കൂർ സൂചിക്കും ഇടയിലുള്ള കോൺ എത്രയായിരിക്കും ?",
+      "options": {
+        "A": "150°",
+        "B": "90°",
+        "C": "120°",
+        "D": "240°"
+      },
+      "answer": "C",
+      "deleted": false,
+      "explanation": {
+        "en": "At exact hours the angle is 30° × hour = 30 × 4 = 120°. (240° is the reflex angle; the angle between the hands is taken as the smaller one.)",
+        "ml": "കൃത്യം മണിക്കൂറിൽ കോൺ = 30° × മണിക്കൂർ = 30 × 4 = 120°. (240° വലിയ കോണാണ്; സൂചികൾക്കിടയിലെ കോൺ ചെറിയതാണ് എടുക്കുക.)"
+      },
+      "facts": [],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "066-2026-M-A-098",
+      "number": 98,
+      "topic": "Mathematics – Ratio and Proportion",
+      "question_ml": "3 : 12 = x : 60 ആയാൽ x ന്റെ വില എത്ര ?",
+      "options": {
+        "A": "240",
+        "B": "20",
+        "C": "18",
+        "D": "15"
+      },
+      "answer": "D",
+      "deleted": false,
+      "explanation": {
+        "en": "3/12 = x/60 → x = 3 × 60 ÷ 12 = 15.",
+        "ml": "3/12 = x/60 → x = 3 × 60 ÷ 12 = 15."
+      },
+      "facts": [],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "066-2026-M-A-099",
+      "number": 99,
+      "topic": "Reasoning – Mathematical Operations",
+      "question_ml": "+ എന്നത് × നേയും, – എന്നത് + നേയും, ÷ എന്നത് – നേയും, × എന്നത് ÷ നേയും സൂചിപ്പിച്ചാൽ\n6 ÷ 3 + 2 – 8 × 4 എത്രയായിരിക്കും ?",
+      "options": {
+        "A": "2",
+        "B": "8",
+        "C": "−28",
+        "D": "9"
+      },
+      "answer": "A",
+      "deleted": false,
+      "explanation": {
+        "en": "Replace symbols: 6 − 3 × 2 + 8 ÷ 4. BODMAS: 3 × 2 = 6, 8 ÷ 4 = 2. So 6 − 6 + 2 = 2.",
+        "ml": "ചിഹ്നങ്ങൾ മാറ്റുമ്പോൾ: 6 − 3 × 2 + 8 ÷ 4. BODMAS: 3 × 2 = 6, 8 ÷ 4 = 2. അതിനാൽ 6 − 6 + 2 = 2."
+      },
+      "facts": [],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "066-2026-M-A-100",
+      "number": 100,
+      "topic": "Reasoning – Number Series",
+      "question_ml": "7, 10, 6, 13, 5, 16, .... എന്ന ശ്രേണിയുടെ 9-ാം പദം എന്ത് ?",
+      "options": {
+        "A": "2",
+        "B": "22",
+        "C": "3",
+        "D": "25"
+      },
+      "answer": "C",
+      "deleted": false,
+      "explanation": {
+        "en": "Two alternating series: odd positions 7, 6, 5, 4, 3 (−1 each); even positions 10, 13, 16, 19 (+3 each). The 9th term is the 5th odd-position term = 3.",
+        "ml": "രണ്ട് ഇടകലർന്ന ശ്രേണികൾ: ഒറ്റ സ്ഥാനങ്ങൾ 7, 6, 5, 4, 3 (−1 വീതം); ഇരട്ട സ്ഥാനങ്ങൾ 10, 13, 16, 19 (+3 വീതം). 9-ാം പദം ഒറ്റ ശ്രേണിയിലെ 5-ാം പദം = 3."
+      },
+      "facts": [],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    }
+  ]
+}

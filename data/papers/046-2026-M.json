@@ -1,0 +1,3289 @@
+{
+  "paper": {
+    "code": "046/2026-M",
+    "exam": "Attender",
+    "post": "ATTENDER (Kerala State Industrial Development Corporation Ltd)",
+    "category_codes": [
+      "199/2024"
+    ],
+    "date_of_test": "2026-05-11",
+    "medium": "Malayalam",
+    "booklet": "A",
+    "answer_key_status": "final",
+    "sources": {
+      "question_paper": "https://www.keralapsc.gov.in/sites/default/files/2026-05/046-2026-M-A.pdf",
+      "answer_key": "https://www.keralapsc.gov.in/sites/default/files/2026-07/attender__finalkey_mal_.pdf",
+      "provisional_answer_key": "https://www.keralapsc.gov.in/sites/default/files/2026-05/AnswerKey%2046-2026%20M.pdf"
+    }
+  },
+  "questions": [
+    {
+      "id": "046-2026-M-A-001",
+      "number": 1,
+      "topic": "Indian Constitution – Constituent Assembly",
+      "question_ml": "ഇന്ത്യൻ ഭരണഘടനാ കരട് സമിതിയുടെ അധ്യക്ഷൻ ആരായിരുന്നു?",
+      "options": {
+        "A": "ഡോ. രാജേന്ദ്രപ്രസാദ്",
+        "B": "ഡോ. ബി.ആർ. അംബേദ്കർ",
+        "C": "ജവഹർലാൽ നെഹ്റു",
+        "D": "സർദ്ദാർ വല്ലഭായ് പട്ടേൽ"
+      },
+      "answer": "B",
+      "deleted": false,
+      "explanation": {
+        "en": "Dr. B.R. Ambedkar chaired the Drafting Committee, set up on 29 August 1947.",
+        "ml": "1947 ഓഗസ്റ്റ് 29-ന് രൂപീകരിച്ച കരട് സമിതിയുടെ അധ്യക്ഷൻ ഡോ. ബി.ആർ. അംബേദ്കർ ആയിരുന്നു."
+      },
+      "facts": [
+        {
+          "en": "Dr. Rajendra Prasad: permanent President of the Constituent Assembly.",
+          "ml": "ഡോ. രാജേന്ദ്രപ്രസാദ്: ഭരണഘടനാ നിർമ്മാണ സഭയുടെ സ്ഥിരം അധ്യക്ഷൻ."
+        },
+        {
+          "en": "Jawaharlal Nehru: moved the Objectives Resolution (13 December 1946); chaired the Union Powers and Union Constitution committees.",
+          "ml": "ജവഹർലാൽ നെഹ്റു: ലക്ഷ്യപ്രമേയം അവതരിപ്പിച്ചു (1946 ഡിസംബർ 13); യൂണിയൻ പവേഴ്സ്, യൂണിയൻ ഭരണഘടനാ കമ്മിറ്റികളുടെ അധ്യക്ഷൻ."
+        },
+        {
+          "en": "Sardar Patel: chaired the Advisory Committee on Fundamental Rights and Minorities, and the Provincial Constitution Committee.",
+          "ml": "സർദാർ പട്ടേൽ: മൗലികാവകാശങ്ങൾ, ന്യൂനപക്ഷങ്ങൾ എന്നിവ സംബന്ധിച്ച ഉപദേശക സമിതിയുടെയും പ്രൊവിൻഷ്യൽ ഭരണഘടനാ കമ്മിറ്റിയുടെയും അധ്യക്ഷൻ."
+        }
+      ],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "046-2026-M-A-002",
+      "number": 2,
+      "topic": "Indian Constitution – Constituent Assembly",
+      "question_ml": "ഇന്ത്യൻ ഭരണഘടനാ നിർമ്മാണ സഭയുടെ ആദ്യ സമ്മേളനം നടന്നത് :",
+      "options": {
+        "A": "1946 ഡിസംബർ 6",
+        "B": "1946 ഡിസംബർ 9",
+        "C": "1947 ഡിസംബർ 6",
+        "D": "1949 ഡിസംബർ 9"
+      },
+      "answer": "B",
+      "deleted": false,
+      "explanation": {
+        "en": "The Constituent Assembly first met on 9 December 1946, with Dr. Sachchidananda Sinha as temporary chairman.",
+        "ml": "ഭരണഘടനാ നിർമ്മാണ സഭയുടെ ആദ്യ സമ്മേളനം 1946 ഡിസംബർ 9-ന് നടന്നു. താൽക്കാലിക അധ്യക്ഷൻ ഡോ. സച്ചിദാനന്ദ സിൻഹ."
+      },
+      "facts": [
+        {
+          "en": "Dr. Rajendra Prasad was elected permanent President on 11 December 1946.",
+          "ml": "1946 ഡിസംബർ 11-ന് ഡോ. രാജേന്ദ്രപ്രസാദ് സ്ഥിരം അധ്യക്ഷനായി."
+        },
+        {
+          "en": "The Constitution was adopted on 26 November 1949 and came into force on 26 January 1950.",
+          "ml": "ഭരണഘടന അംഗീകരിച്ചത് 1949 നവംബർ 26; നിലവിൽ വന്നത് 1950 ജനുവരി 26."
+        }
+      ],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "046-2026-M-A-003",
+      "number": 3,
+      "topic": "Indian Constitution – Amendment",
+      "question_ml": "ഭരണഘടനയുടെ 368-ാം വകുപ്പ് പ്രകാരം ഭരണഘടനയിൽ ഭേദഗതി വരുത്തുവാനുള്ള അധികാരം ആർക്കാണ്?",
+      "options": {
+        "A": "പാർലമെന്റ്",
+        "B": "ലോക്സഭ",
+        "C": "രാജ്യസഭ",
+        "D": "സുപ്രീംകോടതി"
+      },
+      "answer": "A",
+      "deleted": false,
+      "explanation": {
+        "en": "Article 368 gives Parliament (both Houses together) the power to amend the Constitution.",
+        "ml": "അനുച്ഛേദം 368 പ്രകാരം ഭരണഘടന ഭേദഗതി ചെയ്യാനുള്ള അധികാരം പാർലമെന്റിനാണ് (ഇരുസഭകളും ചേർന്ന്)."
+      },
+      "facts": [
+        {
+          "en": "An amendment bill can be introduced in either House and must be passed by each House separately; there is no joint sitting for it.",
+          "ml": "ഭേദഗതി ബിൽ ഏത് സഭയിലും അവതരിപ്പിക്കാം; ഓരോ സഭയും വെവ്വേറെ പാസാക്കണം; ഇതിന് സംയുക്ത സമ്മേളനമില്ല."
+        },
+        {
+          "en": "Supreme Court cannot amend, but under the Basic Structure doctrine (Kesavananda Bharati, 1973) it can strike down amendments.",
+          "ml": "സുപ്രീംകോടതിക്ക് ഭേദഗതി ചെയ്യാനാവില്ല; എന്നാൽ അടിസ്ഥാന ഘടനാ സിദ്ധാന്തം (കേശവാനന്ദ ഭാരതി, 1973) പ്രകാരം ഭേദഗതികൾ റദ്ദാക്കാം."
+        }
+      ],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "046-2026-M-A-004",
+      "number": 4,
+      "topic": "Indian Constitution – Fundamental Rights",
+      "question_ml": "നിലവിലെ മൗലികാവകാശങ്ങളുടെ എണ്ണം എത്ര?",
+      "options": {
+        "A": "ഏഴ്",
+        "B": "ആറ്",
+        "C": "അഞ്ച്",
+        "D": "എട്ട്"
+      },
+      "answer": "B",
+      "deleted": false,
+      "explanation": {
+        "en": "There are now six Fundamental Rights. Originally there were seven; the Right to Property was removed by the 44th Amendment (1978) and is now a legal right under Article 300A.",
+        "ml": "നിലവിൽ ആറ് മൗലികാവകാശങ്ങളാണുള്ളത്. ആദ്യം ഏഴെണ്ണമുണ്ടായിരുന്നു; 44-ാം ഭേദഗതി (1978) സ്വത്തവകാശം നീക്കി, അത് ഇപ്പോൾ അനുച്ഛേദം 300A പ്രകാരമുള്ള നിയമാവകാശമാണ്."
+      },
+      "facts": [
+        {
+          "en": "The six: Equality, Freedom, against Exploitation, Freedom of Religion, Cultural & Educational, Constitutional Remedies.",
+          "ml": "ആറെണ്ണം: സമത്വം, സ്വാതന്ത്ര്യം, ചൂഷണത്തിനെതിരെ, മതസ്വാതന്ത്ര്യം, സാംസ്കാരിക-വിദ്യാഭ്യാസ അവകാശം, ഭരണഘടനാപരമായ പരിഹാരത്തിനുള്ള അവകാശം."
+        }
+      ],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "046-2026-M-A-005",
+      "number": 5,
+      "topic": "Indian Constitution – Fundamental Duties",
+      "question_ml": "ഇന്ത്യൻ ഭരണഘടനയിലെ 'മൗലിക കടമകൾ' ഏത് രാജ്യത്തുനിന്നാണ് കടമെടുത്തത്?",
+      "options": {
+        "A": "അയർലണ്ട്",
+        "B": "ബ്രിട്ടൺ",
+        "C": "സോവിയറ്റ് യൂണിയൻ",
+        "D": "കാനഡ"
+      },
+      "answer": "C",
+      "deleted": false,
+      "explanation": {
+        "en": "Fundamental Duties were borrowed from the former Soviet Union (USSR). They were added by the 42nd Amendment (1976) on the Swaran Singh Committee's advice, in Part IVA, Article 51A.",
+        "ml": "മൗലിക കടമകൾ സോവിയറ്റ് യൂണിയനിൽ നിന്നാണ് കടമെടുത്തത്. സ്വരൺ സിംഗ് കമ്മിറ്റിയുടെ ശുപാർശയിൽ 42-ാം ഭേദഗതി (1976) വഴി ഭാഗം IVA, അനുച്ഛേദം 51A-ൽ ചേർത്തു."
+      },
+      "facts": [
+        {
+          "en": "Ireland: Directive Principles, nomination to Rajya Sabha, method of electing the President.",
+          "ml": "അയർലണ്ട്: നിർദ്ദേശക തത്വങ്ങൾ, രാജ്യസഭയിലേക്കുള്ള നാമനിർദ്ദേശം, രാഷ്ട്രപതി തിരഞ്ഞെടുപ്പ് രീതി."
+        },
+        {
+          "en": "Britain: parliamentary system, rule of law, single citizenship, writs.",
+          "ml": "ബ്രിട്ടൺ: പാർലമെന്ററി സംവിധാനം, നിയമവാഴ്ച, ഏക പൗരത്വം, റിട്ടുകൾ."
+        },
+        {
+          "en": "Canada: federation with a strong Centre, residuary powers with the Centre.",
+          "ml": "കാനഡ: ശക്തമായ കേന്ദ്രത്തോടുകൂടിയ ഫെഡറേഷൻ, അവശിഷ്ടാധികാരം കേന്ദ്രത്തിന്."
+        }
+      ],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "046-2026-M-A-006",
+      "number": 6,
+      "topic": "Kerala History – Social Reform",
+      "question_ml": "കേരളത്തിൽ നിലനിന്നിരുന്ന സാമൂഹികമായ അസമത്വത്തിനെതിരെ 'മിശ്രഭോജനം' സംഘടിപ്പിച്ച നവോത്ഥാന നായകൻ :",
+      "options": {
+        "A": "അയ്യങ്കാളി",
+        "B": "വൈകുണ്ഠസ്വാമി",
+        "C": "സഹോദരൻ അയ്യപ്പൻ",
+        "D": "തൈക്കാട് അയ്യാ"
+      },
+      "answer": "C",
+      "deleted": false,
+      "explanation": {
+        "en": "Sahodaran K. Ayyappan organised the Misrabhojanam (inter-caste dining) at Cherai in 1917 and founded the Sahodara Sangham.",
+        "ml": "1917-ൽ ചെറായിയിൽ മിശ്രഭോജനം സംഘടിപ്പിച്ചത് സഹോദരൻ അയ്യപ്പനാണ്. അദ്ദേഹം സഹോദര സംഘം സ്ഥാപിച്ചു."
+      },
+      "facts": [
+        {
+          "en": "Ayyankali: founded Sadhu Jana Paripalana Sangham (1907); Villuvandi Samaram.",
+          "ml": "അയ്യങ്കാളി: സാധുജന പരിപാലന സംഘം (1907); വില്ലുവണ്ടി സമരം."
+        },
+        {
+          "en": "Vaikunda Swami: founded Samathwa Samajam (1836).",
+          "ml": "വൈകുണ്ഠസ്വാമി: സമത്വ സമാജം (1836) സ്ഥാപിച്ചു."
+        },
+        {
+          "en": "Thycaud Ayya: guru of Sree Narayana Guru and Chattampi Swamikal; also practised inter-caste dining (Panthibhojanam).",
+          "ml": "തൈക്കാട് അയ്യാ: ശ്രീനാരായണ ഗുരുവിന്റെയും ചട്ടമ്പി സ്വാമികളുടെയും ഗുരു; പന്തിഭോജനം നടത്തി."
+        }
+      ],
+      "memory_tip": {
+        "en": "Ayyappan at Cherai, 1917: 'Misrabhojanam'.",
+        "ml": "ചെറായി 1917 – സഹോദരൻ – മിശ്രഭോജനം."
+      },
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "046-2026-M-A-007",
+      "number": 7,
+      "topic": "Indian National Movement – Kerala",
+      "question_ml": "കേരളത്തിൽ ഉപ്പു സത്യാഗ്രഹത്തിന് നേതൃത്വം നൽകിയത് ആര്?",
+      "options": {
+        "A": "എ.കെ. ഗോപാലൻ",
+        "B": "കെ. മാധവൻ നായർ",
+        "C": "കെ. കേളപ്പൻ",
+        "D": "എൻ.വി. കൃഷ്ണവാര്യർ"
+      },
+      "answer": "C",
+      "deleted": false,
+      "explanation": {
+        "en": "K. Kelappan led the Salt Satyagraha in Kerala (1930), marching from Kozhikode to Payyannur.",
+        "ml": "കേരളത്തിൽ ഉപ്പു സത്യാഗ്രഹത്തിന് (1930) നേതൃത്വം നൽകിയത് കെ. കേളപ്പനാണ്; കോഴിക്കോട് നിന്ന് പയ്യന്നൂരിലേക്ക് ജാഥ നയിച്ചു."
+      },
+      "facts": [
+        {
+          "en": "A.K. Gopalan: volunteer captain of Guruvayur Satyagraha; led the Pattini Jatha (1936).",
+          "ml": "എ.കെ. ഗോപാലൻ: ഗുരുവായൂർ സത്യാഗ്രഹത്തിന്റെ വോളന്റിയർ ക്യാപ്റ്റൻ; പട്ടിണി ജാഥ (1936)."
+        },
+        {
+          "en": "K. Madhavan Nair: one of the founders of Mathrubhumi (1923).",
+          "ml": "കെ. മാധവൻ നായർ: മാതൃഭൂമിയുടെ (1923) സ്ഥാപകരിൽ ഒരാൾ."
+        }
+      ],
+      "memory_tip": {
+        "en": "Kelappan = 'Kerala Gandhi': Salt (Payyannur) and Guruvayur.",
+        "ml": "കേരള ഗാന്ധി കേളപ്പൻ: പയ്യന്നൂർ ഉപ്പുസത്യാഗ്രഹം, ഗുരുവായൂർ സത്യാഗ്രഹം."
+      },
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "046-2026-M-A-008",
+      "number": 8,
+      "topic": "Kerala History – Travancore",
+      "question_ml": "കുളച്ചൽ യുദ്ധം നടന്ന വർഷം :",
+      "options": {
+        "A": "1741",
+        "B": "1841",
+        "C": "1742",
+        "D": "1842"
+      },
+      "answer": "A",
+      "deleted": false,
+      "explanation": {
+        "en": "The Battle of Colachel was fought in 1741; Marthanda Varma of Travancore defeated the Dutch East India Company.",
+        "ml": "കുളച്ചൽ യുദ്ധം 1741-ലാണ്. തിരുവിതാംകൂറിലെ മാർത്താണ്ഡവർമ്മ ഡച്ചുകാരെ പരാജയപ്പെടുത്തി."
+      },
+      "facts": [
+        {
+          "en": "The Dutch commander De Lannoy was captured and later became head of the Travancore army.",
+          "ml": "പിടിക്കപ്പെട്ട ഡച്ച് സേനാനായകൻ ഡിലനോയി പിന്നീട് തിരുവിതാംകൂർ സൈന്യത്തിന്റെ മേധാവിയായി."
+        }
+      ],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "046-2026-M-A-009",
+      "number": 9,
+      "topic": "Kerala History – Revolts",
+      "question_ml": "ഇന്ത്യയിൽ ബ്രിട്ടീഷുകാർക്കെതിരെ നടന്ന ആദ്യ സംഘടിത കലാപം ഏത്?",
+      "options": {
+        "A": "കുളച്ചൽ യുദ്ധം",
+        "B": "വെല്ലൂർ കലാപം",
+        "C": "ആറ്റിങ്ങൽ കലാപം",
+        "D": "അഞ്ചുതെങ്ങ് കലാപം"
+      },
+      "answer": "C",
+      "deleted": false,
+      "explanation": {
+        "en": "The Attingal Revolt (1721), in which the English traders were killed, is regarded as the first organised revolt against the British in India.",
+        "ml": "1721-ലെ ആറ്റിങ്ങൽ കലാപമാണ് ഇന്ത്യയിൽ ബ്രിട്ടീഷുകാർക്കെതിരെ നടന്ന ആദ്യ സംഘടിത കലാപമായി കണക്കാക്കുന്നത്."
+      },
+      "facts": [
+        {
+          "en": "Colachel (1741) was a war against the Dutch, not the British.",
+          "ml": "കുളച്ചൽ യുദ്ധം (1741) ഡച്ചുകാർക്കെതിരെയായിരുന്നു."
+        },
+        {
+          "en": "Vellore Mutiny (1806): first sepoy mutiny against the British.",
+          "ml": "വെല്ലൂർ കലാപം (1806): ബ്രിട്ടീഷുകാർക്കെതിരായ ആദ്യ ശിപായി ലഹള."
+        },
+        {
+          "en": "Anjengo revolt (1697): local people attacked the English factory at Anjengo.",
+          "ml": "അഞ്ചുതെങ്ങ് കലാപം (1697): അഞ്ചുതെങ്ങിലെ ഇംഗ്ലീഷ് പണ്ടകശാലയ്ക്കെതിരെ."
+        }
+      ],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "046-2026-M-A-010",
+      "number": 10,
+      "topic": "Kerala History – Press",
+      "question_ml": "സ്വദേശാഭിമാനി പത്രത്തിന്റെ സ്ഥാപകൻ ആര്?",
+      "options": {
+        "A": "കെ. രാമകൃഷ്ണപിള്ള",
+        "B": "വക്കം മൗലവി",
+        "C": "വക്കം അബ്ദുൾ റഹ്മാൻ",
+        "D": "സി. കേശവൻ"
+      },
+      "answer": "B",
+      "deleted": false,
+      "explanation": {
+        "en": "Vakkom Abdul Khader Moulavi founded Swadeshabhimani in 1905 at Anchuthengu. K. Ramakrishna Pillai became its editor in 1906.",
+        "ml": "1905-ൽ അഞ്ചുതെങ്ങിൽ സ്വദേശാഭിമാനി സ്ഥാപിച്ചത് വക്കം അബ്ദുൽ ഖാദർ മൗലവിയാണ്. 1906 മുതൽ കെ. രാമകൃഷ്ണപിള്ള പത്രാധിപരായി."
+      },
+      "facts": [
+        {
+          "en": "K. Ramakrishna Pillai: editor; banished from Travancore in 1910. The paper is linked with his name, but he was not the founder.",
+          "ml": "കെ. രാമകൃഷ്ണപിള്ള: പത്രാധിപർ; 1910-ൽ നാടുകടത്തപ്പെട്ടു. സ്ഥാപകനല്ല."
+        },
+        {
+          "en": "C. Kesavan: Nivarthana Movement leader; famous Kozhencherry speech (1935).",
+          "ml": "സി. കേശവൻ: നിവർത്തന പ്രക്ഷോഭ നേതാവ്; കോഴഞ്ചേരി പ്രസംഗം (1935)."
+        }
+      ],
+      "memory_tip": {
+        "en": "Founder Moulavi, editor Pillai.",
+        "ml": "സ്ഥാപകൻ മൗലവി, പത്രാധിപർ പിള്ള."
+      },
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "046-2026-M-A-011",
+      "number": 11,
+      "topic": "Indian National Movement – Organisations",
+      "question_ml": "'സെർവന്റ്സ് ഓഫ് ഇന്ത്യ സൊസൈറ്റി' സംഘടന സ്ഥാപിച്ചത്?",
+      "options": {
+        "A": "ബാലഗംഗാധർ തിലക്",
+        "B": "സുഭാഷ് ചന്ദ്രബോസ്",
+        "C": "ഗോപാലകൃഷ്ണ ഗോഖലെ",
+        "D": "സർദ്ദാർ വല്ലഭായ് പട്ടേൽ"
+      },
+      "answer": "C",
+      "deleted": false,
+      "explanation": {
+        "en": "Gopal Krishna Gokhale founded the Servants of India Society in Pune in 1905.",
+        "ml": "1905-ൽ പൂനെയിൽ സെർവന്റ്സ് ഓഫ് ഇന്ത്യ സൊസൈറ്റി സ്ഥാപിച്ചത് ഗോപാലകൃഷ്ണ ഗോഖലെയാണ്."
+      },
+      "facts": [
+        {
+          "en": "Tilak: started Kesari and Maratha; Home Rule League (1916).",
+          "ml": "തിലക്: കേസരി, മറാത്ത പത്രങ്ങൾ; ഹോം റൂൾ ലീഗ് (1916)."
+        },
+        {
+          "en": "Subhas Chandra Bose: founded the Forward Bloc (1939); led the INA.",
+          "ml": "സുഭാഷ് ചന്ദ്രബോസ്: ഫോർവേഡ് ബ്ലോക്ക് (1939); INA നയിച്ചു."
+        },
+        {
+          "en": "Gokhale was Gandhi's political guru.",
+          "ml": "ഗാന്ധിജിയുടെ രാഷ്ട്രീയ ഗുരുവാണ് ഗോഖലെ."
+        }
+      ],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "046-2026-M-A-012",
+      "number": 12,
+      "topic": "Indian National Movement – Personalities",
+      "question_ml": "'ഇന്ത്യൻ സ്വാതന്ത്ര്യസമരത്തിന്റെ വന്ദ്യവയോധിക' എന്നറിയപ്പെടുന്നത് :",
+      "options": {
+        "A": "സരോജിനി നായിഡു",
+        "B": "ആനി ബസന്റ്",
+        "C": "അരുണ ആസിഫ് അലി",
+        "D": "അക്കാമ്മ ചെറിയാൻ"
+      },
+      "answer": "C",
+      "deleted": false,
+      "explanation": {
+        "en": "Aruna Asaf Ali is called the 'Grand Old Lady of the Indian Independence Movement'. She hoisted the Congress flag at Gowalia Tank, Bombay, at the start of Quit India (1942).",
+        "ml": "'ഇന്ത്യൻ സ്വാതന്ത്ര്യസമരത്തിന്റെ വന്ദ്യവയോധിക' അരുണ ആസിഫ് അലിയാണ്. 1942-ൽ ക്വിറ്റ് ഇന്ത്യ സമരത്തിന്റെ തുടക്കത്തിൽ ബോംബെ ഗോവാലിയ ടാങ്കിൽ പതാക ഉയർത്തി."
+      },
+      "facts": [
+        {
+          "en": "Sarojini Naidu: 'Nightingale of India'; first woman Governor (Uttar Pradesh).",
+          "ml": "സരോജിനി നായിഡു: 'ഇന്ത്യയുടെ വാനമ്പാടി'; ആദ്യ വനിതാ ഗവർണർ (ഉത്തർപ്രദേശ്)."
+        },
+        {
+          "en": "Annie Besant: first woman President of the INC (1917); Home Rule League.",
+          "ml": "ആനി ബസന്റ്: INC-യുടെ ആദ്യ വനിതാ പ്രസിഡന്റ് (1917); ഹോം റൂൾ ലീഗ്."
+        },
+        {
+          "en": "Accamma Cherian: 'Jhansi Rani of Travancore'.",
+          "ml": "അക്കാമ്മ ചെറിയാൻ: 'തിരുവിതാംകൂറിലെ ഝാൻസി റാണി'."
+        }
+      ],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "046-2026-M-A-013",
+      "number": 13,
+      "topic": "Indian National Movement – Chronology",
+      "question_ml": "ചേരുംപടി ചേർക്കുക :",
+      "statements": [
+        "(i) ചമ്പാരൻ സത്യാഗ്രഹം – (a) 1930",
+        "(ii) നിസ്സഹകരണ സമരം – (b) 1942",
+        "(iii) ഉപ്പു സത്യാഗ്രഹം – (c) 1920",
+        "(iv) ക്വിറ്റ് ഇന്ത്യ സമരം – (d) 1917"
+      ],
+      "options": {
+        "A": "(i)-(d), (ii)-(c), (iii)-(a), (iv)-(b)",
+        "B": "(i)-(d), (ii)-(a), (iii)-(c), (iv)-(b)",
+        "C": "(i)-(c), (ii)-(b), (iii)-(d), (iv)-(a)",
+        "D": "(i)-(c), (ii)-(d), (iii)-(b), (iv)-(a)"
+      },
+      "answer": "A",
+      "deleted": false,
+      "explanation": {
+        "en": "Champaran Satyagraha 1917, Non-Cooperation Movement 1920, Salt Satyagraha 1930, Quit India 1942.",
+        "ml": "ചമ്പാരൻ സത്യാഗ്രഹം 1917, നിസ്സഹകരണ സമരം 1920, ഉപ്പു സത്യാഗ്രഹം 1930, ക്വിറ്റ് ഇന്ത്യ 1942."
+      },
+      "facts": [],
+      "memory_tip": {
+        "en": "Gandhi's big movements are about a decade apart: '20, '30, '42.",
+        "ml": "ഗാന്ധിജിയുടെ പ്രധാന സമരങ്ങൾ: '20, '30, '42."
+      },
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "046-2026-M-A-014",
+      "number": 14,
+      "topic": "Indian History – Culture",
+      "question_ml": "ഏത് സംസ്ഥാനത്തിന്റെ തനത് കലാരൂപമാണ് \"കഥക്\"?",
+      "options": {
+        "A": "മധ്യപ്രദേശ്",
+        "B": "ഉത്തർപ്രദേശ്",
+        "C": "ആസ്സാം",
+        "D": "മണിപ്പൂർ"
+      },
+      "answer": "B",
+      "deleted": false,
+      "explanation": {
+        "en": "Kathak is the classical dance of Uttar Pradesh (Lucknow and Banaras gharanas; Jaipur gharana in Rajasthan).",
+        "ml": "ഉത്തർപ്രദേശിന്റെ ശാസ്ത്രീയ നൃത്തരൂപമാണ് കഥക് (ലഖ്നൗ, ബനാറസ് ഘരാനകൾ)."
+      },
+      "facts": [
+        {
+          "en": "Assam: Sattriya.",
+          "ml": "ആസ്സാം: സത്രിയ."
+        },
+        {
+          "en": "Manipur: Manipuri.",
+          "ml": "മണിപ്പൂർ: മണിപ്പുരി."
+        }
+      ],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "046-2026-M-A-015",
+      "number": 15,
+      "topic": "Indian National Movement – Swadeshi",
+      "question_ml": "ഇന്ത്യൻ സ്വാതന്ത്ര്യ സമരത്തിന്റെ ഭാഗമായി 'സ്വദേശിപ്രസ്ഥാനം' ആരംഭിച്ചത് ഏത് വർഷം?",
+      "options": {
+        "A": "1905 ആഗസ്റ്റ് 8",
+        "B": "1905 ആഗസ്റ്റ് 7",
+        "C": "1905 ഒക്ടോബർ 8",
+        "D": "1905 ഒക്ടോബർ 7"
+      },
+      "answer": "B",
+      "deleted": false,
+      "explanation": {
+        "en": "The Swadeshi Movement was formally launched on 7 August 1905 at the Calcutta Town Hall, against the Partition of Bengal. 7 August is now National Handloom Day.",
+        "ml": "ബംഗാൾ വിഭജനത്തിനെതിരെ 1905 ഓഗസ്റ്റ് 7-ന് കൊൽക്കത്ത ടൗൺ ഹാളിൽ സ്വദേശി പ്രസ്ഥാനം ആരംഭിച്ചു. ഓഗസ്റ്റ് 7 ഇപ്പോൾ ദേശീയ കൈത്തറി ദിനമാണ്."
+      },
+      "facts": [
+        {
+          "en": "The Partition of Bengal took effect on 16 October 1905.",
+          "ml": "ബംഗാൾ വിഭജനം നിലവിൽ വന്നത് 1905 ഒക്ടോബർ 16-ന്."
+        }
+      ],
+      "memory_tip": {
+        "en": "Handloom Day 7 August = Swadeshi Day.",
+        "ml": "ദേശീയ കൈത്തറി ദിനം ഓഗസ്റ്റ് 7 = സ്വദേശി ദിനം."
+      },
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "046-2026-M-A-016",
+      "number": 16,
+      "topic": "Current Affairs – International",
+      "question_ml": "ആദ്യ ബ്രിക്സ് യുവജനോത്സവത്തിന്റെ വേദി :",
+      "options": {
+        "A": "ബ്രിട്ടൺ",
+        "B": "ഇന്ത്യ",
+        "C": "റഷ്യ",
+        "D": "ചൈന"
+      },
+      "answer": "C",
+      "deleted": false,
+      "explanation": {
+        "en": "As per the key, the first BRICS youth festival was held in Russia. Not independently verified.",
+        "ml": "ഉത്തരസൂചിക പ്രകാരം ആദ്യ ബ്രിക്സ് യുവജനോത്സവം നടന്നത് റഷ്യയിലാണ്."
+      },
+      "facts": [
+        {
+          "en": "BRICS members originally: Brazil, Russia, India, China, South Africa (joined 2010). Britain is not a member.",
+          "ml": "ബ്രിക്സ് ആദ്യ അംഗങ്ങൾ: ബ്രസീൽ, റഷ്യ, ഇന്ത്യ, ചൈന, ദക്ഷിണാഫ്രിക്ക (2010). ബ്രിട്ടൺ അംഗമല്ല."
+        }
+      ],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "needs_check"
+    },
+    {
+      "id": "046-2026-M-A-017",
+      "number": 17,
+      "topic": "Current Affairs – Infrastructure",
+      "question_ml": "ഇന്ത്യയിലെ ആദ്യ ഡിജിറ്റൽ ഗ്രീൻ-ഫീൽഡ് വിമാനത്താവളം :",
+      "options": {
+        "A": "നവി മുംബൈ",
+        "B": "കെംമ്പഗൗഡ വിമാനത്താവളം",
+        "C": "കൊച്ചി വിമാനത്താവളം",
+        "D": "ലഖ്നൗ വിമാനത്താവളം"
+      },
+      "answer": "A",
+      "deleted": false,
+      "explanation": {
+        "en": "Navi Mumbai International Airport, inaugurated in October 2025, is billed as India's first fully digital greenfield airport.",
+        "ml": "2025 ഒക്ടോബറിൽ ഉദ്ഘാടനം ചെയ്ത നവി മുംബൈ അന്താരാഷ്ട്ര വിമാനത്താവളമാണ് ഇന്ത്യയിലെ ആദ്യ ഡിജിറ്റൽ ഗ്രീൻഫീൽഡ് വിമാനത്താവളം."
+      },
+      "facts": [
+        {
+          "en": "Cochin International Airport: world's first fully solar-powered airport (2015).",
+          "ml": "കൊച്ചി വിമാനത്താവളം: ലോകത്തിലെ ആദ്യ പൂർണ സൗരോർജ വിമാനത്താവളം (2015)."
+        },
+        {
+          "en": "Kempegowda International Airport is in Bengaluru.",
+          "ml": "കെമ്പഗൗഡ അന്താരാഷ്ട്ര വിമാനത്താവളം ബെംഗളൂരുവിൽ."
+        }
+      ],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "046-2026-M-A-018",
+      "number": 18,
+      "topic": "Indian National Movement – Gandhi",
+      "question_ml": "താഴെ തന്നിരിക്കുന്ന വാക്യങ്ങൾ ഏത് സ്വാതന്ത്ര്യ സമരസേനാനിയുടെ മരണത്തെ കുറിച്ചാണ് നെഹ്റു പ്രതിപാദിച്ചിരിക്കുന്നത്?\n\"നമ്മുടെ ജീവിതത്തിൽ നിന്ന് പ്രകാശം മറഞ്ഞു പോയിരിക്കുന്നു. എവിടെയും ഇരുട്ടാണ്\"",
+      "options": {
+        "A": "ബാലഗംഗാധര തിലക്",
+        "B": "ലാലാ ലജ്പത് റായ്",
+        "C": "മഹാത്മാഗാന്ധി",
+        "D": "ചന്ദ്രശേഖർ ആസാദ്"
+      },
+      "answer": "C",
+      "deleted": false,
+      "explanation": {
+        "en": "Nehru's radio address on 30 January 1948, after Gandhi's assassination: 'The light has gone out of our lives, and there is darkness everywhere.'",
+        "ml": "1948 ജനുവരി 30-ന് ഗാന്ധിജി വധിക്കപ്പെട്ടപ്പോൾ നെഹ്റു റേഡിയോയിലൂടെ പറഞ്ഞ വാക്കുകളാണിത്."
+      },
+      "facts": [
+        {
+          "en": "Lala Lajpat Rai died in 1928 after the lathi charge during the Simon Commission protest in Lahore.",
+          "ml": "ലാലാ ലജ്പത് റായ്: സൈമൺ കമ്മീഷൻ പ്രതിഷേധത്തിനിടെ ലാത്തിച്ചാർജിൽ പരിക്കേറ്റ് 1928-ൽ മരിച്ചു."
+        },
+        {
+          "en": "Chandrashekhar Azad died in Alfred Park, Allahabad (1931).",
+          "ml": "ചന്ദ്രശേഖർ ആസാദ് 1931-ൽ അലഹബാദ് ആൽഫ്രഡ് പാർക്കിൽ മരിച്ചു."
+        }
+      ],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "046-2026-M-A-019",
+      "number": 19,
+      "topic": "Indian History – Post-Independence",
+      "question_ml": "ഏതൊക്കെ രാജ്യങ്ങൾ തമ്മിലായിരുന്നു 1966 ജനുവരി 10 ന് നിലവിൽ വന്ന താഷ്ക്കന്റ് കരാറിൽ ഒപ്പു വച്ചത്?",
+      "options": {
+        "A": "ഇന്ത്യയും ബ്രിട്ടനും",
+        "B": "ഇന്ത്യയും പാക്കിസ്ഥാനും",
+        "C": "ഇന്ത്യയും റഷ്യയും",
+        "D": "ഇന്ത്യയും ചൈനയും"
+      },
+      "answer": "B",
+      "deleted": false,
+      "explanation": {
+        "en": "The Tashkent Declaration (10 January 1966) was signed by Lal Bahadur Shastri (India) and Ayub Khan (Pakistan) after the 1965 war, mediated by the Soviet Union.",
+        "ml": "1965-ലെ യുദ്ധത്തിനുശേഷം സോവിയറ്റ് മധ്യസ്ഥതയിൽ ഇന്ത്യയും (ലാൽ ബഹദൂർ ശാസ്ത്രി) പാക്കിസ്ഥാനും (അയൂബ് ഖാൻ) ഒപ്പുവച്ചതാണ് താഷ്കന്റ് കരാർ."
+      },
+      "facts": [
+        {
+          "en": "Shastri died at Tashkent on 11 January 1966.",
+          "ml": "ശാസ്ത്രി 1966 ജനുവരി 11-ന് താഷ്കന്റിൽ അന്തരിച്ചു."
+        },
+        {
+          "en": "Simla Agreement (1972): Indira Gandhi and Zulfikar Ali Bhutto.",
+          "ml": "ഷിംല കരാർ (1972): ഇന്ദിരാഗാന്ധി, സുൽഫിക്കർ അലി ഭൂട്ടോ."
+        }
+      ],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "046-2026-M-A-020",
+      "number": 20,
+      "topic": "Indian History – Integration of States",
+      "question_ml": "നാട്ടുരാജ്യങ്ങളെ ഇന്ത്യൻ യൂണിയനിൽ ചേർക്കുന്നതിന് \"ലയനക്കരാർ\" രൂപീകരിച്ചു. ഈ ലയനക്കരാറിന് രൂപം നൽകിയ വ്യക്തികൾ ആരെല്ലാം?",
+      "statements": [
+        "(i) സർദാർ വല്ലഭായ് പട്ടേൽ",
+        "(ii) ജവഹർലാൽ നെഹ്റു",
+        "(iii) മൗലാനാ അബ്ദുൾ കലാം ആസാദ്",
+        "(iv) വി.പി. മേനോൻ"
+      ],
+      "options": {
+        "A": "(i) ഉം (ii) ഉം",
+        "B": "(iii) ഉം (iv) ഉം",
+        "C": "(i) ഉം (iv) ഉം",
+        "D": "ഇവരാരുമല്ല"
+      },
+      "answer": "C",
+      "deleted": false,
+      "explanation": {
+        "en": "The Instrument of Accession was drawn up by Sardar Vallabhbhai Patel (Minister of States) and V.P. Menon (Secretary, States Department).",
+        "ml": "ലയനക്കരാർ തയ്യാറാക്കിയത് സർദാർ വല്ലഭായ് പട്ടേലും (നാട്ടുരാജ്യ വകുപ്പ് മന്ത്രി) വി.പി. മേനോനും (സെക്രട്ടറി) ചേർന്നാണ്."
+      },
+      "facts": [
+        {
+          "en": "V.P. Menon was a Malayali from Ottapalam.",
+          "ml": "വി.പി. മേനോൻ ഒറ്റപ്പാലം സ്വദേശിയായ മലയാളിയാണ്."
+        },
+        {
+          "en": "Maulana Abul Kalam Azad: first Education Minister of India.",
+          "ml": "മൗലാനാ അബുൽ കലാം ആസാദ്: ഇന്ത്യയുടെ ആദ്യ വിദ്യാഭ്യാസ മന്ത്രി."
+        }
+      ],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "046-2026-M-A-021",
+      "number": 21,
+      "topic": "Indian Economy – Industry",
+      "question_ml": "ഏത് വിദേശ രാജ്യത്തിന്റെ സഹായത്തോട് കൂടിയാണ് ബൊക്കോറോയിലെ ഇരുമ്പുരുക്ക് വ്യവസായശാല സ്ഥാപിതമായത്?",
+      "options": {
+        "A": "ബ്രിട്ടൻ",
+        "B": "ജർമ്മനി",
+        "C": "ജപ്പാൻ",
+        "D": "സോവിയറ്റ് യൂണിയൻ"
+      },
+      "answer": "D",
+      "deleted": false,
+      "explanation": {
+        "en": "Bokaro Steel Plant (Jharkhand) was set up with Soviet Union assistance (1964-65).",
+        "ml": "ബൊക്കാറോ ഉരുക്കുശാല (ജാർഖണ്ഡ്) സോവിയറ്റ് യൂണിയന്റെ സഹായത്തോടെ സ്ഥാപിച്ചു."
+      },
+      "facts": [
+        {
+          "en": "Bhilai: Soviet Union.",
+          "ml": "ഭിലായ്: സോവിയറ്റ് യൂണിയൻ."
+        },
+        {
+          "en": "Rourkela: West Germany.",
+          "ml": "റൂർക്കേല: പശ്ചിമ ജർമ്മനി."
+        },
+        {
+          "en": "Durgapur: Britain.",
+          "ml": "ദുർഗാപൂർ: ബ്രിട്ടൻ."
+        }
+      ],
+      "memory_tip": {
+        "en": "Soviet gave the B's: Bhilai and Bokaro.",
+        "ml": "സോവിയറ്റ് സഹായം 'B' പ്ലാന്റുകൾക്ക്: ഭിലായ്, ബൊക്കാറോ."
+      },
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "046-2026-M-A-022",
+      "number": 22,
+      "topic": "Indian Economy – Planning",
+      "question_ml": "1950 മാർച്ച് 15 ന് നിലവിൽ വന്ന ആസൂത്രണ കമ്മീഷന്റെ വൈസ് ചെയർമാൻ ആരായിരുന്നു?",
+      "options": {
+        "A": "ടി.ടി. കൃഷ്ണമാചാരി",
+        "B": "ഗുൽസാരിലാൽ നന്ദ",
+        "C": "സി.ഡി. ദേശ്മുഖ്",
+        "D": "വിനായക് ചൗധരി"
+      },
+      "answer": "B",
+      "deleted": false,
+      "explanation": {
+        "en": "Gulzarilal Nanda was the first Deputy Chairman of the Planning Commission; PM Nehru was the Chairman.",
+        "ml": "ആസൂത്രണ കമ്മീഷന്റെ ആദ്യ ഉപാധ്യക്ഷൻ ഗുൽസാരിലാൽ നന്ദ; അധ്യക്ഷൻ പ്രധാനമന്ത്രി നെഹ്റു."
+      },
+      "facts": [
+        {
+          "en": "C.D. Deshmukh: first Indian Governor of the RBI; Finance Minister.",
+          "ml": "സി.ഡി. ദേശ്മുഖ്: RBI-യുടെ ആദ്യ ഇന്ത്യക്കാരനായ ഗവർണർ; ധനമന്ത്രി."
+        },
+        {
+          "en": "The Planning Commission was replaced by NITI Aayog on 1 January 2015.",
+          "ml": "2015 ജനുവരി 1-ന് ആസൂത്രണ കമ്മീഷന് പകരം നീതി ആയോഗ് വന്നു."
+        }
+      ],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "046-2026-M-A-023",
+      "number": 23,
+      "topic": "Current Affairs – Office Holders",
+      "question_ml": "ഇന്ത്യയുടെ മുഖ്യ തെരഞ്ഞെടുപ്പ് കമ്മീഷണർ ആരാണ്?",
+      "options": {
+        "A": "ഡോ. സുഖ്ബീർ സന്ധു",
+        "B": "ഡോ. വിവേക് ജോഷി",
+        "C": "ശ്രീ. ഗ്യാനേഷ് കുമാർ",
+        "D": "ശ്രീ. അരുൺ ഗോയൽ"
+      },
+      "answer": "C",
+      "deleted": false,
+      "explanation": {
+        "en": "Gyanesh Kumar became Chief Election Commissioner in February 2025 (the first under the 2023 Act).",
+        "ml": "2025 ഫെബ്രുവരിയിൽ ഗ്യാനേഷ് കുമാർ മുഖ്യ തെരഞ്ഞെടുപ്പ് കമ്മീഷണറായി."
+      },
+      "facts": [
+        {
+          "en": "Sukhbir Singh Sandhu and Vivek Joshi are Election Commissioners.",
+          "ml": "സുഖ്ബീർ സിംഗ് സന്ധുവും വിവേക് ജോഷിയും തെരഞ്ഞെടുപ്പ് കമ്മീഷണർമാരാണ്."
+        },
+        {
+          "en": "Arun Goel: Election Commissioner who resigned in March 2024.",
+          "ml": "അരുൺ ഗോയൽ: 2024 മാർച്ചിൽ രാജിവച്ച തെരഞ്ഞെടുപ്പ് കമ്മീഷണർ."
+        },
+        {
+          "en": "Article 324: Election Commission. First CEC: Sukumar Sen.",
+          "ml": "അനുച്ഛേദം 324: തെരഞ്ഞെടുപ്പ് കമ്മീഷൻ. ആദ്യ CEC: സുകുമാർ സെൻ."
+        }
+      ],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed",
+      "current": {
+        "en": "Still valid: Gyanesh Kumar remains Chief Election Commissioner (since 19 February 2025; term up to January 2029).",
+        "ml": "ഇപ്പോഴും ശരി: ഗ്യാനേഷ് കുമാർ തന്നെയാണ് മുഖ്യ തെരഞ്ഞെടുപ്പ് കമ്മീഷണർ (2025 ഫെബ്രുവരി 19 മുതൽ; കാലാവധി 2029 ജനുവരി വരെ).",
+        "as_of": "2026-12-10",
+        "changed": false,
+        "source_url": "https://www.newsonair.gov.in/cec-gyanesh-kumar-assumes-chairship-of-international-idea-council-for-2026/"
+      }
+    },
+    {
+      "id": "046-2026-M-A-024",
+      "number": 24,
+      "topic": "Current Affairs – Awards",
+      "question_ml": "മലയാള സിനിമയിലെ സമഗ്ര സംഭാവനയ്ക്ക് 2023-ൽ ജെ.സി. ഡാനിയേൽ പുരസ്കാരത്തിന് അർഹനായ വ്യക്തി ആരാണ്?",
+      "options": {
+        "A": "ശ്രീകുമാരൻ തമ്പി",
+        "B": "ഷാജി എൻ. കരുൺ",
+        "C": "ഹരിഹരൻ",
+        "D": "എം.ടി. വാസുദേവൻ നായർ"
+      },
+      "answer": "B",
+      "deleted": false,
+      "explanation": {
+        "en": "The J.C. Daniel Award for 2023 went to director and cinematographer Shaji N. Karun.",
+        "ml": "2023-ലെ ജെ.സി. ഡാനിയേൽ പുരസ്കാരം സംവിധായകനും ഛായാഗ്രാഹകനുമായ ഷാജി എൻ. കരുണിന് ലഭിച്ചു."
+      },
+      "facts": [
+        {
+          "en": "J.C. Daniel: maker of Vigathakumaran (1928), the first Malayalam film; 'father of Malayalam cinema'.",
+          "ml": "ജെ.സി. ഡാനിയേൽ: ആദ്യ മലയാള ചിത്രമായ വിഗതകുമാരന്റെ (1928) നിർമ്മാതാവ്; മലയാള സിനിമയുടെ പിതാവ്."
+        },
+        {
+          "en": "Shaji N. Karun's debut Piravi (1988) won the Camera d'Or special mention at Cannes.",
+          "ml": "ഷാജി എൻ. കരുണിന്റെ ആദ്യ ചിത്രം പിറവി (1988) കാൻ മേളയിൽ ബഹുമതി നേടി."
+        }
+      ],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "046-2026-M-A-025",
+      "number": 25,
+      "topic": "Geography – Agriculture",
+      "question_ml": "ഇന്ത്യയിൽ ഖാരിഫ്, റാബി, സൈദ് എന്നീ മൂന്ന് കാർഷികകാലങ്ങളാണുള്ളത്. ഈ കാർഷികകാലങ്ങളുടെ സവിശേഷതകളാണ് ചുവടെ തന്നിരിക്കുന്നത്. ഇവയിൽ ശരിയായവ കണ്ടെത്തുക :",
+      "statements": [
+        "(i) തെക്ക് പടിഞ്ഞാറൻ മൺസൂണിനോട് ചേർന്നു വരുന്നതാണ് ഖാരിഫ്",
+        "(ii) ദൈർഘ്യം കുറഞ്ഞ വേനൽക്കാല കാർഷിക കാലമാണ് സൈദ്",
+        "(iii) ഗോതമ്പ്, പയറുവർഗ്ഗങ്ങൾ, കടുക് മുതലായവയുടെ കൃഷികാലമാണ് റാബി",
+        "(iv) ഫെബ്രുവരി മാസത്തോടെ റാബികാലം അവസാനിക്കുന്നു"
+      ],
+      "options": {
+        "A": "(i) ഉം (ii) ഉം ശരി",
+        "B": "ഇവയൊന്നും ശരിയല്ല",
+        "C": "ഇവയെല്ലാം ശരിയാണ്",
+        "D": "(ii), (iii), (iv) മാത്രം ശരി"
+      },
+      "answer": "C",
+      "deleted": false,
+      "explanation": {
+        "en": "Key: all correct. Kharif comes with the south-west monsoon; Zaid is the short summer season; wheat, pulses and mustard are Rabi crops. Statement (iv) is doubtful: Rabi crops are usually harvested in March-April (NCERT: April-June), not by February.",
+        "ml": "ഉത്തരസൂചിക പ്രകാരം എല്ലാം ശരി. ഖാരിഫ് തെക്കുപടിഞ്ഞാറൻ മൺസൂണിനൊപ്പം; സൈദ് ചെറിയ വേനൽക്കാല സീസൺ; ഗോതമ്പ്, പയറുവർഗങ്ങൾ, കടുക് റാബി വിളകൾ. എന്നാൽ (iv) സംശയാസ്പദമാണ്: റാബി വിളവെടുപ്പ് സാധാരണ മാർച്ച്-ഏപ്രിലിലാണ്."
+      },
+      "facts": [
+        {
+          "en": "Kharif crops: rice, maize, cotton, jowar; sown June-July.",
+          "ml": "ഖാരിഫ് വിളകൾ: നെല്ല്, ചോളം, പരുത്തി; ജൂൺ-ജൂലൈയിൽ വിതയ്ക്കുന്നു."
+        },
+        {
+          "en": "Rabi: sown October-December.",
+          "ml": "റാബി: ഒക്ടോബർ-ഡിസംബറിൽ വിതയ്ക്കുന്നു."
+        },
+        {
+          "en": "Zaid crops: watermelon, muskmelon, cucumber, vegetables.",
+          "ml": "സൈദ് വിളകൾ: തണ്ണിമത്തൻ, വെള്ളരി, പച്ചക്കറികൾ."
+        }
+      ],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "needs_check"
+    },
+    {
+      "id": "046-2026-M-A-026",
+      "number": 26,
+      "topic": "Geography – India's Neighbours",
+      "question_ml": "ചുവടെ തന്നിരിക്കുന്നവയിൽ ഇന്ത്യയുമായി അതിർത്തി പങ്കിടുന്ന രാജ്യങ്ങൾ ഏതൊക്കെ?",
+      "statements": [
+        "(i) മ്യാൻമർ, അഫ്ഗാനിസ്ഥാൻ, മാലിദ്വീപ്, ചൈന",
+        "(ii) പാകിസ്ഥാൻ, അഫ്ഗാനിസ്ഥാൻ, ശ്രീലങ്ക, ചൈന",
+        "(iii) പാകിസ്ഥാൻ, ഭൂട്ടാൻ, മ്യാൻമർ, അഫ്ഗാനിസ്ഥാൻ",
+        "(iv) ചൈന, ബംഗ്ലാദേശ്, നേപ്പാൾ, പാകിസ്ഥാൻ"
+      ],
+      "options": {
+        "A": "(i) ഉം (iii) ഉം",
+        "B": "(iii) ഉം (iv) ഉം",
+        "C": "(ii) ഉം (iv) ഉം",
+        "D": "ഇവയെല്ലാം"
+      },
+      "answer": null,
+      "deleted": true,
+      "explanation": {
+        "en": "PSC DELETED this question in the final key. Likely reason: set (iii) includes Afghanistan, which borders India only through Pakistan-occupied Kashmir, so whether (iii) is correct is disputed. Lists (i) and (ii) are wrong because Maldives and Sri Lanka share only maritime boundaries; (iv) is fully correct.",
+        "ml": "അന്തിമ ഉത്തരസൂചികയിൽ PSC ഈ ചോദ്യം ഒഴിവാക്കി. (iii)-ലെ അഫ്ഗാനിസ്ഥാൻ പാക് അധീന കാശ്മീർ വഴി മാത്രമാണ് ഇന്ത്യയുമായി അതിർത്തി പങ്കിടുന്നത്; അതിനാൽ അവ്യക്തതയുണ്ടായി. മാലിദ്വീപും ശ്രീലങ്കയും കര അതിർത്തി പങ്കിടുന്നില്ല; (iv) പൂർണമായും ശരി."
+      },
+      "facts": [
+        {
+          "en": "India's land neighbours: Pakistan, Afghanistan (via PoK), China, Nepal, Bhutan, Bangladesh, Myanmar.",
+          "ml": "ഇന്ത്യയുടെ കര അയൽരാജ്യങ്ങൾ: പാക്കിസ്ഥാൻ, അഫ്ഗാനിസ്ഥാൻ (PoK വഴി), ചൈന, നേപ്പാൾ, ഭൂട്ടാൻ, ബംഗ്ലാദേശ്, മ്യാൻമർ."
+        },
+        {
+          "en": "Longest land border: Bangladesh. Shortest: Afghanistan.",
+          "ml": "ഏറ്റവും നീളം കൂടിയ കര അതിർത്തി: ബംഗ്ലാദേശ്. ഏറ്റവും കുറവ്: അഫ്ഗാനിസ്ഥാൻ."
+        }
+      ],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "046-2026-M-A-027",
+      "number": 27,
+      "topic": "Geography – Physiography",
+      "question_ml": "ചുവടെ കൊടുത്തിരിക്കുന്ന പ്രസ്താവനകൾ പരിശോധിച്ച് തെറ്റായവ കണ്ടെത്തുക :",
+      "statements": [
+        "(i) ഇന്ത്യയിൽ എക്കൽ മണ്ണ് ധാരാളമായി കാണപ്പെടുന്നത് ഉത്തരമഹാസമതല പ്രദേശത്താണ്",
+        "(ii) ഥാർ മരുഭൂമി സ്ഥിതിചെയ്യുന്നത് രാജസ്ഥാനിലാണ്",
+        "(iii) ഇന്ത്യൻ പീഠഭൂമി പ്രദേശത്ത് കൂടുതലായി കാണപ്പെടുന്നത് ചുവന്ന മണ്ണാണ്",
+        "(iv) പശ്ചിമഘട്ട പർവ്വതനിരകൾ തമിഴ്നാട് മുതൽ ഒറീസ്സ വരെ നീണ്ടുകിടക്കുന്നു"
+      ],
+      "options": {
+        "A": "ഇവയെല്ലാം",
+        "B": "(i), (iii), (iv) ശരി",
+        "C": "(iii), (iv) ശരി",
+        "D": "(i), (ii) ശരി"
+      },
+      "answer": null,
+      "deleted": true,
+      "explanation": {
+        "en": "PSC DELETED this question in the final key. Likely reason: the question asks for the wrong statements but the options say 'correct' (ശരി), so it is ambiguous. Facts: (i) and (ii) are correct; (iv) is wrong because the Western Ghats run from Gujarat to Tamil Nadu/Kerala, while the Eastern Ghats reach Odisha; (iii) is debatable: black and red soils both cover large parts of the Peninsular Plateau.",
+        "ml": "അന്തിമ ഉത്തരസൂചികയിൽ PSC ഈ ചോദ്യം ഒഴിവാക്കി. തെറ്റായവ ചോദിച്ചിട്ട് ഓപ്ഷനുകളിൽ 'ശരി' എന്ന് നൽകിയതാകാം കാരണം. (i), (ii) ശരി; പശ്ചിമഘട്ടം ഗുജറാത്ത് മുതൽ തമിഴ്നാട്/കേരളം വരെയാണ്, ഒഡിഷ വരെ നീളുന്നത് പൂർവ്വഘട്ടമാണ്, അതിനാൽ (iv) തെറ്റ്."
+      },
+      "facts": [
+        {
+          "en": "Alluvial soil is the most widespread soil in India, mainly in the Northern Plains.",
+          "ml": "ഇന്ത്യയിൽ ഏറ്റവും വ്യാപകം എക്കൽ മണ്ണ്; പ്രധാനമായും ഉത്തരമഹാസമതലത്തിൽ."
+        },
+        {
+          "en": "Black (regur) soil: Deccan lava region, ideal for cotton.",
+          "ml": "കരിമണ്ണ് (റിഗർ): ഡെക്കാൻ ലാവാ പ്രദേശം; പരുത്തിക്ക് അനുയോജ്യം."
+        }
+      ],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "046-2026-M-A-028",
+      "number": 28,
+      "topic": "Geography – Mountains",
+      "question_ml": "ഇന്ത്യയിൽ ഏറ്റവും പഴക്കം ചെന്ന പർവ്വതനിരകൾ ഏത്?",
+      "options": {
+        "A": "പശ്ചിമഘട്ടം",
+        "B": "പൂർവ്വഘട്ടം",
+        "C": "ആരവല്ലി",
+        "D": "സാത്പുര"
+      },
+      "answer": "C",
+      "deleted": false,
+      "explanation": {
+        "en": "The Aravalli Range is the oldest fold mountain range in India. Highest peak: Guru Shikhar (Mount Abu).",
+        "ml": "ഇന്ത്യയിലെ ഏറ്റവും പഴക്കമുള്ള പർവ്വതനിര ആരവല്ലിയാണ്. ഉയരം കൂടിയ കൊടുമുടി: ഗുരുശിഖർ (മൗണ്ട് അബു)."
+      },
+      "facts": [
+        {
+          "en": "The Himalayas are the youngest fold mountains.",
+          "ml": "ഏറ്റവും പ്രായം കുറഞ്ഞ മടക്കുപർവ്വതം ഹിമാലയം."
+        },
+        {
+          "en": "Satpura lies between the Narmada and Tapti rivers.",
+          "ml": "സാത്പുര നർമ്മദ, താപ്തി നദികൾക്കിടയിൽ."
+        }
+      ],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "046-2026-M-A-029",
+      "number": 29,
+      "topic": "Geography – Northern Plains",
+      "question_ml": "ചുവടെ കൊടുത്തിരിക്കുന്നവയിൽ ഉത്തരേന്ത്യൻ സമതലങ്ങളുടെ സവിശേഷതകളിൽ ഉൾപ്പെടാത്തത് കണ്ടെത്തുക :",
+      "statements": [
+        "(i) ഫലഭൂയിഷ്ഠമായ മണ്ണ്",
+        "(ii) നദികളാൽ ജലസമൃദ്ധം",
+        "(iii) നിരപ്പാർന്ന ഭൂപ്രദേശം",
+        "(iv) ജനനിബിഡം"
+      ],
+      "options": {
+        "A": "(i) ഉം (iv) ഉം",
+        "B": "ഇവയൊന്നും അല്ല",
+        "C": "(iii) ഉം (iv) ഉം",
+        "D": "ഇവയെല്ലാം"
+      },
+      "answer": "B",
+      "deleted": false,
+      "explanation": {
+        "en": "All four (fertile soil, rivers, flat land, dense population) are features of the Northern Plains, so none is excluded.",
+        "ml": "ഫലഭൂയിഷ്ഠമായ മണ്ണ്, നദികൾ, നിരപ്പായ ഭൂമി, ജനസാന്ദ്രത എന്നിവയെല്ലാം ഉത്തരേന്ത്യൻ സമതലത്തിന്റെ സവിശേഷതകളാണ്. അതിനാൽ ഒന്നും ഒഴിവാകുന്നില്ല."
+      },
+      "facts": [
+        {
+          "en": "The plains are formed by the Indus, Ganga and Brahmaputra and their tributaries.",
+          "ml": "സിന്ധു, ഗംഗ, ബ്രഹ്മപുത്ര നദികളും പോഷകനദികളും ചേർന്നാണ് സമതലം രൂപപ്പെട്ടത്."
+        },
+        {
+          "en": "Divisions: Bhabar, Terai, Bhangar (old alluvium), Khadar (new alluvium).",
+          "ml": "ഭാഗങ്ങൾ: ഭാബർ, തെരായ്, ഭംഗർ (പഴയ എക്കൽ), ഖാദർ (പുതിയ എക്കൽ)."
+        }
+      ],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "046-2026-M-A-030",
+      "number": 30,
+      "topic": "Sports – Cricket",
+      "question_ml": "2025-ലെ ICC വനിതാലോകകപ്പിൽ ഇന്ത്യൻ വനിത ക്രിക്കറ്റ് ടീമിന്റെ ക്യാപ്റ്റൻ ആര്?",
+      "options": {
+        "A": "സ്മൃതി മന്ദാന",
+        "B": "ഹർമ്മൻ പ്രീത്കൗൾ",
+        "C": "ഷഫാലി വർമ്മ",
+        "D": "പ്രതികാ റവാൻ"
+      },
+      "answer": "B",
+      "deleted": false,
+      "explanation": {
+        "en": "Harmanpreet Kaur captained India, who won their first ICC Women's ODI World Cup in November 2025, beating South Africa in the final at Navi Mumbai.",
+        "ml": "ഹർമൻപ്രീത് കൗറിന്റെ നേതൃത്വത്തിൽ ഇന്ത്യ 2025 നവംബറിൽ ആദ്യമായി വനിതാ ഏകദിന ലോകകപ്പ് നേടി; ഫൈനലിൽ ദക്ഷിണാഫ്രിക്കയെ (നവി മുംബൈ) തോൽപ്പിച്ചു."
+      },
+      "facts": [
+        {
+          "en": "Smriti Mandhana was vice-captain.",
+          "ml": "സ്മൃതി മന്ദാന ഉപനായിക."
+        },
+        {
+          "en": "Shafali Verma was Player of the Match in the final.",
+          "ml": "ഫൈനലിലെ പ്ലെയർ ഓഫ് ദ മാച്ച് ഷഫാലി വർമ്മ."
+        }
+      ],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "046-2026-M-A-031",
+      "number": 31,
+      "topic": "Current Affairs – Awards",
+      "question_ml": "ഇന്ത്യൻ സിനിമയ്ക്ക് നൽകിയ സംഭാവനകൾക്ക് 2023-ൽ ദാദാ സാഹിബ് ഫാൽകെ പുരസ്കാരം ലഭിച്ചതാർക്ക്?",
+      "options": {
+        "A": "അമിതാഭ് ബച്ചൻ",
+        "B": "കമലഹാസൻ",
+        "C": "അടൂർ ഗോപാലകൃഷ്ണൻ",
+        "D": "മോഹൻലാൽ"
+      },
+      "answer": "D",
+      "deleted": false,
+      "explanation": {
+        "en": "Mohanlal received the Dadasaheb Phalke Award for 2023 (announced September 2025). He is the second Malayali after Adoor Gopalakrishnan (2004).",
+        "ml": "2023-ലെ ദാദാ സാഹിബ് ഫാൽക്കെ പുരസ്കാരം മോഹൻലാലിന് ലഭിച്ചു (2025 സെപ്റ്റംബറിൽ പ്രഖ്യാപിച്ചു). അടൂർ ഗോപാലകൃഷ്ണനു (2004) ശേഷം ഈ പുരസ്കാരം നേടുന്ന രണ്ടാമത്തെ മലയാളി."
+      },
+      "facts": [
+        {
+          "en": "Amitabh Bachchan received it for 2018.",
+          "ml": "അമിതാഭ് ബച്ചന് 2018-ലെ പുരസ്കാരം."
+        },
+        {
+          "en": "The 2022 award went to Mithun Chakraborty.",
+          "ml": "2022-ലെ പുരസ്കാരം മിഥുൻ ചക്രവർത്തിക്ക്."
+        },
+        {
+          "en": "First recipient: Devika Rani (1969).",
+          "ml": "ആദ്യ ജേതാവ്: ദേവികാ റാണി (1969)."
+        }
+      ],
+      "memory_tip": {
+        "en": "Malayali Phalke winners: Adoor (2004), Mohanlal (2023).",
+        "ml": "ഫാൽക്കെ നേടിയ മലയാളികൾ: അടൂർ (2004), മോഹൻലാൽ (2023)."
+      },
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed",
+      "current": {
+        "en": "Still valid: Mohanlal received the Phalke Award for 2023. The latest award (for 2024, presented in September 2026) went to Kannada actor Anant Nag.",
+        "ml": "ഇപ്പോഴും ശരി: 2023-ലെ ഫാൽക്കേ പുരസ്കാരം മോഹൻലാലിനാണ്. ഏറ്റവും പുതിയ പുരസ്കാരം (2024-ലേത്, 2026 സെപ്റ്റംബറിൽ സമ്മാനിച്ചു) കന്നഡ നടൻ അനന്ത് നാഗിനാണ്.",
+        "as_of": "2026-12-10",
+        "changed": false,
+        "source_url": "https://newsonair.gov.in/veteran-kannada-actor-anant-nag-to-be-conferred-with-dadasaheb-phalke-award-for-2024/"
+      }
+    },
+    {
+      "id": "046-2026-M-A-032",
+      "number": 32,
+      "topic": "Current Affairs – Kerala",
+      "question_ml": "മുണ്ടകൈ, ചൂരൽമല ഉരുൾപൊട്ടൽ ദുരന്തത്തെ തുടർന്ന് പ്രതിസന്ധിയിലായ വയനാട് ടൂറിസത്തെ തിരികെ പിടിക്കാൻ ടൂറിസം വകുപ്പ് ആരംഭിച്ച ക്യാമ്പയിന്റെ പേരെന്ത്?",
+      "options": {
+        "A": "എന്റെ കേരളം എത്ര സുന്ദരം",
+        "B": "എന്റെ കേരളം എന്നും സുന്ദരം",
+        "C": "ഹരിതകേരളം",
+        "D": "ഇനി ഞാൻ ഒഴുകട്ടെ"
+      },
+      "answer": "B",
+      "deleted": false,
+      "explanation": {
+        "en": "As per the key, Kerala Tourism ran the 'Ente Keralam Ennum Sundaram' campaign to revive Wayanad tourism after the Mundakkai-Chooralmala landslides (30 July 2024).",
+        "ml": "ഉത്തരസൂചിക പ്രകാരം മുണ്ടക്കൈ-ചൂരൽമല ഉരുൾപൊട്ടലിനു (2024 ജൂലൈ 30) ശേഷം വയനാട് ടൂറിസം വീണ്ടെടുക്കാൻ ടൂറിസം വകുപ്പ് 'എന്റെ കേരളം എന്നും സുന്ദരം' ക്യാമ്പയിൻ നടത്തി."
+      },
+      "facts": [
+        {
+          "en": "Haritha Keralam: Kerala government mission for waste management, water conservation and agriculture.",
+          "ml": "ഹരിതകേരളം: മാലിന്യസംസ്കരണം, ജലസംരക്ഷണം, കൃഷി എന്നിവയ്ക്കായുള്ള സർക്കാർ മിഷൻ."
+        },
+        {
+          "en": "Ini Njan Ozhukatte: Haritha Keralam Mission campaign to revive rivers and streams.",
+          "ml": "ഇനി ഞാൻ ഒഴുകട്ടെ: നദികളും നീർച്ചാലുകളും വീണ്ടെടുക്കാനുള്ള ഹരിതകേരളം ക്യാമ്പയിൻ."
+        }
+      ],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "needs_check"
+    },
+    {
+      "id": "046-2026-M-A-033",
+      "number": 33,
+      "topic": "Science & Technology – Space",
+      "question_ml": "അന്താരാഷ്ട്ര ബഹിരാകാശ നിലയം സന്ദർശിക്കുന്ന ആദ്യത്തെ ISRO ബഹിരാകാശയാത്രികൻ ആര്?",
+      "options": {
+        "A": "ശുഭാംശു ശുക്ല",
+        "B": "പ്രശാന്ത് ബി. നായർ",
+        "C": "അജിത് കൃഷ്ണൻ",
+        "D": "അംഗാട് പ്രതാപ്"
+      },
+      "answer": "A",
+      "deleted": false,
+      "explanation": {
+        "en": "Group Captain Shubhanshu Shukla flew to the ISS on the Axiom-4 mission (June-July 2025), the first Indian to visit the ISS.",
+        "ml": "ആക്സിയം-4 ദൗത്യത്തിലൂടെ (2025 ജൂൺ-ജൂലൈ) അന്താരാഷ്ട്ര ബഹിരാകാശ നിലയത്തിലെത്തിയ ആദ്യ ഇന്ത്യക്കാരനാണ് ഗ്രൂപ്പ് ക്യാപ്റ്റൻ ശുഭാംശു ശുക്ല."
+      },
+      "facts": [
+        {
+          "en": "Prasanth B. Nair (Malayali), Ajit Krishnan and Angad Pratap are the other three Gaganyaan astronaut-designates; Nair was Shukla's backup for Axiom-4.",
+          "ml": "പ്രശാന്ത് ബി. നായർ (മലയാളി), അജിത് കൃഷ്ണൻ, അംഗദ് പ്രതാപ് എന്നിവർ മറ്റ് ഗഗൻയാൻ യാത്രികർ; ആക്സിയം-4-ൽ പ്രശാന്ത് നായർ ബാക്കപ്പ് ആയിരുന്നു."
+        },
+        {
+          "en": "Rakesh Sharma (1984, Soyuz T-11) was the first Indian in space.",
+          "ml": "ബഹിരാകാശത്തെത്തിയ ആദ്യ ഇന്ത്യക്കാരൻ രാകേഷ് ശർമ്മ (1984)."
+        }
+      ],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "046-2026-M-A-034",
+      "number": 34,
+      "topic": "Kerala – Physiography",
+      "question_ml": "പശ്ചിമഘട്ട പർവ്വതനിരകൾ കേരളത്തിന്റെ ഏത് ദിക്കിലാണ് സ്ഥിതിചെയ്യുന്നത്?",
+      "options": {
+        "A": "കിഴക്ക്",
+        "B": "പടിഞ്ഞാറ്",
+        "C": "തെക്ക്",
+        "D": "വടക്ക്"
+      },
+      "answer": "A",
+      "deleted": false,
+      "explanation": {
+        "en": "The Western Ghats form Kerala's eastern boundary; the Arabian Sea lies to the west.",
+        "ml": "പശ്ചിമഘട്ടം കേരളത്തിന്റെ കിഴക്കുഭാഗത്താണ്; പടിഞ്ഞാറ് അറബിക്കടൽ."
+      },
+      "facts": [
+        {
+          "en": "Highest peak in Kerala: Anamudi (2695 m), Idukki.",
+          "ml": "കേരളത്തിലെ ഉയരം കൂടിയ കൊടുമുടി: ആനമുടി (2695 മീ), ഇടുക്കി."
+        }
+      ],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "046-2026-M-A-035",
+      "number": 35,
+      "topic": "Kerala – Rivers",
+      "question_ml": "നദികളും അവയുടെ ഉത്ഭവസ്ഥാനങ്ങളുമാണ് ചുവടെ തന്നിരിക്കുന്നത്. ഇവയിൽ ശരിയല്ലാത്തത് എടുത്തെഴുതുക :",
+      "statements": [
+        "(i) നെയ്യാർ - അഗസ്ത്യമല",
+        "(ii) പെരിയാർ - ശിവഗിരി മല",
+        "(iii) ഭാരതപ്പുഴ - ആനമല",
+        "(iv) പമ്പ - നീലഗിരി"
+      ],
+      "options": {
+        "A": "(ii), (iii) എന്നിവ",
+        "B": "(i), (ii) എന്നിവ",
+        "C": "(iv) മാത്രം",
+        "D": "(i) മാത്രം"
+      },
+      "answer": "C",
+      "deleted": false,
+      "explanation": {
+        "en": "Pamba originates at Pulachimala (Peerumedu plateau, Idukki), not the Nilgiris. The other three pairs are correct.",
+        "ml": "പമ്പ ഉത്ഭവിക്കുന്നത് ഇടുക്കിയിലെ പീരുമേട് പീഠഭൂമിയിലെ പുളച്ചിമലയിൽ നിന്നാണ്, നീലഗിരിയിൽ നിന്നല്ല. മറ്റു മൂന്നും ശരി."
+      },
+      "facts": [
+        {
+          "en": "Neyyar: Agasthyamala.",
+          "ml": "നെയ്യാർ: അഗസ്ത്യമല."
+        },
+        {
+          "en": "Periyar: Sivagiri hills; longest river in Kerala (244 km).",
+          "ml": "പെരിയാർ: ശിവഗിരി മല; കേരളത്തിലെ ഏറ്റവും നീളം കൂടിയ നദി (244 കി.മീ)."
+        },
+        {
+          "en": "Bharathapuzha: Anamala; second longest (209 km).",
+          "ml": "ഭാരതപ്പുഴ: ആനമല; നീളത്തിൽ രണ്ടാമത് (209 കി.മീ)."
+        },
+        {
+          "en": "Chaliyar originates in the Nilgiris (Elambaleri hills).",
+          "ml": "ചാലിയാർ ഉത്ഭവിക്കുന്നത് നീലഗിരിയിലെ ഇളമ്പലേരി മലയിൽ നിന്ന്."
+        }
+      ],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "046-2026-M-A-036",
+      "number": 36,
+      "topic": "Kerala – Hydroelectric Projects",
+      "question_ml": "കേരളത്തിലെ ജലവൈദ്യുത പദ്ധതികളുമായി ബന്ധപ്പെട്ട ശരിയായ പ്രസ്താവനകൾ ഏതൊക്കെ?",
+      "statements": [
+        "(i) കേരളത്തിൽ ഏറ്റവും കൂടുതൽ ഉല്പാദിപ്പിക്കപ്പെടുന്ന വൈദ്യുതി ജലവൈദ്യുതിയാണ്",
+        "(ii) തെന്മല ജലവൈദ്യുത പദ്ധതിയാണ് കേരളത്തിലെ ഏറ്റവും വലിയ ജലവൈദ്യുത പദ്ധതി",
+        "(iii) കേരളത്തിൽ ഏറ്റവും കൂടുതൽ ജലവൈദ്യുത പദ്ധതികൾ സ്ഥിതിചെയ്യുന്ന നദി ഭാരതപ്പുഴയാണ്",
+        "(iv) ഏറ്റവും കൂടുതൽ ജലവൈദ്യുത പദ്ധതികൾ ഉള്ളത് ഇടുക്കി ജില്ലയിലാണ്"
+      ],
+      "options": {
+        "A": "പ്രസ്താവനകൾ (i), (ii), (iii) ശരിയാണ്",
+        "B": "പ്രസ്താവനകൾ (ii), (iii), (iv) ശരിയാണ്",
+        "C": "പ്രസ്താവനകൾ (ii), (iii) ശരിയാണ്",
+        "D": "പ്രസ്താവനകൾ (i), (iv) ശരിയാണ്"
+      },
+      "answer": "D",
+      "deleted": false,
+      "explanation": {
+        "en": "(i) Hydropower is Kerala's main source of electricity generated within the state; (iv) Idukki district has the most hydel projects. (ii) is wrong: the largest is the Idukki project, not Thenmala. (iii) is wrong: Periyar, not Bharathapuzha, has the most hydel projects.",
+        "ml": "(i) കേരളത്തിൽ ഉല്പാദിപ്പിക്കുന്ന വൈദ്യുതിയിൽ കൂടുതലും ജലവൈദ്യുതി; (iv) ഏറ്റവും കൂടുതൽ ജലവൈദ്യുത പദ്ധതികൾ ഇടുക്കി ജില്ലയിൽ. (ii) തെറ്റ്: ഏറ്റവും വലുത് ഇടുക്കി പദ്ധതി. (iii) തെറ്റ്: ഏറ്റവും കൂടുതൽ പദ്ധതികൾ പെരിയാറിൽ."
+      },
+      "facts": [
+        {
+          "en": "Pallivasal (1940) was Kerala's first hydroelectric project.",
+          "ml": "കേരളത്തിലെ ആദ്യ ജലവൈദ്യുത പദ്ധതി പള്ളിവാസൽ (1940)."
+        },
+        {
+          "en": "Idukki arch dam is built between the Kuravan and Kurathi hills on the Periyar.",
+          "ml": "പെരിയാറിൽ കുറവൻ-കുറത്തി മലകൾക്കിടയിലാണ് ഇടുക്കി ആർച്ച് ഡാം."
+        },
+        {
+          "en": "Thenmala (Kallada project) is in Kollam district.",
+          "ml": "തെന്മല (കല്ലട പദ്ധതി) കൊല്ലം ജില്ലയിൽ."
+        }
+      ],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "046-2026-M-A-037",
+      "number": 37,
+      "topic": "Kerala – Districts",
+      "question_ml": "കേരളത്തിലെ ഏറ്റവും ചെറിയ ജില്ല ഏത്?",
+      "options": {
+        "A": "പത്തനംതിട്ട",
+        "B": "ആലപ്പുഴ",
+        "C": "തൃശ്ശൂർ",
+        "D": "എറണാകുളം"
+      },
+      "answer": "B",
+      "deleted": false,
+      "explanation": {
+        "en": "Alappuzha is the smallest district in Kerala by area.",
+        "ml": "വിസ്തീർണ്ണത്തിൽ കേരളത്തിലെ ഏറ്റവും ചെറിയ ജില്ല ആലപ്പുഴയാണ്."
+      },
+      "facts": [
+        {
+          "en": "Largest district by area: Palakkad (since 1997, when Idukki lost part of its area to Ernakulam).",
+          "ml": "വിസ്തീർണ്ണത്തിൽ ഏറ്റവും വലിയ ജില്ല: പാലക്കാട് (1997 മുതൽ)."
+        },
+        {
+          "en": "Newest district: Kasaragod (1984); Pathanamthitta was formed in 1982.",
+          "ml": "ഏറ്റവും പുതിയ ജില്ല കാസർഗോഡ് (1984); പത്തനംതിട്ട 1982-ൽ രൂപീകരിച്ചു."
+        }
+      ],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "046-2026-M-A-038",
+      "number": 38,
+      "topic": "Kerala – Government Schemes",
+      "question_ml": "കേരളത്തിലെ തദ്ദേശ സ്വയംഭരണവകുപ്പ് മേൽനോട്ടം വഹിക്കുന്ന സംരംഭങ്ങളും അവയുടെ ലക്ഷ്യങ്ങളും ചുവടെ നൽകിയിരിക്കുന്നു. ഓരോ സംരംഭത്തിന്റേയും ലക്ഷ്യത്തെ സൂചിപ്പിക്കുന്ന ഓപ്ഷൻ കണ്ടെത്തുക :",
+      "statements": [
+        "(i) സുഭോജനം – (a) ശുചിത്വമുള്ളതും സംരക്ഷിതവുമായ ഭക്ഷണ വിതരണം ഉറപ്പാക്കുക",
+        "(ii) ആശ്വാസ് – (b) നീർച്ചാലുകളുടെ ജനകീയ വീണ്ടെടുപ്പ്",
+        "(iii) ഇനി ഞാൻ ഒഴുകട്ടെ – (c) തരിശുസ്ഥലങ്ങൾ കണ്ടെത്തി സ്വാഭാവിക ജൈവ വൈവിധ്യ പ്രദേശങ്ങളായി മാറ്റി സംരക്ഷിക്കുക",
+        "(iv) പച്ചതുരുത്ത് – (d) വൃക്ക രോഗികൾക്ക് സൗജന്യ ഡയാലിസിസ് ചികിത്സ"
+      ],
+      "options": {
+        "A": "(i)-(b), (ii)-(a), (iii)-(d), (iv)-(c)",
+        "B": "(i)-(a), (ii)-(b), (iii)-(d), (iv)-(c)",
+        "C": "(i)-(a), (ii)-(d), (iii)-(b), (iv)-(c)",
+        "D": "(i)-(d), (ii)-(c), (iii)-(b), (iv)-(a)"
+      },
+      "answer": "C",
+      "deleted": false,
+      "explanation": {
+        "en": "Subhojanam – safe, hygienic food; Aswas – free dialysis for kidney patients; Ini Njan Ozhukatte – people's revival of streams; Pachathuruthu – developing wasteland into natural biodiversity patches (green islets).",
+        "ml": "സുഭോജനം – ശുചിത്വമുള്ള ഭക്ഷണം; ആശ്വാസ് – വൃക്കരോഗികൾക്ക് സൗജന്യ ഡയാലിസിസ്; ഇനി ഞാൻ ഒഴുകട്ടെ – നീർച്ചാലുകളുടെ ജനകീയ വീണ്ടെടുപ്പ്; പച്ചത്തുരുത്ത് – തരിശുഭൂമിയിൽ ജൈവവൈവിധ്യ തുരുത്തുകൾ."
+      },
+      "facts": [
+        {
+          "en": "Pachathuruthu and Ini Njan Ozhukatte are Haritha Keralam Mission campaigns.",
+          "ml": "പച്ചത്തുരുത്തും ഇനി ഞാൻ ഒഴുകട്ടെയും ഹരിതകേരളം മിഷന്റെ ക്യാമ്പയിനുകളാണ്."
+        }
+      ],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "046-2026-M-A-039",
+      "number": 39,
+      "topic": "Kerala – Wildlife Sanctuaries",
+      "question_ml": "ചുവടെ തന്നിരിക്കുന്ന പ്രസ്താവനകൾ ഏത് വന്യജീവി സങ്കേതത്തെ കുറിച്ചുള്ളതാണെന്ന് കണ്ടെത്തുക :",
+      "statements": [
+        "(i) കേരളത്തിലെ ആദ്യത്തെ വന്യജീവി സങ്കേതം",
+        "(ii) പീരിമേട് താലൂക്കിൽ സ്ഥിതിചെയ്യുന്നു",
+        "(iii) മംഗളാദേവി ക്ഷേത്രം ഈ വന്യജീവി സങ്കേതത്തിനകത്താണ് സ്ഥിതി ചെയ്യുന്നത്",
+        "(iv) കേരളത്തിലെ ഏറ്റവും വലിയ വന്യജീവി സങ്കേതം"
+      ],
+      "options": {
+        "A": "ആറളം വന്യജീവി സങ്കേതം",
+        "B": "പെരിയാർ വന്യജീവി സങ്കേതം",
+        "C": "പറമ്പിക്കുളം വന്യജീവി സങ്കേതം",
+        "D": "ചെന്തുരുണി വന്യജീവി സങ്കേതം"
+      },
+      "answer": "B",
+      "deleted": false,
+      "explanation": {
+        "en": "Periyar (Thekkady, Idukki) is Kerala's first (Nellikkampatty Game Sanctuary, 1934; renamed Periyar in 1950) and largest wildlife sanctuary; it lies in Peerumedu taluk and contains the Mangaladevi temple.",
+        "ml": "പെരിയാർ (തേക്കടി, ഇടുക്കി) കേരളത്തിലെ ആദ്യത്തെയും ഏറ്റവും വലുതുമായ വന്യജീവി സങ്കേതമാണ്; പീരുമേട് താലൂക്കിൽ; മംഗളാദേവി ക്ഷേത്രം ഇതിനകത്താണ്."
+      },
+      "facts": [
+        {
+          "en": "Aralam: Kannur district.",
+          "ml": "ആറളം: കണ്ണൂർ ജില്ല."
+        },
+        {
+          "en": "Parambikulam: Palakkad; tiger reserve.",
+          "ml": "പറമ്പിക്കുളം: പാലക്കാട്; കടുവാ സങ്കേതം."
+        },
+        {
+          "en": "Shendurney: Kollam; named after the Chenkurinji tree.",
+          "ml": "ചെന്തുരുണി: കൊല്ലം; ചെങ്കുറിഞ്ഞി മരത്തിൽ നിന്ന് പേര്."
+        }
+      ],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "046-2026-M-A-040",
+      "number": 40,
+      "topic": "Kerala – Fisheries",
+      "question_ml": "കേരളതീരത്ത് നിന്നും ഏറ്റവും കൂടുതൽ ലഭിക്കുന്ന മത്സ്യം ഏത്?",
+      "options": {
+        "A": "മത്തി",
+        "B": "അയല",
+        "C": "ചൂര",
+        "D": "ചെമ്മീൻ"
+      },
+      "answer": "A",
+      "deleted": false,
+      "explanation": {
+        "en": "The oil sardine (mathi) is the fish caught in the largest quantity off the Kerala coast.",
+        "ml": "കേരളതീരത്ത് ഏറ്റവും കൂടുതൽ പിടിക്കുന്ന മത്സ്യം മത്തിയാണ് (ചാള)."
+      },
+      "facts": [
+        {
+          "en": "Mackerel (ayala) is usually second.",
+          "ml": "അയല സാധാരണ രണ്ടാം സ്ഥാനത്ത്."
+        },
+        {
+          "en": "Prawns (chemmeen) are Kerala's top seafood export by value.",
+          "ml": "കയറ്റുമതി മൂല്യത്തിൽ മുന്നിൽ ചെമ്മീൻ."
+        }
+      ],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed",
+      "current": {
+        "en": "Still valid: oil sardine remains Kerala's top marine catch. CMFRI's 2025 data (released April 2026) shows 1.68 lakh tonnes, a decade high.",
+        "ml": "ഇപ്പോഴും ശരി: കേരളത്തിൽ ഏറ്റവും കൂടുതൽ ലഭിക്കുന്ന കടൽമത്സ്യം മത്തി തന്നെ. CMFRI-യുടെ 2025-ലെ കണക്കിൽ (2026 ഏപ്രിലിൽ പുറത്തിറക്കി) 1.68 ലക്ഷം ടൺ — പത്തു വർഷത്തിനിടയിലെ ഏറ്റവും കൂടിയ അളവ്.",
+        "as_of": "2026-12-10",
+        "changed": false,
+        "source_url": "https://cmfri.org.in/news/icar-cmfris-releases-indias-marine-fish-landing-data-in-2025-indias-marine-fish-catch-increases-3"
+      }
+    },
+    {
+      "id": "046-2026-M-A-041",
+      "number": 41,
+      "topic": "Kerala – Transport",
+      "question_ml": "കേരളത്തിൽ റെയിൽവേ ലൈൻ ഇല്ലാത്ത ജില്ലകൾ ഏതെല്ലാം?",
+      "statements": [
+        "(i) വയനാട്",
+        "(ii) ഇടുക്കി",
+        "(iii) പത്തനംതിട്ട",
+        "(iv) ആലപ്പുഴ"
+      ],
+      "options": {
+        "A": "(i), (iv)",
+        "B": "(i), (ii)",
+        "C": "(ii), (iii)",
+        "D": "(i), (iii)"
+      },
+      "answer": "B",
+      "deleted": false,
+      "explanation": {
+        "en": "Wayanad and Idukki are the only Kerala districts without a railway line. Pathanamthitta has Thiruvalla station; Alappuzha has the coastal line.",
+        "ml": "വയനാടും ഇടുക്കിയുമാണ് റെയിൽപ്പാതയില്ലാത്ത ജില്ലകൾ. പത്തനംതിട്ടയിൽ തിരുവല്ല സ്റ്റേഷനുണ്ട്; ആലപ്പുഴയിൽ തീരദേശ പാതയുണ്ട്."
+      },
+      "facts": [
+        {
+          "en": "Kerala's first railway line: Beypore to Tirur (1861).",
+          "ml": "കേരളത്തിലെ ആദ്യ റെയിൽപ്പാത: ബേപ്പൂർ-തിരൂർ (1861)."
+        }
+      ],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed",
+      "current": {
+        "en": "Still valid: Wayanad and Idukki still have no railway line. The Sabari rail project (for Idukki) is held up by land acquisition, and Wayanad rail links remain proposals.",
+        "ml": "ഇപ്പോഴും ശരി: വയനാട്ടിലും ഇടുക്കിയിലും ഇപ്പോഴും റെയിൽപ്പാതയില്ല. ഇടുക്കിയിലേക്കുള്ള ശബരി റെയിൽ പദ്ധതി ഭൂമിയേറ്റെടുക്കലിൽ കുടുങ്ങിക്കിടക്കുന്നു; വയനാട് റെയിൽ പദ്ധതികൾ ഇപ്പോഴും നിർദേശങ്ങൾ മാത്രം.",
+        "as_of": "2026-12-10",
+        "changed": false,
+        "source_url": "https://www.onmanorama.com/news/kerala/2026/11/07/sreedharan-criticises-shelved-transit-schemes.html"
+      }
+    },
+    {
+      "id": "046-2026-M-A-042",
+      "number": 42,
+      "topic": "Current Affairs – Kerala Sports",
+      "question_ml": "2025 അധ്യയനവർഷത്തെ കേരള സ്കൂൾ ഒളിമ്പിക്സിന്റെ ബ്രാൻഡ് അംബാസിഡറായി തെരഞ്ഞെടുക്കപ്പെട്ട കായികതാരം ആരാണ്?",
+      "options": {
+        "A": "പി.ടി. ഉഷ",
+        "B": "ശ്രീശാന്ത്",
+        "C": "സഞ്ജു സാംസൺ",
+        "D": "സി.കെ. വിനീത്"
+      },
+      "answer": "C",
+      "deleted": false,
+      "explanation": {
+        "en": "As per the key, cricketer Sanju Samson was the brand ambassador of the Kerala School Olympics for the 2025 academic year (held at Thiruvananthapuram).",
+        "ml": "ഉത്തരസൂചിക പ്രകാരം 2025 അധ്യയനവർഷത്തെ കേരള സ്കൂൾ ഒളിമ്പിക്സിന്റെ ബ്രാൻഡ് അംബാസഡർ ക്രിക്കറ്റ് താരം സഞ്ജു സാംസൺ."
+      },
+      "facts": [
+        {
+          "en": "P.T. Usha: 'Payyoli Express'; first woman President of the Indian Olympic Association (2022).",
+          "ml": "പി.ടി. ഉഷ: 'പയ്യോളി എക്സ്പ്രസ്'; ഇന്ത്യൻ ഒളിമ്പിക് അസോസിയേഷന്റെ ആദ്യ വനിതാ പ്രസിഡന്റ് (2022)."
+        },
+        {
+          "en": "C.K. Vineeth: Kerala footballer.",
+          "ml": "സി.കെ. വിനീത്: കേരള ഫുട്ബോൾ താരം."
+        }
+      ],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "needs_check"
+    },
+    {
+      "id": "046-2026-M-A-043",
+      "number": 43,
+      "topic": "Kerala – Lakes",
+      "question_ml": "വേമ്പനാട്ടു കായൽ വ്യാപിച്ചു കിടക്കുന്ന ജില്ലകൾ ഏതെല്ലാം?",
+      "statements": [
+        "(i) ആലപ്പുഴ",
+        "(ii) എറണാകുളം",
+        "(iii) കോട്ടയം",
+        "(iv) കൊല്ലം"
+      ],
+      "options": {
+        "A": "(i) ഉം (iv) ഉം",
+        "B": "(i) ഉം (ii) ഉം (iv) ഉം",
+        "C": "(i) ഉം (ii) ഉം (iii) ഉം",
+        "D": "(ii) ഉം (iii) ഉം (iv) ഉം"
+      },
+      "answer": "C",
+      "deleted": false,
+      "explanation": {
+        "en": "Vembanad Lake, Kerala's largest lake, spreads over Alappuzha, Kottayam and Ernakulam districts.",
+        "ml": "കേരളത്തിലെ ഏറ്റവും വലിയ കായലായ വേമ്പനാട് ആലപ്പുഴ, കോട്ടയം, എറണാകുളം ജില്ലകളിലായി വ്യാപിച്ചുകിടക്കുന്നു."
+      },
+      "facts": [
+        {
+          "en": "Vembanad is a Ramsar site (2002); the Nehru Trophy boat race is held on Punnamada Lake, part of it.",
+          "ml": "വേമ്പനാട് റാംസർ സൈറ്റാണ് (2002); നെഹ്റു ട്രോഫി വള്ളംകളി ഇതിന്റെ ഭാഗമായ പുന്നമടക്കായലിൽ."
+        },
+        {
+          "en": "Ashtamudi Lake is in Kollam.",
+          "ml": "അഷ്ടമുടിക്കായൽ കൊല്ലത്ത്."
+        }
+      ],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "046-2026-M-A-044",
+      "number": 44,
+      "topic": "Geography – General",
+      "question_ml": "താഴെ പറയുന്നവയിൽ ശരിയായ പ്രസ്താവനകൾ ഏവ?",
+      "statements": [
+        "(i) തെർമോസ്ഫിയറിന്റെ താഴ്ന്ന ഭാഗത്തെ അയണോസ്ഫിയറെന്ന് വിളിക്കുന്നു",
+        "(ii) കേരളത്തിൽ പ്രതിവർഷം ലഭിക്കുന്ന ശരാശരി മഴ 3000 സെ.മീ. ആണ്",
+        "(iii) കേരളത്തിൽ ലഭിക്കുന്ന വൈദ്യുതിയുടെ ഭൂരിഭാഗവും ഉൽപ്പാദിപ്പിക്കുന്നത് ഇടുക്കി ജില്ലയിലെ ജലവൈദ്യുതിലയത്തിലാണ്",
+        "(iv) കൃത്രിമോപഗ്രഹങ്ങൾ പ്രവർത്തിക്കുന്നതിനുള്ള വൈദ്യുതി ലഭിക്കുന്നത് പെട്രോളിൽ നിന്നാണ്"
+      ],
+      "options": {
+        "A": "എല്ലാം ശരിയാണ്",
+        "B": "(ii) ഉം (iii) ഉം (iv) ഉം",
+        "C": "(i) ഉം (iii) ഉം",
+        "D": "(ii) ഉം (iv) ഉം"
+      },
+      "answer": "C",
+      "deleted": false,
+      "explanation": {
+        "en": "(i) The lower thermosphere is called the ionosphere; (iii) most of Kerala's electricity is generated by hydel stations in Idukki. (ii) is wrong: Kerala's average annual rainfall is about 3000 mm (300 cm), not 3000 cm. (iv) is wrong: satellites run on solar power.",
+        "ml": "(i) തെർമോസ്ഫിയറിന്റെ താഴ്ന്ന ഭാഗം അയണോസ്ഫിയർ; (iii) കേരളത്തിലെ വൈദ്യുതിയിൽ ഭൂരിഭാഗവും ഇടുക്കിയിലെ ജലവൈദ്യുതനിലയങ്ങളിൽ നിന്ന്. (ii) തെറ്റ്: ശരാശരി മഴ ഏകദേശം 3000 മി.മീ (300 സെ.മീ) ആണ്. (iv) തെറ്റ്: ഉപഗ്രഹങ്ങൾ സൗരോർജത്തിൽ പ്രവർത്തിക്കുന്നു."
+      },
+      "facts": [
+        {
+          "en": "The ionosphere reflects radio waves back to Earth.",
+          "ml": "അയണോസ്ഫിയർ റേഡിയോ തരംഗങ്ങളെ ഭൂമിയിലേക്ക് പ്രതിഫലിപ്പിക്കുന്നു."
+        }
+      ],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "046-2026-M-A-045",
+      "number": 45,
+      "topic": "Kerala Culture – Arts",
+      "question_ml": "താഴെ പറയുന്നവയിൽ ശരിയല്ലാത്ത പ്രസ്താവനകൾ ഏതെല്ലാം?",
+      "statements": [
+        "(i) രാജ്യത്തെ മികച്ച ഗായികയ്ക്കുള്ള ദേശീയ ചലച്ചിത്ര പുരസ്കാരം നഞ്ചിയമ്മയ്ക്ക് ലഭിച്ചത് 2021 ലാണ്",
+        "(ii) \"സതി\" എന്ന പ്രശസ്തമായ ചിത്രം വരച്ചത് അമൃതാഷേർഗിൽ ആണ്",
+        "(iii) \"കേരളത്തിലെ അമൃതാഷേർഗിൽ\" എന്ന് വിശേഷിപ്പിക്കപ്പെടുന്ന ചിത്രകാരിയാണ് ടി.കെ പത്മിനി"
+      ],
+      "options": {
+        "A": "(i) ഉം (ii) ഉം",
+        "B": "(ii) ഉം (iii) ഉം",
+        "C": "(i) ഉം (iii) ഉം",
+        "D": "(i) ഉം (ii) ഉം (iii) ഉം"
+      },
+      "answer": "A",
+      "deleted": false,
+      "explanation": {
+        "en": "(i) is wrong: Nanjiyamma won the National Film Award for Best Female Playback (for 'Ayyappanum Koshiyum') at the 68th awards, for 2020, announced in 2022. (ii) is wrong: 'Sati' is by Nandalal Bose, not Amrita Sher-Gil. (iii) is correct: T.K. Padmini is called the 'Amrita Sher-Gil of Kerala'.",
+        "ml": "(i) തെറ്റ്: നഞ്ചിയമ്മയ്ക്ക് (അയ്യപ്പനും കോശിയും) 68-ാമത് ദേശീയ ചലച്ചിത്ര പുരസ്കാരം 2020-ലേതാണ് (2022-ൽ പ്രഖ്യാപിച്ചു). (ii) തെറ്റ്: 'സതി' വരച്ചത് നന്ദലാൽ ബോസ്. (iii) ശരി: ടി.കെ. പത്മിനി 'കേരളത്തിലെ അമൃത ഷേർഗിൽ'."
+      },
+      "facts": [
+        {
+          "en": "Amrita Sher-Gil's famous works: Three Girls, Bride's Toilet, Brahmacharis.",
+          "ml": "അമൃത ഷേർഗിലിന്റെ പ്രശസ്ത ചിത്രങ്ങൾ: ത്രീ ഗേൾസ്, ബ്രൈഡ്സ് ടോയ്‌ലറ്റ്, ബ്രഹ്മചാരിസ്."
+        },
+        {
+          "en": "T.K. Padmini (1940-1969) died at the age of 29.",
+          "ml": "ടി.കെ. പത്മിനി (1940-1969) 29-ാം വയസ്സിൽ അന്തരിച്ചു."
+        }
+      ],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "046-2026-M-A-046",
+      "number": 46,
+      "topic": "Malayalam Literature – Awards",
+      "question_ml": "ജ്ഞാനപീഠ പുരസ്കാരത്തെ സംബന്ധിച്ചുള്ള തെറ്റായ പ്രസ്താവന കണ്ടെത്തുക :",
+      "statements": [
+        "(i) ജി.ശങ്കരക്കുറുപ്പിന് ശേഷം ജ്ഞാനപീഠപുരസ്ക്കാരം നേടിയ മലയാളിയാണ് തകഴി ശിവശങ്കരപിള്ള",
+        "(ii) ജ്ഞാനപീഠപുരസ്ക്കാരം ലഭിച്ച ആദ്യവനിത ആശാപൂർണ്ണദേവിയാണ്",
+        "(iii) ജ്ഞാനപീഠപുരസ്ക്കാരവും മൂർത്തിദേവി പുരസ്ക്കാരവും നേടിയ മലയാളിയാണ് അക്കിത്തം അച്യുതൻ നമ്പൂതിരി"
+      ],
+      "options": {
+        "A": "(ii) ഉം (iii) ഉം",
+        "B": "(i) മാത്രം",
+        "C": "(ii) മാത്രം",
+        "D": "(iii) മാത്രം"
+      },
+      "answer": "B",
+      "deleted": false,
+      "explanation": {
+        "en": "(i) is wrong: after G. Sankara Kurup (first Jnanpith, 1965), the next Malayali winner was S.K. Pottekkatt (1980); Thakazhi got it in 1984. (ii) is correct: Ashapurna Devi (1976) was the first woman winner. (iii) is accepted as correct by the key.",
+        "ml": "(i) തെറ്റ്: ജി. ശങ്കരക്കുറുപ്പിനു (1965) ശേഷം ജ്ഞാനപീഠം നേടിയ മലയാളി എസ്.കെ. പൊറ്റെക്കാട്ട് (1980); തകഴിക്ക് 1984-ൽ. (ii) ശരി: ആദ്യ വനിത ആശാപൂർണാദേവി (1976). (iii) ശരിയെന്ന് ഉത്തരസൂചിക."
+      },
+      "facts": [
+        {
+          "en": "Malayali Jnanpith winners: G. Sankara Kurup (1965), S.K. Pottekkatt (1980), Thakazhi (1984), M.T. Vasudevan Nair (1995), O.N.V. Kurup (2007), Akkitham (2019).",
+          "ml": "ജ്ഞാനപീഠം നേടിയ മലയാളികൾ: ജി. (1965), എസ്.കെ. പൊറ്റെക്കാട്ട് (1980), തകഴി (1984), എം.ടി. (1995), ഒ.എൻ.വി. (2007), അക്കിത്തം (2019)."
+        }
+      ],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "046-2026-M-A-047",
+      "number": 47,
+      "topic": "Kerala – Gallantry Awards",
+      "question_ml": "താഴെ പറയുന്നവയിൽ ശരിയായ പ്രസ്താവനകൾ കണ്ടെത്തുക :",
+      "statements": [
+        "(i) 2008 നവംബറിൽ മുംബൈയിൽ പാക്കിസ്ഥാൻ തീവ്രവാദികളുമായി ഉണ്ടായ ഏറ്റുമുട്ടലിൽ വീരമൃത്യു വരിച്ച് രാജ്യം അശോകചക്ര നൽകി ആദരിച്ച ധീരസൈനികനായിരുന്നു പാലക്കാട് സ്വദേശിയായ സന്ദീപ് ഉണ്ണികൃഷ്ണൻ",
+        "(ii) 1999 കാർഗിൽ യുദ്ധ കാലത്ത് വീരമൃത്യു വരിച്ച് രാജ്യം വീർ ചക്ര നൽകി ആദരിച്ച ധീരസൈനികനായിരുന്നു തിരുവനന്തപുരം സ്വദേശിയായ ജെറി പ്രേം രാജ്",
+        "(iii) 1999 കാർഗിൽ യുദ്ധ കാലത്തെ പ്രവർത്തനങ്ങൾക്ക് വീർചക്ര നൽകി രാജ്യം ആദരിച്ച ധീര സൈനികനായിരുന്നു എറണാംകുളം സ്വദേശിയായ ആർ. വിശ്വനാഥൻ"
+      ],
+      "options": {
+        "A": "(i) മാത്രം",
+        "B": "(ii) ഉം (iii) ഉം",
+        "C": "(ii) മാത്രം",
+        "D": "എല്ലാം ശരിയാണ്"
+      },
+      "answer": "B",
+      "deleted": false,
+      "explanation": {
+        "en": "Key: (ii) and (iii) are correct. (i) is wrong: Major Sandeep Unnikrishnan (Ashoka Chakra, 26/11 Mumbai attack, 2008) belonged to a family from Kozhikode and grew up in Bengaluru, not Palakkad. Captain Jerry Prem Raj of Thiruvananthapuram received the Vir Chakra posthumously in Kargil (1999).",
+        "ml": "ഉത്തരസൂചിക പ്രകാരം (ii), (iii) ശരി. (i) തെറ്റ്: മേജർ സന്ദീപ് ഉണ്ണികൃഷ്ണൻ (അശോകചക്ര, 2008 മുംബൈ ഭീകരാക്രമണം) കോഴിക്കോട് വേരുകളുള്ള, ബെംഗളൂരുവിൽ വളർന്നയാളാണ്; പാലക്കാട് സ്വദേശിയല്ല. തിരുവനന്തപുരം സ്വദേശി ക്യാപ്റ്റൻ ജെറി പ്രേംരാജിന് കാർഗിലിൽ മരണാനന്തര വീർചക്ര ലഭിച്ചു."
+      },
+      "facts": [
+        {
+          "en": "Ashoka Chakra is India's highest peacetime gallantry award; Param Vir Chakra is the highest wartime award.",
+          "ml": "സമാധാനകാലത്തെ പരമോന്നത ധീരതാ പുരസ്കാരം അശോകചക്ര; യുദ്ധകാലത്തേത് പരമവീർചക്ര."
+        }
+      ],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "046-2026-M-A-048",
+      "number": 48,
+      "topic": "Sports – Cricket",
+      "question_ml": "2024 ട്വന്റി 20 ക്രിക്കറ്റ് ലോകകപ്പിൽ യഥാക്രമം പ്ലേയർ ഓഫ് ദി സീരീസ്, പ്ലേയർ ഓഫ് ദി മാച്ച് ആയി തെരഞ്ഞെടുക്കപ്പെട്ട കായിക താരങ്ങൾ ആരെല്ലാം?",
+      "options": {
+        "A": "ജസ് പ്രീത് ബുമ്ര - വിരാട് കോലി",
+        "B": "വിരാട് കോലി - ജസ് പ്രീത് ബുമ്ര",
+        "C": "വിരാട് കോലി - രോഹിത് ശർമ്മ",
+        "D": "രോഹിത് ശർമ്മ - വിരാട് കോലി"
+      },
+      "answer": "A",
+      "deleted": false,
+      "explanation": {
+        "en": "2024 T20 World Cup (won by India, beating South Africa at Barbados): Jasprit Bumrah was Player of the Series; Virat Kohli (76) was Player of the Match in the final.",
+        "ml": "2024 ട്വന്റി20 ലോകകപ്പ് (ബാർബഡോസിൽ ദക്ഷിണാഫ്രിക്കയെ തോൽപ്പിച്ച് ഇന്ത്യ ജേതാക്കൾ): പ്ലെയർ ഓഫ് ദ സീരീസ് ജസ്പ്രീത് ബുംറ; ഫൈനലിലെ പ്ലെയർ ഓഫ് ദ മാച്ച് വിരാട് കോലി (76)."
+      },
+      "facts": [
+        {
+          "en": "Rohit Sharma was India's captain; India's first T20 World Cup title was in 2007.",
+          "ml": "രോഹിത് ശർമ്മ ക്യാപ്റ്റൻ; ഇന്ത്യയുടെ ആദ്യ ടി20 ലോകകപ്പ് 2007-ൽ."
+        }
+      ],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "046-2026-M-A-049",
+      "number": 49,
+      "topic": "Current Affairs – Nobel Prize",
+      "question_ml": "2023 ലെ നോബേൽ സമ്മാനം നേടിയവരുമായി ബന്ധപ്പെട്ട ചില വസ്തുതകളാണ് താഴെ കൊടുത്തിട്ടുള്ളത്. ഇവയിൽ ശരിയായവ കണ്ടെത്തുക :",
+      "statements": [
+        "(i) യോൻ ഫോസ്സെ - സാഹിത്യം - നോർവീജിയൻ നാടകകൃത്ത്",
+        "(ii) നർഗ്ഗീസ് മൊഹമ്മദി - സമാധാനം - ബംഗ്ലാദേശ് മനുഷ്യാവകാശ പ്രവർത്തക",
+        "(iii) ക്ലൗഡിയ ഗോൾഡിൻ - സാമ്പത്തികശാസ്ത്രം - യു.എസ്. സാമ്പത്തിക ശാസ്ത്രജ്ഞ"
+      ],
+      "options": {
+        "A": "(i) ഉം (ii) ഉം",
+        "B": "(ii) ഉം (iii) ഉം",
+        "C": "(i) ഉം (iii) ഉം",
+        "D": "എല്ലാം ശരിയാണ്"
+      },
+      "answer": "C",
+      "deleted": false,
+      "explanation": {
+        "en": "(i) and (iii) are correct: Jon Fosse (Norway) won Literature and Claudia Goldin (USA) won Economics in 2023. (ii) is wrong: Peace laureate Narges Mohammadi is an Iranian human rights activist, not Bangladeshi.",
+        "ml": "(i), (iii) ശരി: 2023-ൽ സാഹിത്യം – യോൺ ഫോസ്സെ (നോർവേ), സാമ്പത്തികശാസ്ത്രം – ക്ലോഡിയ ഗോൾഡിൻ (യു.എസ്.). (ii) തെറ്റ്: സമാധാന നോബേൽ ജേതാവ് നർഗീസ് മുഹമ്മദി ഇറാനിയൻ മനുഷ്യാവകാശ പ്രവർത്തകയാണ്."
+      },
+      "facts": [
+        {
+          "en": "Bangladesh's Nobel laureate: Muhammad Yunus (Peace, 2006).",
+          "ml": "ബംഗ്ലാദേശിന്റെ നോബേൽ ജേതാവ്: മുഹമ്മദ് യൂനുസ് (സമാധാനം, 2006)."
+        },
+        {
+          "en": "Claudia Goldin was the third woman to win the Economics prize, and the first to win it alone.",
+          "ml": "സാമ്പത്തിക നോബേൽ ഒറ്റയ്ക്ക് നേടിയ ആദ്യ വനിത ക്ലോഡിയ ഗോൾഡിൻ."
+        }
+      ],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "046-2026-M-A-050",
+      "number": 50,
+      "topic": "International Organisations – G20",
+      "question_ml": "ലോകത്തെ വലിയ സാമ്പത്തിക ശക്തികളുടെ കൂട്ടായ്മയായ ജി20 യുമായി ബന്ധപ്പെട്ട പ്രസ്താവനകളിൽ ശരിയല്ലാത്തവ കണ്ടെത്തുക :",
+      "statements": [
+        "(i) ആസ്ഥാനമില്ല",
+        "(ii) അധ്യക്ഷസ്ഥാനം ഓരോ 5 വർഷം ഓരോ അംഗരാജ്യത്തിനും മാറിമാറിയെത്തും",
+        "(iii) ജി20 സംഘാടകരെ ഷെർപ എന്നാണ് വിളിക്കുക"
+      ],
+      "options": {
+        "A": "(ii) ഉം (iii) ഉം",
+        "B": "(i) ഉം (ii) ഉം",
+        "C": "(i) ഉം (iii) ഉം",
+        "D": "(i) ഉം (ii) ഉം (iii) ഉം"
+      },
+      "answer": "A",
+      "deleted": false,
+      "explanation": {
+        "en": "(i) is correct: the G20 has no permanent headquarters or secretariat. (ii) is wrong: the presidency rotates every year, not every 5 years. (iii) is wrong: Sherpas are the personal envoys of the leaders who negotiate on their behalf, not the 'organisers'.",
+        "ml": "(i) ശരി: ജി20-ക്ക് സ്ഥിരം ആസ്ഥാനമില്ല. (ii) തെറ്റ്: അധ്യക്ഷസ്ഥാനം ഓരോ വർഷവും മാറും. (iii) തെറ്റ്: രാഷ്ട്രത്തലവന്മാരുടെ പ്രതിനിധികളാണ് ഷെർപ്പകൾ, സംഘാടകരല്ല."
+      },
+      "facts": [
+        {
+          "en": "G20 formed in 1999; India held the presidency in 2023 (New Delhi summit), where the African Union became a permanent member.",
+          "ml": "ജി20 രൂപീകരണം 1999; 2023-ൽ ഇന്ത്യ അധ്യക്ഷത വഹിച്ചു (ന്യൂഡൽഹി ഉച്ചകോടി); ആഫ്രിക്കൻ യൂണിയൻ സ്ഥിരാംഗമായി."
+        }
+      ],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "046-2026-M-A-051",
+      "number": 51,
+      "topic": "Current Affairs – Operations",
+      "question_ml": "റഷ്യ - ഉക്രൈൻ സംഘർഷത്തിൽ കുടുങ്ങിപ്പോയ ഇന്ത്യക്കാരെ നാട്ടിലെത്തിക്കാൻ കേന്ദ്രസർക്കാർ ആരംഭിച്ച ദൗത്യം :",
+      "options": {
+        "A": "ഓപ്പറേഷൻ ഗംഗ",
+        "B": "ഓപ്പറേഷൻ ഗരുഡ",
+        "C": "സ്മൈൽ 75",
+        "D": "അഗ്നിപഥ്"
+      },
+      "answer": "A",
+      "deleted": false,
+      "explanation": {
+        "en": "Operation Ganga (February–March 2022) evacuated Indian citizens, mostly students, stranded in Ukraine through neighbouring countries such as Romania, Hungary, Poland and Slovakia.",
+        "ml": "ഓപ്പറേഷൻ ഗംഗ (2022 ഫെബ്രുവരി–മാർച്ച്): യുക്രൈനിൽ കുടുങ്ങിയ ഇന്ത്യക്കാരെ (കൂടുതലും വിദ്യാർത്ഥികൾ) റൊമാനിയ, ഹംഗറി, പോളണ്ട്, സ്ലോവാക്യ തുടങ്ങിയ അയൽരാജ്യങ്ങൾ വഴി നാട്ടിലെത്തിച്ചു."
+      },
+      "facts": [
+        {
+          "en": "SMILE-75: a Central scheme (Ministry of Social Justice) for rehabilitating people engaged in begging in 75 municipal corporations.",
+          "ml": "സ്മൈൽ-75: യാചകവൃത്തിയിൽ ഏർപ്പെട്ടവരുടെ പുനരധിവാസത്തിനായി 75 മുനിസിപ്പൽ കോർപ്പറേഷനുകളിൽ നടപ്പാക്കുന്ന കേന്ദ്ര പദ്ധതി (സാമൂഹികനീതി മന്ത്രാലയം)."
+        },
+        {
+          "en": "Agnipath (2022): short-term (4-year) recruitment scheme for the armed forces; recruits are called Agniveers.",
+          "ml": "അഗ്നിപഥ് (2022): സായുധസേനയിലേക്കുള്ള 4 വർഷത്തെ ഹ്രസ്വകാല നിയമന പദ്ധതി; നിയമിതർ അഗ്നിവീറുകൾ."
+        },
+        {
+          "en": "Other evacuations: Operation Kaveri (Sudan, 2023), Operation Ajay (Israel, 2023), Operation Devi Shakti (Afghanistan, 2021), Vande Bharat Mission (COVID-19, 2020).",
+          "ml": "മറ്റ് ഒഴിപ്പിക്കൽ ദൗത്യങ്ങൾ: ഓപ്പറേഷൻ കാവേരി (സുഡാൻ, 2023), ഓപ്പറേഷൻ അജയ് (ഇസ്രായേൽ, 2023), ഓപ്പറേഷൻ ദേവി ശക്തി (അഫ്ഗാനിസ്ഥാൻ, 2021), വന്ദേ ഭാരത് മിഷൻ (കോവിഡ്, 2020)."
+        }
+      ],
+      "memory_tip": {
+        "en": "Ukraine → Ganga.",
+        "ml": "യുക്രൈൻ → ഗംഗ."
+      },
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "046-2026-M-A-052",
+      "number": 52,
+      "topic": "Kerala – Disasters",
+      "question_ml": "കേരളത്തിൽ ഉരുൾപൊട്ടലുമായി ബന്ധപ്പെട്ട ശരിയല്ലാത്ത പ്രസ്താവനകൾ ഏതെല്ലാം?",
+      "statements": [
+        "(i) കേരളത്തിൽ ഉരുൾപൊട്ടൽ സാധ്യതയില്ലാത്ത ജില്ലയാണ് ആലപ്പുഴ",
+        "(ii) 2019 ഓഗസ്റ്റ് 8 ന് പാലക്കാട് ജില്ലയിലെ പുത്തുമലയിൽ ഉരുൾ പൊട്ടലുണ്ടായി",
+        "(iii) 2020 ഓഗസ്റ്റ് 6 ന് ഇടുക്കി ജില്ലയിലെ പെട്ടിമുടിയിൽ ഉരുൾ പൊട്ടലുണ്ടായി"
+      ],
+      "options": {
+        "A": "എല്ലാം ശരിയാണ്",
+        "B": "(i) മാത്രം",
+        "C": "(ii) മാത്രം",
+        "D": "(iii) മാത്രം"
+      },
+      "answer": "C",
+      "deleted": false,
+      "explanation": {
+        "en": "Statement (ii) is wrong: the Puthumala landslide of 8 August 2019 was in Wayanad district (Meppadi), not Palakkad. (i) and (iii) are correct.",
+        "ml": "(ii) തെറ്റാണ്: 2019 ഓഗസ്റ്റ് 8-ലെ പുത്തുമല ഉരുൾപൊട്ടൽ വയനാട് ജില്ലയിലാണ് (മേപ്പാടി), പാലക്കാട് അല്ല. (i), (iii) ശരി."
+      },
+      "facts": [
+        {
+          "en": "Alappuzha is the only Kerala district with no landslide-prone area (a low-lying coastal district).",
+          "ml": "ഉരുൾപൊട്ടൽ സാധ്യതയില്ലാത്ത കേരളത്തിലെ ഏക ജില്ല ആലപ്പുഴ (താഴ്ന്ന തീരദേശ ജില്ല)."
+        },
+        {
+          "en": "Kavalappara (Malappuram) landslide happened on the same day as Puthumala, 8 August 2019.",
+          "ml": "പുത്തുമല ഉരുൾപൊട്ടൽ ഉണ്ടായ അതേ ദിവസം (2019 ഓഗസ്റ്റ് 8) മലപ്പുറത്തെ കവളപ്പാറയിലും ഉരുൾപൊട്ടി."
+        },
+        {
+          "en": "Pettimudi (Munnar, Idukki), 6 August 2020: buried the line houses of tea-estate workers.",
+          "ml": "പെട്ടിമുടി (മൂന്നാർ, ഇടുക്കി), 2020 ഓഗസ്റ്റ് 6: തേയിലത്തോട്ടം തൊഴിലാളികളുടെ ലയങ്ങൾ മണ്ണിനടിയിലായി."
+        },
+        {
+          "en": "Mundakkai–Chooralmala (Wayanad), 30 July 2024: Kerala's deadliest landslide.",
+          "ml": "മുണ്ടക്കൈ–ചൂരൽമല (വയനാട്), 2024 ജൂലൈ 30: കേരളത്തിലെ ഏറ്റവും വലിയ ഉരുൾപൊട്ടൽ ദുരന്തം."
+        }
+      ],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "046-2026-M-A-053",
+      "number": 53,
+      "topic": "Science – Biology",
+      "question_ml": "ചുവടെ പറയുന്നവയിൽ കായികപ്രജനനം, ലൈംഗിക പ്രത്യുൽപാദനം എന്നീ രണ്ട് രീതിയിലും പുതിയ തൈകൾ ഉൽപാദിപ്പിക്കുന്ന സസ്യം ഏത്?",
+      "options": {
+        "A": "ഇലമുളച്ചി",
+        "B": "പപ്പായ",
+        "C": "മുരിങ്ങ",
+        "D": "ശീമപ്ലാവ്"
+      },
+      "answer": "C",
+      "deleted": false,
+      "explanation": {
+        "en": "Drumstick (muringa) can be grown both from stem cuttings (vegetative propagation) and from seeds (sexual reproduction).",
+        "ml": "മുരിങ്ങ കമ്പ് മുറിച്ചുനട്ടും (കായികപ്രജനനം) വിത്തു പാകിയും (ലൈംഗിക പ്രത്യുൽപാദനം) വളർത്താം."
+      },
+      "facts": [
+        {
+          "en": "Elamulachi (Bryophyllum) is propagated through buds on its leaves.",
+          "ml": "ഇലമുളച്ചി ഇലയിലെ മുകുളങ്ങൾ വഴി പ്രജനനം നടത്തുന്നു."
+        },
+        {
+          "en": "Papaya is normally grown from seeds.",
+          "ml": "പപ്പായ സാധാരണയായി വിത്തുവഴി വളർത്തുന്നു."
+        },
+        {
+          "en": "Breadfruit (sheemaplavu) is usually seedless and is propagated from root suckers/cuttings.",
+          "ml": "ശീമപ്ലാവിന് സാധാരണയായി വിത്തില്ല; വേരിൽ നിന്നുള്ള തൈകൾ വഴിയാണ് പ്രജനനം."
+        }
+      ],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "046-2026-M-A-054",
+      "number": 54,
+      "topic": "Science – Human Body",
+      "question_ml": "ദഹനരസങ്ങളുടെ ഉൽപാദനവുമായി ബന്ധപ്പെട്ട് ചുവടെ കൊടുത്തിരിക്കുന്നതിൽ ശരിയായ ജോഡികൾ ഏത്?",
+      "statements": [
+        "(i) കരൾ : പിത്തരസം",
+        "(ii) അന്നനാളം : ഹൈഡ്രോക്ലോറിക്കാസിഡ്",
+        "(iii) ആഗ്നേയഗ്രന്ഥി : ആഗ്നേയ രസം"
+      ],
+      "options": {
+        "A": "(i) ഉം (ii) ഉം ശരിയാണ്",
+        "B": "(i) ഉം (iii) ഉം ശരിയാണ്",
+        "C": "(i) മാത്രം ശരിയാണ്",
+        "D": "(ii) ഉം (iii) ഉം ശരിയാണ്"
+      },
+      "answer": "B",
+      "deleted": false,
+      "explanation": {
+        "en": "The liver produces bile and the pancreas produces pancreatic juice, so (i) and (iii) are correct. Hydrochloric acid is secreted by the stomach, not the oesophagus.",
+        "ml": "കരൾ പിത്തരസവും ആഗ്നേയഗ്രന്ഥി ആഗ്നേയരസവും ഉൽപാദിപ്പിക്കുന്നു; അതിനാൽ (i), (iii) ശരി. ഹൈഡ്രോക്ലോറിക് ആസിഡ് ഉൽപാദിപ്പിക്കുന്നത് ആമാശയമാണ്, അന്നനാളമല്ല."
+      },
+      "facts": [
+        {
+          "en": "Bile has no enzymes; it emulsifies fats. It is stored in the gall bladder.",
+          "ml": "പിത്തരസത്തിൽ എൻസൈമുകളില്ല; അത് കൊഴുപ്പിനെ എമൽസീകരിക്കുന്നു. പിത്താശയത്തിൽ സംഭരിക്കുന്നു."
+        },
+        {
+          "en": "The oesophagus secretes no digestive juice; food moves through it by peristalsis.",
+          "ml": "അന്നനാളം ദഹനരസം ഉൽപാദിപ്പിക്കുന്നില്ല; പെരിസ്റ്റാൾസിസ് വഴി ആഹാരം മുന്നോട്ട് നീങ്ങുന്നു."
+        },
+        {
+          "en": "The pancreas is both exocrine (pancreatic juice) and endocrine (insulin, glucagon).",
+          "ml": "ആഗ്നേയഗ്രന്ഥി ബഹിർസ്രാവിയും (ആഗ്നേയരസം) അന്തഃസ്രാവിയും (ഇൻസുലിൻ, ഗ്ലൂക്കഗോൺ) ആണ്."
+        }
+      ],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "046-2026-M-A-055",
+      "number": 55,
+      "topic": "Science – Nutrition",
+      "question_ml": "അസ്ഥികൾ കനം കുറഞ്ഞ് വളയുന്ന 'കണ' എന്ന രോഗം ഏത് വിറ്റാമിന്റെ കുറവ് മൂലമാണ് ഉണ്ടാകുന്നത്?",
+      "options": {
+        "A": "വിറ്റാമിൻ A",
+        "B": "വിറ്റാമിൻ B",
+        "C": "വിറ്റാമിൻ C",
+        "D": "വിറ്റാമിൻ D"
+      },
+      "answer": "D",
+      "deleted": false,
+      "explanation": {
+        "en": "Rickets (kana), in which bones become soft and bend, is caused by vitamin D deficiency. Vitamin D helps the body absorb calcium.",
+        "ml": "അസ്ഥികൾ ബലം കുറഞ്ഞ് വളയുന്ന കണ (റിക്കറ്റ്സ്) വിറ്റാമിൻ D-യുടെ കുറവുമൂലമാണ്. കാൽസ്യം ആഗിരണത്തിന് വിറ്റാമിൻ D ആവശ്യമാണ്."
+      },
+      "facts": [
+        {
+          "en": "Vitamin A deficiency: night blindness, xerophthalmia.",
+          "ml": "വിറ്റാമിൻ A കുറവ്: നിശാന്ധത, സീറോഫ്താൽമിയ."
+        },
+        {
+          "en": "Vitamin B1 deficiency: beriberi.",
+          "ml": "വിറ്റാമിൻ B1 കുറവ്: ബെറിബെറി."
+        },
+        {
+          "en": "Vitamin C deficiency: scurvy (bleeding gums).",
+          "ml": "വിറ്റാമിൻ C കുറവ്: സ്കർവി (മോണയിൽ രക്തസ്രാവം)."
+        },
+        {
+          "en": "In adults, vitamin D deficiency causes osteomalacia. Sunlight helps the skin make vitamin D.",
+          "ml": "മുതിർന്നവരിൽ വിറ്റാമിൻ D കുറവ് ഓസ്റ്റിയോമലേഷ്യ ഉണ്ടാക്കുന്നു. സൂര്യപ്രകാശത്തിന്റെ സഹായത്താൽ ത്വക്കിൽ വിറ്റാമിൻ D നിർമ്മിക്കപ്പെടുന്നു."
+        }
+      ],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "046-2026-M-A-056",
+      "number": 56,
+      "topic": "Science – Ecology",
+      "question_ml": "ചില ആഹാര ബന്ധങ്ങൾ ചുവടെ ചേർക്കുന്നു. ഇവയിൽ തെറ്റായത് കണ്ടെത്തുക :",
+      "options": {
+        "A": "പുല്ല് → ആട് → പുലി → പരുന്ത്",
+        "B": "പുല്ല് → പുൽച്ചാടി → മുയൽ → സിംഹം",
+        "C": "പുല്ല് → പുഴു → കോഴി → പാമ്പ്",
+        "D": "പുല്ല് → പുൽച്ചാടി → തവള → പാമ്പ്"
+      },
+      "answer": null,
+      "deleted": true,
+      "explanation": {
+        "en": "PSC deleted this question, probably because two chains are wrong: in (A) an eagle does not eat a leopard, and in (B) a rabbit (a herbivore) does not eat a grasshopper. Only (C) and (D) are valid food chains.",
+        "ml": "ഈ ചോദ്യം PSC റദ്ദാക്കി. രണ്ട് ആഹാരശൃംഖലകൾ തെറ്റായതാകാം കാരണം: (A)-ൽ പരുന്ത് പുലിയെ തിന്നുന്നില്ല; (B)-ൽ സസ്യഭുക്കായ മുയൽ പുൽച്ചാടിയെ തിന്നുന്നില്ല. (C), (D) മാത്രമാണ് ശരിയായ ആഹാരശൃംഖലകൾ."
+      },
+      "facts": [
+        {
+          "en": "A food chain starts with a producer (green plant), followed by herbivores (primary consumers) and then carnivores.",
+          "ml": "ആഹാരശൃംഖല ഉൽപാദകനിൽ (പച്ചസസ്യം) തുടങ്ങി സസ്യഭുക്കുകൾ (പ്രാഥമിക ഉപഭോക്താക്കൾ), തുടർന്ന് മാംസഭുക്കുകൾ എന്ന ക്രമത്തിലാണ്."
+        },
+        {
+          "en": "Grass → grasshopper → frog → snake is a classic correct food chain.",
+          "ml": "പുല്ല് → പുൽച്ചാടി → തവള → പാമ്പ് എന്നത് ശരിയായ ഒരു ആഹാരശൃംഖലയുടെ ഉദാഹരണമാണ്."
+        }
+      ],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "046-2026-M-A-057",
+      "number": 57,
+      "topic": "Kerala – Institutions",
+      "question_ml": "കേരള കാർഷിക സർവ്വകലാശാലയുടെ (KAU) ആസ്ഥാനമായ മണ്ണുത്തി ഏത് ജില്ലയിലാണ്?",
+      "options": {
+        "A": "തൃശ്ശൂർ",
+        "B": "തിരുവനന്തപുരം",
+        "C": "കാസർഗോഡ്",
+        "D": "വയനാട്"
+      },
+      "answer": "A",
+      "deleted": false,
+      "explanation": {
+        "en": "Mannuthy is in Thrissur district. Kerala Agricultural University (founded 1971) has its headquarters in Thrissur.",
+        "ml": "മണ്ണുത്തി തൃശ്ശൂർ ജില്ലയിലാണ്. കേരള കാർഷിക സർവ്വകലാശാലയുടെ (1971) ആസ്ഥാനം തൃശ്ശൂരിലാണ്."
+      },
+      "facts": [
+        {
+          "en": "KAU's main campus is at Vellanikkara, also in Thrissur district.",
+          "ml": "KAU-യുടെ പ്രധാന കാമ്പസ് വെള്ളാനിക്കരയിലാണ്; ഇതും തൃശ്ശൂർ ജില്ലയിൽ."
+        },
+        {
+          "en": "Kerala Veterinary and Animal Sciences University (KVASU) is headquartered at Pookode, Wayanad.",
+          "ml": "കേരള വെറ്ററിനറി ആൻഡ് അനിമൽ സയൻസസ് സർവ്വകലാശാലയുടെ ആസ്ഥാനം വയനാട്ടിലെ പൂക്കോടാണ്."
+        },
+        {
+          "en": "Central Plantation Crops Research Institute (CPCRI) is at Kasaragod.",
+          "ml": "കേന്ദ്ര തോട്ടവിള ഗവേഷണ കേന്ദ്രം (CPCRI) കാസർഗോഡിലാണ്."
+        }
+      ],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "046-2026-M-A-058",
+      "number": 58,
+      "topic": "Kerala – Agriculture",
+      "question_ml": "പവിത്ര, അന്നപൂർണ്ണ എന്നിവ ഏത് വിളയുടെ സങ്കരയിനം വിത്തുകളാണ്?",
+      "options": {
+        "A": "മുളക്",
+        "B": "പയർ",
+        "C": "നെല്ല്",
+        "D": "തെങ്ങ്"
+      },
+      "answer": "C",
+      "deleted": false,
+      "explanation": {
+        "en": "Pavithra and Annapoorna are improved rice (paddy) varieties developed in Kerala.",
+        "ml": "പവിത്ര, അന്നപൂർണ്ണ എന്നിവ കേരളത്തിൽ വികസിപ്പിച്ച നെല്ലിനങ്ങളാണ്."
+      },
+      "facts": [
+        {
+          "en": "Other rice varieties: Jyothi, Uma, Kanchana, Bhadra, Aswathy, Jaya.",
+          "ml": "മറ്റ് നെല്ലിനങ്ങൾ: ജ്യോതി, ഉമ, കാഞ്ചന, ഭദ്ര, അശ്വതി, ജയ."
+        },
+        {
+          "en": "Coconut hybrids: Lakshaganga, Keraganga, Anandaganga (T×D / D×T crosses).",
+          "ml": "തെങ്ങിന്റെ സങ്കരയിനങ്ങൾ: ലക്ഷഗംഗ, കേരഗംഗ, ആനന്ദഗംഗ."
+        },
+        {
+          "en": "The Rice Research Station of KAU is at Pattambi (Palakkad).",
+          "ml": "KAU-യുടെ നെല്ല് ഗവേഷണ കേന്ദ്രം പട്ടാമ്പിയിലാണ് (പാലക്കാട്)."
+        }
+      ],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "046-2026-M-A-059",
+      "number": 59,
+      "topic": "Kerala – Environment",
+      "question_ml": "കേരളത്തിൽ ഏത് വന്യജീവിയുടെ ആക്രമണത്തിലാണ് മനുഷ്യന് ഏറ്റവും കൂടുതൽ ജീവഹാനി നേരിട്ടിട്ടുള്ളത്?",
+      "options": {
+        "A": "കാട്ടാന",
+        "B": "പുള്ളിപ്പുലി",
+        "C": "കാട്ടുപന്നി",
+        "D": "കടുവ"
+      },
+      "answer": "A",
+      "deleted": false,
+      "explanation": {
+        "en": "Among these options, wild elephants cause the most human deaths in human–wildlife conflict in Kerala.",
+        "ml": "നൽകിയവയിൽ, കേരളത്തിൽ മനുഷ്യ–വന്യജീവി സംഘർഷത്തിൽ ഏറ്റവും കൂടുതൽ മരണങ്ങൾ കാട്ടാനയുടെ ആക്രമണത്തിലാണ്."
+      },
+      "facts": [
+        {
+          "en": "Snakebites actually cause more deaths in Kerala than any wild mammal, but snakes are not among the options.",
+          "ml": "യഥാർത്ഥത്തിൽ പാമ്പുകടിയേറ്റുള്ള മരണങ്ങളാണ് കൂടുതൽ; എന്നാൽ പാമ്പ് ഓപ്ഷനുകളിൽ ഇല്ല."
+        },
+        {
+          "en": "Wild boar mainly cause crop damage and road accidents; tiger attacks are mostly in Wayanad.",
+          "ml": "കാട്ടുപന്നി പ്രധാനമായും കൃഷിനാശവും വാഹനാപകടങ്ങളും ഉണ്ടാക്കുന്നു; കടുവ ആക്രമണങ്ങൾ കൂടുതലും വയനാട്ടിൽ."
+        }
+      ],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "046-2026-M-A-060",
+      "number": 60,
+      "topic": "Current Affairs – Persons",
+      "question_ml": "ആഗോള കത്തോലിക്കാസഭയുടെ ഇപ്പോഴത്തെ തലവൻ :",
+      "options": {
+        "A": "ഫ്രാൻസിസ്",
+        "B": "ലിയോ പതിനാലാമൻ",
+        "C": "ബെനഡിക്റ്റ് പതിനാറാമൻ",
+        "D": "ജോൺ പോൾ രണ്ടാമൻ"
+      },
+      "answer": "B",
+      "deleted": false,
+      "explanation": {
+        "en": "Pope Leo XIV (Robert Francis Prevost) was elected on 8 May 2025 after Pope Francis died on 21 April 2025. He is the first pope from the United States.",
+        "ml": "2025 ഏപ്രിൽ 21-ന് ഫ്രാൻസിസ് മാർപ്പാപ്പ അന്തരിച്ചതിനെ തുടർന്ന് 2025 മേയ് 8-ന് ലിയോ പതിനാലാമൻ (റോബർട്ട് ഫ്രാൻസിസ് പ്രെവോസ്റ്റ്) മാർപ്പാപ്പയായി. അമേരിക്കയിൽ നിന്നുള്ള ആദ്യ മാർപ്പാപ്പ."
+      },
+      "facts": [
+        {
+          "en": "Pope Francis (Jorge Mario Bergoglio, Argentina): pope 2013–2025, first from Latin America.",
+          "ml": "ഫ്രാൻസിസ് മാർപ്പാപ്പ (ഹോർഹെ മരിയോ ബെർഗോളിയോ, അർജന്റീന): 2013–2025; ലാറ്റിൻ അമേരിക്കയിൽ നിന്നുള്ള ആദ്യ മാർപ്പാപ്പ."
+        },
+        {
+          "en": "Benedict XVI resigned in 2013 and died on 31 December 2022.",
+          "ml": "ബെനഡിക്റ്റ് പതിനാറാമൻ 2013-ൽ സ്ഥാനമൊഴിഞ്ഞു; 2022 ഡിസംബർ 31-ന് അന്തരിച്ചു."
+        },
+        {
+          "en": "John Paul II (Poland) was pope from 1978 to 2005.",
+          "ml": "ജോൺ പോൾ രണ്ടാമൻ (പോളണ്ട്): 1978–2005."
+        }
+      ],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "needs_check",
+      "current": {
+        "en": "Still valid: Pope Leo XIV (elected 8 May 2025) remains head of the Catholic Church.",
+        "ml": "ഇപ്പോഴും ശരി: ലിയോ പതിനാലാമൻ മാർപ്പാപ്പ (2025 മേയ് 8-ന് തെരഞ്ഞെടുക്കപ്പെട്ടു) തന്നെയാണ് കത്തോലിക്കാസഭയുടെ തലവൻ.",
+        "as_of": "2026-12-10",
+        "changed": false,
+        "source_url": "https://www.vatican.va/content/leo-xiv/en/biography.html"
+      }
+    },
+    {
+      "id": "046-2026-M-A-061",
+      "number": 61,
+      "topic": "Current Affairs – Defence",
+      "question_ml": "ജമ്മു-കാശ്മീരിലെ പഹൽഗാമിൽ തീവ്രവാദികൾ നടത്തിയ ആക്രമണത്തിന് എതിരായി ഇന്ത്യൻ സൈന്യം നടത്തിയ മിലിട്ടറി ഓപ്പറേഷന്റെ പേര് :",
+      "options": {
+        "A": "ഓപ്പറേഷൻ ബ്ലൂസ്റ്റാർ",
+        "B": "ഓപ്പറേഷൻ മേഘദൂത്",
+        "C": "ഓപ്പറേഷൻ വിജയ്",
+        "D": "ഓപ്പറേഷൻ സിന്ദൂർ"
+      },
+      "answer": "D",
+      "deleted": false,
+      "explanation": {
+        "en": "After the terrorist attack at Pahalgam on 22 April 2025, India launched Operation Sindoor on 7 May 2025, striking terror camps in Pakistan and Pakistan-occupied Kashmir.",
+        "ml": "2025 ഏപ്രിൽ 22-ലെ പഹൽഗാം ഭീകരാക്രമണത്തിന് മറുപടിയായി 2025 മേയ് 7-ന് ഇന്ത്യ ഓപ്പറേഷൻ സിന്ദൂർ ആരംഭിച്ചു; പാകിസ്ഥാനിലെയും പാക് അധീന കാശ്മീരിലെയും ഭീകരകേന്ദ്രങ്ങൾ ആക്രമിച്ചു."
+      },
+      "facts": [
+        {
+          "en": "Operation Blue Star (1984): army action at the Golden Temple, Amritsar.",
+          "ml": "ഓപ്പറേഷൻ ബ്ലൂസ്റ്റാർ (1984): അമൃത്സറിലെ സുവർണ്ണക്ഷേത്രത്തിലെ സൈനിക നടപടി."
+        },
+        {
+          "en": "Operation Meghdoot (1984): India secured the Siachen Glacier.",
+          "ml": "ഓപ്പറേഷൻ മേഘദൂത് (1984): സിയാച്ചിൻ ഹിമാനി ഇന്ത്യ നിയന്ത്രണത്തിലാക്കി."
+        },
+        {
+          "en": "Operation Vijay: Kargil War (1999); also the name of the 1961 liberation of Goa.",
+          "ml": "ഓപ്പറേഷൻ വിജയ്: കാർഗിൽ യുദ്ധം (1999); 1961-ലെ ഗോവ വിമോചനത്തിനും ഇതേ പേര്."
+        }
+      ],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "046-2026-M-A-062",
+      "number": 62,
+      "topic": "Science – Chemistry",
+      "question_ml": "അലൂമിനിയത്തിന്റെ അയിരേത്?",
+      "options": {
+        "A": "ബോക്സൈറ്റ്",
+        "B": "ഹേമറ്റൈറ്റ്",
+        "C": "കലാമിൻ",
+        "D": "മാഗ്നറ്റൈറ്റ്"
+      },
+      "answer": "A",
+      "deleted": false,
+      "explanation": {
+        "en": "Bauxite is the main ore of aluminium.",
+        "ml": "അലൂമിനിയത്തിന്റെ പ്രധാന അയിര് ബോക്സൈറ്റ് ആണ്."
+      },
+      "facts": [
+        {
+          "en": "Haematite and magnetite are ores of iron.",
+          "ml": "ഹേമറ്റൈറ്റ്, മാഗ്നറ്റൈറ്റ് എന്നിവ ഇരുമ്പിന്റെ അയിരുകളാണ്."
+        },
+        {
+          "en": "Calamine is an ore of zinc.",
+          "ml": "കലാമിൻ സിങ്കിന്റെ അയിരാണ്."
+        },
+        {
+          "en": "Aluminium is the most abundant metal in the Earth's crust.",
+          "ml": "ഭൂവൽക്കത്തിൽ ഏറ്റവും കൂടുതലുള്ള ലോഹം അലൂമിനിയം."
+        }
+      ],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "046-2026-M-A-063",
+      "number": 63,
+      "topic": "Science – Physics",
+      "question_ml": "പ്രകാശം കൂടുതൽ വേഗത്തിൽ സഞ്ചരിക്കുന്ന മാധ്യമം ഏത്?",
+      "options": {
+        "A": "ഗ്ലാസ്സ്",
+        "B": "ജലം",
+        "C": "ശൂന്യത",
+        "D": "വജ്രം"
+      },
+      "answer": "C",
+      "deleted": false,
+      "explanation": {
+        "en": "Light is fastest in a vacuum, about 3 × 10^8 m/s. It slows down in any material medium.",
+        "ml": "പ്രകാശത്തിന് ഏറ്റവും കൂടുതൽ വേഗത ശൂന്യതയിലാണ് (ഏകദേശം 3 × 10^8 m/s). മറ്റ് മാധ്യമങ്ങളിൽ വേഗത കുറയുന്നു."
+      },
+      "facts": [
+        {
+          "en": "Diamond has a high refractive index (about 2.42), so light is slowest in it among these.",
+          "ml": "വജ്രത്തിന്റെ അപവർത്തനാങ്കം ഏകദേശം 2.42; നൽകിയവയിൽ പ്രകാശവേഗത ഏറ്റവും കുറവ് വജ്രത്തിൽ."
+        },
+        {
+          "en": "Refractive index: water about 1.33, glass about 1.5.",
+          "ml": "അപവർത്തനാങ്കം: ജലം ഏകദേശം 1.33, ഗ്ലാസ് ഏകദേശം 1.5."
+        },
+        {
+          "en": "Sound, unlike light, cannot travel through a vacuum.",
+          "ml": "പ്രകാശത്തിൽ നിന്ന് വ്യത്യസ്തമായി ശബ്ദത്തിന് ശൂന്യതയിലൂടെ സഞ്ചരിക്കാനാവില്ല."
+        }
+      ],
+      "memory_tip": {
+        "en": "Higher refractive index = slower light.",
+        "ml": "അപവർത്തനാങ്കം കൂടുമ്പോൾ പ്രകാശവേഗത കുറയും."
+      },
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "046-2026-M-A-064",
+      "number": 64,
+      "topic": "Science – Chemistry",
+      "question_ml": "അഗ്നിശമനികളിൽ ഉപയോഗിക്കുന്ന വാതകം ഏത്?",
+      "options": {
+        "A": "ഹൈഡ്രജൻ",
+        "B": "കാർബൺ ഡൈ ഓക്സൈഡ്",
+        "C": "ഓക്സിജൻ",
+        "D": "മീഥെയ്ൻ"
+      },
+      "answer": "B",
+      "deleted": false,
+      "explanation": {
+        "en": "Carbon dioxide does not burn or support burning and is heavier than air, so it blankets the fire and cuts off oxygen. It is used in fire extinguishers.",
+        "ml": "കാർബൺ ഡൈ ഓക്സൈഡ് കത്തുകയോ കത്താൻ സഹായിക്കുകയോ ചെയ്യില്ല; വായുവിനേക്കാൾ ഭാരമുള്ളതിനാൽ തീയെ മൂടി ഓക്സിജൻ തടയുന്നു. അതിനാൽ അഗ്നിശമനികളിൽ ഉപയോഗിക്കുന്നു."
+      },
+      "facts": [
+        {
+          "en": "Hydrogen is highly flammable and burns with a pop sound.",
+          "ml": "ഹൈഡ്രജൻ എളുപ്പം കത്തുന്ന വാതകമാണ്."
+        },
+        {
+          "en": "Oxygen supports combustion.",
+          "ml": "ഓക്സിജൻ ജ്വലനത്തെ സഹായിക്കുന്നു."
+        },
+        {
+          "en": "Methane is the main component of natural gas (CNG) and biogas.",
+          "ml": "പ്രകൃതിവാതകത്തിന്റെയും (CNG) ബയോഗ്യാസിന്റെയും പ്രധാന ഘടകം മീഥെയ്ൻ."
+        }
+      ],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "046-2026-M-A-065",
+      "number": 65,
+      "topic": "Science – Physics",
+      "question_ml": "ശബ്ദ തീവ്രത അളക്കുന്നത് ഏത് യൂണിറ്റിലാണ്?",
+      "options": {
+        "A": "ഹെർട്സ്",
+        "B": "വാട്ട്",
+        "C": "ഡെസിബെൽ",
+        "D": "ആംപിയർ"
+      },
+      "answer": "C",
+      "deleted": false,
+      "explanation": {
+        "en": "The intensity (loudness) level of sound is measured in decibels (dB).",
+        "ml": "ശബ്ദതീവ്രത അളക്കുന്ന യൂണിറ്റ് ഡെസിബെൽ (dB)."
+      },
+      "facts": [
+        {
+          "en": "Hertz: unit of frequency.",
+          "ml": "ഹെർട്സ്: ആവൃത്തിയുടെ യൂണിറ്റ്."
+        },
+        {
+          "en": "Watt: unit of power.",
+          "ml": "വാട്ട്: പവറിന്റെ യൂണിറ്റ്."
+        },
+        {
+          "en": "Ampere: unit of electric current.",
+          "ml": "ആംപിയർ: വൈദ്യുതപ്രവാഹത്തിന്റെ യൂണിറ്റ്."
+        }
+      ],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "046-2026-M-A-066",
+      "number": 66,
+      "topic": "Science – Physics",
+      "question_ml": "വൈദ്യുതി ഉത്പാദിപ്പിക്കാനായി നിർമ്മിച്ച ഡാമുകളിലെ റിസർവോയറുകളിൽ ജലം സംഭരിച്ചു നിർത്തിയിരിക്കുന്നു. ഈ സംഭരണിയിലെ ജലത്തിലെ ഊർജ്ജം ഏത്?",
+      "options": {
+        "A": "ഗതികോർജ്ജം",
+        "B": "യാന്ത്രികോർജ്ജം",
+        "C": "ഇതൊന്നുമല്ല",
+        "D": "സ്ഥിതികോർജ്ജം"
+      },
+      "answer": "D",
+      "deleted": false,
+      "explanation": {
+        "en": "Water stored at a height in a reservoir has potential energy because of its position. When it flows down, this becomes kinetic energy, which turns the turbine to produce electricity.",
+        "ml": "ഉയരത്തിൽ സംഭരിച്ച ജലത്തിന് സ്ഥാനം കാരണം സ്ഥിതികോർജ്ജമുണ്ട്. താഴേക്ക് ഒഴുകുമ്പോൾ ഇത് ഗതികോർജ്ജമായി മാറി ടർബൈൻ കറക്കി വൈദ്യുതി ഉണ്ടാക്കുന്നു."
+      },
+      "facts": [
+        {
+          "en": "Kinetic energy is energy due to motion: KE = ½mv².",
+          "ml": "ചലനം മൂലമുള്ള ഊർജ്ജമാണ് ഗതികോർജ്ജം: KE = ½mv²."
+        },
+        {
+          "en": "Potential energy due to height: PE = mgh.",
+          "ml": "ഉയരം മൂലമുള്ള സ്ഥിതികോർജ്ജം: PE = mgh."
+        },
+        {
+          "en": "Mechanical energy is the sum of kinetic and potential energy.",
+          "ml": "ഗതികോർജ്ജവും സ്ഥിതികോർജ്ജവും ചേർന്നതാണ് യാന്ത്രികോർജ്ജം."
+        }
+      ],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "046-2026-M-A-067",
+      "number": 67,
+      "topic": "Science – Human Body",
+      "question_ml": "നാം കഴിച്ച ഭക്ഷണത്തിന്റെ ദഹനം പൂർത്തിയാകുന്നത് __________ ൽ വച്ചാണ്. അവയവം തിരിച്ചറിയുക.",
+      "options": {
+        "A": "ആമാശയം",
+        "B": "ചെറുകുടൽ",
+        "C": "വൻകുടൽ",
+        "D": "മലാശയം"
+      },
+      "answer": "B",
+      "deleted": false,
+      "explanation": {
+        "en": "Digestion is completed in the small intestine, where intestinal juice, bile and pancreatic juice act. Digested food is absorbed through the villi.",
+        "ml": "ദഹനം പൂർത്തിയാകുന്നത് ചെറുകുടലിലാണ്; ഇവിടെ ആന്ത്രരസം, പിത്തരസം, ആഗ്നേയരസം എന്നിവ പ്രവർത്തിക്കുന്നു. വില്ലികൾ വഴി പോഷകങ്ങൾ ആഗിരണം ചെയ്യപ്പെടുന്നു."
+      },
+      "facts": [
+        {
+          "en": "Stomach: protein digestion begins with pepsin and HCl.",
+          "ml": "ആമാശയം: പെപ്സിൻ, HCl എന്നിവയുടെ സഹായത്തോടെ പ്രോട്ടീൻ ദഹനം തുടങ്ങുന്നു."
+        },
+        {
+          "en": "Large intestine: absorbs water and salts.",
+          "ml": "വൻകുടൽ: ജലവും ലവണങ്ങളും ആഗിരണം ചെയ്യുന്നു."
+        },
+        {
+          "en": "Rectum: stores faeces before it is passed out.",
+          "ml": "മലാശയം: മലം പുറന്തള്ളുന്നതിന് മുമ്പ് സംഭരിക്കുന്നു."
+        }
+      ],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "046-2026-M-A-068",
+      "number": 68,
+      "topic": "Science – Health",
+      "question_ml": "രക്തത്തിലെ ഗ്ലൂക്കോസിന്റെ അളവ് കൂടുന്നതാണ് പ്രമേഹം. രക്തത്തിലെ ഗ്ലൂക്കോസിന്റെ സാധാരണ അളവ് എത്ര?",
+      "options": {
+        "A": "80-100 mg/100 ml",
+        "B": "90-110 mg/100 ml",
+        "C": "70-120 mg/100 ml",
+        "D": "70-110 mg/100 ml"
+      },
+      "answer": "D",
+      "deleted": false,
+      "explanation": {
+        "en": "School textbooks give the normal (fasting) blood glucose level as 70–110 mg per 100 ml of blood.",
+        "ml": "പാഠപുസ്തകങ്ങൾ പ്രകാരം രക്തത്തിലെ ഗ്ലൂക്കോസിന്റെ സാധാരണ അളവ് (ഉപവാസാവസ്ഥയിൽ) 100 ml-ൽ 70–110 mg ആണ്."
+      },
+      "facts": [
+        {
+          "en": "Insulin from the pancreas lowers blood glucose; glucagon raises it.",
+          "ml": "ആഗ്നേയഗ്രന്ഥിയിലെ ഇൻസുലിൻ രക്തത്തിലെ ഗ്ലൂക്കോസ് കുറയ്ക്കുന്നു; ഗ്ലൂക്കഗോൺ കൂട്ടുന്നു."
+        },
+        {
+          "en": "mg/100 ml is the same as mg/dl.",
+          "ml": "mg/100 ml എന്നത് mg/dl തന്നെ."
+        }
+      ],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "046-2026-M-A-069",
+      "number": 69,
+      "topic": "Kerala – Welfare Schemes",
+      "question_ml": "സ്ത്രീ സുരക്ഷ ലക്ഷ്യമാക്കി കേരള സർക്കാർ നടപ്പിലാക്കി വരുന്ന പദ്ധതിയാണ് :",
+      "options": {
+        "A": "നിർഭയ",
+        "B": "ആശ്രയ",
+        "C": "ഉഷസ്സ്",
+        "D": "കനിവ്"
+      },
+      "answer": "A",
+      "deleted": false,
+      "explanation": {
+        "en": "Nirbhaya is the Kerala government's programme for the safety of women and children, especially against sexual violence and trafficking.",
+        "ml": "സ്ത്രീകളുടെയും കുട്ടികളുടെയും സുരക്ഷയ്ക്കായി, പ്രത്യേകിച്ച് ലൈംഗികാതിക്രമങ്ങൾക്കും മനുഷ്യക്കടത്തിനും എതിരെ, കേരള സർക്കാർ നടപ്പിലാക്കുന്ന പദ്ധതിയാണ് നിർഭയ."
+      },
+      "facts": [
+        {
+          "en": "Ashraya: Kudumbashree's scheme to identify and rehabilitate destitute families.",
+          "ml": "ആശ്രയ: അഗതി കുടുംബങ്ങളെ കണ്ടെത്തി പുനരധിവസിപ്പിക്കുന്ന കുടുംബശ്രീ പദ്ധതി."
+        },
+        {
+          "en": "Kaniv 108: Kerala's emergency ambulance service.",
+          "ml": "കനിവ് 108: കേരളത്തിന്റെ അടിയന്തര ആംബുലൻസ് സേവനം."
+        }
+      ],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "046-2026-M-A-070",
+      "number": 70,
+      "topic": "Science – Diseases",
+      "question_ml": "നല്കിയിരിക്കുന്നവയിൽ വായുജന്യരോഗങ്ങൾ ഏതെല്ലാം?\nകോളറ, ചിക്കുൻ ഗുനിയ, ചിക്കൻപോക്സ്, ക്ഷയം",
+      "options": {
+        "A": "കോളറ, ചിക്കുൻ ഗുനിയ",
+        "B": "ക്ഷയം, കോളറ",
+        "C": "ക്ഷയം, ചിക്കുൻ ഗുനിയ",
+        "D": "ക്ഷയം, ചിക്കൻപോക്സ്"
+      },
+      "answer": "D",
+      "deleted": false,
+      "explanation": {
+        "en": "Tuberculosis and chickenpox spread through the air (droplets from coughing, sneezing).",
+        "ml": "ക്ഷയവും ചിക്കൻപോക്സും വായുവിലൂടെ (ചുമ, തുമ്മൽ എന്നിവയിലൂടെയുള്ള കണികകൾ) പകരുന്നു."
+      },
+      "facts": [
+        {
+          "en": "Cholera: water-borne, caused by the bacterium Vibrio cholerae.",
+          "ml": "കോളറ: ജലജന്യം; വിബ്രിയോ കോളറെ ബാക്ടീരിയ."
+        },
+        {
+          "en": "Chikungunya: viral, spread by Aedes mosquitoes.",
+          "ml": "ചിക്കുൻഗുനിയ: വൈറസ് രോഗം; ഈഡിസ് കൊതുകുകൾ പരത്തുന്നു."
+        },
+        {
+          "en": "TB: bacterium Mycobacterium tuberculosis; chickenpox: Varicella-zoster virus.",
+          "ml": "ക്ഷയം: മൈക്കോബാക്ടീരിയം ട്യൂബർകുലോസിസ് ബാക്ടീരിയ; ചിക്കൻപോക്സ്: വാരിസെല്ല-സോസ്റ്റർ വൈറസ്."
+        }
+      ],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "046-2026-M-A-071",
+      "number": 71,
+      "topic": "Science – Diseases",
+      "question_ml": "എയ്ഡ്സ്/HIV ബാധയുമായി ബന്ധപ്പെട്ടു നല്കിയിരിക്കുന്ന പ്രസ്താവനകൾ പരിശോധിച്ച് അവയിൽ നിന്നും തെറ്റായവ കണ്ടെത്തുക :",
+      "statements": [
+        "(i) എച്ച്.ഐ.വി. ബാധിതരുമായുള്ള ലൈംഗികബന്ധം എച്ച്.ഐ.വി. പകരാനിടയാക്കുന്നു",
+        "(ii) ഒരുമിച്ച് എച്ച്.ഐ.വി. ബാധിതരുമായി താമസിച്ചാലും, ഭക്ഷണം പങ്കിട്ടാലും എച്ച്.ഐ.വി. ബാധ ഉണ്ടാവാം",
+        "(iii) ഹസ്തദാനം, ചുമ, തുമ്മൽ, ശൗചാലയങ്ങൾ പങ്കിടൽ എന്നിവയിലൂടെയും എച്ച്.ഐ.വി. പകരാം",
+        "(iv) എച്ച്.ഐ.വി. ബാധിതരുപയോഗിച്ച സൂചി, സിറിഞ്ച് എന്നിവ ഉപയോഗിക്കുന്നതിലൂടെ രോഗ പകർച്ചയുണ്ടാവാം"
+      ],
+      "options": {
+        "A": "(i), (iii)",
+        "B": "(ii), (iii)",
+        "C": "(i), (iv)",
+        "D": "(iii), (iv)"
+      },
+      "answer": "B",
+      "deleted": false,
+      "explanation": {
+        "en": "HIV does not spread through living together, sharing food, shaking hands, kissing, sneezing or sharing toilets. So (ii) and (iii) are wrong. It spreads through sexual contact and shared needles/syringes, so (i) and (iv) are correct.",
+        "ml": "ഒരുമിച്ച് താമസിക്കുക, ഭക്ഷണം പങ്കിടുക, ഹസ്തദാനം, ചുംബനം, തുമ്മൽ, ശൗചാലയം പങ്കിടൽ എന്നിവയിലൂടെ HIV പകരില്ല. അതിനാൽ (ii), (iii) തെറ്റ്. ലൈംഗികബന്ധം, സൂചി/സിറിഞ്ച് പങ്കിടൽ എന്നിവയിലൂടെ പകരും; (i), (iv) ശരി."
+      },
+      "facts": [
+        {
+          "en": "HIV also spreads through infected blood transfusion and from mother to child.",
+          "ml": "രോഗബാധിതമായ രക്തം സ്വീകരിക്കുന്നതിലൂടെയും അമ്മയിൽ നിന്ന് കുഞ്ഞിലേക്കും HIV പകരാം."
+        },
+        {
+          "en": "HIV attacks T-helper (CD4) cells of the immune system. ELISA is a screening test; Western blot is a confirmatory test.",
+          "ml": "HIV പ്രതിരോധവ്യവസ്ഥയിലെ T-ഹെൽപ്പർ (CD4) കോശങ്ങളെ ആക്രമിക്കുന്നു. ELISA പ്രാഥമിക പരിശോധന; വെസ്റ്റേൺ ബ്ലോട്ട് സ്ഥിരീകരണ പരിശോധന."
+        },
+        {
+          "en": "World AIDS Day: 1 December.",
+          "ml": "ലോക എയ്ഡ്സ് ദിനം: ഡിസംബർ 1."
+        }
+      ],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "046-2026-M-A-072",
+      "number": 72,
+      "topic": "Science – Diseases",
+      "question_ml": "വവ്വാലുകളിൽ നിന്നും മനുഷ്യരിലേക്ക് പകരാവുന്ന ഒരു രോഗം :",
+      "options": {
+        "A": "നിപ",
+        "B": "പ്ലേഗ്",
+        "C": "ഒമിക്രോൺ",
+        "D": "കാൻസർ"
+      },
+      "answer": "A",
+      "deleted": false,
+      "explanation": {
+        "en": "Nipah virus spreads from fruit bats (Pteropus) to humans, for example through fruits contaminated by bats. Kerala's first outbreak was in Kozhikode in 2018.",
+        "ml": "നിപ വൈറസ് പഴംതീനി വവ്വാലുകളിൽ (ടെറോപസ്) നിന്ന് മനുഷ്യരിലേക്ക് പകരുന്നു; ഉദാ: വവ്വാൽ കടിച്ച പഴങ്ങൾ. കേരളത്തിൽ ആദ്യം 2018-ൽ കോഴിക്കോട്ട്."
+      },
+      "facts": [
+        {
+          "en": "Plague: caused by Yersinia pestis, spread by rat fleas.",
+          "ml": "പ്ലേഗ്: യെഴ്സീനിയ പെസ്റ്റിസ് ബാക്ടീരിയ; എലിച്ചെള്ള് വഴി പകരുന്നു."
+        },
+        {
+          "en": "Omicron: a variant of the COVID-19 virus (SARS-CoV-2).",
+          "ml": "ഒമിക്രോൺ: കോവിഡ്-19 വൈറസിന്റെ (SARS-CoV-2) ഒരു വകഭേദം."
+        },
+        {
+          "en": "Cancer is not an infectious disease.",
+          "ml": "കാൻസർ പകർച്ചവ്യാധിയല്ല."
+        }
+      ],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "046-2026-M-A-073",
+      "number": 73,
+      "topic": "Kerala – Health Schemes",
+      "question_ml": "കുഷ്ഠ രോഗം കുട്ടികളിൽ രോഗാരംഭത്തിൽ തന്നെ കണ്ടെത്തി രോഗനിവാരണം വരുത്തുക എന്ന ലക്ഷ്യത്തോടുകൂടി ആരംഭിച്ച സർക്കാർ പദ്ധതിയാണ് :",
+      "options": {
+        "A": "വിമുക്തി",
+        "B": "സാന്ത്വനം",
+        "C": "കാരുണ്യ",
+        "D": "ബാലമിത്ര"
+      },
+      "answer": "D",
+      "deleted": false,
+      "explanation": {
+        "en": "Balamithra is the Kerala health department's programme to detect leprosy early in children and treat it.",
+        "ml": "കുട്ടികളിലെ കുഷ്ഠരോഗം നേരത്തേ കണ്ടെത്തി ചികിത്സിക്കാനുള്ള കേരള ആരോഗ്യവകുപ്പിന്റെ പദ്ധതിയാണ് ബാലമിത്ര."
+      },
+      "facts": [
+        {
+          "en": "Vimukthi: Kerala State Mission against drug and alcohol abuse (Excise Department).",
+          "ml": "വിമുക്തി: ലഹരിവിരുദ്ധ കേരള സംസ്ഥാന മിഷൻ (എക്സൈസ് വകുപ്പ്)."
+        },
+        {
+          "en": "Karunya: Karunya Benevolent Fund / Karunya Arogya Suraksha Padhathi for treatment aid.",
+          "ml": "കാരുണ്യ: ചികിത്സാസഹായത്തിനുള്ള കാരുണ്യ ബെനവലന്റ് ഫണ്ട് / കാരുണ്യ ആരോഗ്യ സുരക്ഷാ പദ്ധതി."
+        },
+        {
+          "en": "Leprosy is caused by Mycobacterium leprae; Ashwamedham is Kerala's leprosy case-detection campaign.",
+          "ml": "കുഷ്ഠരോഗത്തിന് കാരണം മൈക്കോബാക്ടീരിയം ലെപ്രെ; കുഷ്ഠരോഗം കണ്ടെത്താനുള്ള കേരളത്തിന്റെ ക്യാമ്പയിനാണ് അശ്വമേധം."
+        }
+      ],
+      "memory_tip": {
+        "en": "Bala (child) + mithra (friend) = for children.",
+        "ml": "ബാല (കുട്ടി) + മിത്ര = കുട്ടികൾക്കായുള്ള പദ്ധതി."
+      },
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "046-2026-M-A-074",
+      "number": 74,
+      "topic": "Science – Nutrition",
+      "question_ml": "നമുക്ക് വിവിധ പ്രവർത്തനങ്ങളിൽ ഏർപ്പെടുന്നതിനാവശ്യമായ ഊർജ്ജം ഭക്ഷണത്തിലെ പോഷകഘടകമായ ധാന്യത്തിൽ നിന്നാണ് ലഭിക്കുന്നത്. കൂടുതൽ ധാന്യകമടങ്ങിയിട്ടുള്ള ഭക്ഷ്യവസ്തുക്കളാണ് :",
+      "options": {
+        "A": "അരി, ഗോതമ്പ്, കപ്പ",
+        "B": "കപ്പ, മത്സ്യം, എണ്ണകൾ",
+        "C": "പഴങ്ങൾ, പച്ചക്കറികൾ",
+        "D": "പാൽ, പാലുല്പന്നങ്ങൾ"
+      },
+      "answer": "A",
+      "deleted": false,
+      "explanation": {
+        "en": "The question means carbohydrates (ധാന്യകം), the main energy-giving nutrient. Rice, wheat and tapioca are rich in carbohydrates (starch).",
+        "ml": "ഊർജ്ജം നൽകുന്ന പ്രധാന പോഷകഘടകം ധാന്യകം (കാർബോഹൈഡ്രേറ്റ്) ആണ്. അരി, ഗോതമ്പ്, കപ്പ എന്നിവയിൽ ധാന്യകം (അന്നജം) കൂടുതലാണ്."
+      },
+      "facts": [
+        {
+          "en": "Fish is rich in protein; oils are fats.",
+          "ml": "മത്സ്യത്തിൽ മാംസ്യം കൂടുതൽ; എണ്ണകൾ കൊഴുപ്പാണ്."
+        },
+        {
+          "en": "Fruits and vegetables are rich in vitamins, minerals and fibre.",
+          "ml": "പഴങ്ങളിലും പച്ചക്കറികളിലും ജീവകങ്ങൾ, ധാതുക്കൾ, നാരുകൾ എന്നിവ കൂടുതൽ."
+        },
+        {
+          "en": "Milk is rich in protein and calcium.",
+          "ml": "പാലിൽ മാംസ്യവും കാൽസ്യവും കൂടുതൽ."
+        }
+      ],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "046-2026-M-A-075",
+      "number": 75,
+      "topic": "Science – Diseases",
+      "question_ml": "കോവിഡ്-19-മായി ബന്ധപ്പെട്ട പ്രസ്താവനകൾ പരിശോധിച്ച് ശരിയായവ തിരഞ്ഞെടുക്കുക :",
+      "statements": [
+        "(i) കോവിഡ് 19-ന് കാരണം കൊറോണ വൈറസാണ്",
+        "(ii) കോവിഷീൽഡ്, കോവാക്സിൻ എന്നീ വാക്സിനുകൾ ഈ രോഗത്തിനെ തിരായി/രോഗം വരുന്നത് തടയാനുപയോഗിച്ച വാക്സിനുകളാണ്",
+        "(iii) കോവിഡുമായി ബന്ധപ്പെട്ട പരിശോധനയാണ് ആർ.ടി.പി.സി.ആർ.",
+        "(iv) കോവിഡ്-19 - പകർച്ചവ്യാധിയല്ല"
+      ],
+      "options": {
+        "A": "(i), (ii), (iii) ശരി",
+        "B": "(i), (ii), (iv) ശരി",
+        "C": "(i), (iii), (iv) ശരി",
+        "D": "(ii), (iii), (iv) ശരി"
+      },
+      "answer": "A",
+      "deleted": false,
+      "explanation": {
+        "en": "(iv) is wrong: COVID-19 is a highly contagious (communicable) disease. The other three statements are correct.",
+        "ml": "(iv) തെറ്റാണ്: കോവിഡ്-19 എളുപ്പം പകരുന്ന പകർച്ചവ്യാധിയാണ്. മറ്റു മൂന്നും ശരി."
+      },
+      "facts": [
+        {
+          "en": "COVID-19 is caused by the novel coronavirus SARS-CoV-2; first reported in Wuhan, China (2019). India's first case was in Thrissur, Kerala (January 2020).",
+          "ml": "കോവിഡ്-19-ന് കാരണം SARS-CoV-2 എന്ന കൊറോണ വൈറസ്; ആദ്യം ചൈനയിലെ വുഹാനിൽ (2019). ഇന്ത്യയിലെ ആദ്യ രോഗി തൃശ്ശൂരിൽ (2020 ജനുവരി)."
+        },
+        {
+          "en": "Covishield was produced by Serum Institute of India; Covaxin was developed by Bharat Biotech with ICMR.",
+          "ml": "കോവിഷീൽഡ് നിർമ്മിച്ചത് സീറം ഇൻസ്റ്റിറ്റ്യൂട്ട്; കോവാക്സിൻ വികസിപ്പിച്ചത് ഭാരത് ബയോടെക് (ICMR-നൊപ്പം)."
+        },
+        {
+          "en": "RT-PCR = Reverse Transcription Polymerase Chain Reaction.",
+          "ml": "RT-PCR = റിവേഴ്സ് ട്രാൻസ്ക്രിപ്ഷൻ പോളിമറേസ് ചെയിൻ റിയാക്ഷൻ."
+        }
+      ],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "046-2026-M-A-076",
+      "number": 76,
+      "topic": "Science – Health",
+      "question_ml": "നല്കിയിരിക്കുന്നവയിൽ ഒറ്റപ്പെട്ടത് ഏത്?\nB.C.G, E.C.G, O.P.V, M.M.R.",
+      "options": {
+        "A": "B.C.G.",
+        "B": "E.C.G.",
+        "C": "M.M.R.",
+        "D": "O.P.V."
+      },
+      "answer": "B",
+      "deleted": false,
+      "explanation": {
+        "en": "BCG, OPV and MMR are vaccines; ECG (electrocardiogram) is a test that records the heart's electrical activity.",
+        "ml": "BCG, OPV, MMR എന്നിവ വാക്സിനുകളാണ്; ECG (ഇലക്ട്രോകാർഡിയോഗ്രാം) ഹൃദയത്തിന്റെ വൈദ്യുത പ്രവർത്തനം രേഖപ്പെടുത്തുന്ന പരിശോധനയാണ്."
+      },
+      "facts": [
+        {
+          "en": "BCG (Bacillus Calmette–Guérin): vaccine against tuberculosis.",
+          "ml": "BCG: ക്ഷയരോഗത്തിനെതിരായ വാക്സിൻ."
+        },
+        {
+          "en": "OPV: Oral Polio Vaccine.",
+          "ml": "OPV: വായിലൂടെ നൽകുന്ന പോളിയോ വാക്സിൻ."
+        },
+        {
+          "en": "MMR: Measles, Mumps, Rubella.",
+          "ml": "MMR: മീസിൽസ് (അഞ്ചാംപനി), മുണ്ടിനീര്, റുബെല്ല."
+        }
+      ],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "046-2026-M-A-077",
+      "number": 77,
+      "topic": "Science – Nutrition",
+      "question_ml": "കൊഴുപ്പിൽ ലയിക്കാത്ത വിറ്റാമിൻ ഏത്?",
+      "options": {
+        "A": "വിറ്റാമിൻ C",
+        "B": "വിറ്റാമിൻ D",
+        "C": "വിറ്റാമിൻ A",
+        "D": "വിറ്റാമിൻ K"
+      },
+      "answer": "A",
+      "deleted": false,
+      "explanation": {
+        "en": "Vitamin C is water-soluble, not fat-soluble. Vitamins A, D, E and K are fat-soluble.",
+        "ml": "വിറ്റാമിൻ C ജലത്തിൽ ലയിക്കുന്നതാണ്; കൊഴുപ്പിൽ അല്ല. A, D, E, K എന്നിവയാണ് കൊഴുപ്പിൽ ലയിക്കുന്നവ."
+      },
+      "facts": [
+        {
+          "en": "Vitamin B complex is also water-soluble.",
+          "ml": "ബി കോംപ്ലക്സ് വിറ്റാമിനുകളും ജലത്തിൽ ലയിക്കുന്നവയാണ്."
+        },
+        {
+          "en": "Vitamin K helps blood clotting.",
+          "ml": "വിറ്റാമിൻ K രക്തം കട്ടപിടിക്കാൻ സഹായിക്കുന്നു."
+        },
+        {
+          "en": "Vitamin C is easily destroyed by heat.",
+          "ml": "ചൂടേറ്റാൽ എളുപ്പം നശിക്കുന്ന വിറ്റാമിൻ C."
+        }
+      ],
+      "memory_tip": {
+        "en": "Fat-soluble: \"ADEK\".",
+        "ml": "കൊഴുപ്പിൽ ലയിക്കുന്നവ: A, D, E, K."
+      },
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "046-2026-M-A-078",
+      "number": 78,
+      "topic": "Science – Health",
+      "question_ml": "മൂത്രാശയ രോഗങ്ങളുടെ കാരണം :\nനല്കിയിരിക്കുന്ന കാരണങ്ങൾ വായിച്ച് ശരിയായ ഉത്തരം തിരഞ്ഞെടുക്കുക",
+      "statements": [
+        "(i) മൂത്രശങ്ക ഉണ്ടാവുമ്പോൾ മൂത്രമൊഴിക്കാത്തത്",
+        "(ii) ദാഹിക്കുമ്പോൾ വെള്ളം കുടിക്കാത്തതുമൂലം",
+        "(iii) വ്യത്തിശീലങ്ങളിലെ പോരായ്മ"
+      ],
+      "options": {
+        "A": "(i) തെറ്റ്, (ii), (iii) ശരി",
+        "B": "(ii), (iii) തെറ്റ്, (i) ശരി",
+        "C": "(i), (ii), (iii) ശരി",
+        "D": "(i), (ii) ശരി, (iii) തെറ്റ്"
+      },
+      "answer": "C",
+      "deleted": false,
+      "explanation": {
+        "en": "All three are causes of urinary tract problems: holding back urine, not drinking enough water, and poor personal hygiene.",
+        "ml": "മൂത്രം പിടിച്ചുവയ്ക്കൽ, ആവശ്യത്തിന് വെള്ളം കുടിക്കാതിരിക്കൽ, വ്യക്തിശുചിത്വക്കുറവ് എന്നിവ മൂന്നും മൂത്രാശയ രോഗങ്ങൾക്ക് കാരണമാകുന്നു."
+      },
+      "facts": [
+        {
+          "en": "Drinking enough water helps the kidneys flush out wastes and prevents kidney stones and infections.",
+          "ml": "ആവശ്യത്തിന് വെള്ളം കുടിക്കുന്നത് വൃക്കകളെ മാലിന്യങ്ങൾ പുറന്തള്ളാൻ സഹായിക്കുകയും കല്ലുകളും അണുബാധയും തടയുകയും ചെയ്യുന്നു."
+        }
+      ],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "046-2026-M-A-079",
+      "number": 79,
+      "topic": "Science – Human Body",
+      "question_ml": "ഏറെ നാൾ മണ്ണിൽ കിടന്നാൽ പോലും നശിക്കാത്തതും ശരീരത്തിലെ ഏറ്റവും കാഠിന്യമേറിയതുമായ അവയവങ്ങളാണ് പല്ലുകൾ. എന്നാൽ അവ വായ്ക്കുള്ളിൽ വച്ചു തന്നെ നശിക്കുന്നതിന് കാരണക്കാർ __________ ആണ്.",
+      "options": {
+        "A": "ബാക്ടീരിയകൾ",
+        "B": "വിരകൾ",
+        "C": "പുഴുക്കൾ",
+        "D": "വൈറസുകൾ"
+      },
+      "answer": "A",
+      "deleted": false,
+      "explanation": {
+        "en": "Bacteria in the mouth ferment sugars left on teeth and produce acids that dissolve the enamel, causing tooth decay (dental caries).",
+        "ml": "വായിലെ ബാക്ടീരിയകൾ പല്ലിൽ പറ്റിയ പഞ്ചസാരയെ വിഘടിപ്പിച്ച് ആസിഡ് ഉണ്ടാക്കുന്നു; ഇത് ഇനാമലിനെ ദ്രവിപ്പിച്ച് പല്ല് കേടാക്കുന്നു (ദന്തക്ഷയം)."
+      },
+      "facts": [
+        {
+          "en": "Enamel is the hardest substance in the human body.",
+          "ml": "മനുഷ്യശരീരത്തിലെ ഏറ്റവും കാഠിന്യമുള്ള വസ്തു ഇനാമൽ."
+        },
+        {
+          "en": "Fluoride strengthens enamel and helps prevent tooth decay.",
+          "ml": "ഫ്ലൂറൈഡ് ഇനാമലിനെ ബലപ്പെടുത്തി ദന്തക്ഷയം തടയാൻ സഹായിക്കുന്നു."
+        }
+      ],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "046-2026-M-A-080",
+      "number": 80,
+      "topic": "Science – Diseases",
+      "question_ml": "കൊതുകുജന്യരോഗം, ശക്തമായ പനി, അസഹ്യമായ തലവേദന, കണ്ണുകൾക്കു പിന്നിൽ വേദന, നെഞ്ചിലും മുഖത്തും ചുവന്ന പാടുകൾ, ഗുരുതരാവസ്ഥയിൽ രക്തത്തിലെ പ്ലേറ്റ്ലറ്റുകളുടെ എണ്ണം കുറഞ്ഞ് മരണം സംഭവിച്ചേക്കാം. നമ്മുടെ നാട്ടിൽ കണ്ടുവരുന്ന പനിയുടെ ലക്ഷണങ്ങളാണിവ. പനി ഏത്?",
+      "options": {
+        "A": "എലിപ്പനി",
+        "B": "ചിക്കുൻ ഗുനിയ",
+        "C": "ഡെങ്കിപ്പനി",
+        "D": "ചെള്ളുപനി"
+      },
+      "answer": "C",
+      "deleted": false,
+      "explanation": {
+        "en": "Dengue fever is spread by Aedes mosquitoes. Pain behind the eyes, red rashes and a fall in platelet count (dengue haemorrhagic fever) are its typical signs.",
+        "ml": "ഡെങ്കിപ്പനി ഈഡിസ് കൊതുകുകൾ പരത്തുന്നു. കണ്ണിനു പിന്നിലെ വേദന, ചുവന്ന പാടുകൾ, പ്ലേറ്റ്ലറ്റ് എണ്ണം കുറയൽ (ഡെങ്കി ഹെമറാജിക് ഫീവർ) എന്നിവ പ്രധാന ലക്ഷണങ്ങൾ."
+      },
+      "facts": [
+        {
+          "en": "Leptospirosis (elippani): bacterial, spread through water contaminated with rat urine.",
+          "ml": "എലിപ്പനി (ലെപ്റ്റോസ്പൈറോസിസ്): ബാക്ടീരിയ രോഗം; എലിമൂത്രം കലർന്ന വെള്ളത്തിലൂടെ പകരുന്നു."
+        },
+        {
+          "en": "Chikungunya: also spread by Aedes; marked by severe joint pain.",
+          "ml": "ചിക്കുൻഗുനിയ: ഈഡിസ് കൊതുക് പരത്തുന്നു; കടുത്ത സന്ധിവേദന പ്രധാന ലക്ഷണം."
+        },
+        {
+          "en": "Scrub typhus (chellupani): spread by the bite of infected mite larvae (chiggers).",
+          "ml": "ചെള്ളുപനി (സ്ക്രബ് ടൈഫസ്): രോഗാണുവാഹകരായ ചെള്ളുകളുടെ (മൈറ്റ് ലാർവ) കടിയിലൂടെ പകരുന്നു."
+        }
+      ],
+      "memory_tip": {
+        "en": "Dengue is also called \"breakbone fever\".",
+        "ml": "ഡെങ്കിപ്പനിയെ \"ബ്രേക്ക്ബോൺ ഫീവർ\" എന്നും വിളിക്കുന്നു."
+      },
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "046-2026-M-A-081",
+      "number": 81,
+      "topic": "Mathematics – Average",
+      "question_ml": "ഒരു ക്ലാസ്സിലെ 40 കുട്ടികളുടെ ശരാശരി വയസ്സ് 11 ആണ്. ടീച്ചറെയും കൂടി ചേർത്തപ്പോൾ ശരാശരി വയസ്സ് 12 ആയി. ടീച്ചറുടെ വയസ്സ് എത്രയാണ്?",
+      "options": {
+        "A": "52",
+        "B": "45",
+        "C": "50",
+        "D": "51"
+      },
+      "answer": "A",
+      "deleted": false,
+      "explanation": {
+        "en": "Total of 40 students = 40 × 11 = 440. Total with teacher = 41 × 12 = 492. Teacher = 492 − 440 = 52.",
+        "ml": "40 കുട്ടികളുടെ ആകെ വയസ്സ് = 40 × 11 = 440. ടീച്ചറടക്കം = 41 × 12 = 492. ടീച്ചറുടെ വയസ്സ് = 492 − 440 = 52."
+      },
+      "facts": [],
+      "memory_tip": {
+        "en": "Shortcut: new average + (number of old members × increase) = 12 + 40 × 1 = 52.",
+        "ml": "എളുപ്പവഴി: പുതിയ ശരാശരി + (പഴയ എണ്ണം × വർധനവ്) = 12 + 40 × 1 = 52."
+      },
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "046-2026-M-A-082",
+      "number": 82,
+      "topic": "Mathematics – Fractions",
+      "question_ml": "5¼ ലിറ്റർ വെള്ളം ¾ ലിറ്റർ കൊള്ളുന്ന കുപ്പികളിൽ ആക്കണം. എത്ര കുപ്പി വേണം?",
+      "options": {
+        "A": "5",
+        "B": "7",
+        "C": "10",
+        "D": "6"
+      },
+      "answer": "B",
+      "deleted": false,
+      "explanation": {
+        "en": "5¼ = 21/4. (21/4) ÷ (3/4) = 21/3 = 7 bottles.",
+        "ml": "5¼ = 21/4. (21/4) ÷ (3/4) = 21/3 = 7 കുപ്പി."
+      },
+      "facts": [],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "046-2026-M-A-083",
+      "number": 83,
+      "topic": "Mathematics – Number System",
+      "question_ml": "1 മുതലുള്ള എത്ര ഒറ്റ സംഖ്യകളുടെ തുകയാണ് 2601?",
+      "options": {
+        "A": "25",
+        "B": "26",
+        "C": "41",
+        "D": "51"
+      },
+      "answer": "D",
+      "deleted": false,
+      "explanation": {
+        "en": "The sum of the first n odd numbers is n². n² = 2601, so n = 51.",
+        "ml": "ആദ്യത്തെ n ഒറ്റസംഖ്യകളുടെ തുക n². n² = 2601 ⇒ n = 51."
+      },
+      "facts": [
+        {
+          "en": "The sum of the first n natural numbers is n(n+1)/2; of the first n even numbers, n(n+1).",
+          "ml": "ആദ്യത്തെ n എണ്ണൽസംഖ്യകളുടെ തുക n(n+1)/2; ആദ്യത്തെ n ഇരട്ടസംഖ്യകളുടെ തുക n(n+1)."
+        }
+      ],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "046-2026-M-A-084",
+      "number": 84,
+      "topic": "Mathematics – Time and Distance",
+      "question_ml": "മണിക്കൂറിൽ 90 കിലോമീറ്റർ വേഗതയിൽ സഞ്ചരിക്കുന്ന, 125 മീറ്റർ നീളമുള്ള ഒരു തീവണ്ടി 175 മീറ്റർ നീളമുള്ള ഒരു പാലം കടക്കാൻ എത്ര സമയം എടുക്കും?",
+      "options": {
+        "A": "12s",
+        "B": "7s",
+        "C": "2s",
+        "D": "5s"
+      },
+      "answer": "A",
+      "deleted": false,
+      "explanation": {
+        "en": "Distance = 125 + 175 = 300 m. Speed = 90 × 5/18 = 25 m/s. Time = 300 ÷ 25 = 12 s.",
+        "ml": "ദൂരം = 125 + 175 = 300 മീ. വേഗത = 90 × 5/18 = 25 മീ/സെ. സമയം = 300 ÷ 25 = 12 സെക്കൻഡ്."
+      },
+      "facts": [],
+      "memory_tip": {
+        "en": "km/h → m/s: multiply by 5/18.",
+        "ml": "km/h → m/s ആക്കാൻ 5/18 കൊണ്ട് ഗുണിക്കുക."
+      },
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "046-2026-M-A-085",
+      "number": 85,
+      "topic": "Mathematics – Factors",
+      "question_ml": "3600 ന്റെ ഘടകങ്ങളുടെ എണ്ണം എത്ര?",
+      "options": {
+        "A": "100",
+        "B": "45",
+        "C": "10",
+        "D": "50"
+      },
+      "answer": "B",
+      "deleted": false,
+      "explanation": {
+        "en": "3600 = 2⁴ × 3² × 5². Number of factors = (4+1)(2+1)(2+1) = 5 × 3 × 3 = 45.",
+        "ml": "3600 = 2⁴ × 3² × 5². ഘടകങ്ങളുടെ എണ്ണം = (4+1)(2+1)(2+1) = 5 × 3 × 3 = 45."
+      },
+      "facts": [],
+      "memory_tip": {
+        "en": "Add 1 to each prime power and multiply.",
+        "ml": "ഓരോ അഭാജ്യ ഘാതത്തിനോടും 1 കൂട്ടി ഗുണിക്കുക."
+      },
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "046-2026-M-A-086",
+      "number": 86,
+      "topic": "Mathematics – Mensuration",
+      "question_ml": "ഒരു ചതുരത്തിന്റെ പരപ്പളവ് 3.25 ചതുരശ്ര മീറ്റർ ആണ്. ചതുരത്തിന്റെ നീളം 2.5 മീറ്റർ ആയാൽ വീതി എത്ര?",
+      "options": {
+        "A": "13 മീ.",
+        "B": "1.3 മീ.",
+        "C": "0.13 മീ.",
+        "D": "1.03 മീ."
+      },
+      "answer": "B",
+      "deleted": false,
+      "explanation": {
+        "en": "Breadth = area ÷ length = 3.25 ÷ 2.5 = 1.3 m.",
+        "ml": "വീതി = പരപ്പളവ് ÷ നീളം = 3.25 ÷ 2.5 = 1.3 മീ."
+      },
+      "facts": [],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "046-2026-M-A-087",
+      "number": 87,
+      "topic": "Mathematics – Divisibility",
+      "question_ml": "7, 3, 2, x എന്നീ അക്കങ്ങൾ കൊണ്ട് ഉണ്ടാക്കുന്ന ഒരു നാലക്ക സംഖ്യയെ 9 കൊണ്ട് നിശ്ശേഷം ഹരിക്കാൻ കഴിയുമെങ്കിൽ x-ന്റെ വില എന്താണ്?",
+      "options": {
+        "A": "1",
+        "B": "2",
+        "C": "3",
+        "D": "6"
+      },
+      "answer": "D",
+      "deleted": false,
+      "explanation": {
+        "en": "A number is divisible by 9 if its digit sum is divisible by 9. 7 + 3 + 2 = 12; 12 + 6 = 18, so x = 6.",
+        "ml": "അക്കങ്ങളുടെ തുക 9 കൊണ്ട് ഹരിക്കാമെങ്കിൽ സംഖ്യയെ 9 കൊണ്ട് ഹരിക്കാം. 7 + 3 + 2 = 12; 12 + 6 = 18, അതിനാൽ x = 6."
+      },
+      "facts": [
+        {
+          "en": "Divisibility by 3 needs only the digit sum divisible by 3 (here x = 0, 3, 6 or 9 would do).",
+          "ml": "3 കൊണ്ട് ഹരിക്കാൻ അക്കത്തുക 3-ന്റെ ഗുണിതമായാൽ മതി."
+        }
+      ],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "046-2026-M-A-088",
+      "number": 88,
+      "topic": "Mathematics – HCF and LCM",
+      "question_ml": "രണ്ടു സംഖ്യകളുടെ തുക 30 ഉം ഏറ്റവും ചെറിയ പൊതുഗുണിതം 36 ഉം ഏറ്റവും വലിയ പൊതു ഘടകം 6 ഉം ആണ്. അവയുടെ വ്യുൽക്രമങ്ങളുടെ തുക എത്രയാണ്?",
+      "options": {
+        "A": "5/12",
+        "B": "5/18",
+        "C": "5/24",
+        "D": "5/36"
+      },
+      "answer": "D",
+      "deleted": false,
+      "explanation": {
+        "en": "Product of the numbers = HCF × LCM = 6 × 36 = 216. 1/a + 1/b = (a + b)/ab = 30/216 = 5/36. (The numbers are 12 and 18.)",
+        "ml": "സംഖ്യകളുടെ ഗുണനഫലം = ഉസാഘ × ലസാഗു = 6 × 36 = 216. 1/a + 1/b = (a + b)/ab = 30/216 = 5/36. (സംഖ്യകൾ 12, 18.)"
+      },
+      "facts": [],
+      "memory_tip": {
+        "en": "Product of two numbers = HCF × LCM.",
+        "ml": "രണ്ട് സംഖ്യകളുടെ ഗുണനഫലം = ഉസാഘ × ലസാഗു."
+      },
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "046-2026-M-A-089",
+      "number": 89,
+      "topic": "Mathematics – Number System",
+      "question_ml": "ഒന്നു മുതൽ 10 വരെയുള്ള സംഖ്യകൾ ഗുണിച്ചാൽ ഗുണനഫലത്തിന്റെ അവസാനത്തെ എത്ര അക്കങ്ങൾ 0 ആയിരിക്കും?",
+      "options": {
+        "A": "2",
+        "B": "1",
+        "C": "3",
+        "D": "5"
+      },
+      "answer": "A",
+      "deleted": false,
+      "explanation": {
+        "en": "1 × 2 × … × 10 = 3628800. Trailing zeros come from pairs of 2 and 5; there are two 5s (from 5 and 10), so 2 zeros.",
+        "ml": "1 × 2 × … × 10 = 3628800. 2, 5 ജോഡികളാണ് പൂജ്യം ഉണ്ടാക്കുന്നത്; 5-ന്റെ ഘടകം രണ്ടെണ്ണം (5, 10), അതിനാൽ 2 പൂജ്യം."
+      },
+      "facts": [],
+      "memory_tip": {
+        "en": "Count the 5s: zeros in n! = n/5 + n/25 + …",
+        "ml": "n!-ലെ പൂജ്യങ്ങൾ = n/5 + n/25 + … (പൂർണ്ണസംഖ്യാഭാഗം)."
+      },
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "046-2026-M-A-090",
+      "number": 90,
+      "topic": "Mathematics – Profit and Loss",
+      "question_ml": "5,000 രൂപ വില മാർക്ക് ചെയ്തു ഒരു ഗ്യാസ് സ്റ്റൗ 10 ശതമാനം ഡിസ്കൗണ്ടിൽ വിറ്റപ്പോൾ 20 ശതമാനം ലാഭം കിട്ടിയെങ്കിൽ എത്ര രൂപയ്ക്ക് ആയിരിക്കും വാങ്ങിയത്?",
+      "options": {
+        "A": "4,500",
+        "B": "5,500",
+        "C": "5,750",
+        "D": "3,750"
+      },
+      "answer": "D",
+      "deleted": false,
+      "explanation": {
+        "en": "Selling price = 5000 × 90/100 = 4500. Cost price = 4500 × 100/120 = 3750.",
+        "ml": "വിറ്റവില = 5000 × 90/100 = 4500. വാങ്ങിയവില = 4500 × 100/120 = 3750."
+      },
+      "facts": [
+        {
+          "en": "4,500 is the selling price, a common trap.",
+          "ml": "4,500 വിറ്റവിലയാണ്; ഇത് കെണി ഉത്തരമാണ്."
+        }
+      ],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "046-2026-M-A-091",
+      "number": 91,
+      "topic": "Mathematics – Simplification",
+      "question_ml": "15 – 4 + 8 × 3 + 5 :",
+      "question_tr_ml": "വില കാണുക: 15 – 4 + 8 × 3 + 5",
+      "options": {
+        "A": "8",
+        "B": "75",
+        "C": "62",
+        "D": "40"
+      },
+      "answer": "D",
+      "deleted": false,
+      "explanation": {
+        "en": "By BODMAS, multiply first: 8 × 3 = 24. Then 15 − 4 + 24 + 5 = 40.",
+        "ml": "BODMAS പ്രകാരം ആദ്യം ഗുണനം: 8 × 3 = 24. തുടർന്ന് 15 − 4 + 24 + 5 = 40."
+      },
+      "facts": [],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "046-2026-M-A-092",
+      "number": 92,
+      "topic": "Reasoning – Number Series",
+      "question_ml": "ചുവടെ കൊടുത്തിരിക്കുന്ന ശ്രേണിയിലെ അടുത്ത പദം കണ്ടെത്തുക :\n1, 1, 2, 3, 5, 8, 13, ———",
+      "options": {
+        "A": "21",
+        "B": "28",
+        "C": "20",
+        "D": "19"
+      },
+      "answer": "A",
+      "deleted": false,
+      "explanation": {
+        "en": "This is the Fibonacci series: each term is the sum of the previous two. 8 + 13 = 21.",
+        "ml": "ഇത് ഫിബൊനാച്ചി ശ്രേണിയാണ്: ഓരോ പദവും മുമ്പത്തെ രണ്ട് പദങ്ങളുടെ തുക. 8 + 13 = 21."
+      },
+      "facts": [],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "046-2026-M-A-093",
+      "number": 93,
+      "topic": "Reasoning – Odd One Out",
+      "question_ml": "കൂട്ടത്തിൽ പെടാത്ത സംഖ്യ ഏത്?\n1225, 2025, 3025, 5225, 7225, 9025",
+      "options": {
+        "A": "1225",
+        "B": "5225",
+        "C": "3025",
+        "D": "9025"
+      },
+      "answer": "B",
+      "deleted": false,
+      "explanation": {
+        "en": "All others are perfect squares: 35² = 1225, 45² = 2025, 55² = 3025, 85² = 7225, 95² = 9025. 5225 is not a perfect square (72² = 5184, 73² = 5329).",
+        "ml": "മറ്റെല്ലാം പൂർണ്ണവർഗ്ഗങ്ങൾ: 35² = 1225, 45² = 2025, 55² = 3025, 85² = 7225, 95² = 9025. 5225 പൂർണ്ണവർഗ്ഗമല്ല (72² = 5184, 73² = 5329)."
+      },
+      "facts": [],
+      "memory_tip": {
+        "en": "Square of a number ending in 5: n(n+1) followed by 25, e.g. 65² = 6×7 | 25 = 4225.",
+        "ml": "5-ൽ അവസാനിക്കുന്ന സംഖ്യയുടെ വർഗ്ഗം: n(n+1) എഴുതി 25 ചേർക്കുക; ഉദാ: 65² = 6×7 | 25 = 4225."
+      },
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "046-2026-M-A-094",
+      "number": 94,
+      "topic": "Reasoning – Ranking",
+      "question_ml": "മനു ഒരു ക്യൂവിൽ മുന്നിൽ നിന്ന് പത്താമതും പിന്നിൽ നിന്ന് പന്ത്രണ്ടാമതും ആണ്. ക്യൂവിൽ ആകെ എത്ര പേരുണ്ട്?",
+      "options": {
+        "A": "22",
+        "B": "21",
+        "C": "23",
+        "D": "20"
+      },
+      "answer": "B",
+      "deleted": false,
+      "explanation": {
+        "en": "Total = position from front + position from back − 1 = 10 + 12 − 1 = 21.",
+        "ml": "ആകെ = മുന്നിൽ നിന്നുള്ള സ്ഥാനം + പിന്നിൽ നിന്നുള്ള സ്ഥാനം − 1 = 10 + 12 − 1 = 21."
+      },
+      "facts": [],
+      "memory_tip": {
+        "en": "Subtract 1 because Manu is counted twice.",
+        "ml": "മനുവിനെ രണ്ടുതവണ എണ്ണുന്നതിനാൽ 1 കുറയ്ക്കുക."
+      },
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "046-2026-M-A-095",
+      "number": 95,
+      "topic": "Mathematics – Time and Distance",
+      "question_ml": "ജോബിക്ക് 15 മിനിറ്റ് കൊണ്ട് 1 കി.മീ നടക്കാൻ സാധിക്കുമെങ്കിൽ 1 മണിക്കൂർ കൊണ്ട് എത്ര കി.മീ. നടക്കും?",
+      "options": {
+        "A": "15",
+        "B": "2",
+        "C": "4",
+        "D": "5"
+      },
+      "answer": "C",
+      "deleted": false,
+      "explanation": {
+        "en": "1 hour = 60 minutes = 4 × 15 minutes, so he walks 4 × 1 = 4 km.",
+        "ml": "1 മണിക്കൂർ = 60 മിനിറ്റ് = 4 × 15 മിനിറ്റ്; അതിനാൽ 4 × 1 = 4 കി.മീ."
+      },
+      "facts": [],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "046-2026-M-A-096",
+      "number": 96,
+      "topic": "Reasoning – Letter Series",
+      "question_ml": "APU, BRV, CTW, DVX ഈ ശ്രേണിയിൽ വരുന്ന അടുത്ത ക്രമം ഏത്?",
+      "options": {
+        "A": "EWY",
+        "B": "EXY",
+        "C": "EXZ",
+        "D": "EYZ"
+      },
+      "answer": "B",
+      "deleted": false,
+      "explanation": {
+        "en": "First letters: A, B, C, D → E (+1). Second letters: P, R, T, V → X (+2). Third letters: U, V, W, X → Y (+1). Answer: EXY.",
+        "ml": "ഒന്നാം അക്ഷരം: A, B, C, D → E (+1). രണ്ടാം അക്ഷരം: P, R, T, V → X (+2). മൂന്നാം അക്ഷരം: U, V, W, X → Y (+1). ഉത്തരം: EXY."
+      },
+      "facts": [],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "046-2026-M-A-097",
+      "number": 97,
+      "topic": "Reasoning – Number Series",
+      "question_ml": "2, 6, 12, 20, 30, ——",
+      "question_tr_ml": "ശ്രേണിയിലെ അടുത്ത സംഖ്യ ഏത്? 2, 6, 12, 20, 30, ——",
+      "options": {
+        "A": "40",
+        "B": "42",
+        "C": "36",
+        "D": "41"
+      },
+      "answer": "B",
+      "deleted": false,
+      "explanation": {
+        "en": "Differences are 4, 6, 8, 10, so the next difference is 12: 30 + 12 = 42. (Terms are n(n+1): 1×2, 2×3, … 6×7 = 42.)",
+        "ml": "വ്യത്യാസങ്ങൾ 4, 6, 8, 10; അടുത്തത് 12: 30 + 12 = 42. (പദങ്ങൾ n(n+1): 1×2, 2×3, … 6×7 = 42.)"
+      },
+      "facts": [],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "046-2026-M-A-098",
+      "number": 98,
+      "topic": "Mathematics – Number System",
+      "question_ml": "ചുവടെ കൊടുത്തിരിക്കുന്നവയിൽ തുടർച്ചയായ നാല് എണ്ണൽ സംഖ്യകളുടെ തുക ആകാൻ സാധ്യതയുള്ള സംഖ്യ ഏത്?",
+      "options": {
+        "A": "36",
+        "B": "46",
+        "C": "33",
+        "D": "45"
+      },
+      "answer": "B",
+      "deleted": false,
+      "explanation": {
+        "en": "n + (n+1) + (n+2) + (n+3) = 4n + 6. 46 − 6 = 40 is divisible by 4, giving n = 10: 10 + 11 + 12 + 13 = 46.",
+        "ml": "n + (n+1) + (n+2) + (n+3) = 4n + 6. 46 − 6 = 40, 4 കൊണ്ട് ഹരിക്കാം; n = 10: 10 + 11 + 12 + 13 = 46."
+      },
+      "facts": [
+        {
+          "en": "Such a sum is always even but never a multiple of 4 (it leaves remainder 2 when divided by 4).",
+          "ml": "തുടർച്ചയായ നാല് എണ്ണൽസംഖ്യകളുടെ തുക എപ്പോഴും ഇരട്ടസംഖ്യയാണ്, പക്ഷേ 4-ന്റെ ഗുണിതമല്ല (4 കൊണ്ട് ഹരിച്ചാൽ ശിഷ്ടം 2)."
+        }
+      ],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "046-2026-M-A-099",
+      "number": 99,
+      "topic": "Mathematics – Ages",
+      "question_ml": "അച്ഛന്റെ വയസ്സ് മകന്റെ വയസ്സിന്റെ മൂന്നുമടങ്ങിനേക്കാൾ 3 കുറവാണ്. 12 വർഷങ്ങൾക്കുശേഷം അച്ഛന്റെ വയസ്സ് മകന്റെ വയസ്സിന്റെ ഇരട്ടിയാകും. മകന്റെ ഇപ്പോഴത്തെ വയസ്സ് എത്രയാണ്?",
+      "options": {
+        "A": "15",
+        "B": "14",
+        "C": "13",
+        "D": "12"
+      },
+      "answer": "A",
+      "deleted": false,
+      "explanation": {
+        "en": "Let son = x, father = 3x − 3. After 12 years: 3x − 3 + 12 = 2(x + 12) ⇒ 3x + 9 = 2x + 24 ⇒ x = 15.",
+        "ml": "മകൻ = x, അച്ഛൻ = 3x − 3. 12 വർഷത്തിനുശേഷം: 3x − 3 + 12 = 2(x + 12) ⇒ 3x + 9 = 2x + 24 ⇒ x = 15."
+      },
+      "facts": [
+        {
+          "en": "Check: father 42, son 15; after 12 years 54 = 2 × 27.",
+          "ml": "പരിശോധന: അച്ഛൻ 42, മകൻ 15; 12 വർഷം കഴിഞ്ഞ് 54 = 2 × 27."
+        }
+      ],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "046-2026-M-A-100",
+      "number": 100,
+      "topic": "Mathematics – Number System",
+      "question_ml": "തുടർച്ചയായ മൂന്ന് ഒറ്റ സംഖ്യകളുടെ തുക 45 ആയാൽ അവയിലേറ്റവും വലിയ സംഖ്യ ഏത്?",
+      "options": {
+        "A": "13",
+        "B": "15",
+        "C": "17",
+        "D": "19"
+      },
+      "answer": "C",
+      "deleted": false,
+      "explanation": {
+        "en": "The middle number = 45 ÷ 3 = 15, so the numbers are 13, 15, 17. The largest is 17.",
+        "ml": "നടുവിലെ സംഖ്യ = 45 ÷ 3 = 15; സംഖ്യകൾ 13, 15, 17. ഏറ്റവും വലുത് 17."
+      },
+      "facts": [],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    }
+  ]
+}

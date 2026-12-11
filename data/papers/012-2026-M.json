@@ -1,0 +1,3095 @@
+{
+  "paper": {
+    "code": "012/2026-M",
+    "exam": "Civil Excise Officer Driver",
+    "post": "Civil Excise Office Driver 386/2025, 387/2025",
+    "category_codes": [
+      "386/2025",
+      "387/2025"
+    ],
+    "date_of_test": "2026-02-25",
+    "medium": "Malayalam",
+    "booklet": "A",
+    "answer_key_status": "final",
+    "sources": {
+      "question_paper": "https://www.keralapsc.gov.in/sites/default/files/2026-02/12-26-M%20%28A%29.pdf",
+      "answer_key": "https://www.keralapsc.gov.in/sites/default/files/2026-04/fkey-12-26-m.pdf",
+      "provisional_answer_key": "https://www.keralapsc.gov.in/sites/default/files/2026-02/Answer%20Key%2012-2026%20M.pdf"
+    }
+  },
+  "questions": [
+    {
+      "id": "012-2026-M-A-001",
+      "number": 1,
+      "topic": "Indian National Movement – Revolt of 1857",
+      "question_ml": "'ഇൻ മെമ്മോറിയം' എന്ന ചിത്രം ഏതു ചരിത്ര സംഭവവുമായി ബന്ധപ്പെട്ടിരിക്കുന്നു ?",
+      "options": {
+        "A": "ഫ്രഞ്ച് വിപ്ലവം (1789)",
+        "B": "1688 ലെ മഹത്തായ വിപ്ലവം",
+        "C": "1921 ലെ വാഗൺ ട്രാജഡി",
+        "D": "1857 ലെ ഒന്നാം സ്വാതന്ത്ര്യസമരം"
+      },
+      "answer": "D",
+      "deleted": false,
+      "explanation": {
+        "en": "'In Memoriam' (1858) is a painting by Joseph Noel Paton showing British women and children awaiting their fate during the 1857 revolt (siege of Kanpur/Cawnpore). It was a British memorial image of the First War of Independence.",
+        "ml": "ജോസഫ് നോയൽ പാറ്റൺ വരച്ച 'ഇൻ മെമ്മോറിയം' (1858) എന്ന ചിത്രം 1857-ലെ കലാപകാലത്ത് (കാൺപൂർ ഉപരോധം) അപകടം കാത്തിരിക്കുന്ന ബ്രിട്ടീഷ് സ്ത്രീകളെയും കുട്ടികളെയും ചിത്രീകരിക്കുന്നു. ഒന്നാം സ്വാതന്ത്ര്യസമരവുമായി ബന്ധപ്പെട്ട ചിത്രമാണിത്."
+      },
+      "facts": [
+        {
+          "en": "The Wagon Tragedy (10 November 1921) was part of the Malabar Rebellion: about 70 prisoners suffocated in a closed goods wagon between Tirur and Podanur.",
+          "ml": "വാഗൺ ട്രാജഡി (1921 നവംബർ 10) മലബാർ കലാപത്തിന്റെ ഭാഗമാണ്: തിരൂരിൽ നിന്ന് പോത്തന്നൂരിലേക്ക് അടച്ച ഗുഡ്സ് വാഗണിൽ കൊണ്ടുപോയ 70-ഓളം തടവുകാർ ശ്വാസം മുട്ടി മരിച്ചു."
+        },
+        {
+          "en": "The Glorious Revolution (1688) in England replaced James II with William III and Mary II without bloodshed.",
+          "ml": "ഇംഗ്ലണ്ടിലെ മഹത്തായ വിപ്ലവം (1688) രക്തച്ചൊരിച്ചിലില്ലാതെ ജെയിംസ് രണ്ടാമനെ മാറ്റി വില്യം മൂന്നാമനെയും മേരി രണ്ടാമനെയും അധികാരത്തിലെത്തിച്ചു."
+        },
+        {
+          "en": "The French Revolution began in 1789 with the storming of the Bastille (14 July).",
+          "ml": "1789 ജൂലൈ 14-ലെ ബാസ്റ്റീൽ ജയിൽ ആക്രമണത്തോടെയാണ് ഫ്രഞ്ച് വിപ്ലവം ആരംഭിച്ചത്."
+        }
+      ],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "012-2026-M-A-002",
+      "number": 2,
+      "topic": "Indian National Movement – Indian National Congress",
+      "question_ml": "ഇന്ത്യൻ നാഷ്ണൽ കോൺഗ്രസിനെ 'ഒരു മൈക്രോസ്കോപ്പിലൂടെ മാത്രം കാണാൻ കഴിയുന്ന ന്യൂനപക്ഷ ജനതയുടെ പ്രതിനിധികളെന്ന്' കളിയാക്കി പറഞ്ഞ ബ്രിട്ടീഷ് ഉദ്യോഗസ്ഥൻ ?",
+      "options": {
+        "A": "ലോർഡ് കോൺവാലിസ്",
+        "B": "ലോർഡ് ഡഫറിൻ",
+        "C": "ലോർഡ് കഴ്സൺ",
+        "D": "ലോർഡ് റിപ്പൺ"
+      },
+      "answer": "B",
+      "deleted": false,
+      "explanation": {
+        "en": "Lord Dufferin, Viceroy when the Congress was founded (1885), mocked it as representing only a 'microscopic minority' of the people.",
+        "ml": "കോൺഗ്രസ് രൂപീകരിക്കപ്പെട്ട (1885) കാലത്തെ വൈസ്രോയി ഡഫറിൻ പ്രഭുവാണ് കോൺഗ്രസ് ജനങ്ങളിലെ 'സൂക്ഷ്മ ന്യൂനപക്ഷത്തെ' മാത്രം പ്രതിനിധീകരിക്കുന്നുവെന്ന് പരിഹസിച്ചത്."
+      },
+      "facts": [
+        {
+          "en": "Lord Curzon said the Congress was 'tottering to its fall' and he wished to assist its 'peaceful demise'; he partitioned Bengal in 1905.",
+          "ml": "കോൺഗ്രസ് തകർച്ചയിലേക്ക് നീങ്ങുകയാണെന്നും അതിന്റെ 'സമാധാനപരമായ അന്ത്യത്തിന്' സഹായിക്കുമെന്നും പറഞ്ഞത് കഴ്സൺ പ്രഭു; 1905-ൽ ബംഗാൾ വിഭജിച്ചതും അദ്ദേഹമാണ്."
+        },
+        {
+          "en": "Lord Ripon (1880–84) is the 'father of local self-government in India' and repealed the Vernacular Press Act.",
+          "ml": "റിപ്പൺ പ്രഭു (1880–84) 'ഇന്ത്യയിലെ തദ്ദേശ സ്വയംഭരണത്തിന്റെ പിതാവ്'; പ്രാദേശിക പത്രഭാഷാ നിയമം റദ്ദാക്കി."
+        },
+        {
+          "en": "Lord Cornwallis introduced the Permanent Settlement in Bengal (1793).",
+          "ml": "കോൺവാലിസ് പ്രഭുവാണ് ബംഗാളിൽ ശാശ്വത ഭൂനികുതി വ്യവസ്ഥ (1793) കൊണ്ടുവന്നത്."
+        }
+      ],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "012-2026-M-A-003",
+      "number": 3,
+      "topic": "Kerala History – Social Reformers",
+      "question_ml": "താഴെപ്പറയുന്നവയിൽ ചട്ടമ്പി സ്വാമികളുടെ കൃതി/കൃതികൾ അല്ലാത്തത് ഏത് ?",
+      "statements": [
+        "I. ആത്മോപദേശശതകം",
+        "II. ആദിഭാഷ",
+        "III. പ്രാചീന മലയാളം",
+        "IV. അഭിനവ കേരളം"
+      ],
+      "options": {
+        "A": "I മാത്രം",
+        "B": "II & III എന്നിവ",
+        "C": "I & IV എന്നിവ",
+        "D": "IV മാത്രം"
+      },
+      "answer": "C",
+      "deleted": false,
+      "explanation": {
+        "en": "Adibhasha and Prachina Malayalam are Chattampi Swamikal's works. Athmopadesa Sathakam is by Sree Narayana Guru, and Abhinava Keralam was the journal started by Vagbhatananda. So I & IV are not his.",
+        "ml": "ആദിഭാഷ, പ്രാചീന മലയാളം എന്നിവ ചട്ടമ്പി സ്വാമികളുടെ കൃതികളാണ്. ആത്മോപദേശശതകം ശ്രീനാരായണഗുരുവിന്റേതും അഭിനവ കേരളം വാഗ്ഭടാനന്ദൻ ആരംഭിച്ച മാസികയുമാണ്. അതിനാൽ I, IV എന്നിവ അദ്ദേഹത്തിന്റേതല്ല."
+      },
+      "facts": [
+        {
+          "en": "Other works of Chattampi Swamikal: Vedadhikara Nirupanam, Kristumatha Chedanam, Pracheena Malayalam, Advaita Chintha Paddhathi.",
+          "ml": "ചട്ടമ്പി സ്വാമികളുടെ മറ്റു കൃതികൾ: വേദാധികാര നിരൂപണം, ക്രിസ്തുമതച്ഛേദനം, അദ്വൈത ചിന്താപദ്ധതി."
+        },
+        {
+          "en": "Sree Narayana Guru's works include Athmopadesa Sathakam, Daiva Dasakam and Darsana Mala.",
+          "ml": "ശ്രീനാരായണഗുരുവിന്റെ കൃതികൾ: ആത്മോപദേശശതകം, ദൈവദശകം, ദർശനമാല തുടങ്ങിയവ."
+        },
+        {
+          "en": "Vagbhatananda founded the Atmavidya Sangham and published the journal Abhinava Keralam.",
+          "ml": "വാഗ്ഭടാനന്ദൻ ആത്മവിദ്യാസംഘം സ്ഥാപിക്കുകയും അഭിനവ കേരളം മാസിക പ്രസിദ്ധീകരിക്കുകയും ചെയ്തു."
+        }
+      ],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "012-2026-M-A-004",
+      "number": 4,
+      "topic": "Kerala History – Historians",
+      "question_ml": "പ്രശസ്ത ചരിത്രകാരൻ എം. ജി. എസ്. നാരായണനുമായി ബന്ധപ്പെട്ട ശരിയായ പ്രസ്താവനകൾ ഏതെല്ലാം ?",
+      "statements": [
+        "I. ഇന്ത്യൻ കൗൺസിൽ ഓഫ് ഹിസ്റ്റോറിക്കൽ റിസർച്ചിന്റെ ചെയർമാൻ ആയിട്ടുണ്ട്.",
+        "II. പെരുമാൾസ് ഓഫ് കേരള എന്ന പ്രശസ്ത ഗ്രന്ഥം രചിച്ചു.",
+        "III. കേരള സാഹിത്യ അക്കാദമി അവാർഡ് നേടിയിട്ടുണ്ട്.",
+        "IV. 2025 ഏപ്രിൽ 26 ന് അന്തരിച്ചു."
+      ],
+      "options": {
+        "A": "I & II പ്രസ്താവനകൾ മാത്രം ശരിയാണ്",
+        "B": "I, II & IV പ്രസ്താവനകൾ മാത്രം ശരിയാണ്",
+        "C": "എല്ലാ പ്രസ്താവനകളും തെറ്റാണ്",
+        "D": "എല്ലാ പ്രസ്താവനകളും ശരിയാണ്"
+      },
+      "answer": "D",
+      "deleted": false,
+      "explanation": {
+        "en": "All four are correct: M.G.S. Narayanan chaired the ICHR (2001–03), wrote 'Perumals of Kerala', won the Kerala Sahitya Akademi award, and died at Kozhikode on 26 April 2025.",
+        "ml": "നാലും ശരി: എം.ജി.എസ്. നാരായണൻ ICHR ചെയർമാനായിരുന്നു (2001–03), 'പെരുമാൾസ് ഓഫ് കേരള' രചിച്ചു, കേരള സാഹിത്യ അക്കാദമി അവാർഡ് നേടി, 2025 ഏപ്രിൽ 26-ന് കോഴിക്കോട്ട് അന്തരിച്ചു."
+      },
+      "facts": [
+        {
+          "en": "'Perumals of Kerala' is his study of the Chera Perumals of Mahodayapuram (c. 9th–12th century).",
+          "ml": "മഹോദയപുരം ചേര പെരുമാക്കന്മാരെക്കുറിച്ചുള്ള (ഏകദേശം 9–12 നൂറ്റാണ്ട്) പഠനമാണ് 'പെരുമാൾസ് ഓഫ് കേരള'."
+        },
+        {
+          "en": "He also wrote 'Kerala Charithrathinte Adisthana Silakal'.",
+          "ml": "'കേരളചരിത്രത്തിന്റെ അടിസ്ഥാനശിലകൾ' എന്ന കൃതിയും അദ്ദേഹത്തിന്റേതാണ്."
+        }
+      ],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "012-2026-M-A-005",
+      "number": 5,
+      "topic": "World History – Chinese Revolution",
+      "question_ml": "സാൻ, മിൻ, ച്യുയി ഇവ എന്താണ് ?",
+      "options": {
+        "A": "ദേശീയത, ജനാധിപത്യം, സോഷ്യലിസം",
+        "B": "സാഹോദര്യം, സമത്വം, ദേശീയത",
+        "C": "സമത്വം, സ്വാതന്ത്ര്യം, സാഹോദര്യം",
+        "D": "സ്വേച്ഛാധിപത്യം, വംശീയത, പ്രാദേശികവാദം"
+      },
+      "answer": "A",
+      "deleted": false,
+      "explanation": {
+        "en": "San Min Chu I (Three Principles of the People) of Sun Yat-sen: Nationalism, Democracy and People's Livelihood (socialism).",
+        "ml": "സൺ യാത്-സെന്നിന്റെ 'സാൻ മിൻ ചു യി' (ജനങ്ങളുടെ മൂന്ന് തത്ത്വങ്ങൾ): ദേശീയത, ജനാധിപത്യം, ജനക്ഷേമം (സോഷ്യലിസം)."
+      },
+      "facts": [
+        {
+          "en": "Liberty, Equality, Fraternity was the slogan of the French Revolution.",
+          "ml": "സ്വാതന്ത്ര്യം, സമത്വം, സാഹോദര്യം ഫ്രഞ്ച് വിപ്ലവത്തിന്റെ മുദ്രാവാക്യമാണ്."
+        },
+        {
+          "en": "Sun Yat-sen founded the Kuomintang and led the 1911 revolution that ended the Qing dynasty.",
+          "ml": "കുമിന്താങ് സ്ഥാപിച്ചതും ക്വിങ് രാജവംശം അവസാനിപ്പിച്ച 1911-ലെ വിപ്ലവം നയിച്ചതും സൺ യാത്-സെൻ ആണ്."
+        }
+      ],
+      "memory_tip": {
+        "en": "San = 3, Min = people: three principles of the people.",
+        "ml": "സാൻ = മൂന്ന്, മിൻ = ജനങ്ങൾ: ജനങ്ങളുടെ മൂന്ന് തത്ത്വങ്ങൾ."
+      },
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "012-2026-M-A-006",
+      "number": 6,
+      "topic": "Geography – Inland Waterways",
+      "question_ml": "ദേശീയ ജലപാത-3 ന്റെ ആകെ ദൈർഘ്യം",
+      "options": {
+        "A": "168 കി.മീ.",
+        "B": "1620 കി.മീ.",
+        "C": "891 കി.മീ.",
+        "D": "205 കി.മീ."
+      },
+      "answer": "D",
+      "deleted": false,
+      "explanation": {
+        "en": "National Waterway 3 (West Coast Canal, Kerala) is Kottapuram–Kollam (168 km) plus the Champakara (14 km) and Udyogamandal (23 km) canals: 205 km in total.",
+        "ml": "ദേശീയ ജലപാത 3 (പശ്ചിമതീര കനാൽ) കോട്ടപ്പുറം–കൊല്ലം (168 കി.മീ.) ഭാഗവും ചമ്പക്കര (14 കി.മീ.), ഉദ്യോഗമണ്ഡൽ (23 കി.മീ.) കനാലുകളും ചേർന്ന് ആകെ 205 കി.മീ."
+      },
+      "facts": [
+        {
+          "en": "168 km is only the Kottapuram–Kollam main stretch of NW-3.",
+          "ml": "168 കി.മീ. NW-3-ന്റെ കോട്ടപ്പുറം–കൊല്ലം പ്രധാന ഭാഗം മാത്രമാണ്."
+        },
+        {
+          "en": "NW-1 (Ganga–Bhagirathi–Hooghly, Prayagraj–Haldia) is 1620 km, the longest national waterway.",
+          "ml": "NW-1 (ഗംഗ–ഭാഗീരഥി–ഹൂഗ്ലി, പ്രയാഗ്‌രാജ്–ഹാൽദിയ) 1620 കി.മീ.; ഏറ്റവും നീളം കൂടിയ ദേശീയ ജലപാത."
+        },
+        {
+          "en": "NW-2 (Brahmaputra, Dhubri–Sadiya) is 891 km.",
+          "ml": "NW-2 (ബ്രഹ്മപുത്ര, ധുബ്രി–സാദിയ) 891 കി.മീ."
+        }
+      ],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "012-2026-M-A-007",
+      "number": 7,
+      "topic": "Geography – Mountains",
+      "question_ml": "പൂർവ്വ ഘട്ടത്തിലെ ഏറ്റവും ഉയരം കൂടിയ കൊടുമുടി",
+      "options": {
+        "A": "മഹേന്ദ്രഗിരി",
+        "B": "മുല്ലയനഗിരി",
+        "C": "ആനമുടി",
+        "D": "മീശപ്പുലിമല"
+      },
+      "answer": "A",
+      "deleted": false,
+      "explanation": {
+        "en": "Key: Mahendragiri (Odisha), which school texts list as the highest peak of the Eastern Ghats. Note: many sources give Jindhagada (about 1690 m) or Arma Konda (about 1680 m) in Andhra Pradesh as higher than Mahendragiri (about 1501 m).",
+        "ml": "ഉത്തരസൂചിക: മഹേന്ദ്രഗിരി (ഒഡീഷ); പാഠപുസ്തകങ്ങളിൽ പൂർവ്വഘട്ടത്തിലെ ഏറ്റവും ഉയരമുള്ള കൊടുമുടിയായി നൽകിയിരിക്കുന്നത് ഇതാണ്. ശ്രദ്ധിക്കുക: ആന്ധ്രാപ്രദേശിലെ ജിന്ധഗഡ (ഏകദേശം 1690 മീ.), അർമകൊണ്ട (ഏകദേശം 1680 മീ.) എന്നിവ മഹേന്ദ്രഗിരിയെക്കാൾ (ഏകദേശം 1501 മീ.) ഉയരമുള്ളതായി പല സ്രോതസ്സുകളും പറയുന്നു."
+      },
+      "facts": [
+        {
+          "en": "Mullayanagiri (Chikkamagaluru) is the highest peak in Karnataka, in the Western Ghats.",
+          "ml": "കർണാടകത്തിലെ ഏറ്റവും ഉയരമുള്ള കൊടുമുടി മുല്ലയനഗിരി (ചിക്കമഗളൂരു, പശ്ചിമഘട്ടം)."
+        },
+        {
+          "en": "Anamudi (2695 m) is the highest peak in the Western Ghats and in South India.",
+          "ml": "ആനമുടി (2695 മീ.) പശ്ചിമഘട്ടത്തിലെയും ദക്ഷിണേന്ത്യയിലെയും ഏറ്റവും ഉയരമുള്ള കൊടുമുടി."
+        },
+        {
+          "en": "Meesapulimala is the second highest peak in Kerala.",
+          "ml": "കേരളത്തിലെ രണ്ടാമത്തെ ഉയരമുള്ള കൊടുമുടി മീശപ്പുലിമല."
+        }
+      ],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "needs_check"
+    },
+    {
+      "id": "012-2026-M-A-008",
+      "number": 8,
+      "topic": "Geography – Ocean Currents",
+      "question_ml": "എല്ലാ പ്രധാന സമുദ്രങ്ങളുടെയും ഉപരിതലത്തിൽ രൂപം കൊള്ളുന്നതും ഭ്രമണം ചെയ്യുന്നതുമായ സമുദ്ര ജല സംവിധാനങ്ങൾ. ഇവ വൃത്താകൃതിയിൽ സമുദ്രജല പ്രവാഹങ്ങൾ രൂപം കൊള്ളാൻ കാരണമാവുന്നു.",
+      "options": {
+        "A": "തിരമാല",
+        "B": "വേലി",
+        "C": "ഗൈറുകൾ",
+        "D": "സമുദ്രജല പ്രവാഹം"
+      },
+      "answer": "C",
+      "deleted": false,
+      "explanation": {
+        "en": "Gyres are large rotating systems of surface currents in each major ocean; they make the currents move in a circular loop (clockwise in the northern hemisphere, anticlockwise in the southern).",
+        "ml": "ഓരോ പ്രധാന സമുദ്രത്തിലും ഉപരിതല പ്രവാഹങ്ങൾ ചേർന്ന് രൂപപ്പെടുന്ന വലിയ ഭ്രമണ സംവിധാനങ്ങളാണ് ഗൈറുകൾ; ഉത്തരാർദ്ധഗോളത്തിൽ ഘടികാരദിശയിലും ദക്ഷിണാർദ്ധഗോളത്തിൽ എതിർദിശയിലും ഇവ ചുറ്റുന്നു."
+      },
+      "facts": [
+        {
+          "en": "Waves (thiramala) are up-and-down movements of the surface, mainly caused by wind.",
+          "ml": "തിരമാലകൾ പ്രധാനമായും കാറ്റുമൂലം ഉപരിതലത്തിലുണ്ടാകുന്ന ഉയർച്ച-താഴ്ചകളാണ്."
+        },
+        {
+          "en": "Tides (veli) are the periodic rise and fall of sea level caused by the Moon's and Sun's gravity.",
+          "ml": "ചന്ദ്രന്റെയും സൂര്യന്റെയും ഗുരുത്വാകർഷണം മൂലം സമുദ്രനിരപ്പ് ക്രമമായി ഉയരുന്നതും താഴുന്നതുമാണ് വേലി."
+        }
+      ],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "012-2026-M-A-009",
+      "number": 9,
+      "topic": "Geography – Clouds",
+      "question_ml": "തന്നിരിക്കുന്നവയിൽ ഏറ്റവും ഉയരത്തിൽ കാണപ്പെടുന്ന മേഘം",
+      "options": {
+        "A": "സിറസ്",
+        "B": "സ്ട്രാറ്റസ്",
+        "C": "നിംബസ്",
+        "D": "ക്യുമുലസ്"
+      },
+      "answer": "A",
+      "deleted": false,
+      "explanation": {
+        "en": "Cirrus are thin, feathery high clouds (about 8–12 km) made of ice crystals.",
+        "ml": "ഐസ് പരലുകൾ കൊണ്ടുള്ള, തൂവൽ പോലുള്ള, ഏറ്റവും ഉയരത്തിൽ (ഏകദേശം 8–12 കി.മീ.) കാണുന്ന മേഘങ്ങളാണ് സിറസ്."
+      },
+      "facts": [
+        {
+          "en": "Stratus are low, layered grey clouds that cover the sky like a sheet.",
+          "ml": "സ്ട്രാറ്റസ് ആകാശം മുഴുവൻ പാളിപോലെ മൂടുന്ന താഴ്ന്ന ചാരനിറ മേഘങ്ങളാണ്."
+        },
+        {
+          "en": "Nimbus are dark rain-bearing clouds.",
+          "ml": "നിംബസ് മഴ നൽകുന്ന ഇരുണ്ട മേഘങ്ങളാണ്."
+        },
+        {
+          "en": "Cumulus are puffy, cotton-like clouds with flat bases; they can grow into cumulonimbus (thunderclouds).",
+          "ml": "പഞ്ഞിക്കെട്ടുപോലുള്ള മേഘങ്ങളാണ് ക്യുമുലസ്; ഇവ വളർന്ന് ഇടിമേഘങ്ങളായ ക്യുമുലോനിംബസ് ആകാം."
+        }
+      ],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "012-2026-M-A-010",
+      "number": 10,
+      "topic": "Geography – Maps",
+      "question_ml": "കോണ്ടൂർ രേഖയെക്കുറിച്ചുള്ള ശരിയായ പ്രസ്താവന ഏത് ?",
+      "statements": [
+        "പ്രസ്താവന 1 : അകലം കൂടിയ കോണ്ടൂർ രേഖകൾ ചരിവ് കുറഞ്ഞ പ്രതലത്തെയും അടുത്ത് വരച്ചിരിക്കുന്നവ കുത്തനെയുള്ള ചരിവിനെയും കാണിക്കുന്നു.",
+        "പ്രസ്താവന 2 : വ്യത്യസ്ത ഉയരങ്ങളെ കാണിക്കുന്ന കോണ്ടൂർ രേഖകൾ തമ്മിൽ പരസ്പരം മുറിച്ചു കടക്കാറില്ല."
+      ],
+      "options": {
+        "A": "പ്രസ്താവന 1 ശരി 2 തെറ്റ്",
+        "B": "പ്രസ്താവന 2 ശരി 1 തെറ്റ്",
+        "C": "രണ്ട് പ്രസ്താവനകളും ശരി",
+        "D": "രണ്ട് പ്രസ്താവനകളും തെറ്റ്"
+      },
+      "answer": "C",
+      "deleted": false,
+      "explanation": {
+        "en": "Both are true. Widely spaced contours show a gentle slope and closely spaced ones a steep slope. Contours of different heights never cross (they may merge only at a vertical cliff).",
+        "ml": "രണ്ടും ശരി. അകന്ന കോണ്ടൂർ രേഖകൾ ചെറിയ ചരിവും അടുത്തടുത്തുള്ളവ കുത്തനെയുള്ള ചരിവും കാണിക്കുന്നു. വ്യത്യസ്ത ഉയരങ്ങളുടെ കോണ്ടൂർ രേഖകൾ പരസ്പരം മുറിച്ചുകടക്കില്ല (കുത്തനെയുള്ള പാറക്കെട്ടിൽ മാത്രം ചേർന്നുവരാം)."
+      },
+      "facts": [
+        {
+          "en": "A contour line joins places of equal height above mean sea level.",
+          "ml": "സമുദ്രനിരപ്പിൽ നിന്ന് ഒരേ ഉയരമുള്ള സ്ഥലങ്ങളെ യോജിപ്പിക്കുന്ന രേഖയാണ് കോണ്ടൂർ രേഖ."
+        },
+        {
+          "en": "The fixed height difference between successive contours is the contour interval.",
+          "ml": "അടുത്തടുത്ത കോണ്ടൂർ രേഖകൾ തമ്മിലുള്ള ഉയര വ്യത്യാസമാണ് കോണ്ടൂർ ഇടവേള."
+        }
+      ],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "012-2026-M-A-011",
+      "number": 11,
+      "topic": "Indian Economy – Five Year Plans",
+      "question_ml": "പഞ്ചവത്സര പദ്ധതികളുമായി ബന്ധപ്പെട്ട ശരിയായ പ്രസ്താവന ഏത് ?",
+      "statements": [
+        "i. നാലാം പഞ്ചവത്സരപദ്ധതി ലക്ഷ്യം വെച്ച വളർച്ചാ നിരക്ക് 5% ൽ കൂടുതലാണ്.",
+        "ii. വാർഷിക പദ്ധതികൾ നടപ്പാക്കിയത് മൂന്നാം പദ്ധതിയുടെയും നാലാം പദ്ധതി യുടെയും ഇടയിലാണ്.",
+        "iii. രണ്ടാം പഞ്ചവത്സര പദ്ധതി ഹാരോഡ്-ഡോമർ മോഡൽ അടിസ്ഥാനമാക്കി യാണ് തയ്യാറാക്കിയത്."
+      ],
+      "options": {
+        "A": "i മാത്രം ശരിയാണ്",
+        "B": "i & ii മാത്രം ശരിയാണ്",
+        "C": "i, ii, iii പ്രസ്താവനകൾ ശരിയാണ്",
+        "D": "ii & iii പ്രസ്താവനകൾ മാത്രം ശരിയാണ്"
+      },
+      "answer": "A",
+      "deleted": false,
+      "explanation": {
+        "en": "Key: i only. The Fourth Plan (1969–74) targeted about 5.7% growth, so i is true; iii is false because the Second Plan used the Mahalanobis model (the First Plan used Harrod-Domar). Possible key error: ii also looks true, since three Annual Plans (1966–69) came between the Third and Fourth Plans, which would make B (i & ii) correct.",
+        "ml": "ഉത്തരസൂചിക: i മാത്രം. നാലാം പദ്ധതി (1969–74) ഏകദേശം 5.7% വളർച്ച ലക്ഷ്യമിട്ടു, അതിനാൽ i ശരി; രണ്ടാം പദ്ധതി മഹലനോബിസ് മാതൃകയിലായിരുന്നതിനാൽ iii തെറ്റ് (ഹാരോഡ്-ഡോമർ ഒന്നാം പദ്ധതിയുടേത്). ശ്രദ്ധിക്കുക: മൂന്നാം പദ്ധതിക്കും നാലാം പദ്ധതിക്കും ഇടയിൽ (1966–69) മൂന്ന് വാർഷിക പദ്ധതികൾ നടപ്പാക്കിയതിനാൽ ii-ഉം ശരിയാണെന്ന് തോന്നുന്നു; അങ്ങനെയെങ്കിൽ B (i & ii) ആണ് ശരി."
+      },
+      "facts": [
+        {
+          "en": "The First Plan (1951–56) was based on the Harrod-Domar model and focused on agriculture.",
+          "ml": "ഒന്നാം പദ്ധതി (1951–56) ഹാരോഡ്-ഡോമർ മാതൃകയിൽ; കാർഷിക മേഖലയ്ക്ക് ഊന്നൽ."
+        },
+        {
+          "en": "The Second Plan (1956–61) followed the P.C. Mahalanobis model and stressed heavy industry.",
+          "ml": "രണ്ടാം പദ്ധതി (1956–61) പി.സി. മഹലനോബിസ് മാതൃകയിൽ; ഘനവ്യവസായങ്ങൾക്ക് ഊന്നൽ."
+        },
+        {
+          "en": "Annual Plans were also run in 1990–92, between the Seventh and Eighth Plans.",
+          "ml": "ഏഴാം പദ്ധതിക്കും എട്ടാം പദ്ധതിക്കും ഇടയിൽ (1990–92) വീണ്ടും വാർഷിക പദ്ധതികൾ നടപ്പാക്കി."
+        }
+      ],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "needs_check",
+      "correct_answer": "B",
+      "correction": {
+        "en": "After the Third Plan (1961-66), a 'plan holiday' followed with three Annual Plans (1966-69) before the Fourth Plan began in 1969, so statement ii is true. Statement i is also true (the Fourth Plan targeted about 5.6-5.7% growth) and iii is false (the Second Plan used the Mahalanobis model), so 'i & ii only' (B) is correct. PSC's final key gives A.",
+        "ml": "മൂന്നാം പദ്ധതിക്ക് (1961-66) ശേഷം നാലാം പദ്ധതി (1969) തുടങ്ങുന്നതിന് മുമ്പ് 1966-69-ൽ മൂന്ന് വാർഷിക പദ്ധതികൾ ('പ്ലാൻ ഹോളിഡേ') നടപ്പാക്കി; അതിനാൽ ii ശരിയാണ്. നാലാം പദ്ധതി ഏകദേശം 5.6-5.7% വളർച്ച ലക്ഷ്യമിട്ടതിനാൽ i-ഉം ശരി; രണ്ടാം പദ്ധതി മഹലനോബിസ് മാതൃകയിലായതിനാൽ iii തെറ്റ്. ശരിയുത്തരം B (i & ii). PSC അന്തിമ സൂചിക A നൽകുന്നു.",
+        "source_url": "https://en.wikipedia.org/wiki/Five-Year_Plans_of_India"
+      }
+    },
+    {
+      "id": "012-2026-M-A-012",
+      "number": 12,
+      "topic": "Indian Economy – Green Revolution",
+      "question_ml": "ഹരിത വിപ്ലവവുമായി ബന്ധപ്പെട്ട പ്രസ്താവനകളിൽ തെറ്റ് ഏത് ?",
+      "statements": [
+        "i. ഒന്നാം ഘട്ടത്തിൽ ഹരിതവിപ്ലവം എല്ലാ സംസ്ഥാനങ്ങളിലും നടപ്പിലാക്കി.",
+        "ii. ഇന്ത്യയിലെ ഹരിത വിപ്ലവത്തിന്റെ പിതാവ് M.S. സ്വാമിനാഥനാണ്.",
+        "iii. ഹരിത വിപ്ലവം ചെറുകിട കർഷകർക്ക് കൂടുതൽ ഗുണം ചെയ്തു.",
+        "iv. കാർഷിക ഉല്പാദനവും ഉല്പാദന ക്ഷമതയും ഗണ്യമായി വർധിച്ചു."
+      ],
+      "options": {
+        "A": "i & iv",
+        "B": "ii & iv",
+        "C": "i & iii",
+        "D": "iii & iv"
+      },
+      "answer": "C",
+      "deleted": false,
+      "explanation": {
+        "en": "i is wrong: the first phase was limited to irrigated areas such as Punjab, Haryana and western Uttar Pradesh. iii is wrong: big farmers who could afford HYV seeds, fertilisers and irrigation gained most. ii and iv are true.",
+        "ml": "i തെറ്റ്: ഒന്നാം ഘട്ടം പഞ്ചാബ്, ഹരിയാന, പടിഞ്ഞാറൻ ഉത്തർപ്രദേശ് പോലുള്ള ജലസേചന സൗകര്യമുള്ള പ്രദേശങ്ങളിൽ മാത്രമായിരുന്നു. iii തെറ്റ്: അത്യുല്പാദന വിത്തും വളവും ജലസേചനവും താങ്ങാനാവുന്ന വൻകിട കർഷകർക്കാണ് കൂടുതൽ ഗുണം ലഭിച്ചത്. ii, iv ശരി."
+      },
+      "facts": [
+        {
+          "en": "M.S. Swaminathan is the father of the Green Revolution in India; Norman Borlaug is its global father.",
+          "ml": "ഇന്ത്യൻ ഹരിതവിപ്ലവത്തിന്റെ പിതാവ് എം.എസ്. സ്വാമിനാഥൻ; ലോക ഹരിതവിപ്ലവത്തിന്റെ പിതാവ് നോർമൻ ബോർലോഗ്."
+        },
+        {
+          "en": "Wheat gained the most from the Green Revolution.",
+          "ml": "ഹരിതവിപ്ലവത്തിന്റെ ഏറ്റവും വലിയ നേട്ടം ഗോതമ്പിനായിരുന്നു."
+        }
+      ],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "012-2026-M-A-013",
+      "number": 13,
+      "topic": "Indian Economy – Economic Reforms 1991",
+      "question_ml": "1991 ലെ പുത്തൻ സാമ്പത്തിക നയങ്ങളുമായി ബന്ധപ്പെട്ട ശരിയല്ലാത്ത പ്രസ്താവന ഏത് ?",
+      "statements": [
+        "i. പൊതുമേഖലക്ക് സംവരണം ചെയ്ത സ്ഥാപനങ്ങൾ സ്വകാര്യ മേഖലക്ക് വിട്ടു കൊടുത്തു.",
+        "ii. ഇറക്കുമതിക്ക് ബദൽ നയം (Import Substitution Policy) തദ്ദേശീയ വ്യവസായങ്ങളെ സംരക്ഷിച്ചു.",
+        "iii. വ്യവസായ സംരംഭങ്ങൾ ആരംഭിക്കുന്നതിനുള്ള ലൈസൻസിംഗ് നിർത്തലാക്കി.",
+        "iv. സമ്പദ്‌വ്യവസ്ഥയിൽ സ്വകാര്യമേഖലയുടെ പങ്ക് കുറച്ചു."
+      ],
+      "options": {
+        "A": "ii & iii",
+        "B": "iii & iv",
+        "C": "ii മാത്രം",
+        "D": "iv മാത്രം"
+      },
+      "answer": null,
+      "deleted": true,
+      "explanation": {
+        "en": "PSC deleted this question. Likely reason: two statements are not true of the 1991 policy (ii, since import substitution was the pre-1991 strategy that the reforms moved away from, and iv, since the reforms increased the private sector's role), but no option gives ii & iv.",
+        "ml": "PSC ഈ ചോദ്യം റദ്ദാക്കി. കാരണം: 1991-ലെ നയവുമായി ബന്ധപ്പെട്ട് ii (ഇറക്കുമതി ബദൽ നയം 1991-നു മുമ്പുള്ള തന്ത്രമായിരുന്നു; പരിഷ്കാരങ്ങൾ അതിൽ നിന്ന് മാറി), iv (പരിഷ്കാരങ്ങൾ സ്വകാര്യമേഖലയുടെ പങ്ക് വർധിപ്പിച്ചു) എന്നീ രണ്ടും തെറ്റാണ്; എന്നാൽ ii & iv എന്ന ഓപ്ഷൻ ഇല്ല."
+      },
+      "facts": [
+        {
+          "en": "The 1991 reforms are summed up as LPG: Liberalisation, Privatisation, Globalisation (Narasimha Rao government, Finance Minister Manmohan Singh).",
+          "ml": "1991-ലെ പരിഷ്കാരങ്ങൾ LPG: ഉദാരവൽക്കരണം, സ്വകാര്യവൽക്കരണം, ആഗോളവൽക്കരണം (നരസിംഹറാവു സർക്കാർ, ധനമന്ത്രി മൻമോഹൻ സിംഗ്)."
+        },
+        {
+          "en": "Industrial licensing was abolished for most industries; only a few (such as alcohol, tobacco, defence equipment, hazardous chemicals) still need a licence.",
+          "ml": "മിക്ക വ്യവസായങ്ങൾക്കും ലൈസൻസ് നിർത്തലാക്കി; മദ്യം, പുകയില, പ്രതിരോധ ഉപകരണങ്ങൾ, അപകടകരമായ രാസവസ്തുക്കൾ തുടങ്ങി ചിലതിന് മാത്രം ലൈസൻസ് വേണം."
+        },
+        {
+          "en": "Many sectors once reserved for the public sector were opened to private firms, and disinvestment of public sector units began.",
+          "ml": "പൊതുമേഖലയ്ക്ക് സംവരണം ചെയ്തിരുന്ന പല മേഖലകളും സ്വകാര്യമേഖലയ്ക്ക് തുറന്നുകൊടുത്തു; പൊതുമേഖലാ ഓഹരി വിറ്റഴിക്കലും ആരംഭിച്ചു."
+        }
+      ],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "012-2026-M-A-014",
+      "number": 14,
+      "topic": "Indian Economy – Banking",
+      "question_ml": "നബാർഡുമായി (NABARD) ബന്ധപ്പെട്ട ശരിയായ പ്രസ്താവന ഏത് ?",
+      "statements": [
+        "i. നബാർഡ് സ്ഥാപിതമായത് 1985 ലാണ്.",
+        "ii. നരസിംഹം കമ്മിറ്റിയുടെ ശുപാർശയുടെ ഫലമായി സ്ഥാപിതമായി.",
+        "iii. നബാർഡിന്റെ ആസ്ഥാനം മുംബൈയാണ്.",
+        "iv. ഇത് കൃഷിക്കും ഗ്രാമവികസനത്തിനും വേണ്ടി പ്രവർത്തിക്കുന്നു."
+      ],
+      "options": {
+        "A": "i & ii",
+        "B": "ii & iii",
+        "C": "i & iv",
+        "D": "iii & iv"
+      },
+      "answer": "D",
+      "deleted": false,
+      "explanation": {
+        "en": "iii and iv are true: NABARD is headquartered in Mumbai and serves agriculture and rural development. i is wrong (set up on 12 July 1982) and ii is wrong (recommended by the CRAFICARD committee under B. Sivaraman, not the Narasimham Committee).",
+        "ml": "iii, iv ശരി: നബാർഡിന്റെ ആസ്ഥാനം മുംബൈ; കൃഷിക്കും ഗ്രാമവികസനത്തിനും വേണ്ടി പ്രവർത്തിക്കുന്നു. i തെറ്റ് (സ്ഥാപിതമായത് 1982 ജൂലൈ 12); ii തെറ്റ് (ശുപാർശ ചെയ്തത് ബി. ശിവരാമൻ അധ്യക്ഷനായ CRAFICARD കമ്മിറ്റി; നരസിംഹം കമ്മിറ്റിയല്ല)."
+      },
+      "facts": [
+        {
+          "en": "The Narasimham Committees (1991, 1998) recommended banking sector reforms.",
+          "ml": "നരസിംഹം കമ്മിറ്റികൾ (1991, 1998) ബാങ്കിംഗ് മേഖലയിലെ പരിഷ്കാരങ്ങൾ ശുപാർശ ചെയ്തു."
+        },
+        {
+          "en": "NABARD stands for National Bank for Agriculture and Rural Development.",
+          "ml": "NABARD: നാഷണൽ ബാങ്ക് ഫോർ അഗ്രികൾച്ചർ ആൻഡ് റൂറൽ ഡെവലപ്മെന്റ്."
+        }
+      ],
+      "memory_tip": {
+        "en": "NABARD = 1982 = Sivaraman.",
+        "ml": "നബാർഡ് = 1982 = ശിവരാമൻ."
+      },
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "012-2026-M-A-015",
+      "number": 15,
+      "topic": "Current Affairs – Economy",
+      "question_ml": "താഴെ തന്ന പ്രസ്താവനകളിൽ തെറ്റ് ഏത് ?",
+      "statements": [
+        "i. ഇന്ത്യയിലെ ആദ്യത്തെ ഡിജിറ്റൽ ബാങ്കിംഗ് സംസ്ഥാനം കർണാടകയാണ്.",
+        "ii. D-SIB ബാങ്കുകളിൽ ICICI ഉൾപ്പെടുന്നു.",
+        "iii. നീതി ആയോഗിന്റെ CEO ശ്രീ. B. V. R. സുബ്രഹ്മണ്യം ആണ്.",
+        "iv. 2023-ലെ സാമ്പത്തികശാസ്ത്ര നോബൽ സമ്മാനത്തിന് അർഹയായത് നർഗീസ് മുഹമ്മദിയാണ്."
+      ],
+      "options": {
+        "A": "i & ii",
+        "B": "i & iv",
+        "C": "ii & iii",
+        "D": "iii & iv"
+      },
+      "answer": "B",
+      "deleted": false,
+      "explanation": {
+        "en": "i and iv are wrong. Kerala, not Karnataka, was declared India's first complete digital banking state. The 2023 Economics Nobel went to Claudia Goldin; Narges Mohammadi won the 2023 Nobel Peace Prize. ii and iii were true at the time of the exam.",
+        "ml": "i, iv തെറ്റ്. ഇന്ത്യയിലെ ആദ്യത്തെ സമ്പൂർണ ഡിജിറ്റൽ ബാങ്കിംഗ് സംസ്ഥാനം കേരളമാണ്, കർണാടകയല്ല. 2023-ലെ സാമ്പത്തികശാസ്ത്ര നോബൽ ക്ലോഡിയ ഗോൾഡിനാണ്; നർഗീസ് മുഹമ്മദിക്ക് 2023-ലെ സമാധാന നോബലാണ് ലഭിച്ചത്. ii, iii പരീക്ഷാസമയത്ത് ശരിയാണ്."
+      },
+      "facts": [
+        {
+          "en": "RBI's Domestic Systemically Important Banks (D-SIBs) are SBI, HDFC Bank and ICICI Bank.",
+          "ml": "RBI-യുടെ D-SIB ബാങ്കുകൾ: SBI, HDFC ബാങ്ക്, ICICI ബാങ്ക്."
+        },
+        {
+          "en": "B.V.R. Subrahmanyam became CEO of NITI Aayog in February 2023.",
+          "ml": "ബി.വി.ആർ. സുബ്രഹ്മണ്യം 2023 ഫെബ്രുവരിയിൽ നീതി ആയോഗ് CEO ആയി."
+        }
+      ],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "needs_check"
+    },
+    {
+      "id": "012-2026-M-A-016",
+      "number": 16,
+      "topic": "Indian Constitution – Elections",
+      "question_ml": "എഫ്. പി. റ്റി. പി. (FPTP) യുടെ പൂർണ്ണ രൂപം",
+      "options": {
+        "A": "ഫസ്റ്റ് പെയ്ഡ് ദ ടാക്സ് സിസ്റ്റം",
+        "B": "ഫസ്റ്റ് പാസ്റ്റ് ദ പോസ്റ്റ് സിസ്റ്റം",
+        "C": "ഫസ്റ്റ് പ്രിവിലേജിഡ് പേഴ്സൺ",
+        "D": "ഇതൊന്നുമല്ല"
+      },
+      "answer": "B",
+      "deleted": false,
+      "explanation": {
+        "en": "FPTP = First Past the Post system: the candidate with the most votes in a constituency wins, even without a majority. India uses it for Lok Sabha and Assembly elections.",
+        "ml": "FPTP = ഫസ്റ്റ് പാസ്റ്റ് ദ പോസ്റ്റ് സിസ്റ്റം: ഒരു മണ്ഡലത്തിൽ ഏറ്റവും കൂടുതൽ വോട്ട് നേടുന്നയാൾ ഭൂരിപക്ഷമില്ലെങ്കിലും വിജയിക്കുന്നു. ലോക്‌സഭ, നിയമസഭ തെരഞ്ഞെടുപ്പുകൾക്ക് ഇന്ത്യ ഈ രീതി ഉപയോഗിക്കുന്നു."
+      },
+      "facts": [
+        {
+          "en": "The President and Rajya Sabha members are elected by proportional representation through the single transferable vote.",
+          "ml": "രാഷ്ട്രപതിയെയും രാജ്യസഭാംഗങ്ങളെയും ഒറ്റ കൈമാറ്റ വോട്ടിലൂടെയുള്ള ആനുപാതിക പ്രാതിനിധ്യ രീതിയിലാണ് തെരഞ്ഞെടുക്കുന്നത്."
+        }
+      ],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "012-2026-M-A-017",
+      "number": 17,
+      "topic": "Indian Constitution – Seventh Schedule",
+      "question_ml": "താഴെ തന്നിരിക്കുന്നവയിൽ കൺകറന്റ് ലിസ്റ്റിൽ ഉൾപ്പെടാത്തത് ഏത് ?",
+      "options": {
+        "A": "ദത്തെടുക്കൽ",
+        "B": "തൊഴിലാളി സംഘടന",
+        "C": "വനം",
+        "D": "വ്യാപാരവും വാണിജ്യവും"
+      },
+      "answer": "D",
+      "deleted": false,
+      "explanation": {
+        "en": "Trade and commerce within the State is in the State List (entry 26). Adoption (entry 5), trade unions (entry 22) and forests (entry 17A) are in the Concurrent List.",
+        "ml": "സംസ്ഥാനത്തിനകത്തെ വ്യാപാരവും വാണിജ്യവും സംസ്ഥാന ലിസ്റ്റിലാണ് (എൻട്രി 26). ദത്തെടുക്കൽ (എൻട്രി 5), തൊഴിലാളി സംഘടന (എൻട്രി 22), വനം (എൻട്രി 17A) എന്നിവ കൺകറന്റ് ലിസ്റ്റിലാണ്."
+      },
+      "facts": [
+        {
+          "en": "Forests, education, wildlife protection, weights and measures, and administration of justice moved from the State List to the Concurrent List by the 42nd Amendment (1976).",
+          "ml": "42-ാം ഭേദഗതി (1976) വനം, വിദ്യാഭ്യാസം, വന്യജീവി സംരക്ഷണം, അളവുതൂക്കം, നീതിനിർവഹണം എന്നിവ സംസ്ഥാന ലിസ്റ്റിൽ നിന്ന് കൺകറന്റ് ലിസ്റ്റിലേക്ക് മാറ്റി."
+        },
+        {
+          "en": "Inter-state trade and commerce is in the Union List (entry 42).",
+          "ml": "അന്തർസംസ്ഥാന വ്യാപാരവും വാണിജ്യവും യൂണിയൻ ലിസ്റ്റിലാണ് (എൻട്രി 42)."
+        }
+      ],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "012-2026-M-A-018",
+      "number": 18,
+      "topic": "Indian Constitution – Constitutional Bodies",
+      "question_ml": "ഇന്ത്യൻ ഭരണഘടനയിൽ ദേശീയ പിന്നോക്ക വിഭാഗ കമ്മീഷനെ കുറിച്ച് പ്രതിപാദിക്കുന്ന അനുഛേദം",
+      "options": {
+        "A": "അനുഛേദം – 337",
+        "B": "അനുഛേദം – 338 (A)",
+        "C": "അനുഛേദം – 338 (B)",
+        "D": "അനുഛേദം – 338"
+      },
+      "answer": "C",
+      "deleted": false,
+      "explanation": {
+        "en": "Article 338B (added by the 102nd Amendment, 2018) gives constitutional status to the National Commission for Backward Classes.",
+        "ml": "102-ാം ഭേദഗതി (2018) കൂട്ടിച്ചേർത്ത അനുഛേദം 338B ദേശീയ പിന്നോക്ക വിഭാഗ കമ്മീഷന് ഭരണഘടനാ പദവി നൽകി."
+      },
+      "facts": [
+        {
+          "en": "Article 338: National Commission for Scheduled Castes.",
+          "ml": "അനുഛേദം 338: ദേശീയ പട്ടികജാതി കമ്മീഷൻ."
+        },
+        {
+          "en": "Article 338A: National Commission for Scheduled Tribes (89th Amendment, 2003).",
+          "ml": "അനുഛേദം 338A: ദേശീയ പട്ടികവർഗ കമ്മീഷൻ (89-ാം ഭേദഗതി, 2003)."
+        },
+        {
+          "en": "Article 337: special provision for educational grants to the Anglo-Indian community.",
+          "ml": "അനുഛേദം 337: ആംഗ്ലോ-ഇന്ത്യൻ സമുദായത്തിനുള്ള വിദ്യാഭ്യാസ ഗ്രാന്റുകൾ."
+        }
+      ],
+      "memory_tip": {
+        "en": "338 SC, 338A ST, 338B BC: alphabetical order after SC.",
+        "ml": "338 SC, 338A ST, 338B BC."
+      },
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "012-2026-M-A-019",
+      "number": 19,
+      "topic": "Indian Constitution – State Executive",
+      "question_ml": "ശരിയായ പ്രസ്താവന കണ്ടെത്തുക.",
+      "statements": [
+        "a. ഒരു സംസ്ഥാനത്തെ മന്ത്രിമാരുടെ എണ്ണം മുഖ്യമന്ത്രി ഉൾപ്പെടെ 12-ൽ കുറയാൻ പാടുള്ളതല്ല.",
+        "b. ഒരു സംസ്ഥാനത്തെ മന്ത്രിസഭയിലെ മന്ത്രിമാരുടെ ആകെ എണ്ണം മുഖ്യമന്ത്രി ഉൾപ്പെടെ ആ നിയമസഭയിലെ ആകെ അംഗങ്ങളുടെ 15 ശതമാനത്തിൽ കവിയാൻ പാടുള്ളതല്ല.",
+        "c. മന്ത്രിസഭ സംസ്ഥാനത്തെ നിയമസഭയോട് കൂട്ടുത്തരവാദിത്തം ഉണ്ടായിരിക്കണ മെന്ന് പ്രസ്താപിച്ചിരിക്കുന്നത് ഭരണഘടനയുടെ 164 (2) അനുഛേദം ആകുന്നു.",
+        "d. ഗവർണർക്ക് ഇഷ്ടമുള്ളിടത്തോളം കാലം അഡ്വക്കേറ്റ് – ജനറലിന് ഉദ്യോഗം വഹിക്കാവുന്നതാണ്."
+      ],
+      "options": {
+        "A": "b, c, d ശരി",
+        "B": "a, c, d ശരി",
+        "C": "a, b, c ശരി",
+        "D": "എല്ലാം ശരി"
+      },
+      "answer": "D",
+      "deleted": false,
+      "explanation": {
+        "en": "All are correct. Article 164(1A) (91st Amendment, 2003): the council of ministers, including the Chief Minister, must not exceed 15% of the Assembly's strength and must not be fewer than 12. Article 164(2): collective responsibility to the Legislative Assembly. Article 165(3): the Advocate General holds office during the pleasure of the Governor.",
+        "ml": "എല്ലാം ശരി. അനുഛേദം 164(1A) (91-ാം ഭേദഗതി, 2003): മുഖ്യമന്ത്രി ഉൾപ്പെടെ മന്ത്രിമാരുടെ എണ്ണം നിയമസഭാംഗങ്ങളുടെ 15%-ൽ കൂടരുത്, 12-ൽ കുറയരുത്. അനുഛേദം 164(2): നിയമസഭയോടുള്ള കൂട്ടുത്തരവാദിത്തം. അനുഛേദം 165(3): അഡ്വക്കേറ്റ് ജനറൽ ഗവർണറുടെ പ്രീതിയുള്ളിടത്തോളം കാലം പദവി വഹിക്കും."
+      },
+      "facts": [
+        {
+          "en": "Article 165: Advocate General, the highest law officer of a State; appointed by the Governor.",
+          "ml": "അനുഛേദം 165: സംസ്ഥാനത്തെ ഏറ്റവും ഉയർന്ന നിയമ ഉദ്യോഗസ്ഥനായ അഡ്വക്കേറ്റ് ജനറൽ; ഗവർണർ നിയമിക്കുന്നു."
+        },
+        {
+          "en": "At the Union level, Article 75(1A) sets the 15% limit of Lok Sabha strength, with no minimum.",
+          "ml": "കേന്ദ്രത്തിൽ അനുഛേദം 75(1A) ലോക്‌സഭാംഗസംഖ്യയുടെ 15% പരിധി നിശ്ചയിക്കുന്നു; കുറഞ്ഞ എണ്ണം നിശ്ചയിച്ചിട്ടില്ല."
+        }
+      ],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "012-2026-M-A-020",
+      "number": 20,
+      "topic": "Indian Constitution – State Legislature",
+      "question_ml": "താഴെ തന്നിരിക്കുന്നവയിൽ തെറ്റായ പ്രസ്താവന ഏത് ?",
+      "options": {
+        "A": "ഒരു സംസ്ഥാനത്ത് നിയമ സമിതിയിലെ അംഗങ്ങൾ എന്നത്, ആ സമിതിയിലെ ആകെയുള്ള സംഖ്യ ആ സംസ്ഥാന നിയമസഭയിലെ അംഗങ്ങളുടെ സംഖ്യയുടെ മൂന്നിലൊന്നിൽ കവിയാൻ പാടുള്ളതല്ല.",
+        "B": "ഒരു സംസ്ഥാനത്തിന്റെ നിയമസഭയിലെ അംഗം തന്റെ സ്ഥാനം സ്വീകരിക്കുന്നതിന് മുമ്പ് ഗവർണ്ണറുടെയോ അദ്ദേഹം അതിലേക്ക് നിയമിക്കുന്ന ആളുടെയോ മുമ്പാകെ പ്രതിജ്ഞ ചെയ്യേണ്ടതാണ് എന്ന് പറഞ്ഞിരിക്കുന്ന അനുഛേദം 189 ആകുന്നു.",
+        "C": "ഒരു പണബിൽ നിയമസമിതിയിൽ അവതരിപ്പിക്കുവാൻ പാടുള്ളതല്ല എന്ന് ഭരണഘടനയുടെ 198 (1) അനുഛേദം പറഞ്ഞിരിക്കുന്നു.",
+        "D": "ഹൈക്കോടതിയിലെ ഏതെങ്കിലും ജഡ്ജിയുടെ കർത്തവ്യനിർവ്വഹണ പെരുമാറ്റത്തെപ്പറ്റി സംസ്ഥാനത്തിന്റെ നിയമ നിർമ്മാണ സഭയിൽ ചർച്ച പാടില്ല."
+      },
+      "answer": "B",
+      "deleted": false,
+      "explanation": {
+        "en": "B is wrong: the oath or affirmation of State legislators is in Article 188. Article 189 deals with voting in the Houses and the power to act despite vacancies. A (Article 171(1)), C (Article 198(1)) and D (Article 211) are correct.",
+        "ml": "B തെറ്റ്: സംസ്ഥാന നിയമസഭാംഗങ്ങളുടെ സത്യപ്രതിജ്ഞ അനുഛേദം 188-ലാണ്. അനുഛേദം 189 സഭകളിലെ വോട്ടെടുപ്പും ഒഴിവുകളുണ്ടായാലും പ്രവർത്തിക്കാനുള്ള അധികാരവുമാണ്. A (അനുഛേദം 171(1)), C (അനുഛേദം 198(1)), D (അനുഛേദം 211) എന്നിവ ശരി."
+      },
+      "facts": [
+        {
+          "en": "A Legislative Council must have at least 40 members and at most one-third of the Assembly's strength (Article 171).",
+          "ml": "നിയമസമിതിയിൽ കുറഞ്ഞത് 40 അംഗങ്ങളും പരമാവധി നിയമസഭാംഗസംഖ്യയുടെ മൂന്നിലൊന്നും (അനുഛേദം 171)."
+        },
+        {
+          "en": "Article 211 bars discussion in a State Legislature on the conduct of Supreme Court or High Court judges in their duties.",
+          "ml": "സുപ്രീംകോടതി/ഹൈക്കോടതി ജഡ്ജിമാരുടെ ഔദ്യോഗിക പെരുമാറ്റം സംസ്ഥാന നിയമസഭയിൽ ചർച്ച ചെയ്യുന്നത് അനുഛേദം 211 വിലക്കുന്നു."
+        },
+        {
+          "en": "A money bill can be introduced only in the Legislative Assembly; the Council can hold it for at most 14 days.",
+          "ml": "പണബിൽ നിയമസഭയിൽ മാത്രമേ അവതരിപ്പിക്കാനാകൂ; നിയമസമിതിക്ക് പരമാവധി 14 ദിവസം മാത്രമേ തടഞ്ഞുവയ്ക്കാനാകൂ."
+        }
+      ],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "012-2026-M-A-021",
+      "number": 21,
+      "topic": "Indian Constitution – Supreme Court",
+      "question_ml": "ഇന്ത്യൻ ഭരണഘടനയിൽ സുപ്രീംകോടതിയുടെ പ്രത്യേക അധികാരമായ ഉദ്‌ഭവാധികാരത്തെ കുറിച്ച് പറഞ്ഞിരിക്കുന്ന അനുഛേദം",
+      "options": {
+        "A": "129 – അനുഛേദം",
+        "B": "131 – അനുഛേദം",
+        "C": "132 – അനുഛേദം",
+        "D": "137 – അനുഛേദം"
+      },
+      "answer": "B",
+      "deleted": false,
+      "explanation": {
+        "en": "Article 131 gives the Supreme Court original jurisdiction in disputes between the Centre and States or between States.",
+        "ml": "കേന്ദ്രവും സംസ്ഥാനങ്ങളും തമ്മിലോ സംസ്ഥാനങ്ങൾ തമ്മിലോ ഉള്ള തർക്കങ്ങളിൽ സുപ്രീംകോടതിയുടെ ഉദ്‌ഭവാധികാരം അനുഛേദം 131-ൽ പറയുന്നു."
+      },
+      "facts": [
+        {
+          "en": "Article 129: Supreme Court is a court of record.",
+          "ml": "അനുഛേദം 129: സുപ്രീംകോടതി ഒരു കോർട്ട് ഓഫ് റെക്കോർഡ്."
+        },
+        {
+          "en": "Article 132: appellate jurisdiction in constitutional cases.",
+          "ml": "അനുഛേദം 132: ഭരണഘടനാ കേസുകളിലെ അപ്പീൽ അധികാരം."
+        },
+        {
+          "en": "Article 137: Supreme Court's power to review its own judgments.",
+          "ml": "അനുഛേദം 137: സ്വന്തം വിധികൾ പുനഃപരിശോധിക്കാനുള്ള അധികാരം."
+        }
+      ],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "012-2026-M-A-022",
+      "number": 22,
+      "topic": "Indian History – Prime Ministers",
+      "question_ml": "H. D. ദേവഗൗഡയ്ക്ക് ശേഷം ഇന്ത്യൻ പ്രധാനമന്ത്രി ആയ വ്യക്തി ആരാണ് ?",
+      "options": {
+        "A": "ഡോ. മൻമോഹൻ സിംഗ്",
+        "B": "എ. ബി. വാജ്പേയ്",
+        "C": "ഐ. കെ. ഗുജ്റാൾ",
+        "D": "വി. പി. സിംഗ്"
+      },
+      "answer": "C",
+      "deleted": false,
+      "explanation": {
+        "en": "I.K. Gujral succeeded H.D. Deve Gowda as Prime Minister in April 1997 (United Front government).",
+        "ml": "1997 ഏപ്രിലിൽ എച്ച്.ഡി. ദേവഗൗഡയ്ക്ക് ശേഷം ഐ.കെ. ഗുജ്റാൾ പ്രധാനമന്ത്രിയായി (ഐക്യമുന്നണി സർക്കാർ)."
+      },
+      "facts": [
+        {
+          "en": "Order: V.P. Singh (1989–90), Chandra Shekhar, P.V. Narasimha Rao, Vajpayee (13 days, 1996), Deve Gowda (1996–97), Gujral (1997–98), Vajpayee (1998–2004), Manmohan Singh (2004–14).",
+          "ml": "ക്രമം: വി.പി. സിംഗ് (1989–90), ചന്ദ്രശേഖർ, പി.വി. നരസിംഹറാവു, വാജ്പേയി (13 ദിവസം, 1996), ദേവഗൗഡ (1996–97), ഗുജ്റാൾ (1997–98), വാജ്പേയി (1998–2004), മൻമോഹൻ സിംഗ് (2004–14)."
+        },
+        {
+          "en": "The 'Gujral Doctrine' was his foreign policy of goodwill towards neighbours.",
+          "ml": "അയൽരാജ്യങ്ങളോടുള്ള സൗഹൃദനയമാണ് 'ഗുജ്റാൾ സിദ്ധാന്തം'."
+        }
+      ],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "012-2026-M-A-023",
+      "number": 23,
+      "topic": "Kerala – Government Departments",
+      "question_ml": "കേരള സംസ്ഥാനത്ത് സാമൂഹ്യ നീതി വകുപ്പ് പ്രവർത്തനം ആരംഭിച്ചത്",
+      "options": {
+        "A": "1975 സെപ്റ്റംബർ – 04",
+        "B": "1975 സെപ്റ്റംബർ – 09",
+        "C": "1979 ജനുവരി – 01",
+        "D": "1979 നവംബർ – 01"
+      },
+      "answer": "B",
+      "deleted": false,
+      "explanation": {
+        "en": "As per the key, the department (originally the Social Welfare Department) began functioning in Kerala on 9 September 1975.",
+        "ml": "ഉത്തരസൂചിക പ്രകാരം, ഈ വകുപ്പ് (ആദ്യം സാമൂഹ്യക്ഷേമ വകുപ്പ്) 1975 സെപ്റ്റംബർ 9-ന് പ്രവർത്തനം ആരംഭിച്ചു."
+      },
+      "facts": [
+        {
+          "en": "A separate Women and Child Development Department was formed in Kerala in 2017, taking over women and child welfare from the Social Justice Department.",
+          "ml": "2017-ൽ സാമൂഹ്യനീതി വകുപ്പിൽ നിന്ന് വേർപെടുത്തി കേരളത്തിൽ വനിതാ-ശിശു വികസന വകുപ്പ് രൂപീകരിച്ചു."
+        }
+      ],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "needs_check"
+    },
+    {
+      "id": "012-2026-M-A-024",
+      "number": 24,
+      "topic": "Kerala – Statutory Bodies",
+      "question_ml": "നിലവിലെ കേരള കർഷക കടാശ്വാസ കമ്മീഷൻ ചെയർമാൻ സ്ഥാനം വഹിക്കുന്നതാരാണ് ?",
+      "options": {
+        "A": "കെ. ജി. രവി",
+        "B": "കെ. എബ്രഹാം മാത്യൂ",
+        "C": "കെ. എം. ദിനകരൻ",
+        "D": "ജസ്റ്റിസ് ജി. ശശിധരൻ"
+      },
+      "answer": "B",
+      "deleted": false,
+      "explanation": {
+        "en": "As per the key, K. Abraham Mathew was the chairman of the Kerala State Farmers' Debt Relief Commission at the time of the exam.",
+        "ml": "ഉത്തരസൂചിക പ്രകാരം, പരീക്ഷാസമയത്ത് കേരള സംസ്ഥാന കർഷക കടാശ്വാസ കമ്മീഷൻ ചെയർമാൻ കെ. എബ്രഹാം മാത്യു ആയിരുന്നു."
+      },
+      "facts": [
+        {
+          "en": "The commission was set up under the Kerala Farmers' Debt Relief Commission Act, 2006, to give relief to indebted farmers.",
+          "ml": "കടക്കെണിയിലായ കർഷകർക്ക് ആശ്വാസം നൽകാൻ 2006-ലെ കേരള കർഷക കടാശ്വാസ കമ്മീഷൻ നിയമപ്രകാരം രൂപീകരിച്ചതാണ് ഈ കമ്മീഷൻ."
+        }
+      ],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "needs_check"
+    },
+    {
+      "id": "012-2026-M-A-025",
+      "number": 25,
+      "topic": "Kerala – Welfare Schemes",
+      "question_ml": "'നവജീവൻ പദ്ധതി' നടപ്പിലാക്കുന്ന ഡിപ്പാർട്ട്മെന്റ് ഏത് ?",
+      "options": {
+        "A": "തൊഴിൽ",
+        "B": "സാമൂഹ്യക്ഷേമം",
+        "C": "ആരോഗ്യം",
+        "D": "കൃഷി"
+      },
+      "answer": "A",
+      "deleted": false,
+      "explanation": {
+        "en": "Navajeevan is a self-employment scheme of Kerala's Employment Department (National Employment Service) for registered job seekers aged 50 to 65.",
+        "ml": "എംപ്ലോയ്മെന്റ് എക്സ്ചേഞ്ചുകളിൽ രജിസ്റ്റർ ചെയ്ത 50–65 വയസ്സുള്ള തൊഴിൽരഹിതർക്കായി കേരള തൊഴിൽ വകുപ്പ് (നാഷണൽ എംപ്ലോയ്മെന്റ് സർവീസ്) നടപ്പാക്കുന്ന സ്വയംതൊഴിൽ പദ്ധതിയാണ് നവജീവൻ."
+      },
+      "facts": [
+        {
+          "en": "Other Employment Department self-employment schemes: Kaivalya (differently-abled), Sharanya (destitute women), KESRU.",
+          "ml": "തൊഴിൽ വകുപ്പിന്റെ മറ്റു സ്വയംതൊഴിൽ പദ്ധതികൾ: കൈവല്യ (ഭിന്നശേഷിക്കാർ), ശരണ്യ (അശരണരായ സ്ത്രീകൾ), കെസ്‌റു (KESRU)."
+        }
+      ],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "012-2026-M-A-026",
+      "number": 26,
+      "topic": "Kerala – Statutory Bodies",
+      "question_ml": "സംസ്ഥാന ദുരന്ത നിവാരണ അതോറിറ്റിയുടെ വൈസ് ചെയർമാൻ ആരാണ് ?",
+      "options": {
+        "A": "ശ്രീ. പിണറായി വിജയൻ",
+        "B": "ശ്രീ. ഷെയ്ക്ക് ധർവേഷ് സഹേബ്",
+        "C": "ശ്രീ. ആന്റണി രാജു",
+        "D": "ശ്രീ. കെ. രാജൻ"
+      },
+      "answer": "D",
+      "deleted": false,
+      "explanation": {
+        "en": "The Chief Minister chairs the Kerala State Disaster Management Authority and the Revenue Minister is its vice-chairman; at the time of the exam this was K. Rajan.",
+        "ml": "കേരള സംസ്ഥാന ദുരന്തനിവാരണ അതോറിറ്റിയുടെ ചെയർമാൻ മുഖ്യമന്ത്രിയും വൈസ് ചെയർമാൻ റവന്യൂ മന്ത്രിയുമാണ്; പരീക്ഷാസമയത്ത് റവന്യൂ മന്ത്രി കെ. രാജൻ."
+      },
+      "facts": [
+        {
+          "en": "Pinarayi Vijayan, as Chief Minister, is the chairman of the KSDMA.",
+          "ml": "മുഖ്യമന്ത്രി എന്ന നിലയിൽ പിണറായി വിജയനാണ് അതോറിറ്റിയുടെ ചെയർമാൻ."
+        },
+        {
+          "en": "Shaikh Darvesh Saheb became Kerala's State Police Chief in 2023.",
+          "ml": "ഷെയ്ക്ക് ദർവേഷ് സാഹിബ് 2023-ൽ കേരള സംസ്ഥാന പോലീസ് മേധാവിയായി."
+        },
+        {
+          "en": "The Disaster Management Act, 2005 provides for State Disaster Management Authorities headed by the Chief Minister.",
+          "ml": "2005-ലെ ദുരന്തനിവാരണ നിയമപ്രകാരം മുഖ്യമന്ത്രി അധ്യക്ഷനായ സംസ്ഥാന ദുരന്തനിവാരണ അതോറിറ്റികൾ രൂപീകരിക്കുന്നു."
+        }
+      ],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "needs_check"
+    },
+    {
+      "id": "012-2026-M-A-027",
+      "number": 27,
+      "topic": "Science – Biology",
+      "question_ml": "മനുഷ്യരിൽ AB രക്തഗ്രൂപ്പ് 'സാർവ്വത്രിക സ്വീകർത്താവ്' എന്നറിയപ്പെടുന്നു. ഇതിനു കാരണമായി പറയാവുന്ന ശരിയായ പ്രസ്താവന ഏത് ?",
+      "options": {
+        "A": "ചുവന്ന രക്താണുക്കളിൽ A, B എന്നീ ആന്റിജനുകൾ ഉണ്ടായിരിക്കുകയും, പ്ലാസ്മയിൽ ആന്റിബോഡികൾ ഇല്ലാതെയുമിരിക്കുന്നു.",
+        "B": "ചുവന്ന രക്താണുക്കളിൽ A, B എന്നീ ആന്റിജനുകൾ ഇല്ലാതിരിക്കുകയും, പ്ലാസ്മയിൽ ആന്റി – A , ആന്റി – B എന്നീ ആന്റിബോഡികൾ ഉണ്ടായിരിക്കുകയും ചെയ്യുന്നു.",
+        "C": "ചുവന്ന രക്താണുക്കളിൽ A, B എന്നീ ആന്റിജനുകളും, പ്ലാസ്മയിൽ ആന്റി – A, ആന്റി – B എന്നീ ആന്റിബോഡികളും ഉണ്ടായിരിക്കുന്നു.",
+        "D": "ചുവന്ന രക്താണുക്കളിൽ A – ആന്റിജനും, പ്ലാസ്മയിൽ ആന്റി – B ആന്റിബോഡിയും ഉണ്ടായിരിക്കുന്നു."
+      },
+      "answer": "A",
+      "deleted": false,
+      "explanation": {
+        "en": "AB blood has both A and B antigens on the red cells and no anti-A or anti-B antibodies in the plasma, so it does not clump donor blood of any ABO group.",
+        "ml": "AB രക്തത്തിൽ ചുവന്ന രക്താണുക്കളിൽ A, B ആന്റിജനുകൾ ഉണ്ട്; പ്ലാസ്മയിൽ ആന്റി-A, ആന്റി-B ആന്റിബോഡികൾ ഇല്ല. അതിനാൽ ഏത് ABO ഗ്രൂപ്പിലെ രക്തവും കട്ടപിടിക്കാതെ സ്വീകരിക്കാം."
+      },
+      "facts": [
+        {
+          "en": "Option B describes group O (no antigens, both antibodies): the universal donor.",
+          "ml": "ഓപ്ഷൻ B ഗ്രൂപ്പ് O ആണ് (ആന്റിജനില്ല, രണ്ട് ആന്റിബോഡിയും): സാർവ്വത്രിക ദാതാവ്."
+        },
+        {
+          "en": "Option D describes group A (A antigen, anti-B antibody).",
+          "ml": "ഓപ്ഷൻ D ഗ്രൂപ്പ് A ആണ് (A ആന്റിജൻ, ആന്റി-B ആന്റിബോഡി)."
+        },
+        {
+          "en": "Karl Landsteiner discovered the ABO blood groups (1901).",
+          "ml": "ABO രക്തഗ്രൂപ്പുകൾ കണ്ടെത്തിയത് കാൾ ലാൻഡ്സ്റ്റെയ്നർ (1901)."
+        }
+      ],
+      "memory_tip": {
+        "en": "AB = All antigens, no antibodies; receives from all.",
+        "ml": "AB = എല്ലാ ആന്റിജനും, ആന്റിബോഡി ഇല്ല; എല്ലാവരിൽ നിന്നും സ്വീകരിക്കും."
+      },
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "012-2026-M-A-028",
+      "number": 28,
+      "topic": "Kerala – Welfare Schemes",
+      "question_ml": "മാറാരോഗങ്ങളായ ഹീമോഫീലിയ, അരിവാൾ രോഗം, തലാസീമിയ, സെറിബ്രൽ പാൽസി മുതലായവ ബാധിച്ച, 18 വയസ്സിൽ താഴെയുള്ള കുട്ടികൾക്ക് സൗജന്യ ചികിത്സ ലഭ്യമാക്കുന്ന, കേരള സർക്കാർ നടപ്പിലാക്കിവരുന്ന പദ്ധതിയുടെ പേര് ?",
+      "options": {
+        "A": "സ്നേഹസ്പർശം",
+        "B": "ആർദ്രം",
+        "C": "താലോലം",
+        "D": "സുകൃതം"
+      },
+      "answer": "C",
+      "deleted": false,
+      "explanation": {
+        "en": "Thalolam, run by the Kerala Social Security Mission, gives free treatment to children below 18 with serious illnesses such as haemophilia, sickle cell anaemia, thalassemia and cerebral palsy.",
+        "ml": "ഹീമോഫീലിയ, അരിവാൾ രോഗം, തലാസീമിയ, സെറിബ്രൽ പാൾസി തുടങ്ങിയ ഗുരുതര രോഗങ്ങൾ ബാധിച്ച 18 വയസ്സിൽ താഴെയുള്ള കുട്ടികൾക്ക് സൗജന്യ ചികിത്സ നൽകുന്ന കേരള സാമൂഹ്യസുരക്ഷാ മിഷന്റെ പദ്ധതിയാണ് താലോലം."
+      },
+      "facts": [
+        {
+          "en": "Snehasparsham supports unwed mothers.",
+          "ml": "അവിവാഹിതരായ അമ്മമാർക്കുള്ള സഹായ പദ്ധതിയാണ് സ്നേഹസ്പർശം."
+        },
+        {
+          "en": "Aardram is the Kerala government's health mission to make public hospitals patient-friendly (Family Health Centres).",
+          "ml": "സർക്കാർ ആശുപത്രികളെ രോഗീസൗഹൃദമാക്കാനുള്ള (കുടുംബാരോഗ്യ കേന്ദ്രങ്ങൾ) കേരള സർക്കാരിന്റെ മിഷനാണ് ആർദ്രം."
+        },
+        {
+          "en": "Sukrutham gives free cancer treatment to poor patients.",
+          "ml": "നിർധനരായ കാൻസർ രോഗികൾക്ക് സൗജന്യ ചികിത്സ നൽകുന്ന പദ്ധതിയാണ് സുകൃതം."
+        }
+      ],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "012-2026-M-A-029",
+      "number": 29,
+      "topic": "Geography – Environment",
+      "question_ml": "അന്താരാഷ്ട്രതലത്തിൽ അറിയപ്പെടുന്ന 'ബ്ലൂ ഫ്ലാഗ്' എന്ന പരിസ്ഥിതി അടയാളപ്പെടുത്തൽ അഥവാ ഇക്കോ – ലാബൽ നൽകപ്പെടുന്നത്",
+      "options": {
+        "A": "പരിസ്ഥിതി സൗഹൃദമായി പ്രവർത്തിക്കുന്ന കുടിവെള്ള-വ്യവസായ സ്ഥാപനങ്ങൾക്ക്",
+        "B": "പരിസ്ഥിതി സൗഹൃദവും, വൃത്തിയുള്ളതും, സുരക്ഷിതവുമായ കടൽതീരങ്ങൾക്ക്",
+        "C": "മലിനീകരണ വിമുക്തമായ തണ്ണീർതടങ്ങൾക്ക്",
+        "D": "പരിസ്ഥിതി സൗഹൃദപരമായ മത്സ്യകൃഷിക്ക്"
+      },
+      "answer": "B",
+      "deleted": false,
+      "explanation": {
+        "en": "The Blue Flag is an eco-label given by the Foundation for Environmental Education (Denmark) to clean, safe and environment-friendly beaches, marinas and sustainable boating operators.",
+        "ml": "ഫൗണ്ടേഷൻ ഫോർ എൻവയോൺമെന്റൽ എജ്യുക്കേഷൻ (ഡെന്മാർക്ക്) വൃത്തിയുള്ളതും സുരക്ഷിതവും പരിസ്ഥിതി സൗഹൃദവുമായ കടൽത്തീരങ്ങൾക്കും മറീനകൾക്കും നൽകുന്ന ഇക്കോ-ലേബലാണ് ബ്ലൂ ഫ്ലാഗ്."
+      },
+      "facts": [
+        {
+          "en": "Kappad beach in Kozhikode was among the first eight Indian beaches to get Blue Flag certification (2020).",
+          "ml": "2020-ൽ ബ്ലൂ ഫ്ലാഗ് ലഭിച്ച ആദ്യ എട്ട് ഇന്ത്യൻ കടൽത്തീരങ്ങളിൽ കോഴിക്കോട്ടെ കാപ്പാട് ബീച്ചും ഉൾപ്പെടുന്നു."
+        },
+        {
+          "en": "Wetlands of international importance are listed under the Ramsar Convention (1971).",
+          "ml": "അന്താരാഷ്ട്ര പ്രാധാന്യമുള്ള തണ്ണീർത്തടങ്ങൾ റാംസർ ഉടമ്പടി (1971) പ്രകാരമാണ് പട്ടികപ്പെടുത്തുന്നത്."
+        }
+      ],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "012-2026-M-A-030",
+      "number": 30,
+      "topic": "Science – Biology",
+      "question_ml": "മനുഷ്യ ശരീരത്തിലെ ഹോർമോണുകളുടെയും അവ ഉല്പാദിപ്പിക്കുന്ന അവയവങ്ങളുടെയും പട്ടിക നൽകിയിരിക്കുന്നു. നിരകളിലെ വാക്കുകൾ ചേരുംപടി ചേർക്കുക. (ഹോർമോൺ – ഉല്പാദിപ്പിക്കുന്ന/പുറത്തുവിടുന്ന അവയവം)",
+      "statements": [
+        "a. ഇൻസുലിൻ – 1. അണ്ഡാശയം",
+        "b. റിലാക്സിൻ – 2. പിനിയൽ ഗ്രന്ഥി",
+        "c. ഓക്സിടോസിൻ – 3. ആഗ്നേയഗ്രന്ഥി",
+        "d. മെലടോണിൻ – 4. പീയൂഷഗ്രന്ഥി"
+      ],
+      "options": {
+        "A": "a – 2, b – 1, c – 4, d – 3",
+        "B": "a – 3, b – 4, c – 2, d – 1",
+        "C": "a – 2, b – 4, c – 1, d – 3",
+        "D": "a – 3, b – 1, c – 4, d – 2"
+      },
+      "answer": "D",
+      "deleted": false,
+      "explanation": {
+        "en": "Insulin – pancreas (3); relaxin – ovary (1); oxytocin – released by the posterior pituitary (4); melatonin – pineal gland (2). So a–3, b–1, c–4, d–2.",
+        "ml": "ഇൻസുലിൻ – ആഗ്നേയഗ്രന്ഥി (3); റിലാക്സിൻ – അണ്ഡാശയം (1); ഓക്സിടോസിൻ – പീയൂഷഗ്രന്ഥിയുടെ പിൻഭാഗം പുറത്തുവിടുന്നു (4); മെലടോണിൻ – പിനിയൽ ഗ്രന്ഥി (2). അതായത് a–3, b–1, c–4, d–2."
+      },
+      "facts": [
+        {
+          "en": "Oxytocin is made in the hypothalamus and stored and released by the posterior pituitary; it causes uterine contractions during childbirth and milk ejection.",
+          "ml": "ഓക്സിടോസിൻ ഹൈപ്പോതലാമസിൽ നിർമ്മിച്ച് പീയൂഷഗ്രന്ഥിയുടെ പിൻഭാഗം വഴി പുറത്തുവിടുന്നു; പ്രസവസമയത്ത് ഗർഭാശയ സങ്കോചത്തിനും പാൽ ചുരത്തലിനും സഹായിക്കുന്നു."
+        },
+        {
+          "en": "Melatonin regulates the sleep–wake cycle (biological clock).",
+          "ml": "മെലടോണിൻ ഉറക്കം-ഉണർവ് ചക്രം (ജൈവഘടികാരം) നിയന്ത്രിക്കുന്നു."
+        },
+        {
+          "en": "Relaxin relaxes the pelvic ligaments and softens the cervix before childbirth.",
+          "ml": "പ്രസവത്തിനു മുമ്പ് ഇടുപ്പ് സന്ധികളെ അയയ്ക്കാനും ഗർഭാശയമുഖം മൃദുവാക്കാനും റിലാക്സിൻ സഹായിക്കുന്നു."
+        }
+      ],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "012-2026-M-A-031",
+      "number": 31,
+      "topic": "Science – Physics",
+      "question_ml": "ഒരു ബസ്സിൽ റിയർ വ്യൂ മിറർ ആയി ഉപയോഗിച്ചിരിക്കുന്ന കോൺവെക്സ് ദർപ്പണത്തിന്റെ ഫോക്കസ് ദൂരം 0.6 മീറ്റർ ആണ്. ഇതിന്റെ വക്രതാ ആരം നിർണ്ണയിക്കുക.",
+      "options": {
+        "A": "0.3 മീറ്റർ",
+        "B": "1.8 മീറ്റർ",
+        "C": "1.2 മീറ്റർ",
+        "D": "2.4 മീറ്റർ"
+      },
+      "answer": "C",
+      "deleted": false,
+      "explanation": {
+        "en": "Radius of curvature R = 2f = 2 × 0.6 = 1.2 m.",
+        "ml": "വക്രതാ ആരം R = 2f = 2 × 0.6 = 1.2 മീ."
+      },
+      "facts": [
+        {
+          "en": "Convex mirrors are used as rear-view mirrors because they always give an erect, diminished image and a wider field of view.",
+          "ml": "കോൺവെക്സ് ദർപ്പണം എപ്പോഴും നിവർന്നതും ചെറുതുമായ പ്രതിബിംബം നൽകുകയും വിശാലമായ കാഴ്ചാമണ്ഡലം നൽകുകയും ചെയ്യുന്നതിനാൽ റിയർ വ്യൂ മിററായി ഉപയോഗിക്കുന്നു."
+        },
+        {
+          "en": "Concave mirrors are used in shaving mirrors, dentists' mirrors and vehicle headlights.",
+          "ml": "ഷേവിംഗ് കണ്ണാടി, ദന്തഡോക്ടറുടെ കണ്ണാടി, ഹെഡ്‌ലൈറ്റ് എന്നിവയിൽ കോൺകേവ് ദർപ്പണം ഉപയോഗിക്കുന്നു."
+        }
+      ],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "012-2026-M-A-032",
+      "number": 32,
+      "topic": "Science – Physics",
+      "question_ml": "മനുഷ്യ ശരീരത്തിന്റെ സാധാരണ താപനില 37°C ആണ്. ഇതിന് സമാനമായ ഫാരൻഹീറ്റ് സ്കെയിൽ താപനില എത്ര ആയിരിക്കും ?",
+      "options": {
+        "A": "34.6°F",
+        "B": "98.6°F",
+        "C": "94.6°F",
+        "D": "96.8°F"
+      },
+      "answer": "B",
+      "deleted": false,
+      "explanation": {
+        "en": "F = (9/5) × C + 32 = (9/5) × 37 + 32 = 66.6 + 32 = 98.6°F.",
+        "ml": "F = (9/5) × C + 32 = (9/5) × 37 + 32 = 66.6 + 32 = 98.6°F."
+      },
+      "facts": [
+        {
+          "en": "−40 is the same on the Celsius and Fahrenheit scales.",
+          "ml": "−40 സെൽഷ്യസിലും ഫാരൻഹീറ്റിലും ഒരേ വിലയാണ്."
+        },
+        {
+          "en": "In kelvin, 37°C = 310.15 K.",
+          "ml": "കെൽവിനിൽ 37°C = 310.15 K."
+        }
+      ],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "012-2026-M-A-033",
+      "number": 33,
+      "topic": "Science & Technology – Space",
+      "question_ml": "ലോകത്തിലെ ആദ്യത്തെ ബഹിരാകാശ വിനോദ സഞ്ചാരി",
+      "options": {
+        "A": "ഗോപിചന്ദ് തോട്ടക്കൂറ",
+        "B": "അനൗഷേ അൻസാരി",
+        "C": "സന്തോഷ് ജോർജ് കുളങ്ങര",
+        "D": "ഡെന്നീസ് ടിറ്റോ"
+      },
+      "answer": "D",
+      "deleted": false,
+      "explanation": {
+        "en": "American businessman Dennis Tito became the world's first space tourist in April 2001, flying on a Russian Soyuz to the International Space Station.",
+        "ml": "അമേരിക്കൻ വ്യവസായി ഡെന്നിസ് ടിറ്റോ 2001 ഏപ്രിലിൽ റഷ്യൻ സോയൂസ് പേടകത്തിൽ അന്താരാഷ്ട്ര ബഹിരാകാശ നിലയത്തിലെത്തി ലോകത്തിലെ ആദ്യ ബഹിരാകാശ വിനോദസഞ്ചാരിയായി."
+      },
+      "facts": [
+        {
+          "en": "Anousheh Ansari (2006) was the first female space tourist.",
+          "ml": "ആദ്യത്തെ വനിതാ ബഹിരാകാശ വിനോദസഞ്ചാരി അനൗഷേ അൻസാരി (2006)."
+        },
+        {
+          "en": "Gopichand Thotakura became the first Indian space tourist on Blue Origin's NS-25 flight (2024).",
+          "ml": "ബ്ലൂ ഒറിജിന്റെ NS-25 യാത്രയിലൂടെ (2024) ഗോപിചന്ദ് തോട്ടക്കൂറ ആദ്യ ഇന്ത്യൻ ബഹിരാകാശ വിനോദസഞ്ചാരിയായി."
+        },
+        {
+          "en": "Travel presenter Santhosh George Kulangara booked a Virgin Galactic flight, the first Malayali to sign up as a space tourist.",
+          "ml": "യാത്രാവിവരണകാരൻ സന്തോഷ് ജോർജ് കുളങ്ങര വിർജിൻ ഗാലക്റ്റിക്കിൽ ബഹിരാകാശയാത്രയ്ക്ക് ബുക്ക് ചെയ്ത ആദ്യ മലയാളിയാണ്."
+        }
+      ],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "012-2026-M-A-034",
+      "number": 34,
+      "topic": "Science – Chemistry",
+      "question_ml": "വ്യാവസായികമായി ലോഹം ഉല്പാദിപ്പിക്കാനുപയോഗിക്കുന്ന ലോഹധാതുക്കളാണ് അയിരുകൾ. താഴെ കൊടുത്തിരിക്കുന്നവയിൽ സിങ്ക് ലോഹത്തിന്റെ അയിര് ഏതാണ് ?",
+      "options": {
+        "A": "പൈറോളുസൈറ്റ്",
+        "B": "കലാമൈൻ",
+        "C": "സിന്നബാർ",
+        "D": "മാലകൈറ്റ്"
+      },
+      "answer": "B",
+      "deleted": false,
+      "explanation": {
+        "en": "Calamine (zinc carbonate, ZnCO₃) is an ore of zinc; zinc blende (ZnS) is another.",
+        "ml": "കലാമൈൻ (സിങ്ക് കാർബണേറ്റ്, ZnCO₃) സിങ്കിന്റെ അയിരാണ്; സിങ്ക് ബ്ലെൻഡ് (ZnS) മറ്റൊരു അയിര്."
+      },
+      "facts": [
+        {
+          "en": "Pyrolusite (MnO₂) is an ore of manganese.",
+          "ml": "പൈറോളൂസൈറ്റ് (MnO₂) മാംഗനീസിന്റെ അയിര്."
+        },
+        {
+          "en": "Cinnabar (HgS) is an ore of mercury.",
+          "ml": "സിന്നബാർ (HgS) മെർക്കുറിയുടെ അയിര്."
+        },
+        {
+          "en": "Malachite is a copper ore (basic copper carbonate).",
+          "ml": "മാലക്കൈറ്റ് ചെമ്പിന്റെ അയിര് (ബേസിക് കോപ്പർ കാർബണേറ്റ്)."
+        }
+      ],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "012-2026-M-A-035",
+      "number": 35,
+      "topic": "Science – Chemistry",
+      "question_ml": "താഴെ കൊടുത്തിരിക്കുന്ന പ്രസ്താവനകളിൽ സംക്രമണമൂലകങ്ങളുടെ സവിശേഷത അല്ലാത്തത് ഏത് ?",
+      "statements": [
+        "i. എല്ലാ മൂലകങ്ങളും ലോഹങ്ങൾ ആണ്.",
+        "ii. നിറമുള്ള സംയുക്തങ്ങൾ ഉണ്ടാക്കുന്നു.",
+        "iii. സ്ഥിരമായ ഓക്സീകരണാവസ്ഥ കാണിക്കുന്നു.",
+        "iv. മൂലകങ്ങളും സംയുക്തങ്ങളും ഉൽപ്രേരകങ്ങളായി ഉപയോഗിക്കുന്നു."
+      ],
+      "options": {
+        "A": "i",
+        "B": "ii",
+        "C": "iii",
+        "D": "iv"
+      },
+      "answer": "C",
+      "deleted": false,
+      "explanation": {
+        "en": "Transition (d-block) elements show VARIABLE oxidation states, not a fixed one, so iii is not their property. They are all metals, form coloured compounds and act as catalysts.",
+        "ml": "സംക്രമണ (d-ബ്ലോക്ക്) മൂലകങ്ങൾ വ്യത്യസ്ത ഓക്സീകരണാവസ്ഥകൾ കാണിക്കുന്നു; സ്ഥിരമായ ഓക്സീകരണാവസ്ഥ അല്ല. അതിനാൽ iii അവയുടെ സവിശേഷതയല്ല. ഇവയെല്ലാം ലോഹങ്ങളാണ്, നിറമുള്ള സംയുക്തങ്ങൾ ഉണ്ടാക്കുന്നു, ഉൽപ്രേരകങ്ങളായി പ്രവർത്തിക്കുന്നു."
+      },
+      "facts": [
+        {
+          "en": "Iron is the catalyst in the Haber process for ammonia; V₂O₅ is used in the contact process for sulphuric acid.",
+          "ml": "അമോണിയ നിർമ്മാണത്തിലെ ഹേബർ പ്രക്രിയയിൽ ഇരുമ്പ് ഉൽപ്രേരകം; സൾഫ്യൂരിക് ആസിഡിന്റെ സമ്പർക്ക പ്രക്രിയയിൽ V₂O₅."
+        },
+        {
+          "en": "Their colour comes from partly filled d-orbitals (d–d transitions).",
+          "ml": "ഭാഗികമായി നിറഞ്ഞ d-ഓർബിറ്റലുകളാണ് ഇവയുടെ നിറത്തിന് കാരണം."
+        }
+      ],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "012-2026-M-A-036",
+      "number": 36,
+      "topic": "Science & Technology – Nobel Prize",
+      "question_ml": "2023 ലെ രസതന്ത്ര നോബൽ പുരസ്കാരത്തിന് മൂന്ന് ശാസ്ത്രജ്ഞന്മാർ അർഹരായി. ഏത് കണ്ടുപിടിത്തത്തിനാണ് അവർക്ക് ഈ പുരസ്കാരം ലഭിച്ചത് ?",
+      "options": {
+        "A": "ക്ലിക്ക് കെമിസ്ട്രിയുടെയും ബയോ ഓർത്തോഗണൽ കെമിസ്ട്രിയുടെയും വികസനത്തിന്",
+        "B": "അസിമെട്രിക് ഓർഗാനോ കാറ്റലിസിസിന്റെ വികസനത്തിന്",
+        "C": "ക്രിസ്പർ കാസ് – 9 ജീനോം എഡിറ്റിംഗുമായി ബന്ധപ്പെട്ട കണ്ടെത്തലുകൾക്ക്",
+        "D": "ക്വാണ്ടം ഡോട്ടുകളുടെ കണ്ടുപിടിത്തത്തിനും സമന്വയത്തിനും"
+      },
+      "answer": "D",
+      "deleted": false,
+      "explanation": {
+        "en": "The 2023 Chemistry Nobel went to Moungi Bawendi, Louis Brus and Alexei Ekimov for the discovery and synthesis of quantum dots.",
+        "ml": "2023-ലെ രസതന്ത്ര നോബൽ ക്വാണ്ടം ഡോട്ടുകളുടെ കണ്ടുപിടിത്തത്തിനും സംശ്ലേഷണത്തിനും മൗംഗി ബാവെൻഡി, ലൂയിസ് ബ്രസ്, അലക്സി എകിമോവ് എന്നിവർക്ക് ലഭിച്ചു."
+      },
+      "facts": [
+        {
+          "en": "2022: click chemistry and bio-orthogonal chemistry (Bertozzi, Meldal, Sharpless).",
+          "ml": "2022: ക്ലിക്ക് കെമിസ്ട്രി, ബയോ ഓർത്തോഗണൽ കെമിസ്ട്രി (ബെർട്ടോസി, മെൽഡൽ, ഷാർപ്‌ലെസ്)."
+        },
+        {
+          "en": "2021: asymmetric organocatalysis (Benjamin List, David MacMillan).",
+          "ml": "2021: അസിമെട്രിക് ഓർഗാനോ കാറ്റലിസിസ് (ബെഞ്ചമിൻ ലിസ്റ്റ്, ഡേവിഡ് മക്മില്ലൻ)."
+        },
+        {
+          "en": "2020: CRISPR-Cas9 genome editing (Emmanuelle Charpentier, Jennifer Doudna).",
+          "ml": "2020: ക്രിസ്പർ-കാസ്9 ജീനോം എഡിറ്റിംഗ് (ഇമ്മാനുവേൽ ഷാർപ്പന്റിയർ, ജെന്നിഫർ ഡൗഡ്ന)."
+        }
+      ],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "012-2026-M-A-037",
+      "number": 37,
+      "topic": "Malayalam Literature – Literary Forms",
+      "question_ml": "'മുക്തക'വുമായി ബന്ധപ്പെട്ട ശരിയായ പ്രസ്താവനകൾ ഏതൊക്കെ ?",
+      "statements": [
+        "i. പ്രാചീന നാടകവുമായി ബന്ധപ്പെട്ട ചടങ്ങാണ് മുക്തകം.",
+        "ii. സ്വയം പൂർണ്ണമായ ആശയങ്ങളോട് കൂടിയ ഒറ്റശ്ലോകമാണ്.",
+        "iii. അക്ഷരശ്ലോകവുമായി അഭേദ്യമായ ബന്ധം ഉണ്ട്."
+      ],
+      "options": {
+        "A": "i ഉം iii ഉം ശരി",
+        "B": "ii മാത്രം ശരി",
+        "C": "ii ഉം iii ഉം ശരി",
+        "D": "iii മാത്രം ശരി"
+      },
+      "answer": "C",
+      "deleted": false,
+      "explanation": {
+        "en": "A muktakam is a single, self-contained verse that conveys a complete idea on its own, and such verses are the stuff of Aksharaslokam recitation. It is not a ritual of ancient drama, so ii and iii are correct.",
+        "ml": "സ്വയം പൂർണ്ണമായ ആശയം ഉൾക്കൊള്ളുന്ന ഒറ്റശ്ലോകമാണ് മുക്തകം; അക്ഷരശ്ലോകത്തിൽ ചൊല്ലുന്നത് ഇത്തരം ശ്ലോകങ്ങളാണ്. ഇത് പ്രാചീന നാടകവുമായി ബന്ധപ്പെട്ട ചടങ്ങല്ല. അതിനാൽ ii, iii ശരി."
+      },
+      "facts": [
+        {
+          "en": "Aksharaslokam is a verse-recitation game in which each participant recites a verse beginning with a letter taken from the previous verse.",
+          "ml": "മുൻപ് ചൊല്ലിയ ശ്ലോകത്തിൽ നിന്നുള്ള അക്ഷരത്തിൽ തുടങ്ങുന്ന ശ്ലോകം ഓരോരുത്തരും ചൊല്ലുന്ന കലാവിനോദമാണ് അക്ഷരശ്ലോകം."
+        }
+      ],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "012-2026-M-A-038",
+      "number": 38,
+      "topic": "Malayalam Literature – Works",
+      "question_ml": "താഴെപ്പറയുന്നവയിൽ ഏതുമായി ബന്ധപ്പെട്ടതാണ് 'വാംഖഡെയുടെ ഹൃദയത്തുടിപ്പുകൾ' ?",
+      "options": {
+        "A": "ആത്മകഥ",
+        "B": "കായിക ഫീച്ചർ",
+        "C": "ചലച്ചിത്രം",
+        "D": "കവിത"
+      },
+      "answer": "B",
+      "deleted": false,
+      "explanation": {
+        "en": "As per the key, 'Wankhedeyude Hridayathudippukal' is a sports feature. Wankhede Stadium in Mumbai is a famous cricket ground.",
+        "ml": "ഉത്തരസൂചിക പ്രകാരം 'വാംഖഡെയുടെ ഹൃദയത്തുടിപ്പുകൾ' ഒരു കായിക ഫീച്ചറാണ്. മുംബൈയിലെ പ്രശസ്തമായ ക്രിക്കറ്റ് മൈതാനമാണ് വാംഖഡെ സ്റ്റേഡിയം."
+      },
+      "facts": [
+        {
+          "en": "India won the 2011 Cricket World Cup final at Wankhede Stadium, Mumbai.",
+          "ml": "2011-ലെ ക്രിക്കറ്റ് ലോകകപ്പ് ഫൈനലിൽ ഇന്ത്യ വിജയിച്ചത് മുംബൈയിലെ വാംഖഡെ സ്റ്റേഡിയത്തിലാണ്."
+        }
+      ],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "needs_check"
+    },
+    {
+      "id": "012-2026-M-A-039",
+      "number": 39,
+      "topic": "Kerala Culture – Art Forms",
+      "question_ml": "കേരളത്തിലെ പ്രാചീനകലകൾ എന്ന പുസ്തകം രചിച്ചതാര് ?",
+      "options": {
+        "A": "പ്രൊഫ. അമ്പലപ്പുഴ രാമവർമ്മ",
+        "B": "എൻ. കൃഷ്ണപിള്ള",
+        "C": "ഡോ. എസ്. രാജശേഖരൻ",
+        "D": "ഡോ. എം. ലീലാവതി"
+      },
+      "answer": "A",
+      "deleted": false,
+      "explanation": {
+        "en": "As per the key, 'Keralathile Prachinakalakal' was written by Prof. Ambalappuzha Ramavarma.",
+        "ml": "ഉത്തരസൂചിക പ്രകാരം 'കേരളത്തിലെ പ്രാചീനകലകൾ' രചിച്ചത് പ്രൊഫ. അമ്പലപ്പുഴ രാമവർമ്മയാണ്."
+      },
+      "facts": [
+        {
+          "en": "N. Krishna Pillai wrote the literary history 'Kairaliyude Katha'.",
+          "ml": "'കൈരളിയുടെ കഥ' എന്ന സാഹിത്യചരിത്രം എൻ. കൃഷ്ണപിള്ളയുടേതാണ്."
+        },
+        {
+          "en": "M. Leelavathy is a noted literary critic; she received the Ezhuthachan Puraskaram (2010).",
+          "ml": "പ്രശസ്ത നിരൂപക എം. ലീലാവതിക്ക് എഴുത്തച്ഛൻ പുരസ്കാരം (2010) ലഭിച്ചു."
+        }
+      ],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "needs_check"
+    },
+    {
+      "id": "012-2026-M-A-040",
+      "number": 40,
+      "topic": "Kerala Culture – Cultural Institutions",
+      "question_ml": "ഫോക്‌ലോർ അക്കാദമിയുമായി ബന്ധപ്പെട്ട ശരിയായ പ്രസ്താവനകൾ ഏവ ?",
+      "statements": [
+        "i. കണ്ണൂർ ജില്ലയിൽ സ്ഥിതിചെയ്യുന്നു.",
+        "ii. ശ്രീ. ഒ. എസ്. ഉണ്ണികൃഷ്ണൻ ചെയർമാൻ ആണ്.",
+        "iii. 18 ജൂൺ 1995 ൽ സ്ഥാപിച്ചു."
+      ],
+      "options": {
+        "A": "i മാത്രം ശരി",
+        "B": "ii ഉം iii ഉം ശരി",
+        "C": "ii മാത്രം ശരി",
+        "D": "i ഉം ii ഉം ശരി"
+      },
+      "answer": "D",
+      "deleted": false,
+      "explanation": {
+        "en": "The Kerala Folklore Academy is at Chirakkal, Kannur (i true), and O.S. Unnikrishnan was its chairman at the time of the exam (ii true). It was set up on 28 June 1995, not 18 June, so iii is wrong.",
+        "ml": "കേരള ഫോക്‌ലോർ അക്കാദമി കണ്ണൂർ ജില്ലയിലെ ചിറക്കലിലാണ് (i ശരി); പരീക്ഷാസമയത്ത് ഒ.എസ്. ഉണ്ണികൃഷ്ണനായിരുന്നു ചെയർമാൻ (ii ശരി). 1995 ജൂൺ 28-നാണ് സ്ഥാപിച്ചത്, ജൂൺ 18-നല്ല; അതിനാൽ iii തെറ്റ്."
+      },
+      "facts": [
+        {
+          "en": "The academy works under Kerala's Department of Cultural Affairs to preserve and promote folk arts such as Theyyam and Padayani.",
+          "ml": "കേരള സാംസ്കാരിക വകുപ്പിന് കീഴിൽ തെയ്യം, പടയണി തുടങ്ങിയ നാടൻകലകളുടെ സംരക്ഷണത്തിനും പ്രചാരണത്തിനുമായി പ്രവർത്തിക്കുന്നു."
+        }
+      ],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "needs_check"
+    },
+    {
+      "id": "012-2026-M-A-041",
+      "number": 41,
+      "topic": "Mathematics – Percentage",
+      "question_ml": "ഒരാൾ തന്റെ സമ്പാദ്യത്തിന്റെ 50% മകനും 32% മകൾക്കും നൽകി. അദ്ദേഹത്തിന്റെ കൈയ്യിൽ 54,000 രൂപ ബാക്കിയുണ്ടെങ്കിൽ മകനു കൊടുത്ത സംഖ്യ ഏത് ?",
+      "options": {
+        "A": "27,000",
+        "B": "2,00,000",
+        "C": "96,000",
+        "D": "1,50,000"
+      },
+      "answer": "D",
+      "deleted": false,
+      "explanation": {
+        "en": "Remaining = 100 − 50 − 32 = 18%. 18% = 54,000, so total = 54,000 × 100/18 = 3,00,000. Son's share = 50% = 1,50,000.",
+        "ml": "ബാക്കി = 100 − 50 − 32 = 18%. 18% = 54,000, അതിനാൽ ആകെ = 54,000 × 100/18 = 3,00,000. മകന്റെ പങ്ക് = 50% = 1,50,000."
+      },
+      "facts": [
+        {
+          "en": "The daughter's share is 32% of 3,00,000 = 96,000 (option C, a trap).",
+          "ml": "മകളുടെ പങ്ക് 3,00,000-ന്റെ 32% = 96,000 (ഓപ്ഷൻ C, കെണി)."
+        }
+      ],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "012-2026-M-A-042",
+      "number": 42,
+      "topic": "Mathematics – Time and Work",
+      "question_ml": "30 പുരുഷന്മാർക്ക് 24 ദിവസം കൊണ്ട് ഒരു ജോലി പൂർത്തിയാക്കാൻ കഴിയുമെങ്കിൽ, 120 ദിവസം കൊണ്ട് ജോലി പൂർത്തിയാക്കാൻ എത്ര പുരുഷന്മാർ ആവശ്യമാണ് ?",
+      "options": {
+        "A": "8",
+        "B": "6",
+        "C": "12",
+        "D": "18"
+      },
+      "answer": "B",
+      "deleted": false,
+      "explanation": {
+        "en": "Work = 30 × 24 = 720 man-days. Men needed = 720 ÷ 120 = 6.",
+        "ml": "ജോലി = 30 × 24 = 720 ആൾ-ദിവസം. ആവശ്യമായ ആളുകൾ = 720 ÷ 120 = 6."
+      },
+      "facts": [
+        {
+          "en": "M1 × D1 = M2 × D2: men and days are inversely proportional for the same work.",
+          "ml": "M1 × D1 = M2 × D2: ഒരേ ജോലിക്ക് ആളുകളും ദിവസങ്ങളും വിപരീത അനുപാതത്തിലാണ്."
+        }
+      ],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "012-2026-M-A-043",
+      "number": 43,
+      "topic": "Mathematics – Time, Speed and Distance",
+      "question_ml": "ഒരുവ്യക്തി 15 മണിക്കൂർ സഞ്ചരിക്കുന്നു, ആദ്യപകുതി മണിക്കൂറിൽ 21 കിലോമീറ്ററിലും മറ്റേ പകുതി മണിക്കൂറിൽ 24 കിലോമീറ്ററിലും. സഞ്ചരിച്ച ദൂരം കണ്ടെത്തുക.",
+      "options": {
+        "A": "336 Km",
+        "B": "346 Km",
+        "C": "224 Km",
+        "D": "285 Km"
+      },
+      "answer": "A",
+      "deleted": false,
+      "explanation": {
+        "en": "The key takes 'half' as half the distance. Let total distance be D: (D/2)/21 + (D/2)/24 = 15, so D(1/42 + 1/48) = 15, D × 90/2016 = 15, D = 336 km. (Average speed = 2×21×24/45 = 22.4 km/h; 22.4 × 15 = 336.) If 'half' meant half the time, the distance would be 7.5×21 + 7.5×24 = 337.5 km, which is not an option.",
+        "ml": "ഇവിടെ 'പകുതി' എന്നത് ദൂരത്തിന്റെ പകുതിയായി എടുക്കുന്നു. ആകെ ദൂരം D: (D/2)/21 + (D/2)/24 = 15, D(1/42 + 1/48) = 15, D × 90/2016 = 15, D = 336 കി.മീ. (ശരാശരി വേഗം = 2×21×24/45 = 22.4 കി.മീ./മ.; 22.4 × 15 = 336). സമയത്തിന്റെ പകുതിയാണെങ്കിൽ ദൂരം 7.5×21 + 7.5×24 = 337.5 കി.മീ. ആകും; അത് ഓപ്ഷനിൽ ഇല്ല."
+      },
+      "facts": [
+        {
+          "en": "For two equal distances at speeds a and b, average speed = 2ab/(a + b).",
+          "ml": "തുല്യ ദൂരങ്ങൾ a, b വേഗങ്ങളിൽ സഞ്ചരിച്ചാൽ ശരാശരി വേഗം = 2ab/(a + b)."
+        }
+      ],
+      "memory_tip": {
+        "en": "Equal distances: use 2ab/(a+b), not (a+b)/2.",
+        "ml": "തുല്യ ദൂരം: 2ab/(a+b), (a+b)/2 അല്ല."
+      },
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "012-2026-M-A-044",
+      "number": 44,
+      "topic": "Reasoning – Calendar",
+      "question_ml": "ഇന്ന് തിങ്കളാഴ്ചയാണ്. 61 ദിവസത്തിന് ശേഷം, ഏതു ദിവസമായിരിക്കും ?",
+      "options": {
+        "A": "ചൊവ്വാഴ്ച",
+        "B": "ബുധനാഴ്ച",
+        "C": "വ്യാഴാഴ്ച",
+        "D": "ശനിയാഴ്ച"
+      },
+      "answer": "D",
+      "deleted": false,
+      "explanation": {
+        "en": "61 ÷ 7 leaves remainder 5 (61 = 56 + 5). Monday + 5 days = Saturday.",
+        "ml": "61 ÷ 7-ന്റെ ശിഷ്ടം 5 (61 = 56 + 5). തിങ്കൾ + 5 ദിവസം = ശനി."
+      },
+      "facts": [
+        {
+          "en": "Every 7 days the weekday repeats, so only the remainder (odd days) matters.",
+          "ml": "ഓരോ 7 ദിവസത്തിലും ആഴ്ചദിവസം ആവർത്തിക്കുന്നതിനാൽ ശിഷ്ടം (ഒഡ് ഡേയ്സ്) മാത്രം നോക്കിയാൽ മതി."
+        }
+      ],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "012-2026-M-A-045",
+      "number": 45,
+      "topic": "Reasoning – Ranking",
+      "question_ml": "കുട്ടികളുടെ ഒരു നിരയിൽ, വരിയുടെ ഇടത് വശത്ത് നിന്നുള്ള A യുടെ സ്ഥാനം 27-ാമതും വരിയുടെ വലതുവശത്ത് നിന്നുള്ള A യുടെ സ്ഥാനം 34 ഉം ആണ്. നിരയിലെ ആകെ കുട്ടികളുടെ എണ്ണം എത്ര ?",
+      "options": {
+        "A": "60",
+        "B": "61",
+        "C": "62",
+        "D": "59"
+      },
+      "answer": "A",
+      "deleted": false,
+      "explanation": {
+        "en": "Total = left rank + right rank − 1 = 27 + 34 − 1 = 60.",
+        "ml": "ആകെ = ഇടതുനിന്നുള്ള സ്ഥാനം + വലതുനിന്നുള്ള സ്ഥാനം − 1 = 27 + 34 − 1 = 60."
+      },
+      "facts": [
+        {
+          "en": "Subtract 1 because A is counted in both ranks.",
+          "ml": "A രണ്ട് സ്ഥാനങ്ങളിലും എണ്ണപ്പെടുന്നതിനാൽ 1 കുറയ്ക്കുന്നു."
+        }
+      ],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "012-2026-M-A-046",
+      "number": 46,
+      "topic": "Reasoning – Clock",
+      "question_ml": "5:30-ന് ഒരു ക്ലോക്കിന്റെ മിനിറ്റ് സൂചിയും മണിക്കൂർ സൂചിയും തമ്മിലുള്ള കോൺ എന്താണ് ?",
+      "options": {
+        "A": "05°",
+        "B": "15°",
+        "C": "25°",
+        "D": "35°"
+      },
+      "answer": "B",
+      "deleted": false,
+      "explanation": {
+        "en": "Angle = |30H − 5.5M| = |30×5 − 5.5×30| = |150 − 165| = 15°.",
+        "ml": "കോൺ = |30H − 5.5M| = |30×5 − 5.5×30| = |150 − 165| = 15°."
+      },
+      "facts": [
+        {
+          "en": "At half past any hour the hour hand sits halfway between two numbers, 15° away from the number's mark.",
+          "ml": "അര മണിക്കൂറാകുമ്പോൾ മണിക്കൂർ സൂചി രണ്ട് അക്കങ്ങളുടെ നടുവിലായിരിക്കും (15° മാറി)."
+        }
+      ],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "012-2026-M-A-047",
+      "number": 47,
+      "topic": "Reasoning – Number Series",
+      "question_ml": "തന്നിരിക്കുന്ന ശ്രേണി പൂരിപ്പിക്കുക.\n4, 9, ..., 49, 121,169, ...",
+      "options": {
+        "A": "(25, 289)",
+        "B": "(16, 289)",
+        "C": "(36, 100)",
+        "D": "(16, 100)"
+      },
+      "answer": "A",
+      "deleted": false,
+      "explanation": {
+        "en": "The terms are squares of prime numbers: 2², 3², 5², 7², 11², 13², 17². The blanks are 25 and 289.",
+        "ml": "പദങ്ങൾ അഭാജ്യസംഖ്യകളുടെ വർഗ്ഗങ്ങളാണ്: 2², 3², 5², 7², 11², 13², 17². വിട്ടുപോയവ 25, 289."
+      },
+      "facts": [
+        {
+          "en": "16 and 100 are squares of 4 and 10, which are not prime.",
+          "ml": "16, 100 എന്നിവ അഭാജ്യമല്ലാത്ത 4, 10 എന്നിവയുടെ വർഗ്ഗങ്ങളാണ്."
+        }
+      ],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "012-2026-M-A-048",
+      "number": 48,
+      "topic": "Reasoning – Number Series",
+      "question_ml": "ഈ ശ്രേണിയുടെ അടുത്ത സംഖ്യ ഏത് ?\n1, 2, 5, 16, 65, ...",
+      "options": {
+        "A": "326",
+        "B": "271",
+        "C": "196",
+        "D": "131"
+      },
+      "answer": "A",
+      "deleted": false,
+      "explanation": {
+        "en": "Pattern ×n + 1: 1×1+1 = 2, 2×2+1 = 5, 5×3+1 = 16, 16×4+1 = 65, 65×5+1 = 326.",
+        "ml": "ക്രമം ×n + 1: 1×1+1 = 2, 2×2+1 = 5, 5×3+1 = 16, 16×4+1 = 65, 65×5+1 = 326."
+      },
+      "facts": [
+        {
+          "en": "In series questions, check the ratio between terms when they grow fast; here the multiplier rises by 1 each step.",
+          "ml": "പദങ്ങൾ വേഗത്തിൽ വളരുമ്പോൾ അനുപാതം പരിശോധിക്കുക; ഇവിടെ ഗുണകം ഓരോ പടിയിലും 1 വീതം കൂടുന്നു."
+        }
+      ],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "012-2026-M-A-049",
+      "number": 49,
+      "topic": "Mathematics – Number System",
+      "question_ml": "7 കൊണ്ട് നിശേഷം ഹരിക്കാൻ പറ്റുന്ന ഏറ്റവും ചെറിയ മൂന്നക്ക സംഖ്യയുടെയും ഏറ്റവും വലിയ സംഖ്യയുടെയും ശരാശരി ഏത് ?",
+      "options": {
+        "A": "549",
+        "B": "550",
+        "C": "549.5",
+        "D": "550.5"
+      },
+      "answer": "C",
+      "deleted": false,
+      "explanation": {
+        "en": "Smallest 3-digit multiple of 7 = 105; largest = 994. Average = (105 + 994)/2 = 1099/2 = 549.5.",
+        "ml": "7-ന്റെ ഏറ്റവും ചെറിയ മൂന്നക്ക ഗുണിതം = 105; ഏറ്റവും വലുത് = 994. ശരാശരി = (105 + 994)/2 = 1099/2 = 549.5."
+      },
+      "facts": [
+        {
+          "en": "999 ÷ 7 leaves remainder 5, so the largest 3-digit multiple is 999 − 5 = 994.",
+          "ml": "999 ÷ 7-ന്റെ ശിഷ്ടം 5; അതിനാൽ ഏറ്റവും വലിയ മൂന്നക്ക ഗുണിതം 999 − 5 = 994."
+        }
+      ],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "012-2026-M-A-050",
+      "number": 50,
+      "topic": "Mathematics – Mensuration",
+      "question_ml": "49 സെന്റീമീറ്റർ × 33 സെന്റീമീറ്റർ × 24 സെന്റീമീറ്റർ അളവുകളുള്ള ഒരു ചതുരക്കട്ടയുടെ രൂപത്തിൽ ഒരു ഖര ഇരുമ്പ് കഷ്ണം രൂപപ്പെടുത്തി ഒരു ഗോളം ഉണ്ടാക്കുന്നു. ഗോളത്തിന്റെ ആരം എന്ത് ?",
+      "options": {
+        "A": "21 cm",
+        "B": "23 cm",
+        "C": "25 cm",
+        "D": "19 cm"
+      },
+      "answer": "A",
+      "deleted": false,
+      "explanation": {
+        "en": "Volume is unchanged: (4/3)πr³ = 49 × 33 × 24 = 38808. r³ = 38808 × 3 × 7 / (4 × 22) = 9261, so r = 21 cm.",
+        "ml": "വ്യാപ്തം മാറുന്നില്ല: (4/3)πr³ = 49 × 33 × 24 = 38808. r³ = 38808 × 3 × 7 / (4 × 22) = 9261, അതിനാൽ r = 21 സെ.മീ."
+      },
+      "facts": [
+        {
+          "en": "Volume of a cuboid = l × b × h; volume of a sphere = (4/3)πr³.",
+          "ml": "ചതുരക്കട്ടയുടെ വ്യാപ്തം = l × b × h; ഗോളത്തിന്റെ വ്യാപ്തം = (4/3)πr³."
+        }
+      ],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "012-2026-M-A-051",
+      "number": 51,
+      "topic": "Laws – Motor Vehicles Act",
+      "question_ml": "താഴെ നൽകിയിരിക്കുന്നതിൽ ഏതാണ് ട്രാൻസ്പോർട്ട് വാഹനത്തിൽ പെടുന്നത് ?",
+      "options": {
+        "A": "എഡ്യൂക്കേഷണൽ ഇൻസ്റ്റിറ്റ്യൂഷൻ ബസ്",
+        "B": "പബ്ലിക് സർവീസ് വെഹിക്കിൾ",
+        "C": "ഗുഡ്സ് ക്യാരേജ്",
+        "D": "ഇവയെല്ലാം"
+      },
+      "answer": "D",
+      "deleted": false,
+      "explanation": {
+        "en": "Section 2(47) of the Motor Vehicles Act, 1988 defines a 'transport vehicle' as a public service vehicle, a goods carriage, an educational institution bus or a private service vehicle. So all three listed are transport vehicles.",
+        "ml": "മോട്ടോർ വാഹന നിയമം 1988-ലെ സെക്ഷൻ 2(47) പ്രകാരം പബ്ലിക് സർവീസ് വെഹിക്കിൾ, ഗുഡ്സ് ക്യാരേജ്, എഡ്യൂക്കേഷണൽ ഇൻസ്റ്റിറ്റ്യൂഷൻ ബസ്, പ്രൈവറ്റ് സർവീസ് വെഹിക്കിൾ എന്നിവയെല്ലാം ട്രാൻസ്പോർട്ട് വാഹനങ്ങളാണ്."
+      },
+      "facts": [
+        {
+          "en": "A vehicle that is not a transport vehicle (e.g. a private car or motorcycle) is a 'non-transport' vehicle.",
+          "ml": "ട്രാൻസ്പോർട്ട് വാഹനമല്ലാത്തവ (സ്വകാര്യ കാർ, മോട്ടോർസൈക്കിൾ തുടങ്ങിയവ) നോൺ-ട്രാൻസ്പോർട്ട് വാഹനങ്ങളാണ്."
+        }
+      ],
+      "memory_tip": {
+        "en": "Transport vehicle = PSV + Goods carriage + EIB + Private service vehicle (Sec 2(47)).",
+        "ml": "ട്രാൻസ്പോർട്ട് വാഹനം = PSV + ഗുഡ്സ് ക്യാരേജ് + സ്കൂൾ/കോളേജ് ബസ് + പ്രൈവറ്റ് സർവീസ് വെഹിക്കിൾ (സെക്ഷൻ 2(47))."
+      },
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "012-2026-M-A-052",
+      "number": 52,
+      "topic": "Laws – Motor Vehicles Act",
+      "question_ml": "L–1 കാറ്റഗറിയിൽ പെട്ട വാഹനം ഏതാണ് ?",
+      "options": {
+        "A": "മോട്ടോർസൈക്കിൾ വിത്ത് ഗിയർ",
+        "B": "മോട്ടോർസൈക്കിൾ വിത്തൗട്ട് ഗിയർ",
+        "C": "എൻജിന്റെ കപ്പാസിറ്റി 50 സിസിയിൽ കൂടുതലുള്ള വാഹനങ്ങൾ",
+        "D": "ഓപ്ഷൻ A യും B യും"
+      },
+      "answer": null,
+      "deleted": true,
+      "explanation": {
+        "en": "PSC deleted this question. Likely reason: none of the options fits. In the vehicle category scheme used under the Central Motor Vehicles Rules (AIS-053), L1 is a two-wheeler with engine capacity not exceeding 50 cc and maximum design speed not exceeding 45 km/h (moped-type); vehicles above 50 cc / 45 km/h are L2. 'With gear / without gear' is a driving-licence class, not an L-category.",
+        "ml": "PSC ഈ ചോദ്യം റദ്ദാക്കി. ഓപ്ഷനുകളിൽ ഒന്നും ശരിയല്ലാത്തതാകാം കാരണം. കേന്ദ്ര മോട്ടോർ വാഹന ചട്ടപ്രകാരമുള്ള വാഹന വർഗ്ഗീകരണത്തിൽ (AIS-053) L1 എന്നത് 50 സിസിയിൽ കൂടാത്ത എൻജിൻ ശേഷിയും പരമാവധി 45 കി.മീ/മണിക്കൂർ രൂപകൽപ്പനാ വേഗതയുമുള്ള ഇരുചക്ര വാഹനമാണ് (മോപ്പഡ് തരം); 50 സിസി / 45 കി.മീ-ൽ കൂടിയവ L2. 'ഗിയർ ഉള്ളത് / ഇല്ലാത്തത്' ഡ്രൈവിംഗ് ലൈസൻസ് ക്ലാസുകളാണ്, L-കാറ്റഗറിയല്ല."
+      },
+      "facts": [
+        {
+          "en": "Driving licence classes include 'Motorcycle without gear (MCWOG)' and 'Motorcycle with gear (MCWG)'.",
+          "ml": "ഡ്രൈവിംഗ് ലൈസൻസ് ക്ലാസുകളിൽ 'മോട്ടോർസൈക്കിൾ വിത്തൗട്ട് ഗിയർ (MCWOG)', 'മോട്ടോർസൈക്കിൾ വിത്ത് ഗിയർ (MCWG)' എന്നിവ ഉൾപ്പെടുന്നു."
+        },
+        {
+          "en": "L5 is a three-wheeler (e.g. autorickshaw); M is passenger vehicles; N is goods vehicles; T is trailers.",
+          "ml": "L5 മുച്ചക്ര വാഹനം (ഓട്ടോറിക്ഷ); M യാത്രാ വാഹനങ്ങൾ; N ചരക്ക് വാഹനങ്ങൾ; T ട്രെയിലറുകൾ."
+        }
+      ],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "012-2026-M-A-053",
+      "number": 53,
+      "topic": "Laws – Motor Vehicles Act",
+      "question_ml": "മോട്ടോർ വാഹന നിയമത്തിൽ ഒരാൾക്ക് ഡ്രൈവിംഗ് ലൈസൻസ് കരസ്ഥമാക്കാൻ പ്രായപരിധി നിശ്ചയിക്കുന്നത് ഏത് സെക്ഷനിലാണ് ?",
+      "options": {
+        "A": "സെക്ഷൻ 3",
+        "B": "സെക്ഷൻ 4",
+        "C": "സെക്ഷൻ 5",
+        "D": "സെക്ഷൻ 6"
+      },
+      "answer": "B",
+      "deleted": false,
+      "explanation": {
+        "en": "Section 4 of the MV Act, 1988 fixes the age limit: 18 years for a motor vehicle in a public place, 16 years for a motorcycle up to 50 cc, and 20 years for a transport vehicle.",
+        "ml": "മോട്ടോർ വാഹന നിയമത്തിലെ സെക്ഷൻ 4 ആണ് പ്രായപരിധി നിശ്ചയിക്കുന്നത്: പൊതുസ്ഥലത്ത് വാഹനം ഓടിക്കാൻ 18 വയസ്സ്, 50 സിസി വരെയുള്ള മോട്ടോർസൈക്കിളിന് 16 വയസ്സ്, ട്രാൻസ്പോർട്ട് വാഹനത്തിന് 20 വയസ്സ്."
+      },
+      "facts": [
+        {
+          "en": "Section 3: necessity for a driving licence.",
+          "ml": "സെക്ഷൻ 3: ഡ്രൈവിംഗ് ലൈസൻസ് നിർബന്ധം."
+        },
+        {
+          "en": "Section 5: owner must not allow an unlicensed person to drive his vehicle.",
+          "ml": "സെക്ഷൻ 5: ലൈസൻസില്ലാത്തയാളെ വാഹനം ഓടിക്കാൻ ഉടമ അനുവദിക്കരുത്."
+        },
+        {
+          "en": "Section 6: restriction on holding more than one driving licence.",
+          "ml": "സെക്ഷൻ 6: ഒന്നിലധികം ഡ്രൈവിംഗ് ലൈസൻസ് കൈവശം വയ്ക്കുന്നതിനുള്ള നിയന്ത്രണം."
+        }
+      ],
+      "memory_tip": {
+        "en": "Sec 3 = licence needed, Sec 4 = age (3-4: licence then age).",
+        "ml": "സെക്ഷൻ 3 = ലൈസൻസ് വേണം, സെക്ഷൻ 4 = പ്രായം."
+      },
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "012-2026-M-A-054",
+      "number": 54,
+      "topic": "Laws – Motor Vehicles Act",
+      "question_ml": "ലേണേഴ്സ് ലൈസൻസ് എക്സാം പാസായവർക്ക് ഏത് ഫോമിലാണ് ലേണിംഗ് ലൈസൻസ് നൽകുന്നത് ?",
+      "options": {
+        "A": "ഫോം 3",
+        "B": "ഫോം 4",
+        "C": "ഫോം 5",
+        "D": "ഇവയൊന്നുമല്ല"
+      },
+      "answer": "A",
+      "deleted": false,
+      "explanation": {
+        "en": "Under the Central Motor Vehicles Rules, 1989, the learner's licence is issued in Form 3.",
+        "ml": "കേന്ദ്ര മോട്ടോർ വാഹന ചട്ടം 1989 പ്രകാരം ലേണേഴ്സ് ലൈസൻസ് നൽകുന്നത് ഫോം 3-ലാണ്."
+      },
+      "facts": [
+        {
+          "en": "Form 2 is the application for a learner's licence; Form 4 is the application for a driving licence.",
+          "ml": "ഫോം 2 ലേണേഴ്സ് ലൈസൻസിനുള്ള അപേക്ഷ; ഫോം 4 ഡ്രൈവിംഗ് ലൈസൻസിനുള്ള അപേക്ഷ."
+        },
+        {
+          "en": "Form 5 is the driving certificate issued by a driving school; the driving licence itself is in Form 6.",
+          "ml": "ഫോം 5 ഡ്രൈവിംഗ് സ്കൂൾ നൽകുന്ന ഡ്രൈവിംഗ് സർട്ടിഫിക്കറ്റ്; ഡ്രൈവിംഗ് ലൈസൻസ് ഫോം 6-ൽ."
+        }
+      ],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "012-2026-M-A-055",
+      "number": 55,
+      "topic": "Laws – Motor Vehicles Act",
+      "question_ml": "ആരാണ് ലൈസൻസിംഗ് അതോറിറ്റി ?",
+      "options": {
+        "A": "ആർ ടി ഒ",
+        "B": "ജോയിന്റ് ആർ ടി ഒ",
+        "C": "മോട്ടോർ വെഹിക്കിൾ ഇൻസ്പെക്ടർ",
+        "D": "ട്രാൻസ്പോർട്ട് കമ്മീഷണർ"
+      },
+      "answer": "A",
+      "deleted": false,
+      "explanation": {
+        "en": "The licensing authority for driving licences in a region is the Regional Transport Officer (RTO), as notified by the State Government under the MV Act.",
+        "ml": "മോട്ടോർ വാഹന നിയമപ്രകാരം സംസ്ഥാന സർക്കാർ നിയോഗിക്കുന്ന ലൈസൻസിംഗ് അതോറിറ്റി റീജണൽ ട്രാൻസ്പോർട്ട് ഓഫീസർ (ആർ ടി ഒ) ആണ്."
+      },
+      "facts": [
+        {
+          "en": "The Motor Vehicle Inspector conducts driving tests and vehicle inspections; he is the testing officer, not the licensing authority.",
+          "ml": "മോട്ടോർ വെഹിക്കിൾ ഇൻസ്പെക്ടർ ഡ്രൈവിംഗ് ടെസ്റ്റും വാഹന പരിശോധനയും നടത്തുന്ന ഉദ്യോഗസ്ഥനാണ്; ലൈസൻസിംഗ് അതോറിറ്റിയല്ല."
+        },
+        {
+          "en": "The Transport Commissioner is the head of the State Motor Vehicles Department.",
+          "ml": "സംസ്ഥാന മോട്ടോർ വാഹന വകുപ്പിന്റെ തലവനാണ് ട്രാൻസ്പോർട്ട് കമ്മീഷണർ."
+        }
+      ],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "012-2026-M-A-056",
+      "number": 56,
+      "topic": "Laws – Motor Vehicles Act",
+      "question_ml": "പബ്ലിക് സർവ്വീസ് വെഹിക്കിൾ വാഹനങ്ങളുടെ ഗണത്തിൽപ്പെടുന്നത് ഏതാണ് ?",
+      "options": {
+        "A": "ചരക്ക് വാഹനം",
+        "B": "സ്റ്റേജ് കേരേജ്",
+        "C": "ട്രെയിലർ",
+        "D": "ട്രാക്ടർ"
+      },
+      "answer": "B",
+      "deleted": false,
+      "explanation": {
+        "en": "Section 2(35): a public service vehicle carries passengers for hire or reward and includes a maxicab, motorcab, contract carriage and stage carriage. So a stage carriage is a PSV.",
+        "ml": "സെക്ഷൻ 2(35) പ്രകാരം വാടകയ്ക്കോ പ്രതിഫലത്തിനോ യാത്രക്കാരെ കൊണ്ടുപോകുന്ന വാഹനമാണ് പബ്ലിക് സർവീസ് വെഹിക്കിൾ; മാക്സികാബ്, മോട്ടോർകാബ്, കോൺട്രാക്ട് കാരേജ്, സ്റ്റേജ് കാരേജ് എന്നിവ ഇതിൽ ഉൾപ്പെടുന്നു."
+      },
+      "facts": [
+        {
+          "en": "A goods carriage carries goods, not passengers; it is a transport vehicle but not a PSV.",
+          "ml": "ചരക്ക് വാഹനം ട്രാൻസ്പോർട്ട് വാഹനമാണ്, പക്ഷേ പബ്ലിക് സർവീസ് വെഹിക്കിൾ അല്ല."
+        },
+        {
+          "en": "A stage carriage takes separate fares from individual passengers for the whole or part of a journey (e.g. a route bus).",
+          "ml": "യാത്രക്കാരിൽ നിന്ന് വെവ്വേറെ ടിക്കറ്റ് നിരക്ക് ഈടാക്കി സർവീസ് നടത്തുന്ന വാഹനമാണ് സ്റ്റേജ് കാരേജ് (ഉദാ: റൂട്ട് ബസ്)."
+        }
+      ],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "012-2026-M-A-057",
+      "number": 57,
+      "topic": "Laws – Motor Vehicles Act",
+      "question_ml": "ഒരു വാഹനത്തിന്റെ പെർമിറ്റ് കാലാവധി അവസാനിക്കുന്നതിന്റെ എത്ര ദിവസം മുമ്പാണ് പെർമിറ്റ് പുതുക്കുന്നതിനുള്ള അപേക്ഷ സമർപ്പിക്കേണ്ടത് ?",
+      "options": {
+        "A": "7 ദിവസം",
+        "B": "15 ദിവസം മുൻപ്",
+        "C": "2 ആഴ്ച ശേഷം",
+        "D": "അവസാനിക്കുന്ന ദിവസം"
+      },
+      "answer": "B",
+      "deleted": false,
+      "explanation": {
+        "en": "Section 81(2) of the MV Act: an application to renew a permit must be made not less than 15 days before the permit expires.",
+        "ml": "മോട്ടോർ വാഹന നിയമം സെക്ഷൻ 81(2) പ്രകാരം പെർമിറ്റ് കാലാവധി തീരുന്നതിന് 15 ദിവസം മുമ്പെങ്കിലും പുതുക്കാനുള്ള അപേക്ഷ നൽകണം."
+      },
+      "facts": [
+        {
+          "en": "A permit is normally valid for 5 years (Sec 81(1)).",
+          "ml": "പെർമിറ്റിന്റെ സാധാരണ കാലാവധി 5 വർഷമാണ് (സെക്ഷൻ 81(1))."
+        }
+      ],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "012-2026-M-A-058",
+      "number": 58,
+      "topic": "Laws – Motor Vehicles Act",
+      "question_ml": "ഒരു വാഹനം റോഡിന്റെ ഇടതുവശം ചേർന്നാണ് സഞ്ചരിക്കേണ്ടത് എന്ന് വ്യക്തമാക്കുന്നത് എവിടെയാണ് ?",
+      "options": {
+        "A": "മോട്ടോർ വെഹിക്കിൾ ആക്റ്റ്",
+        "B": "സെൻട്രൽ മോട്ടോർ വെഹിക്കിൾ റൂൾസ്",
+        "C": "കേരള മോട്ടോർ വെഹിക്കിൾ ടാക്സ് ആക്ഷൻ ആക്റ്റ്",
+        "D": "മോട്ടോർ വെഹിക്കിൾ ഡ്രൈവിംഗ് റെഗുലേഷൻ 2017"
+      },
+      "answer": "D",
+      "deleted": false,
+      "explanation": {
+        "en": "The 'keep left' rule is laid down in the Motor Vehicles (Driving) Regulations, 2017, which replaced the old Rules of the Road Regulations, 1989.",
+        "ml": "റോഡിന്റെ ഇടതുവശം ചേർന്ന് ഓടിക്കണം എന്ന നിയമം മോട്ടോർ വെഹിക്കിൾസ് (ഡ്രൈവിംഗ്) റെഗുലേഷൻസ് 2017-ലാണ്; ഇത് പഴയ റൂൾസ് ഓഫ് ദി റോഡ് റെഗുലേഷൻസ് 1989-ന് പകരം വന്നതാണ്."
+      },
+      "facts": [
+        {
+          "en": "Kerala vehicle taxes are governed by the Kerala Motor Vehicles Taxation Act, 1976.",
+          "ml": "കേരളത്തിലെ വാഹന നികുതി കേരള മോട്ടോർ വെഹിക്കിൾസ് ടാക്സേഷൻ ആക്റ്റ് 1976 പ്രകാരമാണ്."
+        }
+      ],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "012-2026-M-A-059",
+      "number": 59,
+      "topic": "Laws – Motor Vehicles Act",
+      "question_ml": "എത്ര വയസ്സ് വരെയുള്ള കുട്ടികൾക്ക് വാഹനത്തിൽ യാത്ര ചെയ്യാൻ ചൈൽഡ് റെസ്ട്രയിൻ സിസ്റ്റം ഘടിപ്പിക്കണം ?",
+      "options": {
+        "A": "12 വയസ്സ്",
+        "B": "2 വയസ്സ്",
+        "C": "10 വയസ്സ്",
+        "D": "ഇവയൊന്നുമല്ല"
+      },
+      "answer": "A",
+      "deleted": false,
+      "explanation": {
+        "en": "Key: 12 years. Possible key problem: Section 194B(2) of the MV Act (2019 amendment) speaks of a child below 14 years being secured by a safety belt or child restraint system, and CMVR Rule 138(7) requires a safety harness for children below 4 years on two-wheelers; the source for '12 years' is unclear.",
+        "ml": "ഉത്തരസൂചിക: 12 വയസ്സ്. ശ്രദ്ധിക്കുക: മോട്ടോർ വാഹന നിയമം സെക്ഷൻ 194B(2) (2019 ഭേദഗതി) 14 വയസ്സിൽ താഴെയുള്ള കുട്ടിയെ സീറ്റ് ബെൽറ്റോ ചൈൽഡ് റെസ്ട്രയിൻ സിസ്റ്റമോ ഉപയോഗിച്ച് സുരക്ഷിതമാക്കണമെന്നാണ് പറയുന്നത്; ഇരുചക്ര വാഹനത്തിൽ 4 വയസ്സിൽ താഴെയുള്ള കുട്ടികൾക്ക് സേഫ്റ്റി ഹാർനെസ് വേണമെന്ന് CMVR ചട്ടം 138(7). '12 വയസ്സ്' എന്നതിന്റെ ആധാരം വ്യക്തമല്ല."
+      },
+      "facts": [
+        {
+          "en": "Section 194B(1): penalty for not wearing a seat belt is ₹1,000.",
+          "ml": "സെക്ഷൻ 194B(1): സീറ്റ് ബെൽറ്റ് ധരിക്കാത്തതിന് ₹1,000 പിഴ."
+        }
+      ],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "needs_check"
+    },
+    {
+      "id": "012-2026-M-A-060",
+      "number": 60,
+      "topic": "Laws – Motor Vehicles Act",
+      "question_ml": "മണിക്കൂറിൽ 25 കിലോമീറ്റർ വേഗതയിൽ സഞ്ചരിക്കാൻ പാടില്ലാത്ത സ്ഥലങ്ങൾ ഏതൊക്കെയാണ് ?",
+      "options": {
+        "A": "സ്കൂൾ പരിസരം",
+        "B": "നിർമ്മാണ പ്രവർത്തി നടക്കുന്ന റോഡ്",
+        "C": "ആശുപത്രി പരിസരം",
+        "D": "ഇവയെല്ലാം"
+      },
+      "answer": null,
+      "deleted": true,
+      "explanation": {
+        "en": "PSC deleted this question. Likely reason: the wording is ambiguous — it literally asks where one must NOT travel at 25 km/h, while the intended idea is probably zones where speed must be kept low (school zones, hospital zones, road works). Teach: drivers must slow down and obey posted speed limits near schools, hospitals and work zones.",
+        "ml": "PSC ഈ ചോദ്യം റദ്ദാക്കി. ചോദ്യത്തിന്റെ വാചകം അവ്യക്തമായതാകാം കാരണം — '25 കി.മീ വേഗതയിൽ സഞ്ചരിക്കാൻ പാടില്ലാത്ത സ്ഥലം' എന്നാണ് ചോദിക്കുന്നത്; വേഗത കുറയ്ക്കേണ്ട മേഖലകളാണ് ഉദ്ദേശിച്ചത് എന്ന് തോന്നുന്നു. സ്കൂൾ, ആശുപത്രി പരിസരങ്ങളിലും റോഡ് പണി നടക്കുന്നിടത്തും വേഗത കുറച്ച് ബോർഡിലെ വേഗപരിധി പാലിക്കണം."
+      },
+      "facts": [
+        {
+          "en": "Hospital zones are also no-horn zones.",
+          "ml": "ആശുപത്രി പരിസരം ഹോൺ നിരോധിത മേഖല കൂടിയാണ്."
+        }
+      ],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "012-2026-M-A-061",
+      "number": 61,
+      "topic": "Laws – Motor Vehicles Act",
+      "question_ml": "അത്യാസന്ന ഘട്ടങ്ങളിൽ റോഡുകളിൽ ഏത് വാഹനത്തിനാണ് മുൻഗണന നൽകേണ്ടത് ?",
+      "options": {
+        "A": "ജനപ്രതിനിധികളുടെ വാഹനത്തിന്",
+        "B": "പോലീസ് വാഹനത്തിന്",
+        "C": "ആംബുലൻസ്",
+        "D": "ഫയർ സർവീസ് വാഹനത്തിന്"
+      },
+      "answer": "D",
+      "deleted": false,
+      "explanation": {
+        "en": "Key: fire service vehicle. Per the order of priority taught in Kerala driving manuals, a fire engine gets first priority, then ambulance, then police (see Q65).",
+        "ml": "ഉത്തരസൂചിക: ഫയർ സർവീസ് വാഹനം. കേരള ഡ്രൈവിംഗ് മാനുവലുകളിലെ മുൻഗണനാക്രമം: ഫയർ എൻജിൻ, ആംബുലൻസ്, പോലീസ് (ചോദ്യം 65 കാണുക)."
+      },
+      "facts": [
+        {
+          "en": "Section 194E of the MV Act penalises failing to give way to emergency vehicles (₹10,000 fine).",
+          "ml": "എമർജൻസി വാഹനങ്ങൾക്ക് വഴി നൽകാത്തതിന് സെക്ഷൻ 194E പ്രകാരം ₹10,000 പിഴ."
+        }
+      ],
+      "memory_tip": {
+        "en": "Priority: Fire – Ambulance – Police (F-A-P).",
+        "ml": "മുൻഗണന: ഫയർ – ആംബുലൻസ് – പോലീസ്."
+      },
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "012-2026-M-A-062",
+      "number": 62,
+      "topic": "Laws – Motor Vehicles Act",
+      "question_ml": "വാഹനം കേടായാൽ കെട്ടിവലിച്ച് കൊണ്ടുപോകുവാൻ പാടില്ലാത്ത വാഹനങ്ങൾ ഏതാണ് ?",
+      "options": {
+        "A": "ഓട്ടോറിക്ഷ",
+        "B": "ബസ്",
+        "C": "കാർ",
+        "D": "ഇരുചക്ര വാഹനം"
+      },
+      "answer": "D",
+      "deleted": false,
+      "explanation": {
+        "en": "Two-wheelers must not be towed: a towed two-wheeler cannot be kept balanced and steered safely, so the driving regulations allow towing of broken-down vehicles other than two-wheelers.",
+        "ml": "ഇരുചക്ര വാഹനങ്ങൾ കെട്ടിവലിക്കാൻ പാടില്ല; കെട്ടിവലിക്കുമ്പോൾ അതിന്റെ ബാലൻസും നിയന്ത്രണവും സുരക്ഷിതമായി നിലനിർത്താൻ കഴിയില്ല. ഇരുചക്ര വാഹനങ്ങൾ ഒഴികെയുള്ള കേടായ വാഹനങ്ങളെയാണ് കെട്ടിവലിക്കാൻ അനുവദിക്കുന്നത്."
+      },
+      "facts": [
+        {
+          "en": "A towed vehicle must have a driver at its steering and display a 'ON TOW' sign.",
+          "ml": "കെട്ടിവലിക്കുന്ന വാഹനത്തിൽ സ്റ്റിയറിംഗ് നിയന്ത്രിക്കാൻ ഡ്രൈവർ വേണം; 'ON TOW' ബോർഡ് പ്രദർശിപ്പിക്കണം."
+        }
+      ],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "012-2026-M-A-063",
+      "number": 63,
+      "topic": "Science & Technology – Inventions",
+      "question_ml": "പെട്രോൾ എൻജിൻ കണ്ടുപിടിച്ച ശാസ്ത്രജ്ഞൻ ആരാണ് ?",
+      "options": {
+        "A": "നിക്കോളാസ് ഓഗസ്റ്റ് ഓട്ടോ",
+        "B": "റൂഡോൾഫ് ഡീസൽ",
+        "C": "ഹെൻട്രി ഫോർഡ്",
+        "D": "ഇവരാരുമല്ല"
+      },
+      "answer": "A",
+      "deleted": false,
+      "explanation": {
+        "en": "Nikolaus August Otto built the four-stroke internal combustion engine (1876), the basis of the petrol engine; the petrol cycle is called the Otto cycle.",
+        "ml": "നിക്കോളാസ് ഓഗസ്റ്റ് ഓട്ടോ 1876-ൽ നിർമ്മിച്ച ഫോർ സ്ട്രോക്ക് എൻജിനാണ് പെട്രോൾ എൻജിന്റെ അടിസ്ഥാനം; പെട്രോൾ എൻജിൻ ചക്രം 'ഓട്ടോ സൈക്കിൾ' എന്നറിയപ്പെടുന്നു."
+      },
+      "facts": [
+        {
+          "en": "Rudolf Diesel invented the diesel (compression-ignition) engine in the 1890s.",
+          "ml": "റൂഡോൾഫ് ഡീസൽ 1890-കളിൽ ഡീസൽ (കംപ്രഷൻ ഇഗ്നിഷൻ) എൻജിൻ കണ്ടുപിടിച്ചു."
+        },
+        {
+          "en": "Henry Ford popularised mass production of cars (Model T, assembly line).",
+          "ml": "ഹെൻട്രി ഫോർഡ് അസംബ്ലി ലൈൻ വഴി കാറുകളുടെ വൻതോതിലുള്ള ഉത്പാദനം (മോഡൽ T) ജനകീയമാക്കി."
+        }
+      ],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "012-2026-M-A-064",
+      "number": 64,
+      "topic": "Laws – Road Safety",
+      "question_ml": "ഒരു മേജർ ആക്സിഡന്റ് കാണാൻ ഇടയായാൽ ആദ്യം എന്താണ് ചെയ്യേണ്ടത് ?",
+      "options": {
+        "A": "പോലീസ് സ്റ്റേഷനിൽ വിവരം നൽകുക.",
+        "B": "അപകടത്തിൽ പരിക്ക് പറ്റിയവർക്ക് വൈദ്യസഹായം എത്രയും പെട്ടെന്ന് നൽകുക.",
+        "C": "അപകട സ്ഥലത്തിൽ നിന്നും വാഹനം സുരക്ഷിതമായ സ്ഥലത്തേക്ക് മാറ്റി നിർത്തുക.",
+        "D": "രജിസ്ട്രേഷൻ ഉൾപ്പെടെയുള്ള വാഹനത്തിന്റെ ഫോട്ടോ എടുക്കുക."
+      },
+      "answer": "B",
+      "deleted": false,
+      "explanation": {
+        "en": "Saving life comes first: get medical help to the injured as quickly as possible (the 'golden hour'). Informing the police comes after (Sec 134 of the MV Act).",
+        "ml": "ജീവൻ രക്ഷിക്കുന്നതാണ് ആദ്യം: പരിക്കേറ്റവർക്ക് എത്രയും പെട്ടെന്ന് വൈദ്യസഹായം എത്തിക്കണം ('ഗോൾഡൻ അവർ'). പോലീസിനെ അറിയിക്കുന്നത് അതിനുശേഷം (സെക്ഷൻ 134)."
+      },
+      "facts": [
+        {
+          "en": "Section 134 requires the driver involved in an accident to secure medical attention for the injured and inform the police within 24 hours.",
+          "ml": "അപകടത്തിൽപ്പെട്ട ഡ്രൈവർ പരിക്കേറ്റവർക്ക് ചികിത്സ ഉറപ്പാക്കുകയും 24 മണിക്കൂറിനകം പോലീസിനെ അറിയിക്കുകയും വേണം (സെക്ഷൻ 134)."
+        }
+      ],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "012-2026-M-A-065",
+      "number": 65,
+      "topic": "Laws – Road Safety",
+      "question_ml": "താഴെ തന്നിരിക്കുന്നതിൽ വാഹനങ്ങളുടെ മുൻഗണന ക്രമം ശരിയായത് തിരഞ്ഞെടുക്കുക.",
+      "options": {
+        "A": "ഫയർ എൻജിൻ, ആംബുലൻസ്, പോലീസ്, പബ്ലിക് ട്രാൻസ്പോർട്ട്",
+        "B": "പോലീസ്, ആംബുലൻസ്, ഫയർ എൻജിൻ, പബ്ലിക് ട്രാൻസ്പോർട്ട്",
+        "C": "ആംബുലൻസ്, പോലീസ്, ഫയർ എൻജിൻ, പബ്ലിക് ട്രാൻസ്പോർട്ട്",
+        "D": "ഇവയൊന്നുമല്ല"
+      },
+      "answer": "A",
+      "deleted": false,
+      "explanation": {
+        "en": "The priority order taught for road users is: fire engine, ambulance, police, then public transport.",
+        "ml": "റോഡിൽ വാഹനങ്ങൾക്കുള്ള മുൻഗണനാക്രമം: ഫയർ എൻജിൻ, ആംബുലൻസ്, പോലീസ്, പിന്നെ പബ്ലിക് ട്രാൻസ്പോർട്ട്."
+      },
+      "facts": [],
+      "memory_tip": {
+        "en": "F-A-P-P: Fire, Ambulance, Police, Public transport.",
+        "ml": "ഫ-ആ-പോ-പ: ഫയർ, ആംബുലൻസ്, പോലീസ്, പബ്ലിക് ട്രാൻസ്പോർട്ട്."
+      },
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "012-2026-M-A-066",
+      "number": 66,
+      "topic": "Science & Technology – Automobile",
+      "question_ml": "ബ്രേക്ക് ഫൈഡിങ് എന്നാൽ എന്താണ് ?",
+      "options": {
+        "A": "ബ്രേക്ക് ലൈനർ പെട്ടെന്ന് തേഞ്ഞു പോകുന്നത്",
+        "B": "ബ്രേക്ക് പെഡൽ ചവിട്ടിയിട്ടും മുഴുവൻ ബ്രേക്ക് കിട്ടാത്ത അവസ്ഥ",
+        "C": "ബ്രേക്ക് നിരന്തരം ഉപയോഗിച്ചതിൽ ചൂടായി ലൈനറും ബ്രേക്ക് ഡ്രമും തമ്മിലുള്ള ഘർഷണം കുറഞ്ഞ് ബ്രേക്ക് കിട്ടാത്ത അവസ്ഥ",
+        "D": "ഓപ്ഷൻ A യും B യും"
+      },
+      "answer": "C",
+      "deleted": false,
+      "explanation": {
+        "en": "Brake fade is loss of braking power caused by overheating: continuous braking (e.g. down a long slope) heats the lining and drum, friction falls, and the brakes become weak.",
+        "ml": "തുടർച്ചയായി ബ്രേക്ക് ഉപയോഗിക്കുമ്പോൾ (ഉദാ: നീണ്ട ഇറക്കം) ലൈനറും ഡ്രമ്മും ചൂടായി ഘർഷണം കുറഞ്ഞ് ബ്രേക്കിന്റെ ശക്തി നഷ്ടപ്പെടുന്നതാണ് ബ്രേക്ക് ഫേഡിംഗ്."
+      },
+      "facts": [
+        {
+          "en": "To avoid brake fade on long descents, use a lower gear (engine braking).",
+          "ml": "നീണ്ട ഇറക്കങ്ങളിൽ ബ്രേക്ക് ഫേഡിംഗ് ഒഴിവാക്കാൻ താഴ്ന്ന ഗിയർ ഉപയോഗിക്കുക (എൻജിൻ ബ്രേക്കിംഗ്)."
+        }
+      ],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "012-2026-M-A-067",
+      "number": 67,
+      "topic": "Laws – Road Safety",
+      "question_ml": "എം. എസ്. എം. എന്നതിന്റെ പൂർണ്ണരൂപം",
+      "options": {
+        "A": "മിറർ സിഗ്നൽ മാനുവർ",
+        "B": "മർജിങ് സിഗ്നൽ മാനുവർ",
+        "C": "മാനുവർ സിഗ്നൽ മിറർ",
+        "D": "ഇവയൊന്നുമല്ല"
+      },
+      "answer": "A",
+      "deleted": false,
+      "explanation": {
+        "en": "MSM = Mirror – Signal – Manoeuvre: check the mirror, give the signal, then make the turn or lane change.",
+        "ml": "MSM = മിറർ – സിഗ്നൽ – മാനുവർ: ആദ്യം കണ്ണാടി നോക്കുക, പിന്നെ സിഗ്നൽ നൽകുക, അതിനുശേഷം തിരിയുക/ലെയിൻ മാറുക."
+      },
+      "facts": [],
+      "memory_tip": {
+        "en": "Order matters: Look (Mirror), Tell (Signal), Act (Manoeuvre).",
+        "ml": "ക്രമം: നോക്കുക (മിറർ), അറിയിക്കുക (സിഗ്നൽ), ചെയ്യുക (മാനുവർ)."
+      },
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "012-2026-M-A-068",
+      "number": 68,
+      "topic": "Laws – Motor Vehicles Act",
+      "question_ml": "S.R.O. NO 707/2023 പ്രകാരം വേഗത നിശ്ചയിച്ചിട്ടുള്ള റോഡുകളിൽ N കാറ്റഗറി വാഹനങ്ങളുടെ നാഷണൽ ഹൈവേ-ആറുവരി പാതയിൽ അനുവദനീയമായ സ്പീഡ് എത്രയാണ് ?",
+      "options": {
+        "A": "മണിക്കൂറിൽ 80 കിലോമീറ്റർ വേഗം",
+        "B": "മണിക്കൂറിൽ 70 കിലോമീറ്റർ വേഗം",
+        "C": "മണിക്കൂറിൽ 65 കിലോമീറ്റർ വേഗം",
+        "D": "മണിക്കൂറിൽ 50 കിലോമീറ്റർ വേഗം"
+      },
+      "answer": "A",
+      "deleted": false,
+      "explanation": {
+        "en": "Key: 80 km/h. Kerala's revised speed limits (S.R.O. 707/2023, in force from July 2023) allow N-category goods vehicles 80 km/h on six-lane national highways.",
+        "ml": "ഉത്തരസൂചിക: മണിക്കൂറിൽ 80 കി.മീ. കേരളം 2023-ൽ പുതുക്കിയ വേഗപരിധി (S.R.O. 707/2023) പ്രകാരം N കാറ്റഗറി ചരക്ക് വാഹനങ്ങൾക്ക് ആറുവരി ദേശീയപാതയിൽ 80 കി.മീ."
+      },
+      "facts": [
+        {
+          "en": "N category = goods vehicles (N1 light, N2 medium, N3 heavy); M category = passenger vehicles.",
+          "ml": "N കാറ്റഗറി = ചരക്ക് വാഹനങ്ങൾ (N1 ലഘു, N2 ഇടത്തരം, N3 ഭാരം); M കാറ്റഗറി = യാത്രാ വാഹനങ്ങൾ."
+        }
+      ],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "needs_check"
+    },
+    {
+      "id": "012-2026-M-A-069",
+      "number": 69,
+      "topic": "Laws – Motor Vehicles Act",
+      "question_ml": "ഒരു വാഹനത്തിന്റെ ലോഡ് അടക്കമുള്ള ആകെ ഭാരം പ്രതിപാദിക്കുന്നത് വാഹനത്തിന്റെ ____________ സർട്ടിഫിക്കറ്റിൽ ആണ്.",
+      "options": {
+        "A": "സർട്ടിഫിക്കറ്റ് ഓഫ് രജിസ്ട്രേഷൻ",
+        "B": "പുക പരിശോധന സർട്ടിഫിക്കറ്റ്",
+        "C": "കൈവശ സർട്ടിഫിക്കറ്റ്",
+        "D": "ഇവയിൽ എല്ലാം"
+      },
+      "answer": "A",
+      "deleted": false,
+      "explanation": {
+        "en": "The certificate of registration (RC) records the vehicle's unladen weight and gross vehicle weight (laden weight), along with seating capacity and other particulars.",
+        "ml": "വാഹനത്തിന്റെ രജിസ്ട്രേഷൻ സർട്ടിഫിക്കറ്റിൽ (RC) അൺലേഡൻ വെയിറ്റ്, ലോഡ് അടക്കമുള്ള ആകെ ഭാരം (ഗ്രോസ് വെഹിക്കിൾ വെയിറ്റ്), സീറ്റിംഗ് കപ്പാസിറ്റി തുടങ്ങിയവ രേഖപ്പെടുത്തിയിരിക്കും."
+      },
+      "facts": [
+        {
+          "en": "The PUC (pollution under control) certificate shows emission test results, not weight.",
+          "ml": "പുക പരിശോധന (PUC) സർട്ടിഫിക്കറ്റിൽ മലിനീകരണ പരിശോധനാ ഫലം മാത്രമാണ്, ഭാരമല്ല."
+        }
+      ],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "012-2026-M-A-070",
+      "number": 70,
+      "topic": "Laws – Road Safety",
+      "question_ml": "കാവൽ ഇല്ലാത്ത റെയിൽവേ ലെവൽ ക്രോസിൽ വാഹനം സമീപിക്കുമ്പോൾ ഡ്രൈവർ",
+      "options": {
+        "A": "കാവൽ ഇല്ലാത്തതിനാൽ വാഹനം നേരെ ഓടിച്ചു പോകണം",
+        "B": "വാഹനം നിർത്തി ട്രെയിൻ വരുന്നില്ലെന്ന് ഉറപ്പുവരുത്തി മുന്നോട്ടുപോകണം",
+        "C": "എതിർദിശയിൽ നിന്നും വാഹനം വരുന്നുണ്ടെങ്കിൽ കടന്നു പോകാം",
+        "D": "ഇവയൊന്നുമല്ല"
+      },
+      "answer": "B",
+      "deleted": false,
+      "explanation": {
+        "en": "At an unmanned level crossing the driver must stop, look both ways and make sure no train is coming before crossing (Sec 131 of the MV Act).",
+        "ml": "കാവലില്ലാത്ത ലെവൽ ക്രോസിൽ വാഹനം നിർത്തി ഇരുവശവും നോക്കി ട്രെയിൻ വരുന്നില്ലെന്ന് ഉറപ്പുവരുത്തിയ ശേഷമേ കടക്കാവൂ (സെക്ഷൻ 131)."
+      },
+      "facts": [],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "012-2026-M-A-071",
+      "number": 71,
+      "topic": "Laws – Motor Vehicles Act",
+      "question_ml": "ഇൻഷുറൻസ് ഇല്ലാതെ പൊതുനിരത്തിൽ വാഹനം ഓടിച്ചാൽ ഡ്രൈവർക്ക് ലഭിക്കാവുന്ന പിഴ എത്രയാണ് ?",
+      "options": {
+        "A": "1,000 രൂപ",
+        "B": "1,500 രൂപ",
+        "C": "2,000 രൂപ",
+        "D": "4,000 രൂപ"
+      },
+      "answer": "C",
+      "deleted": false,
+      "explanation": {
+        "en": "Section 196 (as amended in 2019): driving an uninsured vehicle — first offence imprisonment up to 3 months, or fine of ₹2,000, or both; subsequent offence ₹4,000.",
+        "ml": "സെക്ഷൻ 196 (2019 ഭേദഗതി): ഇൻഷുറൻസ് ഇല്ലാതെ വാഹനം ഓടിച്ചാൽ ആദ്യ കുറ്റത്തിന് 3 മാസം വരെ തടവോ ₹2,000 പിഴയോ രണ്ടും; ആവർത്തിച്ചാൽ ₹4,000."
+      },
+      "facts": [
+        {
+          "en": "Third-party insurance is compulsory under Section 146 of the MV Act.",
+          "ml": "സെക്ഷൻ 146 പ്രകാരം തേർഡ് പാർട്ടി ഇൻഷുറൻസ് നിർബന്ധമാണ്."
+        }
+      ],
+      "memory_tip": {
+        "en": "No insurance: 2,000 first, 4,000 repeat (Sec 196).",
+        "ml": "ഇൻഷുറൻസ് ഇല്ലെങ്കിൽ: ആദ്യം 2,000, ആവർത്തിച്ചാൽ 4,000 (സെക്ഷൻ 196)."
+      },
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "012-2026-M-A-072",
+      "number": 72,
+      "topic": "Laws – Motor Vehicles Act",
+      "question_ml": "പ്രായപൂർത്തി ആകാത്ത കുട്ടി പൊതുനിരത്തിൽ വാഹനം ഓടിച്ചാൽ ലഭിക്കാവുന്ന ശിക്ഷ",
+      "options": {
+        "A": "വാഹന ഉടമ അല്ലെങ്കിൽ മാതാപിതാക്കൾക്ക് 25,000 രൂപ പിഴയും 3 വർഷം തടവും",
+        "B": "വാഹനത്തിന്റെ രജിസ്ട്രേഷൻ സർട്ടിഫിക്കറ്റ് 12 മാസത്തേക്ക് അയോഗ്യത കല്പിക്കും",
+        "C": "വാഹനം ഓടിച്ച കുട്ടിക്ക് 25 വയസ്സ് വരെ ലൈസൻസ് ലഭിക്കുകയില്ല",
+        "D": "മുകളിൽ പറഞ്ഞവ എല്ലാം"
+      },
+      "answer": "D",
+      "deleted": false,
+      "explanation": {
+        "en": "Section 199A (2019): the guardian or owner is liable to imprisonment up to 3 years and a ₹25,000 fine; the vehicle's registration is cancelled for 12 months; and the juvenile cannot get a licence until 25 years of age. So all three apply.",
+        "ml": "സെക്ഷൻ 199A (2019) പ്രകാരം രക്ഷിതാവിനോ വാഹന ഉടമയ്ക്കോ 3 വർഷം വരെ തടവും ₹25,000 പിഴയും; വാഹനത്തിന്റെ രജിസ്ട്രേഷൻ 12 മാസത്തേക്ക് റദ്ദാക്കും; കുട്ടിക്ക് 25 വയസ്സ് വരെ ലൈസൻസ് ലഭിക്കില്ല. അതിനാൽ എല്ലാം ശരി."
+      },
+      "facts": [],
+      "memory_tip": {
+        "en": "Juvenile driving: 25,000 fine, 25 years no licence, 12 months RC cancelled, 3 years jail.",
+        "ml": "കുട്ടി ഡ്രൈവിംഗ്: 25,000 പിഴ, 25 വയസ്സ് വരെ ലൈസൻസില്ല, RC 12 മാസം റദ്ദ്, 3 വർഷം തടവ്."
+      },
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "012-2026-M-A-073",
+      "number": 73,
+      "topic": "Laws – Motor Vehicles Act",
+      "question_ml": "ഗുഡ് സമരിറ്റന്റെ അവകാശങ്ങൾ ശരിയായത് തിരഞ്ഞെടുക്കുക.",
+      "options": {
+        "A": "അദ്ദേഹത്തിന്റെ വ്യക്തിഗത വിവരം നൽകാൻ അദ്ദേഹത്തിന് താല്പര്യം ഇല്ലെങ്കിൽ പോലീസിന് നിർബന്ധിക്കാൻ പാടില്ല",
+        "B": "പരിക്കുപറ്റിയ ആളുടെ ചികിത്സ ചിലവ് വഹിക്കണം",
+        "C": "ഹോസ്പിറ്റലിൽ പരിക്ക് പറ്റിയ ആളുടെ ചികിത്സക്കായി അവിടെ നിൽക്കണം",
+        "D": "ഇവയിൽ എല്ലാം"
+      },
+      "answer": "A",
+      "deleted": false,
+      "explanation": {
+        "en": "Under Section 134A of the MV Act and the Good Samaritan rules (2020), a person who helps an accident victim cannot be compelled to disclose his name or personal details, and is not liable for civil or criminal action.",
+        "ml": "മോട്ടോർ വാഹന നിയമം സെക്ഷൻ 134A-യും ഗുഡ് സമരിറ്റൻ ചട്ടങ്ങളും (2020) പ്രകാരം അപകടത്തിൽപ്പെട്ടവരെ സഹായിക്കുന്നയാളെ പേരോ വ്യക്തിഗത വിവരങ്ങളോ വെളിപ്പെടുത്താൻ നിർബന്ധിക്കാൻ പാടില്ല; അദ്ദേഹം സിവിൽ/ക്രിമിനൽ നടപടികൾക്ക് ബാധ്യസ്ഥനുമല്ല."
+      },
+      "facts": [
+        {
+          "en": "A Good Samaritan need not pay for treatment and is not required to stay at the hospital.",
+          "ml": "ഗുഡ് സമരിറ്റൻ ചികിത്സാ ചെലവ് വഹിക്കേണ്ടതില്ല; ആശുപത്രിയിൽ തുടരേണ്ടതുമില്ല."
+        }
+      ],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "012-2026-M-A-074",
+      "number": 74,
+      "topic": "Laws – Motor Vehicles Act",
+      "question_ml": "ഒരു പോലീസ് ഉദ്യോഗസ്ഥന് വാഹനങ്ങളുടെ രേഖ പിടിച്ചെടുക്കാൻ അധികാരം നൽകുന്ന സെക്ഷൻ ഏതാണ് ?",
+      "options": {
+        "A": "സെക്ഷൻ 206",
+        "B": "സെക്ഷൻ 207",
+        "C": "സെക്ഷൻ 208",
+        "D": "സെക്ഷൻ 209"
+      },
+      "answer": "A",
+      "deleted": false,
+      "explanation": {
+        "en": "Section 206 of the MV Act empowers a police officer to impound documents (licence, RC, permit, etc.).",
+        "ml": "മോട്ടോർ വാഹന നിയമം സെക്ഷൻ 206 ആണ് പോലീസ് ഉദ്യോഗസ്ഥന് രേഖകൾ (ലൈസൻസ്, RC, പെർമിറ്റ് തുടങ്ങിയവ) പിടിച്ചെടുക്കാൻ അധികാരം നൽകുന്നത്."
+      },
+      "facts": [
+        {
+          "en": "Section 207: power to detain vehicles used without registration, permit, etc.",
+          "ml": "സെക്ഷൻ 207: രജിസ്ട്രേഷൻ, പെർമിറ്റ് തുടങ്ങിയവ ഇല്ലാതെ ഉപയോഗിക്കുന്ന വാഹനം തടഞ്ഞുവയ്ക്കാനുള്ള അധികാരം."
+        },
+        {
+          "en": "Section 208: summary disposal of cases; Section 209: restriction on conviction.",
+          "ml": "സെക്ഷൻ 208: കേസുകളുടെ സംക്ഷിപ്ത തീർപ്പ്; സെക്ഷൻ 209: ശിക്ഷാവിധിക്കുള്ള നിയന്ത്രണം."
+        }
+      ],
+      "memory_tip": {
+        "en": "206 = documents, 207 = vehicle.",
+        "ml": "206 = രേഖ, 207 = വാഹനം."
+      },
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "012-2026-M-A-075",
+      "number": 75,
+      "topic": "Laws – Motor Vehicles Act",
+      "question_ml": "വാഹന ചെക്കിങ് സമയത്ത് വാഹനത്തിന്റെ രേഖകൾ ബന്ധപ്പെട്ട ഉദ്യോഗസ്ഥൻ ആവശ്യപ്പെട്ടാൽ ഇലക്ട്രോണിക് ഫോമിലും ഹാജരാക്കാം എന്ന അനുവാദം നൽകുന്നത് ?",
+      "options": {
+        "A": "കേന്ദ്ര മോട്ടോർ വാഹന ചട്ടം",
+        "B": "മോട്ടോർ വെഹിക്കിൾ ആക്റ്റ്",
+        "C": "കേരള മോട്ടോർ വെഹിക്കിൾ ചട്ടം",
+        "D": "മോട്ടോർ വെഹിക്കിൾ ഡ്രൈവിംഗ് റെഗുലേഷൻ 2017"
+      },
+      "answer": "A",
+      "deleted": false,
+      "explanation": {
+        "en": "Rule 139 of the Central Motor Vehicles Rules, 1989 (as amended) allows documents to be produced in electronic form, e.g. through DigiLocker or mParivahan.",
+        "ml": "കേന്ദ്ര മോട്ടോർ വാഹന ചട്ടം 1989-ലെ ചട്ടം 139 (ഭേദഗതി പ്രകാരം) ഡിജിലോക്കർ, എംപരിവാഹൻ തുടങ്ങിയവ വഴി ഇലക്ട്രോണിക് രൂപത്തിൽ രേഖകൾ ഹാജരാക്കാൻ അനുവദിക്കുന്നു."
+      },
+      "facts": [],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "012-2026-M-A-076",
+      "number": 76,
+      "topic": "Laws – Motor Vehicles Act",
+      "question_ml": "കേന്ദ്ര മോട്ടോർ വാഹന ചട്ടം 167 (5) പ്രകാരം തയ്യാറാക്കിയ ഇ ചെല്ലാൻ എത്ര ദിവസത്തിനുള്ളിൽ തീർപ്പാക്കണം ?",
+      "options": {
+        "A": "30 ദിവസം",
+        "B": "60 ദിവസം",
+        "C": "90 ദിവസം",
+        "D": "1 വർഷം"
+      },
+      "answer": "C",
+      "deleted": false,
+      "explanation": {
+        "en": "Under CMVR Rule 167 (electronic monitoring and enforcement, 2021), an e-challan must be disposed of within 90 days.",
+        "ml": "കേന്ദ്ര മോട്ടോർ വാഹന ചട്ടം 167 (ഇലക്ട്രോണിക് നിരീക്ഷണവും നടപ്പാക്കലും, 2021) പ്രകാരം ഇ-ചെല്ലാൻ 90 ദിവസത്തിനകം തീർപ്പാക്കണം."
+      },
+      "facts": [],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "012-2026-M-A-077",
+      "number": 77,
+      "topic": "Laws – Motor Vehicles Act",
+      "question_ml": "സ്പീഡ് ഗവർണർ ആവശ്യമുള്ള വാഹനങ്ങൾ ഏതെല്ലാം ?",
+      "options": {
+        "A": "കെ എസ് ആർ ടി സി",
+        "B": "ആംബുലൻസ്",
+        "C": "ഫയർ ടെൻഡർ",
+        "D": "പോലീസ് വാഹനം"
+      },
+      "answer": "A",
+      "deleted": false,
+      "explanation": {
+        "en": "CMVR Rule 118 requires speed governors on transport vehicles such as KSRTC buses; emergency vehicles like ambulances, fire tenders and police vehicles are exempt.",
+        "ml": "കേന്ദ്ര മോട്ടോർ വാഹന ചട്ടം 118 പ്രകാരം കെ എസ് ആർ ടി സി ബസ് പോലുള്ള ട്രാൻസ്പോർട്ട് വാഹനങ്ങളിൽ സ്പീഡ് ഗവർണർ നിർബന്ധം; ആംബുലൻസ്, ഫയർ ടെൻഡർ, പോലീസ് വാഹനം എന്നിവയെ ഒഴിവാക്കിയിട്ടുണ്ട്."
+      },
+      "facts": [
+        {
+          "en": "Speed governors in transport vehicles are generally set to 80 km/h (lower for some vehicles like school buses).",
+          "ml": "ട്രാൻസ്പോർട്ട് വാഹനങ്ങളിലെ സ്പീഡ് ഗവർണർ സാധാരണ 80 കി.മീ ആയി ക്രമീകരിക്കുന്നു (സ്കൂൾ ബസ് പോലുള്ളവയ്ക്ക് കുറവ്)."
+        }
+      ],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "012-2026-M-A-078",
+      "number": 78,
+      "topic": "Laws – Motor Vehicles Act",
+      "question_ml": "കേന്ദ്ര മോട്ടോർ വാഹന ചട്ടം 125 പ്രകാരം ഏത് വർഷത്തിനുശേഷം നിർമ്മിക്കുന്ന വാഹനങ്ങൾക്കാണ് സീറ്റ് ബെൽറ്റ് നിർബന്ധമാക്കിയിട്ടുള്ളത് ?",
+      "options": {
+        "A": "1993",
+        "B": "1994",
+        "C": "2002",
+        "D": "2000"
+      },
+      "answer": "B",
+      "deleted": false,
+      "explanation": {
+        "en": "CMVR Rule 125 made seat belts compulsory for the driver and front-seat passenger in vehicles manufactured on or after 1 April 1994.",
+        "ml": "കേന്ദ്ര മോട്ടോർ വാഹന ചട്ടം 125 പ്രകാരം 1994 ഏപ്രിൽ 1-നോ ശേഷമോ നിർമ്മിക്കുന്ന വാഹനങ്ങളിൽ ഡ്രൈവർക്കും മുൻസീറ്റ് യാത്രക്കാരനും സീറ്റ് ബെൽറ്റ് നിർബന്ധമാക്കി."
+      },
+      "facts": [],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "012-2026-M-A-079",
+      "number": 79,
+      "topic": "Laws – Motor Vehicles Act",
+      "question_ml": "സ്പാർക്ക് അറസ്റ്റർ ഏതുതരം വാഹനങ്ങളിലാണ് ഘടിപ്പിക്കേണ്ടത് ?",
+      "options": {
+        "A": "കെ എസ് ആർ ടി സി ബസ്",
+        "B": "ടൂറിസ്റ്റ് ബസ്",
+        "C": "സ്കൂൾ ബസ്",
+        "D": "ഹസാഡസ് ഗുഡ്സ് വാഹനങ്ങൾ"
+      },
+      "answer": "D",
+      "deleted": false,
+      "explanation": {
+        "en": "Vehicles carrying hazardous (inflammable/explosive) goods must be fitted with a spark arrester on the exhaust so that sparks cannot ignite the load.",
+        "ml": "അപകടകരമായ (തീപിടിക്കുന്ന/സ്ഫോടക) വസ്തുക്കൾ കൊണ്ടുപോകുന്ന വാഹനങ്ങളിൽ എക്സ്ഹോസ്റ്റിൽ നിന്നുള്ള തീപ്പൊരി ചരക്കിന് തീപിടിപ്പിക്കാതിരിക്കാൻ സ്പാർക്ക് അറസ്റ്റർ ഘടിപ്പിക്കണം."
+      },
+      "facts": [
+        {
+          "en": "Hazardous goods vehicles must also display the class label and a TREM card (emergency information).",
+          "ml": "ഹസാഡസ് ഗുഡ്സ് വാഹനങ്ങളിൽ ക്ലാസ് ലേബലും TREM കാർഡും (അടിയന്തര വിവരങ്ങൾ) വേണം."
+        }
+      ],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "012-2026-M-A-080",
+      "number": 80,
+      "topic": "Laws – Motor Vehicles Act",
+      "question_ml": "കാറ്റഗറി T യിൽ പെട്ട വാഹനത്തെ കെട്ടി വലിക്കാൻ അധികാരപ്പെടുത്തിയിരിക്കുന്നത് _________ കാറ്റഗറിയിൽപ്പെട്ട വാഹനങ്ങളെയാണ്.",
+      "options": {
+        "A": "കാറ്റഗറി N2 & N3",
+        "B": "കാറ്റഗറി L1 മാത്രം",
+        "C": "കാറ്റഗറി N2 മാത്രം",
+        "D": "കാറ്റഗറി N1 മാത്രം"
+      },
+      "answer": "A",
+      "deleted": false,
+      "explanation": {
+        "en": "Key: N2 & N3. Category T vehicles are trailers/semi-trailers; per the key, they are to be towed by medium and heavy goods vehicles (N2 and N3).",
+        "ml": "ഉത്തരസൂചിക: N2 & N3. T കാറ്റഗറി എന്നത് ട്രെയിലർ/സെമി-ട്രെയിലർ ആണ്; ഉത്തരസൂചിക പ്രകാരം ഇവ കെട്ടിവലിക്കേണ്ടത് ഇടത്തരം, ഭാര ചരക്ക് വാഹനങ്ങളാണ് (N2, N3)."
+      },
+      "facts": [
+        {
+          "en": "N1: goods vehicle up to 3.5 t GVW; N2: 3.5–12 t; N3: above 12 t.",
+          "ml": "N1: 3.5 ടൺ വരെ; N2: 3.5–12 ടൺ; N3: 12 ടണ്ണിന് മുകളിൽ (ആകെ ഭാരം)."
+        },
+        {
+          "en": "L1 is a low-powered two-wheeler, which cannot tow a trailer.",
+          "ml": "L1 കുറഞ്ഞ ശേഷിയുള്ള ഇരുചക്ര വാഹനമാണ്; ട്രെയിലർ വലിക്കാനാവില്ല."
+        }
+      ],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "needs_check"
+    },
+    {
+      "id": "012-2026-M-A-081",
+      "number": 81,
+      "topic": "Laws – Abkari Act",
+      "question_ml": "1996 ഏപ്രിൽ ഒന്നാം തീയതി മുതൽ കേരള സർക്കാർ ചാരായം നിരോധിച്ചു. അബ്കാരി നിയമം 8 (1) & (2) വകുപ്പ് പ്രകാരം ചാരായം കൈവശം വെച്ചാലോ, കച്ചവടം നടത്തുകയോ, കടത്തുകയോ ചെയ്താൽ എന്താണ് ശിക്ഷ ?",
+      "options": {
+        "A": "ഒരു ലക്ഷം രൂപ പിഴയും പത്തു വർഷം തടവ്",
+        "B": "ഒരു ലക്ഷം രൂപ പിഴയും പതിനഞ്ചു വർഷം തടവ്",
+        "C": "ഒരു ലക്ഷത്തിൽ കുറയാതെ പിഴയും പത്തു വർഷം വരെ തടവും",
+        "D": "ഒരു ലക്ഷം വരെ പിഴയും രണ്ടു വർഷം വരെ തടവും"
+      },
+      "answer": "C",
+      "deleted": false,
+      "explanation": {
+        "en": "Section 8(2) of the Abkari Act: anyone who manufactures, imports, exports, transports, transits, possesses, sells, etc. arrack in contravention of 8(1) is punishable with imprisonment up to 10 years and a fine of not less than ₹1 lakh.",
+        "ml": "അബ്കാരി നിയമം സെക്ഷൻ 8(2) പ്രകാരം ചാരായം കൈവശം വയ്ക്കുക, വിൽക്കുക, കടത്തുക തുടങ്ങിയവയ്ക്ക് 10 വർഷം വരെ തടവും ഒരു ലക്ഷം രൂപയിൽ കുറയാത്ത പിഴയും."
+      },
+      "facts": [
+        {
+          "en": "Arrack was banned in Kerala from 1 April 1996 (A.K. Antony government).",
+          "ml": "1996 ഏപ്രിൽ 1 മുതൽ കേരളത്തിൽ ചാരായം നിരോധിച്ചു (എ.കെ. ആന്റണി സർക്കാർ)."
+        }
+      ],
+      "memory_tip": {
+        "en": "Arrack: 'up to 10 years, at least 1 lakh'.",
+        "ml": "ചാരായം: 'പത്തു വർഷം വരെ, ലക്ഷത്തിൽ കുറയാതെ'."
+      },
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "012-2026-M-A-082",
+      "number": 82,
+      "topic": "Laws – Abkari Act",
+      "question_ml": "1077 ലെ അബ്കാരി നിയമം സെക്ഷൻ 3(10) പ്രകാരം മദ്യം (Liquor) ന്റെ നിർവ്വചനത്തിൽ വരാത്തത് ഇതിൽ ഏതാണ് ?",
+      "options": {
+        "A": "വൈൻ",
+        "B": "ബിയർ",
+        "C": "അരിഷ്ടം",
+        "D": "കള്ള്"
+      },
+      "answer": "C",
+      "deleted": false,
+      "explanation": {
+        "en": "Section 3(10) defines 'liquor' to include spirits, wine, toddy, beer and all liquids containing alcohol. Arishtam is an Ayurvedic medicinal preparation, which is not treated as liquor.",
+        "ml": "സെക്ഷൻ 3(10) പ്രകാരം മദ്യത്തിൽ സ്പിരിറ്റ്, വൈൻ, കള്ള്, ബിയർ, ആൽക്കഹോൾ അടങ്ങിയ എല്ലാ ദ്രാവകങ്ങളും ഉൾപ്പെടുന്നു. അരിഷ്ടം ആയുർവേദ ഔഷധമാണ്; അത് മദ്യമായി കണക്കാക്കുന്നില്ല."
+      },
+      "facts": [
+        {
+          "en": "The Abkari Act is of Kollam Era 1077 (Act 1 of 1077), i.e. 1902 AD; it began in Travancore.",
+          "ml": "അബ്കാരി നിയമം കൊല്ലവർഷം 1077-ലേതാണ് (1902); തിരുവിതാംകൂറിലാണ് ആരംഭിച്ചത്."
+        }
+      ],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "012-2026-M-A-083",
+      "number": 83,
+      "topic": "Laws – Abkari Act",
+      "question_ml": "തിരുവനന്തപുരം എക്സൈസ് ഇൻസ്പെക്ടറും സംഘവും വാഹന പരിശോധന നടത്തുന്ന സമയം “A” എന്നയാളെ മാഹിയിൽ നിന്നും കൊണ്ടുവന്ന 6 കുപ്പി Bacardi XXX Rum മായി അറസ്റ്റ് ചെയ്തു. കേരള സർക്കാരിന് നികുതിയും/എക്സൈസ് ഡ്യൂട്ടിയും അടക്കാത്ത മദ്യം കൈവശം വച്ചതിന് “A” യുടെ പേരിൽ അബ്കാരി നിയമം 1077ലെ പ്രകാരം ഏത് വകുപ്പ് ചുമത്തി കേസെടുക്കാം ?",
+      "options": {
+        "A": "8 (1) & (2)",
+        "B": "58",
+        "C": "55 (i)",
+        "D": "55 (g)"
+      },
+      "answer": "B",
+      "deleted": false,
+      "explanation": {
+        "en": "Section 58 of the Abkari Act punishes possession of liquor knowing that it was unlawfully imported or that the duty payable on it has not been paid. Liquor brought from Mahe (Puducherry) without paying Kerala duty falls under this.",
+        "ml": "നിയമവിരുദ്ധമായി കൊണ്ടുവന്നതോ ഡ്യൂട്ടി അടയ്ക്കാത്തതോ ആയ മദ്യം കൈവശം വയ്ക്കുന്നത് അബ്കാരി നിയമം സെക്ഷൻ 58 പ്രകാരം കുറ്റമാണ്. കേരളത്തിന്റെ ഡ്യൂട്ടി അടയ്ക്കാതെ മാഹിയിൽ നിന്ന് കൊണ്ടുവന്ന മദ്യം ഇതിൽ പെടും."
+      },
+      "facts": [
+        {
+          "en": "Section 8 deals only with arrack.",
+          "ml": "സെക്ഷൻ 8 ചാരായവുമായി മാത്രം ബന്ധപ്പെട്ടതാണ്."
+        },
+        {
+          "en": "Section 55 covers illegal import, transport, manufacture, possession etc. of liquor in contravention of the Act (various clauses).",
+          "ml": "നിയമം ലംഘിച്ച് മദ്യം ഇറക്കുമതി, കടത്ത്, നിർമ്മാണം, കൈവശം വയ്ക്കൽ തുടങ്ങിയവയ്ക്കുള്ള ശിക്ഷ സെക്ഷൻ 55-ലെ വിവിധ ഉപവകുപ്പുകളിലാണ്."
+        }
+      ],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "012-2026-M-A-084",
+      "number": 84,
+      "topic": "Laws – Abkari Act",
+      "question_ml": "അബ്കാരി നിയമം 1077ലെ സെക്ഷൻ 67 ബി പ്രകാരം അബ്കാരി കേസിൽ കണ്ടെടുത്ത വാഹനങ്ങൾ ഓതറൈസ്ഡ് ഓഫീസർ (Authorized Officer) മുമ്പാകെ ഹാജരാക്കണമെന്ന് പറയുന്നു. എക്സൈസ് വകുപ്പിലെ ഏത് ഉദ്യോഗസ്ഥനെയാണ് ഓതറൈസ്ഡ് ഓഫീസറായി പ്രഖ്യാപിച്ചിട്ടുള്ളത് (Notify ചെയ്തിട്ടുള്ളത്) ?",
+      "options": {
+        "A": "എക്സൈസ് കമ്മീഷണർ",
+        "B": "ജോയിന്റ് എക്സൈസ് കമ്മീഷണർ",
+        "C": "അഡീഷണൽ എക്സൈസ് കമ്മീഷണർ",
+        "D": "ഡെപ്യൂട്ടി എക്സൈസ് കമ്മീഷണർ (ജില്ല മേധാവി)"
+      },
+      "answer": "D",
+      "deleted": false,
+      "explanation": {
+        "en": "For confiscation proceedings under Section 67B, the Deputy Excise Commissioner (head of the district excise office) is the notified authorised officer before whom seized vehicles are produced.",
+        "ml": "സെക്ഷൻ 67B പ്രകാരമുള്ള കണ്ടുകെട്ടൽ നടപടികൾക്ക് ജില്ലാ മേധാവിയായ ഡെപ്യൂട്ടി എക്സൈസ് കമ്മീഷണറെയാണ് ഓതറൈസ്ഡ് ഓഫീസറായി വിജ്ഞാപനം ചെയ്തിട്ടുള്ളത്."
+      },
+      "facts": [
+        {
+          "en": "The Excise Commissioner is the head of the Kerala Excise Department.",
+          "ml": "കേരള എക്സൈസ് വകുപ്പിന്റെ തലവനാണ് എക്സൈസ് കമ്മീഷണർ."
+        }
+      ],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "012-2026-M-A-085",
+      "number": 85,
+      "topic": "Laws – NDPS Act",
+      "question_ml": "എൻ. ഡി. പി. എസ്. നിയമം 1985 പ്രകാരം വ്യാവസായിക അളവിൽ (Commercial Quantity) മയക്കുമരുന്നു കൈവശം വെച്ചാൽ",
+      "options": {
+        "A": "പത്തുവർഷം വരെ തടവും ഒരു ലക്ഷം വരെ പിഴയും",
+        "B": "10 വർഷത്തിൽ കുറയാതെ 20 വർഷം വരെ തടവും ഒരു ലക്ഷത്തിൽ കുറയാതെ 2 ലക്ഷം വരെ പിഴയും",
+        "C": "20 വർഷം വരെ തടവും 2 ലക്ഷം പിഴയും",
+        "D": "10 വർഷം തടവും മൂന്നു ലക്ഷം വരെ പിഴയും"
+      },
+      "answer": "B",
+      "deleted": false,
+      "explanation": {
+        "en": "For commercial quantity, the NDPS Act prescribes rigorous imprisonment of not less than 10 years, extendable to 20 years, and a fine of not less than ₹1 lakh, extendable to ₹2 lakh.",
+        "ml": "വ്യാവസായിക അളവിന് NDPS നിയമപ്രകാരം 10 വർഷത്തിൽ കുറയാതെ 20 വർഷം വരെ കഠിനതടവും ഒരു ലക്ഷത്തിൽ കുറയാതെ 2 ലക്ഷം വരെ പിഴയും."
+      },
+      "facts": [
+        {
+          "en": "Small quantity: rigorous imprisonment up to 1 year, or fine up to ₹10,000, or both.",
+          "ml": "ചെറിയ അളവ്: 1 വർഷം വരെ കഠിനതടവോ ₹10,000 വരെ പിഴയോ രണ്ടും."
+        },
+        {
+          "en": "Intermediate quantity (more than small, less than commercial): up to 10 years and fine up to ₹1 lakh.",
+          "ml": "ഇടത്തരം അളവ്: 10 വർഷം വരെ തടവും ഒരു ലക്ഷം വരെ പിഴയും."
+        }
+      ],
+      "memory_tip": {
+        "en": "Small 1-10k, middle 10-1L, commercial 10-20 yrs & 1-2L.",
+        "ml": "ചെറുത് 1 വർഷം/10,000; ഇടത്തരം 10 വർഷം/1 ലക്ഷം; വ്യാവസായികം 10–20 വർഷം/1–2 ലക്ഷം."
+      },
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "012-2026-M-A-086",
+      "number": 86,
+      "topic": "Laws – NDPS Act",
+      "question_ml": "എൻ. ഡി. പി. എസ്. നിയമം 1985 ലെ ഏത് വകുപ്പ് പ്രകാരമാണ് വധശിക്ഷ നൽകുവാൻ വ്യവസ്ഥയുള്ളത് ?",
+      "options": {
+        "A": "33",
+        "B": "32 B",
+        "C": "31 A",
+        "D": "വധശിക്ഷ നൽകുവാൻ വ്യവസ്ഥ ഇല്ല"
+      },
+      "answer": "C",
+      "deleted": false,
+      "explanation": {
+        "en": "Section 31A of the NDPS Act provides the death penalty for certain repeat offences involving large quantities after a previous conviction.",
+        "ml": "മുമ്പ് ശിക്ഷിക്കപ്പെട്ടയാൾ വലിയ അളവിലുള്ള മയക്കുമരുന്ന് കുറ്റം ആവർത്തിച്ചാൽ വധശിക്ഷ നൽകാൻ NDPS നിയമം സെക്ഷൻ 31A വ്യവസ്ഥ ചെയ്യുന്നു."
+      },
+      "facts": [
+        {
+          "en": "Section 31: enhanced punishment (one and a half times) for repeat offences.",
+          "ml": "സെക്ഷൻ 31: ആവർത്തിച്ചുള്ള കുറ്റത്തിന് ഒന്നര മടങ്ങ് ശിക്ഷ."
+        },
+        {
+          "en": "Section 32B: factors the court may consider for awarding higher than the minimum punishment.",
+          "ml": "സെക്ഷൻ 32B: കുറഞ്ഞ ശിക്ഷയേക്കാൾ കൂടുതൽ നൽകുമ്പോൾ കോടതി പരിഗണിക്കേണ്ട ഘടകങ്ങൾ."
+        },
+        {
+          "en": "Section 33: probation not applicable to NDPS offences (except for persons under 18 / certain sections).",
+          "ml": "സെക്ഷൻ 33: NDPS കുറ്റങ്ങൾക്ക് പ്രൊബേഷൻ ബാധകമല്ല (ചില ഒഴിവുകൾ)."
+        }
+      ],
+      "memory_tip": {
+        "en": "31A — 'A' for the Ultimate penalty after a repeat.",
+        "ml": "31A — ആവർത്തിച്ചാൽ വധശിക്ഷ."
+      },
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "012-2026-M-A-087",
+      "number": 87,
+      "topic": "Laws – Abkari Act",
+      "question_ml": "Denatured Spirit (ഡിനേച്ചേർഡ് സ്പിരിറ്റ്) എന്നാൽ",
+      "options": {
+        "A": "ഡിസ്റ്റിലറികളിൽ മദ്യം ഉണ്ടാക്കുവാൻ ഉപയോഗിക്കുന്ന സ്പിരിറ്റ്",
+        "B": "പാന യോഗ്യമല്ലാത്ത സ്പിരിറ്റ്",
+        "C": "കച്ചവടത്തിനുള്ള സ്പിരിറ്റ്",
+        "D": "ഇവയൊന്നുമല്ല"
+      },
+      "answer": "B",
+      "deleted": false,
+      "explanation": {
+        "en": "Denatured spirit is ethyl alcohol made unfit for human consumption by adding substances such as methanol or pyridine; it is used industrially.",
+        "ml": "മെഥനോൾ, പിരിഡിൻ പോലുള്ള വസ്തുക്കൾ ചേർത്ത് കുടിക്കാൻ കൊള്ളാത്തതാക്കിയ ഈഥൈൽ ആൽക്കഹോളാണ് ഡിനേച്ചേർഡ് സ്പിരിറ്റ്; വ്യാവസായിക ആവശ്യങ്ങൾക്കാണ് ഉപയോഗം."
+      },
+      "facts": [
+        {
+          "en": "Rectified spirit (about 95% alcohol) is the spirit used to make potable liquor.",
+          "ml": "മദ്യനിർമ്മാണത്തിന് ഉപയോഗിക്കുന്നത് റെക്ടിഫൈഡ് സ്പിരിറ്റ് ആണ് (ഏകദേശം 95% ആൽക്കഹോൾ)."
+        }
+      ],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "012-2026-M-A-088",
+      "number": 88,
+      "topic": "Laws – Abkari Act",
+      "question_ml": "സ്പെൻഡ് വാഷ് എന്നാൽ",
+      "options": {
+        "A": "വാഷിൽ നിന്നും പൂർണമായി ആൽക്കഹോൾ എടുത്ത് ബാക്കി വരുന്ന ദ്രാവകം",
+        "B": "മദ്യം ഉണ്ടാക്കുവാൻ ഉപയോഗിക്കുന്ന വാഷ്",
+        "C": "വൈൻ ഉണ്ടാക്കുവാൻ ഉപയോഗിക്കുന്ന വാഷ്",
+        "D": "ഇവയൊന്നുമല്ല"
+      },
+      "answer": "A",
+      "deleted": false,
+      "explanation": {
+        "en": "Spent wash is the liquid left after all the alcohol has been distilled off from the fermented wash; it is a distillery effluent.",
+        "ml": "പുളിപ്പിച്ച വാഷിൽ നിന്ന് ആൽക്കഹോൾ മുഴുവൻ വാറ്റിയെടുത്ത ശേഷം ബാക്കിയാകുന്ന ദ്രാവകമാണ് സ്പെൻഡ് വാഷ്; ഡിസ്റ്റിലറി മാലിന്യമാണിത്."
+      },
+      "facts": [
+        {
+          "en": "'Wash' is the fermented liquid (e.g. from molasses) from which spirit is distilled.",
+          "ml": "സ്പിരിറ്റ് വാറ്റിയെടുക്കുന്ന പുളിപ്പിച്ച ദ്രാവകമാണ് 'വാഷ്' (ഉദാ: മൊളാസസിൽ നിന്ന്)."
+        }
+      ],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "012-2026-M-A-089",
+      "number": 89,
+      "topic": "Laws – Abkari Act",
+      "question_ml": "സ്പിരിറ്റിന്റെ വീര്യം ഹൈഡ്രോ മീറ്ററോ (Hydrometer) അനുയോജ്യമായ ഉപകരണം ഉപയോഗിച്ചു അളക്കുന്നതിന്",
+      "options": {
+        "A": "ബ്ലഡിംഗ് എന്ന് പറയുന്നു",
+        "B": "(Fortification) ഫോർട്ടിഫിക്കേഷൻ എന്ന് പറയുന്നു",
+        "C": "കോമ്പൌണ്ടിങ് എന്ന് പറയുന്നു",
+        "D": "To Prove (പ്രൂവ്) എന്ന് പറയുന്നു"
+      },
+      "answer": "D",
+      "deleted": false,
+      "explanation": {
+        "en": "Testing the strength of spirit with a hydrometer or other suitable instrument is called 'to prove'; strength is expressed as 'proof'.",
+        "ml": "ഹൈഡ്രോമീറ്ററോ അനുയോജ്യമായ ഉപകരണമോ ഉപയോഗിച്ച് സ്പിരിറ്റിന്റെ വീര്യം അളക്കുന്നതിനെ 'to prove' (പ്രൂവ്) എന്ന് പറയുന്നു; വീര്യം 'പ്രൂഫ്' ആയി പ്രകടിപ്പിക്കുന്നു."
+      },
+      "facts": [
+        {
+          "en": "Blending is mixing spirits; fortification is adding spirit to wine to raise its strength.",
+          "ml": "ബ്ലെൻഡിംഗ് സ്പിരിറ്റുകൾ കലർത്തൽ; ഫോർട്ടിഫിക്കേഷൻ വൈനിൽ സ്പിരിറ്റ് ചേർത്ത് വീര്യം കൂട്ടൽ."
+        },
+        {
+          "en": "Compounding is mixing spirit with flavouring or colouring ingredients.",
+          "ml": "സ്പിരിറ്റിൽ രുചി/നിറം നൽകുന്ന വസ്തുക്കൾ ചേർക്കുന്നതാണ് കോമ്പൗണ്ടിംഗ്."
+        }
+      ],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "012-2026-M-A-090",
+      "number": 90,
+      "topic": "Kerala – Excise",
+      "question_ml": "എക്സൈസുമായി ബന്ധപ്പെട്ട് ഡ്രൈ ഡേ ആയി പ്രഖ്യാപിച്ചിട്ടുള്ള ദിവസങ്ങളിൽ ചുവടെ ചേർത്തിട്ടുള്ളവയിൽ ഏറ്റവും ശരിയായത് ഏത് ?",
+      "statements": [
+        "i. ദുഃഖവെള്ളിയാഴ്ച",
+        "ii. ജൂൺ 26 (അന്താരാഷ്ട്ര ലഹരിവിരുദ്ധ ദിനം)",
+        "iii. സ്വാതന്ത്ര്യദിനം (ആഗസ്റ്റ് 15)",
+        "iv. ശ്രീനാരായണഗുരു സമാധി ദിവസം"
+      ],
+      "options": {
+        "A": "i, ii ശരിയാണ്",
+        "B": "i, ii, iii ശരിയാണ്",
+        "C": "i, ii, iv ശരിയാണ്",
+        "D": "എല്ലാം ശരിയാണ്"
+      },
+      "answer": "C",
+      "deleted": false,
+      "explanation": {
+        "en": "Kerala's dry days include Good Friday, 26 June (International Day against Drug Abuse) and Sree Narayana Guru Samadhi day (also Gandhi Jayanti and Sree Narayana Guru Jayanti). Independence Day is not a dry day in Kerala.",
+        "ml": "ദുഃഖവെള്ളി, ജൂൺ 26 (അന്താരാഷ്ട്ര ലഹരിവിരുദ്ധ ദിനം), ശ്രീനാരായണഗുരു സമാധി ദിനം എന്നിവ കേരളത്തിലെ ഡ്രൈ ഡേകളാണ് (ഗാന്ധിജയന്തി, ശ്രീനാരായണഗുരു ജയന്തി എന്നിവയും). സ്വാതന്ത്ര്യദിനം കേരളത്തിൽ ഡ്രൈ ഡേ അല്ല."
+      },
+      "facts": [
+        {
+          "en": "Dry days can be changed by the State's annual abkari (liquor) policy.",
+          "ml": "സംസ്ഥാനത്തിന്റെ വാർഷിക അബ്കാരി നയമനുസരിച്ച് ഡ്രൈ ഡേകളിൽ മാറ്റം വരാം."
+        }
+      ],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "012-2026-M-A-091",
+      "number": 91,
+      "topic": "Kerala – Excise",
+      "question_ml": "കേരളത്തിൽ വില്പന നടത്തുന്ന വൈനിന്റെ അനുവദനീയമായ മിനിമം വീര്യം എത്രയാണ് ?",
+      "options": {
+        "A": "8% വോള്യം/വോള്യം",
+        "B": "6% വോള്യം/വോള്യം",
+        "C": "12% വോള്യം/വോള്യം",
+        "D": "15.5% വോള്യം/വോള്യം"
+      },
+      "answer": "A",
+      "deleted": false,
+      "explanation": {
+        "en": "Key: 8% v/v as the minimum alcoholic strength for wine sold in Kerala (per the State's excise rules on wine). This figure could not be confirmed here.",
+        "ml": "ഉത്തരസൂചിക: 8% v/v. കേരളത്തിൽ വിൽക്കുന്ന വൈനിന്റെ കുറഞ്ഞ വീര്യം (സംസ്ഥാന എക്സൈസ് ചട്ടപ്രകാരം). ഈ കണക്ക് ഇവിടെ സ്ഥിരീകരിക്കാനായില്ല."
+      },
+      "facts": [
+        {
+          "en": "v/v (volume by volume) means millilitres of alcohol per 100 ml of the drink.",
+          "ml": "v/v (വോള്യം/വോള്യം) എന്നാൽ 100 മി.ലി. പാനീയത്തിലെ ആൽക്കഹോളിന്റെ മി.ലി. അളവ്."
+        }
+      ],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "needs_check"
+    },
+    {
+      "id": "012-2026-M-A-092",
+      "number": 92,
+      "topic": "Kerala – Excise",
+      "question_ml": "കേരളത്തിൽ നികുതി വകുപ്പ് ടൂറിസം സെന്ററുകളായി നോട്ടിഫൈ ചെയ്തിട്ടുള്ള പ്രദേശങ്ങളിൽ സ്ഥിതിചെയ്യുന്ന ബാർ/ബിയർ & വൈൻ പാർലർ എന്നിവയുടെ പ്രവർത്തന സമയം നിജപ്പെടുത്തിയിരിക്കുന്നത് എപ്രകാരമാണ് ?",
+      "options": {
+        "A": "രാവിലെ 11 മണി മുതൽ രാത്രി 11 മണി വരെ",
+        "B": "രാവിലെ 10 മണി മുതൽ രാത്രി 11 മണി വരെ",
+        "C": "രാവിലെ 10 മണി മുതൽ രാത്രി 12 മണി വരെ",
+        "D": "രാവിലെ 11 മണി മുതൽ രാത്രി 12 മണി വരെ"
+      },
+      "answer": "C",
+      "deleted": false,
+      "explanation": {
+        "en": "Key: 10 a.m. to 12 midnight for bars and beer & wine parlours in notified tourism centres (longer than the normal 11 a.m.–11 p.m.). Timings are set by the State and may change.",
+        "ml": "ഉത്തരസൂചിക: ടൂറിസം കേന്ദ്രങ്ങളായി വിജ്ഞാപനം ചെയ്ത സ്ഥലങ്ങളിലെ ബാർ/ബിയർ & വൈൻ പാർലറുകൾക്ക് രാവിലെ 10 മുതൽ രാത്രി 12 വരെ (സാധാരണ സമയത്തേക്കാൾ കൂടുതൽ). സമയക്രമം സർക്കാർ നിശ്ചയിക്കുന്നതാണ്; മാറ്റം വരാം."
+      },
+      "facts": [
+        {
+          "en": "Elsewhere in Kerala, bars normally work from 11 a.m. to 11 p.m.",
+          "ml": "മറ്റിടങ്ങളിൽ ബാറുകളുടെ സാധാരണ പ്രവർത്തന സമയം രാവിലെ 11 മുതൽ രാത്രി 11 വരെ."
+        }
+      ],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "needs_check"
+    },
+    {
+      "id": "012-2026-M-A-093",
+      "number": 93,
+      "topic": "Laws – COTPA",
+      "question_ml": "ഒരു വിദ്യാഭ്യാസ സ്ഥാപനത്തിന്റെ 80 യാർഡ് ചുറ്റളവിനുള്ളിൽ സ്ഥിതിചെയ്യുന്ന ഒരു കടയിൽ പുകയില ഉല്പന്നങ്ങൾ വില്പന നടത്തുന്നത് നിലവിലെ കോട്പ നിയമ പ്രകാരം കുറ്റകരമാണോ ? ആണെങ്കിൽ കോട്പ നിയമം ഏതു വകുപ്പ് പ്രകാരം എക്സൈസ് വകുപ്പിന് കേസ്സെടുക്കാം ?",
+      "options": {
+        "A": "കുറ്റകരമല്ല",
+        "B": "കുറ്റകരമാണ്; കോട്പ നിയമം 6(a)",
+        "C": "കുറ്റകരമാണ്; കോട്പ നിയമം 6(b)",
+        "D": "ഇവയൊന്നുമല്ല"
+      },
+      "answer": "C",
+      "deleted": false,
+      "explanation": {
+        "en": "Section 6(b) of COTPA, 2003 prohibits sale of tobacco products within 100 yards of an educational institution. 80 yards is inside that limit, so it is an offence under 6(b).",
+        "ml": "കോട്പ നിയമം 2003 സെക്ഷൻ 6(b) പ്രകാരം വിദ്യാഭ്യാസ സ്ഥാപനത്തിന്റെ 100 യാർഡ് ചുറ്റളവിൽ പുകയില ഉൽപ്പന്നങ്ങൾ വിൽക്കുന്നത് കുറ്റമാണ്. 80 യാർഡ് ഈ പരിധിക്കുള്ളിലായതിനാൽ 6(b) പ്രകാരം കുറ്റകരം."
+      },
+      "facts": [
+        {
+          "en": "Section 6(a): no sale of tobacco products to persons below 18 years.",
+          "ml": "സെക്ഷൻ 6(a): 18 വയസ്സിൽ താഴെയുള്ളവർക്ക് പുകയില ഉൽപ്പന്നങ്ങൾ വിൽക്കരുത്."
+        }
+      ],
+      "memory_tip": {
+        "en": "6(a) = Age (18), 6(b) = Boundary (100 yards).",
+        "ml": "6(a) = പ്രായം (18), 6(b) = ദൂരം (100 യാർഡ്)."
+      },
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "012-2026-M-A-094",
+      "number": 94,
+      "topic": "Laws – COTPA",
+      "question_ml": "കോട്പ നിയമം 2003 പ്രകാരം പൊതുസ്ഥലത്ത് പുകവലിയ്ക്കുന്ന ഒരാൾക്ക് എതിരെ ഏതു വകുപ്പ് പ്രകാരമാണ് എക്സൈസ് വകുപ്പ് കേസ്സ് എടുക്കുന്നത് ?",
+      "options": {
+        "A": "കോട്പ നിയമം 6(a) r/w 24",
+        "B": "കോട്പ നിയമം 4 r/w 21",
+        "C": "കോട്പ നിയമം 6(b) r/w 24",
+        "D": "കോട്പ നിയമം 6(a) r/w 21"
+      },
+      "answer": "B",
+      "deleted": false,
+      "explanation": {
+        "en": "Section 4 of COTPA prohibits smoking in public places; the punishment (fine up to ₹200) is in Section 21. Hence 'Section 4 read with 21'.",
+        "ml": "കോട്പ നിയമം സെക്ഷൻ 4 പൊതുസ്ഥലത്തെ പുകവലി നിരോധിക്കുന്നു; ശിക്ഷ (₹200 വരെ പിഴ) സെക്ഷൻ 21-ൽ. അതിനാൽ '4 r/w 21'."
+      },
+      "facts": [
+        {
+          "en": "Violations of Section 6 are punished under Section 24.",
+          "ml": "സെക്ഷൻ 6 ലംഘനങ്ങൾക്കുള്ള ശിക്ഷ സെക്ഷൻ 24-ലാണ്."
+        }
+      ],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "012-2026-M-A-095",
+      "number": 95,
+      "topic": "Laws – COTPA",
+      "question_ml": "കോട്പ നിയമം 2003 സെക്ഷൻ 4, 6(a), 6(b) എന്നിവയ്ക്ക് പരമാവധി ഈടാക്കാവുന്ന പിഴ എത്ര രൂപയാണ് ?",
+      "options": {
+        "A": "100",
+        "B": "500",
+        "C": "1,000",
+        "D": "200"
+      },
+      "answer": "D",
+      "deleted": false,
+      "explanation": {
+        "en": "The maximum fine for offences under Sections 4 (smoking in public, via Sec 21) and 6(a)/6(b) (via Sec 24) is ₹200.",
+        "ml": "സെക്ഷൻ 4 (സെക്ഷൻ 21 പ്രകാരം), 6(a), 6(b) (സെക്ഷൻ 24 പ്രകാരം) എന്നിവയുടെ ലംഘനത്തിന് പരമാവധി പിഴ ₹200."
+      },
+      "facts": [
+        {
+          "en": "Section 5 (advertisement of tobacco) carries imprisonment up to 2 years and fine up to ₹1,000 for a first offence.",
+          "ml": "സെക്ഷൻ 5 (പുകയില പരസ്യം) ലംഘനത്തിന് ആദ്യ കുറ്റത്തിന് 2 വർഷം വരെ തടവും ₹1,000 വരെ പിഴയും."
+        }
+      ],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "012-2026-M-A-096",
+      "number": 96,
+      "topic": "Kerala – Vimukthi Mission",
+      "question_ml": "കേരള സർക്കാരിന്റെ വിമുക്തി മിഷന്റെ കീഴിൽ പ്രവർത്തിയ്ക്കുന്ന ഡി-അഡിക്ഷൻ സെന്ററുകളുമായി (ലഹരിമോചന കേന്ദ്രം) ബന്ധപ്പെട്ട് താഴെ പറയുന്നവയിൽ ഏറ്റവും ശരിയായത് ഏത് ?",
+      "statements": [
+        "i. പതിനാല് ജില്ലകളിലും ഓരോ ഡി-അഡിക്ഷൻ സെന്റർ വീതം പ്രവർത്തിച്ചു വരുന്നു.",
+        "ii. ഡി-അഡിക്ഷൻ സെന്ററുകളിലെ ചികിത്സ സൗജന്യമാണ്.",
+        "iii. ഡി-അഡിക്ഷൻ സെന്ററുകളിലെ ചികിത്സ സൗജന്യമല്ല.",
+        "iv. ഡി-അഡിക്ഷൻ സെന്ററുകളിൽ ഒ. പി. ചികിത്സയും, ഐ. പി. ചികിത്സയും ലഭ്യമാണ്."
+      ],
+      "options": {
+        "A": "i, iii ശരിയാണ്",
+        "B": "i, iv ശരിയാണ്",
+        "C": "i, iii, iv ശരിയാണ്",
+        "D": "i, ii, iv ശരിയാണ്"
+      },
+      "answer": "D",
+      "deleted": false,
+      "explanation": {
+        "en": "Vimukthi de-addiction centres function in all 14 districts, treatment is free of cost, and both OP and IP treatment are available. So i, ii and iv are correct.",
+        "ml": "വിമുക്തി ഡി-അഡിക്ഷൻ സെന്ററുകൾ 14 ജില്ലകളിലും പ്രവർത്തിക്കുന്നു; ചികിത്സ സൗജന്യമാണ്; ഒ.പി., ഐ.പി. ചികിത്സകൾ ലഭ്യമാണ്. അതിനാൽ i, ii, iv ശരി."
+      },
+      "facts": [
+        {
+          "en": "Vimukthi (Kerala State Mission for Awareness against Intoxicants) was launched in 2016, with the Excise Department as nodal agency.",
+          "ml": "ലഹരിക്കെതിരായ ബോധവൽക്കരണത്തിനുള്ള കേരള സംസ്ഥാന മിഷനായ വിമുക്തി 2016-ൽ ആരംഭിച്ചു; എക്സൈസ് വകുപ്പാണ് നോഡൽ ഏജൻസി."
+        }
+      ],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "012-2026-M-A-097",
+      "number": 97,
+      "topic": "Kerala – Vimukthi Mission",
+      "question_ml": "കേരള എക്സൈസ് വകുപ്പിന്റെ വിമുക്തി ഡി-അഡിക്ഷന്റെ ഭാഗമായി പൊതു ജനങ്ങൾക്ക് ലഭ്യമാക്കിയിട്ടുള്ള ടോൾ-ഫ്രീ നമ്പർ",
+      "options": {
+        "A": "14505",
+        "B": "14405",
+        "C": "15405",
+        "D": "15505"
+      },
+      "answer": "B",
+      "deleted": false,
+      "explanation": {
+        "en": "The Vimukthi toll-free helpline of the Kerala Excise Department is 14405.",
+        "ml": "കേരള എക്സൈസ് വകുപ്പിന്റെ വിമുക്തി ടോൾ-ഫ്രീ നമ്പർ 14405 ആണ്."
+      },
+      "facts": [],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "012-2026-M-A-098",
+      "number": 98,
+      "topic": "Kerala – Anti-drug Programmes",
+      "question_ml": "കുട്ടികളിലെ മയക്കുമരുന്ന് ഉപയോഗം ചെറുക്കുന്നതിനുള്ള മാർഗ്ഗമെന്ന നിലയിൽ ലഹരിയ്ക്കെതിരെ കായികലഹരി എന്ന ആശയം ശക്തിപ്പെടുത്തുന്നതിന് കേരള എക്സൈസ് വകുപ്പ് സ്കൂൾ തലത്തിൽ നടപ്പിലാക്കിവരുന്ന പദ്ധതി ഏത് ?",
+      "options": {
+        "A": "ശ്രദ്ധ",
+        "B": "നേർക്കൂട്ടം",
+        "C": "ഉണർവ്വ്",
+        "D": "യോദ്ധാവ്"
+      },
+      "answer": "C",
+      "deleted": false,
+      "explanation": {
+        "en": "Key: Unarvu (ഉണർവ്). It is the Excise Department's school-level project (under Vimukthi) promoting sports as a 'healthy high' against drugs.",
+        "ml": "ഉത്തരസൂചിക: ഉണർവ്. 'ലഹരിക്കെതിരെ കായികലഹരി' എന്ന ആശയത്തിൽ വിമുക്തിയുടെ ഭാഗമായി എക്സൈസ് വകുപ്പ് സ്കൂളുകളിൽ നടപ്പാക്കുന്ന പദ്ധതിയാണിത്."
+      },
+      "facts": [
+        {
+          "en": "Shraddha and Nerkoottam are anti-drug committees in colleges and in hostels respectively.",
+          "ml": "ശ്രദ്ധ, നേർക്കൂട്ടം എന്നിവ യഥാക്രമം കോളേജുകളിലും ഹോസ്റ്റലുകളിലുമുള്ള ലഹരിവിരുദ്ധ സമിതികളാണ്."
+        },
+        {
+          "en": "Yodhav is the Kerala Police's anti-drug programme.",
+          "ml": "യോദ്ധാവ് കേരള പോലീസിന്റെ ലഹരിവിരുദ്ധ പദ്ധതിയാണ്."
+        }
+      ],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "needs_check"
+    },
+    {
+      "id": "012-2026-M-A-099",
+      "number": 99,
+      "topic": "Laws – IT Act",
+      "question_ml": "താഴെ പറയുന്നവയിൽ ശരിയായ പ്രസ്താവന ഏത് ?",
+      "options": {
+        "A": "സൈബർ ഭീകരത നടത്തുകയോ അതിന് ഗൂഢാലോചന നടത്തുകയോ ചെയ്യുന്നവർ 7 വർഷം വരെ തടവ് ശിക്ഷയ്ക്ക് വിധേയരാകും",
+        "B": "സൈബർ ഭീകരത നടത്തുകയോ അതിന് ഗൂഢാലോചന നടത്തുകയോ ചെയ്യുന്നവർ 10 വർഷം വരെ തടവ് ശിക്ഷയ്ക്ക് വിധേയരാകും",
+        "C": "സൈബർ ഭീകരത നടത്തുകയോ അതിന് ഗൂഢാലോചന നടത്തുകയോ ചെയ്യുന്നവർ ജീവപര്യന്തം വരെ തടവ് ശിക്ഷയ്ക്ക് വിധേയരാകും",
+        "D": "സൈബർ ഭീകരത നടത്തുകയോ അതിന് ഗൂഢാലോചന നടത്തുകയോ ചെയ്യുന്നവർ വധശിക്ഷയ്ക്ക് വിധേയരാകും"
+      },
+      "answer": "C",
+      "deleted": false,
+      "explanation": {
+        "en": "Section 66F of the IT Act, 2000: whoever commits or conspires to commit cyber terrorism is punishable with imprisonment which may extend to imprisonment for life.",
+        "ml": "ഐ.ടി. നിയമം 2000 സെക്ഷൻ 66F പ്രകാരം സൈബർ ഭീകരത നടത്തുകയോ ഗൂഢാലോചന നടത്തുകയോ ചെയ്യുന്നവർക്ക് ജീവപര്യന്തം വരെ തടവ്."
+      },
+      "facts": [
+        {
+          "en": "Section 66F was added by the IT (Amendment) Act, 2008.",
+          "ml": "സെക്ഷൻ 66F ഐ.ടി. (ഭേദഗതി) നിയമം 2008 വഴി ചേർത്തതാണ്."
+        },
+        {
+          "en": "Section 66: computer-related offences (hacking etc.) — up to 3 years or ₹5 lakh fine or both.",
+          "ml": "സെക്ഷൻ 66: കമ്പ്യൂട്ടർ സംബന്ധമായ കുറ്റങ്ങൾ (ഹാക്കിംഗ് തുടങ്ങിയവ) — 3 വർഷം വരെ തടവോ ₹5 ലക്ഷം വരെ പിഴയോ രണ്ടും."
+        }
+      ],
+      "memory_tip": {
+        "en": "66F — F for 'Forever' (life imprisonment).",
+        "ml": "66F — ജീവപര്യന്തം."
+      },
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "012-2026-M-A-100",
+      "number": 100,
+      "topic": "Laws – IT Act",
+      "question_ml": "വിവരസാങ്കേതിക വിദ്യാ നിയമത്തിന്റെ 78-ാം വകുപ്പ് പ്രകാരം, ആ നിയമ പ്രകാരമുള്ള കുറ്റകൃത്യങ്ങൾ അന്വേഷിക്കാൻ അധികാരമുള്ള വ്യക്തി ?",
+      "options": {
+        "A": "ഹെഡ് കോൺസ്റ്റബിൾ",
+        "B": "ഇൻസ്പെക്ടർ റാങ്കിൽ താഴെയല്ലാത്ത പോലീസ് ഉദ്യോഗസ്ഥൻ",
+        "C": "മജിസ്ട്രേറ്റ്",
+        "D": "CID ഓഫീസർ"
+      },
+      "answer": "B",
+      "deleted": false,
+      "explanation": {
+        "en": "Section 78 of the IT Act (as amended in 2008): offences under the Act are investigated by a police officer not below the rank of Inspector.",
+        "ml": "ഐ.ടി. നിയമം സെക്ഷൻ 78 (2008 ഭേദഗതി) പ്രകാരം ഇൻസ്പെക്ടർ റാങ്കിൽ താഴെയല്ലാത്ത പോലീസ് ഉദ്യോഗസ്ഥനാണ് കുറ്റങ്ങൾ അന്വേഷിക്കേണ്ടത്."
+      },
+      "facts": [
+        {
+          "en": "Before the 2008 amendment, the rank required was Deputy Superintendent of Police (DSP).",
+          "ml": "2008 ഭേദഗതിക്ക് മുമ്പ് ഡെപ്യൂട്ടി സൂപ്രണ്ട് ഓഫ് പോലീസ് (DSP) റാങ്ക് ആയിരുന്നു."
+        }
+      ],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    }
+  ]
+}

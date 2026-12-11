@@ -1,0 +1,3667 @@
+{
+  "paper": {
+    "code": "065/2025-M",
+    "exam": "KAS Prelims - degree level",
+    "post": "KAS Officer Jr Time Scale Trainee (Stream I/II/III) Prelims Paper II 001-003/2025",
+    "category_codes": [],
+    "date_of_test": "2025-06-14",
+    "medium": "Malayalam",
+    "booklet": "A",
+    "answer_key_status": "final",
+    "sources": {
+      "question_paper": "https://www.keralapsc.gov.in/sites/default/files/2025-06/065-2025-M-A.pdf",
+      "answer_key": "https://www.keralapsc.gov.in/sites/default/files/2025-07/kas_final_key_malayalam_paper2_pdf-1.pdf"
+    }
+  },
+  "questions": [
+    {
+      "id": "065-2025-M-A-001",
+      "number": 1,
+      "topic": "Indian Economy – National Income",
+      "question_ml": "താഴെ പറയുന്ന ഒപ്ഷനുകളിൽ ഏതാണ് ശരി?\nസിദ്ധാന്തത്തിൽ ________ ഉം ________ ഉം തുല്യമായിരിക്കണം, എന്നാൽ പ്രായോഗികമായി അവ വ്യത്യസ്ത സമീപനങ്ങളിലാണ് നിർമ്മിച്ചിരിക്കുന്നത് എന്നതിനാൽ അവ സാധാരണയായി വ്യത്യാസപ്പെട്ടിരിക്കുന്നു.",
+      "question_en": "Which of the following options is correct?\nIn theory ________ and ________ should be equal, but in practice they typically differ because they are constructed in different approaches.",
+      "statements": [
+        "(i) ദേശീയ വരുമാനവും, അറ്റ ദേശീയ ഉൽപ്പന്നവും",
+        "(ii) യഥാർത്ഥ ജിഡിപിയും നാമമാത്ര ജിഡിപിയും",
+        "(iii) ഉപഭോക്തൃ വില സൂചികയും ഉൽപ്പാദക വില സൂചികയും"
+      ],
+      "statements_en": [
+        "(i) National Income and Net National Product.",
+        "(ii) Real GDP and Nominal GDP.",
+        "(iii) Consumer price Index and Producer Price Index."
+      ],
+      "options": {
+        "A": "(i) മാത്രം",
+        "B": "(i), (ii) മാത്രം",
+        "C": "(ii), (iii) മാത്രം",
+        "D": "മുകളിൽ പറഞ്ഞവയെല്ലാം ((i), (ii), (iii))"
+      },
+      "options_en": {
+        "A": "Only (i)",
+        "B": "Only (i) and (ii)",
+        "C": "Only (ii) and (iii)",
+        "D": "All of the above ((i), (ii) and (iii))"
+      },
+      "answer": "A",
+      "deleted": false,
+      "explanation": {
+        "en": "National Income (NNP at factor cost) and Net National Product measure the same flow of output/income, so in theory they match; in practice they differ because they are estimated by different methods (product, income, expenditure) and by indirect taxes/subsidies. Real and nominal GDP, or CPI and PPI, are not meant to be equal at all.",
+        "ml": "ദേശീയ വരുമാനവും (ഘടകച്ചെലവിലെ NNP) അറ്റ ദേശീയ ഉൽപ്പന്നവും ഒരേ ഉൽപ്പാദന/വരുമാന പ്രവാഹമാണ് അളക്കുന്നത്; സിദ്ധാന്തത്തിൽ തുല്യം. പക്ഷേ വ്യത്യസ്ത രീതികളിൽ (ഉൽപ്പന്ന, വരുമാന, ചെലവ് രീതി) കണക്കാക്കുന്നതിനാലും പരോക്ഷ നികുതി/സബ്സിഡി കാരണവും പ്രായോഗികമായി വ്യത്യാസപ്പെടുന്നു. യഥാർത്ഥ-നാമമാത്ര ജിഡിപിയും CPI-PPI-യും തുല്യമാകേണ്ടവയല്ല."
+      },
+      "facts": [
+        {
+          "en": "Nominal GDP is at current prices; real GDP is at constant (base-year) prices. They differ by the GDP deflator.",
+          "ml": "നാമമാത്ര ജിഡിപി നിലവിലെ വിലയിലും യഥാർത്ഥ ജിഡിപി സ്ഥിര (അടിസ്ഥാന വർഷ) വിലയിലുമാണ്. ഇവ തമ്മിലുള്ള അനുപാതമാണ് ജിഡിപി ഡിഫ്ലേറ്റർ."
+        },
+        {
+          "en": "CPI tracks retail prices paid by consumers; PPI/WPI tracks prices received by producers or at wholesale level.",
+          "ml": "CPI ഉപഭോക്താക്കൾ നൽകുന്ന ചില്ലറ വിലയും PPI/WPI ഉൽപ്പാദകർക്ക് ലഭിക്കുന്ന/മൊത്തവിലയുമാണ് അളക്കുന്നത്."
+        }
+      ],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "065-2025-M-A-002",
+      "number": 2,
+      "topic": "Indian Economy – Five Year Plans",
+      "question_ml": "അഞ്ചാം പഞ്ചവത്സര പദ്ധതിയുടെ സവിശേഷതകൾ താഴെ പറയുന്നവയിൽ ഏതാണ്?",
+      "question_en": "Which among the following are features of the Fifth Five - year plan?",
+      "statements": [
+        "(i) പദ്ധതിയുടെ അന്തിമ കരട് തയ്യാറാക്കിയത് ഡി.പി. ധർ ആണ്.",
+        "(ii) ഇത് പ്രധാനമായും 'ഗരീബി ഹഠാവോ' എന്നതിലാണ് ശ്രദ്ധ കേന്ദ്രീകരിച്ചത്.",
+        "(iii) ലക്ഷ്യ വളർച്ചാ നിരക്ക് 4.4% ആയിരുന്നു, എന്നാൽ യഥാർത്ഥ വളർച്ചാ നിരക്ക് 4.8% ആയിരുന്നു.",
+        "(iv) നെഹ്റു മോഡലിന് വിപരീതമായി തൊഴിലിന് പ്രാധാന്യം നൽകി."
+      ],
+      "statements_en": [
+        "(i) The final draft of the plan was prepared by D.P. Dhar.",
+        "(ii) It is primarily focused on 'Garibi Hatao'.",
+        "(iii) The target growth rate was 4.4% while the actual growth rate was 4.8%.",
+        "(iv) Emphasised on employment in contrast to Nehru model."
+      ],
+      "options": {
+        "A": "(i), (ii), (iii) മാത്രം",
+        "B": "(i), (iii), (iv) മാത്രം",
+        "C": "(i), (ii) മാത്രം",
+        "D": "(i), (iv) മാത്രം"
+      },
+      "options_en": {
+        "A": "Only (i), (ii) and (iii)",
+        "B": "Only (i), (iii) and (iv)",
+        "C": "Only (i) and (ii)",
+        "D": "Only (i) and (iv)"
+      },
+      "answer": "A",
+      "deleted": false,
+      "explanation": {
+        "en": "The Fifth Plan (1974–79) was drafted by D.P. Dhar, focused on poverty removal (Garibi Hatao) and self-reliance; target growth 4.4%, achieved about 4.8%. The employment-oriented shift away from the Nehru (Mahalanobis) model is associated with the Rolling Plan/Sixth Plan era, not the Fifth.",
+        "ml": "അഞ്ചാം പദ്ധതി (1974–79) തയ്യാറാക്കിയത് ഡി.പി. ധർ; ദാരിദ്ര്യനിർമ്മാർജ്ജനം (ഗരീബി ഹഠാവോ), സ്വാശ്രയത്വം എന്നിവയിൽ ഊന്നൽ. ലക്ഷ്യം 4.4%, നേടിയത് ഏകദേശം 4.8%."
+      },
+      "facts": [
+        {
+          "en": "The Fifth Plan was ended a year early (1978) by the Janata government, which began a Rolling Plan.",
+          "ml": "ജനതാ സർക്കാർ അഞ്ചാം പദ്ധതി 1978-ൽ ഒരു വർഷം മുൻപേ അവസാനിപ്പിച്ച് റോളിംഗ് പ്ലാൻ ആരംഭിച്ചു."
+        },
+        {
+          "en": "The Second Plan (1956–61) was based on the Mahalanobis model, stressing heavy industry.",
+          "ml": "രണ്ടാം പദ്ധതി (1956–61) ഘനവ്യവസായങ്ങൾക്ക് ഊന്നൽ നൽകിയ മഹലനോബിസ് മാതൃകയെ അടിസ്ഥാനമാക്കിയായിരുന്നു."
+        }
+      ],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "065-2025-M-A-003",
+      "number": 3,
+      "topic": "Indian Economy – NITI Aayog",
+      "question_ml": "താഴെ പറയുന്നവയിൽ ഏതാണ് NITI ആയോഗിന്റെ പ്രധാന ലക്ഷ്യങ്ങൾ?",
+      "question_en": "Which of the following are key objectives of NITI Aayog?",
+      "statements": [
+        "(i) രാജ്യത്തിന്റെ സാമ്പത്തിക വികസനം മെച്ചപ്പെടുത്തുന്നതിനുള്ള നയങ്ങളും തന്ത്രങ്ങളും രൂപപ്പെടുത്തുക.",
+        "(ii) സംസ്ഥാനതല വികസന പദ്ധതികൾക്കുള്ള ഫണ്ട് വിനിയോഗം നേരിട്ട് മേൽനോട്ടം വഹിക്കുക.",
+        "(iii) കേന്ദ്രവും സംസ്ഥാനങ്ങളും തമ്മിലുള്ള പങ്കാളിത്തത്തിലൂടെ സഹകരണ ഫെഡറലിസം പ്രോത്സാഹിപ്പിക്കുക.",
+        "(iv) സംസ്ഥാന സർക്കാരുകളെ അവയുടെ സാമ്പത്തിക പ്രകടനത്തെ അടിസ്ഥാനമാക്കി വിലയിരുത്തുകയും മാറ്റിസ്ഥാപിക്കുകയും ചെയ്യുക."
+      ],
+      "statements_en": [
+        "(i) Formulate policies and strategies to enhance the economic development of the country.",
+        "(ii) Directly oversee the allocation of funds for state-level development projects.",
+        "(iii) Promote cooperative federalism through partnership between the centre and states.",
+        "(iv) Evaluate and replace state governments based on their economic performance."
+      ],
+      "options": {
+        "A": "(i), (iv) മാത്രം",
+        "B": "(i), (iii) മാത്രം",
+        "C": "(i), (ii), (iii) മാത്രം",
+        "D": "മുകളിൽ പറഞ്ഞ എല്ലാം ((i), (ii), (iii), (iv))"
+      },
+      "options_en": {
+        "A": "Only (i) and (iv)",
+        "B": "Only (i) and (iii)",
+        "C": "Only (i), (ii) and (iii)",
+        "D": "All of the above ((i), (ii), (iii) and (iv))"
+      },
+      "answer": "B",
+      "deleted": false,
+      "explanation": {
+        "en": "NITI Aayog (1 January 2015) is a policy think tank: it frames strategies for development and promotes cooperative federalism. Unlike the old Planning Commission it has no power to allocate funds to states, and it certainly cannot replace state governments.",
+        "ml": "നീതി ആയോഗ് (2015 ജനുവരി 1) ഒരു നയ ചിന്താകേന്ദ്രമാണ്: വികസന തന്ത്രങ്ങൾ രൂപീകരിക്കുകയും സഹകരണ ഫെഡറലിസം പ്രോത്സാഹിപ്പിക്കുകയും ചെയ്യുന്നു. പഴയ ആസൂത്രണ കമ്മീഷനെപ്പോലെ സംസ്ഥാനങ്ങൾക്ക് ഫണ്ട് അനുവദിക്കാനുള്ള അധികാരമില്ല; സംസ്ഥാന സർക്കാരുകളെ മാറ്റാനും കഴിയില്ല."
+      },
+      "facts": [
+        {
+          "en": "The Prime Minister is the Chairperson of NITI Aayog; its Governing Council includes all Chief Ministers.",
+          "ml": "നീതി ആയോഗിന്റെ ചെയർപേഴ്സൺ പ്രധാനമന്ത്രിയാണ്; ഗവേണിംഗ് കൗൺസിലിൽ എല്ലാ മുഖ്യമന്ത്രിമാരും അംഗങ്ങളാണ്."
+        },
+        {
+          "en": "Fund transfers to states now go mainly through the Finance Commission and ministries, not NITI Aayog.",
+          "ml": "സംസ്ഥാനങ്ങൾക്കുള്ള ധനകൈമാറ്റം ഇപ്പോൾ പ്രധാനമായും ധനകാര്യ കമ്മീഷൻ വഴിയും മന്ത്രാലയങ്ങൾ വഴിയുമാണ്."
+        }
+      ],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "065-2025-M-A-004",
+      "number": 4,
+      "topic": "Indian Economy – Agriculture",
+      "question_ml": "നെല്ലിനും ഗോതമ്പിനും ഉള്ള MSP 2008-09 ൽ ക്വിന്റലിന് ₹ 850 ഉം ₹ 1080 ഉം ആയിരുന്നത് 2023-24 ൽ ക്വിന്റലിന് ________ ഉം ________ ഉം ആയി വർദ്ധിച്ചു.",
+      "question_en": "The MSP for Paddy and Wheat has grown from ₹ 850 and ₹ 1080 per quintal in 2008-09 to ________ and ________ per quintal in 2023-24.",
+      "options": {
+        "A": "3,100, 3,225",
+        "B": "2,700, 2,725",
+        "C": "2,300, 2,425",
+        "D": "3,400, 3,525"
+      },
+      "options_en": {
+        "A": "3,100 and 3,225",
+        "B": "2,700 and 2,725",
+        "C": "2,300 and 2,425",
+        "D": "3,400 and 3,525"
+      },
+      "answer": "C",
+      "deleted": false,
+      "explanation": {
+        "en": "Key: ₹2,300 (paddy) and ₹2,425 (wheat). These are the latest figures cited in the Economic Survey: paddy (common) ₹2,300 for KMS 2024-25 and wheat ₹2,425 for RMS 2025-26. For 2023-24 strictly, paddy was ₹2,183 and wheat (RMS 2023-24) ₹2,125, so the year in the question is loose, but C is clearly the intended option.",
+        "ml": "ഉത്തരസൂചിക: ₹2,300 (നെല്ല്), ₹2,425 (ഗോതമ്പ്). നെല്ലിന് 2024-25 ഖരീഫ് സീസണിലെയും ഗോതമ്പിന് 2025-26 റാബി സീസണിലെയും MSP ആണിത്. കൃത്യമായി 2023-24-ൽ നെല്ല് ₹2,183, ഗോതമ്പ് ₹2,125 ആയിരുന്നു; എങ്കിലും ഉദ്ദേശിച്ച ഉത്തരം C തന്നെ."
+      },
+      "facts": [
+        {
+          "en": "MSP is announced by the Centre on the recommendation of the Commission for Agricultural Costs and Prices (CACP) for 22 mandated crops.",
+          "ml": "കാർഷിക ചെലവ്-വില കമ്മീഷന്റെ (CACP) ശുപാർശ പ്രകാരം 22 വിളകൾക്ക് കേന്ദ്രം MSP പ്രഖ്യാപിക്കുന്നു."
+        },
+        {
+          "en": "Since 2018-19 MSP is fixed at least 1.5 times the A2+FL cost of production.",
+          "ml": "2018-19 മുതൽ MSP ഉൽപ്പാദനച്ചെലവിന്റെ (A2+FL) കുറഞ്ഞത് 1.5 മടങ്ങായി നിശ്ചയിക്കുന്നു."
+        }
+      ],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "needs_check"
+    },
+    {
+      "id": "065-2025-M-A-005",
+      "number": 5,
+      "topic": "Indian Economy – Agriculture",
+      "question_ml": "താഴെപ്പറയുന്ന പദ്ധതികൾ/നയങ്ങൾ അവയുടെ ലക്ഷ്യങ്ങളുമായി പൊരുത്തപ്പെടുത്തുക :",
+      "question_en": "Match the following schemes/policies with their objectives:",
+      "statements": [
+        "(i) കാർഷിക വായ്പാ പദ്ധതി – (a) പ്രകൃതിദുരന്തങ്ങൾ മൂലമുള്ള നഷ്ടങ്ങൾക്ക് കർഷകർക്ക് ഇൻഷുറൻസ് പരിരക്ഷ നൽകുക",
+        "(ii) ഫുഡ് കോർപ്പറേഷൻ ഓഫ് ഇന്ത്യ (FCI) – (b) കാർഷിക ഇൻപുട്ടുകൾക്കായി കർഷകർക്ക് വായ്പാ ലഭ്യത ഉറപ്പാക്കുക",
+        "(iii) സുസ്ഥിര കൃഷിക്കായുള്ള ദേശീയ ദൗത്യം (NMSA) – (c) ഭക്ഷ്യസുരക്ഷ നിലനിർത്തുന്നതിനായി ഭക്ഷ്യധാന്യങ്ങൾ സംഭരിക്കുക, ശേഖരിക്കുക, വിതരണം ചെയ്യുക",
+        "(iv) പ്രധാനമന്ത്രി കൃഷി സിഞ്ചായി യോജന (PMKSY) – (d) കൃഷിക്കായുള്ള ജലസേചന സൗകര്യങ്ങൾ വർദ്ധിപ്പിക്കുകയും കാര്യക്ഷമമായ ജല ഉപയോഗം പ്രോത്സാഹിപ്പിക്കുകയും ചെയ്യുക"
+      ],
+      "statements_en": [
+        "(i) Agricultural Credit Scheme – (a) To provide insurance cover to farmers against losses due to natural calamities",
+        "(ii) Food Corporation of India (FCI) – (b) To ensure the availability of credit to farmers for agricultural inputs",
+        "(iii) National Mission on Sustainable Agriculture (NMSA) – (c) To procure, store and distribute food grains to maintain food security",
+        "(iv) Pradhan Mantri Krishi Sinchayee Yojana (PMKSY) – (d) To enhance irrigation facilities for agriculture and promote efficient water use"
+      ],
+      "options": {
+        "A": "(i)-(b), (ii)-(c), (iii)-(d), (iv)-(a)",
+        "B": "(i)-(c), (ii)-(b), (iii)-(d), (iv)-(a)",
+        "C": "(i)-(b), (ii)-(d), (iii)-(c), (iv)-(a)",
+        "D": "(i)-(a), (ii)-(b), (iii)-(d), (iv)-(c)"
+      },
+      "options_en": {
+        "A": "(i)-(b), (ii)-(c), (iii)-(d), (iv)-(a)",
+        "B": "(i)-(c), (ii)-(b), (iii)-(d), (iv)-(a)",
+        "C": "(i)-(b), (ii)-(d), (iii)-(c), (iv)-(a)",
+        "D": "(i)-(a), (ii)-(b), (iii)-(d), (iv)-(c)"
+      },
+      "answer": null,
+      "deleted": true,
+      "explanation": {
+        "en": "PSC deleted this question. The correct matches are (i)-(b) credit, (ii)-(c) FCI procurement and storage, (iv)-(d) PMKSY irrigation. That leaves (iii) NMSA with (a) insurance, which is wrong (crop insurance is PMFBY), and no option has (iv)-(d), so no option is correct.",
+        "ml": "PSC ഈ ചോദ്യം റദ്ദാക്കി. ശരിയായ ജോഡികൾ: (i)-(b) വായ്പ, (ii)-(c) FCI സംഭരണം, (iv)-(d) PMKSY ജലസേചനം. (iii) NMSA-ക്ക് ബാക്കിയുള്ള (a) ഇൻഷുറൻസ് ചേരുന്നില്ല (വിള ഇൻഷുറൻസ് PMFBY ആണ്); (iv)-(d) ഉള്ള ഒരു ഓപ്ഷനും ഇല്ല."
+      },
+      "facts": [
+        {
+          "en": "Pradhan Mantri Fasal Bima Yojana (PMFBY, 2016) gives crop insurance against natural calamities.",
+          "ml": "പ്രകൃതിക്ഷോഭങ്ങൾക്കെതിരായ വിള ഇൻഷുറൻസ് നൽകുന്നത് പ്രധാനമന്ത്രി ഫസൽ ബീമാ യോജനയാണ് (PMFBY, 2016)."
+        },
+        {
+          "en": "NMSA (2014-15) aims at sustainable agriculture: soil health, climate adaptation and water-use efficiency in rainfed areas.",
+          "ml": "NMSA (2014-15) മണ്ണിന്റെ ആരോഗ്യം, കാലാവസ്ഥാ അനുരൂപണം, മഴയെ ആശ്രയിക്കുന്ന പ്രദേശങ്ങളിലെ ജലക്ഷമത എന്നിവയിലൂടെ സുസ്ഥിര കൃഷി ലക്ഷ്യമിടുന്നു."
+        },
+        {
+          "en": "FCI was set up in 1965 under the Food Corporations Act, 1964.",
+          "ml": "1964-ലെ ഫുഡ് കോർപ്പറേഷൻസ് ആക്ട് പ്രകാരം 1965-ൽ FCI സ്ഥാപിതമായി."
+        }
+      ],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "065-2025-M-A-006",
+      "number": 6,
+      "topic": "Indian Economy – Agriculture",
+      "question_ml": "PMKSY പദ്ധതിയുടെ സവിശേഷതകളെ കൃത്യമായി പ്രതിനിധീകരിക്കുന്ന പ്രസ്താവനകൾ ഏതൊക്കെയാണ്?",
+      "question_en": "Which of the following statements accurately represent the characteristics of PMKSY Scheme?",
+      "statements": [
+        "(i) PMKSY യുടെ നീർത്തട ഘടകത്തിന് കീഴിൽ 2024-25 വർഷത്തിൽ ഏറ്റവും കൂടുതൽ ഗുണഭോക്താക്കൾ ഉത്തർപ്രദേശും തുടർന്ന് ജാർഖണ്ഡുമാണ്.",
+        "(ii) വൻകിട ജലസേചന പദ്ധതികൾക്ക് സബ്സിഡികൾ നൽകുന്നതിലാണ് പദ്ധതി പ്രധാനമായും ശ്രദ്ധ കേന്ദ്രീകരിക്കുന്നത്.",
+        "(iii) 2015 ജൂലൈ 1 ന് പദ്ധതി ആരംഭിച്ചു.",
+        "(iv) പദ്ധതിക്ക് പൂർണ്ണമായും കേന്ദ്ര സർക്കാർ ധനസഹായം നൽകുന്നു"
+      ],
+      "statements_en": [
+        "(i) The highest number of beneficiaries for the year 2024-25 under the watershed component of PMKSY are Uttar Pradesh followed by Jharkhand.",
+        "(ii) The scheme primarily focuses on providing subsidies for large-scale irrigation projects.",
+        "(iii) The scheme was launched on July 1, 2015.",
+        "(iv) The scheme is fully funded by the Central Government."
+      ],
+      "options": {
+        "A": "(i), (iii) മാത്രം",
+        "B": "(ii), (iv) മാത്രം",
+        "C": "(i), (iii), (iv) മാത്രം",
+        "D": "മുകളിൽ പറഞ്ഞവയെല്ലാം ((i), (ii), (iii), (iv))"
+      },
+      "options_en": {
+        "A": "(i) and (iii) only",
+        "B": "(ii) and (iv) only",
+        "C": "(i), (iii) and (iv) only",
+        "D": "All of the above ((i), (ii), (iii) and (iv))"
+      },
+      "answer": "A",
+      "deleted": false,
+      "explanation": {
+        "en": "PMKSY was approved on 1 July 2015 with the aim 'Har Khet Ko Pani' and 'More Crop per Drop'. It is not mainly a subsidy for large projects, and it is a centrally sponsored scheme shared with states (60:40; 90:10 for NE/hill states), so (ii) and (iv) are wrong. Statement (i) is taken from 2024-25 official data.",
+        "ml": "PMKSY 2015 ജൂലൈ 1-ന് അംഗീകരിച്ചു; 'ഹർ ഖേത് കോ പാനി', 'മോർ ക്രോപ്പ് പെർ ഡ്രോപ്പ്' എന്നിവയാണ് ലക്ഷ്യം. വൻകിട പദ്ധതികൾക്കുള്ള സബ്സിഡി പദ്ധതിയല്ല; കേന്ദ്രവും സംസ്ഥാനങ്ങളും പങ്കിടുന്ന (60:40; വടക്കുകിഴക്ക്/മലയോര സംസ്ഥാനങ്ങൾക്ക് 90:10) കേന്ദ്രാവിഷ്കൃത പദ്ധതിയാണ്. അതിനാൽ (ii), (iv) തെറ്റ്."
+      },
+      "facts": [
+        {
+          "en": "PMKSY components include AIBP (Accelerated Irrigation Benefit Programme), Har Khet Ko Pani, Per Drop More Crop and the Watershed Development component.",
+          "ml": "AIBP, ഹർ ഖേത് കോ പാനി, പെർ ഡ്രോപ്പ് മോർ ക്രോപ്പ്, നീർത്തട വികസനം എന്നിവ PMKSY-യുടെ ഘടകങ്ങളാണ്."
+        }
+      ],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "065-2025-M-A-007",
+      "number": 7,
+      "topic": "Indian Economy – Industry",
+      "question_ml": "വാദം (A) : കഴിഞ്ഞ ദശകത്തിൽ ഉൽപ്പാദന മേഖല ശരാശരി വാർഷിക വളർച്ചാ നിരക്ക് 5.2% കൈവരിച്ചു, 2023 സാമ്പത്തിക വർഷത്തിൽ 14.3% മൊത്ത മൂല്യവർദ്ധനവ് നേടി.\nകാരണം (R) : സാമ്പത്തിക സർവേ പ്രകാരം, ഉൽപ്പാദന മേഖല ഇന്ത്യൻ വ്യാവസായിക മേഖലയിൽ മുൻപന്തിയിൽ തന്നെ തുടരുന്നു, ഇത് ഗണ്യമായ പിന്നോക്ക, മുന്നോട്ടുള്ള ബന്ധങ്ങളെ സൂചിപ്പിക്കുന്നു.",
+      "question_en": "Assertion (A) : The manufacturing sector achieved an average annual growth rate of 5.2% in the last decade and had a gross value added of 14.3% in FY 23.\nReason (R) : According to the Economic survey, the manufacturing sector remained at the forefront of the Indian Industrial sector, Indicating significant backward and forward linkages.",
+      "options": {
+        "A": "(A) യും (R) ഉം ശരിയാണ് (R) എന്നത് (A) യുടെ ശരിയായ വിശദീകരണമാണ്",
+        "B": "(A) യും (R) ഉം ശരിയാണ് (R) എന്നത് (A) യുടെ ശരിയായ വിശദീകരണമല്ല",
+        "C": "(A) ശരിയാണ് എന്നാൽ (R) തെറ്റാണ്",
+        "D": "(A) തെറ്റാണ്, എന്നാൽ (R) ശരിയാണ്"
+      },
+      "options_en": {
+        "A": "Both (A) and (R) are true and (R) is the correct explanation of (A)",
+        "B": "Both (A) and (R) are true, but (R) is not the correct explanation of (A)",
+        "C": "(A) is true, but (R) is false",
+        "D": "(A) is false, but (R) is true"
+      },
+      "answer": "A",
+      "deleted": false,
+      "explanation": {
+        "en": "Both lines come from the Economic Survey 2023-24: manufacturing grew at about 5.2% a year over the decade, with a 14.3% share of GVA in FY23, and it leads the industrial sector because of its strong backward and forward linkages. The key treats R as explaining A.",
+        "ml": "രണ്ടും 2023-24 സാമ്പത്തിക സർവേയിൽ നിന്നുള്ളതാണ്: ദശകത്തിൽ ഉൽപ്പാദന മേഖല ശരാശരി 5.2% വാർഷിക വളർച്ച നേടി, 2023 സാമ്പത്തിക വർഷം GVA-യിൽ 14.3% പങ്ക്. ശക്തമായ പിന്നോക്ക-മുന്നോക്ക ബന്ധങ്ങളാൽ ഇത് വ്യവസായ മേഖലയുടെ മുൻനിരയിലാണ്. R, A-യെ വിശദീകരിക്കുന്നു എന്നാണ് ഉത്തരസൂചിക."
+      },
+      "facts": [
+        {
+          "en": "Backward linkage: demand for inputs from other sectors; forward linkage: supply of output used by other sectors.",
+          "ml": "പിന്നോക്ക ബന്ധം: മറ്റു മേഖലകളിൽ നിന്നുള്ള ഇൻപുട്ട് ആവശ്യം; മുന്നോക്ക ബന്ധം: മറ്റു മേഖലകൾ ഉപയോഗിക്കുന്ന ഉൽപ്പന്ന വിതരണം."
+        }
+      ],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "065-2025-M-A-008",
+      "number": 8,
+      "topic": "Indian Economy – Public Sector",
+      "question_ml": "താഴെ പറയുന്ന പൊതുമേഖലാ സ്ഥാപനങ്ങളെ അവയുടെ വിഭാഗവുമായി പൊരുത്തപ്പെടുത്തുക :",
+      "question_en": "Match the following public sector undertakings with their respective category:",
+      "statements": [
+        "(i) ഇന്ത്യൻ ഓയിൽ കോർപ്പറേഷൻ ലിമിറ്റഡ് – (a) നവരത്ന",
+        "(ii) ഷിപ്പിംഗ് കോർപ്പറേഷൻ ഓഫ് ഇന്ത്യ ലിമിറ്റഡ് – (b) മിനിരത്ന I സിപിഎസ്ഇഎസ്",
+        "(iii) എയർപോർട്ട് അതോറിറ്റി ഓഫ് ഇന്ത്യ – (c) മിനിരത്ന II സിപിഎസ്ഇഎസ്",
+        "(iv) നാഷണൽ ഫിലിം ഡെവലപ്മെന്റ് കോർപ്പറേഷൻ ലിമിറ്റഡ് – (d) മഹാരത്ന"
+      ],
+      "statements_en": [
+        "(i) Indian Oil Corporation Limited – (a) Navaratna",
+        "(ii) Shipping Corporation of India Limited – (b) Miniratna I CPSES",
+        "(iii) Airports Authority of India – (c) Miniratna II CPSES",
+        "(iv) National Film Development Corporation Limited – (d) Maharatna"
+      ],
+      "options": {
+        "A": "(i)-(d), (ii)-(a), (iii)-(b), (iv)-(c)",
+        "B": "(i)-(d), (ii)-(b), (iii)-(a), (iv)-(c)",
+        "C": "(i)-(b), (ii)-(d), (iii)-(a), (iv)-(c)",
+        "D": "(i)-(a), (ii)-(d), (iii)-(b), (iv)-(c)"
+      },
+      "options_en": {
+        "A": "(i)-(d), (ii)-(a), (iii)-(b), (iv)-(c)",
+        "B": "(i)-(d), (ii)-(b), (iii)-(a), (iv)-(c)",
+        "C": "(i)-(b), (ii)-(d), (iii)-(a), (iv)-(c)",
+        "D": "(i)-(a), (ii)-(d), (iii)-(b), (iv)-(c)"
+      },
+      "answer": "A",
+      "deleted": false,
+      "explanation": {
+        "en": "IOCL is a Maharatna; Shipping Corporation of India is a Navratna (2008); Airports Authority of India is a Miniratna Category I; NFDC is a Miniratna Category II.",
+        "ml": "IOCL മഹാരത്ന; ഷിപ്പിംഗ് കോർപ്പറേഷൻ ഓഫ് ഇന്ത്യ നവരത്ന; എയർപോർട്ട്സ് അതോറിറ്റി ഓഫ് ഇന്ത്യ മിനിരത്ന കാറ്റഗറി I; NFDC മിനിരത്ന കാറ്റഗറി II."
+      },
+      "facts": [
+        {
+          "en": "Maharatna status (2009) needs, among other things, average annual net worth above ₹15,000 crore or turnover above ₹25,000 crore over three years and listing on stock exchanges.",
+          "ml": "മഹാരത്ന പദവിക്ക് (2009) ഓഹരി വിപണിയിൽ ലിസ്റ്റിംഗ്, മൂന്നു വർഷത്തെ ശരാശരി വിറ്റുവരവ് ₹25,000 കോടിക്ക് മുകളിൽ തുടങ്ങിയ മാനദണ്ഡങ്ങളുണ്ട്."
+        },
+        {
+          "en": "Miniratna Category I: profit in the last three years, pre-tax profit of ₹30 crore or more in at least one; Category II: profit in the last three years with positive net worth.",
+          "ml": "മിനിരത്ന I: കഴിഞ്ഞ മൂന്ന് വർഷം ലാഭം, ഒരു വർഷമെങ്കിലും ₹30 കോടിയോ അതിലധികമോ; മിനിരത്ന II: കഴിഞ്ഞ മൂന്ന് വർഷം ലാഭവും പോസിറ്റീവ് ആസ്തിയും."
+        }
+      ],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "065-2025-M-A-009",
+      "number": 9,
+      "topic": "Indian Economy – Energy",
+      "question_ml": "ഇന്ത്യയിൽ പുനരുപയോഗ ഊർജ്ജ ശേഷിയിൽ ഏറ്റവും ഉയർന്ന സ്ഥാനം നേടിയ സംസ്ഥാനം ഏതാണ്?",
+      "question_en": "Which state ranks highest in renewable energy capacity in India?",
+      "options": {
+        "A": "രാജസ്ഥാൻ",
+        "B": "ഗുജറാത്ത്",
+        "C": "തമിഴ്നാട്",
+        "D": "കർണ്ണാടക"
+      },
+      "options_en": {
+        "A": "Rajasthan",
+        "B": "Gujarat",
+        "C": "Tamil Nadu",
+        "D": "Karnataka"
+      },
+      "answer": "B",
+      "deleted": false,
+      "explanation": {
+        "en": "Key: Gujarat. Gujarat and Rajasthan have been neck and neck for the top spot in installed renewable energy capacity; Gujarat led in several MNRE/CEA reports around 2024-25. Rankings change month to month (Rajasthan leads in solar), so this is time-sensitive.",
+        "ml": "ഉത്തരസൂചിക: ഗുജറാത്ത്. സ്ഥാപിത പുനരുപയോഗ ഊർജ്ജ ശേഷിയിൽ ഗുജറാത്തും രാജസ്ഥാനും ഒന്നാം സ്ഥാനത്തിനായി ഏതാണ്ട് തുല്യമാണ്; 2024-25 കാലത്തെ പല റിപ്പോർട്ടുകളിലും ഗുജറാത്ത് മുന്നിലായിരുന്നു. സൗരോർജ്ജത്തിൽ രാജസ്ഥാൻ മുന്നിൽ. റാങ്കിംഗ് മാറിക്കൊണ്ടിരിക്കും."
+      },
+      "facts": [
+        {
+          "en": "Rajasthan has the largest installed solar capacity; Bhadla Solar Park (Jodhpur) is among the world's largest.",
+          "ml": "സൗരോർജ്ജ ശേഷിയിൽ രാജസ്ഥാൻ മുന്നിൽ; ജോധ്പൂരിലെ ഭദ്ല സോളാർ പാർക്ക് ലോകത്തിലെ ഏറ്റവും വലിയവയിലൊന്നാണ്."
+        },
+        {
+          "en": "Tamil Nadu and Gujarat lead in wind power capacity; Muppandal (TN) is a major wind farm.",
+          "ml": "കാറ്റാടി ഊർജ്ജത്തിൽ തമിഴ്നാടും ഗുജറാത്തും മുന്നിൽ; മുപ്പന്തൽ (തമിഴ്നാട്) പ്രധാന കാറ്റാടിപ്പാടം."
+        },
+        {
+          "en": "Pavagada Solar Park is in Karnataka.",
+          "ml": "പാവഗഡ സോളാർ പാർക്ക് കർണ്ണാടകയിലാണ്."
+        }
+      ],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "needs_check"
+    },
+    {
+      "id": "065-2025-M-A-010",
+      "number": 10,
+      "topic": "Indian Economy – Regulatory Bodies",
+      "question_ml": "ഇന്ത്യൻ വിപണികളിലെ ന്യായമായ മത്സരം നിയന്ത്രിക്കുന്നതിനും പ്രോത്സാഹിപ്പിക്കുന്നതിനുമായി കോമ്പറ്റീഷൻ കമ്മീഷൻ ഓഫ് ഇന്ത്യ (സിസിഐ) സ്ഥാപിതമായ വർഷം?",
+      "question_en": "In which year was the Competition Commission of India (CCI) established to regulate and promote fair competition in Indian markets?",
+      "options": {
+        "A": "1991",
+        "B": "2002",
+        "C": "2003",
+        "D": "2009"
+      },
+      "options_en": {
+        "A": "1991",
+        "B": "2002",
+        "C": "2003",
+        "D": "2009"
+      },
+      "answer": "C",
+      "deleted": false,
+      "explanation": {
+        "en": "The Competition Act was passed in 2002, and the Competition Commission of India was established on 14 October 2003. Its anti-competitive provisions became fully operational in 2009.",
+        "ml": "കോമ്പറ്റീഷൻ ആക്ട് 2002-ൽ പാസാക്കി; കോമ്പറ്റീഷൻ കമ്മീഷൻ ഓഫ് ഇന്ത്യ 2003 ഒക്ടോബർ 14-ന് സ്ഥാപിതമായി. പ്രധാന വ്യവസ്ഥകൾ പൂർണ്ണമായി നടപ്പായത് 2009-ൽ."
+      },
+      "facts": [
+        {
+          "en": "The CCI replaced the MRTP Commission set up under the MRTP Act, 1969.",
+          "ml": "1969-ലെ MRTP ആക്ട് പ്രകാരമുള്ള MRTP കമ്മീഷന് പകരമാണ് CCI വന്നത്."
+        },
+        {
+          "en": "1991 is the year of India's LPG economic reforms.",
+          "ml": "1991 ഇന്ത്യയിലെ ഉദാരവൽക്കരണ-സ്വകാര്യവൽക്കരണ-ആഗോളവൽക്കരണ (LPG) പരിഷ്കാരങ്ങളുടെ വർഷമാണ്."
+        }
+      ],
+      "memory_tip": {
+        "en": "Act 2002, Commission 2003, fully working 2009.",
+        "ml": "നിയമം 2002, കമ്മീഷൻ 2003, പൂർണ്ണ പ്രവർത്തനം 2009."
+      },
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "065-2025-M-A-011",
+      "number": 11,
+      "topic": "Indian Economy – Infrastructure",
+      "question_ml": "റോഡ് ഗതാഗത, ഹൈവേ മന്ത്രാലയത്തിന് കീഴിൽ (MORTH) 2017 ൽ ആരംഭിച്ച ഭാരത്മാല പരിയോജനയുടെ പ്രധാന സവിശേഷത താഴെപ്പറയുന്നവയിൽ ഏതാണ്?",
+      "question_en": "Which of the following was the key feature of the Bharatmala Pariyojana launched in 2017 under the Ministry of Road Transport and Highways (MORTH)?",
+      "options": {
+        "A": "വിദൂര ഗ്രാമീണരെ പ്രധാന ഹൈവേകളുമായി ബന്ധിപ്പിക്കുന്നതിന് ഗ്രാമീണ റോഡുകളുടെ നിർമ്മാണത്തിൽ ശ്രദ്ധ കേന്ദ്രീകരിക്കുക",
+        "B": "സാമ്പത്തിക പരിഗണനകളുടെയും മൾട്ടി മോഡൽ ലോജിസ്റ്റിക് പാർക്കുകളുടെയും സമഗ്രമായ 34,800 കിലോമീറ്റർ ശൃംഖലയുടെ വികസനം",
+        "C": "തുറമുഖ അടിസ്ഥാന സൗകര്യങ്ങളുടെയും ചരക്ക് ഗതാഗതത്തിനായുള്ള ജലപാതകളുടെയും വിപുലീകരണം",
+        "D": "പ്രാദേശിക കണക്റ്റിവിറ്റി പ്രോത്സാഹിപ്പിക്കുന്നതിനായി ഗ്രാമീണ എയർസ്ട്രിപ്പുകളുടെ വികസനത്തിൽ നിക്ഷേപം"
+      },
+      "options_en": {
+        "A": "Focus on the construction of Rural roads to connect remote villages with major highways",
+        "B": "Development of a comprehensive 34,800 km network of economic corridors and multi modal logistics parks",
+        "C": "Expansion of port infrastructure and waterways for the transportation of goods",
+        "D": "Investment in the development of Rural airstrips to promote regional connectivity"
+      },
+      "version_diff": {
+        "en": "Option B: the English says 'economic corridors'; the Malayalam prints 'സാമ്പത്തിക പരിഗണനകളുടെയും' ('economic considerations'), a mistranslation.",
+        "ml": "ഓപ്ഷൻ B: ഇംഗ്ലീഷിൽ 'economic corridors' (സാമ്പത്തിക ഇടനാഴികൾ); മലയാളത്തിൽ 'സാമ്പത്തിക പരിഗണനകളുടെയും' എന്ന് തെറ്റായി വിവർത്തനം ചെയ്തിരിക്കുന്നു."
+      },
+      "answer": "B",
+      "deleted": false,
+      "explanation": {
+        "en": "Bharatmala Pariyojana Phase I (approved October 2017) covers about 34,800 km of highways, including economic corridors, inter-corridors, feeder routes, border and coastal roads, expressways and multimodal logistics parks.",
+        "ml": "ഭാരത്മാല പരിയോജന ഒന്നാം ഘട്ടം (2017 ഒക്ടോബർ) സാമ്പത്തിക ഇടനാഴികൾ, ഫീഡർ റൂട്ടുകൾ, അതിർത്തി-തീരദേശ റോഡുകൾ, എക്സ്പ്രസ് വേകൾ, മൾട്ടിമോഡൽ ലോജിസ്റ്റിക് പാർക്കുകൾ എന്നിവ ഉൾപ്പെടെ ഏകദേശം 34,800 കി.മീ. ഹൈവേ വികസനമാണ്."
+      },
+      "facts": [
+        {
+          "en": "Rural road connectivity is the aim of Pradhan Mantri Gram Sadak Yojana (PMGSY, 2000).",
+          "ml": "ഗ്രാമീണ റോഡ് ബന്ധിപ്പിക്കൽ പ്രധാനമന്ത്രി ഗ്രാം സഡക് യോജനയുടെ (PMGSY, 2000) ലക്ഷ്യമാണ്."
+        },
+        {
+          "en": "Port-led development and waterways come under Sagarmala (Ministry of Ports, Shipping and Waterways).",
+          "ml": "തുറമുഖ അധിഷ്ഠിത വികസനവും ജലപാതകളും സാഗർമാല പദ്ധതിയുടെ ഭാഗമാണ്."
+        },
+        {
+          "en": "Regional air connectivity is promoted by UDAN (Ude Desh ka Aam Nagrik, 2016).",
+          "ml": "പ്രാദേശിക വ്യോമ ബന്ധിപ്പിക്കൽ ഉഡാൻ (UDAN, 2016) പദ്ധതിയിലൂടെയാണ്."
+        }
+      ],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "065-2025-M-A-012",
+      "number": 12,
+      "topic": "Geography – Environment",
+      "question_ml": "പരിസ്ഥിതി, വനം മന്ത്രാലയം (MOEF) ചാരം ഉപയോഗത്തെക്കുറിച്ച് വിജ്ഞാപനങ്ങൾ പുറപ്പെടുവിക്കുന്നതിനുള്ള പ്രധാന കാരണം എന്താണ്?",
+      "question_en": "What is the primary reason for the Ministry of Environment, Forests (MOEF) issuing notifications on ash Utilization?",
+      "statements": [
+        "(i) രാജ്യത്ത് കൽക്കരിയുടെയും ലിഗ്നൈറ്റിന്റെയും ഉത്പാദനം വർദ്ധിപ്പിക്കുക",
+        "(ii) ചാരം നീക്കം ചെയ്യുന്നതിനുള്ള ഭൂമിയുടെ ആവശ്യകത കുറയ്ക്കുക, ചാരം മൂലമുണ്ടാകുന്ന മലിനീകരണം പരിഹരിക്കുക",
+        "(iii) കുറഞ്ഞ ചാരം അടങ്ങിയ ഇറക്കുമതി ചെയ്ത കൽക്കരി ഉപയോഗം പ്രോത്സാഹിപ്പിക്കുക"
+      ],
+      "statements_en": [
+        "(i) To increase the production of coal and lignite in the country",
+        "(ii) To reduce the requirements of land for ash disposal and address pollution caused by ash",
+        "(iii) To promote the use of imported coal with lower ash content"
+      ],
+      "options": {
+        "A": "(ii), (iii) മാത്രം",
+        "B": "(ii) മാത്രം",
+        "C": "(i), (ii) മാത്രം",
+        "D": "മുകളിൽ പറഞ്ഞവയെല്ലാം ((i), (ii), (iii), (iv))"
+      },
+      "options_en": {
+        "A": "only (ii) and (iii)",
+        "B": "only (ii)",
+        "C": "only (i) and (ii)",
+        "D": "All of the above ((i), (ii), (iii) and (iv))"
+      },
+      "answer": "B",
+      "deleted": false,
+      "explanation": {
+        "en": "The fly ash notifications (first in 1999, amended later) mandate use of ash from coal/lignite thermal plants in bricks, cement, roads and fill, to cut the land needed for ash ponds and the air and water pollution from ash. They do not aim at more coal output or imported coal. (Option D mentions a (iv) that is not printed.)",
+        "ml": "ഫ്ലൈ ആഷ് വിജ്ഞാപനങ്ങൾ (1999 മുതൽ) താപനിലയങ്ങളിലെ ചാരം ഇഷ്ടിക, സിമന്റ്, റോഡ് നിർമ്മാണം എന്നിവയിൽ ഉപയോഗിക്കാൻ നിർബന്ധമാക്കുന്നു; ആഷ് പോണ്ടുകൾക്കുള്ള ഭൂമിയുടെ ആവശ്യം കുറയ്ക്കുകയും ചാരം മൂലമുള്ള മലിനീകരണം തടയുകയുമാണ് ലക്ഷ്യം. (ഓപ്ഷൻ D-യിൽ പറയുന്ന (iv) അച്ചടിച്ചിട്ടില്ല.)"
+      },
+      "facts": [
+        {
+          "en": "Fly ash is the fine residue from burning pulverised coal in thermal power plants; Indian coal has high ash content (often 30–45%).",
+          "ml": "താപവൈദ്യുത നിലയങ്ങളിൽ പൊടിച്ച കൽക്കരി കത്തിക്കുമ്പോഴുള്ള സൂക്ഷ്മ അവശിഷ്ടമാണ് ഫ്ലൈ ആഷ്; ഇന്ത്യൻ കൽക്കരിയിൽ ചാരത്തിന്റെ അളവ് കൂടുതലാണ് (30–45%)."
+        }
+      ],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "065-2025-M-A-013",
+      "number": 13,
+      "topic": "Geography – Census",
+      "question_ml": "1911-ലെയും 2011-ലെയും സെൻസസ് പ്രകാരം, താഴെപ്പറയുന്ന പ്രസ്താവനകളിൽ ഏതാണ് ശരി? താഴെ നൽകിയിരിക്കുന്ന ഓപ്ഷനുകളിൽ നിന്ന് ശരിയായ ഉത്തരം തിരഞ്ഞെടുക്കുക:",
+      "question_en": "According to Census of India 1911 and 2011, which of the following statements(s) is/are correct? Select the correct answer from the options given below :",
+      "statements": [
+        "പ്രസ്താവന I : 1911-ൽ ഇന്ത്യയിലെ ആകെ ജനസംഖ്യ 25,20,93,390 ആയിരുന്നു.",
+        "പ്രസ്താവന II : 2011-ൽ ഇന്ത്യയുടെ ജനസംഖ്യ 1,21,08,54,977 ആയി അതിവേഗം വർദ്ധിച്ചു."
+      ],
+      "statements_en": [
+        "Statement I : The total number of population of India was 25,20,93,390 in 1911.",
+        "Statement II : India's population has rapidly increased to 1,21,08,54,977 in 2011."
+      ],
+      "options": {
+        "A": "I, II തുടങ്ങിയ രണ്ട് പ്രസ്താവനകളും ശരിയാണ്",
+        "B": "I, II തുടങ്ങിയ രണ്ട് പ്രസ്താവനകളും ശരിയല്ല",
+        "C": "പ്രസ്താവന I ശരിയാണ്, പക്ഷേ പ്രസ്താവന II തെറ്റാണ്",
+        "D": "പ്രസ്താവന I തെറ്റാണ്, പക്ഷേ പ്രസ്താവന II ശരിയാണ്"
+      },
+      "options_en": {
+        "A": "Both statements I and II are correct",
+        "B": "Both statements I and II are not correct",
+        "C": "Statement I is correct, but statement II is incorrect",
+        "D": "Statement I is incorrect, but statement II is correct"
+      },
+      "answer": "A",
+      "deleted": false,
+      "explanation": {
+        "en": "Census figures (for the present territory of India): 1911 – 25,20,93,390; 2011 – 1,21,08,54,977 (about 121 crore). Both statements are correct.",
+        "ml": "സെൻസസ് കണക്കുകൾ (ഇന്നത്തെ ഇന്ത്യൻ ഭൂപ്രദേശത്തിന്): 1911 – 25,20,93,390; 2011 – 1,21,08,54,977 (ഏകദേശം 121 കോടി). രണ്ടും ശരി."
+      },
+      "facts": [
+        {
+          "en": "1921 is called the 'Year of Great Divide' – the only census after which India's population fell (1911–1921).",
+          "ml": "1921 'മഹാവിഭജന വർഷം' എന്നറിയപ്പെടുന്നു; 1911–1921 കാലത്ത് മാത്രമാണ് ഇന്ത്യയുടെ ജനസംഖ്യ കുറഞ്ഞത്."
+        },
+        {
+          "en": "The first synchronous census of India was in 1881; the 2011 census was the 15th.",
+          "ml": "ഇന്ത്യയിലെ ആദ്യ സമ്പൂർണ്ണ (synchronous) സെൻസസ് 1881-ൽ; 2011-ലേത് 15-ാമത്തേത്."
+        }
+      ],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "065-2025-M-A-014",
+      "number": 14,
+      "topic": "Indian Economy – Employment",
+      "question_ml": "2023–24 ലെ പീരിയോഡിക് ലേബർ ഫോഴ്സ് സർവേ റിപ്പോർട്ട് പ്രകാരം താഴെപ്പറയുന്ന വിശദാംശങ്ങൾ പരിഗണിക്കുക.\nമുകളിൽ നൽകിയിരിക്കുന്ന പ്രസ്താവനകളിൽ ഏതാണ് ശരി? താഴെ നൽകിയിരിക്കുന്ന ഓപ്ഷനിൽ നിന്ന് ശരിയായ ഉത്തരം തിരഞ്ഞെടുക്കുക :",
+      "question_en": "Consider the following the details as Per Periodic labour Force Survey Report 2023 – 24.\nWhich of the above statements(s) is/are correct? Select the correct answer from the options given below :",
+      "statements": [
+        "(i) 2023–24 ൽ 15 വയസ്സും അതിൽ കൂടുതലുമുള്ള വ്യക്തികളുടെ തൊഴിലില്ലായ്മ നിരക്ക് 3.2% ആയിരുന്നു.",
+        "(ii) 15 വയസ്സും അതിൽ കൂടുതലുമുള്ള ആളുകളുടെ നഗര തൊഴിലില്ലായ്മ നിരക്ക് 2025 സാമ്പത്തിക വർഷത്തിന്റെ രണ്ടാം പാദത്തിൽ 6.4% ആയിരുന്നു.",
+        "(iii) 2017–18 നും 2023–24 നും ഇടയിൽ തൊഴിലാളി-ജനസംഖ്യ അനുപാതം (WPR) കുറഞ്ഞു."
+      ],
+      "statements_en": [
+        "(i) The unemployment rate for individual aged 15 years and above was 3.2% in 2023 – 24.",
+        "(ii) The urban unemployment rate for people aged 15 years and above was 6.4% in Q2 FY 25.",
+        "(iii) The worker-to-population ratio (WPR) has decreased between 2017–18 and 2023 – 24."
+      ],
+      "options": {
+        "A": "(ii), (iii) മാത്രം",
+        "B": "(i), (ii) മാത്രം",
+        "C": "(i), (iii) മാത്രം",
+        "D": "(i), (ii), (iii)"
+      },
+      "options_en": {
+        "A": "(ii) and (iii) only",
+        "B": "(i) and (ii) only",
+        "C": "(i) and (iii) only",
+        "D": "(i), (ii) and (iii)"
+      },
+      "answer": "B",
+      "deleted": false,
+      "explanation": {
+        "en": "PLFS 2023-24: unemployment rate (usual status, 15+) was 3.2%; the quarterly PLFS bulletin for July–September 2024 (Q2 FY25) put urban unemployment (CWS, 15+) at 6.4%. The WPR rose, not fell, from about 34.7% in 2017-18 to about 43.7% in 2023-24, so (iii) is wrong.",
+        "ml": "PLFS 2023-24: 15 വയസ്സിന് മുകളിലുള്ളവരുടെ തൊഴിലില്ലായ്മ 3.2%; 2024 ജൂലൈ–സെപ്റ്റംബർ (2025 സാ. വർഷം Q2) നഗര തൊഴിലില്ലായ്മ 6.4%. WPR 2017-18-ലെ ഏകദേശം 34.7%-ൽ നിന്ന് 2023-24-ൽ ഏകദേശം 43.7% ആയി കൂടി; അതിനാൽ (iii) തെറ്റ്."
+      },
+      "facts": [
+        {
+          "en": "PLFS is conducted by the National Statistics Office (NSO) under MoSPI; it began in 2017-18.",
+          "ml": "സ്ഥിതിവിവര മന്ത്രാലയത്തിന് കീഴിലെ NSO ആണ് PLFS നടത്തുന്നത്; 2017-18-ൽ ആരംഭിച്ചു."
+        }
+      ],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "065-2025-M-A-015",
+      "number": 15,
+      "topic": "International Organisations – UNDP",
+      "question_ml": "UNDP-HDR 2023–24 താഴെപ്പറയുന്ന കണ്ടെത്തലുകൾ സൂചിപ്പിച്ചു. കണ്ടെത്തലുകളിൽ ഏതാണ് ശരി? താഴെ നൽകിയിരിക്കുന്ന ഓപ്ഷനുകളിൽ നിന്ന് ശരിയായ ഉത്തരം തിരഞ്ഞെടുക്കുക :",
+      "question_en": "UNDP-HDR 2023 – 24 indicated that the following findings. Which of the finding(s) is/are correct? Select the correct answer from the options given below :",
+      "statements": [
+        "(i) ഇന്ത്യയുടെ മനുഷ്യ വികസന സൂചികയുടെ മൂല്യം 2022-ൽ 0.644 ആയിരുന്നു, ലോകത്തിലെ 193 രാജ്യങ്ങളിൽ 134-ാം സ്ഥാനത്താണ്.",
+        "(ii) ഇന്ത്യയുടെ ലിംഗ വികസന സൂചികയുടെ മൂല്യം 2022-ൽ 0.852 ആയിരുന്നു.",
+        "(iii) 2022-ൽ ജനനസമയത്തെ ആയുർദൈർഘ്യം 67.7 വർഷമായിരുന്നു."
+      ],
+      "statements_en": [
+        "(i) The value of HDI of India was 0.644 in 2022 and stood at 134 rank among 193 countries in the world.",
+        "(ii) The value of India's Gender Development Index was 0.852 in 2022.",
+        "(iii) The life expectancy at birth was 67.7 years in 2022."
+      ],
+      "options": {
+        "A": "(i), (ii) മാത്രം",
+        "B": "(ii), (iii) മാത്രം",
+        "C": "(i), (iii) മാത്രം",
+        "D": "(i), (ii), (iii)"
+      },
+      "options_en": {
+        "A": "(i) and (ii) only",
+        "B": "(ii) and (iii) only",
+        "C": "(i) and (iii) only",
+        "D": "(i), (ii) and (iii)"
+      },
+      "answer": "D",
+      "deleted": false,
+      "explanation": {
+        "en": "Human Development Report 2023/24 (data for 2022): India's HDI 0.644, rank 134 of 193; GDI 0.852; life expectancy at birth 67.7 years. All three are correct.",
+        "ml": "മനുഷ്യ വികസന റിപ്പോർട്ട് 2023/24 (2022-ലെ കണക്ക്): ഇന്ത്യയുടെ HDI 0.644, 193-ൽ 134-ാം സ്ഥാനം; GDI 0.852; ജനനസമയ ആയുർദൈർഘ്യം 67.7 വർഷം. മൂന്നും ശരി."
+      },
+      "facts": [
+        {
+          "en": "The HDR 2025 (data for 2023) placed India at rank 130 with HDI 0.685.",
+          "ml": "HDR 2025-ൽ (2023-ലെ കണക്ക്) ഇന്ത്യ 0.685 HDI-യോടെ 130-ാം സ്ഥാനത്ത്."
+        },
+        {
+          "en": "HDI combines health (life expectancy), education (years of schooling) and income (GNI per capita).",
+          "ml": "ആരോഗ്യം (ആയുർദൈർഘ്യം), വിദ്യാഭ്യാസം (പഠനവർഷങ്ങൾ), വരുമാനം (പ്രതിശീർഷ GNI) എന്നിവ ചേർന്നതാണ് HDI."
+        }
+      ],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "065-2025-M-A-016",
+      "number": 16,
+      "topic": "Indian Economy – Fiscal Policy",
+      "question_ml": "2023 - 24 ലെ കമ്മി സ്ഥിതിവിവരക്കണക്കുകളുമായി ബന്ധപ്പെട്ട പട്ടിക I നെ പട്ടിക II മായി പൊരുത്തപ്പെടുത്തുക, താഴെ നൽകിയിരിക്കുന്ന ഓപ്ഷനുകളിൽ നിന്ന് ശരിയായ ഉത്തരം തിരഞ്ഞെടുക്കുക:",
+      "question_en": "Match list I with list II relating to deficit statistics of 2023 – 24 and select the correct answer from the options given below :",
+      "statements": [
+        "(i) ധനകമ്മി – (a) 2.0",
+        "(ii) റവന്യൂ കമ്മി – (b) 2.6",
+        "(iii) പ്രാഥമിക കമ്മി – (c) 5.6",
+        "(iv) ഇഫക്റ്റീവ് റവന്യൂ കമ്മി – (d) 1.6"
+      ],
+      "statements_en": [
+        "(i) Fiscal deficit – (a) 2.0",
+        "(ii) Revenue deficit – (b) 2.6",
+        "(iii) Primary deficit – (c) 5.6",
+        "(iv) Effective revenue deficit – (d) 1.6"
+      ],
+      "options": {
+        "A": "(i)-(d), (ii)-(c), (iii)-(b), (iv)-(a)",
+        "B": "(i)-(c), (ii)-(b), (iii)-(a), (iv)-(d)",
+        "C": "(i)-(b), (ii)-(a), (iii)-(c), (iv)-(d)",
+        "D": "(i)-(a), (ii)-(d), (iii)-(c), (iv)-(b)"
+      },
+      "options_en": {
+        "A": "(i)-(d), (ii)-(c), (iii)-(b), (iv)-(a)",
+        "B": "(i)-(c), (ii)-(b), (iii)-(a), (iv)-(d)",
+        "C": "(i)-(b), (ii)-(a), (iii)-(c), (iv)-(d)",
+        "D": "(i)-(a), (ii)-(d), (iii)-(c), (iv)-(b)"
+      },
+      "answer": "B",
+      "deleted": false,
+      "explanation": {
+        "en": "Centre's deficits for 2023-24 as % of GDP: fiscal deficit 5.6, revenue deficit 2.6, primary deficit 2.0, effective revenue deficit 1.6. Fiscal deficit is always the largest, and effective revenue deficit is smaller than revenue deficit.",
+        "ml": "2023-24-ലെ കേന്ദ്രത്തിന്റെ കമ്മികൾ (GDP-യുടെ %): ധനകമ്മി 5.6, റവന്യൂ കമ്മി 2.6, പ്രാഥമിക കമ്മി 2.0, ഇഫക്റ്റീവ് റവന്യൂ കമ്മി 1.6. ധനകമ്മി എപ്പോഴും ഏറ്റവും വലുത്; ഇഫക്റ്റീവ് റവന്യൂ കമ്മി റവന്യൂ കമ്മിയെക്കാൾ ചെറുത്."
+      },
+      "facts": [
+        {
+          "en": "Primary deficit = fiscal deficit − interest payments.",
+          "ml": "പ്രാഥമിക കമ്മി = ധനകമ്മി − പലിശ അടവ്."
+        },
+        {
+          "en": "Effective revenue deficit = revenue deficit − grants for creation of capital assets (introduced in Budget 2011-12).",
+          "ml": "ഇഫക്റ്റീവ് റവന്യൂ കമ്മി = റവന്യൂ കമ്മി − മൂലധന ആസ്തി സൃഷ്ടിക്കാനുള്ള ഗ്രാന്റുകൾ (2011-12 ബജറ്റിൽ അവതരിപ്പിച്ചു)."
+        }
+      ],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "065-2025-M-A-017",
+      "number": 17,
+      "topic": "Indian Economy – GST",
+      "question_ml": "ജിഎസ്ടി കൗൺസിൽ ഓഫ് ഇന്ത്യയെക്കുറിച്ചുള്ള താഴെപ്പറയുന്ന പ്രസ്താവനകളിൽ ഏതാണ് ശരി? താഴെ നൽകിയിരിക്കുന്ന ഓപ്ഷനുകളിൽ നിന്ന് ശരിയായ ഉത്തരം തിരഞ്ഞെടുക്കുക:",
+      "question_en": "Which of the following statements(s) is/are correct about GST council of India? Select the correct answer from the options given below :",
+      "statements": [
+        "(i) 2016 സെപ്റ്റംബർ 14-ന് കേന്ദ്ര മന്ത്രിസഭ GST കൗൺസിൽ രൂപീകരിക്കുന്നതിന് അംഗീകാരം നൽകി.",
+        "(ii) കേന്ദ്ര ധനകാര്യ മന്ത്രിയാണ് ഇന്ത്യയുടെ GST കൗൺസിലിന്റെ ചെയർമാൻ.",
+        "(iii) GST കൗൺസിലിന്റെ ആദ്യ യോഗം 2016 സെപ്റ്റംബർ 30-ന് നടന്നു."
+      ],
+      "statements_en": [
+        "(i) The Union cabinet approved setting up of the GST council and 14th September 2016.",
+        "(ii) The Union finance minister is the Chairman of GST council of India.",
+        "(iii) The first meeting of the GST council was held on 30th September 2016."
+      ],
+      "options": {
+        "A": "(ii), (iii) ഇവ രണ്ടും",
+        "B": "(i) മാത്രം",
+        "C": "(ii) മാത്രം",
+        "D": "(i), (ii), (iii)"
+      },
+      "options_en": {
+        "A": "Both (ii) and (iii)",
+        "B": "(i) only",
+        "C": "(ii) only",
+        "D": "(i), (ii) and (iii)"
+      },
+      "answer": "C",
+      "deleted": false,
+      "explanation": {
+        "en": "Under Article 279A the Union Finance Minister chairs the GST Council. The Cabinet approved setting up the Council on 12 September 2016 (not 14th), and its first meeting was on 22–23 September 2016 (not 30th).",
+        "ml": "അനുച്ഛേദം 279A പ്രകാരം കേന്ദ്ര ധനമന്ത്രിയാണ് GST കൗൺസിൽ അധ്യക്ഷൻ. കൗൺസിൽ രൂപീകരണത്തിന് മന്ത്രിസഭ അംഗീകാരം നൽകിയത് 2016 സെപ്റ്റംബർ 12-ന് (14 അല്ല); ആദ്യ യോഗം 2016 സെപ്റ്റംബർ 22–23-ന് (30 അല്ല)."
+      },
+      "facts": [
+        {
+          "en": "GST was introduced by the 101st Constitutional Amendment Act, 2016 and came into force on 1 July 2017.",
+          "ml": "101-ാം ഭരണഘടനാ ഭേദഗതി (2016) വഴി GST നിലവിൽ വന്നു; 2017 ജൂലൈ 1 മുതൽ പ്രാബല്യത്തിൽ."
+        },
+        {
+          "en": "In the Council the Centre has one-third of the votes and the States two-thirds; decisions need a three-fourths majority.",
+          "ml": "കൗൺസിലിൽ കേന്ദ്രത്തിന് മൂന്നിലൊന്നും സംസ്ഥാനങ്ങൾക്ക് മൂന്നിൽ രണ്ടും വോട്ട്; തീരുമാനത്തിന് നാലിൽ മൂന്ന് ഭൂരിപക്ഷം വേണം."
+        }
+      ],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "065-2025-M-A-018",
+      "number": 18,
+      "topic": "Indian Economy – External Sector",
+      "question_ml": "2024-25 ലെ സാമ്പത്തിക സർവേ ഇന്ത്യയുടെ ബാഹ്യ മേഖലയുടെ താഴെപ്പറയുന്ന സ്ഥിതി പുറത്തുവിട്ടു. താഴെ നൽകിയിരിക്കുന്ന ഓപ്ഷനുകളിൽ നിന്ന് ശരിയായ ഉത്തരം തിരഞ്ഞെടുക്കുക :",
+      "question_en": "The Economic Survey 2024 – 25 released the following status of India's external sector. Select the correct answer from the options given below :",
+      "statements": [
+        "(i) 2025 സാമ്പത്തിക വർഷത്തിലെ ആദ്യ ഒമ്പത് മാസങ്ങളിൽ ഇന്ത്യയുടെ മൊത്തം കയറ്റുമതി (ചരക്ക് + സേവനങ്ങൾ) 602.6 ബില്യൺ യുഎസ് ഡോളറായിരുന്നു.",
+        "(ii) 2024 ഏപ്രിൽ മുതൽ ഡിസംബർ വരെയുള്ള കാലയളവിൽ ഇന്ത്യയുടെ മൊത്തം ഇറക്കുമതി 682.2 ബില്യൺ യുഎസ് ഡോളറിലെത്തി.",
+        "(iii) 2024 സാമ്പത്തിക വർഷത്തിലെ ആദ്യ എട്ട് മാസങ്ങളിൽ 47.2 ബില്യൺ യുഎസ് ഡോളറിൽ നിന്ന് 2025 സാമ്പത്തിക വർഷത്തിലെ ഇതേ കാലയളവിൽ 55.6 ബില്യൺ യുഎസ് ഡോളറായി മൊത്ത എഫ്ഡിഐ ഒഴുക്ക് വർദ്ധിച്ചു."
+      ],
+      "statements_en": [
+        "(i) India's total exports (merchandise + services) were USD 602.6 billion in the first nine months of FY 25.",
+        "(ii) India's total imports during April to December 2024 reached USD 682.2 billion.",
+        "(iii) The gross FDI inflows increased from USD 47.2 billion in first eight months of FY 24 to USD 55.6 billion in the same period of FY 25."
+      ],
+      "options": {
+        "A": "(i) മാത്രം",
+        "B": "(ii) മാത്രം",
+        "C": "(i), (ii) മാത്രം",
+        "D": "(i), (ii), (iii)"
+      },
+      "options_en": {
+        "A": "(i) only",
+        "B": "(ii) only",
+        "C": "Both (i) and (ii)",
+        "D": "(i), (ii) and (iii)"
+      },
+      "answer": "D",
+      "deleted": false,
+      "explanation": {
+        "en": "All three figures are from the Economic Survey 2024-25: total exports USD 602.6 bn and total imports USD 682.2 bn in April–December 2024; gross FDI inflows rose from USD 47.2 bn (April–November FY24) to USD 55.6 bn (same period FY25).",
+        "ml": "മൂന്നും 2024-25 സാമ്പത്തിക സർവേയിലെ കണക്കുകൾ: 2024 ഏപ്രിൽ–ഡിസംബർ മൊത്തം കയറ്റുമതി 602.6 ബില്യൺ ഡോളർ, ഇറക്കുമതി 682.2 ബില്യൺ ഡോളർ; മൊത്ത FDI 47.2-ൽ നിന്ന് 55.6 ബില്യൺ ഡോളറായി ഉയർന്നു."
+      },
+      "facts": [
+        {
+          "en": "The Economic Survey is prepared by the Economic Division of the Department of Economic Affairs under the Chief Economic Adviser, and tabled a day before the Union Budget.",
+          "ml": "മുഖ്യ സാമ്പത്തിക ഉപദേഷ്ടാവിന്റെ നേതൃത്വത്തിൽ സാമ്പത്തിക കാര്യ വകുപ്പ് തയ്യാറാക്കുന്ന സാമ്പത്തിക സർവേ ബജറ്റിന് തലേന്ന് അവതരിപ്പിക്കുന്നു."
+        }
+      ],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "065-2025-M-A-019",
+      "number": 19,
+      "topic": "Indian Economy – External Sector",
+      "question_ml": "2024-25 ലെ സാമ്പത്തിക സർവേ പ്രകാരം താഴെപ്പറയുന്ന പ്രസ്താവനകൾ പരിഗണിക്കുക. താഴെ നൽകിയിരിക്കുന്ന ഓപ്ഷനുകളിൽ നിന്ന് ശരിയായ ഉത്തരം തിരഞ്ഞെടുക്കുക",
+      "question_en": "Consider the following statements according to Economic Survey 2024 – 25. Select the correct answer from the options given below :",
+      "statements": [
+        "(i) 2025 സാമ്പത്തിക വർഷത്തിന്റെ രണ്ടാം പാദത്തിൽ ഇന്ത്യയുടെ കറന്റ് അക്കൗണ്ട് കമ്മി ജിഡിപിയുടെ 1.2% ആയിരുന്നു",
+        "(ii) 2024 സാമ്പത്തിക വർഷത്തിന്റെ രണ്ടാം പാദത്തിൽ ഇന്ത്യയുടെ കറന്റ് അക്കൗണ്ട് കമ്മി ജിഡിപിയുടെ 1.3% ആയിരുന്നു",
+        "(iii) 2025 സാമ്പത്തിക വർഷത്തിന്റെ രണ്ടാം പാദത്തിൽ ഇന്ത്യയുടെ വ്യാപാര കമ്മി 95.3 ബില്യൺ യുഎസ് ഡോളറായിരുന്നു"
+      ],
+      "statements_en": [
+        "(i) India's current account deficit was 1.2% of GDP in Q2 of FY 25.",
+        "(ii) India's current account deficit was 1.3% of GDP in Q2 of FY 24.",
+        "(iii) India's merchandise trade deficit USD 95.3 billion in Q2 of FY 25."
+      ],
+      "options": {
+        "A": "(i) മാത്രം",
+        "B": "(ii) മാത്രം",
+        "C": "(i), (ii) ഇവ രണ്ടും",
+        "D": "(i), (ii), (iii)"
+      },
+      "options_en": {
+        "A": "(i) only",
+        "B": "(ii) only",
+        "C": "Both (i) and (ii)",
+        "D": "(i), (ii) and (iii)"
+      },
+      "answer": "C",
+      "deleted": false,
+      "explanation": {
+        "en": "Economic Survey 2024-25: CAD was 1.2% of GDP in Q2 FY25 (July–September 2024), against 1.3% in Q2 FY24. The merchandise trade deficit in Q2 FY25 was about USD 75.3 bn, not 95.3 bn, so (iii) is wrong.",
+        "ml": "2024-25 സാമ്പത്തിക സർവേ: 2025 സാ. വർഷം Q2-ൽ (2024 ജൂലൈ–സെപ്റ്റംബർ) കറന്റ് അക്കൗണ്ട് കമ്മി GDP-യുടെ 1.2%; 2024 സാ. വർഷം Q2-ൽ 1.3%. ആ പാദത്തിലെ ചരക്ക് വ്യാപാര കമ്മി ഏകദേശം 75.3 ബില്യൺ ഡോളറായിരുന്നു, 95.3 അല്ല; അതിനാൽ (iii) തെറ്റ്."
+      },
+      "facts": [
+        {
+          "en": "Current account = trade in goods and services + primary income + transfers (remittances); India's large services surplus and remittances offset much of its merchandise deficit.",
+          "ml": "കറന്റ് അക്കൗണ്ട് = ചരക്ക്-സേവന വ്യാപാരം + പ്രാഥമിക വരുമാനം + കൈമാറ്റങ്ങൾ (പ്രവാസി പണം); സേവന മിച്ചവും പ്രവാസി പണവും ചരക്ക് കമ്മിയുടെ വലിയൊരു ഭാഗം നികത്തുന്നു."
+        }
+      ],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "065-2025-M-A-020",
+      "number": 20,
+      "topic": "Kerala – Economy",
+      "question_ml": "2023-24 ലെ കേരളത്തിന്റെ സാമ്പത്തിക പ്രകടനം എല്ലാ മേഖലകളിലും ശക്തമായ വളർച്ചയാണ് പ്രകടമാക്കിയത്. 2022-23 മുതൽ 2023-24 വരെയുള്ള മേഖലാ വളർച്ചയിലെ മാറ്റങ്ങളെ ശരിയായി പ്രതിനിധീകരിക്കുന്ന പ്രസ്താവനകൾ ഏതാണ്?",
+      "question_en": "Kerala's economic performance in 2023-24 was marked by robust growth across all sectors. Which of the following statements correctly represents the changes in sectoral growth from 2022-23 to 2023-24?",
+      "options": {
+        "A": "പ്രാഥമിക മേഖലയുടെ വളർച്ച 0.9% ൽ നിന്ന് 4.7% ആയി വർദ്ധിച്ചപ്പോൾ ദ്വിതീയ മേഖല 3.2% ൽ നിന്ന് 4.1% ആയി വളർന്നു",
+        "B": "2022-23 ലെ 7.0% നെ അപേക്ഷിച്ച് 2023-24 ൽ തൃതീയ മേഖല 6.5% കുറഞ്ഞ വളർച്ച രേഖപ്പെടുത്തി",
+        "C": "രണ്ട് വർഷങ്ങളിലും ദ്വിതീയ മേഖലയുടെ വളർച്ച 3.2% ആയി സ്ഥിരമായി തുടർന്നു",
+        "D": "കാർഷിക ഉൽപ്പാദനം കുറഞ്ഞതിനാൽ 2023-24 ൽ പ്രാഥമിക മേഖല നെഗറ്റീവ് വളർച്ച കാണിച്ചു"
+      },
+      "options_en": {
+        "A": "The primary sector growth increased from 0.9% to 4.7%, while the secondary sector grew from 3.2% to 4.1%",
+        "B": "The tertiary sector recorded a lower growth of 6.5% in 2023-24 compared to 7.0% in 2022-23",
+        "C": "The secondary sector growth remained constant at 3.2% in both years",
+        "D": "The primary sector showed a negative growth in 2023-24 due to lower agricultural output"
+      },
+      "answer": "A",
+      "deleted": false,
+      "explanation": {
+        "en": "Key: A, per the Kerala Economic Review 2024 (State Planning Board): primary-sector growth rose from 0.9% to 4.7% and secondary from 3.2% to 4.1% between 2022-23 and 2023-24. The question itself says growth was robust in all sectors, which rules out D (negative primary growth) and C (no change). Exact sectoral figures could not be cross-checked here.",
+        "ml": "ഉത്തരസൂചിക: A. കേരള സാമ്പത്തിക അവലോകനം 2024 (സംസ്ഥാന ആസൂത്രണ ബോർഡ്) പ്രകാരം 2022-23-ൽ നിന്ന് 2023-24-ലേക്ക് പ്രാഥമിക മേഖലാ വളർച്ച 0.9%-ൽ നിന്ന് 4.7% ആയും ദ്വിതീയ മേഖല 3.2%-ൽ നിന്ന് 4.1% ആയും ഉയർന്നു. എല്ലാ മേഖലകളിലും ശക്തമായ വളർച്ച എന്ന് ചോദ്യം തന്നെ പറയുന്നതിനാൽ C, D ഒഴിവാകുന്നു."
+      },
+      "facts": [
+        {
+          "en": "The Kerala Economic Review is prepared by the Kerala State Planning Board and presented with the State Budget.",
+          "ml": "കേരള സംസ്ഥാന ആസൂത്രണ ബോർഡാണ് സാമ്പത്തിക അവലോകനം തയ്യാറാക്കുന്നത്; സംസ്ഥാന ബജറ്റിനൊപ്പം അവതരിപ്പിക്കുന്നു."
+        },
+        {
+          "en": "The tertiary (services) sector contributes the largest share of Kerala's GSVA, over 60%.",
+          "ml": "കേരളത്തിന്റെ GSVA-യിൽ 60%-ലധികം തൃതീയ (സേവന) മേഖലയുടേതാണ്."
+        }
+      ],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "needs_check"
+    },
+    {
+      "id": "065-2025-M-A-021",
+      "number": 21,
+      "topic": "Kerala – Decentralisation",
+      "question_ml": "കേരളത്തിന്റെ രണ്ടാം ഘട്ട വികേന്ദ്രീകരണത്തിന്റെ പ്രധാന സ്വഭാവം താഴെപ്പറയുന്നവയിൽ ഏതാണ്?",
+      "question_en": "Which of the following is a key characteristic of Kerala's second phase of decentralisation?",
+      "options": {
+        "A": "പൊതുജനപങ്കാളിത്തത്തിലെ കുറവ്",
+        "B": "രാഷ്ട്രീയവും, ഭരണപരവുമായ പിന്തുണ വർദ്ധിപ്പിച്ചു",
+        "C": "അടിസ്ഥാന സൗകര്യ പദ്ധതികളിൽ മാത്രം ശ്രദ്ധ കേന്ദ്രീകരിക്കുക",
+        "D": "കേന്ദ്രീകൃത തീരുമാനമെടുക്കൽ"
+      },
+      "options_en": {
+        "A": "Reduction in public participation",
+        "B": "Increased political and administrative support",
+        "C": "Focus on infrastructure projects only",
+        "D": "Centralized decision-making"
+      },
+      "answer": "B",
+      "deleted": false,
+      "explanation": {
+        "en": "Kerala's decentralisation deepened after the People's Plan Campaign (1996), with stronger political commitment and administrative support: transfer of functions, funds and functionaries, institutional reforms and capacity building for local bodies. The other options contradict the idea of decentralisation.",
+        "ml": "ജനകീയാസൂത്രണത്തിന് (1996) ശേഷം കേരളത്തിലെ വികേന്ദ്രീകരണം ശക്തമായ രാഷ്ട്രീയ പ്രതിബദ്ധതയും ഭരണപരമായ പിന്തുണയും കൊണ്ട് ആഴപ്പെട്ടു: അധികാരം, ഫണ്ട്, ഉദ്യോഗസ്ഥർ എന്നിവയുടെ കൈമാറ്റം, സ്ഥാപനപരിഷ്കാരം, തദ്ദേശസ്ഥാപനങ്ങളുടെ ശേഷിവികസനം. മറ്റ് ഓപ്ഷനുകൾ വികേന്ദ്രീകരണ ആശയത്തിന് വിരുദ്ധമാണ്."
+      },
+      "facts": [
+        {
+          "en": "The People's Plan Campaign was launched on 17 August 1996, devolving about 35–40% of the State Plan outlay to local bodies.",
+          "ml": "1996 ഓഗസ്റ്റ് 17-ന് ആരംഭിച്ച ജനകീയാസൂത്രണം സംസ്ഥാന പദ്ധതി വിഹിതത്തിന്റെ 35–40% തദ്ദേശ സ്ഥാപനങ്ങൾക്ക് കൈമാറി."
+        },
+        {
+          "en": "The Kerala Panchayat Raj Act and Kerala Municipality Act were passed in 1994.",
+          "ml": "കേരള പഞ്ചായത്ത് രാജ് ആക്ടും കേരള മുനിസിപ്പാലിറ്റി ആക്ടും 1994-ൽ പാസാക്കി."
+        }
+      ],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "065-2025-M-A-022",
+      "number": 22,
+      "topic": "Kerala – Economy",
+      "question_ml": "ഇന്ത്യ സ്കിൽസ് റിപ്പോർട്ട് 2024 പ്രകാരം തൊഴിൽ ചെയ്യാൻ കഴിയുന്ന പ്രതിഭകൾക്ക് ഏറ്റവും നല്ല സംസ്ഥാനമായി കേരളത്തെ തിരഞ്ഞെടുത്തു. ഈ റാങ്കിംഗിന് കാരണമാകുന്ന പ്രധാന ഘടകം ഇനിപ്പറയുന്നവയിൽ ഏതാണ്?",
+      "question_en": "The India Skills Report 2024 placed Kerala as the most preferred State for employable talent. Which of the following is a key factor contributing to this ranking?",
+      "options": {
+        "A": "കേരളത്തിന്റെ ഉയർന്ന പ്രതിശീർഷ ജിഎസ്ഡിപിയും കുറഞ്ഞ ബഹുമുഖ ദാരിദ്ര്യ സൂചിക (എംപിഐ)",
+        "B": "എസ്ഡിജി ലക്ഷ്യം 4 (ഗുണനിലവാര വിദ്യാഭ്യാസം) ൽ സംസ്ഥാനത്തിന്റെ മുൻനിര റാങ്കിംഗ്",
+        "C": "സംസ്ഥാന ബിസിനസ് പരിഷ്കാര പ്രവർത്തന പദ്ധതി (എസ്ബിആർഎപി) 2022 ലെ മുൻകൈയെടുത്ത നയ പരിഷ്കാരങ്ങൾ",
+        "D": "മുകളിൽ പറഞ്ഞവയെല്ലാം"
+      },
+      "options_en": {
+        "A": "Kerala's high per capita GSDP and low Multidimensional Poverty Index (MPI)",
+        "B": "The State's top ranking in SDG Goal 4 (Quality Education)",
+        "C": "Proactive policy reforms in the State Business Reforms Action Plan (SBRAP) 2022",
+        "D": "All of the above"
+      },
+      "answer": null,
+      "deleted": true,
+      "explanation": {
+        "en": "PSC deleted this question, most likely because the premise and the 'key factor' are debatable: the India Skills Report (Wheebox) ranks states on employability test data, not on GSDP, SDG or business-reform rankings, so no single option is clearly 'the' factor. The facts in the options (Kerala's low MPI, top SDG 4 score, top achiever status in BRAP 2022) are true in themselves.",
+        "ml": "PSC ഈ ചോദ്യം റദ്ദാക്കി. ഇന്ത്യ സ്കിൽസ് റിപ്പോർട്ട് (Wheebox) തൊഴിൽക്ഷമതാ പരീക്ഷാ ഡാറ്റ അടിസ്ഥാനമാക്കിയാണ് റാങ്ക് ചെയ്യുന്നത്; GSDP, SDG, ബിസിനസ് പരിഷ്കാര റാങ്കിംഗ് എന്നിവ അതിന്റെ മാനദണ്ഡമല്ല. അതിനാൽ 'പ്രധാന ഘടകം' വ്യക്തമല്ലാത്തതാകാം കാരണം. ഓപ്ഷനുകളിലെ വസ്തുതകൾ (കുറഞ്ഞ MPI, SDG 4-ൽ മുന്നിൽ, BRAP 2022-ൽ ടോപ്പ് അച്ചീവർ) സ്വതന്ത്രമായി ശരിയാണ്."
+      },
+      "facts": [
+        {
+          "en": "Kerala has the lowest multidimensional poverty in India in NITI Aayog's National MPI reports (well under 1%).",
+          "ml": "നീതി ആയോഗിന്റെ ദേശീയ MPI റിപ്പോർട്ടുകളിൽ ഏറ്റവും കുറഞ്ഞ ബഹുമുഖ ദാരിദ്ര്യം കേരളത്തിലാണ് (1%-ൽ താഴെ)."
+        },
+        {
+          "en": "The India Skills Report is published by Wheebox with CII and AICTE.",
+          "ml": "ഇന്ത്യ സ്കിൽസ് റിപ്പോർട്ട് Wheebox, CII, AICTE എന്നിവ ചേർന്ന് പ്രസിദ്ധീകരിക്കുന്നു."
+        }
+      ],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "065-2025-M-A-023",
+      "number": 23,
+      "topic": "Kerala – Cooperative Sector",
+      "question_ml": "കേരളത്തിലെ സഹകരണ മേഖലയെക്കുറിച്ചുള്ള താഴെപ്പറയുന്ന പ്രസ്താവനകളിൽ ഏതാണ് തെറ്റ്?",
+      "question_en": "Which of the following statements about Kerala's cooperative sector is FALSE?",
+      "options": {
+        "A": "ഇന്ത്യയിൽ ഏറ്റവും കൂടുതൽ വനിതാ സഹകരണ സംഘങ്ങളുള്ളത് കേരളത്തിലാണ്",
+        "B": "സംരംഭകത്വം പ്രോത്സാഹിപ്പിക്കുന്നതിനായി കേരളത്തിൽ യുവജന സഹകരണ സംഘങ്ങൾ നിലവിൽ വന്നു",
+        "C": "എല്ലാത്തരം സഹകരണ സംഘങ്ങളിലും ഏറ്റവും വലുത് ഉപഭോക്തൃ സഹകരണ സംഘങ്ങളാണ്",
+        "D": "കേരളത്തിൽ 16,000-ത്തിലധികം രജിസ്റ്റർ ചെയ്ത സഹകരണ സംഘങ്ങളുണ്ട്, പക്ഷേ 50% ൽ താഴെ മാത്രമേ സജീവമായിട്ടുള്ളൂ"
+      },
+      "options_en": {
+        "A": "Kerala has the highest number of women's cooperative societies in India",
+        "B": "Youth Co-operative Societies were introduced in Kerala to promote entrepreneurship",
+        "C": "Consumer cooperatives are the largest in number among all types of cooperatives",
+        "D": "Kerala has over 16,000 registered cooperative societies, but less than 50% are active"
+      },
+      "version_diff": {
+        "en": "Option C: the English says consumer cooperatives are the largest 'in number'; the Malayalam says only 'the largest' (ഏറ്റവും വലുത്), without 'in number'.",
+        "ml": "ഓപ്ഷൻ C: ഇംഗ്ലീഷിൽ 'എണ്ണത്തിൽ' ഏറ്റവും കൂടുതൽ എന്ന്; മലയാളത്തിൽ 'ഏറ്റവും വലുത്' എന്ന് മാത്രം."
+      },
+      "answer": null,
+      "deleted": true,
+      "explanation": {
+        "en": "PSC deleted this question, likely because more than one statement is false or unverifiable (for example, credit societies, not consumer cooperatives, dominate Kerala's cooperative sector, and the active-share figure in D is not an official statistic), so there is no single FALSE answer.",
+        "ml": "PSC ഈ ചോദ്യം റദ്ദാക്കി. ഒന്നിലധികം പ്രസ്താവനകൾ തെറ്റോ സ്ഥിരീകരിക്കാനാവാത്തതോ ആയതാകാം കാരണം (ഉദാ: കേരളത്തിലെ സഹകരണ മേഖലയിൽ മുൻതൂക്കം വായ്പാ സംഘങ്ങൾക്കാണ്, ഉപഭോക്തൃ സംഘങ്ങൾക്കല്ല)."
+      },
+      "facts": [
+        {
+          "en": "Kerala's cooperative movement is led by Primary Agricultural Credit Societies (service cooperative banks); Kerala Bank (2019) merged the district cooperative banks with the State Cooperative Bank.",
+          "ml": "കേരളത്തിലെ സഹകരണ മേഖലയുടെ നട്ടെല്ല് പ്രാഥമിക കാർഷിക വായ്പാ സംഘങ്ങളാണ്; 2019-ൽ ജില്ലാ സഹകരണ ബാങ്കുകളെ സംസ്ഥാന സഹകരണ ബാങ്കുമായി ലയിപ്പിച്ച് കേരള ബാങ്ക് രൂപീകരിച്ചു."
+        },
+        {
+          "en": "Kerala introduced Youth Co-operative Societies to support young entrepreneurs.",
+          "ml": "യുവസംരംഭകരെ സഹായിക്കാൻ കേരളം യുവജന സഹകരണ സംഘങ്ങൾ ആരംഭിച്ചു."
+        }
+      ],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "065-2025-M-A-024",
+      "number": 24,
+      "topic": "Kerala – SDG Index",
+      "question_ml": "2023-24 ലെ SDG ഇന്ത്യ സൂചികയിൽ കേരളം ഒന്നാം സ്ഥാനത്ത് എത്തിയത് ഏത് രണ്ട് സുസ്ഥിര വികസന ലക്ഷ്യങ്ങളിലാണ് (SDG)?",
+      "question_en": "Which two Sustainable Development Goals (SDGs) did Kerala top in the SDG India Index 2023-24?",
+      "options": {
+        "A": "ലക്ഷ്യം 1 (ദാരിദ്ര്യരഹിതം), ലക്ഷ്യം 3 (നല്ല ആരോഗ്യവും ക്ഷേമവും)",
+        "B": "ലക്ഷ്യം 2 (വിശപ്പുരഹിതം), ലക്ഷ്യം 4 (ഗുണനിലവാരമുള്ള വിദ്യാഭ്യാസം)",
+        "C": "ലക്ഷ്യം 5 (ലിംഗസമത്വം), ലക്ഷ്യം 7 (താങ്ങാനാവുന്നതും ശുദ്ധവുമായ ഊർജ്ജം)",
+        "D": "ലക്ഷ്യം 8 (മാന്യമായ ജോലിയും സാമ്പത്തിക വളർച്ചയും) ലക്ഷ്യം 10 (കുറഞ്ഞ അസമത്വങ്ങൾ)"
+      },
+      "options_en": {
+        "A": "Goal 1 (No Poverty) and Goal 3 (Good Health and Well-being)",
+        "B": "Goal 2 (Zero Hunger) and Goal 4 (Quality Education)",
+        "C": "Goal 5 (Gender Equality) and Goal 7 (Affordable and Clean Energy)",
+        "D": "Goal 8 (Decent Work and Economic Growth) and Goal 10 (Reduced Inequalities)"
+      },
+      "answer": "B",
+      "deleted": false,
+      "explanation": {
+        "en": "Key: Goal 2 (Zero Hunger) and Goal 4 (Quality Education). In NITI Aayog's SDG India Index 2023-24, Kerala (score 79, jointly first with Uttarakhand) was the top state in these goals. Goal-wise toppers should be confirmed against the report.",
+        "ml": "ഉത്തരസൂചിക: ലക്ഷ്യം 2 (വിശപ്പുരഹിതം), ലക്ഷ്യം 4 (ഗുണനിലവാര വിദ്യാഭ്യാസം). നീതി ആയോഗിന്റെ SDG ഇന്ത്യ സൂചിക 2023-24-ൽ കേരളം (79 സ്കോർ, ഉത്തരാഖണ്ഡിനൊപ്പം ഒന്നാമത്) ഈ ലക്ഷ്യങ്ങളിൽ മുന്നിലെത്തി."
+      },
+      "facts": [
+        {
+          "en": "SDG India Index 2023-24 (4th edition, July 2024): Kerala and Uttarakhand jointly top with 79; Bihar lowest (57); national score 71.",
+          "ml": "SDG ഇന്ത്യ സൂചിക 2023-24 (നാലാം പതിപ്പ്): കേരളവും ഉത്തരാഖണ്ഡും 79 സ്കോറോടെ ഒന്നാമത്; ബിഹാർ ഏറ്റവും പിന്നിൽ (57); ദേശീയ സ്കോർ 71."
+        },
+        {
+          "en": "The SDG India Index is published by NITI Aayog with the UN in India; the first edition was in 2018.",
+          "ml": "SDG ഇന്ത്യ സൂചിക നീതി ആയോഗ് പ്രസിദ്ധീകരിക്കുന്നു; ആദ്യ പതിപ്പ് 2018-ൽ."
+        }
+      ],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "needs_check"
+    },
+    {
+      "id": "065-2025-M-A-025",
+      "number": 25,
+      "topic": "Kerala – Infrastructure",
+      "question_ml": "കേരളത്തിലെ ആദ്യത്തെ ഐടി കോറിഡോർ ഏത് ഹൈവേയിലാണ് സ്ഥിതി ചെയ്യുന്നത്?",
+      "question_en": "Kerala's first IT corridor is located along which highway?",
+      "options": {
+        "A": "എൻഎച്ച് 66",
+        "B": "എൻഎച്ച് 44",
+        "C": "എൻഎച്ച് 47",
+        "D": "എൻഎച്ച് 17"
+      },
+      "options_en": {
+        "A": "NH 66",
+        "B": "NH 44",
+        "C": "NH 47",
+        "D": "NH 17"
+      },
+      "answer": "A",
+      "deleted": false,
+      "explanation": {
+        "en": "Kerala's first IT corridor runs along NH 66 in Thiruvananthapuram (Technopark – Technocity, Kazhakkoottam to Pallippuram). NH 66 is the renumbered Panvel–Kanyakumari highway, which combined the old NH 17 and NH 47 stretches in Kerala.",
+        "ml": "കേരളത്തിലെ ആദ്യ ഐടി കോറിഡോർ തിരുവനന്തപുരത്ത് NH 66-ന്റെ ഓരത്താണ് (ടെക്നോപാർക്ക് – ടെക്നോസിറ്റി, കഴക്കൂട്ടം–പള്ളിപ്പുറം). പഴയ NH 17, NH 47 എന്നിവയുടെ കേരളത്തിലെ ഭാഗങ്ങൾ ചേർത്ത് പുനർനാമകരണം ചെയ്തതാണ് NH 66 (പൻവേൽ–കന്യാകുമാരി)."
+      },
+      "facts": [
+        {
+          "en": "NH 44 (Srinagar–Kanyakumari) is India's longest national highway; it does not pass through Kerala.",
+          "ml": "NH 44 (ശ്രീനഗർ–കന്യാകുമാരി) ഇന്ത്യയിലെ ഏറ്റവും നീളമേറിയ ദേശീയപാത; കേരളത്തിലൂടെ കടന്നുപോകുന്നില്ല."
+        },
+        {
+          "en": "Technopark, Thiruvananthapuram (1990) was India's first technology park.",
+          "ml": "തിരുവനന്തപുരം ടെക്നോപാർക്ക് (1990) ഇന്ത്യയിലെ ആദ്യ ടെക്നോളജി പാർക്കാണ്."
+        }
+      ],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "065-2025-M-A-026",
+      "number": 26,
+      "topic": "Kerala History – Land Reforms",
+      "question_ml": "1963 ലെ കേരള ഭൂപരിഷ്കരണ നിയമം പ്രധാനമായും ലക്ഷ്യമിടുന്നത്",
+      "question_en": "The Kerala Land Reforms Act, 1963, aimed primarily to:",
+      "options": {
+        "A": "വൻതോതിലുള്ള വാണിജ്യ കൃഷി പ്രോത്സാഹിപ്പിക്കുക",
+        "B": "കുടിയാൻ നിർത്തലാക്കുകയും കുടിയാന്മാർക്ക് ഭൂമിയുടെ ഉടമസ്ഥാവകാശം നൽകുകയും ചെയ്യുക",
+        "C": "ഭൂവുടമകളുടെ ഭൂവുടമസ്ഥത വർദ്ധിപ്പിക്കുക",
+        "D": "വനഭൂമിയുടെ സ്വകാര്യവൽക്കരണം അനുവദിക്കുക"
+      },
+      "options_en": {
+        "A": "Promote large-scale commercial agriculture",
+        "B": "Abolish tenancy and provide land ownership to tenants",
+        "C": "Increase landholdings of landlords",
+        "D": "Allow privatization of forest lands"
+      },
+      "answer": "B",
+      "deleted": false,
+      "explanation": {
+        "en": "The Kerala Land Reforms Act, 1963 (made effective by the 1969 amendment from 1 January 1970) abolished tenancy, conferred ownership on cultivating tenants, gave kudikidappukar (hutment dwellers) rights to their homesteads and fixed ceilings on landholdings.",
+        "ml": "1963-ലെ കേരള ഭൂപരിഷ്കരണ നിയമം (1969 ഭേദഗതിയോടെ 1970 ജനുവരി 1 മുതൽ പൂർണ്ണമായി നടപ്പായി) പാട്ടവ്യവസ്ഥ നിർത്തലാക്കി, കൃഷിചെയ്യുന്ന കുടിയാന്മാർക്ക് ഉടമസ്ഥാവകാശം നൽകി, കുടികിടപ്പുകാർക്ക് കിടപ്പാടം നൽകി, ഭൂപരിധി നിശ്ചയിച്ചു."
+      },
+      "facts": [
+        {
+          "en": "The earlier Kerala Agrarian Relations Bill (1957) of the first E.M.S. ministry became the Agrarian Relations Act, 1960, later struck down in part by courts.",
+          "ml": "ആദ്യ ഇ.എം.എസ്. മന്ത്രിസഭയുടെ കാർഷികബന്ധ ബിൽ (1957) 1960-ൽ നിയമമായി; പിന്നീട് കോടതി ഭാഗികമായി റദ്ദാക്കി."
+        },
+        {
+          "en": "The 1963 Act was passed under the R. Sankar ministry; the 1969 amendment came under the second E.M.S. ministry.",
+          "ml": "1963-ലെ നിയമം ആർ. ശങ്കർ മന്ത്രിസഭയുടെ കാലത്ത്; 1969 ഭേദഗതി രണ്ടാം ഇ.എം.എസ്. മന്ത്രിസഭയുടെ കാലത്ത്."
+        }
+      ],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "065-2025-M-A-027",
+      "number": 27,
+      "topic": "Kerala – Welfare Schemes",
+      "question_ml": "കേരളത്തിലെ താഴെപ്പറയുന്ന സാമൂഹിക സുരക്ഷാ പദ്ധതികളെ അതത് ഗുണഭോക്തൃ ഗ്രൂപ്പുകളുമായി പൊരുത്തപ്പെടുത്തുക",
+      "question_en": "Match the following social security schemes in Kerala with their respective beneficiary groups",
+      "statements": [
+        "(i) കാരുണ്യ ആരോഗ്യ പദ്ധതി – (a) പ്രവാസി കേരളീയർ (NRK)",
+        "(ii) പ്രവാസി ക്ഷേമ നിധി – (b) ഗുരുതര രോഗബാധിതർ",
+        "(iii) കിസാൻ അഭിമാൻ പദ്ധതി – (c) വയോധിക കർഷക തൊഴിലാളികൾ",
+        "(iv) കേരള കർഷക തൊഴിലാളി പെൻഷൻ പദ്ധതി – (d) ചെറുകിട, നാമമാത്ര കർഷകർ"
+      ],
+      "statements_en": [
+        "(i) Karunya Health Scheme – (a) Non-resident Keralites (NRKs)",
+        "(ii) Pravasi Welfare Fund – (b) Critical illness patients",
+        "(iii) Kisan Abhiman Scheme – (c) Elderly agricultural workers",
+        "(iv) Kerala Agricultural Workers Pension Scheme – (d) Small and marginal farmers"
+      ],
+      "options": {
+        "A": "(i)-(b), (ii)-(a), (iii)-(d), (iv)-(c)",
+        "B": "(i)-(c), (ii)-(d), (iii)-(b), (iv)-(a)",
+        "C": "(i)-(a), (ii)-(c), (iii)-(b), (iv)-(d)",
+        "D": "(i)-(d), (ii)-(b), (iii)-(a), (iv)-(c)"
+      },
+      "options_en": {
+        "A": "(i)-(b), (ii)-(a), (iii)-(d), (iv)-(c)",
+        "B": "(i)-(c), (ii)-(d), (iii)-(b), (iv)-(a)",
+        "C": "(i)-(a), (ii)-(c), (iii)-(b), (iv)-(d)",
+        "D": "(i)-(d), (ii)-(b), (iii)-(a), (iv)-(c)"
+      },
+      "answer": "A",
+      "deleted": false,
+      "explanation": {
+        "en": "Karunya schemes give financial help for treatment of serious illnesses; the Pravasi Welfare Fund (Kerala Non-Resident Keralites' Welfare Board) is for NRKs; Kisan Abhiman is a pension for small and marginal farmers; the Agricultural Workers Pension is for elderly agricultural labourers.",
+        "ml": "കാരുണ്യ പദ്ധതി ഗുരുതര രോഗങ്ങളുടെ ചികിത്സയ്ക്ക് സഹായം നൽകുന്നു; പ്രവാസി ക്ഷേമനിധി (കേരള പ്രവാസി കേരളീയ ക്ഷേമ ബോർഡ്) പ്രവാസികൾക്ക്; കിസാൻ അഭിമാൻ ചെറുകിട-നാമമാത്ര കർഷകർക്കുള്ള പെൻഷൻ; കർഷക തൊഴിലാളി പെൻഷൻ വയോധിക കർഷക തൊഴിലാളികൾക്ക്."
+      },
+      "facts": [
+        {
+          "en": "Karunya Arogya Suraksha Padhathi (KASP) is Kerala's health insurance scheme run with PM-JAY by the State Health Agency.",
+          "ml": "സ്റ്റേറ്റ് ഹെൽത്ത് ഏജൻസി PM-JAY-യുമായി ചേർന്ന് നടത്തുന്ന ആരോഗ്യ ഇൻഷുറൻസ് പദ്ധതിയാണ് കാരുണ്യ ആരോഗ്യ സുരക്ഷാ പദ്ധതി (KASP)."
+        },
+        {
+          "en": "NORKA (Non-Resident Keralites Affairs) department was set up in 1996.",
+          "ml": "നോർക്ക (പ്രവാസി കേരളീയകാര്യ വകുപ്പ്) 1996-ൽ രൂപീകരിച്ചു."
+        }
+      ],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "065-2025-M-A-028",
+      "number": 28,
+      "topic": "Kerala – Tourism",
+      "question_ml": "ഉത്തരവാദിത്ത ടൂറിസം രീതികൾ പ്രോത്സാഹിപ്പിക്കുന്ന കേരള ടൂറിസം സംരംഭം ഏതാണ്?",
+      "question_en": "Which Kerala tourism initiative promotes responsible tourism practices?",
+      "options": {
+        "A": "കേരള ട്രാവൽ മാർട്ട്",
+        "B": "ഗ്രാൻഡ് കേരള ഷോപ്പിംഗ് ഫെസ്റ്റിവൽ",
+        "C": "ഉത്തരവാദിത്ത ടൂറിസം മിഷൻ",
+        "D": "കേരള ഇക്കോ-സർക്യൂട്ട് പദ്ധതി"
+      },
+      "options_en": {
+        "A": "Kerala Travel Mart",
+        "B": "Grand Kerala Shopping Festival",
+        "C": "Responsible Tourism Mission",
+        "D": "Kerala Eco-Circuit Project"
+      },
+      "answer": "C",
+      "deleted": false,
+      "explanation": {
+        "en": "Kerala's Responsible Tourism Mission (2017), growing out of the Responsible Tourism initiative started at Kumarakom (2008), links tourism with local communities, local produce and environmental protection.",
+        "ml": "കുമരകത്ത് (2008) ആരംഭിച്ച ഉത്തരവാദിത്ത ടൂറിസം സംരംഭത്തിന്റെ തുടർച്ചയായ ഉത്തരവാദിത്ത ടൂറിസം മിഷൻ (2017) ടൂറിസത്തെ പ്രാദേശിക സമൂഹം, പ്രാദേശിക ഉൽപ്പന്നങ്ങൾ, പരിസ്ഥിതി സംരക്ഷണം എന്നിവയുമായി ബന്ധിപ്പിക്കുന്നു."
+      },
+      "facts": [
+        {
+          "en": "Kerala Travel Mart (from 2000) is a biennial B2B tourism trade fair held in Kochi.",
+          "ml": "കേരള ട്രാവൽ മാർട്ട് (2000 മുതൽ) കൊച്ചിയിൽ രണ്ടുവർഷത്തിലൊരിക്കൽ നടക്കുന്ന ടൂറിസം വ്യാപാരമേളയാണ്."
+        },
+        {
+          "en": "The Grand Kerala Shopping Festival began in 2007 to promote shopping tourism.",
+          "ml": "ഷോപ്പിംഗ് ടൂറിസം പ്രോത്സാഹിപ്പിക്കാൻ 2007-ൽ ഗ്രാൻഡ് കേരള ഷോപ്പിംഗ് ഫെസ്റ്റിവൽ ആരംഭിച്ചു."
+        },
+        {
+          "en": "Thenmala (Kollam) is India's first planned ecotourism destination.",
+          "ml": "തെന്മല (കൊല്ലം) ഇന്ത്യയിലെ ആദ്യ ആസൂത്രിത ഇക്കോടൂറിസം കേന്ദ്രമാണ്."
+        }
+      ],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "065-2025-M-A-029",
+      "number": 29,
+      "topic": "Kerala – Education",
+      "question_ml": "കേരളത്തിലെ ഉന്നത വിദ്യാഭ്യാസത്തിനായുള്ള 14-ാം പഞ്ചവത്സര പദ്ധതിയുടെ പ്രധാന തന്ത്രങ്ങളിലൊന്ന് എന്താണ്?",
+      "question_en": "What is one of the key strategies of the 14th Five-Year Plan for higher education in Kerala?",
+      "options": {
+        "A": "ഗുണനിലവാരം ഉറപ്പാക്കാൻ സർവകലാശാലകളുടെ എണ്ണം കുറയ്ക്കുക",
+        "B": "വിദ്യാഭ്യാസത്തിൽ സ്വകാര്യ മേഖലയുടെ പങ്കാളിത്തം ഇല്ലാതാക്കുക.",
+        "C": "പ്രവേശനം വർദ്ധിപ്പിക്കുകയും ഗുണനിലവാരം മെച്ചപ്പെടുത്തുകയും ചെയ്യുക",
+        "D": "പൊതുവിദ്യാഭ്യാസത്തിന് പകരം സാങ്കേതിക വിദ്യാഭ്യാസം നൽകുക"
+      },
+      "options_en": {
+        "A": "Reducing the number of universities to ensure quality",
+        "B": "Eliminating private sector participation in education",
+        "C": "Increasing enrolment and improving quality",
+        "D": "Replacing general education with technical education"
+      },
+      "answer": "C",
+      "deleted": false,
+      "explanation": {
+        "en": "Kerala's 14th Five-Year Plan (2022–27) aims to raise enrolment (gross enrolment ratio) in higher education while improving quality, research and employability, as part of building a knowledge economy.",
+        "ml": "കേരളത്തിന്റെ 14-ാം പഞ്ചവത്സര പദ്ധതി (2022–27) ഉന്നത വിദ്യാഭ്യാസത്തിൽ പ്രവേശനനിരക്ക് (GER) വർദ്ധിപ്പിക്കുകയും ഗുണനിലവാരം, ഗവേഷണം, തൊഴിൽക്ഷമത എന്നിവ മെച്ചപ്പെടുത്തുകയും ചെയ്യുന്നത് ലക്ഷ്യമിടുന്നു; വിജ്ഞാന സമ്പദ്‌വ്യവസ്ഥയാണ് ലക്ഷ്യം."
+      },
+      "facts": [
+        {
+          "en": "Kerala continues five-year plans through the State Planning Board even after the national plans ended in 2017.",
+          "ml": "2017-ൽ ദേശീയ പഞ്ചവത്സര പദ്ധതികൾ അവസാനിച്ചിട്ടും കേരളം സംസ്ഥാന ആസൂത്രണ ബോർഡ് വഴി പഞ്ചവത്സര പദ്ധതികൾ തുടരുന്നു."
+        }
+      ],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "065-2025-M-A-030",
+      "number": 30,
+      "topic": "Kerala – Health",
+      "question_ml": "ആർദ്രം മിഷന്റെ പ്രാഥമിക ലക്ഷ്യം എന്താണ്?",
+      "question_en": "What is the primary goal of the Aardram Mission?",
+      "options": {
+        "A": "സർക്കാർ ആരോഗ്യ സംരക്ഷണം സ്വകാര്യവൽക്കരിക്കുക",
+        "B": "പൊതു ആശുപത്രികളുടെ എണ്ണം കുറയ്ക്കുക",
+        "C": "സർക്കാർ ആശുപത്രികളെ കൂടുതൽ ജനസൗഹൃദമാക്കുക",
+        "D": "ആരോഗ്യ സേവനങ്ങളുടെ ചെലവ് വർദ്ധിപ്പിക്കുക"
+      },
+      "options_en": {
+        "A": "To privatise government healthcare",
+        "B": "To reduce the number of public hospitals",
+        "C": "To make government hospitals more people-friendly",
+        "D": "To increase the cost of healthcare services"
+      },
+      "answer": "C",
+      "deleted": false,
+      "explanation": {
+        "en": "Aardram Mission (2016), one of the Nava Kerala missions, aims to make government hospitals people-friendly: converting PHCs into Family Health Centres, improving facilities, staff and patient services.",
+        "ml": "നവകേരള മിഷനുകളിൽ ഒന്നായ ആർദ്രം മിഷൻ (2016) സർക്കാർ ആശുപത്രികളെ ജനസൗഹൃദമാക്കാൻ ലക്ഷ്യമിടുന്നു: പ്രാഥമികാരോഗ്യ കേന്ദ്രങ്ങളെ കുടുംബാരോഗ്യ കേന്ദ്രങ്ങളാക്കുക, സൗകര്യങ്ങളും ജീവനക്കാരും രോഗീസേവനവും മെച്ചപ്പെടുത്തുക."
+      },
+      "facts": [
+        {
+          "en": "The four Nava Kerala missions (2016): Haritha Keralam, LIFE, Aardram and Pothu Vidyabhyasa Samrakshana Yajnam.",
+          "ml": "നാല് നവകേരള മിഷനുകൾ (2016): ഹരിതകേരളം, ലൈഫ്, ആർദ്രം, പൊതുവിദ്യാഭ്യാസ സംരക്ഷണ യജ്ഞം."
+        }
+      ],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "065-2025-M-A-031",
+      "number": 31,
+      "topic": "Geography – Kerala Environment",
+      "question_ml": "കേരളത്തിൽ വരൾച്ചയുടെ ആവൃത്തി വർദ്ധിക്കുന്നതിന് കാരണമാകാത്ത ഘടകമേത്?",
+      "question_en": "Which of the following is NOT a factor contributing to Kerala's increasing drought frequency?",
+      "options": {
+        "A": "ഭൂവിനിയോഗ മാറ്റങ്ങൾ",
+        "B": "വ്യവസായവൽക്കരണം",
+        "C": "കാലാവസ്ഥാ വ്യതിയാനം",
+        "D": "ജലവ്യവസ്ഥയുടെ തകർച്ച"
+      },
+      "options_en": {
+        "A": "Land-use changes",
+        "B": "Industrialization",
+        "C": "Climate change",
+        "D": "Hydrological system degradation"
+      },
+      "answer": "B",
+      "deleted": false,
+      "explanation": {
+        "en": "Studies on Kerala's droughts (cited in the Kerala Economic Review) list climate change (erratic monsoon), land-use change (conversion of paddy fields and wetlands, deforestation) and degradation of the hydrological system (sand mining, loss of recharge) as causes. Industrialization is not listed as a direct factor.",
+        "ml": "കേരളത്തിലെ വരൾച്ചയുടെ കാരണങ്ങളായി കാലാവസ്ഥാ വ്യതിയാനം (ക്രമരഹിത മൺസൂൺ), ഭൂവിനിയോഗ മാറ്റം (നെൽവയലുകളും തണ്ണീർത്തടങ്ങളും നികത്തൽ, വനനശീകരണം), ജലവ്യവസ്ഥയുടെ തകർച്ച (മണൽവാരൽ, ഭൂഗർഭജല പുനരുജ്ജീവനം കുറയൽ) എന്നിവയാണ് പറയുന്നത്. വ്യവസായവൽക്കരണം നേരിട്ടുള്ള ഘടകമായി പറയുന്നില്ല."
+      },
+      "facts": [
+        {
+          "en": "Despite about 3,000 mm of annual rainfall, Kerala faces summer water scarcity because its short, steep rivers drain quickly to the sea.",
+          "ml": "ഏകദേശം 3,000 മി.മീ. വാർഷിക മഴ ലഭിച്ചിട്ടും നീളം കുറഞ്ഞ, ചരിവേറിയ നദികൾ വെള്ളം വേഗം കടലിലെത്തിക്കുന്നതിനാൽ വേനലിൽ കേരളം ജലക്ഷാമം നേരിടുന്നു."
+        }
+      ],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "065-2025-M-A-032",
+      "number": 32,
+      "topic": "Science & Technology – Basics",
+      "question_ml": "ശാസ്ത്ര സാങ്കേതിക വിദ്യയുടെ സ്വഭാവത്തെയും വ്യാപ്തിയെയും ഏറ്റവും നന്നായി നിർവചിക്കുന്ന പ്രസ്താവനകൾ ഏതാണ്?",
+      "question_en": "Which of the following statements best defines the nature and scope of Science and Technology?",
+      "options": {
+        "A": "ശാസ്ത്രം സൈദ്ധാന്തിക ഗവേഷണത്തെക്കുറിച്ചാണ്, അതേസമയം സാങ്കേതിക വിദ്യ നിർമ്മാണ പ്രക്രിയകളിൽ മാത്രമായി പരിമിതപ്പെടുത്തിയിരിക്കുന്നു",
+        "B": "പ്രകൃതി പ്രതിഭാസങ്ങളെ മനസ്സിലാക്കാൻ ശാസ്ത്രം വ്യവസ്ഥാപിതമായ അന്വേഷണം ഉൾപ്പെടുന്നു, അതേസമയം സാങ്കേതികവിദ്യ ഈ അറിവ് പ്രായോഗിക നേട്ടങ്ങൾക്കായി പ്രയോഗിക്കുന്നു",
+        "C": "ദൈനംദിന ജീവിതത്തെ സ്വാധീനിക്കാത്ത ബന്ധമില്ലാത്ത മേഖലകളാണ് ശാസ്ത്രവും സാങ്കേതികവിദ്യയും",
+        "D": "ശാസ്ത്രീയ തത്വങ്ങളെ ആശ്രയിക്കാതെയുള്ള കണ്ടുപിടുത്തത്തിന്റെ കലയാണ് സാങ്കേതികവിദ്യ"
+      },
+      "options_en": {
+        "A": "Science is solely about theoretical research while technology is limited to manufacturing processes",
+        "B": "Science involves systematic inquiry to understand natural phenomena, while technology applies this knowledge for practical benefits",
+        "C": "Science and technology are unrelated fields that do not impact everyday life",
+        "D": "Technology is the art of invention with no reliance on scientific principles"
+      },
+      "answer": "B",
+      "deleted": false,
+      "explanation": {
+        "en": "Science is the systematic study of nature through observation and experiment; technology is the application of that knowledge to solve practical problems. The other options use absolute words ('solely', 'unrelated', 'no reliance') that are false.",
+        "ml": "നിരീക്ഷണത്തിലൂടെയും പരീക്ഷണത്തിലൂടെയും പ്രകൃതിയെക്കുറിച്ചുള്ള വ്യവസ്ഥാപിത പഠനമാണ് ശാസ്ത്രം; ആ അറിവ് പ്രായോഗിക പ്രശ്നങ്ങൾ പരിഹരിക്കാൻ പ്രയോഗിക്കുന്നതാണ് സാങ്കേതികവിദ്യ. മറ്റ് ഓപ്ഷനുകളിലെ 'മാത്രം', 'ബന്ധമില്ലാത്ത', 'ആശ്രയിക്കാതെ' തുടങ്ങിയ കേവല വാക്കുകൾ തെറ്റാണ്."
+      },
+      "facts": [],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "065-2025-M-A-033",
+      "number": 33,
+      "topic": "Science & Technology – Policy",
+      "question_ml": "ശാസ്ത്ര സാങ്കേതിക വിദ്യയെയും നവീകരണങ്ങളെയും കുറിച്ചുള്ള ദേശീയ നയങ്ങളുടെ പ്രാഥമിക ലക്ഷ്യം എന്താണ്?",
+      "question_en": "What is a primary objective of national policies on Science and Technology and innovations?",
+      "options": {
+        "A": "പ്രായോഗിക പ്രയോഗമില്ലാതെ ശാസ്ത്രീയ പര്യവേക്ഷണത്തിൽ മാത്രം ശ്രദ്ധ കേന്ദ്രീകരിക്കുക",
+        "B": "വിദ്യാഭ്യാസ സമ്പ്രദായത്തിൽ നിന്ന് സാങ്കേതികവിദ്യ ഇല്ലാതാക്കുക",
+        "C": "രാജ്യത്തുടനീളം ഗവേഷണം, നവീകരണം, സുസ്ഥിര വികസനം എന്നിവ പ്രോത്സാഹിപ്പിക്കുക",
+        "D": "പരമ്പരാഗത രീതികൾ സംരക്ഷിക്കുന്നതിന് സാങ്കേതിക വികസനം നിയന്ത്രിക്കുക"
+      },
+      "options_en": {
+        "A": "To focus solely on scientific exploration without practical application",
+        "B": "To eliminate technology from the education system",
+        "C": "To promote research, innovation and sustainable development across the nation",
+        "D": "To restrict technological development in order to preserve traditional practices"
+      },
+      "answer": "C",
+      "deleted": false,
+      "explanation": {
+        "en": "India's S&T policies – Scientific Policy Resolution 1958, Technology Policy Statement 1983, S&T Policy 2003 and the Science, Technology and Innovation Policy 2013 – all aim to promote research and innovation for national and sustainable development.",
+        "ml": "ഇന്ത്യയുടെ ശാസ്ത്രനയങ്ങൾ – ശാസ്ത്രനയ പ്രമേയം 1958, സാങ്കേതിക നയപ്രഖ്യാപനം 1983, S&T നയം 2003, STI നയം 2013 – എല്ലാം ഗവേഷണവും നവീകരണവും പ്രോത്സാഹിപ്പിച്ച് ദേശീയ, സുസ്ഥിര വികസനം ലക്ഷ്യമിടുന്നു."
+      },
+      "facts": [
+        {
+          "en": "The Scientific Policy Resolution was adopted in 1958 under Jawaharlal Nehru.",
+          "ml": "ശാസ്ത്രനയ പ്രമേയം 1958-ൽ ജവഹർലാൽ നെഹ്റുവിന്റെ കാലത്ത് അംഗീകരിച്ചു."
+        }
+      ],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "065-2025-M-A-034",
+      "number": 34,
+      "topic": "Science & Technology – Scientists",
+      "question_ml": "പ്രതിരോധ സാങ്കേതികവിദ്യയ്ക്കും നവീകരണത്തിനും നൽകിയ ശ്രദ്ധേയമായ സംഭാവനകൾക്ക് \"ഇന്ത്യയുടെ മിസൈൽ മാൻ\" എന്നറിയപ്പെടുന്നത് ആരാണ്?",
+      "question_en": "Who is popularly known as the \"Missile Man of India\" for his significant contributions to defense technology and innovation?",
+      "options": {
+        "A": "ഡോ. എ.പി.ജെ. അബ്ദുൾ കലാം",
+        "B": "ഡോ. ഹോമി ജെ. ഭാഭ",
+        "C": "ഡോ. സി.വി. രാമൻ",
+        "D": "ഡോ. വിക്രം സാരാഭായ്"
+      },
+      "options_en": {
+        "A": "Dr. A.P.J. Abdul Kalam",
+        "B": "Dr. Homi J. Bhabha",
+        "C": "Dr. C.V. Raman",
+        "D": "Dr. Vikram Sarabhai"
+      },
+      "answer": "A",
+      "deleted": false,
+      "explanation": {
+        "en": "Dr. A.P.J. Abdul Kalam led India's Integrated Guided Missile Development Programme (Agni, Prithvi, Akash, Trishul, Nag) and is called the Missile Man of India. He was the 11th President (2002–07).",
+        "ml": "സംയോജിത ഗൈഡഡ് മിസൈൽ വികസന പദ്ധതിക്ക് (അഗ്നി, പൃഥ്വി, ആകാശ്, ത്രിശൂൽ, നാഗ്) നേതൃത്വം നൽകിയ ഡോ. എ.പി.ജെ. അബ്ദുൾ കലാം 'ഇന്ത്യയുടെ മിസൈൽ മാൻ' എന്നറിയപ്പെടുന്നു. 11-ാമത് രാഷ്ട്രപതി (2002–07)."
+      },
+      "facts": [
+        {
+          "en": "Homi J. Bhabha is the father of India's nuclear programme.",
+          "ml": "ഹോമി ജെ. ഭാഭ ഇന്ത്യൻ ആണവ പദ്ധതിയുടെ പിതാവ്."
+        },
+        {
+          "en": "C.V. Raman won the 1930 Nobel Prize in Physics for the Raman Effect; 28 February is National Science Day.",
+          "ml": "രാമൻ പ്രഭാവത്തിന് സി.വി. രാമന് 1930-ൽ ഭൗതികശാസ്ത്ര നൊബേൽ; ഫെബ്രുവരി 28 ദേശീയ ശാസ്ത്രദിനം."
+        },
+        {
+          "en": "Vikram Sarabhai is the father of the Indian space programme; he founded ISRO (1969).",
+          "ml": "വിക്രം സാരാഭായ് ഇന്ത്യൻ ബഹിരാകാശ പദ്ധതിയുടെ പിതാവ്; ISRO (1969) സ്ഥാപിച്ചു."
+        }
+      ],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "065-2025-M-A-035",
+      "number": 35,
+      "topic": "Computer Science – E-Governance",
+      "question_ml": "ഐസിടിയുടെ ഉപയോഗം പ്രോത്സാഹിപ്പിക്കുന്നതിന് പ്രധാനമായും ലക്ഷ്യമിടുന്ന സർക്കാർ സംരംഭം ഏതാണ്?",
+      "question_en": "Which government initiative is primarily aimed at promoting the use of ICT?",
+      "options": {
+        "A": "ഡിജിറ്റൽ ഇന്ത്യ",
+        "B": "മേക്ക് ഇൻ ഇന്ത്യ",
+        "C": "സ്കിൽ ഇന്ത്യ",
+        "D": "സ്വച്ഛ് ഭാരത് അഭിയാൻ"
+      },
+      "options_en": {
+        "A": "Digital India",
+        "B": "Make in India",
+        "C": "Skill India",
+        "D": "Swachh Bharat Abhiyan"
+      },
+      "answer": "A",
+      "deleted": false,
+      "explanation": {
+        "en": "Digital India (launched 1 July 2015) aims to transform India into a digitally empowered society through digital infrastructure, e-governance and digital literacy – i.e. the use of Information and Communication Technology.",
+        "ml": "ഡിജിറ്റൽ ഇന്ത്യ (2015 ജൂലൈ 1) ഡിജിറ്റൽ അടിസ്ഥാനസൗകര്യം, ഇ-ഗവേണൻസ്, ഡിജിറ്റൽ സാക്ഷരത എന്നിവയിലൂടെ ഇന്ത്യയെ ഡിജിറ്റൽ ശാക്തീകൃത സമൂഹമാക്കാൻ ലക്ഷ്യമിടുന്നു – അതായത് വിവര-വിനിമയ സാങ്കേതികവിദ്യയുടെ (ICT) ഉപയോഗം."
+      },
+      "facts": [
+        {
+          "en": "Make in India (25 September 2014) promotes manufacturing; its logo is a lion made of gears.",
+          "ml": "മേക്ക് ഇൻ ഇന്ത്യ (2014 സെപ്റ്റംബർ 25) ഉൽപ്പാദനമേഖല പ്രോത്സാഹിപ്പിക്കുന്നു; ചിഹ്നം ചക്രങ്ങൾ കൊണ്ടുള്ള സിംഹം."
+        },
+        {
+          "en": "Skill India was launched on 15 July 2015 (World Youth Skills Day); Swachh Bharat on 2 October 2014.",
+          "ml": "സ്കിൽ ഇന്ത്യ 2015 ജൂലൈ 15-ന് (ലോക യുവജന നൈപുണ്യ ദിനം); സ്വച്ഛ് ഭാരത് 2014 ഒക്ടോബർ 2-ന്."
+        }
+      ],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "065-2025-M-A-036",
+      "number": 36,
+      "topic": "Computer Science – Internet",
+      "question_ml": "നെറ്റികെറ്റ് സൂചിപ്പിക്കുന്നത്",
+      "question_en": "Netiquette refers to:",
+      "options": {
+        "A": "ഒരു പുതിയ കമ്പ്യൂട്ടർ വൈറസ്",
+        "B": "ഒരു തരം ഇന്റർനെറ്റ് ഹാർഡ്‌വെയർ",
+        "C": "കാലഹരണപ്പെട്ട ആശയവിനിമയ പ്രോട്ടോക്കോൾ",
+        "D": "ഓൺലൈനിൽ ആശയവിനിമയം നടത്തുമ്പോൾ മാന്യവും ധാർമ്മികവുമായ പെരുമാറ്റത്തിനുള്ള മാർഗ്ഗനിർദ്ദേശങ്ങളുടെ ഒരു കൂട്ടം"
+      },
+      "options_en": {
+        "A": "A new computer virus",
+        "B": "A type of internet hardware",
+        "C": "An outdated communication protocol",
+        "D": "The set of guidelines for respectful and ethical behavior when communicating online"
+      },
+      "answer": "D",
+      "deleted": false,
+      "explanation": {
+        "en": "Netiquette (network + etiquette) is the set of rules for polite, respectful and ethical behaviour online – e.g. not typing in ALL CAPS (seen as shouting), respecting privacy, not spamming.",
+        "ml": "നെറ്റികെറ്റ് (നെറ്റ്‌വർക്ക് + എറ്റികെറ്റ്) ഓൺലൈനിൽ മാന്യവും ധാർമ്മികവുമായി പെരുമാറാനുള്ള നിയമങ്ങളാണ് – ഉദാ: മുഴുവൻ വലിയക്ഷരത്തിൽ എഴുതാതിരിക്കുക (അലറുന്നതായി കണക്കാക്കും), സ്വകാര്യത മാനിക്കുക, സ്പാം അയക്കാതിരിക്കുക."
+      },
+      "facts": [],
+      "memory_tip": {
+        "en": "Net + etiquette = netiquette.",
+        "ml": "നെറ്റ് + എറ്റികെറ്റ് (മര്യാദ) = നെറ്റികെറ്റ്."
+      },
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "065-2025-M-A-037",
+      "number": 37,
+      "topic": "Science & Technology – Artificial Intelligence",
+      "question_ml": "ആർട്ടിഫിഷ്യൽ ഇന്റലിജൻസ്, റോബോട്ടിക്സ് എന്നിവയുടെ ഗുണങ്ങളെ ഏറ്റവും നന്നായി വിവരിക്കുന്നത് ഏതാണ്?",
+      "question_en": "Which of the following best describes the benefits of Artificial Intelligence and Robotics?",
+      "options": {
+        "A": "അവ പ്രാഥമികമായി പ്രവർത്തനച്ചെലവ് വർദ്ധിപ്പിക്കുന്നതിനും പൂർണ്ണമായ ജോലി മാറ്റിസ്ഥാപിക്കലിനും കാരണമാകുന്നു",
+        "B": "അവ വിവിധ മേഖലകളിൽ ഓട്ടോമേഷൻ വർദ്ധിപ്പിക്കുകയും കാര്യക്ഷമത വർദ്ധിപ്പിക്കുകയും കൃത്യത മെച്ചപ്പെടുത്തുകയും ചെയ്യുന്നു",
+        "C": "അവ അക്കാദമിക് ഗവേഷണത്തിൽ മാത്രമേ ബാധകമാകൂ",
+        "D": "വ്യാവസായിക ഉൽപ്പാദനക്ഷമതയിൽ അവയ്ക്ക് കുറഞ്ഞ സ്വാധീനമേയുള്ളൂ"
+      },
+      "options_en": {
+        "A": "They primarily lead to increased operational costs and complete job replacement",
+        "B": "They enhance automation, increase efficiency, and improve precision across various sectors",
+        "C": "They are only applicable in academic research",
+        "D": "They have minimal impact on industrial productivity"
+      },
+      "answer": "B",
+      "deleted": false,
+      "explanation": {
+        "en": "AI and robotics automate repetitive tasks, raise efficiency and give high precision in fields such as manufacturing, medicine (robotic surgery), agriculture and services. The other options are negative or overly narrow claims.",
+        "ml": "AI-യും റോബോട്ടിക്സും ആവർത്തന ജോലികൾ ഓട്ടോമേറ്റ് ചെയ്യുന്നു, കാര്യക്ഷമത കൂട്ടുന്നു, നിർമ്മാണം, വൈദ്യശാസ്ത്രം (റോബോട്ടിക് ശസ്ത്രക്രിയ), കൃഷി, സേവനം തുടങ്ങിയ മേഖലകളിൽ ഉയർന്ന കൃത്യത നൽകുന്നു."
+      },
+      "facts": [
+        {
+          "en": "John McCarthy coined the term 'Artificial Intelligence' (1956, Dartmouth conference).",
+          "ml": "'ആർട്ടിഫിഷ്യൽ ഇന്റലിജൻസ്' എന്ന പദം ജോൺ മക്കാർത്തി (1956, ഡാർട്ട്മൗത്ത് സമ്മേളനം) രൂപപ്പെടുത്തി."
+        },
+        {
+          "en": "The word 'robot' comes from Karel Čapek's 1920 play R.U.R.",
+          "ml": "'റോബോട്ട്' എന്ന വാക്ക് കാരെൽ ചാപെക്കിന്റെ R.U.R. (1920) എന്ന നാടകത്തിൽ നിന്ന്."
+        }
+      ],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "065-2025-M-A-038",
+      "number": 38,
+      "topic": "Computer Science – E-Governance",
+      "question_ml": "ഭരണത്തിൽ ഐസിടി എന്ത് പങ്കാണ് വഹിക്കുന്നത്?",
+      "question_en": "What role does ICT play in governance?",
+      "options": {
+        "A": "ഇത് സർക്കാർ പ്രവർത്തനങ്ങളെ സങ്കീർണ്ണമാക്കുന്നു",
+        "B": "ഇത് ആന്തരിക ആശയവിനിമയങ്ങൾക്ക് മാത്രമാണ് ഉപയോഗിക്കുന്നത്",
+        "C": "ഇത് ഭരണനിർവ്വഹണം കാര്യക്ഷമമാക്കുകയും പൗരന്മാർക്കുള്ള സേവന വിതരണം മെച്ചപ്പെടുത്തുകയും ചെയ്യുന്നു",
+        "D": "ഇത് എല്ലാ പരമ്പരാഗത ഭരണ രീതികളെയും മാറ്റിസ്ഥാപിക്കുന്നു"
+      },
+      "options_en": {
+        "A": "It complicates government operations",
+        "B": "It is only used for internal communications",
+        "C": "It streamlines administration and improves service delivery to citizens",
+        "D": "It replaces all traditional governance methods"
+      },
+      "answer": "C",
+      "deleted": false,
+      "explanation": {
+        "en": "E-governance uses ICT to make administration faster, transparent and accountable and to deliver services online to citizens (G2C), businesses (G2B) and other government bodies (G2G). It supports, but does not wholly replace, traditional governance.",
+        "ml": "ഇ-ഗവേണൻസ് ICT ഉപയോഗിച്ച് ഭരണം വേഗത്തിലും സുതാര്യവും ഉത്തരവാദിത്തപൂർണ്ണവുമാക്കുന്നു; പൗരന്മാർക്കും (G2C) സ്ഥാപനങ്ങൾക്കും (G2B) സർക്കാർ വകുപ്പുകൾക്കും (G2G) ഓൺലൈനായി സേവനം നൽകുന്നു."
+      },
+      "facts": [
+        {
+          "en": "Kerala's Akshaya project (2002, Malappuram) set up citizen service centres for e-literacy and e-services.",
+          "ml": "കേരളത്തിലെ അക്ഷയ പദ്ധതി (2002, മലപ്പുറം) ഇ-സാക്ഷരതയ്ക്കും ഇ-സേവനങ്ങൾക്കുമായി പൗരസേവന കേന്ദ്രങ്ങൾ ആരംഭിച്ചു."
+        },
+        {
+          "en": "The National e-Governance Plan (NeGP) was approved in 2006.",
+          "ml": "ദേശീയ ഇ-ഗവേണൻസ് പദ്ധതി (NeGP) 2006-ൽ അംഗീകരിച്ചു."
+        }
+      ],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "065-2025-M-A-039",
+      "number": 39,
+      "topic": "Science & Technology – Space",
+      "question_ml": "ഗഗൻയാൻ ബഹിരാകാശയാത്രിക പരിശീലനത്തിന്റെ ഭാഗമല്ലാത്തത് താഴെപ്പറയുന്നവയിൽ ഏതാണ്?",
+      "question_en": "Which of the following is NOT part of astronaut training for Gaganyaan?",
+      "options": {
+        "A": "സെൻട്രിഫ്യൂജ് പരിശീലനം",
+        "B": "ഹൈ-ജി ആക്സിലറേഷൻ ടെസ്റ്റുകൾ",
+        "C": "ന്യൂക്ലിയർ റേഡിയേഷൻ ഷീൽഡിംഗ് ടെസ്റ്റുകൾ",
+        "D": "അണ്ടർവാട്ടർ സിമുലേഷനുകൾ"
+      },
+      "options_en": {
+        "A": "Centrifuge training",
+        "B": "High-G acceleration tests",
+        "C": "Nuclear radiation shielding tests",
+        "D": "Underwater simulations"
+      },
+      "answer": "C",
+      "deleted": false,
+      "explanation": {
+        "en": "Gaganyaan astronaut-designates trained in Russia and at Bengaluru with centrifuge/high-g runs (to withstand launch and re-entry forces), zero-g/parabolic flights, survival training and underwater (buoyancy/splashdown) simulations. Nuclear radiation shielding tests are engineering tests on hardware, not astronaut training.",
+        "ml": "ഗഗൻയാൻ യാത്രികർക്ക് റഷ്യയിലും ബെംഗളൂരുവിലും സെൻട്രിഫ്യൂജ്/ഹൈ-ജി പരിശീലനം (വിക്ഷേപണ-പുനഃപ്രവേശന ബലം താങ്ങാൻ), ഭാരരഹിത പറക്കൽ, അതിജീവന പരിശീലനം, ജലത്തിനടിയിലെ സിമുലേഷൻ (സ്പ്ലാഷ്ഡൗൺ) എന്നിവ നൽകി. ആണവ വികിരണ ഷീൽഡിംഗ് ടെസ്റ്റ് ഉപകരണങ്ങളുടെ എഞ്ചിനീയറിംഗ് പരിശോധനയാണ്, യാത്രിക പരിശീലനമല്ല."
+      },
+      "facts": [
+        {
+          "en": "The four Gaganyaan astronaut-designates (announced February 2024): Group Captains Prasanth Balakrishnan Nair, Ajit Krishnan, Angad Pratap and Wing Commander (now Group Captain) Shubhanshu Shukla.",
+          "ml": "നാല് ഗഗൻയാൻ യാത്രികർ (2024 ഫെബ്രുവരി): പ്രശാന്ത് ബാലകൃഷ്ണൻ നായർ, അജിത് കൃഷ്ണൻ, അംഗദ് പ്രതാപ്, ശുഭാൻഷു ശുക്ല."
+        },
+        {
+          "en": "Shubhanshu Shukla flew to the ISS on Axiom Mission 4 (June 2025).",
+          "ml": "ശുഭാൻഷു ശുക്ല ആക്സിയം മിഷൻ 4-ൽ (2025 ജൂൺ) ISS-ലേക്ക് യാത്ര ചെയ്തു."
+        }
+      ],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "065-2025-M-A-040",
+      "number": 40,
+      "topic": "Science & Technology – Space",
+      "question_ml": "പുനരുപയോഗിക്കാവുന്ന വിക്ഷേപണ വാഹനങ്ങൾ (RLV) വികസിപ്പിക്കുന്നതിൽ താഴെപ്പറയുന്നവയിൽ ഏതാണ് ഒരു വെല്ലുവിളിയല്ലാത്തത്?",
+      "question_en": "Which of the following is NOT a challenge in developing Reusable Launch Vehicles (RLV)?",
+      "options": {
+        "A": "റീ-എൻട്രി സമയത്ത് ഉയർന്ന താപ പ്രതിരോധം",
+        "B": "കുറഞ്ഞ ചെലവിലുള്ള ഇന്ധന ലഭ്യത",
+        "C": "കൃത്യതയുള്ള ലാൻഡിംഗ് സാങ്കേതികവിദ്യ",
+        "D": "ഹൈ-സ്പീഡ് എയറോഡൈനാമിക് നിയന്ത്രണം"
+      },
+      "options_en": {
+        "A": "High thermal resistance during re-entry",
+        "B": "Low-cost fuel availability",
+        "C": "Precision landing technology",
+        "D": "High-speed aerodynamic control"
+      },
+      "answer": "B",
+      "deleted": false,
+      "explanation": {
+        "en": "The technical challenges of an RLV are surviving re-entry heat (thermal protection), controlling the vehicle at hypersonic speeds and landing precisely. Low-cost fuel availability is not a challenge; in fact, reusability is meant to cut launch costs.",
+        "ml": "RLV-യുടെ സാങ്കേതിക വെല്ലുവിളികൾ: പുനഃപ്രവേശന സമയത്തെ ഉയർന്ന ചൂട് താങ്ങൽ, ഹൈപ്പർസോണിക് വേഗതയിലെ നിയന്ത്രണം, കൃത്യമായ ലാൻഡിംഗ്. കുറഞ്ഞ ചെലവിലുള്ള ഇന്ധന ലഭ്യത ഒരു വെല്ലുവിളിയല്ല; വിക്ഷേപണച്ചെലവ് കുറയ്ക്കലാണ് പുനരുപയോഗത്തിന്റെ ലക്ഷ്യം."
+      },
+      "facts": [
+        {
+          "en": "ISRO's RLV-TD hypersonic test flew in May 2016; the autonomous landing experiments (RLV-LEX) were done at Chitradurga, Karnataka in 2023–24 (Pushpak).",
+          "ml": "ISRO-യുടെ RLV-TD പരീക്ഷണം 2016 മേയിൽ; സ്വയംനിയന്ത്രിത ലാൻഡിംഗ് പരീക്ഷണങ്ങൾ (RLV-LEX, 'പുഷ്പക്') 2023–24-ൽ കർണ്ണാടകയിലെ ചിത്രദുർഗയിൽ."
+        }
+      ],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "065-2025-M-A-041",
+      "number": 41,
+      "topic": "Science & Technology – Space",
+      "question_ml": "താഴ്ന്ന ഭൂമി ഭ്രമണപഥത്തിൽ (LEO) 40 കിലോഗ്രാം ക്ലാസ് പേലോഡുകൾ സ്ഥാപിക്കാൻ കഴിവുള്ള ഇന്ത്യയിലെ ആദ്യത്തെ പരീക്ഷണാത്മക ഉപഗ്രഹ വിക്ഷേപണ വാഹനം ഏതാണ്?",
+      "question_en": "Which is India's first experimental satellite launch vehicle, capable of placing 40 kg class payloads in Low Earth Orbit (LEO)?",
+      "options": {
+        "A": "ASLV",
+        "B": "PSLV",
+        "C": "SLV-3",
+        "D": "GSLV-MK3"
+      },
+      "options_en": {
+        "A": "ASLV",
+        "B": "PSLV",
+        "C": "SLV-3",
+        "D": "GSLV-MK3"
+      },
+      "answer": "C",
+      "deleted": false,
+      "explanation": {
+        "en": "SLV-3, India's first experimental satellite launch vehicle, was a four-stage all-solid rocket able to place 40 kg class payloads in LEO. Its project director was A.P.J. Abdul Kalam; on 18 July 1980 it put Rohini RS-1 into orbit.",
+        "ml": "ഇന്ത്യയുടെ ആദ്യ പരീക്ഷണ ഉപഗ്രഹ വിക്ഷേപണ വാഹനമായ SLV-3 നാല് ഘട്ട ഖര ഇന്ധന റോക്കറ്റായിരുന്നു; 40 കി.ഗ്രാം ക്ലാസ് പേലോഡുകൾ LEO-യിൽ എത്തിക്കാൻ കഴിവ്. പ്രോജക്ട് ഡയറക്ടർ എ.പി.ജെ. അബ്ദുൾ കലാം; 1980 ജൂലൈ 18-ന് രോഹിണി RS-1 ഭ്രമണപഥത്തിലെത്തിച്ചു."
+      },
+      "facts": [
+        {
+          "en": "ASLV (Augmented SLV) was a five-stage solid rocket for 150 kg class payloads; first success in 1992.",
+          "ml": "ASLV അഞ്ച് ഘട്ട ഖര ഇന്ധന റോക്കറ്റ്; 150 കി.ഗ്രാം ക്ലാസ് പേലോഡ്; ആദ്യ വിജയം 1992-ൽ."
+        },
+        {
+          "en": "PSLV, ISRO's workhorse, first flew successfully in 1994 and launched Chandrayaan-1 and Mangalyaan.",
+          "ml": "ISRO-യുടെ 'വർക്ക്ഹോഴ്സ്' PSLV 1994-ൽ ആദ്യ വിജയം; ചന്ദ്രയാൻ-1, മംഗൾയാൻ എന്നിവ വിക്ഷേപിച്ചു."
+        },
+        {
+          "en": "GSLV Mk III (LVM3) is ISRO's heaviest launcher; it launched Chandrayaan-2 and Chandrayaan-3.",
+          "ml": "GSLV Mk III (LVM3) ISRO-യുടെ ഏറ്റവും ഭാരമേറിയ വാഹനം; ചന്ദ്രയാൻ-2, ചന്ദ്രയാൻ-3 വിക്ഷേപിച്ചു."
+        }
+      ],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "065-2025-M-A-042",
+      "number": 42,
+      "topic": "Science & Technology – Energy",
+      "question_ml": "ലോകത്തിലെ ഏറ്റവും വലിയ സോളാർ പാർക്ക് ഏതാണ്?",
+      "question_en": "Which is the world's largest solar park?",
+      "options": {
+        "A": "രാജസ്ഥാനിലെ ഭാദിയ സോളാർ പാർക്ക്",
+        "B": "കർണാടകയിലെ പാവ്ഗഡ സോളാർ പാർക്ക്",
+        "C": "ആന്ധ്രാപ്രദേശിലെ കർണൂൽ അൾട്രാ മെഗാ സോളാർ പാർക്ക്",
+        "D": "മധ്യപ്രദേശിലെ രേവ അൾട്രാ മെഗാ സോളാർ പാർക്ക്"
+      },
+      "options_en": {
+        "A": "Bhadia Solar Park in Rajasthan",
+        "B": "Pavgada Solar Park in Karnataka",
+        "C": "Kurnool ultra mega solar park in Andhra Pradesh",
+        "D": "Rewa Ultra Mega Solar Park in Madhya Pradesh"
+      },
+      "answer": null,
+      "deleted": true,
+      "explanation": {
+        "en": "PSC deleted this question. The intended answer was probably Bhadla Solar Park, Rajasthan (misprinted 'Bhadia'), about 2,245 MW, once called the world's largest. But larger parks now exist (e.g. in China, and the Khavda renewable park in Gujarat is far bigger), so the question is outdated and ambiguous.",
+        "ml": "PSC ഈ ചോദ്യം റദ്ദാക്കി. ഉദ്ദേശിച്ച ഉത്തരം രാജസ്ഥാനിലെ ഭദ്ല സോളാർ പാർക്ക് ('ഭാദിയ' എന്ന് തെറ്റായി അച്ചടിച്ചു, ഏകദേശം 2,245 MW) ആയിരിക്കാം; ഒരിക്കൽ ലോകത്തിലെ ഏറ്റവും വലുതെന്ന് അറിയപ്പെട്ടു. ഇപ്പോൾ ചൈനയിലും ഗുജറാത്തിലെ ഖാവ്ഡയിലും ഇതിലും വലിയ പാർക്കുകൾ ഉള്ളതിനാൽ ചോദ്യം കാലഹരണപ്പെട്ടതും അവ്യക്തവുമാണ്."
+      },
+      "facts": [
+        {
+          "en": "Pavagada Solar Park (Tumakuru, Karnataka) is about 2,050 MW.",
+          "ml": "പാവഗഡ സോളാർ പാർക്ക് (തുമകുരു, കർണ്ണാടക) ഏകദേശം 2,050 MW."
+        },
+        {
+          "en": "Kurnool Ultra Mega Solar Park (Andhra Pradesh) is about 1,000 MW.",
+          "ml": "കർണൂൽ അൾട്രാ മെഗാ സോളാർ പാർക്ക് (ആന്ധ്ര) ഏകദേശം 1,000 MW."
+        },
+        {
+          "en": "Rewa Ultra Mega Solar (750 MW, Madhya Pradesh) supplies power to the Delhi Metro.",
+          "ml": "രേവ അൾട്രാ മെഗാ സോളാർ (750 MW, മധ്യപ്രദേശ്) ഡൽഹി മെട്രോയ്ക്ക് വൈദ്യുതി നൽകുന്നു."
+        }
+      ],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "065-2025-M-A-043",
+      "number": 43,
+      "topic": "Science & Technology – Energy",
+      "question_ml": "ഇന്ത്യയിലെ ഏറ്റവും വലിയ ആണവ നിലയം ഏതാണ്?",
+      "question_en": "Which is the largest nuclear power station in India?",
+      "options": {
+        "A": "കൂടംകുളം ആണവ നിലയം",
+        "B": "താരാപൂർ ആറ്റോമിക് പവർ സ്റ്റേഷൻ",
+        "C": "കക്രാപർ ആറ്റോമിക് പവർ സ്റ്റേഷൻ",
+        "D": "കൈഗ ആറ്റോമിക് പവർ സ്റ്റേഷൻ"
+      },
+      "options_en": {
+        "A": "Kudankulam Nuclear Power Plant",
+        "B": "Tarapur atomic power station",
+        "C": "Kakrapar Atomic Power Station",
+        "D": "Kaiga Atomic Power Station"
+      },
+      "answer": "A",
+      "deleted": false,
+      "explanation": {
+        "en": "Kudankulam (Tirunelveli, Tamil Nadu), built with Russian cooperation, has two 1,000 MW VVER reactors operating (2,000 MW) with more units under construction, making it India's largest nuclear power station.",
+        "ml": "റഷ്യൻ സഹകരണത്തോടെ നിർമ്മിച്ച കൂടംകുളം (തിരുനെൽവേലി, തമിഴ്നാട്) ആണവ നിലയത്തിൽ 1,000 MW വീതമുള്ള രണ്ട് VVER റിയാക്ടറുകൾ (2,000 MW) പ്രവർത്തിക്കുന്നു; കൂടുതൽ യൂണിറ്റുകൾ നിർമ്മാണത്തിലാണ്. ഇന്ത്യയിലെ ഏറ്റവും വലിയ ആണവനിലയം."
+      },
+      "facts": [
+        {
+          "en": "Tarapur (Maharashtra, 1969) is India's first nuclear power station.",
+          "ml": "താരാപൂർ (മഹാരാഷ്ട്ര, 1969) ഇന്ത്യയിലെ ആദ്യ ആണവനിലയം."
+        },
+        {
+          "en": "Kakrapar (Gujarat) Unit 3 is India's first indigenous 700 MW PHWR (2023).",
+          "ml": "കക്രാപർ (ഗുജറാത്ത്) യൂണിറ്റ് 3 ഇന്ത്യയിലെ ആദ്യ തദ്ദേശീയ 700 MW PHWR (2023)."
+        },
+        {
+          "en": "Kaiga Atomic Power Station is in Uttara Kannada, Karnataka.",
+          "ml": "കൈഗ ആണവനിലയം കർണ്ണാടകയിലെ ഉത്തര കന്നഡയിൽ."
+        }
+      ],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "065-2025-M-A-044",
+      "number": 44,
+      "topic": "Science & Technology – Energy",
+      "question_ml": "ഇത് ദേശീയ ഹരിത ഹൈഡ്രജൻ ദൗത്യത്തിന്റെ ലക്ഷ്യമല്ല",
+      "question_en": "This is not an objective of National Green Hydrogen Mission",
+      "options": {
+        "A": "ഗ്രീൻ ഹൈഡ്രജന്റെയും അതിന്റെ ഡെറിവേറ്റീവുകളുടെയും ഉത്പാദനം, ഉപയോഗം, കയറ്റുമതി എന്നിവയിൽ ഇന്ത്യയെ ആഗോള കേന്ദ്രമാക്കുക",
+        "B": "റിഫൈനറി, വളം മേഖലകളിൽ ഫോസിൽ ഇന്ധന അധിഷ്ഠിത ബദലുകളുമായി മത്സരിക്കാൻ",
+        "C": "ശുദ്ധമായ ഊർജ്ജത്തിലൂടെ സ്വയംപര്യാപ്തത കൈവരിക്കുകയും പ്രചോദനമായി വർത്തിക്കുകയും ചെയ്യുക",
+        "D": "മറ്റ് ആണവായുധങ്ങളെ അപേക്ഷിച്ച് ഹൈഡ്രജൻ ആയുധങ്ങൾ പ്രോത്സാഹിപ്പിക്കുക"
+      },
+      "options_en": {
+        "A": "to make India the Global Hub for production, usage and export of Green Hydrogen and its derivatives",
+        "B": "to become competitive with fossil-fuel based alternatives in refinery and fertilizer sector",
+        "C": "to become self-reliant through clean energy and serve as an inspiration for the global Clean Energy Transition",
+        "D": "to promote hydrogen weapons over other nuclear weapons"
+      },
+      "version_diff": {
+        "en": "Option C: the Malayalam omits 'for the global Clean Energy Transition', saying only 'serve as an inspiration'.",
+        "ml": "ഓപ്ഷൻ C: ഇംഗ്ലീഷിലെ 'ആഗോള ശുദ്ധ ഊർജ്ജ പരിവർത്തനത്തിന്' എന്ന ഭാഗം മലയാളത്തിൽ ഇല്ല; 'പ്രചോദനമായി വർത്തിക്കുക' എന്ന് മാത്രം."
+      },
+      "answer": "D",
+      "deleted": false,
+      "explanation": {
+        "en": "The National Green Hydrogen Mission (approved January 2023) is a clean-energy mission: making India a global hub for green hydrogen, cost-competitiveness with fossil fuels in refineries and fertilisers, and self-reliance/energy transition. It has nothing to do with hydrogen (thermonuclear) weapons.",
+        "ml": "ദേശീയ ഹരിത ഹൈഡ്രജൻ ദൗത്യം (2023 ജനുവരി) ശുദ്ധ ഊർജ്ജ ദൗത്യമാണ്: ഇന്ത്യയെ ഹരിത ഹൈഡ്രജന്റെ ആഗോള കേന്ദ്രമാക്കുക, റിഫൈനറി-വള മേഖലകളിൽ ഫോസിൽ ഇന്ധനങ്ങളുമായി മത്സരക്ഷമത, ഊർജ്ജ സ്വയംപര്യാപ്തത. ഹൈഡ്രജൻ ബോംബുമായി ഇതിന് ബന്ധമില്ല."
+      },
+      "facts": [
+        {
+          "en": "The Mission targets about 5 million tonnes of green hydrogen production a year by 2030, with an initial outlay of ₹19,744 crore; nodal ministry is MNRE.",
+          "ml": "2030-ഓടെ പ്രതിവർഷം ഏകദേശം 50 ലക്ഷം ടൺ ഹരിത ഹൈഡ്രജൻ ഉൽപ്പാദനമാണ് ലക്ഷ്യം; പ്രാരംഭ വിഹിതം ₹19,744 കോടി; നോഡൽ മന്ത്രാലയം MNRE."
+        },
+        {
+          "en": "Green hydrogen is produced by electrolysis of water using renewable electricity.",
+          "ml": "പുനരുപയോഗ വൈദ്യുതി ഉപയോഗിച്ച് ജലത്തിന്റെ വൈദ്യുതവിശ്ലേഷണത്തിലൂടെ നിർമ്മിക്കുന്നതാണ് ഹരിത ഹൈഡ്രജൻ."
+        }
+      ],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "065-2025-M-A-045",
+      "number": 45,
+      "topic": "Geography – Environment",
+      "question_ml": "ഇന്ത്യയിൽ സെലിനിയം മലിനമാകാനുള്ള ഉറവിടങ്ങൾ ഏതൊക്കെയാണ്?",
+      "question_en": "Which are the sources for Selenium contamination in India among the following?",
+      "statements": [
+        "(i) വ്യാവസായിക സ്രോതസ്സുകൾ",
+        "(ii) കാർഷിക രീതികൾ",
+        "(iii) ഭൂഗർഭജലം"
+      ],
+      "statements_en": [
+        "(i) Industrial sources",
+        "(ii) Agricultural Practices",
+        "(iii) Ground water"
+      ],
+      "options": {
+        "A": "(i), (ii) മാത്രം",
+        "B": "(iii) മാത്രം",
+        "C": "(ii), (iii) മാത്രം",
+        "D": "മുകളിൽ പറഞ്ഞവയെല്ലാം ((i), (ii), (iii))"
+      },
+      "options_en": {
+        "A": "Only (i) and (ii)",
+        "B": "Only (iii)",
+        "C": "Only (ii) and (iii)",
+        "D": "All the above ((i), (ii) and (iii))"
+      },
+      "answer": "A",
+      "deleted": false,
+      "explanation": {
+        "en": "PSC's answer: (i) and (ii). Selenium contamination in India comes from industrial sources (coal burning, fly ash, mining, refining) and agricultural practices (irrigation that leaches seleniferous soils, Se-bearing fertilisers), as in the seleniferous belt of Punjab (Nawanshahr–Hoshiarpur). PSC treats groundwater as the medium that carries the contamination, not a source. Note: some texts also list groundwater as a source.",
+        "ml": "PSC ഉത്തരം: (i), (ii). ഇന്ത്യയിലെ സെലിനിയം മലിനീകരണത്തിന്റെ ഉറവിടങ്ങൾ വ്യാവസായിക സ്രോതസ്സുകളും (കൽക്കരി കത്തിക്കൽ, ഫ്ലൈ ആഷ്, ഖനനം, ശുദ്ധീകരണം) കാർഷിക രീതികളുമാണ് (സെലിനിയം കലർന്ന മണ്ണിൽ നിന്ന് ജലസേചനം വഴി ഒലിച്ചിറങ്ങൽ, സെലിനിയം അടങ്ങിയ വളങ്ങൾ) — ഉദാ. പഞ്ചാബിലെ നവാൻഷഹർ–ഹോഷിയാർപൂർ മേഖല. ഭൂഗർഭജലത്തെ മലിനീകരണം വഹിക്കുന്ന മാധ്യമമായാണ് PSC കാണുന്നത്, ഉറവിടമായല്ല. ശ്രദ്ധിക്കുക: ചില പുസ്തകങ്ങൾ ഭൂഗർഭജലത്തെയും ഉറവിടമായി നൽകുന്നു."
+      },
+      "facts": [
+        {
+          "en": "Selenium is an essential trace element in small amounts but toxic in excess (selenosis: hair and nail loss).",
+          "ml": "സെലിനിയം ചെറിയ അളവിൽ അവശ്യ സൂക്ഷ്മമൂലകമാണ്; അധികമായാൽ വിഷകരം (സെലിനോസിസ്: മുടിയും നഖവും കൊഴിയൽ)."
+        }
+      ],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "needs_check"
+    },
+    {
+      "id": "065-2025-M-A-046",
+      "number": 46,
+      "topic": "Geography – Environment",
+      "question_ml": "ഓസോൺ ശോഷണ വസ്തുക്കൾക്കുള്ള ബദലുകൾ ഇവയ്ക്ക് കാരണമായി\nമുകളിൽ നൽകിയിരിക്കുന്ന പ്രസ്താവനകളിൽ ഏതാണ് ശരി?",
+      "question_en": "The alternatives for ozone-depleting substances have caused for\nWhich of the statement(s) given above is correct?",
+      "statements": [
+        "(i) അന്തരീക്ഷത്തിൽ ഓസോൺ ഉത്പാദനം",
+        "(ii) ഹരിതഗൃഹ പ്രഭാവത്തിൽ വർദ്ധനവ്",
+        "(iii) ഉയർന്ന ആഗോളതാപന സാധ്യതയുള്ള സംയുക്തങ്ങളുടെ ഉൽപാദനത്തിൽ വർദ്ധനവ്"
+      ],
+      "statements_en": [
+        "(i) Production of ozone in the atmosphere",
+        "(ii) Increase in Greenhouse effect",
+        "(iii) Increase in the production of compounds with high global warming potential"
+      ],
+      "options": {
+        "A": "(ii), (iii) മാത്രം",
+        "B": "(iii) മാത്രം",
+        "C": "(i), (ii) മാത്രം",
+        "D": "മുകളിൽ പറഞ്ഞവയെല്ലാം ((i), (ii), (iii))"
+      },
+      "options_en": {
+        "A": "Only (ii) and (iii)",
+        "B": "Only (iii)",
+        "C": "Only (i) and (ii)",
+        "D": "All the above ((i), (ii) and (iii))"
+      },
+      "answer": "A",
+      "deleted": false,
+      "explanation": {
+        "en": "CFCs and HCFCs were replaced mainly by HFCs under the Montreal Protocol. HFCs do not deplete ozone but have very high global warming potential, so their growing production increased the greenhouse effect. They do not produce ozone.",
+        "ml": "മോൺട്രിയൽ പ്രോട്ടോക്കോൾ പ്രകാരം CFC, HCFC എന്നിവയ്ക്ക് പകരം പ്രധാനമായും HFC-കൾ വന്നു. ഇവ ഓസോൺ നശിപ്പിക്കില്ലെങ്കിലും ഉയർന്ന ആഗോളതാപന സാധ്യതയുള്ളവയാണ്; അതിനാൽ ഹരിതഗൃഹ പ്രഭാവം കൂടി. ഇവ ഓസോൺ ഉൽപ്പാദിപ്പിക്കുന്നില്ല."
+      },
+      "facts": [
+        {
+          "en": "The Kigali Amendment (2016) to the Montreal Protocol phases down HFCs; India is to cut HFCs by 85% by 2047.",
+          "ml": "മോൺട്രിയൽ പ്രോട്ടോക്കോളിന്റെ കിഗാലി ഭേദഗതി (2016) HFC-കൾ കുറയ്ക്കുന്നു; ഇന്ത്യ 2047-ഓടെ 85% കുറയ്ക്കണം."
+        },
+        {
+          "en": "The Montreal Protocol (1987) controls ozone-depleting substances; 16 September is World Ozone Day.",
+          "ml": "ഓസോൺ ശോഷണ വസ്തുക്കൾ നിയന്ത്രിക്കുന്ന മോൺട്രിയൽ പ്രോട്ടോക്കോൾ 1987-ൽ; സെപ്റ്റംബർ 16 ലോക ഓസോൺ ദിനം."
+        }
+      ],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "065-2025-M-A-047",
+      "number": 47,
+      "topic": "International Organisations – Climate Agreements",
+      "question_ml": "ക്യോട്ടോ പ്രോട്ടോക്കോളിന്റെ പ്രധാന ലക്ഷ്യങ്ങൾ എന്തൊക്കെയാണ്?",
+      "question_en": "Which are the major objectives of Kyoto protocol?",
+      "statements": [
+        "(i) ഹരിതഗൃഹ വാതക സാന്ദ്രതയിൽ സ്ഥിരത കൈവരിക്കുക",
+        "(ii) സ്ഥിരമായ ജൈവ മലിനീകരണം നിയന്ത്രിക്കുക",
+        "(iii) ഓസോൺ ശോഷണം കുറയ്ക്കുക",
+        "(iv) ഭക്ഷ്യോൽപ്പാദനം ഭീഷണിയിലാകുന്നില്ലെന്ന് ഉറപ്പാക്കുക"
+      ],
+      "statements_en": [
+        "(i) to achieve stabilisation in Greenhouse gas concentration",
+        "(ii) to control persistent organic pollutants",
+        "(iii) to reduce ozone depletion",
+        "(iv) to ensure that food production is not threatened"
+      ],
+      "options": {
+        "A": "(iii), (iv) മാത്രം",
+        "B": "(i), (iv) മാത്രം",
+        "C": "(i), (ii) മാത്രം",
+        "D": "(ii), (iv) മാത്രം"
+      },
+      "options_en": {
+        "A": "Only (iii) and (iv)",
+        "B": "Only (i) and (iv)",
+        "C": "Only (i) and (ii)",
+        "D": "Only (ii) and (iv)"
+      },
+      "answer": "B",
+      "deleted": false,
+      "explanation": {
+        "en": "The Kyoto Protocol (1997, in force 2005) operationalises the UNFCCC objective: stabilise greenhouse gas concentrations at a level that prevents dangerous climate interference, within a time frame that lets ecosystems adapt, ensures food production is not threatened and allows sustainable economic development.",
+        "ml": "ക്യോട്ടോ പ്രോട്ടോക്കോൾ (1997, പ്രാബല്യം 2005) UNFCCC-യുടെ ലക്ഷ്യം നടപ്പാക്കുന്നു: അപകടകരമായ കാലാവസ്ഥാ ഇടപെടൽ തടയുന്ന നിലയിൽ ഹരിതഗൃഹ വാതക സാന്ദ്രത സ്ഥിരപ്പെടുത്തുക; ആവാസവ്യവസ്ഥകൾക്ക് പൊരുത്തപ്പെടാനും ഭക്ഷ്യോൽപ്പാദനം ഭീഷണിയിലാകാതിരിക്കാനും സമയം നൽകുക."
+      },
+      "facts": [
+        {
+          "en": "Persistent organic pollutants are controlled by the Stockholm Convention (2001).",
+          "ml": "സ്ഥിര ജൈവ മലിനീകാരികൾ (POPs) നിയന്ത്രിക്കുന്നത് സ്റ്റോക്ക്ഹോം കൺവെൻഷൻ (2001)."
+        },
+        {
+          "en": "Ozone depletion is addressed by the Vienna Convention (1985) and Montreal Protocol (1987).",
+          "ml": "ഓസോൺ ശോഷണം തടയുന്നത് വിയന്ന കൺവെൻഷനും (1985) മോൺട്രിയൽ പ്രോട്ടോക്കോളും (1987)."
+        }
+      ],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "065-2025-M-A-048",
+      "number": 48,
+      "topic": "Laws – Environment",
+      "question_ml": "ഒരു സങ്കേതം, ദേശീയോദ്യാനം തുടങ്ങിയ സംരക്ഷിത വനത്തിന്റെ 10 കിലോമീറ്റർ ചുറ്റളവിൽ വികസന പദ്ധതികൾ ആരംഭിക്കാൻ കഴിയും.\nമുകളിൽ നൽകിയിരിക്കുന്ന പ്രസ്താവന(കളിൽ) ഏതാണ് ശരി?",
+      "question_en": "Development projects can be started within 10km of a protected forest such as a sanctuary and National Park.\nWhich of the statement(s) given above is correct?",
+      "statements": [
+        "(i) പ്രസ്താവന തെറ്റാണ്",
+        "(ii) വന്യജീവികൾക്കായുള്ള ദേശീയ ബോർഡിന്റെ അനുമതി ആവശ്യമാണ്",
+        "(iii) സംസ്ഥാന വനം വകുപ്പിന്റെ അനുമതി ആവശ്യമാണ്",
+        "(iv) സംസ്ഥാന വനം വകുപ്പിന്റെ അനുമതി ആവശ്യമില്ല"
+      ],
+      "statements_en": [
+        "(i) The statement is incorrect",
+        "(ii) Clearance from the National Board for Wildlife is required",
+        "(iii) Permission from the State Forest Department is required",
+        "(iv) Permission from the State Forest Department is not required"
+      ],
+      "options": {
+        "A": "(iv), (iii) മാത്രം",
+        "B": "(ii), (iii) മാത്രം",
+        "C": "(ii) മാത്രം",
+        "D": "(i) മാത്രം"
+      },
+      "options_en": {
+        "A": "Only (iv) and (iii)",
+        "B": "Only (ii) and (iii)",
+        "C": "Only (ii)",
+        "D": "Only (i)"
+      },
+      "answer": "B",
+      "deleted": false,
+      "explanation": {
+        "en": "Projects within 10 km of a national park or sanctuary (where no Eco-Sensitive Zone is notified) are allowed, but need clearance from the Standing Committee of the National Board for Wildlife and the recommendation/permission of the State Chief Wildlife Warden (Forest Department).",
+        "ml": "ദേശീയോദ്യാനത്തിന്റെയോ സങ്കേതത്തിന്റെയോ 10 കി.മീ. ചുറ്റളവിൽ (ESZ വിജ്ഞാപനം ഇല്ലാത്തിടത്ത്) പദ്ധതികൾ ആരംഭിക്കാം; പക്ഷേ ദേശീയ വന്യജീവി ബോർഡിന്റെ സ്റ്റാൻഡിംഗ് കമ്മിറ്റിയുടെ അനുമതിയും സംസ്ഥാന ചീഫ് വൈൽഡ്‌ലൈഫ് വാർഡന്റെ (വനം വകുപ്പ്) ശുപാർശയും വേണം."
+      },
+      "facts": [
+        {
+          "en": "The National Board for Wildlife is chaired by the Prime Minister and constituted under the Wild Life (Protection) Act, 1972 (amended 2002).",
+          "ml": "വന്യജീവി (സംരക്ഷണ) നിയമം 1972 (2002 ഭേദഗതി) പ്രകാരമുള്ള ദേശീയ വന്യജീവി ബോർഡിന്റെ അധ്യക്ഷൻ പ്രധാനമന്ത്രി."
+        }
+      ],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "065-2025-M-A-049",
+      "number": 49,
+      "topic": "Laws – Environment",
+      "question_ml": "\"പരിസ്ഥിതി സംവേദനക്ഷമതയുള്ള മേഖലകൾ ('ESZ')\" ഇവയാണ്\nമുകളിൽ നൽകിയിരിക്കുന്ന പ്രസ്താവനകളിൽ ഏതാണ് ശരി?",
+      "question_en": "\"Eco-Sensitive Zones ('ESZ')\" are\nWhich of the statement(s) given above is correct?",
+      "statements": [
+        "(i) ദേശീയോദ്യാനങ്ങളെയും സങ്കേതങ്ങളെയും ചുറ്റിപ്പറ്റിയുള്ള 1986 ലെ പരിസ്ഥിതി (സംരക്ഷണ) നിയമപ്രകാരം വിജ്ഞാപനം ചെയ്ത പ്രദേശങ്ങൾ മുതലായവ",
+        "(ii) ദേശീയോദ്യാനങ്ങളെയും സങ്കേതങ്ങളെയും ചുറ്റിപ്പറ്റിയുള്ള 1972 ലെ വന്യജീവി (സംരക്ഷണ) നിയമപ്രകാരം വിജ്ഞാപനം ചെയ്ത പ്രദേശങ്ങൾ മുതലായവ",
+        "(iii) ദേശീയോദ്യാനങ്ങളെയും സങ്കേതങ്ങളെയും ചുറ്റിപ്പറ്റിയുള്ള 1980 ലെ വന (സംരക്ഷണ) നിയമപ്രകാരം വിജ്ഞാപനം ചെയ്ത പ്രദേശങ്ങൾ മുതലായവ"
+      ],
+      "statements_en": [
+        "(i) the areas notified under Environment (Protection) Act, 1986 around National Parks and sanctuaries, etc",
+        "(ii) the areas notified under Wild Life (Protection) Act, 1972 around National Parks and sanctuaries, etc",
+        "(iii) the areas notified under Forest (conservation) Act, 1980 around National Parks and sanctuaries, etc"
+      ],
+      "options": {
+        "A": "(ii), (iii) മാത്രം",
+        "B": "(ii) മാത്രം",
+        "C": "(i) മാത്രം",
+        "D": "(iii) മാത്രം"
+      },
+      "options_en": {
+        "A": "Only (ii) and (iii)",
+        "B": "Only (ii)",
+        "C": "Only (i)",
+        "D": "Only (iii)"
+      },
+      "answer": "C",
+      "deleted": false,
+      "explanation": {
+        "en": "Eco-Sensitive Zones are notified by the MoEFCC under the Environment (Protection) Act, 1986 (Section 3 and Rule 5 of the EP Rules) around protected areas, as 'shock absorbers'. They are not notified under the Wild Life or Forest (Conservation) Acts.",
+        "ml": "പരിസ്ഥിതി സംവേദനക്ഷമ മേഖലകൾ (ESZ) സംരക്ഷിത പ്രദേശങ്ങൾക്ക് ചുറ്റും 'ഷോക്ക് അബ്സോർബർ' ആയി 1986-ലെ പരിസ്ഥിതി (സംരക്ഷണ) നിയമപ്രകാരം കേന്ദ്ര പരിസ്ഥിതി മന്ത്രാലയം വിജ്ഞാപനം ചെയ്യുന്നു. വന്യജീവി നിയമമോ വന (സംരക്ഷണ) നിയമമോ പ്രകാരമല്ല."
+      },
+      "facts": [
+        {
+          "en": "In June 2022 the Supreme Court directed a minimum 1 km ESZ around protected areas (modified in 2023).",
+          "ml": "2022 ജൂണിൽ സംരക്ഷിത പ്രദേശങ്ങൾക്ക് ചുറ്റും കുറഞ്ഞത് 1 കി.മീ. ESZ വേണമെന്ന് സുപ്രീംകോടതി നിർദ്ദേശിച്ചു (2023-ൽ ഭേദഗതി ചെയ്തു)."
+        },
+        {
+          "en": "National Parks and Sanctuaries themselves are declared under the Wild Life (Protection) Act, 1972.",
+          "ml": "ദേശീയോദ്യാനങ്ങളും വന്യജീവി സങ്കേതങ്ങളും പ്രഖ്യാപിക്കുന്നത് 1972-ലെ വന്യജീവി (സംരക്ഷണ) നിയമപ്രകാരമാണ്."
+        }
+      ],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "065-2025-M-A-050",
+      "number": 50,
+      "topic": "Geography – Environment",
+      "question_ml": "കാർബൺ ഓഫ്സെറ്റിനെക്കുറിച്ചുള്ള ഏത് പ്രസ്താവന(കൾ) ശരിയാണ്?",
+      "question_en": "Which statement(s) on Carbon offset is correct?",
+      "statements": [
+        "(i) ഹരിതഗൃഹ ഉദ്‌വമനം കുറയ്ക്കുന്നതിനുള്ള ക്രെഡിറ്റുകളാണ് കാർബൺ ഓഫ്സെറ്റുകൾ",
+        "(ii) രാജ്യങ്ങൾക്ക് അനുവദിച്ചിട്ടുള്ള ഉപയോഗിക്കാത്ത GHG ഉദ്‌വമനത്തിന്റെ വിഹിതമാണ് കാർബൺ ഓഫ്സെറ്റുകൾ",
+        "(iii) കാർബൺ ഓഫ്സെറ്റുകൾ അളക്കുകയും മെട്രിക് ടൺ കാർബൺ ഡൈ ഓക്സൈഡിന് തുല്യമായി വിൽക്കുകയും ചെയ്യുന്നു",
+        "(iv) ഒരു വ്യക്തി ഒരു നിശ്ചിത കാലയളവിൽ GHG കളുടെ ആകെ ഉദ്‌വമനമാണ് കാർബൺ ഓഫ്സെറ്റുകൾ"
+      ],
+      "statements_en": [
+        "(i) Carbon offsets are credits for reductions in green house emissions",
+        "(ii) Carbon offsets are tradable unused quota of GHG emissions permitted to the countries",
+        "(iii) Carbon offsets are quantified and sold in metric tons of carbon dioxide equivalent",
+        "(iv) Carbon offsets are total emissions of GHGs over a period of time by an individual"
+      ],
+      "options": {
+        "A": "(i), (iii) മാത്രം",
+        "B": "(ii), (iv) മാത്രം",
+        "C": "(i), (ii) മാത്രം",
+        "D": "(ii), (iii) മാത്രം"
+      },
+      "options_en": {
+        "A": "Only (i) and (iii)",
+        "B": "Only (ii) and (iv)",
+        "C": "Only (i) and (ii)",
+        "D": "Only (ii) and (iii)"
+      },
+      "answer": "A",
+      "deleted": false,
+      "explanation": {
+        "en": "A carbon offset is a credit for a reduction (or removal) of greenhouse gas emissions made elsewhere, measured and sold in tonnes of CO₂-equivalent. Statement (ii) describes tradable emission allowances (cap-and-trade / Kyoto assigned amount units), and (iv) describes a carbon footprint.",
+        "ml": "മറ്റെവിടെയെങ്കിലും ഹരിതഗൃഹ ഉദ്‌വമനം കുറച്ചതിനുള്ള ക്രെഡിറ്റാണ് കാർബൺ ഓഫ്സെറ്റ്; ടൺ CO₂-തുല്യത്തിൽ അളന്ന് വിൽക്കുന്നു. (ii) വ്യാപാരയോഗ്യമായ ഉദ്‌വമന അനുമതികളെയും (ക്യാപ്-ആൻഡ്-ട്രേഡ്), (iv) കാർബൺ ഫൂട്ട്‌പ്രിന്റിനെയുമാണ് വിവരിക്കുന്നത്."
+      },
+      "facts": [
+        {
+          "en": "Carbon footprint = total greenhouse gas emissions caused by an individual, organisation or product, in CO₂-equivalent.",
+          "ml": "ഒരു വ്യക്തിയോ സ്ഥാപനമോ ഉൽപ്പന്നമോ മൂലമുള്ള ആകെ ഹരിതഗൃഹ വാതക ഉദ്‌വമനമാണ് കാർബൺ ഫൂട്ട്‌പ്രിന്റ് (CO₂-തുല്യത്തിൽ)."
+        },
+        {
+          "en": "India notified its Carbon Credit Trading Scheme in 2023 under the Energy Conservation Act.",
+          "ml": "ഊർജ്ജ സംരക്ഷണ നിയമപ്രകാരം ഇന്ത്യ 2023-ൽ കാർബൺ ക്രെഡിറ്റ് ട്രേഡിംഗ് സ്കീം വിജ്ഞാപനം ചെയ്തു."
+        }
+      ],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "065-2025-M-A-051",
+      "number": 51,
+      "topic": "English Vocabulary – Synonyms",
+      "question_ml": "Choose an appropriate synonym for the underlined word and mark your answer in the response sheet.\nThe young lawyer spoke with deference to the judge, acknowledging her years of experience and wisdom.",
+      "options": {
+        "A": "Disrespectful attitude",
+        "B": "Humble submission and respect",
+        "C": "Indifference or lack of concern",
+        "D": "Aggressive opposition"
+      },
+      "answer": "B",
+      "deleted": false,
+      "explanation": {
+        "en": "'Deference' means humble submission and respect shown to someone older or of higher rank. The sentence supports it: the lawyer acknowledged the judge's experience and wisdom.",
+        "ml": "'Deference' എന്നാൽ മുതിർന്നവരോടോ ഉയർന്ന പദവിയിലുള്ളവരോടോ കാണിക്കുന്ന വിനയവും ബഹുമാനവും. ജഡ്ജിയുടെ അനുഭവജ്ഞാനത്തെ അംഗീകരിച്ചു എന്ന ഭാഗം ഇത് ഉറപ്പിക്കുന്നു."
+      },
+      "facts": [
+        {
+          "en": "Antonyms of deference: disrespect, contempt, insolence.",
+          "ml": "Deference-ന്റെ വിപരീതങ്ങൾ: disrespect, contempt, insolence."
+        },
+        {
+          "en": "Indifference = lack of interest or concern; apathy.",
+          "ml": "Indifference = താൽപര്യമില്ലായ്മ, ഉദാസീനത."
+        }
+      ],
+      "memory_tip": {
+        "en": "Defer = to give way to someone; deference = giving way out of respect.",
+        "ml": "Defer = മറ്റൊരാൾക്ക് വഴങ്ങുക; deference = ബഹുമാനത്തോടെയുള്ള വഴങ്ങൽ."
+      },
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "065-2025-M-A-052",
+      "number": 52,
+      "topic": "English Grammar – Tenses",
+      "question_ml": "Complete the sentence using the present perfect tense form and mark your answer in the response sheet.\nThey ___________ each other since their childhood.",
+      "options": {
+        "A": "knew",
+        "B": "have known",
+        "C": "knowing",
+        "D": "find"
+      },
+      "answer": "B",
+      "deleted": false,
+      "explanation": {
+        "en": "Present perfect = have/has + past participle. With 'since' (a starting point in the past continuing to now) we use the present perfect: 'They have known each other since their childhood.'",
+        "ml": "Present perfect = have/has + past participle. ഭൂതകാലത്ത് തുടങ്ങി ഇപ്പോഴും തുടരുന്നതിനെ 'since' കാണിക്കുമ്പോൾ present perfect ഉപയോഗിക്കുന്നു: 'They have known each other since their childhood.'"
+      },
+      "facts": [
+        {
+          "en": "'Knew' is simple past; 'knowing' is a present participle/gerund and cannot stand alone as the verb.",
+          "ml": "'Knew' simple past ആണ്; 'knowing' ഒറ്റയ്ക്ക് പ്രധാന ക്രിയയാകില്ല."
+        },
+        {
+          "en": "'Know' is a stative verb, so the present perfect continuous ('have been knowing') is not used.",
+          "ml": "'Know' ഒരു stative verb ആയതിനാൽ 'have been knowing' ഉപയോഗിക്കാറില്ല."
+        }
+      ],
+      "memory_tip": {
+        "en": "Since + point of time, for + period of time: both usually take the present perfect.",
+        "ml": "Since + സമയബിന്ദു, for + സമയദൈർഘ്യം: രണ്ടിനൊപ്പവും സാധാരണ present perfect."
+      },
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "065-2025-M-A-053",
+      "number": 53,
+      "topic": "English Grammar – Conjunctions",
+      "question_ml": "Choose appropriate connectives and mark your answer in the response sheet.\n___________ the opportunity arises, seize it without hesitating ________ fearing __________ you might fail.",
+      "options": {
+        "A": "Whoever/and/that",
+        "B": "Whichever/or/what",
+        "C": "Wherever/or/which",
+        "D": "Whenever/or/that"
+      },
+      "answer": "D",
+      "deleted": false,
+      "explanation": {
+        "en": "Answer D: 'Whenever/or/that' — 'Whenever' (at any time) the opportunity arises; 'without hesitating or fearing' (or joins two things in a negative sense after 'without'); 'fearing that you might fail' ('that' introduces the noun clause).",
+        "ml": "ഉത്തരം D: 'Whenever/or/that' — അവസരം വരുമ്പോഴെല്ലാം = 'Whenever'; 'without' കഴിഞ്ഞ് രണ്ട് കാര്യങ്ങളെ ചേർക്കാൻ 'or'; 'fearing that you might fail' എന്നതിൽ noun clause തുടങ്ങാൻ 'that'."
+      },
+      "facts": [
+        {
+          "en": "'Whoever' refers to a person, so it cannot introduce a time clause about an opportunity.",
+          "ml": "'Whoever' ആളിനെ സൂചിപ്പിക്കുന്നു; സമയം കാണിക്കില്ല."
+        },
+        {
+          "en": "'Wherever' refers to place; 'which/what' cannot introduce this 'fear that…' clause.",
+          "ml": "'Wherever' സ്ഥലം കാണിക്കുന്നു; 'fear that…' എന്ന ഘടനയിൽ which/what ചേരില്ല."
+        }
+      ],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "065-2025-M-A-054",
+      "number": 54,
+      "topic": "English Grammar – Sentence Transformation",
+      "question_ml": "Convert the sentence into complex sentence and mark your answer in the response sheet.\nHe was indifferent and they punished him.",
+      "options": {
+        "A": "They punished him for his indifference.",
+        "B": "He was punished for his indifference.",
+        "C": "As he was indifferent they punished him.",
+        "D": "His indifference made them punish him."
+      },
+      "answer": "C",
+      "deleted": false,
+      "explanation": {
+        "en": "Answer C: 'As he was indifferent they punished him.' — A complex sentence has one main clause and at least one subordinate clause. 'As he was indifferent' is a subordinate (adverb) clause of reason, and 'they punished him' is the main clause.",
+        "ml": "ഉത്തരം C: 'As he was indifferent they punished him.' — ഒരു main clause-ഉം ഒരു subordinate clause എങ്കിലും ഉള്ളതാണ് complex sentence. 'As he was indifferent' കാരണം കാണിക്കുന്ന subordinate clause; 'they punished him' main clause."
+      },
+      "facts": [
+        {
+          "en": "Options A, B and D have only one finite verb each, so they are simple sentences.",
+          "ml": "A, B, D എന്നിവയിൽ ഒരു finite verb മാത്രം; അവ simple sentences ആണ്."
+        },
+        {
+          "en": "The given sentence (two clauses joined by 'and') is a compound sentence.",
+          "ml": "ചോദ്യത്തിലെ വാക്യം ('and' കൊണ്ട് ചേർത്ത രണ്ട് clauses) compound sentence ആണ്."
+        }
+      ],
+      "memory_tip": {
+        "en": "Simple = 1 clause; compound = clauses joined by and/but/or; complex = main + subordinate (as, because, when, if, that…).",
+        "ml": "Simple = 1 clause; compound = and/but/or; complex = main + subordinate (as, because, when, if, that…)."
+      },
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "065-2025-M-A-055",
+      "number": 55,
+      "topic": "English Grammar – Prepositions",
+      "question_ml": "Complete the sentence using a suitable preposition and mark your answer in the response sheet.\nI filled the tank, but unfortunately I filled it ___________ the wrong kind of fuel.",
+      "options": {
+        "A": "in",
+        "B": "on",
+        "C": "with",
+        "D": "by"
+      },
+      "answer": "C",
+      "deleted": false,
+      "explanation": {
+        "en": "We 'fill something with' a substance: 'I filled it with the wrong kind of fuel.'",
+        "ml": "ഒരു വസ്തുകൊണ്ട് നിറയ്ക്കുന്നതിന് 'fill … with' ആണ് ശരി: 'I filled it with the wrong kind of fuel.'"
+      },
+      "facts": [
+        {
+          "en": "'Fill in' means to complete a form or to substitute for someone ('fill in for a colleague').",
+          "ml": "'Fill in' = ഫോം പൂരിപ്പിക്കുക / മറ്റൊരാൾക്ക് പകരം ജോലി ചെയ്യുക."
+        },
+        {
+          "en": "Similar pattern: be filled with joy, provide someone with something, cover with a cloth.",
+          "ml": "സമാനം: filled with joy, provide someone with, cover with."
+        }
+      ],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "065-2025-M-A-056",
+      "number": 56,
+      "topic": "English Vocabulary – Phrasal Verbs",
+      "question_ml": "Choose an appropriate phrasal verb and mark your answer in the response sheet.\nThey were walking too fast, I could not ___________ with them.",
+      "options": {
+        "A": "move",
+        "B": "keep up",
+        "C": "walk",
+        "D": "follow"
+      },
+      "answer": "B",
+      "deleted": false,
+      "explanation": {
+        "en": "'Keep up with' means to move at the same speed as someone. It is the only phrasal verb among the options.",
+        "ml": "'Keep up with' = ഒപ്പമെത്തുക, ഒരേ വേഗത്തിൽ നീങ്ങുക. ഓപ്ഷനുകളിൽ phrasal verb ഇത് മാത്രം."
+      },
+      "facts": [
+        {
+          "en": "'Catch up with' = reach someone who was ahead; 'keep up with' = stay level with someone.",
+          "ml": "'Catch up with' = മുന്നിലുള്ളവരുടെ ഒപ്പമെത്തുക; 'keep up with' = ഒപ്പം തുടരുക."
+        },
+        {
+          "en": "'Follow' is a single-word verb and does not take 'with' here.",
+          "ml": "'Follow' ഒറ്റ ക്രിയയാണ്; ഇവിടെ 'with' ചേരില്ല."
+        }
+      ],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "065-2025-M-A-057",
+      "number": 57,
+      "topic": "English Grammar – Pronouns",
+      "question_ml": "Fill in with appropriate pronouns and mark your answer in the response sheet.\nIts an interesting book I have read this a long ago, it is not mine, it is ___________.",
+      "options": {
+        "A": "hers",
+        "B": "their",
+        "C": "ours",
+        "D": "John's"
+      },
+      "answer": "A",
+      "deleted": false,
+      "explanation": {
+        "en": "After 'it is' we need a possessive pronoun that stands alone: 'it is hers'. 'Their' is a possessive adjective and needs a noun after it.",
+        "ml": "'it is'-ന് ശേഷം ഒറ്റയ്ക്ക് നിൽക്കുന്ന possessive pronoun വേണം: 'it is hers'. 'Their' possessive adjective ആണ്; പിന്നാലെ നാമം വേണം."
+      },
+      "facts": [
+        {
+          "en": "Possessive pronouns: mine, yours, his, hers, its, ours, theirs (never 'her's' or 'their's').",
+          "ml": "Possessive pronouns: mine, yours, his, hers, its, ours, theirs (her's, their's എന്നില്ല)."
+        },
+        {
+          "en": "'John's' is a possessive noun, not a pronoun, so it does not fit the instruction.",
+          "ml": "'John's' possessive noun ആണ്, pronoun അല്ല."
+        },
+        {
+          "en": "The question sentence itself has errors as printed ('Its' should be 'It's').",
+          "ml": "ചോദ്യവാക്യത്തിൽ തന്നെ പിശകുണ്ട് ('Its' എന്നത് 'It's' ആകണം)."
+        }
+      ],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "065-2025-M-A-058",
+      "number": 58,
+      "topic": "English Grammar – Punctuation",
+      "question_ml": "Rewrite the sentence using correct punctuation and mark your answer in the response sheet.\nEven though it was late almost midnight she continued reading her book unable to put it down knowing that she would regret staying up so late.",
+      "options": {
+        "A": "Even though it was late, almost midnight – she continued reading her book unable to put it down, knowing that she would regret staying up so late.",
+        "B": "Even though it was late almost midnight – she continued reading her book, unable to put it down, knowing that she would regret staying up so late when her alarm rang at 6 a.m.",
+        "C": "Even though it was late – almost midnight – she continued reading her book, unable to put it down, knowing that she would regret staying up so late.",
+        "D": "Even though it was late : almost midnight, she continued reading her book unable to put it down, knowing that she would regret staying up so late."
+      },
+      "answer": "C",
+      "deleted": false,
+      "explanation": {
+        "en": "Answer C: 'Even though it was late – almost midnight – she continued reading her book, unable to put it down, knowing that she would regret staying up so late.' — 'Almost midnight' is an interruption, so it is set off by a matching pair of dashes. Commas separate the participle phrases 'unable to put it down' and 'knowing that…'. Option B adds words not in the original.",
+        "ml": "ഉത്തരം C: 'Even though it was late – almost midnight – she continued reading her book, unable to put it down, knowing that she would regret staying up so late.' — 'almost midnight' ഇടയ്ക്ക് ചേർത്ത വിശദീകരണമായതിനാൽ ഇരുവശത്തും dash വേണം. 'unable to put it down', 'knowing that…' എന്നീ ഭാഗങ്ങളെ comma കൊണ്ട് വേർതിരിക്കുന്നു. B യഥാർത്ഥ വാക്യത്തിലില്ലാത്ത വാക്കുകൾ ചേർക്കുന്നു."
+      },
+      "facts": [
+        {
+          "en": "Paired dashes (or paired commas) enclose extra information; mixing a comma and a dash (option A) is inconsistent.",
+          "ml": "ഇടയ്ക്കുള്ള വിവരം ഒരു ജോടി dash-ഓ comma-യോ കൊണ്ട് അടയ്ക്കണം; comma-യും dash-ഉം കലർത്തുന്നത് (A) തെറ്റ്."
+        },
+        {
+          "en": "A colon introduces an explanation or list at the end of a complete clause; it does not fit inside 'Even though…' (option D).",
+          "ml": "Colon പൂർണ്ണ clause-ന് ശേഷം വിശദീകരണം/പട്ടിക കൊടുക്കാനാണ്; D-യിലെ പ്രയോഗം ചേരില്ല."
+        }
+      ],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "065-2025-M-A-059",
+      "number": 59,
+      "topic": "English Grammar – Error Correction",
+      "question_ml": "Correct the error if any in the given sentence and mark your answer in the response sheet.\nThe sceneries are beautiful.",
+      "options": {
+        "A": "The sceneries were beautiful.",
+        "B": "The sceneries was beautiful.",
+        "C": "The scenery is beautiful.",
+        "D": "No errors"
+      },
+      "answer": "C",
+      "deleted": false,
+      "explanation": {
+        "en": "'Scenery' is an uncountable noun: it has no plural form and takes a singular verb. So: 'The scenery is beautiful.'",
+        "ml": "'Scenery' എണ്ണാനാകാത്ത (uncountable) നാമമാണ്; ബഹുവചനരൂപമില്ല, ഏകവചന ക്രിയ വരും: 'The scenery is beautiful.'"
+      },
+      "facts": [
+        {
+          "en": "Other uncountable nouns with no plural: furniture, luggage, baggage, information, advice, machinery, poetry, equipment.",
+          "ml": "ബഹുവചനമില്ലാത്ത മറ്റു നാമങ്ങൾ: furniture, luggage, baggage, information, advice, machinery, poetry, equipment."
+        }
+      ],
+      "memory_tip": {
+        "en": "Never add -s to scenery, furniture, luggage, information, advice.",
+        "ml": "scenery, furniture, luggage, information, advice: -s ചേർക്കരുത്."
+      },
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "065-2025-M-A-060",
+      "number": 60,
+      "topic": "English Grammar – Subject-Verb Agreement",
+      "question_ml": "Complete the sentence using the correct verb form and mark your answer in the response sheet.\nThe life span of certain species ___________ very short.",
+      "options": {
+        "A": "were",
+        "B": "is",
+        "C": "are",
+        "D": "have been"
+      },
+      "answer": "B",
+      "deleted": false,
+      "explanation": {
+        "en": "The subject is 'the life span' (singular); 'of certain species' is only a prepositional phrase. A singular subject in the present takes 'is'.",
+        "ml": "കർത്താവ് 'the life span' (ഏകവചനം) ആണ്; 'of certain species' ഒരു prepositional phrase മാത്രം. അതിനാൽ 'is'."
+      },
+      "facts": [
+        {
+          "en": "The verb agrees with the head noun, not with the noun inside an 'of…' phrase: 'The quality of the mangoes is good.'",
+          "ml": "ക്രിയ 'of…' ഭാഗത്തിലെ നാമത്തോടല്ല, പ്രധാന നാമത്തോടാണ് യോജിക്കുന്നത്: 'The quality of the mangoes is good.'"
+        },
+        {
+          "en": "'Species' is the same in singular and plural (one species, many species).",
+          "ml": "'Species' ഏകവചനത്തിലും ബഹുവചനത്തിലും ഒരേ രൂപം."
+        }
+      ],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "065-2025-M-A-061",
+      "number": 61,
+      "topic": "English Grammar – Question Tags",
+      "question_ml": "Add a suitable question tag and mark your answer in the response sheet.\nWe used to study together.",
+      "options": {
+        "A": "Did we?",
+        "B": "Had we?",
+        "C": "Didn't we?",
+        "D": "Shall we?"
+      },
+      "answer": "C",
+      "deleted": false,
+      "explanation": {
+        "en": "'Used to' behaves like a past-tense verb, so the tag uses 'did'. A positive statement takes a negative tag: 'We used to study together, didn't we?'",
+        "ml": "'Used to' ഭൂതകാല ക്രിയ പോലെ പെരുമാറുന്നതിനാൽ tag-ൽ 'did' വരും. Positive വാക്യത്തിന് negative tag: 'didn't we?'"
+      },
+      "facts": [
+        {
+          "en": "'Shall we?' is the tag for 'Let's…' sentences: 'Let's go, shall we?'",
+          "ml": "'Let's…' വാക്യങ്ങൾക്കാണ് 'shall we?': 'Let's go, shall we?'"
+        },
+        {
+          "en": "'I am…' takes the tag 'aren't I?'.",
+          "ml": "'I am…' എന്നതിന്റെ tag 'aren't I?'."
+        }
+      ],
+      "memory_tip": {
+        "en": "Positive statement → negative tag; negative statement → positive tag.",
+        "ml": "Positive വാക്യം → negative tag; negative വാക്യം → positive tag."
+      },
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "065-2025-M-A-062",
+      "number": 62,
+      "topic": "English Grammar – Adverbs",
+      "question_ml": "Insert the most suitable adverb of cause and mark your answer in the response sheet.\nHe was late for the meeting, __________ he missed the initial proceedings of the event.",
+      "options": {
+        "A": "consequently",
+        "B": "gradually",
+        "C": "slowly",
+        "D": "abruptly"
+      },
+      "answer": "A",
+      "deleted": false,
+      "explanation": {
+        "en": "'Consequently' (= as a result) links the cause (being late) with its result (missing the opening proceedings).",
+        "ml": "'Consequently' (= തന്മൂലം, അതിന്റെ ഫലമായി) കാരണത്തെയും (വൈകിയത്) ഫലത്തെയും (തുടക്കം നഷ്ടമായത്) ബന്ധിപ്പിക്കുന്നു."
+      },
+      "facts": [
+        {
+          "en": "'Gradually', 'slowly' and 'abruptly' are adverbs of manner (how something happens).",
+          "ml": "'Gradually', 'slowly', 'abruptly' എന്നിവ രീതി കാണിക്കുന്ന (manner) adverbs ആണ്."
+        },
+        {
+          "en": "Other adverbs of cause/result: therefore, hence, thus, so, accordingly.",
+          "ml": "സമാനമായവ: therefore, hence, thus, so, accordingly."
+        }
+      ],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "065-2025-M-A-063",
+      "number": 63,
+      "topic": "English Grammar – Adjectives",
+      "question_ml": "Use the adjective provided in the bracket in appropriate position and mark your answer in the response sheet.\nShe found books to be her only source of happiness (rare).",
+      "options": {
+        "A": "She rarely found books to be her only source of happiness.",
+        "B": "She found books rarely to be her only source of happiness.",
+        "C": "She found rare books to be her only source of happiness.",
+        "D": "She found books to be rarely her only source of happiness."
+      },
+      "answer": "C",
+      "deleted": false,
+      "explanation": {
+        "en": "Answer C: 'She found rare books to be her only source of happiness.' — The word to be used is the adjective 'rare', and an adjective normally goes before the noun it describes: 'rare books'. Options A, B and D change it into the adverb 'rarely'.",
+        "ml": "ഉത്തരം C: 'She found rare books to be her only source of happiness.' — ഉപയോഗിക്കേണ്ടത് 'rare' എന്ന adjective ആണ്; adjective സാധാരണ നാമത്തിനു മുന്നിൽ വരും: 'rare books'. A, B, D എന്നിവ അതിനെ 'rarely' എന്ന adverb ആക്കുന്നു."
+      },
+      "facts": [
+        {
+          "en": "Adjectives describe nouns (rare books); adverbs describe verbs, adjectives or other adverbs (rarely seen).",
+          "ml": "Adjective നാമത്തെ വിശേഷിപ്പിക്കുന്നു (rare books); adverb ക്രിയയെ (rarely seen)."
+        }
+      ],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "065-2025-M-A-064",
+      "number": 64,
+      "topic": "English Grammar – Voice",
+      "question_ml": "Choose the correct active voice and mark your answer in the response sheet.\nThe lesson was explained by the teacher clearly.",
+      "options": {
+        "A": "The teacher is explaining the lesson clearly.",
+        "B": "The lesson has been explained clearly by the teacher.",
+        "C": "The teacher explained the lesson clearly.",
+        "D": "The lesson will be explained clearly by teacher."
+      },
+      "answer": "C",
+      "deleted": false,
+      "explanation": {
+        "en": "'Was explained' is simple past passive. In the active voice the agent becomes the subject and the tense stays simple past: 'The teacher explained the lesson clearly.'",
+        "ml": "'Was explained' simple past passive ആണ്. Active voice-ൽ കർത്താവ് മുന്നിൽ വരും, കാലം simple past തന്നെ: 'The teacher explained the lesson clearly.'"
+      },
+      "facts": [
+        {
+          "en": "Options B and D are still in the passive voice; option A changes the tense to present continuous.",
+          "ml": "B, D ഇപ്പോഴും passive ആണ്; A കാലം present continuous ആക്കി മാറ്റുന്നു."
+        }
+      ],
+      "memory_tip": {
+        "en": "Changing the voice never changes the tense.",
+        "ml": "Voice മാറ്റുമ്പോൾ കാലം മാറില്ല."
+      },
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "065-2025-M-A-065",
+      "number": 65,
+      "topic": "English Grammar – Relative Pronouns",
+      "question_ml": "Use the appropriate relative pronoun to complete the sentence and mark your answer in the response sheet.\nThat is the girl ___________ we met yesterday.",
+      "options": {
+        "A": "who",
+        "B": "whom",
+        "C": "that",
+        "D": "which"
+      },
+      "answer": "B",
+      "deleted": false,
+      "explanation": {
+        "en": "The girl is the object of 'met' (we met her), so the object form 'whom' is used.",
+        "ml": "പെൺകുട്ടി 'met' എന്ന ക്രിയയുടെ കർമ്മമാണ് (we met her); അതിനാൽ object form 'whom'."
+      },
+      "facts": [
+        {
+          "en": "'Who' is the subject form: 'That is the girl who helped us.'",
+          "ml": "'Who' subject form ആണ്: 'That is the girl who helped us.'"
+        },
+        {
+          "en": "'Which' is used for things and animals, not people.",
+          "ml": "'Which' വസ്തുക്കൾക്കും ജീവികൾക്കുമാണ്, ആളുകൾക്കല്ല."
+        }
+      ],
+      "memory_tip": {
+        "en": "Test: if you can replace it with 'him/her', use 'whom'; with 'he/she', use 'who'.",
+        "ml": "'him/her' പകരം വെക്കാമെങ്കിൽ 'whom'; 'he/she' ആണെങ്കിൽ 'who'."
+      },
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "065-2025-M-A-066",
+      "number": 66,
+      "topic": "English Grammar – Tenses",
+      "question_ml": "Insert the correct tense forms and mark your answer in the response sheet.\nWhen they realised I _________ at them, they _________ away.",
+      "options": {
+        "A": "looked,  was turning",
+        "B": "was looking, turned",
+        "C": "looking, were turning",
+        "D": "looked, turn"
+      },
+      "answer": "B",
+      "deleted": false,
+      "explanation": {
+        "en": "Answer B: 'was looking, turned' — The ongoing action (I was looking) is in the past continuous; the short action that followed (they turned away) is in the simple past: 'When they realised I was looking at them, they turned away.'",
+        "ml": "ഉത്തരം B: 'was looking, turned' — തുടർന്നുകൊണ്ടിരുന്ന പ്രവൃത്തി (I was looking) past continuous; തുടർന്നുണ്ടായ ചെറിയ പ്രവൃത്തി (they turned away) simple past."
+      },
+      "facts": [
+        {
+          "en": "'They' takes 'were', not 'was' (option A); 'looking' alone cannot be a finite verb (option C).",
+          "ml": "'They'-ക്ക് 'were' ആണ്, 'was' അല്ല (A); 'looking' ഒറ്റയ്ക്ക് finite verb ആകില്ല (C)."
+        },
+        {
+          "en": "Option D mixes the past 'realised' with the present 'turn'.",
+          "ml": "D-യിൽ 'realised' (past) ഉം 'turn' (present) ഉം ചേരുന്നില്ല."
+        }
+      ],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "065-2025-M-A-067",
+      "number": 67,
+      "topic": "English Vocabulary – Idioms",
+      "question_ml": "Select an appropriate idiom and complete the sentence and mark your answer in the response sheet.\nShe didn't mean to ___________, but she accidentally revealed the surprise party details.",
+      "options": {
+        "A": "break the ice",
+        "B": "spill the beans",
+        "C": "hit the road",
+        "D": "cut the corners"
+      },
+      "answer": "B",
+      "deleted": false,
+      "explanation": {
+        "en": "'Spill the beans' means to reveal a secret, which is what she did with the surprise party details.",
+        "ml": "'Spill the beans' = രഹസ്യം പുറത്തുവിടുക; സർപ്രൈസ് പാർട്ടിയുടെ വിവരം അവൾ അറിയാതെ പുറത്തുവിട്ടു."
+      },
+      "facts": [
+        {
+          "en": "Break the ice = start a conversation in an awkward or new situation.",
+          "ml": "Break the ice = അപരിചിതത്വം മാറ്റി സംസാരം തുടങ്ങുക."
+        },
+        {
+          "en": "Hit the road = set out on a journey.",
+          "ml": "Hit the road = യാത്ര പുറപ്പെടുക."
+        },
+        {
+          "en": "Cut corners = do something cheaply or carelessly to save time or money.",
+          "ml": "Cut corners = സമയമോ പണമോ ലാഭിക്കാൻ ജോലി അലസമായി ചെയ്യുക."
+        }
+      ],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "065-2025-M-A-068",
+      "number": 68,
+      "topic": "English Vocabulary – Antonyms",
+      "question_ml": "Find the antonym for the underlined word and mark your answer in the response sheet.\nThey concealed the matter.",
+      "options": {
+        "A": "denied",
+        "B": "respected",
+        "C": "unveiled",
+        "D": "trusted"
+      },
+      "answer": "C",
+      "deleted": false,
+      "explanation": {
+        "en": "Answer C: 'unveiled' — 'Conceal' means to hide. Its opposite is 'unveil' (reveal, make known).",
+        "ml": "ഉത്തരം C: 'unveiled' — 'Conceal' = ഒളിപ്പിക്കുക. വിപരീതം 'unveil' (വെളിപ്പെടുത്തുക)."
+      },
+      "facts": [
+        {
+          "en": "Synonyms of conceal: hide, cover up, suppress. Antonyms: reveal, disclose, expose, unveil.",
+          "ml": "Conceal-ന്റെ സമാനപദങ്ങൾ: hide, cover up, suppress. വിപരീതങ്ങൾ: reveal, disclose, expose, unveil."
+        },
+        {
+          "en": "Deny = say something is not true; not the opposite of conceal.",
+          "ml": "Deny = നിഷേധിക്കുക; conceal-ന്റെ വിപരീതമല്ല."
+        }
+      ],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "065-2025-M-A-069",
+      "number": 69,
+      "topic": "English Grammar – Word Order",
+      "question_ml": "Choose the correct word order and mark your answer in the response sheet.\npark/the/to/went/children/the/yesterday.",
+      "options": {
+        "A": "The children went to the park yesterday.",
+        "B": "The children went Yesterday to the park.",
+        "C": "To the park the children went yesterday.",
+        "D": "To the park yesterday the children went."
+      },
+      "answer": "A",
+      "deleted": false,
+      "explanation": {
+        "en": "Normal English order is Subject + Verb + Place + Time: 'The children went to the park yesterday.'",
+        "ml": "സാധാരണ ഇംഗ്ലീഷ് ക്രമം: Subject + Verb + Place + Time: 'The children went to the park yesterday.'"
+      },
+      "facts": [
+        {
+          "en": "Options C and D are inverted for emphasis or poetry, not the standard order; B puts time before place.",
+          "ml": "C, D കാവ്യാത്മകമായ വിപരീതക്രമം; B സ്ഥലത്തിനു മുൻപ് സമയം വെക്കുന്നു."
+        }
+      ],
+      "memory_tip": {
+        "en": "Remember 'P before T': Place before Time.",
+        "ml": "'P before T': Place കഴിഞ്ഞ് Time."
+      },
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "065-2025-M-A-070",
+      "number": 70,
+      "topic": "English Grammar – Reported Speech",
+      "question_ml": "Convert the reported speech and mark your answer in the response sheet.\nShe said, “I met him yesterday”.",
+      "options": {
+        "A": "She said she met him yesterday.",
+        "B": "She said that she had met him the previous day.",
+        "C": "She said she has met him yesterday.",
+        "D": "She said that she met him the previous day."
+      },
+      "answer": "B",
+      "deleted": false,
+      "explanation": {
+        "en": "Answer B: 'She said that she had met him the previous day.' — With a past reporting verb ('said'), the simple past 'met' becomes past perfect 'had met', and 'yesterday' becomes 'the previous day' (or 'the day before').",
+        "ml": "ഉത്തരം B: 'She said that she had met him the previous day.' — Reporting verb ഭൂതകാലത്തിലായതിനാൽ ('said') 'met' → 'had met'; 'yesterday' → 'the previous day'."
+      },
+      "facts": [
+        {
+          "en": "Other changes: today → that day, tomorrow → the next day, now → then, here → there, this → that.",
+          "ml": "മറ്റു മാറ്റങ്ങൾ: today → that day, tomorrow → the next day, now → then, here → there, this → that."
+        }
+      ],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "065-2025-M-A-071",
+      "number": 71,
+      "topic": "Malayalam Grammar – Sandhi",
+      "question_ml": "വസന്തർത്തു എന്ന പദം ശരിയായി പിരിച്ചെഴുതുന്നതെങ്ങിനെ?",
+      "options": {
+        "A": "വസന്ത + അർത്തു",
+        "B": "വസന്ത + ഋതു",
+        "C": "വസന്ത + ഇർത്തു",
+        "D": "വസന്ത + ആർത്തു"
+      },
+      "answer": "B",
+      "deleted": false,
+      "explanation": {
+        "en": "വസന്തർത്തു = വസന്ത + ഋതു. In Sanskrit sandhi, അ + ഋ becomes 'അർ' (guna sandhi), so വസന്ത + ഋതു → വസന്തർതു/വസന്തർത്തു.",
+        "ml": "വസന്തർത്തു = വസന്ത + ഋതു. സംസ്കൃതസന്ധിയിൽ അ + ഋ ചേർന്ന് 'അർ' ആകുന്നു (ഗുണസന്ധി)."
+      },
+      "facts": [
+        {
+          "en": "Similar: ഗ്രീഷ്മ + ഋതു = ഗ്രീഷ്മർത്തു; മഹാ + ഋഷി = മഹർഷി; ദേവ + ഋഷി = ദേവർഷി.",
+          "ml": "സമാനം: ഗ്രീഷ്മ + ഋതു = ഗ്രീഷ്മർത്തു; മഹാ + ഋഷി = മഹർഷി; ദേവ + ഋഷി = ദേവർഷി."
+        }
+      ],
+      "memory_tip": {
+        "en": "അ/ആ + ഋ = അർ: think of മഹർഷി.",
+        "ml": "അ/ആ + ഋ = അർ: മഹർഷി ഓർക്കുക."
+      },
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "065-2025-M-A-072",
+      "number": 72,
+      "topic": "Malayalam Grammar – Correct Usage",
+      "question_ml": "ചുവടെ ചേർത്തിരിക്കുന്നവയിൽ ശരിയായ പ്രയോഗമേത്?",
+      "options": {
+        "A": "പാടി പാടി",
+        "B": "കാണെ കാണെ",
+        "C": "നോക്കി നോക്കി",
+        "D": "പോക പോകെ"
+      },
+      "answer": "C",
+      "deleted": false,
+      "explanation": {
+        "en": "In a repeated verb form (ദ്വിരുക്തി), a hard consonant (ഖരം) at the start of the second word is doubled: പാടിപ്പാടി, കാണെക്കാണെ, പോകെപ്പോകെ. നോക്കി starts with ന (a nasal), which is not doubled, so 'നോക്കി നോക്കി' needs no change.",
+        "ml": "ആവർത്തിക്കുന്ന പദങ്ങളിൽ (ദ്വിരുക്തി) രണ്ടാം പദം ഖരാക്ഷരത്തിൽ തുടങ്ങിയാൽ ഇരട്ടിക്കും: പാടിപ്പാടി, കാണെക്കാണെ, പോകെപ്പോകെ. 'നോക്കി' തുടങ്ങുന്നത് അനുനാസികമായ ന-യിൽ ആയതിനാൽ ഇരട്ടിപ്പില്ല; 'നോക്കി നോക്കി' ശരി."
+      },
+      "facts": [
+        {
+          "en": "Option D also misspells the first word: the correct form is പോകെപ്പോകെ.",
+          "ml": "D-യിൽ ആദ്യപദവും തെറ്റാണ്; ശരിയായ രൂപം പോകെപ്പോകെ."
+        }
+      ],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "065-2025-M-A-073",
+      "number": 73,
+      "topic": "Malayalam Grammar – Sandhi",
+      "question_ml": "സമൃദ്ധി എന്ന പദം പിരിച്ചെഴുതുന്നതെങ്ങിനെ?",
+      "options": {
+        "A": "സ + ഋദ്ധി",
+        "B": "സ + മൃദ്ധി",
+        "C": "സം + വൃദ്ധി",
+        "D": "സം + ഋദ്ധി"
+      },
+      "answer": "D",
+      "deleted": false,
+      "explanation": {
+        "en": "സമൃദ്ധി = സം + ഋദ്ധി. The anusvara of 'സം' becomes 'മ്' before the vowel ഋ, giving സമൃദ്ധി. ഋദ്ധി means prosperity/growth.",
+        "ml": "സമൃദ്ധി = സം + ഋദ്ധി. സ്വരത്തിനു മുന്നിൽ 'സം'-ലെ അനുസ്വാരം 'മ്' ആയി മാറി സമൃദ്ധി ആകുന്നു. ഋദ്ധി = അഭിവൃദ്ധി."
+      },
+      "facts": [
+        {
+          "en": "Similar: സം + ആചാരം = സമാചാരം; സം + ഉദായം = സമുദായം.",
+          "ml": "സമാനം: സം + ആചാരം = സമാചാരം; സം + ഉദായം = സമുദായം."
+        }
+      ],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "065-2025-M-A-074",
+      "number": 74,
+      "topic": "Malayalam Grammar – Correct Usage",
+      "question_ml": "ചുവടെ ചേർത്തിരിക്കുന്നവയിൽ തെറ്റായ പ്രയോഗമേത്?",
+      "options": {
+        "A": "പഴുത്ത ചക്ക",
+        "B": "പച്ചച്ചക്ക",
+        "C": "വറുത്തച്ചക്ക",
+        "D": "കൈതച്ചക്ക"
+      },
+      "answer": "C",
+      "deleted": false,
+      "explanation": {
+        "en": "വറുത്ത is a പേരെച്ചം (relative participle). A hard consonant is not doubled after a പേരെച്ചം, so the correct form is 'വറുത്ത ചക്ക', as in 'പഴുത്ത ചക്ക'. പച്ചച്ചക്ക and കൈതച്ചക്ക are compound nouns where doubling is correct.",
+        "ml": "'വറുത്ത' പേരെച്ചമാണ്. പേരെച്ചത്തിനു ശേഷം ഖരം ഇരട്ടിക്കില്ല; അതിനാൽ 'വറുത്ത ചക്ക' ആണ് ശരി ('പഴുത്ത ചക്ക' പോലെ). പച്ചച്ചക്ക, കൈതച്ചക്ക എന്നിവ സമാസപദങ്ങളായതിനാൽ ഇരട്ടിപ്പ് ശരി."
+      },
+      "facts": [
+        {
+          "en": "Same rule: ഉണങ്ങിയ കമ്പ്, വന്ന കാര്യം (no doubling after പേരെച്ചം).",
+          "ml": "ഇതേ നിയമം: ഉണങ്ങിയ കമ്പ്, വന്ന കാര്യം (പേരെച്ചത്തിനു ശേഷം ഇരട്ടിപ്പില്ല)."
+        }
+      ],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "065-2025-M-A-075",
+      "number": 75,
+      "topic": "Malayalam Vocabulary – Synonyms",
+      "question_ml": "കാറ്റ് എന്നർത്ഥം വരാത്ത പദമേത്?",
+      "options": {
+        "A": "അനലൻ",
+        "B": "അനിലൻ",
+        "C": "പവനൻ",
+        "D": "സദാഗതി"
+      },
+      "answer": "A",
+      "deleted": false,
+      "explanation": {
+        "en": "അനലൻ means fire (അഗ്നി). അനിലൻ, പവനൻ and സദാഗതി all mean wind.",
+        "ml": "അനലൻ = അഗ്നി. അനിലൻ, പവനൻ, സദാഗതി എന്നിവ കാറ്റിന്റെ പര്യായങ്ങൾ."
+      },
+      "facts": [
+        {
+          "en": "Other words for wind: വായു, മാരുതൻ, സമീരണൻ, ഗന്ധവാഹൻ, പ്രഭഞ്ജനൻ.",
+          "ml": "കാറ്റിന്റെ മറ്റു പര്യായങ്ങൾ: വായു, മാരുതൻ, സമീരണൻ, ഗന്ധവാഹൻ, പ്രഭഞ്ജനൻ."
+        },
+        {
+          "en": "Other words for fire: അഗ്നി, പാവകൻ, വഹ്നി, ദഹനൻ.",
+          "ml": "അഗ്നിയുടെ പര്യായങ്ങൾ: അനലൻ, പാവകൻ, വഹ്നി, ദഹനൻ."
+        }
+      ],
+      "memory_tip": {
+        "en": "അനലൻ (fire) vs അനിലൻ (wind): the 'ി' makes it wind.",
+        "ml": "അനലൻ = തീ, അനിലൻ = കാറ്റ്; 'ി' വന്നാൽ കാറ്റ്."
+      },
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "065-2025-M-A-076",
+      "number": 76,
+      "topic": "Malayalam Vocabulary – Word Pairs",
+      "question_ml": "വേറിട്ട പദജോടി ഏത്?",
+      "options": {
+        "A": "ഇരിക്കണം - ഇരിയ്ക്കണം",
+        "B": "വിലക്ക് - വിലയ്ക്ക്",
+        "C": "കടക്കൽ - കടയ്ക്കൽ",
+        "D": "വടക്ക് - വടയ്ക്ക്"
+      },
+      "answer": "A",
+      "deleted": false,
+      "explanation": {
+        "en": "ഇരിക്കണം and ഇരിയ്ക്കണം are two spellings of the same word with the same meaning. In the other pairs the two words have different meanings, so pair A is the odd one.",
+        "ml": "ഇരിക്കണം, ഇരിയ്ക്കണം ഒരേ പദത്തിന്റെ രണ്ട് എഴുത്തുരൂപങ്ങൾ മാത്രം; അർത്ഥം ഒന്ന്. മറ്റു ജോടികളിൽ രണ്ടു പദങ്ങൾക്കും വ്യത്യസ്ത അർത്ഥമാണ്."
+      },
+      "facts": [
+        {
+          "en": "വിലക്ക് = ban; വിലയ്ക്ക് = for a price.",
+          "ml": "വിലക്ക് = നിരോധനം; വിലയ്ക്ക് = വില കൊടുത്ത്."
+        },
+        {
+          "en": "കടക്കൽ = crossing; കടയ്ക്കൽ = at the base (of a tree).",
+          "ml": "കടക്കൽ = കടന്നുപോകൽ; കടയ്ക്കൽ = ചുവട്ടിൽ."
+        },
+        {
+          "en": "വടക്ക് = north; വടയ്ക്ക് = to/for the vada.",
+          "ml": "വടക്ക് = ദിക്ക്; വടയ്ക്ക് = വടയ്ക്കുവേണ്ടി."
+        }
+      ],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "065-2025-M-A-077",
+      "number": 77,
+      "topic": "Malayalam Grammar – Spelling",
+      "question_ml": "തെറ്റായ പദമേത്?",
+      "options": {
+        "A": "ചെലവ്",
+        "B": "പ്രദിക്ഷണം",
+        "C": "പ്രവൃത്തി",
+        "D": "ചെമപ്പ്"
+      },
+      "answer": "B",
+      "deleted": false,
+      "explanation": {
+        "en": "The correct spelling is പ്രദക്ഷിണം (circumambulation). ചെലവ്, പ്രവൃത്തി and ചെമപ്പ് are correct.",
+        "ml": "ശരിയായ രൂപം പ്രദക്ഷിണം. ചെലവ്, പ്രവൃത്തി, ചെമപ്പ് എന്നിവ ശരി."
+      },
+      "facts": [
+        {
+          "en": "പ്രവൃത്തി = action/work; പ്രവർത്തി is wrong.",
+          "ml": "പ്രവൃത്തി ശരി; 'പ്രവർത്തി' തെറ്റ്."
+        },
+        {
+          "en": "Both ചെമപ്പ് and ചുവപ്പ് are accepted.",
+          "ml": "ചെമപ്പ്, ചുവപ്പ് രണ്ടും ശരി."
+        }
+      ],
+      "memory_tip": {
+        "en": "പ്രദക്ഷിണം comes from 'ദക്ഷിണം' (right side): you keep the deity on your right.",
+        "ml": "പ്രദക്ഷിണം 'ദക്ഷിണം' (വലതുവശം) എന്നതിൽ നിന്ന്: ദേവനെ വലതുവശത്താക്കി ചുറ്റുന്നു."
+      },
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "065-2025-M-A-078",
+      "number": 78,
+      "topic": "Malayalam Grammar – Correct Usage",
+      "question_ml": "ശരിയായ പ്രയോഗമേത്?",
+      "options": {
+        "A": "ദൈനം ദിനാവശ്യം",
+        "B": "വീണ്ടും പുനരാലോചന",
+        "C": "അജഗജാന്തര വ്യത്യാസം",
+        "D": "ഇടതൂർന്ന നിബിഡവനം"
+      },
+      "answer": "A",
+      "deleted": false,
+      "explanation": {
+        "en": "ദൈനംദിനാവശ്യം (daily need) is correct. The others repeat the same idea twice (പുനരുക്തി): പുന = again, so 'വീണ്ടും പുനരാലോചന' is redundant; അജഗജാന്തരം already means a huge difference; നിബിഡം already means dense (ഇടതൂർന്ന).",
+        "ml": "ദൈനംദിനാവശ്യം ശരി. മറ്റുള്ളവയിൽ ഒരേ ആശയം രണ്ടുതവണ (പുനരുക്തി): 'പുനർ' = വീണ്ടും; 'അജഗജാന്തരം' = വലിയ വ്യത്യാസം; 'നിബിഡം' = ഇടതൂർന്ന."
+      },
+      "facts": [
+        {
+          "en": "Correct forms: പുനരാലോചന, അജഗജാന്തരം, നിബിഡവനം / ഇടതൂർന്ന വനം.",
+          "ml": "ശരിയായ രൂപങ്ങൾ: പുനരാലോചന, അജഗജാന്തരം, നിബിഡവനം / ഇടതൂർന്ന വനം."
+        }
+      ],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "065-2025-M-A-079",
+      "number": 79,
+      "topic": "Malayalam Grammar – Spelling",
+      "question_ml": "ശരിയായ പദമേത്?",
+      "options": {
+        "A": "പീഢനം",
+        "B": "ഹാർദ്ദവം",
+        "C": "അടിമത്ത്വം",
+        "D": "യാദൃച്ഛികം"
+      },
+      "answer": "D",
+      "deleted": false,
+      "explanation": {
+        "en": "യാദൃച്ഛികം (accidental, by chance) is the correct spelling. The others are wrong forms: പീഢനം → പീഡനം; അടിമത്ത്വം → അടിമത്തം.",
+        "ml": "യാദൃച്ഛികം ശരി. മറ്റുള്ളവ തെറ്റ്: പീഢനം → പീഡനം; അടിമത്ത്വം → അടിമത്തം."
+      },
+      "facts": [
+        {
+          "en": "Common errors: യാദൃശ്ചികം (wrong) → യാദൃച്ഛികം (right).",
+          "ml": "സാധാരണ തെറ്റ്: യാദൃശ്ചികം (തെറ്റ്) → യാദൃച്ഛികം (ശരി)."
+        },
+        {
+          "en": "Words ending in -ത്വം come from Sanskrit nouns (ലഘുത്വം, മഹത്ത്വം); native words take -ത്തം (അടിമത്തം, പൊട്ടത്തം).",
+          "ml": "-ത്വം സംസ്കൃതപദങ്ങൾക്ക് (ലഘുത്വം, മഹത്ത്വം); തനി മലയാളപദങ്ങൾക്ക് -ത്തം (അടിമത്തം, പൊട്ടത്തം)."
+        }
+      ],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "065-2025-M-A-080",
+      "number": 80,
+      "topic": "Malayalam Vocabulary – Loan Words",
+      "question_ml": "ചുവടെ ചേർത്തിരിക്കുന്നവയിൽ പരകീയമല്ലാത്ത മലയാള പദമേത്?",
+      "options": {
+        "A": "കടലാസ്",
+        "B": "ആറ്റം",
+        "C": "ഋഷഭം",
+        "D": "കടൽ"
+      },
+      "answer": "D",
+      "deleted": false,
+      "explanation": {
+        "en": "കടൽ (sea) is a native Dravidian Malayalam word. The others are borrowed: കടലാസ് (from Arabic/Persian qirtas), ആറ്റം (English 'atom'), ഋഷഭം (Sanskrit).",
+        "ml": "കടൽ തനി ദ്രാവിഡ മലയാളപദം. മറ്റുള്ളവ കടംകൊണ്ടവ: കടലാസ് (അറബി/പേർഷ്യൻ), ആറ്റം (ഇംഗ്ലീഷ്), ഋഷഭം (സംസ്കൃതം)."
+      },
+      "facts": [
+        {
+          "en": "Other loan words in Malayalam: ജില്ല, താലൂക്ക്, വക്കീൽ, ഹർജി (Arabic/Persian); കസേര (Portuguese).",
+          "ml": "മലയാളത്തിലെ മറ്റു കടംവാക്കുകൾ: ജില്ല, താലൂക്ക്, വക്കീൽ, ഹർജി (അറബി/പേർഷ്യൻ); കസേര (പോർച്ചുഗീസ്)."
+        }
+      ],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "065-2025-M-A-081",
+      "number": 81,
+      "topic": "Malayalam Vocabulary – One Word Substitution",
+      "question_ml": "ഭൂമിയെ സംബന്ധിച്ചത് എന്നർത്ഥം വരുന്ന ഒറ്റപ്പദമേത്?",
+      "options": {
+        "A": "ഭൗമികം",
+        "B": "ഭൗമം",
+        "C": "ഭൂമികം",
+        "D": "ഭൂസ്വം"
+      },
+      "answer": null,
+      "deleted": true,
+      "explanation": {
+        "en": "PSC deleted this question, most likely because both ഭൗമം and ഭൗമികം are used for 'relating to the earth', so two options could be correct. ഭൗമം (from ഭൂമി + അ, vowel strengthened) is the standard Sanskrit derivative; ഭൗമികം is also widely used.",
+        "ml": "PSC ഈ ചോദ്യം ഒഴിവാക്കി. 'ഭൂമിയെ സംബന്ധിച്ചത്' എന്നതിന് ഭൗമം, ഭൗമികം രണ്ടും ഉപയോഗത്തിലുള്ളതിനാൽ രണ്ട് ഉത്തരങ്ങൾ ശരിയാകാം എന്നതാവാം കാരണം. ഭൗമം സംസ്കൃതത്തിലെ തദ്ധിതരൂപമാണ്; ഭൗമികവും വ്യാപകമായി ഉപയോഗിക്കുന്നു."
+      },
+      "facts": [
+        {
+          "en": "Similar derivatives: ശരീരം → ശാരീരികം; മനസ്സ് → മാനസികം; ലോകം → ലൗകികം.",
+          "ml": "സമാനം: ശരീരം → ശാരീരികം; മനസ്സ് → മാനസികം; ലോകം → ലൗകികം."
+        }
+      ],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "065-2025-M-A-082",
+      "number": 82,
+      "topic": "Malayalam Vocabulary – Meaning",
+      "question_ml": "കില്ലില്ലയേ ഭ്രമരവര്യനെ നീ വരിച്ചു\nതെല്ലെങ്കിലും ശലഭമേനിയെ മാനിയാതെ-\n- ഈ വരികളിൽ വണ്ട് എന്നർത്ഥം വരുന്ന പദമേത്?",
+      "options": {
+        "A": "കില്ല്",
+        "B": "ശലഭം",
+        "C": "വര്യൻ",
+        "D": "ഭ്രമരം"
+      },
+      "answer": "D",
+      "deleted": false,
+      "explanation": {
+        "en": "ഭ്രമരം means the bee (വണ്ട്). In 'ഭ്രമരവര്യൻ', ഭ്രമരം = bee and വര്യൻ = the best one.",
+        "ml": "ഭ്രമരം = വണ്ട്. 'ഭ്രമരവര്യൻ' = വണ്ടുകളിൽ ശ്രേഷ്ഠൻ (വര്യൻ = ശ്രേഷ്ഠൻ)."
+      },
+      "facts": [
+        {
+          "en": "ശലഭം = moth/butterfly (പാറ്റ, പൂമ്പാറ്റ).",
+          "ml": "ശലഭം = പാറ്റ / പൂമ്പാറ്റ."
+        },
+        {
+          "en": "കില്ല് = doubt; 'കില്ലില്ല' = without doubt.",
+          "ml": "കില്ല് = സംശയം; 'കില്ലില്ല' = സംശയമില്ല."
+        },
+        {
+          "en": "Other words for bee: ഷട്പദം, മധുപൻ, അളി, ഭൃംഗം.",
+          "ml": "വണ്ടിന്റെ പര്യായങ്ങൾ: ഷട്പദം, മധുപൻ, അളി, ഭൃംഗം."
+        }
+      ],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "065-2025-M-A-083",
+      "number": 83,
+      "topic": "Malayalam Vocabulary – Antonyms",
+      "question_ml": "പുരോഗതി എന്ന പദത്തിന്റെ ഏറ്റവും അനുയോജ്യമായ വിപരീത പദമേത്?",
+      "options": {
+        "A": "പരഗതി",
+        "B": "ഊർദ്ധ്വഗതി",
+        "C": "അധോഗതി",
+        "D": "പശ്ചാത്ഗതി"
+      },
+      "answer": "D",
+      "deleted": false,
+      "explanation": {
+        "en": "പുരോ = forward, so പുരോഗതി = moving forward. Its exact opposite is പശ്ചാത്ഗതി (moving backward; പശ്ചാത് = behind).",
+        "ml": "പുരോ = മുന്നോട്ട്; പുരോഗതി = മുന്നോട്ടുള്ള ഗതി. നേർവിപരീതം പശ്ചാത്ഗതി (പിന്നോട്ടുള്ള ഗതി; പശ്ചാത് = പിന്നിൽ)."
+      },
+      "facts": [
+        {
+          "en": "ഊർദ്ധ്വഗതി = upward movement; its opposite is അധോഗതി (downward movement/decline).",
+          "ml": "ഊർദ്ധ്വഗതി = മുകളിലേക്കുള്ള ഗതി; വിപരീതം അധോഗതി."
+        },
+        {
+          "en": "In sandhi, പശ്ചാത് + ഗതി is usually written പശ്ചാദ്ഗതി.",
+          "ml": "സന്ധിപ്രകാരം പശ്ചാത് + ഗതി സാധാരണ 'പശ്ചാദ്ഗതി' എന്ന് എഴുതുന്നു."
+        }
+      ],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "065-2025-M-A-084",
+      "number": 84,
+      "topic": "Malayalam Vocabulary – One Word Substitution",
+      "question_ml": "അറിയാനുള്ള ആഗ്രഹം എന്ന അർത്ഥത്തിൽ പ്രയോഗിക്കുന്ന പദമേത്?",
+      "options": {
+        "A": "ജിജ്ഞാസു",
+        "B": "ജിജ്ഞാസ",
+        "C": "ജിജ്ഞാലു",
+        "D": "ജിജ്ഞാനം"
+      },
+      "answer": "B",
+      "deleted": false,
+      "explanation": {
+        "en": "ജിജ്ഞാസ = the desire to know (curiosity).",
+        "ml": "ജിജ്ഞാസ = അറിയാനുള്ള ആഗ്രഹം."
+      },
+      "facts": [
+        {
+          "en": "ജിജ്ഞാസു = a person who wants to know.",
+          "ml": "ജിജ്ഞാസു = അറിയാൻ ആഗ്രഹമുള്ളയാൾ."
+        },
+        {
+          "en": "Pattern: പിപാസ (desire to drink) / പിപാസു; ബുഭുക്ഷ (desire to eat) / ബുഭുക്ഷു; മുമുക്ഷ / മുമുക്ഷു.",
+          "ml": "സമാനം: പിപാസ / പിപാസു; ബുഭുക്ഷ / ബുഭുക്ഷു; മുമുക്ഷ / മുമുക്ഷു."
+        }
+      ],
+      "memory_tip": {
+        "en": "-സ = the desire; -സു = the person with the desire.",
+        "ml": "-സ = ആഗ്രഹം; -സു = ആഗ്രഹമുള്ളയാൾ."
+      },
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "065-2025-M-A-085",
+      "number": 85,
+      "topic": "Malayalam Vocabulary – One Word Substitution",
+      "question_ml": "ജനനം മുതൽ മരണം വരെ എന്ന അർത്ഥത്തിൽ പ്രയോഗിക്കുന്ന ഒറ്റപ്പദം",
+      "options": {
+        "A": "ആജന്മം",
+        "B": "ആജീവനാന്തം",
+        "C": "ആജീവനാംശം",
+        "D": "ആജന്മാന്തരം"
+      },
+      "answer": "B",
+      "deleted": false,
+      "explanation": {
+        "en": "ആജീവനാന്തം = till the end of life, i.e. throughout one's life from birth to death.",
+        "ml": "ആജീവനാന്തം = ജീവിതാവസാനം വരെ; ജനനം മുതൽ മരണം വരെ."
+      },
+      "facts": [
+        {
+          "en": "ആജന്മം = from birth (lifelong).",
+          "ml": "ആജന്മം = ജന്മം മുതൽ."
+        },
+        {
+          "en": "ജീവനാംശം = maintenance/alimony.",
+          "ml": "ജീവനാംശം = ജീവിതച്ചെലവിനുള്ള വിഹിതം."
+        }
+      ],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "065-2025-M-A-086",
+      "number": 86,
+      "topic": "Malayalam Grammar – Gender",
+      "question_ml": "വിദ്വാൻ എന്ന പദത്തിന്റെ സ്ത്രീലിംഗ പദമേത്?",
+      "options": {
+        "A": "വിദ്വവതി",
+        "B": "വിദൂഷിണി",
+        "C": "വിദുഷി",
+        "D": "വിദ്വി"
+      },
+      "answer": "C",
+      "deleted": false,
+      "explanation": {
+        "en": "The feminine of വിദ്വാൻ (a learned man) is വിദുഷി.",
+        "ml": "വിദ്വാൻ എന്നതിന്റെ സ്ത്രീലിംഗം വിദുഷി."
+      },
+      "facts": [
+        {
+          "en": "Other pairs: ശ്രീമാൻ – ശ്രീമതി; ധനവാൻ – ധനവതി; യുവാവ് – യുവതി; കവി – കവയിത്രി.",
+          "ml": "മറ്റു ജോടികൾ: ശ്രീമാൻ – ശ്രീമതി; ധനവാൻ – ധനവതി; യുവാവ് – യുവതി; കവി – കവയിത്രി."
+        },
+        {
+          "en": "വിദൂഷകൻ (jester) is a different word.",
+          "ml": "വിദൂഷകൻ (കോമാളി) വേറൊരു പദമാണ്."
+        }
+      ],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "065-2025-M-A-087",
+      "number": 87,
+      "topic": "Malayalam Grammar – Number",
+      "question_ml": "ചുവടെ ചേർത്തിരിക്കുന്നവയിൽ ബഹുവചനാർത്ഥമില്ലാത്തതേത്?",
+      "options": {
+        "A": "സ്വാമിമാർ",
+        "B": "പുലികൾ",
+        "C": "അവർകൾ",
+        "D": "നോട്ടങ്ങൾ"
+      },
+      "answer": "C",
+      "deleted": false,
+      "explanation": {
+        "en": "അവർകൾ is a പൂജകബഹുവചനം: the plural form is used to show respect to a single person (e.g. 'ഗുരു അവർകൾ'), so it has no plural meaning.",
+        "ml": "അവർകൾ പൂജകബഹുവചനമാണ്: ഒരാളെ ബഹുമാനിക്കാൻ ബഹുവചനരൂപം ഉപയോഗിക്കുന്നു; ബഹുവചനാർത്ഥമില്ല."
+      },
+      "facts": [
+        {
+          "en": "Another പൂജകബഹുവചനം example: 'ഗുരുക്കൾ' used for a single teacher.",
+          "ml": "മറ്റൊരു ഉദാഹരണം: ഒരാളെ ഉദ്ദേശിച്ച് 'ഗുരുക്കൾ'."
+        },
+        {
+          "en": "സ്വാമിമാർ is സലിംഗബഹുവചനം (masculine plural); പുലികൾ and നോട്ടങ്ങൾ are നപുംസക/common plurals.",
+          "ml": "സ്വാമിമാർ സലിംഗബഹുവചനം; പുലികൾ, നോട്ടങ്ങൾ സാധാരണ ബഹുവചനങ്ങൾ."
+        }
+      ],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "065-2025-M-A-088",
+      "number": 88,
+      "topic": "Malayalam Vocabulary – Synonyms",
+      "question_ml": "ജലം എന്നർത്ഥം വരുന്ന പദമേത്?",
+      "options": {
+        "A": "വനം",
+        "B": "കുമുദം",
+        "C": "നീരജം",
+        "D": "ഗദം"
+      },
+      "answer": "A",
+      "deleted": false,
+      "explanation": {
+        "en": "In Sanskrit, വനം also means water; it is listed among the synonyms of ജലം (അംബു, തോയം, സലിലം, വനം…).",
+        "ml": "സംസ്കൃതത്തിൽ 'വനം' എന്നതിന് ജലം എന്നും അർത്ഥമുണ്ട്; ജലത്തിന്റെ പര്യായങ്ങളിൽ (അംബു, തോയം, സലിലം, വനം…) പെടുന്നു."
+      },
+      "facts": [
+        {
+          "en": "കുമുദം = white water lily (ആമ്പൽ).",
+          "ml": "കുമുദം = ആമ്പൽ."
+        },
+        {
+          "en": "നീരജം = lotus (born in water).",
+          "ml": "നീരജം = താമര (ജലത്തിൽ ജനിച്ചത്)."
+        },
+        {
+          "en": "Other words for water: നീര്, അംബു, തോയം, സലിലം, പയസ്സ്, ഉദകം.",
+          "ml": "ജലത്തിന്റെ മറ്റു പര്യായങ്ങൾ: നീര്, അംബു, തോയം, സലിലം, പയസ്സ്, ഉദകം."
+        }
+      ],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "065-2025-M-A-089",
+      "number": 89,
+      "topic": "Malayalam – Comprehension",
+      "question_ml": "‘ആധുനികതയ്ക്കുശേഷം അതിന്റെ തന്നെ പ്രവണതകളെ നിലനിർത്തിക്കൊണ്ട് ഉത്തരാധുനികമായതു കണ്ടെത്താൻ ശ്രമിക്കുന്ന സാഹിത്യപഠനമേഖലയിൽ ഘടനാവാദികൾ തുറന്നിട്ട പരിഷ്കാര നടപടികൾ എന്നും പ്രസക്തമാണ്’\nഈ വാക്യത്തിലെ പ്രധാന ആശയം എന്താണ്?",
+      "options": {
+        "A": "ആധുനികതയ്ക്കുശേഷം പഠനമേഖലയിൽ പരിഷ്കാരങ്ങൾ വന്നു",
+        "B": "ആധുനികതയ്ക്കുശേഷം ഉത്തരാധുനിക സാഹിത്യ പ്രവണതകൾ പ്രസക്തമായി",
+        "C": "ഉത്തരാധുനികമായത് കണ്ടെത്താൻ ശ്രമിക്കുന്നതാണ് പരിഷ്കാരം",
+        "D": "സാഹിത്യപഠനമേഖലയിൽ ഘടനാവാദികളുടെ പരിഷ്കാര നടപടികൾ പ്രസക്തമാണ്"
+      },
+      "answer": "D",
+      "deleted": false,
+      "explanation": {
+        "en": "The main clause of the sentence is 'ഘടനാവാദികൾ തുറന്നിട്ട പരിഷ്കാര നടപടികൾ എന്നും പ്രസക്തമാണ്'; everything before it only describes the field of literary study. So the main idea is that the structuralists' reforms in literary study remain relevant.",
+        "ml": "വാക്യത്തിലെ പ്രധാന ഭാഗം 'ഘടനാവാദികൾ തുറന്നിട്ട പരിഷ്കാര നടപടികൾ എന്നും പ്രസക്തമാണ്' ആണ്; മുൻഭാഗം സാഹിത്യപഠനമേഖലയെ വിശേഷിപ്പിക്കുന്നു മാത്രം."
+      },
+      "facts": [
+        {
+          "en": "To find the main idea, locate the final verb (പ്രസക്തമാണ്) and its subject (പരിഷ്കാര നടപടികൾ).",
+          "ml": "പ്രധാന ആശയം കണ്ടെത്താൻ അന്ത്യക്രിയയും (പ്രസക്തമാണ്) അതിന്റെ കർത്താവും (പരിഷ്കാര നടപടികൾ) കണ്ടെത്തുക."
+        }
+      ],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "065-2025-M-A-090",
+      "number": 90,
+      "topic": "Malayalam Grammar – Samasam",
+      "question_ml": "ആവിഷ്കാര സ്വാതന്ത്ര്യം എന്ന പദം ശരിയായി വിഗ്രഹിക്കുന്നതെങ്ങിനെ?",
+      "options": {
+        "A": "ആവിഷ്കാരമാകുന്ന സ്വാതന്ത്ര്യം",
+        "B": "ആവിഷ്കാരത്തിനുള്ള സ്വാതന്ത്ര്യം",
+        "C": "ആവിഷ്കാരവും സ്വാതന്ത്ര്യവും",
+        "D": "ആവിഷ്കാരമോ സ്വാതന്ത്ര്യമോ"
+      },
+      "answer": "B",
+      "deleted": false,
+      "explanation": {
+        "en": "ആവിഷ്കാരസ്വാതന്ത്ര്യം = ആവിഷ്കാരത്തിനുള്ള സ്വാതന്ത്ര്യം (freedom of expression). The dative (-ക്ക്/-ന്) case relation makes it a തത്പുരുഷ സമാസം.",
+        "ml": "ആവിഷ്കാരസ്വാതന്ത്ര്യം = ആവിഷ്കാരത്തിനുള്ള സ്വാതന്ത്ര്യം. ഉദ്ദേശികാ വിഭക്തിബന്ധമുള്ള തത്പുരുഷ സമാസം."
+      },
+      "facts": [
+        {
+          "en": "'-ആകുന്ന' type vigraham = കർമ്മധാരയൻ/രൂപകം; '-ഉം -ഉം' = ദ്വന്ദ്വസമാസം.",
+          "ml": "'ആകുന്ന' വിഗ്രഹം = കർമ്മധാരയൻ/രൂപകം; '-ഉം -ഉം' = ദ്വന്ദ്വസമാസം."
+        }
+      ],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "065-2025-M-A-091",
+      "number": 91,
+      "topic": "Malayalam Vocabulary – Meaning",
+      "question_ml": "‘ഞായറോടൊപ്പമുണർന്നു ഞാൻ’ - ഈ വരികളിലെ ഞായർ എന്ന പദത്തിനർത്ഥം",
+      "options": {
+        "A": "സൂര്യൻ",
+        "B": "നെൽച്ചെടി",
+        "C": "പകൽ",
+        "D": "പൂക്കൾ"
+      },
+      "answer": "A",
+      "deleted": false,
+      "explanation": {
+        "en": "In old Malayalam, ഞായർ (ഞായിറ്) means the sun; 'I woke up with the sun'. Sunday (ഞായറാഴ്ച) is named after it.",
+        "ml": "പഴയ മലയാളത്തിൽ ഞായർ (ഞായിറ്) = സൂര്യൻ. 'സൂര്യനോടൊപ്പം ഞാൻ ഉണർന്നു'. ഞായറാഴ്ച എന്ന പേരും ഇതിൽ നിന്നാണ്."
+      },
+      "facts": [
+        {
+          "en": "Weekday names follow the planets: തിങ്കൾ = moon (Monday), ചൊവ്വ = Mars, ബുധൻ = Mercury, വ്യാഴം = Jupiter, വെള്ളി = Venus, ശനി = Saturn.",
+          "ml": "ആഴ്ചകളുടെ പേരുകൾ ഗ്രഹങ്ങളിൽ നിന്ന്: തിങ്കൾ = ചന്ദ്രൻ, ചൊവ്വ, ബുധൻ, വ്യാഴം, വെള്ളി (ശുക്രൻ), ശനി."
+        }
+      ],
+      "memory_tip": {
+        "en": "ഞായറാഴ്ച = Sun-day, തിങ്കളാഴ്ച = Moon-day.",
+        "ml": "ഞായറാഴ്ച = സൂര്യന്റെ ദിനം, തിങ്കളാഴ്ച = ചന്ദ്രന്റെ ദിനം."
+      },
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "065-2025-M-A-092",
+      "number": 92,
+      "topic": "Malayalam Grammar – Correct Sentence",
+      "question_ml": "ചുവടെ ചേർത്തിരിക്കുന്നവയിൽ ശരിയായ വാക്യമേത്?",
+      "options": {
+        "A": "അയാൾ എന്നും വൈകുന്നേരം പതിവായി ലൈബ്രറിയിൽ പോകാറുണ്ടായിരുന്നു",
+        "B": "പെട്ടന്നുണ്ടായ ആകസ്മിക സംഭവം കൊണ്ടാണ് ലഹള പൊട്ടിപ്പുറപ്പെട്ടത്",
+        "C": "മന്ത്രി ഇന്നും ഇന്നലെ കളക്ടറും അപകടസ്ഥലം സന്ദർശിച്ചു",
+        "D": "രക്ഷാകർത്താക്കൾ അയാളെ വിദ്യാഭ്യാസമൊന്നും ചെയ്യിച്ചില്ല"
+      },
+      "answer": "D",
+      "deleted": false,
+      "explanation": {
+        "en": "The key treats D as correct. A repeats the same idea (എന്നും, പതിവായി and -ആറുണ്ടായിരുന്നു all mean 'habitually'); B repeats it too (പെട്ടന്നുണ്ടായ = ആകസ്മിക); C wrongly joins the minister (ഇന്ന്) and the collector (ഇന്നലെ) under one past-tense verb.",
+        "ml": "ഉത്തരസൂചിക D ശരിയായി കണക്കാക്കുന്നു. A-യിൽ പുനരുക്തി (എന്നും, പതിവായി, -ആറുണ്ടായിരുന്നു); B-യിലും (പെട്ടന്നുണ്ടായ = ആകസ്മിക); C-യിൽ ഇന്ന്/ഇന്നലെ ചേർത്ത് ഒരേ ഭൂതകാലക്രിയ കൊടുത്തത് തെറ്റ്."
+      },
+      "facts": [
+        {
+          "en": "Corrections: 'അയാൾ പതിവായി വൈകുന്നേരം ലൈബ്രറിയിൽ പോകുമായിരുന്നു'; 'ആകസ്മിക സംഭവം കൊണ്ടാണ് ലഹള പൊട്ടിപ്പുറപ്പെട്ടത്'.",
+          "ml": "തിരുത്ത്: 'അയാൾ പതിവായി വൈകുന്നേരം ലൈബ്രറിയിൽ പോകുമായിരുന്നു'; 'ആകസ്മിക സംഭവം കൊണ്ടാണ് ലഹള പൊട്ടിപ്പുറപ്പെട്ടത്'."
+        }
+      ],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "065-2025-M-A-093",
+      "number": 93,
+      "topic": "Malayalam Vocabulary – Official Terms",
+      "question_ml": "No Objection Certificate എന്നതിന് സമാനമായി ഔദ്യോഗികാവശ്യത്തിന് ഉപയോഗിക്കുന്ന മലയാളപദമേത്?",
+      "options": {
+        "A": "നിരവലംബപത്രം",
+        "B": "പരിപത്രം",
+        "C": "നിരാക്ഷേപപത്രം",
+        "D": "നിരപേക്ഷാപത്രം"
+      },
+      "answer": "C",
+      "deleted": false,
+      "explanation": {
+        "en": "No Objection Certificate = നിരാക്ഷേപപത്രം (ആക്ഷേപം = objection; നിർ = without).",
+        "ml": "No Objection Certificate = നിരാക്ഷേപപത്രം (ആക്ഷേപം ഇല്ലെന്ന പത്രം)."
+      },
+      "facts": [
+        {
+          "en": "പരിപത്രം = Circular.",
+          "ml": "പരിപത്രം = Circular."
+        },
+        {
+          "en": "നിരവലംബം = destitute/without support; നിരപേക്ഷം = independent/neutral.",
+          "ml": "നിരവലംബം = ആശ്രയമില്ലാത്ത; നിരപേക്ഷം = ആശ്രയിക്കാത്ത/നിഷ്പക്ഷ."
+        }
+      ],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "065-2025-M-A-094",
+      "number": 94,
+      "topic": "Malayalam Vocabulary – Official Terms",
+      "question_ml": "അന്യത്ര സേവനം എന്നതിന് സമാനമായ ഇംഗ്ലീഷ് പദമേത്?",
+      "options": {
+        "A": "Working arrangement",
+        "B": "Deputation",
+        "C": "Duty shift",
+        "D": "Other duty"
+      },
+      "answer": "B",
+      "deleted": false,
+      "explanation": {
+        "en": "അന്യത്രസേവനം (service elsewhere) = Deputation: an employee serving in another department or organisation for a period.",
+        "ml": "അന്യത്രസേവനം = Deputation: ഒരു ജീവനക്കാരൻ നിശ്ചിതകാലം മറ്റൊരു വകുപ്പിലോ സ്ഥാപനത്തിലോ സേവനം ചെയ്യുന്നത്."
+      },
+      "facts": [
+        {
+          "en": "Working arrangement = ജോലി ക്രമീകരണം (temporary posting without formal transfer).",
+          "ml": "Working arrangement = ജോലി ക്രമീകരണം."
+        },
+        {
+          "en": "Other official terms: Circular = പരിപത്രം; Memo = കുറിപ്പ്/മെമ്മോ; Suspension = സസ്പെൻഷൻ / ജോലിയിൽ നിന്ന് മാറ്റിനിർത്തൽ.",
+          "ml": "മറ്റു ഭരണപദങ്ങൾ: Circular = പരിപത്രം; Suspension = ജോലിയിൽ നിന്ന് മാറ്റിനിർത്തൽ."
+        }
+      ],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "065-2025-M-A-095",
+      "number": 95,
+      "topic": "Malayalam – Proverbs",
+      "question_ml": "‘തീയില്ലാതെ പുകയില്ല’ - എന്ന ശൈലിയുടെ അർത്ഥം",
+      "options": {
+        "A": "കാര്യവും കാരണവും പരസ്പരാശ്രിതമാണ്",
+        "B": "കാര്യകാരണങ്ങൾക്ക് സ്വാഭാവിക നിലനിൽപ്പുണ്ട്",
+        "C": "കാരണത്തിന്റെ കാര്യവും കാര്യത്തിന്റെ കാരണവും വ്യത്യസ്തമാണ്",
+        "D": "കാര്യകാരണങ്ങൾക്ക് പ്രാചീനത്വമുണ്ട്"
+      },
+      "answer": "A",
+      "deleted": false,
+      "explanation": {
+        "en": "Smoke (the effect) cannot exist without fire (the cause): cause and effect are bound to each other. The English equivalent is 'There is no smoke without fire'.",
+        "ml": "പുക (കാര്യം) തീ (കാരണം) ഇല്ലാതെ ഉണ്ടാകില്ല; കാര്യവും കാരണവും പരസ്പരം ബന്ധപ്പെട്ടിരിക്കുന്നു. ഇംഗ്ലീഷിൽ 'There is no smoke without fire'."
+      },
+      "facts": [
+        {
+          "en": "The saying is often used to mean that a rumour usually has some basis in truth.",
+          "ml": "ഒരു കിംവദന്തിക്ക് പിന്നിൽ എന്തെങ്കിലും സത്യമുണ്ടാകും എന്ന അർത്ഥത്തിലും ഇത് പ്രയോഗിക്കുന്നു."
+        }
+      ],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "065-2025-M-A-096",
+      "number": 96,
+      "topic": "Malayalam – Proverbs",
+      "question_ml": "‘Rome was not built in a day’ എന്ന പഴഞ്ചൊല്ലുകൊണ്ട് അർത്ഥമാക്കുന്നത്",
+      "options": {
+        "A": "അതിബുദ്ധിയുള്ളവർക്ക് കഠിനപ്രയത്നം ആവശ്യമില്ല",
+        "B": "സ്ഥിരോത്സാഹിക്ക് നിരന്തരമായ പരിശീലനം ആവശ്യമില്ല",
+        "C": "നിരന്തരമായ പ്രയത്നം വിജയത്തിലെത്തിക്കും",
+        "D": "റോമാ സാമ്രാജ്യം നിർമ്മിച്ചത് ഒരു ദിവസമല്ല"
+      },
+      "answer": "C",
+      "deleted": false,
+      "explanation": {
+        "en": "The proverb means great things take time and steady effort; continuous effort leads to success. Option D is only the literal meaning.",
+        "ml": "വലിയ കാര്യങ്ങൾക്ക് സമയവും നിരന്തര പ്രയത്നവും വേണം; നിരന്തര പ്രയത്നം വിജയത്തിലെത്തിക്കും. D അക്ഷരാർത്ഥം മാത്രം."
+      },
+      "facts": [
+        {
+          "en": "A Malayalam parallel: 'നിത്യാഭ്യാസി ആനയെ എടുക്കും' (constant practice achieves the impossible).",
+          "ml": "മലയാളത്തിലെ സമാന ചൊല്ല്: 'നിത്യാഭ്യാസി ആനയെ എടുക്കും'."
+        }
+      ],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "065-2025-M-A-097",
+      "number": 97,
+      "topic": "Malayalam – Proverbs",
+      "question_ml": "‘Where there is a will there is a way’ - ഈ ചൊല്ലിന് ഏറ്റവും സമാനമായ മലയാളത്തിലെ പഴഞ്ചൊല്ലേത്?",
+      "options": {
+        "A": "ഒരുമയുണ്ടെങ്കിൽ ഉലക്കമേലും കിടക്കാം",
+        "B": "വേണമെങ്കിൽ ചക്ക വേരിലും കായ്ക്കും",
+        "C": "നിത്യാഭ്യാസി ആനയെ എടുക്കും",
+        "D": "പയ്യെത്തിന്നാൽ പനയും തിന്നാം"
+      },
+      "answer": "B",
+      "deleted": false,
+      "explanation": {
+        "en": "'വേണമെങ്കിൽ ചക്ക വേരിലും കായ്ക്കും' (if one wants, the jackfruit will grow even on the root) says that where there is a strong will, a way is found.",
+        "ml": "'വേണമെങ്കിൽ ചക്ക വേരിലും കായ്ക്കും': ആഗ്രഹമുണ്ടെങ്കിൽ വഴി തെളിയും."
+      },
+      "facts": [
+        {
+          "en": "ഒരുമയുണ്ടെങ്കിൽ ഉലക്കമേലും കിടക്കാം = unity makes hardship bearable ('Unity is strength').",
+          "ml": "ഒരുമയുണ്ടെങ്കിൽ ഉലക്കമേലും കിടക്കാം = ഐക്യമുണ്ടെങ്കിൽ ബുദ്ധിമുട്ടും സഹിക്കാം."
+        },
+        {
+          "en": "നിത്യാഭ്യാസി ആനയെ എടുക്കും = 'Practice makes perfect'.",
+          "ml": "നിത്യാഭ്യാസി ആനയെ എടുക്കും = 'Practice makes perfect'."
+        },
+        {
+          "en": "പയ്യെത്തിന്നാൽ പനയും തിന്നാം = 'Slow and steady wins the race'.",
+          "ml": "പയ്യെത്തിന്നാൽ പനയും തിന്നാം = 'Slow and steady wins the race'."
+        }
+      ],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "065-2025-M-A-098",
+      "number": 98,
+      "topic": "Malayalam Grammar – Error Spotting",
+      "question_ml": "ചുവടെ ചേർത്തിരിക്കുന്നവയിൽ തെറ്റായ ഭാഗമേത്?\nമലയാളത്തിലെ പ്രശസ്ത കവിയായ കുഞ്ഞിരാമൻ നായരുടെ ഷഷ്ഠിപൂർത്തിയോടനുബന്ധിച്ചാണ് ആറ്റൂർ രവിവർമ്മ തന്റെ മികച്ച കവിതകളിലൊന്നായ മേഘരൂപൻ എഴുതിയത്.",
+      "options": {
+        "A": "തന്റെ മികച്ച കവിതകളിലൊന്നായ",
+        "B": "ഷഷ്ഠിപൂർത്തിയോടനുബന്ധിച്ച്",
+        "C": "മലയാളത്തിലെ പ്രശസ്ത കവിയായ",
+        "D": "മേഘരൂപൻ എഴുതിയത്"
+      },
+      "answer": "B",
+      "deleted": false,
+      "explanation": {
+        "en": "The key marks 'ഷഷ്ഠിപൂർത്തിയോടനുബന്ധിച്ച്' as the error. In Malayalam usage guides, '-ഓടനുബന്ധിച്ച്' is treated as wrong (അനുബന്ധം is a noun, not a verb); the accepted forms are 'ഷഷ്ഠിപൂർത്തിയോടു ബന്ധപ്പെട്ട്' or 'ഷഷ്ഠിപൂർത്തിയുടെ ഭാഗമായി'.",
+        "ml": "ഉത്തരസൂചിക 'ഷഷ്ഠിപൂർത്തിയോടനുബന്ധിച്ച്' തെറ്റായ ഭാഗമായി കണക്കാക്കുന്നു. 'അനുബന്ധം' നാമമാണ്, ക്രിയയല്ല; അതിനാൽ '-ഓടനുബന്ധിച്ച്' തെറ്റായ പ്രയോഗമായി ഭാഷാശുദ്ധിഗ്രന്ഥങ്ങൾ പറയുന്നു. ശരി: 'ഷഷ്ഠിപൂർത്തിയോടു ബന്ധപ്പെട്ട്' / 'ഷഷ്ഠിപൂർത്തിയുടെ ഭാഗമായി'."
+      },
+      "facts": [
+        {
+          "en": "'മേഘരൂപൻ' is Attoor Ravi Varma's well-known poem about the poet P. Kunhiraman Nair.",
+          "ml": "'മേഘരൂപൻ' പി. കുഞ്ഞിരാമൻ നായരെക്കുറിച്ചുള്ള ആറ്റൂർ രവിവർമ്മയുടെ പ്രശസ്ത കവിതയാണ്."
+        },
+        {
+          "en": "ഷഷ്ഠിപൂർത്തി = completion of 60 years (60th birthday).",
+          "ml": "ഷഷ്ഠിപൂർത്തി = 60 വയസ്സ് തികയൽ."
+        }
+      ],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "needs_check"
+    },
+    {
+      "id": "065-2025-M-A-099",
+      "number": 99,
+      "topic": "Malayalam – Translation",
+      "question_ml": "‘ഔദ്യോഗിക കൃത്യനിർവ്വഹണത്തിൽ വീഴ്ചവരുത്തിയതിനാൽ അവനെ താല്ക്കാലികമായി ജോലിയിൽ നിന്ന് മാറ്റിനിർത്തുന്നു’ - ഈ വാക്യത്തിന്റെ ശരിയായ വിവർത്തനം ഏതാണ്?",
+      "options": {
+        "A": "He is temporarily suspended from work due to dereliction of official duty",
+        "B": "He is suspended from work due to negligence in the performance of duty",
+        "C": "He is temporarily avoid from work due to negligence of official duty",
+        "D": "He was suspended from work due to dereliction of official duties"
+      },
+      "answer": "A",
+      "deleted": false,
+      "explanation": {
+        "en": "Option A keeps every part: present tense (മാറ്റിനിർത്തുന്നു = is suspended), 'temporarily' (താല്ക്കാലികമായി) and 'dereliction of official duty' (ഔദ്യോഗിക കൃത്യനിർവ്വഹണത്തിൽ വീഴ്ച).",
+        "ml": "A എല്ലാ ഭാഗങ്ങളും നിലനിർത്തുന്നു: വർത്തമാനകാലം (is suspended), 'temporarily' (താല്ക്കാലികമായി), 'dereliction of official duty' (ഔദ്യോഗിക കൃത്യനിർവ്വഹണത്തിൽ വീഴ്ച)."
+      },
+      "facts": [
+        {
+          "en": "B drops 'temporarily'; C is ungrammatical ('is … avoid'); D changes the tense to past ('was suspended').",
+          "ml": "B-യിൽ 'temporarily' ഇല്ല; C വ്യാകരണപരമായി തെറ്റ് ('is … avoid'); D ഭൂതകാലമാക്കി ('was suspended')."
+        },
+        {
+          "en": "Dereliction of duty = കൃത്യവിലോപം.",
+          "ml": "Dereliction of duty = കൃത്യവിലോപം."
+        }
+      ],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "065-2025-M-A-100",
+      "number": 100,
+      "topic": "Malayalam Vocabulary – Antonyms",
+      "question_ml": "സാമാന്യം എന്ന പദത്തിന്റെ വിപരീതാർത്ഥത്തിൽ പ്രയോഗിക്കുന്നത്",
+      "options": {
+        "A": "സങ്കീർണ്ണം",
+        "B": "വിസാമാന്യം",
+        "C": "കേവലം",
+        "D": "വിശേഷം"
+      },
+      "answer": "D",
+      "deleted": false,
+      "explanation": {
+        "en": "സാമാന്യം (general, common) is the opposite of വിശേഷം (special, particular).",
+        "ml": "സാമാന്യം (പൊതുവായത്) × വിശേഷം (പ്രത്യേകമായത്)."
+      },
+      "facts": [
+        {
+          "en": "സങ്കീർണ്ണം (complex) is the opposite of ലളിതം (simple).",
+          "ml": "സങ്കീർണ്ണം × ലളിതം."
+        },
+        {
+          "en": "Other antonym pairs: ആദി × അന്ത്യം, ഉദയം × അസ്തമയം, കൃതജ്ഞത × കൃതഘ്നത.",
+          "ml": "മറ്റ് വിപരീതജോടികൾ: ആദി × അന്ത്യം, ഉദയം × അസ്തമയം, കൃതജ്ഞത × കൃതഘ്നത."
+        }
+      ],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    }
+  ]
+}

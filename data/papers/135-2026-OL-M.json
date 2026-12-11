@@ -1,0 +1,3396 @@
+{
+  "paper": {
+    "code": "135/2026-OL-M",
+    "exam": "Assistant Compiler",
+    "post": "Assistant Compiler (Kerala Livestock Development Board)",
+    "category_codes": [
+      "231/2025"
+    ],
+    "date_of_test": "2026-07-23",
+    "medium": "Malayalam",
+    "booklet": "Online",
+    "answer_key_status": "final",
+    "sources": {
+      "question_paper": "https://www.keralapsc.gov.in/sites/default/files/2026-08/135-2026%20M.pdf",
+      "answer_key": "https://www.keralapsc.gov.in/sites/default/files/2026-08/135-2026%20M.pdf"
+    }
+  },
+  "questions": [
+    {
+      "id": "135-2026-OL-M-A-001",
+      "number": 1,
+      "topic": "Kerala History – Manjeri Conference",
+      "question_ml": "ആധുനിക കേരളത്തിൻറെ രാഷ്ട്രീയ ചരിത്രത്തിലെ വഴിത്തിരിവായ മഞ്ചേരി രാഷ്ട്രീയ സമ്മേളനവുമായി തെറ്റായ പ്രസ്താവനകൾ ഏതെല്ലാം?",
+      "statements": [
+        "(1) എ. കസ്തൂരിരങ്ക അയ്യർ സമ്മേളനത്തിൻറെ അദ്ധ്യക്ഷനായിരുന്നു",
+        "(2) മിതവാദികളും തീവ്രവാദികളും തമ്മിൽ തുറന്ന സംവാദത്തിന് സമ്മേളനം വേദിയായി",
+        "(3) തീവ്രവാദികൾ മൊണ്ടേഗു-ചെംസ്ഫോഡ് പരിഷ്കാരങ്ങൾ സ്വീകരിക്കേണ്ടതാണ് എന്ന് വാദിച്ചു",
+        "(4) കെ.പി. കേശവ മേനോൻ മിതവാദികളുടെ നേതാവായിരുന്നു"
+      ],
+      "options": {
+        "A": "(1), (2), (3) തെറ്റ്",
+        "B": "(1), (3), (4) തെറ്റ്",
+        "C": "(1), (4) തെറ്റ്",
+        "D": "(3), (4) തെറ്റ്"
+      },
+      "answer": "D",
+      "deleted": false,
+      "explanation": {
+        "en": "Statements (3) and (4) are wrong. The extremists opposed the Montagu-Chelmsford reforms, and the conference passed a resolution rejecting them. K.P. Kesava Menon was with the extremists, not a leader of the moderates.",
+        "ml": "(3), (4) തെറ്റാണ്. തീവ്രവാദികൾ മൊണ്ടേഗു-ചെംസ്ഫോഡ് പരിഷ്കാരങ്ങളെ എതിർത്തു; അവ തള്ളിക്കൊണ്ടുള്ള പ്രമേയം സമ്മേളനം പാസാക്കി. കെ.പി. കേശവമേനോൻ തീവ്രവാദി പക്ഷത്തായിരുന്നു, മിതവാദികളുടെ നേതാവല്ല."
+      },
+      "facts": [
+        {
+          "en": "The fifth Malabar District Political Conference met at Manjeri on 28 April 1920, with Kasturi Ranga Iyengar presiding.",
+          "ml": "അഞ്ചാം മലബാർ ജില്ലാ രാഷ്ട്രീയ സമ്മേളനം 1920 ഏപ്രിൽ 28-ന് മഞ്ചേരിയിൽ നടന്നു; അധ്യക്ഷൻ കസ്തൂരിരങ്ക അയ്യങ്കാർ."
+        },
+        {
+          "en": "Annie Besant supported the moderate side. The conference marked the decline of her influence in Malabar.",
+          "ml": "ആനി ബസന്റ് മിതവാദി പക്ഷത്തായിരുന്നു. മലബാറിൽ അവരുടെ സ്വാധീനം കുറഞ്ഞതിന്റെ തുടക്കമായി ഈ സമ്മേളനം."
+        },
+        {
+          "en": "The conference also passed a resolution supporting the Khilafat movement.",
+          "ml": "ഖിലാഫത്ത് പ്രസ്ഥാനത്തെ പിന്തുണയ്ക്കുന്ന പ്രമേയവും സമ്മേളനം പാസാക്കി."
+        }
+      ],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "135-2026-OL-M-A-002",
+      "number": 2,
+      "topic": "Indian History – Revolt of 1857",
+      "question_ml": "1857-ലെ വിപ്ലവം നയിച്ച നേതാക്കളും സ്ഥലങ്ങളുമാണ് താഴെ കൊടുത്തിരിക്കുന്നത്. ഇതിൽ ശരിയായ ജോഡികളേതെല്ലാം?",
+      "statements": [
+        "(1) റാണി ലക്ഷ്മീഭായ് - ഝാൻസി",
+        "(2) നാനാസാഹിബ് - കാൺപൂർ",
+        "(3) കൻവർസിങ്ങ് - ഫൈസാബാദ്",
+        "(4) വാജിദ് അലിഷാ - അവധ്"
+      ],
+      "options": {
+        "A": "(1), (2), (3) എന്നിവ",
+        "B": "(1), (2) എന്നിവ",
+        "C": "(1), (2), (4) എന്നിവ",
+        "D": "(1), (3), (4) എന്നിവ"
+      },
+      "answer": "C",
+      "deleted": false,
+      "explanation": {
+        "en": "PSC's key takes (1), (2) and (4) as correct. (3) is wrong: Kunwar Singh led the revolt at Arrah in Bihar, not Faizabad. Needs checking: Wajid Ali Shah was the Nawab of Awadh, but he was deposed in 1856 and sent to Calcutta. In 1857 the revolt in Awadh (Lucknow) was led by his wife Begum Hazrat Mahal. Read strictly, only (1) and (2) fit, which is option B.",
+        "ml": "PSC ഉത്തരസൂചിക പ്രകാരം (1), (2), (4) ശരിയാണ്. (3) തെറ്റ്: കൻവർസിങ് നയിച്ചത് ബിഹാറിലെ ആറയിലാണ്, ഫൈസാബാദിലല്ല. പരിശോധന വേണം: വാജിദ് അലിഷാ അവധിലെ നവാബായിരുന്നെങ്കിലും 1856-ൽ സ്ഥാനഭ്രഷ്ടനാക്കി കൽക്കത്തയിലേക്ക് അയച്ചു. 1857-ൽ അവധിൽ (ലഖ്നൗ) വിപ്ലവം നയിച്ചത് അദ്ദേഹത്തിന്റെ ഭാര്യ ബീഗം ഹസ്രത്ത് മഹലാണ്. കർശനമായി നോക്കിയാൽ (1), (2) മാത്രമേ ശരിയാകൂ; അത് ഓപ്ഷൻ B ആണ്."
+      },
+      "facts": [
+        {
+          "en": "Faizabad: Maulvi Ahmadullah Shah led the revolt.",
+          "ml": "ഫൈസാബാദ്: മൗലവി അഹമ്മദുള്ള ഷാ."
+        },
+        {
+          "en": "Delhi: Bahadur Shah II was the symbolic leader, and Bakht Khan led the soldiers.",
+          "ml": "ഡൽഹി: പ്രതീകാത്മക നേതാവ് ബഹദൂർ ഷാ രണ്ടാമൻ; സൈന്യത്തെ നയിച്ചത് ഭക്ത് ഖാൻ."
+        },
+        {
+          "en": "Dalhousie annexed Awadh in 1856 on the charge of misgovernment.",
+          "ml": "ദുർഭരണം ആരോപിച്ച് ഡൽഹൗസി 1856-ൽ അവധ് പിടിച്ചെടുത്തു."
+        }
+      ],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "needs_check",
+      "attention": {
+        "en": "PSC's final key counts (4) as right (C). But Wajid Ali Shah was removed in 1856, before the revolt; in Awadh it was led by Begum Hazrat Mahal. Read strictly, only (1) and (2) are right (B).",
+        "ml": "PSC-യുടെ അന്തിമ ഉത്തരസൂചിക (4) ശരിയായി കണക്കാക്കുന്നു (C). എന്നാൽ വാജിദ് അലി ഷായെ വിപ്ലവത്തിനു മുമ്പ് 1856-ൽ തന്നെ പുറത്താക്കിയിരുന്നു; അവധിൽ നേതൃത്വം നൽകിയത് ബീഗം ഹസ്രത്ത് മഹൽ ആണ്. കർശനമായി നോക്കിയാൽ (1), (2) മാത്രമാണ് ശരി (B)."
+      }
+    },
+    {
+      "id": "135-2026-OL-M-A-003",
+      "number": 3,
+      "topic": "Indian National Movement – Round Table Conferences",
+      "question_ml": "ഗാന്ധി-ഇർവ്വിൻ സന്ധിപ്രകാരമുള്ള രണ്ടാം വട്ടമേശസമ്മേളനത്തെക്കുറിച്ചുള്ള തെറ്റായ പ്രസ്താവനകൾ ഏതെല്ലാം?",
+      "statements": [
+        "(1) രണ്ടാം വട്ടമേശ സമ്മേളനത്തിൽ കോൺഗ്രസ്സിൻറെ പ്രതിനിധിയായി ഗാന്ധിജിയും, ജവഹർലാൽ നെഹ്റുവും പങ്കെടുത്തു",
+        "(2) കോൺഗ്രസ്സ് ഇന്ത്യയെ മുഴുവനായും പ്രതിനിധാനം ചെയ്യുന്നു എന്ന് ഗാന്ധിജി വാദിച്ചു",
+        "(3) മുസ്ലീം ലീഗും നാട്ടുരാജാക്കന്മാരും ഈ വാദത്തെ എതിർത്തു",
+        "(4) ഡോ. ബി.ആർ. അംബേദ്ക്കർ ഈ വാദത്തെ അനുകൂലിച്ചു"
+      ],
+      "options": {
+        "A": "(1), (4)",
+        "B": "(1), (3)",
+        "C": "(2), (4)",
+        "D": "(1), (3), (4)"
+      },
+      "answer": "A",
+      "deleted": false,
+      "explanation": {
+        "en": "Statements (1) and (4) are wrong. Gandhiji was the sole representative of the Congress at the Second Round Table Conference (1931); Nehru did not attend. Dr. B.R. Ambedkar did not support the claim that the Congress represented all of India. He argued that the depressed classes needed their own representation.",
+        "ml": "(1), (4) തെറ്റാണ്. രണ്ടാം വട്ടമേശ സമ്മേളനത്തിൽ (1931) കോൺഗ്രസിന്റെ ഏക പ്രതിനിധി ഗാന്ധിജിയായിരുന്നു; നെഹ്റു പങ്കെടുത്തില്ല. കോൺഗ്രസ് ഇന്ത്യയെ മുഴുവൻ പ്രതിനിധാനം ചെയ്യുന്നു എന്ന വാദത്തെ ഡോ. ബി.ആർ. അംബേദ്കർ അനുകൂലിച്ചില്ല; അധഃസ്ഥിത വിഭാഗങ്ങൾക്ക് പ്രത്യേക പ്രാതിനിധ്യം വേണമെന്ന് അദ്ദേഹം വാദിച്ചു."
+      },
+      "facts": [
+        {
+          "en": "The Gandhi-Irwin Pact was signed on 5 March 1931. Under it the Congress suspended Civil Disobedience and agreed to attend the conference.",
+          "ml": "ഗാന്ധി-ഇർവിൻ സന്ധി ഒപ്പുവെച്ചത് 1931 മാർച്ച് 5-ന്. ഇതനുസരിച്ച് കോൺഗ്രസ് നിയമലംഘന പ്രസ്ഥാനം നിർത്തിവെച്ച് സമ്മേളനത്തിൽ പങ്കെടുക്കാൻ സമ്മതിച്ചു."
+        },
+        {
+          "en": "Ambedkar attended all three Round Table Conferences. The Congress attended only the second.",
+          "ml": "അംബേദ്കർ മൂന്ന് വട്ടമേശ സമ്മേളനങ്ങളിലും പങ്കെടുത്തു. കോൺഗ്രസ് പങ്കെടുത്തത് രണ്ടാമത്തേതിൽ മാത്രം."
+        }
+      ],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "135-2026-OL-M-A-004",
+      "number": 4,
+      "topic": "World History – French Revolution",
+      "question_ml": "മഹത്തായ ഫ്രഞ്ച് വിപ്ലവത്തെ സ്വാധീനിച്ച ചിന്തകന്മാരും അവരുടെ കൃതികളും ചുവടെ കൊടുക്കുന്നു. തെറ്റായവ ഏത്/ഏതെല്ലാം?",
+      "statements": [
+        "(1) മൊണ്ടെസ്ക്യൂ - ''സ്പിരിറ്റ് ഓഫ് ലോ''",
+        "(2) റൂസ്സോ - ''സോഷ്യൽ കോൺട്രാക്ട്''",
+        "(3) വോൾട്ടയർ - ''ഉട്ടോപ്യ''",
+        "(4) തോമസ്പെയിൻ - ''ദി റൈറ്റ്സ് ഓഫ് മെൻ''"
+      ],
+      "options": {
+        "A": "(1), (2), (3)",
+        "B": "(3), (4)",
+        "C": "(1), (3), (4)",
+        "D": "(3) മാത്രം"
+      },
+      "answer": "D",
+      "deleted": false,
+      "explanation": {
+        "en": "Only (3) is wrong. 'Utopia' (1516) was written by Thomas More of England, not Voltaire. The other three pairs are correct.",
+        "ml": "(3) മാത്രമാണ് തെറ്റ്. 'ഉട്ടോപ്യ' (1516) എഴുതിയത് ഇംഗ്ലണ്ടിലെ തോമസ് മൂർ ആണ്, വോൾട്ടയറല്ല. മറ്റ് മൂന്ന് ജോഡികളും ശരിയാണ്."
+      },
+      "facts": [
+        {
+          "en": "Voltaire wrote 'Candide' and 'Letters on the English' (Philosophical Letters).",
+          "ml": "വോൾട്ടയറുടെ കൃതികൾ: 'കാൻഡിഡ്', 'ഫിലോസഫിക്കൽ ലെറ്റേഴ്സ്'."
+        },
+        {
+          "en": "Montesquieu's 'The Spirit of Laws' (1748) explained the separation of powers.",
+          "ml": "മൊണ്ടെസ്ക്യൂവിന്റെ 'സ്പിരിറ്റ് ഓഫ് ലോസ്' (1748) അധികാര വിഭജന സിദ്ധാന്തം അവതരിപ്പിച്ചു."
+        },
+        {
+          "en": "Rousseau's 'The Social Contract' (1762) opens its first chapter with 'Man is born free, and everywhere he is in chains.'",
+          "ml": "റൂസ്സോയുടെ 'സോഷ്യൽ കോൺട്രാക്റ്റ്' (1762): 'മനുഷ്യൻ സ്വതന്ത്രനായി ജനിക്കുന്നു, എന്നാൽ എല്ലായിടത്തും അവൻ ചങ്ങലയിലാണ്'."
+        },
+        {
+          "en": "Thomas Paine's 'Rights of Man' (1791) defended the French Revolution. He also wrote 'Common Sense' (1776).",
+          "ml": "തോമസ് പെയിനിന്റെ 'റൈറ്റ്സ് ഓഫ് മാൻ' (1791) ഫ്രഞ്ച് വിപ്ലവത്തെ ന്യായീകരിച്ചു. 'കോമൺ സെൻസ്' (1776) എഴുതിയതും അദ്ദേഹമാണ്."
+        }
+      ],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "135-2026-OL-M-A-005",
+      "number": 5,
+      "topic": "Geography – Cyclones",
+      "question_ml": "താഴെ തന്നിരിക്കുന്നവയിൽ നിന്ന് ശരിയായ ജോഡികൾ തിരഞ്ഞെടുക്കുക :",
+      "statements": [
+        "(i) അറ്റ്ലാൻറിക് സമുദ്രം - ഹരിക്കെയ്ൻ കത്രീന",
+        "(ii) ചൈന കടൽ - വില്ലി വില്ലീസ് മോക്ക",
+        "(iii) ഇന്ത്യൻ മഹാസമുദ്രം - സൈക്ലോൺ ബിപർജോയ്"
+      ],
+      "options": {
+        "A": "(i), (ii), (iii)",
+        "B": "(i), (iii)",
+        "C": "(i), (ii)",
+        "D": "(ii), (iii)"
+      },
+      "answer": "B",
+      "deleted": false,
+      "explanation": {
+        "en": "(i) and (iii) are correct. Hurricane Katrina (2005) formed in the Atlantic and struck the US Gulf coast. Cyclone Biparjoy (June 2023) formed in the Arabian Sea, part of the Indian Ocean, and hit Gujarat. (ii) is wrong: willy-willy is the Australian name; storms in the China Sea are called typhoons.",
+        "ml": "(i), (iii) ശരിയാണ്. അറ്റ്ലാന്റിക്കിൽ രൂപംകൊണ്ട ഹരിക്കെയ്ൻ കത്രീന (2005) അമേരിക്കയുടെ ഗൾഫ് തീരത്ത് നാശം വിതച്ചു. ബിപർജോയ് (2023 ജൂൺ) ഇന്ത്യൻ മഹാസമുദ്രത്തിന്റെ ഭാഗമായ അറബിക്കടലിൽ രൂപംകൊണ്ട് ഗുജറാത്തിൽ കരതൊട്ടു. (ii) തെറ്റ്: വില്ലി വില്ലീസ് ഓസ്ട്രേലിയൻ പേരാണ്; ചൈനാ കടലിലേത് ടൈഫൂൺ."
+      },
+      "facts": [
+        {
+          "en": "The name Biparjoy was given by Bangladesh and means 'disaster'.",
+          "ml": "ബിപർജോയ് എന്ന പേര് നൽകിയത് ബംഗ്ലാദേശ്; അർത്ഥം 'ദുരന്തം'."
+        },
+        {
+          "en": "Cyclone Mocha hit Myanmar in May 2023. It formed in the Bay of Bengal, and Yemen gave the name.",
+          "ml": "മോക്ക ചുഴലിക്കാറ്റ് 2023 മേയിൽ മ്യാൻമറിൽ ആഞ്ഞടിച്ചു. ബംഗാൾ ഉൾക്കടലിലാണ് രൂപംകൊണ്ടത്; പേര് നൽകിയത് യെമൻ."
+        }
+      ],
+      "memory_tip": {
+        "en": "Hurricane: Atlantic. Typhoon: China Sea. Willy-willy: Australia. Cyclone: Indian Ocean.",
+        "ml": "ഹരിക്കെയ്ൻ: അറ്റ്ലാന്റിക്. ടൈഫൂൺ: ചൈനാ കടൽ. വില്ലി-വില്ലി: ഓസ്ട്രേലിയ. സൈക്ലോൺ: ഇന്ത്യൻ മഹാസമുദ്രം."
+      },
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "135-2026-OL-M-A-006",
+      "number": 6,
+      "topic": "Geography – Rivers",
+      "question_ml": "ഉപദ്വീപീയ നദികളിൽ പടിഞ്ഞാറോട്ട് ഒഴുകുന്ന ഏറ്റവും നദി",
+      "options": {
+        "A": "സബർമതി",
+        "B": "ലൂണി",
+        "C": "നർമ്മദ",
+        "D": "തപ്തി"
+      },
+      "answer": "C",
+      "deleted": false,
+      "explanation": {
+        "en": "The printed question leaves out a word after 'ഏറ്റവും'; it most likely means the longest (largest) west-flowing peninsular river. That is the Narmada, about 1,312 km long. It rises at Amarkantak and flows through a rift valley to the Arabian Sea.",
+        "ml": "ചോദ്യത്തിൽ 'ഏറ്റവും' എന്നതിനു ശേഷം ഒരു വാക്ക് വിട്ടുപോയിട്ടുണ്ട്; 'ഏറ്റവും നീളം കൂടിയ (വലിയ)' എന്നാകാം ഉദ്ദേശിച്ചത്. അത് നർമ്മദയാണ്; നീളം ഏകദേശം 1,312 കി.മീ. അമർകണ്ടകിൽ ഉത്ഭവിച്ച് ഭ്രംശതാഴ്‌വരയിലൂടെ ഒഴുകി അറബിക്കടലിൽ ചേരുന്നു."
+      },
+      "facts": [
+        {
+          "en": "The Tapti (about 724 km) is the second longest west-flowing peninsular river. It rises near Multai in Madhya Pradesh.",
+          "ml": "തപ്തി (ഏകദേശം 724 കി.മീ.) പടിഞ്ഞാറോട്ടൊഴുകുന്ന രണ്ടാമത്തെ നീളമേറിയ ഉപദ്വീപീയ നദി. മധ്യപ്രദേശിലെ മുൾതായിക്ക് സമീപം ഉത്ഭവം."
+        },
+        {
+          "en": "The Luni rises in the Aravallis near Ajmer and ends in the Rann of Kutch without reaching the sea.",
+          "ml": "ലൂണി അജ്മീറിനടുത്ത് ആരവല്ലിയിൽ ഉത്ഭവിച്ച് കടലിലെത്താതെ റാൻ ഓഫ് കച്ചിൽ അവസാനിക്കുന്നു."
+        },
+        {
+          "en": "Ahmedabad is on the bank of the Sabarmati, which flows into the Gulf of Khambhat.",
+          "ml": "അഹമ്മദാബാദ് സബർമതിയുടെ തീരത്താണ്; നദി ഖംഭാത് ഉൾക്കടലിൽ ചേരുന്നു."
+        }
+      ],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "135-2026-OL-M-A-007",
+      "number": 7,
+      "topic": "Geography – River Islands",
+      "question_ml": "ഇന്ത്യയിലെ പ്രധാന നദീജന്യ ദ്വീപുകളും നദികളും\nശരിയായ ജോഡികൾ കണ്ടെത്തുക.",
+      "statements": [
+        "(i) മാജുലി ദ്വീപ് - ബ്രഹ്മപുത്ര",
+        "(ii) ശിവസമുദ്രം - കാവേരി",
+        "(iii) ഉമാനന്ദ ദ്വീപ് - ഗംഗ",
+        "(iv) ദിബ്രു - സൈഖോവ ദ്വീപ് - ബ്രഹ്മപുത്ര"
+      ],
+      "options": {
+        "A": "(i), (ii), (iii)",
+        "B": "(ii), (iii), (iv)",
+        "C": "(i), (ii), (iv)",
+        "D": "(i), (iii), (iv)"
+      },
+      "answer": "C",
+      "deleted": false,
+      "explanation": {
+        "en": "(i), (ii) and (iv) are correct. (iii) is wrong: Umananda Island is in the Brahmaputra at Guwahati, not in the Ganga.",
+        "ml": "(i), (ii), (iv) ശരിയാണ്. (iii) തെറ്റ്: ഉമാനന്ദ ദ്വീപ് ഗുവാഹത്തിയിൽ ബ്രഹ്മപുത്രയിലാണ്, ഗംഗയിലല്ല."
+      },
+      "facts": [
+        {
+          "en": "Majuli in Assam is India's largest river island. It became India's first island district in 2016.",
+          "ml": "അസമിലെ മാജുലി ഇന്ത്യയിലെ ഏറ്റവും വലിയ നദീജന്യ ദ്വീപാണ്. 2016-ൽ ഇന്ത്യയിലെ ആദ്യ ദ്വീപ് ജില്ലയായി."
+        },
+        {
+          "en": "Shivanasamudra on the Kaveri in Karnataka is known for its waterfall and one of India's oldest hydroelectric stations (1902).",
+          "ml": "കർണാടകയിൽ കാവേരിയിലുള്ള ശിവനസമുദ്രം വെള്ളച്ചാട്ടത്തിനും ഇന്ത്യയിലെ ആദ്യകാല ജലവൈദ്യുത നിലയത്തിനും (1902) പ്രസിദ്ധം."
+        },
+        {
+          "en": "Dibru-Saikhowa in Assam is a national park and biosphere reserve, known for its feral horses.",
+          "ml": "അസമിലെ ദിബ്രു-സൈഖോവ ദേശീയോദ്യാനവും ബയോസ്ഫിയർ റിസർവുമാണ്; കാട്ടുകുതിരകൾക്ക് പ്രസിദ്ധം."
+        }
+      ],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "135-2026-OL-M-A-008",
+      "number": 8,
+      "topic": "Geography – Ports",
+      "question_ml": "ഇന്ത്യയുടെ കിഴക്കൻ തീരത്തെ സ്വകാര്യ ഉടമസ്ഥതയിലുള്ള ഏറ്റവും വലിയ തുറമുഖം",
+      "options": {
+        "A": "കൃഷ്ണ പട്ടണം",
+        "B": "ഹസീറ",
+        "C": "മുണ്ട്ര",
+        "D": "ഗംഗാവരം"
+      },
+      "answer": "A",
+      "deleted": false,
+      "explanation": {
+        "en": "PSC's key is Krishnapatnam, a privately run deep-water port in Andhra Pradesh. Hazira and Mundra are in Gujarat on the west coast, so only Krishnapatnam and Gangavaram are on the east coast. Needs checking: Gangavaram is also a large private port in Andhra Pradesh, and which of the two is larger could not be confirmed here.",
+        "ml": "PSC ഉത്തരം ആന്ധ്രാപ്രദേശിലെ സ്വകാര്യ ആഴക്കടൽ തുറമുഖമായ കൃഷ്ണപട്ടണം. ഹസീറയും മുണ്ട്രയും പടിഞ്ഞാറൻ തീരത്ത് ഗുജറാത്തിലാണ്; അതിനാൽ കിഴക്കൻ തീരത്തുള്ളത് കൃഷ്ണപട്ടണവും ഗംഗാവരവും മാത്രം. പരിശോധന വേണം: ഗംഗാവരവും ആന്ധ്രയിലെ വലിയ സ്വകാര്യ തുറമുഖമാണ്; രണ്ടിൽ ഏതാണ് വലുതെന്ന് ഇവിടെ സ്ഥിരീകരിക്കാനായില്ല."
+      },
+      "facts": [
+        {
+          "en": "Mundra in Gujarat is India's largest private port. Adani Ports runs it.",
+          "ml": "ഗുജറാത്തിലെ മുണ്ട്രയാണ് ഇന്ത്യയിലെ ഏറ്റവും വലിയ സ്വകാര്യ തുറമുഖം. നടത്തിപ്പ് അദാനി പോർട്സ്."
+        },
+        {
+          "en": "Gangavaram port is near Visakhapatnam in Andhra Pradesh.",
+          "ml": "ഗംഗാവരം തുറമുഖം ആന്ധ്രയിൽ വിശാഖപട്ടണത്തിനടുത്താണ്."
+        },
+        {
+          "en": "Kamarajar Port (Ennore) near Chennai was India's first major port set up as a company.",
+          "ml": "ചെന്നൈക്കടുത്തുള്ള കാമരാജർ (എന്നൂർ) തുറമുഖം കമ്പനിയായി സ്ഥാപിച്ച ആദ്യ മേജർ തുറമുഖമാണ്."
+        }
+      ],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "needs_check"
+    },
+    {
+      "id": "135-2026-OL-M-A-009",
+      "number": 9,
+      "topic": "Science & Technology – Satellites",
+      "question_ml": "ഇന്ത്യ വികസിപ്പിച്ച ലോകത്തിലെ തന്നെ ആദ്യത്തെ റിയൽ ടൈം എർത്ത് ഒബ്സർവേഷൻ സാറ്റലൈറ്റ്",
+      "options": {
+        "A": "CartoSat-3",
+        "B": "GISAT-1",
+        "C": "NISAR",
+        "D": "EOS-04"
+      },
+      "answer": "B",
+      "deleted": false,
+      "explanation": {
+        "en": "GISAT-1 (Geo Imaging Satellite, also called EOS-03) was designed to watch the Indian region almost in real time from geostationary orbit. The other three are low-orbit satellites that pass over a place only at intervals. Needs checking: the claim 'first in the world' could not be confirmed, and GISAT-1 never reached orbit because the GSLV-F10 launch failed on 12 August 2021.",
+        "ml": "ഭൂസ്ഥിര ഭ്രമണപഥത്തിൽ നിന്ന് ഇന്ത്യൻ പ്രദേശത്തെ ഏതാണ്ട് തത്സമയം നിരീക്ഷിക്കാൻ രൂപകൽപ്പന ചെയ്തതാണ് GISAT-1 (ജിയോ ഇമേജിംഗ് സാറ്റലൈറ്റ്, EOS-03). മറ്റ് മൂന്നും താഴ്ന്ന ഭ്രമണപഥത്തിലുള്ളവയാണ്; ഇടവേളകളിൽ മാത്രമേ ഒരു സ്ഥലത്തിനു മുകളിലെത്തൂ. പരിശോധന വേണം: 'ലോകത്തിലെ ആദ്യത്തേത്' എന്ന അവകാശവാദം സ്ഥിരീകരിക്കാനായില്ല; 2021 ഓഗസ്റ്റ് 12-ന് GSLV-F10 വിക്ഷേപണം പരാജയപ്പെട്ടതിനാൽ GISAT-1 ഭ്രമണപഥത്തിലെത്തിയുമില്ല."
+      },
+      "facts": [
+        {
+          "en": "Cartosat-3 (2019) is a high-resolution mapping satellite launched by PSLV-C47.",
+          "ml": "കാർട്ടോസാറ്റ്-3 (2019) ഉയർന്ന റെസല്യൂഷനുള്ള ഭൂപട നിർമ്മാണ ഉപഗ്രഹം; PSLV-C47 വിക്ഷേപിച്ചു."
+        },
+        {
+          "en": "NISAR is a joint radar satellite of NASA and ISRO, launched on 30 July 2025 by GSLV-F16.",
+          "ml": "NASA-യുടെയും ISRO-യുടെയും സംയുക്ത റഡാർ ഉപഗ്രഹമാണ് NISAR; 2025 ജൂലൈ 30-ന് GSLV-F16 വിക്ഷേപിച്ചു."
+        },
+        {
+          "en": "EOS-04 (RISAT-1A) is a radar imaging satellite launched in February 2022 by PSLV-C52.",
+          "ml": "EOS-04 (RISAT-1A) 2022 ഫെബ്രുവരിയിൽ PSLV-C52 വിക്ഷേപിച്ച റഡാർ ഇമേജിംഗ് ഉപഗ്രഹം."
+        }
+      ],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "needs_check"
+    },
+    {
+      "id": "135-2026-OL-M-A-010",
+      "number": 10,
+      "topic": "Indian Economy – NITI Aayog",
+      "question_ml": "ഇന്ത്യയിലെ സംസ്ഥാനങ്ങളുടെയും കേന്ദ്ര ഭരണപ്രദേശങ്ങളുടേയും വികസനപുരോഗതി കണക്കാക്കുന്നതിന് നീതി ആയോഗ് (NITI Aayog) ഐക്യരാഷ്ട്രസഭയുമായി സഹകരിച്ച് തയ്യാറാക്കുന്ന സൂചിക ഏതാണ്?",
+      "options": {
+        "A": "ഗുഡ് ഗവേണൻസ് ഇൻഡക്സ് (GGI)",
+        "B": "നാഷണൽ ഇൻസ്റ്റിറ്റ്യൂഷണൽ റാങ്കിങ്ങ് ഫ്രെയിംവർക്ക് (NIRF)",
+        "C": "സുസ്ഥിരവികസനലക്ഷ്യം - ഇന്ത്യ സൂചിക (SDG India Index)",
+        "D": "ഇന്ത്യ സ്കിൽ റിപ്പോർട്ട് (India Skill Report)"
+      },
+      "answer": "C",
+      "deleted": false,
+      "explanation": {
+        "en": "NITI Aayog prepares the SDG India Index with the support of the UN in India. It ranks states and union territories on their progress towards the Sustainable Development Goals. The first edition came out in 2018.",
+        "ml": "ഇന്ത്യയിലെ ഐക്യരാഷ്ട്രസഭയുടെ സഹകരണത്തോടെ നീതി ആയോഗ് തയ്യാറാക്കുന്നതാണ് SDG ഇന്ത്യ സൂചിക. സുസ്ഥിര വികസന ലക്ഷ്യങ്ങളിലെ പുരോഗതി അനുസരിച്ച് സംസ്ഥാനങ്ങളെയും കേന്ദ്രഭരണ പ്രദേശങ്ങളെയും റാങ്ക് ചെയ്യുന്നു. ആദ്യ പതിപ്പ് 2018-ൽ."
+      },
+      "facts": [
+        {
+          "en": "In the 2023-24 index, Kerala and Uttarakhand shared first place among states with 79 points.",
+          "ml": "2023-24 സൂചികയിൽ കേരളവും ഉത്തരാഖണ്ഡും 79 പോയിന്റോടെ ഒന്നാം സ്ഥാനം പങ്കിട്ടു."
+        },
+        {
+          "en": "The Good Governance Index is released by the Department of Administrative Reforms and Public Grievances.",
+          "ml": "ഗുഡ് ഗവേണൻസ് ഇൻഡക്സ് പുറത്തിറക്കുന്നത് കേന്ദ്ര ഭരണപരിഷ്കാര-പൊതുജന പരാതി പരിഹാര വകുപ്പ്."
+        },
+        {
+          "en": "NIRF is the Ministry of Education's ranking of higher education institutions.",
+          "ml": "കേന്ദ്ര വിദ്യാഭ്യാസ മന്ത്രാലയത്തിന്റെ ഉന്നത വിദ്യാഭ്യാസ സ്ഥാപന റാങ്കിങ്ങാണ് NIRF."
+        },
+        {
+          "en": "There are 17 Sustainable Development Goals, to be reached by 2030.",
+          "ml": "2030-നകം കൈവരിക്കേണ്ട സുസ്ഥിര വികസന ലക്ഷ്യങ്ങൾ 17."
+        }
+      ],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "135-2026-OL-M-A-011",
+      "number": 11,
+      "topic": "Indian Economy – Committees",
+      "question_ml": "ഇന്ത്യൻ ആസൂത്രണത്തിൽ ചെറുകിട വ്യവസായങ്ങളുടെ പ്രാധാന്യത്തെക്കുറിച്ച് പഠിച്ച കമ്മിറ്റി",
+      "options": {
+        "A": "സ്വാമിനാഥൻ കമ്മിറ്റി",
+        "B": "നരസിംഹം കമ്മിറ്റി",
+        "C": "രംഗരാജൻ കമ്മിറ്റി",
+        "D": "കാർവെ കമ്മിറ്റി"
+      },
+      "answer": "D",
+      "deleted": false,
+      "explanation": {
+        "en": "The Karve Committee (Village and Small Scale Industries Committee), set up in 1955 under D.G. Karve, recommended small-scale industries as a way to develop rural areas and create jobs.",
+        "ml": "1955-ൽ ഡി.ജി. കാർവെയുടെ അധ്യക്ഷതയിൽ രൂപീകരിച്ച കാർവെ കമ്മിറ്റി (ഗ്രാമ-ചെറുകിട വ്യവസായ കമ്മിറ്റി) ഗ്രാമവികസനത്തിനും തൊഴിലവസരത്തിനും ചെറുകിട വ്യവസായങ്ങളെ പ്രോത്സാഹിപ്പിക്കാൻ ശുപാർശ ചെയ്തു."
+      },
+      "facts": [
+        {
+          "en": "M.S. Swaminathan headed the National Commission on Farmers (2004), known for its recommendations on minimum support prices.",
+          "ml": "എം.എസ്. സ്വാമിനാഥൻ ദേശീയ കർഷക കമ്മീഷന്റെ (2004) അധ്യക്ഷൻ; താങ്ങുവില സംബന്ധിച്ച ശുപാർശകൾ പ്രസിദ്ധം."
+        },
+        {
+          "en": "The Narasimham Committees (1991 and 1998) dealt with banking and financial sector reforms.",
+          "ml": "നരസിംഹം കമ്മിറ്റികൾ (1991, 1998) ബാങ്കിങ്-ധനകാര്യ മേഖലാ പരിഷ്കാരങ്ങൾ."
+        },
+        {
+          "en": "C. Rangarajan headed an expert group on measuring poverty, which reported in 2014.",
+          "ml": "സി. രംഗരാജൻ ദാരിദ്ര്യ നിർണയത്തിനുള്ള വിദഗ്ധ സമിതിയുടെ അധ്യക്ഷൻ; റിപ്പോർട്ട് 2014-ൽ."
+        }
+      ],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "135-2026-OL-M-A-012",
+      "number": 12,
+      "topic": "Indian Economy – Public Sector",
+      "question_ml": "താഴെ കൊടുത്തിട്ടുള്ള ഇന്ത്യൻ കമ്പനികളിൽ മഹാരത്ന പദവി ഉള്ളവ ഏതെല്ലാം?",
+      "statements": [
+        "(i) ഇന്ത്യൻ ഓയിൽ കോർപ്പറേഷൻ ലിമിറ്റഡ് (IOCL)",
+        "(ii) എയർപോർട്ട് അതോറിറ്റി ഓഫ് ഇന്ത്യ (AAI)",
+        "(iii) സ്റ്റീൽ അതോറിറ്റി ഓഫ് ഇന്ത്യ ലിമിറ്റഡ് (SAIL)"
+      ],
+      "options": {
+        "A": "(i), (ii) ശരിയാണ്",
+        "B": "(ii), (iii) ശരിയാണ്",
+        "C": "(i), (iii) ശരിയാണ്",
+        "D": "എല്ലാം ശരിയാണ്"
+      },
+      "answer": "C",
+      "deleted": false,
+      "explanation": {
+        "en": "Indian Oil (IOCL) and Steel Authority of India (SAIL) have Maharatna status. The Airports Authority of India is a Miniratna (Category I), not a Maharatna. The list of Maharatna companies changes as new ones are added.",
+        "ml": "ഇന്ത്യൻ ഓയിൽ (IOCL), സ്റ്റീൽ അതോറിറ്റി ഓഫ് ഇന്ത്യ (SAIL) എന്നിവയ്ക്ക് മഹാരത്ന പദവിയുണ്ട്. എയർപോർട്ട് അതോറിറ്റി ഓഫ് ഇന്ത്യ മിനിരത്ന (കാറ്റഗറി I) ആണ്, മഹാരത്നയല്ല. പുതിയ കമ്പനികൾ ചേരുമ്പോൾ മഹാരത്ന പട്ടിക മാറും."
+      },
+      "facts": [
+        {
+          "en": "HAL became the 14th Maharatna in October 2024.",
+          "ml": "2024 ഒക്ടോബറിൽ HAL പതിനാലാമത്തെ മഹാരത്ന കമ്പനിയായി."
+        },
+        {
+          "en": "The first Maharatnas, in 2010, were IOCL, NTPC, ONGC and SAIL.",
+          "ml": "2010-ൽ ആദ്യമായി മഹാരത്ന പദവി ലഭിച്ചവ: IOCL, NTPC, ONGC, SAIL."
+        }
+      ],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "needs_check"
+    },
+    {
+      "id": "135-2026-OL-M-A-013",
+      "number": 13,
+      "topic": "Indian Economy – Institutions",
+      "question_ml": "ഇന്ത്യൻ സാമ്പത്തികശാസ്ത്രജ്ഞനായ പി.സി. മഹലാനോബിസ് സ്ഥാപിച്ച പ്രശസ്തമായ സ്ഥാപനം ഏതാണ്?",
+      "options": {
+        "A": "IISC",
+        "B": "ISI",
+        "C": "IACS",
+        "D": "IIRS"
+      },
+      "answer": "B",
+      "deleted": false,
+      "explanation": {
+        "en": "P.C. Mahalanobis founded the Indian Statistical Institute (ISI) in Kolkata in 1931. He is called the father of Indian statistics, and his model shaped the Second Five Year Plan.",
+        "ml": "പി.സി. മഹലാനോബിസ് 1931-ൽ കൊൽക്കത്തയിൽ ഇന്ത്യൻ സ്റ്റാറ്റിസ്റ്റിക്കൽ ഇൻസ്റ്റിറ്റ്യൂട്ട് (ISI) സ്ഥാപിച്ചു. ഇന്ത്യൻ സ്ഥിതിവിവരശാസ്ത്രത്തിന്റെ പിതാവ് എന്നറിയപ്പെടുന്നു. രണ്ടാം പഞ്ചവത്സര പദ്ധതി അദ്ദേഹത്തിന്റെ മാതൃകയിലായിരുന്നു."
+      },
+      "facts": [
+        {
+          "en": "IISc, Bengaluru (1909) was set up through the efforts of Jamsetji Tata.",
+          "ml": "ബെംഗളൂരുവിലെ IISc (1909) ജംഷഡ്ജി ടാറ്റയുടെ ശ്രമഫലമായി സ്ഥാപിതമായി."
+        },
+        {
+          "en": "IACS, Kolkata (1876) was founded by Mahendralal Sircar. C.V. Raman did his prize-winning work there.",
+          "ml": "കൊൽക്കത്തയിലെ IACS (1876) സ്ഥാപിച്ചത് മഹേന്ദ്രലാൽ സർക്കാർ. സി.വി. രാമൻ നൊബേൽ നേടിയ ഗവേഷണം നടത്തിയത് ഇവിടെ."
+        },
+        {
+          "en": "IIRS (Indian Institute of Remote Sensing) is in Dehradun, under ISRO.",
+          "ml": "IIRS (ഇന്ത്യൻ ഇൻസ്റ്റിറ്റ്യൂട്ട് ഓഫ് റിമോട്ട് സെൻസിങ്) ഡെറാഡൂണിൽ, ISRO-യുടെ കീഴിൽ."
+        },
+        {
+          "en": "His birthday, 29 June, is National Statistics Day.",
+          "ml": "അദ്ദേഹത്തിന്റെ ജന്മദിനമായ ജൂൺ 29 ദേശീയ സ്ഥിതിവിവരശാസ്ത്ര ദിനം."
+        }
+      ],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "135-2026-OL-M-A-014",
+      "number": 14,
+      "topic": "Indian Economy – Government Schemes",
+      "question_ml": "മേക്ക് ഇൻ ഇന്ത്യ പദ്ധതിയുടെ ഔദ്യോഗിക ലോഗോയിൽ (Logo) ചിത്രീകരിച്ചിരിക്കുന്ന മൃഗം ഏതാണ്?",
+      "options": {
+        "A": "സിംഹം",
+        "B": "ബംഗാൾ കടുവ",
+        "C": "ആന",
+        "D": "കുതിര"
+      },
+      "answer": "A",
+      "deleted": false,
+      "explanation": {
+        "en": "The Make in India logo is a striding lion made of cogwheels. The wheels stand for manufacturing.",
+        "ml": "പൽച്ചക്രങ്ങൾ (cogwheels) കൊണ്ട് നിർമ്മിച്ച നടക്കുന്ന സിംഹമാണ് മേക്ക് ഇൻ ഇന്ത്യയുടെ ലോഗോ. ചക്രങ്ങൾ ഉൽപ്പാദന മേഖലയെ സൂചിപ്പിക്കുന്നു."
+      },
+      "facts": [
+        {
+          "en": "Make in India was launched on 25 September 2014 to encourage manufacturing in India.",
+          "ml": "ഇന്ത്യയിൽ ഉൽപ്പാദനം പ്രോത്സാഹിപ്പിക്കാൻ 2014 സെപ്റ്റംബർ 25-ന് മേക്ക് ഇൻ ഇന്ത്യ ആരംഭിച്ചു."
+        },
+        {
+          "en": "The Bengal tiger is India's national animal.",
+          "ml": "ബംഗാൾ കടുവയാണ് ഇന്ത്യയുടെ ദേശീയ മൃഗം."
+        },
+        {
+          "en": "The elephant is India's national heritage animal (2010).",
+          "ml": "ആന ഇന്ത്യയുടെ ദേശീയ പൈതൃക മൃഗം (2010)."
+        }
+      ],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "135-2026-OL-M-A-015",
+      "number": 15,
+      "topic": "Indian Constitution – Elections",
+      "question_ml": "ലോകസഭയിലേയ്ക്കും സംസ്ഥാന നിയമന്നിർമ്മാണ സഭകളിലേയ്ക്കുള്ള തെരെഞ്ഞെടുപ്പുകൾ പ്രായപൂർത്തിവോട്ടവകാശത്തിൻറെ അടിസ്ഥാനത്തിലായിരിക്കണമെന്ന് വ്യവസ്ഥ ചെയ്യുന്ന ഇന്ത്യൻ ഭരണഘടനയിലെ അനുച്ഛേദം ഏതെന്ന് കണ്ടെത്തുക?",
+      "options": {
+        "A": "അനുച്ഛേദം : 325",
+        "B": "അനുച്ഛേദം : 326",
+        "C": "അനുച്ഛേദം : 324",
+        "D": "അനുച്ഛേദം : 327"
+      },
+      "answer": "B",
+      "deleted": false,
+      "explanation": {
+        "en": "Article 326 says elections to the Lok Sabha and the state legislative assemblies shall be on the basis of adult suffrage.",
+        "ml": "ലോക്‌സഭയിലേക്കും സംസ്ഥാന നിയമസഭകളിലേക്കുമുള്ള തെരഞ്ഞെടുപ്പ് പ്രായപൂർത്തി വോട്ടവകാശത്തിന്റെ അടിസ്ഥാനത്തിലായിരിക്കണമെന്ന് അനുച്ഛേദം 326 പറയുന്നു."
+      },
+      "facts": [
+        {
+          "en": "Article 324: superintendence, direction and control of elections rest with the Election Commission.",
+          "ml": "അനുച്ഛേദം 324: തെരഞ്ഞെടുപ്പുകളുടെ മേൽനോട്ടം, നിയന്ത്രണം എന്നിവ തെരഞ്ഞെടുപ്പ് കമ്മീഷന്."
+        },
+        {
+          "en": "Article 325: no one may be left out of the electoral roll on grounds of religion, race, caste or sex.",
+          "ml": "അനുച്ഛേദം 325: മതം, വംശം, ജാതി, ലിംഗം എന്നിവയുടെ പേരിൽ ആരെയും വോട്ടർപട്ടികയിൽ നിന്ന് ഒഴിവാക്കരുത്."
+        },
+        {
+          "en": "Article 327: Parliament's power to make laws on elections to legislatures.",
+          "ml": "അനുച്ഛേദം 327: നിയമനിർമ്മാണ സഭകളിലേക്കുള്ള തെരഞ്ഞെടുപ്പ് സംബന്ധിച്ച് നിയമമുണ്ടാക്കാൻ പാർലമെന്റിനുള്ള അധികാരം."
+        },
+        {
+          "en": "The 61st Amendment (1988) lowered the voting age from 21 to 18.",
+          "ml": "61-ാം ഭേദഗതി (1988) വോട്ടിങ് പ്രായം 21-ൽ നിന്ന് 18 ആക്കി."
+        }
+      ],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "135-2026-OL-M-A-016",
+      "number": 16,
+      "topic": "Indian Constitution – Writs",
+      "question_ml": "ഉദ്യോഗസ്ഥൻ തൻറെ കർത്തവ്യം നിറവേറ്റുന്നില്ലെന്ന് ബോധ്യപ്പെട്ടാൽ അവ കൃത്യമായി നിറവേറ്റാൻ ഉദ്യോഗസ്ഥനോട് ആജ്ഞാപിച്ചുകൊണ്ട് കോടതി പുറപ്പെടുവിയ്ക്കുന്ന റിട്ട്",
+      "options": {
+        "A": "ക്വോ-വാറൻറോ (Quo-Warranto)",
+        "B": "സെർഷ്യോററി (Certiorari)",
+        "C": "മൻഡമസ് (Mandamus)",
+        "D": "പ്രോഹിബിഷൻ (Prohibition)"
+      },
+      "answer": "C",
+      "deleted": false,
+      "explanation": {
+        "en": "Mandamus means 'we command'. The court issues it to order a public official to perform a duty that the official has failed or refused to do.",
+        "ml": "മൻഡമസ് എന്നാൽ 'നാം ആജ്ഞാപിക്കുന്നു' എന്നർത്ഥം. കർത്തവ്യം നിറവേറ്റാത്ത പൊതു ഉദ്യോഗസ്ഥനോട് അത് നിറവേറ്റാൻ ആവശ്യപ്പെട്ടാണ് കോടതി ഇത് പുറപ്പെടുവിക്കുന്നത്."
+      },
+      "facts": [
+        {
+          "en": "Quo warranto ('by what authority') questions a person's right to hold a public office.",
+          "ml": "ക്വോ വാറന്റോ ('എന്ത് അധികാരത്താൽ'): ഒരാൾ പൊതുപദവി വഹിക്കുന്നതിന്റെ നിയമസാധുത ചോദ്യം ചെയ്യുന്നു."
+        },
+        {
+          "en": "Certiorari quashes an order already passed by a lower court or tribunal.",
+          "ml": "സെർഷ്യോററി: കീഴ്‌ക്കോടതിയോ ട്രൈബ്യൂണലോ പുറപ്പെടുവിച്ച ഉത്തരവ് റദ്ദാക്കുന്നു."
+        },
+        {
+          "en": "Prohibition stops a lower court from going beyond its jurisdiction while the case is still on.",
+          "ml": "പ്രോഹിബിഷൻ: കേസ് നടക്കുമ്പോൾ അധികാരപരിധി ലംഘിക്കുന്നതിൽ നിന്ന് കീഴ്‌ക്കോടതിയെ തടയുന്നു."
+        },
+        {
+          "en": "The Supreme Court issues writs under Article 32 and High Courts under Article 226.",
+          "ml": "സുപ്രീം കോടതി അനുച്ഛേദം 32 പ്രകാരവും ഹൈക്കോടതികൾ അനുച്ഛേദം 226 പ്രകാരവും റിട്ടുകൾ പുറപ്പെടുവിക്കുന്നു."
+        }
+      ],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "135-2026-OL-M-A-017",
+      "number": 17,
+      "topic": "Indian Constitution – President",
+      "question_ml": "''രാഷ്ട്രപതിയുടെ ഓഫീസ് ഒരു എമർജൻസി വിളക്കു പോലെയാണ്. പ്രതിസന്ധികളുയരുമ്പോൾ വിളക്ക് തെളിയും, പ്രതിസന്ധി തീരുന്നതോടെ വിളക്ക് താനേ അണയുകയും ചെയ്യും''. ഇത് ആരുടെ വാക്കുകളാണ്?",
+      "options": {
+        "A": "ഡോ. രാജേന്ദ്രപ്രസാദ്",
+        "B": "ഡോ. എസ്. രാധാകൃഷ്ണൻ",
+        "C": "നീലം സഞ്ജീവ റെഡ്ഡി",
+        "D": "ആർ. വെങ്കിട്ടരാമൻ"
+      },
+      "answer": "D",
+      "deleted": false,
+      "explanation": {
+        "en": "R. Venkataraman, President from 1987 to 1992, compared the office to an emergency lamp: it comes on by itself in a crisis and goes off when normal conditions return.",
+        "ml": "1987 മുതൽ 1992 വരെ രാഷ്ട്രപതിയായിരുന്ന ആർ. വെങ്കിട്ടരാമനാണ് ഈ പദവിയെ എമർജൻസി വിളക്കിനോട് ഉപമിച്ചത്: പ്രതിസന്ധിയിൽ താനേ തെളിയും, സാധാരണ നിലയാകുമ്പോൾ അണയും."
+      },
+      "facts": [
+        {
+          "en": "Dr. Rajendra Prasad is the only President to be elected twice.",
+          "ml": "രണ്ടുതവണ തെരഞ്ഞെടുക്കപ്പെട്ട ഏക രാഷ്ട്രപതി ഡോ. രാജേന്ദ്രപ്രസാദ്."
+        },
+        {
+          "en": "Dr. S. Radhakrishnan was the first Vice President. His birthday, 5 September, is Teachers' Day.",
+          "ml": "ആദ്യ ഉപരാഷ്ട്രപതി ഡോ. എസ്. രാധാകൃഷ്ണൻ. ജന്മദിനമായ സെപ്റ്റംബർ 5 അധ്യാപക ദിനം."
+        },
+        {
+          "en": "Neelam Sanjiva Reddy was elected President unopposed in 1977.",
+          "ml": "1977-ൽ എതിരില്ലാതെ രാഷ്ട്രപതിയായി തെരഞ്ഞെടുക്കപ്പെട്ടത് നീലം സഞ്ജീവ റെഡ്ഡി."
+        }
+      ],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "135-2026-OL-M-A-018",
+      "number": 18,
+      "topic": "Indian Constitution – Amendments",
+      "question_ml": "താഴെ കൊടുത്തിരിക്കുന്ന പ്രസ്താവന സാധൂകരിക്കുക.",
+      "statements": [
+        "(i) ഇന്ത്യൻ ഭരണഘടനയുടെ 106-ാം ഭേദഗതിയും ഭരണഘടനയുടെ 128-ാം ഭേദഗതി ബില്ലുമാണ് നാരീശക്തിവന്ദൻ അധിനീയം",
+        "(ii) ഈ ബില്ലിനെ ''ദൈവനിയോഗം'' എന്ന് ആണ് നിയമമന്ത്രി ബില്ല് അവതരണസമയത്ത് വിശേഷിപ്പിച്ചത്",
+        "(iii) പട്ടികജാതി-പട്ടിക വർഗ്ഗക്കാർക്കും മറ്റ് പിന്നോക്ക വിഭാഗങ്ങൾക്കും ഉപസംവരണവും ഈ ബില്ലിൽ വ്യവസ്ഥ ചെയ്യുന്നു",
+        "(iv) ലോകസഭയിൽ ഈ ബിൽ അവതരിപ്പിച്ചത് കേന്ദ്ര നിയമ മന്ത്രി അർജ്ജുൻ മേഘവാൾ ആണ്"
+      ],
+      "options": {
+        "A": "(i), (iv) ശരി",
+        "B": "(i), (iii) ശരി",
+        "C": "(ii), (iii) ശരി",
+        "D": "(iii), (iv) ശരി"
+      },
+      "answer": "A",
+      "deleted": false,
+      "explanation": {
+        "en": "(i) and (iv) are correct. The Nari Shakti Vandan Adhiniyam (2023) is the 106th Amendment, passed from the 128th Amendment Bill. Law Minister Arjun Ram Meghwal introduced it in the Lok Sabha on 19 September 2023. (iii) is wrong: there is a sub-quota for SC and ST women, but none for other backward classes. PSC's key also treats (ii) as wrong.",
+        "ml": "(i), (iv) ശരിയാണ്. നാരീശക്തി വന്ദൻ അധിനിയം (2023) 106-ാം ഭേദഗതിയാണ്; 128-ാം ഭേദഗതി ബില്ലായാണ് അവതരിപ്പിച്ചത്. 2023 സെപ്റ്റംബർ 19-ന് നിയമമന്ത്രി അർജുൻ റാം മേഘ്‌വാൾ ലോക്‌സഭയിൽ അവതരിപ്പിച്ചു. (iii) തെറ്റ്: പട്ടികജാതി-പട്ടികവർഗ സ്ത്രീകൾക്ക് ഉപസംവരണമുണ്ട്, മറ്റ് പിന്നോക്ക വിഭാഗങ്ങൾക്കില്ല. PSC ഉത്തരസൂചിക (ii)-ഉം തെറ്റായി കണക്കാക്കുന്നു."
+      },
+      "facts": [
+        {
+          "en": "It reserves one-third of the seats for women in the Lok Sabha, the state assemblies and the Delhi assembly.",
+          "ml": "ലോക്‌സഭ, സംസ്ഥാന നിയമസഭകൾ, ഡൽഹി നിയമസഭ എന്നിവയിൽ സ്ത്രീകൾക്ക് മൂന്നിലൊന്ന് സീറ്റ് സംവരണം ചെയ്യുന്നു."
+        },
+        {
+          "en": "It was the first bill taken up in the new Parliament building.",
+          "ml": "പുതിയ പാർലമെന്റ് മന്ദിരത്തിൽ പരിഗണിച്ച ആദ്യ ബില്ലാണിത്."
+        },
+        {
+          "en": "The Act added Articles 330A and 332A, and fixed the reservation for 15 years from its start.",
+          "ml": "അനുച്ഛേദം 330A, 332A എന്നിവ ചേർത്തു; സംവരണ കാലാവധി തുടക്കം മുതൽ 15 വർഷം."
+        }
+      ],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "135-2026-OL-M-A-019",
+      "number": 19,
+      "topic": "Indian Constitution – Commissions",
+      "question_ml": "ഇന്ത്യൻ ഭരണഘടന പുനരവലോകനം ചെയ്യുന്നതിനുവേണ്ടി 2000-ൽ നിയമിക്കപ്പെട്ട കമ്മീഷൻറെ ചെയർമാൻ",
+      "options": {
+        "A": "ബി.പി. മണ്ഡൽ",
+        "B": "ജസ്റ്റീസ് വെങ്കടചെല്ലയ്യ",
+        "C": "ജസ്റ്റീസ് കെ. ബാലകൃഷ്ണൻ",
+        "D": "ജസ്റ്റീസ് കപാഡിയ"
+      },
+      "answer": "B",
+      "deleted": false,
+      "explanation": {
+        "en": "The National Commission to Review the Working of the Constitution (NCRWC) was set up in February 2000 under former Chief Justice M.N. Venkatachaliah. It gave its report in 2002.",
+        "ml": "മുൻ ചീഫ് ജസ്റ്റിസ് എം.എൻ. വെങ്കടചെല്ലയ്യയുടെ അധ്യക്ഷതയിൽ 2000 ഫെബ്രുവരിയിലാണ് ഭരണഘടനാ പ്രവർത്തന പുനരവലോകന ദേശീയ കമ്മീഷൻ (NCRWC) രൂപീകരിച്ചത്. 2002-ൽ റിപ്പോർട്ട് നൽകി."
+      },
+      "facts": [
+        {
+          "en": "B.P. Mandal headed the Second Backward Classes Commission (1979), which recommended 27% reservation for OBCs.",
+          "ml": "ബി.പി. മണ്ഡൽ: രണ്ടാം പിന്നോക്ക വിഭാഗ കമ്മീഷൻ (1979) അധ്യക്ഷൻ; OBC-ക്ക് 27% സംവരണം ശുപാർശ ചെയ്തു."
+        },
+        {
+          "en": "K.G. Balakrishnan was the first Malayali to become Chief Justice of India (2007-2010).",
+          "ml": "ഇന്ത്യയുടെ ചീഫ് ജസ്റ്റിസായ ആദ്യ മലയാളി കെ.ജി. ബാലകൃഷ്ണൻ (2007-2010)."
+        },
+        {
+          "en": "S.H. Kapadia was Chief Justice of India from 2010 to 2012.",
+          "ml": "എസ്.എച്ച്. കപാഡിയ 2010-2012 കാലത്ത് ചീഫ് ജസ്റ്റിസ്."
+        }
+      ],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "135-2026-OL-M-A-020",
+      "number": 20,
+      "topic": "Kerala – Forests",
+      "question_ml": "കേരളത്തിൽ ''കോനോലി പ്ലോട്ട്'' എന്ന് അറിയപ്പെടുന്ന സ്ഥലം ഏത് ജില്ലയിൽ സ്ഥിതിചെയ്യുന്നു?",
+      "options": {
+        "A": "ഇടുക്കി",
+        "B": "വയനാട്",
+        "C": "മലപ്പുറം",
+        "D": "കണ്ണൂർ"
+      },
+      "answer": "C",
+      "deleted": false,
+      "explanation": {
+        "en": "Conolly's Plot is at Nilambur in Malappuram district. It is known as the world's first (oldest) teak plantation, started in the 1840s.",
+        "ml": "മലപ്പുറം ജില്ലയിലെ നിലമ്പൂരിലാണ് കനോലി പ്ലോട്ട്. 1840-കളിൽ ആരംഭിച്ച ഇത് ലോകത്തിലെ ആദ്യത്തെ (ഏറ്റവും പഴക്കമുള്ള) തേക്കിൻതോട്ടമായി അറിയപ്പെടുന്നു."
+      },
+      "facts": [
+        {
+          "en": "It is named after H.V. Conolly, the British Collector of Malabar. Chathu Menon helped him raise the plantation.",
+          "ml": "മലബാർ കളക്ടറായിരുന്ന എച്ച്.വി. കനോലിയുടെ പേരിലാണ് ഇത്. തോട്ടം വളർത്താൻ സഹായിച്ചത് ചാത്തു മേനോൻ."
+        },
+        {
+          "en": "The Teak Museum is also at Nilambur.",
+          "ml": "തേക്ക് മ്യൂസിയവും നിലമ്പൂരിലാണ്."
+        },
+        {
+          "en": "The Conolly Canal is also named after him.",
+          "ml": "കനോലി കനാലും അദ്ദേഹത്തിന്റെ പേരിലാണ്."
+        }
+      ],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "135-2026-OL-M-A-021",
+      "number": 21,
+      "topic": "Kerala – Banking",
+      "question_ml": "കേരളത്തിൽ ആദ്യമായി രൂപം കൊണ്ട സ്വകാര്യബാങ്ക് ഏതെന്ന് കണ്ടെത്തുക?",
+      "options": {
+        "A": "ഇംപീരിയർ ബാങ്ക്",
+        "B": "ഇന്ത്യൻ നാഷണൽ ബാങ്ക്",
+        "C": "ചാർട്ടേഡ് ബാങ്ക്",
+        "D": "നെടുങ്ങാടി ബാങ്ക്"
+      },
+      "answer": "D",
+      "deleted": false,
+      "explanation": {
+        "en": "Nedungadi Bank was Kerala's first private bank. Appu Nedungadi founded it at Kozhikode in 1899.",
+        "ml": "കേരളത്തിലെ ആദ്യ സ്വകാര്യ ബാങ്ക് നെടുങ്ങാടി ബാങ്കാണ്. 1899-ൽ കോഴിക്കോട്ട് അപ്പു നെടുങ്ങാടി സ്ഥാപിച്ചു."
+      },
+      "facts": [
+        {
+          "en": "Nedungadi Bank was merged with Punjab National Bank in 2003.",
+          "ml": "2003-ൽ നെടുങ്ങാടി ബാങ്ക് പഞ്ചാബ് നാഷണൽ ബാങ്കിൽ ലയിച്ചു."
+        },
+        {
+          "en": "Appu Nedungadi also wrote 'Kundalatha' (1887), an early Malayalam novel.",
+          "ml": "ആദ്യകാല മലയാള നോവലായ 'കുന്ദലത' (1887) എഴുതിയതും അപ്പു നെടുങ്ങാടിയാണ്."
+        },
+        {
+          "en": "The Imperial Bank of India (1921) became the State Bank of India in 1955.",
+          "ml": "ഇംപീരിയൽ ബാങ്ക് ഓഫ് ഇന്ത്യ (1921) 1955-ൽ സ്റ്റേറ്റ് ബാങ്ക് ഓഫ് ഇന്ത്യയായി."
+        }
+      ],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "135-2026-OL-M-A-022",
+      "number": 22,
+      "topic": "Kerala – Welfare Schemes",
+      "question_ml": "കേരള സംസ്ഥാന സർക്കാർ എംപ്ലോയ്മെൻറ് എക്സ്ചേഞ്ചുകൾ വഴി ഭിന്നശേഷി വിഭാഗങ്ങളെ സമൂഹത്തിൻറെ മുഖ്യധാരയിലേയ്ക്ക് കൈപിടിച്ചുയർത്താൻ ആവിഷ്കരിച്ച പദ്ധതി",
+      "options": {
+        "A": "കൈവല്യ പദ്ധതി",
+        "B": "നവജീവൻ",
+        "C": "ആശ്വാസ നിധി",
+        "D": "സ്നേഹ സാന്ത്വനം"
+      },
+      "answer": "A",
+      "deleted": false,
+      "explanation": {
+        "en": "Kaivalya is the Employment Department's rehabilitation scheme for differently abled job seekers registered at employment exchanges. It includes career guidance, training and self-employment loans.",
+        "ml": "എംപ്ലോയ്മെന്റ് എക്സ്ചേഞ്ചുകളിൽ രജിസ്റ്റർ ചെയ്ത ഭിന്നശേഷിക്കാരായ ഉദ്യോഗാർത്ഥികൾക്കുള്ള തൊഴിൽ വകുപ്പിന്റെ പുനരധിവാസ പദ്ധതിയാണ് കൈവല്യ. തൊഴിൽ മാർഗനിർദേശം, പരിശീലനം, സ്വയംതൊഴിൽ വായ്പ എന്നിവ ഉൾപ്പെടുന്നു."
+      },
+      "facts": [
+        {
+          "en": "Navajeevan: self-employment scheme for registered job seekers aged 50 to 65.",
+          "ml": "നവജീവൻ: 50-65 പ്രായമുള്ള, രജിസ്റ്റർ ചെയ്ത ഉദ്യോഗാർത്ഥികൾക്കുള്ള സ്വയംതൊഴിൽ പദ്ധതി."
+        },
+        {
+          "en": "Snehasanthwanam: help for endosulfan victims.",
+          "ml": "സ്നേഹസാന്ത്വനം: എൻഡോസൾഫാൻ ദുരിതബാധിതർക്കുള്ള സഹായം."
+        },
+        {
+          "en": "Sharanya: the Employment Department's self-employment scheme for destitute women.",
+          "ml": "ശരണ്യ: അശരണരായ സ്ത്രീകൾക്കുള്ള തൊഴിൽ വകുപ്പിന്റെ സ്വയംതൊഴിൽ പദ്ധതി."
+        }
+      ],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "135-2026-OL-M-A-023",
+      "number": 23,
+      "topic": "Kerala History – Guruvayur Satyagraha",
+      "question_ml": "ഗുരുവായൂർ ക്ഷേത്രത്തിൽ എല്ലാ ജാതിയിൽപ്പെട്ട ഹിന്ദുക്കൾക്ക് പ്രവേശനം അനുവദിയ്ക്കണമെന്ന് ആവശ്യപ്പെട്ട് കെ. കേളപ്പൻറെ നേതൃത്വത്തിൽ 1931-ൽ ഗുരുവായൂർ സത്യാഗ്രഹം നടത്തപ്പെട്ടു. ഈ സമരത്തിൻറെ വാളണ്ടിയർ ക്യാപ്റ്റൻ ആരെന്ന് കണ്ടെത്തുക.",
+      "options": {
+        "A": "ടി.കെ. മാധവൻ",
+        "B": "മന്നത്ത് പത്മനാഭൻ",
+        "C": "എ.കെ. ഗോപാലൻ",
+        "D": "പി. കൃഷ്ണപിള്ള"
+      },
+      "answer": "C",
+      "deleted": false,
+      "explanation": {
+        "en": "A.K. Gopalan (AKG) was the volunteer captain of the Guruvayur Satyagraha, which began on 1 November 1931.",
+        "ml": "1931 നവംബർ 1-ന് ആരംഭിച്ച ഗുരുവായൂർ സത്യാഗ്രഹത്തിന്റെ വാളണ്ടിയർ ക്യാപ്റ്റൻ എ.കെ. ഗോപാലൻ (എ.കെ.ജി.) ആയിരുന്നു."
+      },
+      "facts": [
+        {
+          "en": "T.K. Madhavan led the Vaikom Satyagraha (1924-25). He died in 1930, before the Guruvayur Satyagraha.",
+          "ml": "ടി.കെ. മാധവൻ വൈക്കം സത്യാഗ്രഹത്തിന്റെ (1924-25) നേതാവ്. ഗുരുവായൂർ സത്യാഗ്രഹത്തിനു മുമ്പ് 1930-ൽ അന്തരിച്ചു."
+        },
+        {
+          "en": "Mannathu Padmanabhan led the Savarna Jatha in support of the Vaikom Satyagraha.",
+          "ml": "വൈക്കം സത്യാഗ്രഹത്തെ പിന്തുണച്ച് സവർണ ജാഥ നയിച്ചത് മന്നത്ത് പത്മനാഭൻ."
+        },
+        {
+          "en": "P. Krishna Pillai rang the bell at the Guruvayur temple sanctum during the satyagraha and was beaten for it.",
+          "ml": "സത്യാഗ്രഹത്തിനിടെ ഗുരുവായൂർ ക്ഷേത്രത്തിലെ മണി മുഴക്കിയതിന് പി. കൃഷ്ണപിള്ളയ്ക്ക് മർദ്ദനമേറ്റു."
+        }
+      ],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "135-2026-OL-M-A-024",
+      "number": 24,
+      "topic": "Science – Biology",
+      "question_ml": "താരതമ്യേന വലിയ അളവിൽ മനുഷ്യശരീരത്തിന് ആവശ്യമായ ധാതുക്കളാണ് മാക്രോമിനറലുകൾ. താഴെ തന്നിരിക്കുന്നവയിൽ മാക്രോമിനറലുകൾ ഏതൊക്കെ?",
+      "statements": [
+        "(i) സോഡിയം",
+        "(ii) ഇരുമ്പ്",
+        "(iii) ഫോസ്ഫറസ്",
+        "(iv) സിങ്ക്"
+      ],
+      "options": {
+        "A": "(i) and (iii)",
+        "B": "(i) and (ii)",
+        "C": "(iii) and (iv)",
+        "D": "(ii) and (iv)"
+      },
+      "answer": "A",
+      "deleted": false,
+      "explanation": {
+        "en": "Sodium and phosphorus are macrominerals: the body needs more than about 100 mg of each a day. Iron and zinc are needed only in small amounts, so they are trace (micro) minerals.",
+        "ml": "സോഡിയവും ഫോസ്ഫറസും മാക്രോമിനറലുകളാണ്; ദിവസം ഏകദേശം 100 മി.ഗ്രാമിൽ കൂടുതൽ വേണം. ഇരുമ്പും സിങ്കും ചെറിയ അളവിൽ മാത്രം വേണ്ട സൂക്ഷ്മ (മൈക്രോ) ധാതുക്കളാണ്."
+      },
+      "facts": [
+        {
+          "en": "Macrominerals: calcium, phosphorus, sodium, potassium, chlorine, magnesium and sulphur.",
+          "ml": "മാക്രോമിനറലുകൾ: കാൽസ്യം, ഫോസ്ഫറസ്, സോഡിയം, പൊട്ടാസ്യം, ക്ലോറിൻ, മഗ്നീഷ്യം, സൾഫർ."
+        },
+        {
+          "en": "Iron is needed for haemoglobin. Lack of it causes anaemia.",
+          "ml": "ഹീമോഗ്ലോബിൻ നിർമ്മാണത്തിന് ഇരുമ്പ് വേണം; കുറവ് വിളർച്ചയുണ്ടാക്കും."
+        },
+        {
+          "en": "Iodine is also a trace mineral. Lack of it causes goitre.",
+          "ml": "അയഡിനും സൂക്ഷ്മ ധാതുവാണ്; കുറവ് ഗോയിറ്ററിന് കാരണം."
+        }
+      ],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "135-2026-OL-M-A-025",
+      "number": 25,
+      "topic": "Science – Biology",
+      "question_ml": "പാൻക്രിയാസ് ഗ്രന്ഥി ഉത്പാദിപ്പിക്കുന്ന ഒരു ഹോർമോണായ ഗ്ലൂക്കഗോണിൻറെ ധർമ്മങ്ങളാണ് ചുവടെ തന്നിരിക്കുന്നത്. ഇതിൽ തെറ്റായ പ്രസ്താവന ഏത്?",
+      "options": {
+        "A": "രക്തത്തിൽ ഗ്ലൂക്കോസിൻറെ അളവ് കൂട്ടുന്നു",
+        "B": "ഇത് ഒരു സ്റ്റിറോയ്ഡ് ഹോർമോൺ ആകുന്നു",
+        "C": "കരളിൽ സംഭരിച്ചിരിക്കുന്ന ഗ്ലൈക്കോജനെ ഗ്ലാക്കോസ് ആക്കി മാറ്റുന്നു",
+        "D": "ഇൻസുലിൻറെ പ്രവർത്തനത്തിന് വിപരീത പ്രവർത്തനം"
+      },
+      "answer": "B",
+      "deleted": false,
+      "explanation": {
+        "en": "Glucagon is a peptide (protein) hormone, not a steroid, so B is the wrong statement. It raises blood glucose by breaking down liver glycogen into glucose, which is the opposite of what insulin does.",
+        "ml": "ഗ്ലൂക്കഗോൺ ഒരു പെപ്റ്റൈഡ് (പ്രോട്ടീൻ) ഹോർമോണാണ്, സ്റ്റിറോയ്ഡല്ല; അതിനാൽ B ആണ് തെറ്റായ പ്രസ്താവന. കരളിലെ ഗ്ലൈക്കോജനെ ഗ്ലൂക്കോസാക്കി ഇത് രക്തത്തിലെ ഗ്ലൂക്കോസ് കൂട്ടുന്നു; ഇൻസുലിന്റെ നേർവിപരീതം."
+      },
+      "facts": [
+        {
+          "en": "Alpha cells of the islets of Langerhans make glucagon; beta cells make insulin.",
+          "ml": "ഐലറ്റ്സ് ഓഫ് ലാംഗർഹാൻസിലെ ആൽഫ കോശങ്ങൾ ഗ്ലൂക്കഗോണും ബീറ്റ കോശങ്ങൾ ഇൻസുലിനും ഉൽപ്പാദിപ്പിക്കുന്നു."
+        },
+        {
+          "en": "Steroid hormones include cortisol, testosterone, oestrogen and progesterone.",
+          "ml": "സ്റ്റിറോയ്ഡ് ഹോർമോണുകൾ: കോർട്ടിസോൾ, ടെസ്റ്റോസ്റ്റിറോൺ, ഈസ്ട്രജൻ, പ്രൊജസ്റ്ററോൺ."
+        },
+        {
+          "en": "Too little insulin action causes diabetes mellitus.",
+          "ml": "ഇൻസുലിന്റെ കുറവോ പ്രവർത്തനക്കുറവോ പ്രമേഹത്തിന് കാരണമാകുന്നു."
+        }
+      ],
+      "memory_tip": {
+        "en": "Alpha raises, beta lowers: alpha cells (glucagon) raise blood sugar, beta cells (insulin) lower it.",
+        "ml": "ആൽഫ കൂട്ടും, ബീറ്റ കുറയ്ക്കും: ഗ്ലൂക്കഗോൺ പഞ്ചസാര കൂട്ടുന്നു, ഇൻസുലിൻ കുറയ്ക്കുന്നു."
+      },
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "135-2026-OL-M-A-026",
+      "number": 26,
+      "topic": "Science – Environment",
+      "question_ml": "കീടനാശിനി പോലുള്ള രാസവസ്തുക്കൾ തടാകങ്ങളിൽ എത്തിപ്പെട്ട് അവ ഭക്ഷ്യശൃംഖലയിലെ ഉയർന്ന ശ്രേണിയിൽ കൂടുതൽ സാന്ദ്രതയിൽ കേന്ദ്രീകരിക്കുന്നു. ഈ പാരിസ്ഥിതിക പ്രശ്നത്തിൻറെ പേരെന്ത്?",
+      "options": {
+        "A": "ബയോളജിക്കൽ ഓക്സിജൻ ഡിമാൻഡ്",
+        "B": "ബയോമാഗ്നിഫിക്കേഷൻ",
+        "C": "ബയോഫോർട്ടിഫിക്കേഷൻ",
+        "D": "വിഘാടനം"
+      },
+      "answer": "B",
+      "deleted": false,
+      "explanation": {
+        "en": "Biomagnification is the rise in concentration of a toxic substance, such as DDT or mercury, at each higher level of the food chain. It happens because the body cannot break these substances down or excrete them.",
+        "ml": "DDT, മെർക്കുറി തുടങ്ങിയ വിഷവസ്തുക്കളുടെ സാന്ദ്രത ഭക്ഷ്യശൃംഖലയിലെ ഓരോ ഉയർന്ന തലത്തിലും കൂടിവരുന്നതാണ് ബയോമാഗ്നിഫിക്കേഷൻ. ശരീരത്തിന് ഇവയെ വിഘടിപ്പിക്കാനോ പുറന്തള്ളാനോ കഴിയാത്തതാണ് കാരണം."
+      },
+      "facts": [
+        {
+          "en": "Biological oxygen demand (BOD) is the oxygen microbes need to break down organic matter in water. A high BOD means more pollution.",
+          "ml": "ജലത്തിലെ ജൈവവസ്തുക്കൾ വിഘടിപ്പിക്കാൻ സൂക്ഷ്മജീവികൾക്കു വേണ്ട ഓക്സിജന്റെ അളവാണ് BOD. BOD കൂടിയാൽ മലിനീകരണം കൂടുതൽ."
+        },
+        {
+          "en": "Biofortification is breeding crops with more vitamins and minerals. Golden rice, rich in pro-vitamin A, is an example.",
+          "ml": "വിറ്റാമിനുകളും ധാതുക്കളും കൂടുതലുള്ള വിളകൾ വികസിപ്പിക്കലാണ് ബയോഫോർട്ടിഫിക്കേഷൻ. ഉദാഹരണം: ഗോൾഡൻ റൈസ് (പ്രോ-വിറ്റാമിൻ A)."
+        },
+        {
+          "en": "Decomposition is the breakdown of dead organic matter by bacteria and fungi.",
+          "ml": "മൃത ജൈവവസ്തുക്കളെ ബാക്ടീരിയയും ഫംഗസും വിഘടിപ്പിക്കുന്നതാണ് വിഘാടനം."
+        }
+      ],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "135-2026-OL-M-A-027",
+      "number": 27,
+      "topic": "Science – Health",
+      "question_ml": "താഴെ തന്നിരിക്കുന്നവയിൽ ജീവിതശൈലീരോഗങ്ങൾ ഏതൊക്കെ?",
+      "statements": [
+        "(i) പ്രമേഹം",
+        "(ii) ഉയർന്ന രക്തസമ്മർദ്ദം",
+        "(iii) ഹൈപ്പറ്റൈറ്റിസ്-ബി",
+        "(iv) ക്യാൻസർ"
+      ],
+      "options": {
+        "A": "(i), (ii) and (iv)",
+        "B": "(i), (ii) and (iii)",
+        "C": "(ii), (iii) and (iv)",
+        "D": "(i), (iii) and (iv)"
+      },
+      "answer": "A",
+      "deleted": false,
+      "explanation": {
+        "en": "Diabetes, high blood pressure and cancer are counted as lifestyle (non-communicable) diseases. Hepatitis B is an infectious disease caused by a virus.",
+        "ml": "പ്രമേഹം, ഉയർന്ന രക്തസമ്മർദ്ദം, ക്യാൻസർ എന്നിവ ജീവിതശൈലീ (പകരാത്ത) രോഗങ്ങളായി കണക്കാക്കുന്നു. ഹെപ്പറ്റൈറ്റിസ്-ബി വൈറസ് മൂലമുണ്ടാകുന്ന പകർച്ചവ്യാധിയാണ്."
+      },
+      "facts": [
+        {
+          "en": "Hepatitis B spreads through blood and other body fluids, and from mother to child. A vaccine is available.",
+          "ml": "ഹെപ്പറ്റൈറ്റിസ്-ബി രക്തം, ശരീരദ്രവങ്ങൾ എന്നിവയിലൂടെയും അമ്മയിൽ നിന്ന് കുഞ്ഞിലേക്കും പകരുന്നു. വാക്സിൻ ലഭ്യമാണ്."
+        },
+        {
+          "en": "Tobacco, alcohol, unhealthy food and lack of exercise are the main risk factors for lifestyle diseases.",
+          "ml": "പുകയില, മദ്യം, അനാരോഗ്യകരമായ ഭക്ഷണം, വ്യായാമക്കുറവ് എന്നിവയാണ് ജീവിതശൈലീ രോഗങ്ങളുടെ പ്രധാന അപകട ഘടകങ്ങൾ."
+        }
+      ],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "135-2026-OL-M-A-028",
+      "number": 28,
+      "topic": "Current Affairs – Reports and Indices",
+      "question_ml": "2024-ലെ ലോക ഹാപ്പിനസ്സ് വാർഷിക റിപ്പോർട്ട് പ്രകാരം പട്ടികയിൽ 126-ാം സ്ഥാനം എത്തിയ രാജ്യം",
+      "options": {
+        "A": "ഫിൻലാൻഡ്",
+        "B": "മലേഷ്യ",
+        "C": "ഇന്ത്യ",
+        "D": "സിംഗപ്പൂർ"
+      },
+      "answer": "C",
+      "deleted": false,
+      "explanation": {
+        "en": "India was ranked 126th of 143 countries in the World Happiness Report 2024, the same rank as in 2023.",
+        "ml": "2024-ലെ ലോക ഹാപ്പിനസ് റിപ്പോർട്ടിൽ 143 രാജ്യങ്ങളിൽ ഇന്ത്യ 126-ാം സ്ഥാനത്തായിരുന്നു; 2023-ലും ഇതേ റാങ്ക്."
+      },
+      "facts": [
+        {
+          "en": "Finland was first in 2024, for the seventh year in a row.",
+          "ml": "2024-ൽ ഫിൻലാൻഡ് തുടർച്ചയായ ഏഴാം വർഷവും ഒന്നാമത്."
+        },
+        {
+          "en": "Singapore (30th) was the highest-ranked country in Asia in the 2024 report.",
+          "ml": "2024 റിപ്പോർട്ടിൽ ഏഷ്യയിൽ ഏറ്റവും മുന്നിൽ സിംഗപ്പൂർ (30-ാം സ്ഥാനം)."
+        },
+        {
+          "en": "Afghanistan was last (143rd) in 2024.",
+          "ml": "2024-ൽ അവസാന സ്ഥാനം (143) അഫ്ഗാനിസ്ഥാന്."
+        },
+        {
+          "en": "In the 2025 report India rose to 118th.",
+          "ml": "2025 റിപ്പോർട്ടിൽ ഇന്ത്യ 118-ാം സ്ഥാനത്തേക്ക് ഉയർന്നു."
+        }
+      ],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "needs_check"
+    },
+    {
+      "id": "135-2026-OL-M-A-029",
+      "number": 29,
+      "topic": "Science – Physics",
+      "question_ml": "പ്രൊജക്ടൈൽ ചലനത്തിൽ വസ്തു പരമാവധി ഉയരത്തിൽ എത്തുമ്പോൾ പ്രവേഗത്തിനും ത്വരണത്തിനും ഇടയിലുള്ള കോൺ എത്ര ഡിഗ്രി ആയിരിക്കും?",
+      "options": {
+        "A": "0°",
+        "B": "45°",
+        "C": "90°",
+        "D": "60°"
+      },
+      "answer": "C",
+      "deleted": false,
+      "explanation": {
+        "en": "At the highest point the vertical part of the velocity is zero, so the velocity is horizontal. The acceleration is g, acting vertically down. The angle between them is 90°.",
+        "ml": "ഏറ്റവും ഉയർന്ന സ്ഥാനത്ത് പ്രവേഗത്തിന്റെ ലംബ ഘടകം പൂജ്യമാണ്; അതിനാൽ പ്രവേഗം തിരശ്ചീനം. ത്വരണം g ലംബമായി താഴേക്ക്. ഇവയ്ക്കിടയിലെ കോൺ 90°."
+      },
+      "facts": [
+        {
+          "en": "The path of a projectile is a parabola.",
+          "ml": "പ്രൊജക്ടൈലിന്റെ സഞ്ചാരപഥം പരാബോളയാണ്."
+        },
+        {
+          "en": "On level ground, without air resistance, the range is greatest when the angle of projection is 45°.",
+          "ml": "വായു പ്രതിരോധമില്ലെങ്കിൽ, നിരപ്പായ തലത്തിൽ 45° കോണിൽ എറിയുമ്പോഴാണ് പരമാവധി ദൂരം (range)."
+        }
+      ],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "135-2026-OL-M-A-030",
+      "number": 30,
+      "topic": "Science – Physics",
+      "question_ml": "ഹൈഡ്രോളിക് ലിഫ്റ്റിൻറെ പ്രവർത്തനം ഏത് നിയമം അനുസരിച്ചാണ്?",
+      "options": {
+        "A": "പാസ്കൽ നിയമം",
+        "B": "ന്യൂട്ടൻറെ ചലന നിയമങ്ങൾ",
+        "C": "കെപ്ലറുടെ നിയമം",
+        "D": "ബെർണോളിസ് നിയമം"
+      },
+      "answer": "A",
+      "deleted": false,
+      "explanation": {
+        "en": "A hydraulic lift works on Pascal's law: pressure applied to an enclosed liquid is passed on equally in all directions. A small force on a small piston therefore gives a large force on a large piston.",
+        "ml": "ഹൈഡ്രോളിക് ലിഫ്റ്റ് പാസ്കൽ നിയമമനുസരിച്ച് പ്രവർത്തിക്കുന്നു: അടച്ച ദ്രാവകത്തിൽ പ്രയോഗിക്കുന്ന മർദ്ദം എല്ലാ ദിശയിലേക്കും ഒരുപോലെ വ്യാപിക്കുന്നു. ചെറിയ പിസ്റ്റണിലെ ചെറിയ ബലം വലിയ പിസ്റ്റണിൽ വലിയ ബലമായി മാറുന്നു."
+      },
+      "facts": [
+        {
+          "en": "Hydraulic brakes and hydraulic presses also use Pascal's law.",
+          "ml": "ഹൈഡ്രോളിക് ബ്രേക്ക്, ഹൈഡ്രോളിക് പ്രസ് എന്നിവയും പാസ്കൽ നിയമം ഉപയോഗിക്കുന്നു."
+        },
+        {
+          "en": "Bernoulli's principle: where a fluid flows faster, its pressure is lower. Sprayers and the venturi meter use it.",
+          "ml": "ബെർണോളി തത്വം: ദ്രവത്തിന്റെ വേഗം കൂടുന്നിടത്ത് മർദ്ദം കുറയും. സ്പ്രേയർ, വെഞ്ചുറിമീറ്റർ എന്നിവ ഉദാഹരണം."
+        },
+        {
+          "en": "Kepler's three laws describe the motion of planets.",
+          "ml": "കെപ്ലറുടെ മൂന്ന് നിയമങ്ങൾ ഗ്രഹചലനത്തെക്കുറിച്ചാണ്."
+        },
+        {
+          "en": "Rocket launch is an example of Newton's third law.",
+          "ml": "റോക്കറ്റ് വിക്ഷേപണം ന്യൂട്ടന്റെ മൂന്നാം നിയമത്തിന് ഉദാഹരണം."
+        }
+      ],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "135-2026-OL-M-A-031",
+      "number": 31,
+      "topic": "Science – Physics",
+      "question_ml": "പ്രകാശ തീവ്രതയുടെ യൂണിറ്റ് എന്താണ്?",
+      "options": {
+        "A": "വാട്ട്",
+        "B": "കാൻഡെല",
+        "C": "ഹെൻറി",
+        "D": "ആംമ്പിയർ"
+      },
+      "answer": "B",
+      "deleted": false,
+      "explanation": {
+        "en": "The SI unit of luminous intensity is the candela (cd). It is one of the seven SI base units.",
+        "ml": "പ്രകാശ തീവ്രതയുടെ SI യൂണിറ്റ് കാൻഡെല (cd). ഏഴ് SI അടിസ്ഥാന യൂണിറ്റുകളിൽ ഒന്നാണിത്."
+      },
+      "facts": [
+        {
+          "en": "Watt: power.",
+          "ml": "വാട്ട്: പവർ."
+        },
+        {
+          "en": "Henry: inductance.",
+          "ml": "ഹെൻറി: ഇൻഡക്റ്റൻസ്."
+        },
+        {
+          "en": "Ampere: electric current, also a base unit.",
+          "ml": "ആമ്പിയർ: വൈദ്യുത പ്രവാഹം; ഇതും അടിസ്ഥാന യൂണിറ്റ്."
+        }
+      ],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "135-2026-OL-M-A-032",
+      "number": 32,
+      "topic": "Science & Technology – Space",
+      "question_ml": "ചാന്ദ്രയാൻ-3 വിക്ഷേപിച്ചത് എവിടെ നിന്നാണ്?",
+      "options": {
+        "A": "സതീഷ് ധവാൻ സ്പേയ്സ് സെൻറർ (SDSC)",
+        "B": "വിക്രം സാരാഭായ് സ്പേയ്സ് സെൻറർ (VSSC)",
+        "C": "ഇൻഡ്യൻ സ്പേയ്സ് റിസർച്ച് ഓർഗനൈസേഷൻ (ISRO)",
+        "D": "ഡിഫൻസ് റിസർച്ച് ആൻറ് ഡിപ്പാർട്ട്മെൻറ് ഓർഗനൈസേഷൻ (DRDO)"
+      },
+      "answer": "A",
+      "deleted": false,
+      "explanation": {
+        "en": "Chandrayaan-3 was launched on 14 July 2023 by the LVM3-M4 rocket from the Satish Dhawan Space Centre at Sriharikota, Andhra Pradesh.",
+        "ml": "2023 ജൂലൈ 14-ന് ആന്ധ്രാപ്രദേശിലെ ശ്രീഹരിക്കോട്ടയിലുള്ള സതീഷ് ധവാൻ സ്പേസ് സെന്ററിൽ നിന്ന് LVM3-M4 റോക്കറ്റിലാണ് ചന്ദ്രയാൻ-3 വിക്ഷേപിച്ചത്."
+      },
+      "facts": [
+        {
+          "en": "It landed near the Moon's south pole on 23 August 2023, now observed as National Space Day.",
+          "ml": "2023 ഓഗസ്റ്റ് 23-ന് ചന്ദ്രന്റെ ദക്ഷിണധ്രുവത്തിനടുത്ത് ഇറങ്ങി; ഈ ദിവസം ദേശീയ ബഹിരാകാശ ദിനം."
+        },
+        {
+          "en": "VSSC at Thiruvananthapuram develops ISRO's launch vehicles.",
+          "ml": "തിരുവനന്തപുരത്തെ VSSC, ISRO-യുടെ വിക്ഷേപണ വാഹനങ്ങൾ വികസിപ്പിക്കുന്നു."
+        },
+        {
+          "en": "ISRO, the agency that ran the mission, has its headquarters in Bengaluru.",
+          "ml": "ദൗത്യം നടത്തിയ ഏജൻസിയായ ISRO-യുടെ ആസ്ഥാനം ബെംഗളൂരു."
+        },
+        {
+          "en": "DRDO stands for Defence Research and Development Organisation. It works on defence technology.",
+          "ml": "DRDO: ഡിഫൻസ് റിസർച്ച് ആൻഡ് ഡെവലപ്മെന്റ് ഓർഗനൈസേഷൻ; പ്രതിരോധ സാങ്കേതികവിദ്യയാണ് മേഖല."
+        }
+      ],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "135-2026-OL-M-A-033",
+      "number": 33,
+      "topic": "Science – Chemistry",
+      "question_ml": "വെയിലത്തിരിക്കുന്ന ബലൂൺ വികസിച്ച് പൊട്ടിപ്പോകുന്നു. ഇതുമായി ബന്ധപ്പെട്ട വാതക നിയമം ഏതാണ്?",
+      "options": {
+        "A": "ചാൾസ് നിയമം",
+        "B": "ബോയിൽ നിയമം",
+        "C": "അവഗാഡ്രോ നിയമം",
+        "D": "ഗേ ലുസ്സാക് നിയമം"
+      },
+      "answer": "A",
+      "deleted": false,
+      "explanation": {
+        "en": "Charles's law: at constant pressure, the volume of a fixed mass of gas is directly proportional to its absolute temperature (V ∝ T). The sun heats the air in the balloon, its volume increases and the balloon bursts.",
+        "ml": "ചാൾസ് നിയമം: മർദ്ദം സ്ഥിരമായിരിക്കുമ്പോൾ നിശ്ചിത മാസ് വാതകത്തിന്റെ വ്യാപ്തം കെൽവിൻ താപനിലയ്ക്ക് നേർ അനുപാതത്തിലാണ് (V ∝ T). വെയിലിൽ ബലൂണിലെ വായു ചൂടായി വ്യാപ്തം കൂടി ബലൂൺ പൊട്ടുന്നു."
+      },
+      "facts": [
+        {
+          "en": "Boyle's law: at constant temperature, volume is inversely proportional to pressure (PV = constant).",
+          "ml": "ബോയിൽ നിയമം: താപനില സ്ഥിരമെങ്കിൽ വ്യാപ്തം മർദ്ദത്തിന് വിപരീത അനുപാതത്തിൽ (PV = സ്ഥിരം)."
+        },
+        {
+          "en": "Avogadro's law: at the same temperature and pressure, equal volumes of gases have equal numbers of molecules.",
+          "ml": "അവഗാഡ്രോ നിയമം: ഒരേ താപനിലയിലും മർദ്ദത്തിലും തുല്യ വ്യാപ്തം വാതകങ്ങളിൽ തുല്യ എണ്ണം തന്മാത്രകൾ."
+        },
+        {
+          "en": "Gay-Lussac's law: at constant volume, pressure is directly proportional to absolute temperature.",
+          "ml": "ഗേ ലുസ്സാക് നിയമം: വ്യാപ്തം സ്ഥിരമെങ്കിൽ മർദ്ദം കെൽവിൻ താപനിലയ്ക്ക് നേർ അനുപാതത്തിൽ."
+        }
+      ],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "135-2026-OL-M-A-034",
+      "number": 34,
+      "topic": "Science – Chemistry",
+      "question_ml": "അക്വാറീജിയയെ കുറിച്ച് താഴെ പറയുന്ന പ്രസ്താവനകളിൽ ശരിയായവ ഏതെല്ലാം?",
+      "statements": [
+        "(i) അക്വാറീജിയ ഗാഢഹൈഡ്രോക്ലോറിക് ആസിഡിൻറെയും ഗാഢനൈട്രിക് ആസിഡിൻറെയും മിശ്രിതമാണ്",
+        "(ii) അക്വാറീജിയയ്ക്ക് ക്ഷാരഗുണമാണ്",
+        "(iii) അക്വാറീജിയയ്ക്ക് സ്വർണ്ണത്തെ ലയിപ്പിക്കുവാൻ കഴിയും",
+        "(iv) അക്വാറീജിയ രാസപദാർത്ഥങ്ങളുടെ രാജാവ് എന്നറിയപ്പെടുന്നു"
+      ],
+      "options": {
+        "A": "(i), (ii)",
+        "B": "(i), (iii)",
+        "C": "(i), (iv)",
+        "D": "(iii), (iv)"
+      },
+      "answer": "B",
+      "deleted": false,
+      "explanation": {
+        "en": "(i) and (iii) are correct. Aqua regia is a mixture of concentrated hydrochloric acid and concentrated nitric acid in the ratio 3:1, and it can dissolve gold. (ii) is wrong because it is strongly acidic. (iv) is wrong because sulphuric acid is called the king of chemicals.",
+        "ml": "(i), (iii) ശരിയാണ്. ഗാഢ ഹൈഡ്രോക്ലോറിക് ആസിഡും ഗാഢ നൈട്രിക് ആസിഡും 3:1 അനുപാതത്തിൽ ചേർന്നതാണ് അക്വാറീജിയ; ഇത് സ്വർണ്ണത്തെ ലയിപ്പിക്കും. (ii) തെറ്റ്: ഇതിന് ശക്തമായ അമ്ലഗുണമാണ്. (iv) തെറ്റ്: രാസവസ്തുക്കളുടെ രാജാവ് സൾഫ്യൂരിക് ആസിഡാണ്."
+      },
+      "facts": [
+        {
+          "en": "Aqua regia means 'royal water', because it dissolves noble metals such as gold and platinum.",
+          "ml": "സ്വർണ്ണം, പ്ലാറ്റിനം തുടങ്ങിയ ഉൽകൃഷ്ട ലോഹങ്ങളെ ലയിപ്പിക്കുന്നതിനാൽ 'രാജകീയ ജലം' എന്നാണ് അക്വാറീജിയയുടെ അർത്ഥം."
+        },
+        {
+          "en": "Sulphuric acid is made by the contact process and is also called oil of vitriol.",
+          "ml": "സൾഫ്യൂരിക് ആസിഡ് നിർമ്മിക്കുന്നത് സമ്പർക്ക പ്രക്രിയയിലൂടെ; 'ഓയിൽ ഓഫ് വിട്രിയോൾ' എന്നും അറിയപ്പെടുന്നു."
+        }
+      ],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "135-2026-OL-M-A-035",
+      "number": 35,
+      "topic": "Science – Chemistry",
+      "question_ml": "ഒരേ എണ്ണം പ്രോട്ടോണുകളും ഇലക്ട്രോണുകളും ഉള്ളതും എന്നാൽ വ്യത്യസ്തമായ ന്യൂട്രോണുകൾ ഉള്ളതുമായ മൂലകങ്ങളെ എന്ത് വിളിക്കുന്നു?",
+      "options": {
+        "A": "ഐസോമെറുകൾ",
+        "B": "ഐസോടോപ്പുകൾ",
+        "C": "ഐസോബാറുകൾ",
+        "D": "ഐസോടോണുകൾ"
+      },
+      "answer": "B",
+      "deleted": false,
+      "explanation": {
+        "en": "Isotopes are atoms of the same element with the same number of protons but different numbers of neutrons. Examples are protium, deuterium and tritium, the isotopes of hydrogen.",
+        "ml": "ഒരേ എണ്ണം പ്രോട്ടോണുകളും വ്യത്യസ്ത എണ്ണം ന്യൂട്രോണുകളുമുള്ള ഒരേ മൂലകത്തിന്റെ ആറ്റങ്ങളാണ് ഐസോടോപ്പുകൾ. ഉദാ: ഹൈഡ്രജന്റെ പ്രോട്ടിയം, ഡ്യൂട്ടീരിയം, ട്രിഷിയം."
+      },
+      "facts": [
+        {
+          "en": "Isobars: same mass number, different atomic number (argon-40 and calcium-40).",
+          "ml": "ഐസോബാറുകൾ: ഒരേ മാസ് നമ്പർ, വ്യത്യസ്ത അറ്റോമിക നമ്പർ (ആർഗൺ-40, കാൽസ്യം-40)."
+        },
+        {
+          "en": "Isotones: same number of neutrons, different number of protons (carbon-14 and nitrogen-15).",
+          "ml": "ഐസോടോണുകൾ: ഒരേ എണ്ണം ന്യൂട്രോൺ, വ്യത്യസ്ത എണ്ണം പ്രോട്ടോൺ (കാർബൺ-14, നൈട്രജൻ-15)."
+        },
+        {
+          "en": "Isomers: compounds with the same molecular formula but different structures.",
+          "ml": "ഐസോമെറുകൾ: ഒരേ തന്മാത്രാ സൂത്രവും വ്യത്യസ്ത ഘടനയുമുള്ള സംയുക്തങ്ങൾ."
+        }
+      ],
+      "memory_tip": {
+        "en": "IsotoPe: same Protons. IsotoNe: same Neutrons. IsobAr: same A (mass number).",
+        "ml": "IsotoPe: ഒരേ Proton. IsotoNe: ഒരേ Neutron. IsobAr: ഒരേ A (മാസ് നമ്പർ)."
+      },
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "135-2026-OL-M-A-036",
+      "number": 36,
+      "topic": "Science & Technology – Alternative Fuels",
+      "question_ml": "ഇന്ത്യയിൽ ആദ്യമായി മെഥനോളിൽ ഓടിക്കുന്ന ബസ് ആരംഭിച്ച നഗരം ഏത്?",
+      "options": {
+        "A": "മുംബൈ",
+        "B": "ബംഗളൂരു",
+        "C": "എറണാകുളം",
+        "D": "കൊൽക്കത്ത"
+      },
+      "answer": "B",
+      "deleted": false,
+      "explanation": {
+        "en": "PSC's key is Bengaluru. Buses of the city's transport corporation (BMTC) running on diesel blended with methanol were flagged off there in 2023. Needs checking: the 'first in India' claim could not be confirmed here.",
+        "ml": "PSC ഉത്തരം ബംഗളൂരു. മെഥനോൾ കലർത്തിയ ഡീസലിൽ ഓടുന്ന BMTC ബസുകൾ 2023-ൽ അവിടെ ഫ്ലാഗ് ഓഫ് ചെയ്തു. പരിശോധന വേണം: 'ഇന്ത്യയിൽ ആദ്യം' എന്നത് ഇവിടെ സ്ഥിരീകരിക്കാനായില്ല."
+      },
+      "facts": [
+        {
+          "en": "Methanol (CH₃OH) is also called wood alcohol. It is poisonous to drink.",
+          "ml": "മെഥനോൾ (CH₃OH) വുഡ് ആൽക്കഹോൾ എന്നും അറിയപ്പെടുന്നു. കുടിച്ചാൽ വിഷമാണ്."
+        },
+        {
+          "en": "Kolkata is known for its trams, the oldest electric tram service in India still running.",
+          "ml": "ഇന്ത്യയിൽ ഇപ്പോഴും ഓടുന്ന ഏറ്റവും പഴയ ഇലക്ട്രിക് ട്രാം സർവീസിന് കൊൽക്കത്ത പ്രസിദ്ധം."
+        },
+        {
+          "en": "India's first water metro began in Kochi (Ernakulam) in April 2023.",
+          "ml": "ഇന്ത്യയിലെ ആദ്യ വാട്ടർ മെട്രോ 2023 ഏപ്രിലിൽ കൊച്ചിയിൽ (എറണാകുളം) ആരംഭിച്ചു."
+        }
+      ],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "needs_check"
+    },
+    {
+      "id": "135-2026-OL-M-A-037",
+      "number": 37,
+      "topic": "Malayalam Literature – Novels",
+      "question_ml": "മലയാളത്തിലെ നോവലിസ്റ്റുകളുടെ പേരുകളും അവരുടെ രചനകളും നല്കിയിരിക്കുന്നു. ശരിയായി യോജിപ്പിച്ചത് കണ്ടെത്തുക.",
+      "statements": [
+        "1. ഒ.വി. വിജയൻ – a. വിഷകന്യക",
+        "2. യു.കെ. കുമാരൻ – b. തലമുറകൾ",
+        "3. എസ്.കെ. പൊറ്റെക്കാട് – c. തക്ഷൻകുന്ന് സ്വരൂപം",
+        "4. ഇ. സന്തോഷ് കുമാർ – d. അന്ധകാരനഴി"
+      ],
+      "options": {
+        "A": "1-a, 2-b, 3-d, 4-c",
+        "B": "1-c, 2-a, 3-d, 4-b",
+        "C": "1-b, 2-c, 3-a, 4-d",
+        "D": "1-d, 2-c, 3-b, 4-a"
+      },
+      "answer": "C",
+      "deleted": false,
+      "explanation": {
+        "en": "O.V. Vijayan – Thalamurakal; U.K. Kumaran – Thakshankunnu Swaroopam; S.K. Pottekkatt – Vishakanyaka; E. Santhosh Kumar – Andhakaranazhi. So 1-b, 2-c, 3-a, 4-d.",
+        "ml": "ഒ.വി. വിജയൻ – തലമുറകൾ; യു.കെ. കുമാരൻ – തക്ഷൻകുന്ന് സ്വരൂപം; എസ്.കെ. പൊറ്റെക്കാട് – വിഷകന്യക; ഇ. സന്തോഷ് കുമാർ – അന്ധകാരനഴി. അതിനാൽ 1-b, 2-c, 3-a, 4-d."
+      },
+      "facts": [
+        {
+          "en": "Thakshankunnu Swaroopam won the Vayalar Award in 2016.",
+          "ml": "തക്ഷൻകുന്ന് സ്വരൂപത്തിന് 2016-ലെ വയലാർ അവാർഡ് ലഭിച്ചു."
+        },
+        {
+          "en": "Vishakanyaka tells of farmers who migrated from Travancore to Malabar.",
+          "ml": "തിരുവിതാംകൂറിൽ നിന്ന് മലബാറിലേക്ക് കുടിയേറിയ കർഷകരുടെ കഥയാണ് വിഷകന്യക."
+        },
+        {
+          "en": "Other novels by O.V. Vijayan: Khasakkinte Itihasam, Dharmapuranam, Gurusagaram.",
+          "ml": "ഒ.വി. വിജയന്റെ മറ്റ് നോവലുകൾ: ഖസാക്കിന്റെ ഇതിഹാസം, ധർമ്മപുരാണം, ഗുരുസാഗരം."
+        }
+      ],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "135-2026-OL-M-A-038",
+      "number": 38,
+      "topic": "Malayalam Literature – Jnanpith Award",
+      "question_ml": "നൽകിയിരിക്കുന്ന പട്ടികയിൽ ജ്ഞാപീഠപുരസ്കാരം നേടിയ എഴുത്തുകാരുടെ മാത്രം രചനകൾ ഉൾപ്പെട്ടിരിക്കുന്നത് കണ്ടെത്തുക",
+      "options": {
+        "A": "ഒരു തെരുവിൻറെ കഥ, ഉജ്ജയിനി, ഏണിപ്പടികൾ, ഓടക്കുഴൽ",
+        "B": "ഒരു തെരുവിൻറെ കഥ, ഖസാക്കിൻറെ ഇതിഹാസം, തൽപ്പം, ഓടക്കുഴൽ",
+        "C": "ഒരു തെരുവിൻറെ കഥ, ഉജ്ജയിനി, കളിയച്ഛൻ, താമരത്തോണി",
+        "D": "ഉജ്ജയിനി, ഖസാക്കിൻറെ ഇതിഹാസം, ഏണിപ്പടികൾ, ഓടക്കുഴൽ"
+      },
+      "answer": "A",
+      "deleted": false,
+      "explanation": {
+        "en": "In A, all four authors won the Jnanpith: Oru Theruvinte Katha (S.K. Pottekkatt), Ujjayini (O.N.V. Kurup), Enippadikal (Thakazhi) and Odakkuzhal (G. Sankara Kurup). B and D include Khasakkinte Itihasam by O.V. Vijayan, and C includes two works by P. Kunhiraman Nair. Neither of them won the Jnanpith.",
+        "ml": "A-യിലെ നാല് എഴുത്തുകാരും ജ്ഞാനപീഠം നേടിയവർ: ഒരു തെരുവിന്റെ കഥ (എസ്.കെ. പൊറ്റെക്കാട്), ഉജ്ജയിനി (ഒ.എൻ.വി. കുറുപ്പ്), ഏണിപ്പടികൾ (തകഴി), ഓടക്കുഴൽ (ജി. ശങ്കരക്കുറുപ്പ്). B-യിലും D-യിലും ഒ.വി. വിജയന്റെ ഖസാക്കിന്റെ ഇതിഹാസവും C-യിൽ പി. കുഞ്ഞിരാമൻ നായരുടെ രണ്ട് കൃതികളുമുണ്ട്; ഇരുവർക്കും ജ്ഞാനപീഠം ലഭിച്ചിട്ടില്ല."
+      },
+      "facts": [
+        {
+          "en": "Kaliyachan and Thamarathoni are poetry collections by P. Kunhiraman Nair.",
+          "ml": "കളിയച്ഛൻ, താമരത്തോണി എന്നിവ പി. കുഞ്ഞിരാമൻ നായരുടെ കാവ്യകൃതികൾ."
+        },
+        {
+          "en": "G. Sankara Kurup was the first winner of the Jnanpith (1965), for Odakkuzhal.",
+          "ml": "ആദ്യ ജ്ഞാനപീഠം (1965) ഓടക്കുഴലിന് ജി. ശങ്കരക്കുറുപ്പിന്."
+        },
+        {
+          "en": "Malayalam winners: G. Sankara Kurup, S.K. Pottekkatt, Thakazhi, M.T. Vasudevan Nair, O.N.V. Kurup and Akkitham.",
+          "ml": "മലയാളത്തിലെ ജേതാക്കൾ: ജി. ശങ്കരക്കുറുപ്പ്, എസ്.കെ. പൊറ്റെക്കാട്, തകഴി, എം.ടി. വാസുദേവൻ നായർ, ഒ.എൻ.വി. കുറുപ്പ്, അക്കിത്തം."
+        }
+      ],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "135-2026-OL-M-A-039",
+      "number": 39,
+      "topic": "Sports – Team Games",
+      "question_ml": "ക്രിക്കറ്റ്, വോളിബോൾ, ബാസ്ക്കറ്റ്ബോൾ, നെറ്റ്ബോൾ എന്നീ കളികളിൽ ഒരു ടീമിൽ കളിക്കുന്ന കളിക്കാരുടെ എണ്ണം ശരിയായി ക്രമീകരിച്ച ശ്രേണി ഏത്?",
+      "options": {
+        "A": "11, 7, 6, 8",
+        "B": "11, 6, 5, 7",
+        "C": "11, 7, 6, 7",
+        "D": "10, 5, 7, 8"
+      },
+      "answer": "B",
+      "deleted": false,
+      "explanation": {
+        "en": "Players on the field or court for one team: cricket 11, volleyball 6, basketball 5, netball 7.",
+        "ml": "ഒരു ടീമിൽ കളത്തിലിറങ്ങുന്നവർ: ക്രിക്കറ്റ് 11, വോളിബോൾ 6, ബാസ്കറ്റ്ബോൾ 5, നെറ്റ്ബോൾ 7."
+      },
+      "facts": [
+        {
+          "en": "Kabaddi, water polo and handball have 7 players a side.",
+          "ml": "കബഡി, വാട്ടർ പോളോ, ഹാൻഡ്ബോൾ: 7 പേർ വീതം."
+        },
+        {
+          "en": "Football and hockey have 11 players a side, and kho-kho has 9.",
+          "ml": "ഫുട്ബോൾ, ഹോക്കി: 11 പേർ; ഖോ-ഖോ: 9 പേർ."
+        }
+      ],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "135-2026-OL-M-A-040",
+      "number": 40,
+      "topic": "Kerala Culture – Kathakali",
+      "question_ml": "കഥകളിയിൽ ''മഞ്ജുതര കുഞ്ജതല കേളിസദനേ'' എന്നു തുടങ്ങുന്ന അഷ്ടപദി ഗീതം അരങ്ങേറുന്ന ചടങ്ങ് ഏത്?",
+      "options": {
+        "A": "കേളികൊട്ട്",
+        "B": "മേളപ്പദം",
+        "C": "പുറപ്പാട്",
+        "D": "അരങ്ങുകേളി"
+      },
+      "answer": "B",
+      "deleted": false,
+      "explanation": {
+        "en": "This song from Jayadeva's Gita Govinda is sung in the Melappadam, the part where singers and drummers show their skill after the Purappadu. It is also called Manjuthara after the song's first word.",
+        "ml": "ജയദേവന്റെ ഗീതഗോവിന്ദത്തിലെ ഈ ഗാനം പാടുന്നത് മേളപ്പദത്തിലാണ്. പുറപ്പാടിനു ശേഷം ഗായകരും മേളക്കാരും പ്രാവീണ്യം പ്രകടിപ്പിക്കുന്ന ചടങ്ങാണിത്. ഗാനത്തിന്റെ ആദ്യവാക്കിൽ നിന്ന് 'മഞ്ജുതര' എന്നും പേര്."
+      },
+      "facts": [
+        {
+          "en": "Kelikottu: the evening drumming that announces a Kathakali performance.",
+          "ml": "കേളികൊട്ട്: കഥകളി ഉണ്ടെന്ന് അറിയിക്കുന്ന സന്ധ്യാസമയത്തെ മേളം."
+        },
+        {
+          "en": "Arangukeli (shuddha maddalam): the drumming on stage before the play begins.",
+          "ml": "അരങ്ങുകേളി (ശുദ്ധമദ്ദളം): കളി തുടങ്ങും മുമ്പ് അരങ്ങിൽ നടക്കുന്ന മേളം."
+        },
+        {
+          "en": "Purappadu: the opening dance in which characters first appear on stage.",
+          "ml": "പുറപ്പാട്: വേഷങ്ങൾ ആദ്യമായി അരങ്ങിലെത്തുന്ന പ്രാരംഭ നൃത്തം."
+        },
+        {
+          "en": "The Gita Govinda is popularly called Ashtapadi because most of its songs have eight stanzas.",
+          "ml": "ഗാനങ്ങളിൽ മിക്കതിനും എട്ട് പദങ്ങളുള്ളതിനാൽ ഗീതഗോവിന്ദം അഷ്ടപദി എന്നറിയപ്പെടുന്നു."
+        }
+      ],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "135-2026-OL-M-A-041",
+      "number": 41,
+      "topic": "Malayalam Literature – Awards",
+      "question_ml": "പ്രഭാ വർമ്മയ്ക്ക് സരസ്വതി സമ്മാനം ലഭിച്ച കൃതി ഏത്?",
+      "options": {
+        "A": "ക്രോധസാത്വികം",
+        "B": "ക്ഷുദ്രസാത്വികം",
+        "C": "രോക്ഷസാത്വികം",
+        "D": "രൗദ്രസാത്വികം"
+      },
+      "answer": "D",
+      "deleted": false,
+      "explanation": {
+        "en": "Prabha Varma won the Saraswati Samman for 2023 for Roudra Sathwikam, a novel in verse.",
+        "ml": "കാവ്യാഖ്യായികയായ (verse novel) 'രൗദ്രസാത്വികം' എന്ന കൃതിക്കാണ് പ്രഭാ വർമ്മയ്ക്ക് 2023-ലെ സരസ്വതി സമ്മാൻ ലഭിച്ചത്."
+      },
+      "facts": [
+        {
+          "en": "The Saraswati Samman is given every year by the K.K. Birla Foundation.",
+          "ml": "സരസ്വതി സമ്മാൻ എല്ലാ വർഷവും നൽകുന്നത് കെ.കെ. ബിർള ഫൗണ്ടേഷൻ."
+        },
+        {
+          "en": "Earlier Malayalam winners: Balamani Amma (1995), K. Ayyappa Paniker (2005) and Sugathakumari (2012).",
+          "ml": "മുമ്പ് ലഭിച്ച മലയാളികൾ: ബാലാമണിയമ്മ (1995), കെ. അയ്യപ്പപ്പണിക്കർ (2005), സുഗതകുമാരി (2012)."
+        },
+        {
+          "en": "Prabha Varma's Shyamamadhavam won the Kendra Sahitya Akademi Award in 2016.",
+          "ml": "പ്രഭാ വർമ്മയുടെ 'ശ്യാമമാധവം' 2016-ലെ കേന്ദ്ര സാഹിത്യ അക്കാദമി അവാർഡ് നേടി."
+        }
+      ],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "135-2026-OL-M-A-042",
+      "number": 42,
+      "topic": "Computer Science – Input Devices",
+      "question_ml": "താഴെ തന്നിരിക്കുന്നതിൽ മനുഷ്യരുടെ വിരലടയാളം, മുഖം തുടങ്ങിയ പ്രത്യേക ശാരീരിക സവിശേഷതകൾ ഉയർന്ന കൃത്യതയോടെ തിരിച്ചറിയാൻ ഉപയോഗിക്കുന്ന ഇൻപുട്ട് ഉപകരണം ഏത്?",
+      "options": {
+        "A": "ബയോമെട്രിക് സെൻസർ",
+        "B": "ഒപ്റ്റിക്കൽ സ്കാനർ",
+        "C": "ബാർകോഡ് റീഡർ",
+        "D": "ഡിജിറ്റൽ ക്യാമറ"
+      },
+      "answer": "A",
+      "deleted": false,
+      "explanation": {
+        "en": "A biometric sensor identifies people by physical features such as fingerprints, face or iris. It is used in attendance systems and phone locks.",
+        "ml": "വിരലടയാളം, മുഖം, കണ്ണിലെ ഐറിസ് തുടങ്ങിയ ശാരീരിക സവിശേഷതകൾ വഴി ആളെ തിരിച്ചറിയുന്ന ഉപകരണമാണ് ബയോമെട്രിക് സെൻസർ. ഹാജർ സംവിധാനങ്ങളിലും ഫോൺ ലോക്കിലും ഉപയോഗിക്കുന്നു."
+      },
+      "facts": [
+        {
+          "en": "An optical scanner turns printed pages and pictures into digital images.",
+          "ml": "ഒപ്റ്റിക്കൽ സ്കാനർ അച്ചടിച്ച പേജുകളും ചിത്രങ്ങളും ഡിജിറ്റൽ രൂപത്തിലാക്കുന്നു."
+        },
+        {
+          "en": "A barcode reader reads the black and white lines on product labels.",
+          "ml": "ബാർകോഡ് റീഡർ ഉൽപ്പന്നങ്ങളിലെ കറുപ്പും വെളുപ്പും വരകൾ വായിക്കുന്നു."
+        },
+        {
+          "en": "A digital camera stores photos and video in digital form.",
+          "ml": "ഡിജിറ്റൽ ക്യാമറ ചിത്രങ്ങളും വീഡിയോയും ഡിജിറ്റൽ രൂപത്തിൽ ശേഖരിക്കുന്നു."
+        }
+      ],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "135-2026-OL-M-A-043",
+      "number": 43,
+      "topic": "Computer Science – Networks",
+      "question_ml": "ഒരു സ്കൂൾ കമ്പ്യൂട്ടർ ലാബിൽ 30 കമ്പ്യൂട്ടറുകൾ ഒരു സ്വിച്ച് ഉപയോഗിച്ച് ബന്ധിപ്പിച്ചിരിക്കുന്നു. ഇത് ഏത് തരത്തിലുള്ള നെറ്റ്വർക്കാണ്?",
+      "options": {
+        "A": "വൈഡ് ഏരിയ നെറ്റ്വർക്ക്",
+        "B": "മെട്രോപൊളിറ്റൻ ഏരിയ നെറ്റ്വർക്ക്",
+        "C": "ലോക്കൽ ഏരിയ നെറ്റ്വർക്ക്",
+        "D": "പേഴ്സണൽ ഏരിയ നെറ്റ്വർക്ക്"
+      },
+      "answer": "C",
+      "deleted": false,
+      "explanation": {
+        "en": "A network inside one room, building or campus is a Local Area Network (LAN).",
+        "ml": "ഒരു മുറി, കെട്ടിടം, ക്യാമ്പസ് എന്നിവയ്ക്കുള്ളിലെ നെറ്റ്‌വർക്കാണ് ലോക്കൽ ഏരിയ നെറ്റ്‌വർക്ക് (LAN)."
+      },
+      "facts": [
+        {
+          "en": "WAN covers countries or continents. The internet is the largest example.",
+          "ml": "WAN രാജ്യങ്ങളോ ഭൂഖണ്ഡങ്ങളോ ഉൾക്കൊള്ളുന്നു; ഏറ്റവും വലിയ ഉദാഹരണം ഇന്റർനെറ്റ്."
+        },
+        {
+          "en": "MAN covers a city. A city cable TV network is an example.",
+          "ml": "MAN ഒരു നഗരം ഉൾക്കൊള്ളുന്നു; ഉദാ: നഗരത്തിലെ കേബിൾ ടിവി ശൃംഖല."
+        },
+        {
+          "en": "PAN covers a few metres around a person, as with Bluetooth devices.",
+          "ml": "PAN ഒരാളുടെ ചുറ്റുമുള്ള ഏതാനും മീറ്റർ മാത്രം; ഉദാ: ബ്ലൂടൂത്ത് ഉപകരണങ്ങൾ."
+        }
+      ],
+      "memory_tip": {
+        "en": "By size: PAN < LAN < MAN < WAN.",
+        "ml": "വലുപ്പക്രമം: PAN < LAN < MAN < WAN."
+      },
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "135-2026-OL-M-A-044",
+      "number": 44,
+      "topic": "Computer Science – Cyber Security",
+      "question_ml": "യഥാർത്ഥ വെബ്സൈറ്റുകളെ അനുകരിക്കുന്ന കൃത്രിമ വെബ്പേജുകൾ ഉപയോഗിച്ച് ഉപയോക്താവിനെ തെറ്റിദ്ധരിപ്പിച്ച് പാസ് വേർഡ്, ബാങ്ക് അക്കൗണ്ട് വിവരങ്ങൾ തുടങ്ങിയ രഹസ്യവിവരങ്ങൾ കൈക്കലാക്കുന്ന സൈബർ കുറ്റകൃത്യരീതി ഏതാണ്?",
+      "options": {
+        "A": "ഹാക്കിംഗ്",
+        "B": "സൈബർ ബുള്ളിയിംഗ്",
+        "C": "സ്പാമിംഗ്",
+        "D": "ഫിഷിംഗ്"
+      },
+      "answer": "D",
+      "deleted": false,
+      "explanation": {
+        "en": "Phishing uses fake web pages, emails or messages that look genuine to trick people into giving passwords, card numbers or bank details.",
+        "ml": "യഥാർത്ഥമെന്ന് തോന്നിക്കുന്ന വ്യാജ വെബ്പേജുകൾ, ഇമെയിലുകൾ, സന്ദേശങ്ങൾ എന്നിവ വഴി പാസ്‌വേഡ്, കാർഡ് നമ്പർ, ബാങ്ക് വിവരങ്ങൾ എന്നിവ തട്ടിയെടുക്കുന്നതാണ് ഫിഷിംഗ്."
+      },
+      "facts": [
+        {
+          "en": "Hacking is getting into a computer or network without permission.",
+          "ml": "അനുമതിയില്ലാതെ കമ്പ്യൂട്ടറിലോ നെറ്റ്‌വർക്കിലോ കടന്നുകയറുന്നതാണ് ഹാക്കിംഗ്."
+        },
+        {
+          "en": "Cyberbullying is harassing or threatening someone online.",
+          "ml": "ഓൺലൈനിലൂടെ ഒരാളെ ഉപദ്രവിക്കുകയോ ഭീഷണിപ്പെടുത്തുകയോ ചെയ്യുന്നതാണ് സൈബർ ബുള്ളിയിംഗ്."
+        },
+        {
+          "en": "Spamming is sending large numbers of unwanted messages.",
+          "ml": "ആവശ്യമില്ലാത്ത സന്ദേശങ്ങൾ കൂട്ടത്തോടെ അയയ്ക്കുന്നതാണ് സ്പാമിംഗ്."
+        },
+        {
+          "en": "The national cybercrime helpline number is 1930.",
+          "ml": "ദേശീയ സൈബർ കുറ്റകൃത്യ ഹെൽപ്‌ലൈൻ നമ്പർ 1930."
+        }
+      ],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "135-2026-OL-M-A-045",
+      "number": 45,
+      "topic": "Kerala – E-Governance",
+      "question_ml": "കേരളത്തിലെ തദ്ദേശഭരണ സ്ഥാപനങ്ങളുമായി ബന്ധപ്പെട്ട സേവനങ്ങൾ ജനങ്ങളിലേക്ക് എത്തിക്കുന്നതിനായി കേരള സർക്കാർ പുറത്തിറക്കിയ മൊബൈൽ ആപ്പ് ഏത്?",
+      "options": {
+        "A": "നമ്മുടെ കേരളം",
+        "B": "കെ-സ്മാർട്ട്",
+        "C": "ഡിജിലോക്കർ",
+        "D": "ഉമംഗ്"
+      },
+      "answer": "B",
+      "deleted": false,
+      "explanation": {
+        "en": "K-SMART (Kerala Solutions for Managing Administrative Reformation and Transformation) gives local body services online. It was developed by the Information Kerala Mission and launched on 1 January 2024.",
+        "ml": "തദ്ദേശ സ്ഥാപനങ്ങളുടെ സേവനങ്ങൾ ഓൺലൈനായി നൽകുന്നതാണ് കെ-സ്മാർട്ട് (Kerala Solutions for Managing Administrative Reformation and Transformation). ഇൻഫർമേഷൻ കേരള മിഷൻ വികസിപ്പിച്ചു; 2024 ജനുവരി 1-ന് ആരംഭിച്ചു."
+      },
+      "facts": [
+        {
+          "en": "DigiLocker is the central government's service for storing official documents digitally.",
+          "ml": "ഔദ്യോഗിക രേഖകൾ ഡിജിറ്റലായി സൂക്ഷിക്കാനുള്ള കേന്ദ്ര സർക്കാർ സംവിധാനമാണ് ഡിജിലോക്കർ."
+        },
+        {
+          "en": "UMANG is the central government's single app for many government services.",
+          "ml": "വിവിധ സർക്കാർ സേവനങ്ങൾക്കുള്ള കേന്ദ്ര സർക്കാരിന്റെ ഏകീകൃത ആപ്പാണ് ഉമംഗ് (UMANG)."
+        }
+      ],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "135-2026-OL-M-A-046",
+      "number": 46,
+      "topic": "Laws – Domestic Violence Act",
+      "question_ml": "ഗാർഹിക പീഢന നിരോധന നിയമപ്രകാരം ആവശ്യപ്പെടാൻ കഴിയാത്ത നിവൃത്തി",
+      "options": {
+        "A": "മോണിറ്ററി ഓർഡർ",
+        "B": "പ്രൊട്ടക്ഷൻ ഓർഡർ",
+        "C": "റെസിഡൻസ് ഓർഡർ",
+        "D": "ഡിവോഴ്സ് ഉത്തരവ്"
+      },
+      "answer": "D",
+      "deleted": false,
+      "explanation": {
+        "en": "The Protection of Women from Domestic Violence Act, 2005 does not provide for divorce. Divorce has to be sought under the marriage law that applies to the couple. The other three are reliefs under this Act.",
+        "ml": "2005-ലെ ഗാർഹിക പീഡന നിരോധന നിയമത്തിൽ വിവാഹമോചനത്തിന് വ്യവസ്ഥയില്ല. അത് ദമ്പതികൾക്ക് ബാധകമായ വിവാഹ നിയമപ്രകാരം തേടണം. മറ്റ് മൂന്നും ഈ നിയമപ്രകാരമുള്ള നിവൃത്തികളാണ്."
+      },
+      "facts": [
+        {
+          "en": "Section 18: protection orders. Section 19: residence orders.",
+          "ml": "വകുപ്പ് 18: സംരക്ഷണ ഉത്തരവ്. വകുപ്പ് 19: താമസ ഉത്തരവ്."
+        },
+        {
+          "en": "Section 20: monetary reliefs. Section 21: custody orders. Section 22: compensation orders.",
+          "ml": "വകുപ്പ് 20: സാമ്പത്തിക ആശ്വാസം. വകുപ്പ് 21: കുട്ടികളുടെ കസ്റ്റഡി. വകുപ്പ് 22: നഷ്ടപരിഹാരം."
+        },
+        {
+          "en": "The Act came into force on 26 October 2006.",
+          "ml": "നിയമം പ്രാബല്യത്തിൽ വന്നത് 2006 ഒക്ടോബർ 26-ന്."
+        }
+      ],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "135-2026-OL-M-A-047",
+      "number": 47,
+      "topic": "Indian Constitution – SC/ST Commissions",
+      "question_ml": "ദേശീയ പട്ടിക ജാതി/പട്ടിക വർഗ്ഗ കമ്മീഷൻ വാർഷിക റിപ്പോർട്ട് സമർപ്പിക്കുന്നത് ആർക്ക്?",
+      "options": {
+        "A": "ലോകസഭാ സ്പീക്കർ",
+        "B": "പ്രസിഡൻറ്",
+        "C": "ചീഫ് ജസ്റ്റീസ് ഓഫ് ഇൻഡ്യ",
+        "D": "പ്രധാന മന്ത്രി"
+      },
+      "answer": "B",
+      "deleted": false,
+      "explanation": {
+        "en": "Both Commissions present their reports to the President every year (Articles 338 and 338A). The President has them laid before each House of Parliament.",
+        "ml": "ഇരു കമ്മീഷനുകളും വർഷംതോറും റിപ്പോർട്ട് രാഷ്ട്രപതിക്ക് സമർപ്പിക്കുന്നു (അനുച്ഛേദം 338, 338A). രാഷ്ട്രപതി അവ പാർലമെന്റിന്റെ ഇരുസഭകളിലും വയ്പിക്കുന്നു."
+      },
+      "facts": [
+        {
+          "en": "Article 338: National Commission for Scheduled Castes. Article 338A: National Commission for Scheduled Tribes. Article 338B: National Commission for Backward Classes.",
+          "ml": "അനുച്ഛേദം 338: ദേശീയ പട്ടികജാതി കമ്മീഷൻ. 338A: ദേശീയ പട്ടികവർഗ കമ്മീഷൻ. 338B: ദേശീയ പിന്നോക്ക വിഭാഗ കമ്മീഷൻ."
+        },
+        {
+          "en": "The 89th Amendment (2003) split the single SC/ST Commission into two. They began working separately in 2004.",
+          "ml": "89-ാം ഭേദഗതി (2003) ഒറ്റ കമ്മീഷനെ രണ്ടായി വിഭജിച്ചു; 2004-ൽ വെവ്വേറെ പ്രവർത്തനം തുടങ്ങി."
+        }
+      ],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "135-2026-OL-M-A-048",
+      "number": 48,
+      "topic": "Laws – Consumer Protection Act",
+      "question_ml": "ഉപഭോക്തൃ സംരക്ഷണ നിയമം, 2019 നിലവിൽ വന്ന തീയ്യതി",
+      "options": {
+        "A": "ആഗസ്റ്റ് 9, 2019",
+        "B": "ജൂലൈ 20, 2020",
+        "C": "ജൂലൈ 20, 2021",
+        "D": "ആഗസ്റ്റ് 9, 2020"
+      },
+      "answer": "B",
+      "deleted": false,
+      "explanation": {
+        "en": "The Consumer Protection Act, 2019 came into force on 20 July 2020. (A few of its provisions were brought into force on 24 July 2020.)",
+        "ml": "2019-ലെ ഉപഭോക്തൃ സംരക്ഷണ നിയമം പ്രാബല്യത്തിൽ വന്നത് 2020 ജൂലൈ 20-നാണ്. (ചില വ്യവസ്ഥകൾ 2020 ജൂലൈ 24-ന് നിലവിൽ വന്നു.)"
+      },
+      "facts": [
+        {
+          "en": "9 August 2019 is the date the Act received the President's assent, not the date it came into force.",
+          "ml": "2019 ഓഗസ്റ്റ് 9 രാഷ്ട്രപതിയുടെ അംഗീകാരം ലഭിച്ച തീയതിയാണ്, നിലവിൽ വന്ന തീയതിയല്ല."
+        },
+        {
+          "en": "It replaced the Consumer Protection Act, 1986.",
+          "ml": "1986-ലെ ഉപഭോക്തൃ സംരക്ഷണ നിയമത്തിനു പകരമാണിത്."
+        },
+        {
+          "en": "National Consumer Day is 24 December.",
+          "ml": "ദേശീയ ഉപഭോക്തൃ ദിനം ഡിസംബർ 24."
+        }
+      ],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "135-2026-OL-M-A-049",
+      "number": 49,
+      "topic": "Laws – POCSO Act",
+      "question_ml": "പോക്സോ നിയമപ്രകാരം ഒരു കുട്ടി തെറ്റായ പരാതി നൽകിയാൽ",
+      "options": {
+        "A": "മൂന്ന് മാസം തടവ് ശിക്ഷ",
+        "B": "ആറു മാസം തടവ് ശിക്ഷ",
+        "C": "500 രൂപ പിഴ",
+        "D": "ശിക്ഷയില്ല"
+      },
+      "answer": "D",
+      "deleted": false,
+      "explanation": {
+        "en": "Section 22(2) of the POCSO Act, 2012 says that no punishment shall be imposed on a child who makes a false complaint or gives false information.",
+        "ml": "കുട്ടി തെറ്റായ പരാതിയോ വിവരമോ നൽകിയാൽ ശിക്ഷ നൽകരുതെന്ന് 2012-ലെ പോക്സോ നിയമത്തിലെ വകുപ്പ് 22(2) പറയുന്നു."
+      },
+      "facts": [
+        {
+          "en": "An adult who makes a false complaint to humiliate, extort, threaten or defame can get up to six months in prison, or a fine, or both: Section 22(1).",
+          "ml": "അപമാനിക്കാനോ ഭീഷണിപ്പെടുത്താനോ പണം തട്ടാനോ മാനഹാനി വരുത്താനോ മുതിർന്നയാൾ തെറ്റായ പരാതി നൽകിയാൽ ആറു മാസം വരെ തടവോ പിഴയോ രണ്ടുമോ: വകുപ്പ് 22(1)."
+        },
+        {
+          "en": "An adult who falsely accuses a child, knowing it is false, can get up to one year in prison, or a fine, or both: Section 22(3).",
+          "ml": "തെറ്റാണെന്ന് അറിഞ്ഞുകൊണ്ട് കുട്ടിക്കെതിരെ വ്യാജ പരാതി നൽകുന്ന മുതിർന്നയാൾക്ക് ഒരു വർഷം വരെ തടവോ പിഴയോ രണ്ടുമോ: വകുപ്പ് 22(3)."
+        },
+        {
+          "en": "Under the Act a child is any person below 18 years.",
+          "ml": "ഈ നിയമത്തിൽ കുട്ടി എന്നാൽ 18 വയസ്സിൽ താഴെയുള്ള ഏതൊരാളും."
+        }
+      ],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "135-2026-OL-M-A-050",
+      "number": 50,
+      "topic": "Indian Constitution – Awareness Campaigns",
+      "question_ml": "'ഹമാരാ സംവിധാൻ, ഹമാരാ സമ്മാൻ ക്യാംപൈൻ' എന്നത് ഏത് മന്ത്രാലയവുമായി ബന്ധപ്പെട്ടിരിക്കുന്നു?",
+      "options": {
+        "A": "ലോ & ജസ്റ്റിസ്",
+        "B": "കോർപ്പറേറ്റ് അഫയേഴ്സ്",
+        "C": "ഫിനാൻസ്",
+        "D": "കൊമേഴ്സ് & ഇൻഡസ്ട്രി"
+      },
+      "answer": "A",
+      "deleted": false,
+      "explanation": {
+        "en": "'Hamara Samvidhan, Hamara Samman' (Our Constitution, Our Pride) is a campaign of the Department of Justice under the Ministry of Law and Justice. It was launched in January 2024 to mark the 75th year of India as a republic and spread awareness of the Constitution.",
+        "ml": "'ഹമാരാ സംവിധാൻ, ഹമാരാ സമ്മാൻ' (നമ്മുടെ ഭരണഘടന, നമ്മുടെ അഭിമാനം) നിയമ-നീതിന്യായ മന്ത്രാലയത്തിനു കീഴിലുള്ള നീതിന്യായ വകുപ്പിന്റെ പ്രചാരണ പരിപാടിയാണ്. ഇന്ത്യ റിപ്പബ്ലിക്കായതിന്റെ 75-ാം വർഷം പ്രമാണിച്ച് ഭരണഘടനാ അവബോധം വളർത്താൻ 2024 ജനുവരിയിൽ ആരംഭിച്ചു."
+      },
+      "facts": [
+        {
+          "en": "Constitution Day is 26 November, the day the Constitution was adopted in 1949.",
+          "ml": "ഭരണഘടന അംഗീകരിച്ച 1949 നവംബർ 26-ന്റെ ഓർമ്മയ്ക്ക് നവംബർ 26 ഭരണഘടനാ ദിനം."
+        }
+      ],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "135-2026-OL-M-A-051",
+      "number": 51,
+      "topic": "Mathematics – Exponents",
+      "question_ml": "4^(x − 2) = 2^(x + 3) ആയാൽ x-ൻറെ വില എത്ര?",
+      "options": {
+        "A": "5",
+        "B": "6",
+        "C": "7",
+        "D": "1"
+      },
+      "answer": "C",
+      "deleted": false,
+      "explanation": {
+        "en": "Write both sides with base 2: 4^(x − 2) = 2^(2x − 4). So 2x − 4 = x + 3, which gives x = 7. Check: 4⁵ = 1024 = 2¹⁰.",
+        "ml": "ഇരുവശവും 2 പാദമാക്കി എഴുതുക: 4^(x − 2) = 2^(2x − 4). അപ്പോൾ 2x − 4 = x + 3, x = 7. പരിശോധന: 4⁵ = 1024 = 2¹⁰."
+      },
+      "facts": [
+        {
+          "en": "If aᵐ = aⁿ (a > 0, a ≠ 1), then m = n.",
+          "ml": "aᵐ = aⁿ ആയാൽ (a > 0, a ≠ 1) m = n."
+        },
+        {
+          "en": "(aᵐ)ⁿ = aᵐⁿ.",
+          "ml": "(aᵐ)ⁿ = aᵐⁿ."
+        }
+      ],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "135-2026-OL-M-A-052",
+      "number": 52,
+      "topic": "Mathematics – Mensuration",
+      "question_ml": "14 സെൻറീമീറ്റർ വ്യാസമുള്ള ഒരു അർദ്ധഗോളത്തിൻറെ ആകെ ഉപരിതല വിസ്തീർണ്ണം എത്ര ചതുരശ്ര സെൻറീമീറ്റർ ആണ്?",
+      "options": {
+        "A": "462 ച.സെ.മീ.",
+        "B": "426 ച.സെ.മീ.",
+        "C": "510 ച.സെ.മീ.",
+        "D": "308 ച.സെ.മീ."
+      },
+      "answer": "A",
+      "deleted": false,
+      "explanation": {
+        "en": "Radius r = 14 ÷ 2 = 7 cm. Total surface area of a solid hemisphere = 3πr² = 3 × 22/7 × 7 × 7 = 462 cm².",
+        "ml": "ആരം r = 14 ÷ 2 = 7 സെ.മീ. അർദ്ധഗോളത്തിന്റെ ആകെ ഉപരിതല വിസ്തീർണം = 3πr² = 3 × 22/7 × 7 × 7 = 462 ച.സെ.മീ."
+      },
+      "facts": [
+        {
+          "en": "308 cm² is only the curved surface area: 2πr² = 2 × 22/7 × 49.",
+          "ml": "308 ച.സെ.മീ. വക്രതല വിസ്തീർണം മാത്രമാണ്: 2πr² = 2 × 22/7 × 49."
+        },
+        {
+          "en": "Surface area of a full sphere = 4πr².",
+          "ml": "പൂർണ ഗോളത്തിന്റെ ഉപരിതല വിസ്തീർണം = 4πr²."
+        },
+        {
+          "en": "Volume of a hemisphere = (2/3)πr³.",
+          "ml": "അർദ്ധഗോളത്തിന്റെ വ്യാപ്തം = (2/3)πr³."
+        }
+      ],
+      "memory_tip": {
+        "en": "Hemisphere: curved surface 2πr² + flat circle πr² = 3πr².",
+        "ml": "അർദ്ധഗോളം: വക്രതലം 2πr² + പരന്ന വൃത്തം πr² = 3πr²."
+      },
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "135-2026-OL-M-A-053",
+      "number": 53,
+      "topic": "Mathematics – Arithmetic Progression",
+      "question_ml": "ഒരു സമാന്തര ശ്രേണിയിലെ 4-ാം പദം 10 ഉം 19-ാം പദം 70 ഉം ആയാൽ ആ സംഖ്യാശ്രേണിയിലെ ആദ്യപദം എത്ര?",
+      "options": {
+        "A": "4",
+        "B": "2",
+        "C": "−1",
+        "D": "−2"
+      },
+      "answer": "D",
+      "deleted": false,
+      "explanation": {
+        "en": "Common difference d = (70 − 10)/(19 − 4) = 60/15 = 4. First term = 4th term − 3d = 10 − 12 = −2.",
+        "ml": "പൊതുവ്യത്യാസം d = (70 − 10)/(19 − 4) = 60/15 = 4. ആദ്യപദം = 4-ാം പദം − 3d = 10 − 12 = −2."
+      },
+      "facts": [
+        {
+          "en": "nth term of an AP = a + (n − 1)d.",
+          "ml": "സമാന്തര ശ്രേണിയിലെ n-ാം പദം = a + (n − 1)d."
+        },
+        {
+          "en": "4 (option A) is the common difference, not the first term.",
+          "ml": "4 (ഓപ്ഷൻ A) പൊതുവ്യത്യാസമാണ്, ആദ്യപദമല്ല."
+        }
+      ],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "135-2026-OL-M-A-054",
+      "number": 54,
+      "topic": "Mathematics – Fractions",
+      "question_ml": "3 1/2 + 5 1/4 − 6 1/8 ന് തുല്യമായത് ഏത്?",
+      "options": {
+        "A": "1 3/8",
+        "B": "2 5/8",
+        "C": "3 1/4",
+        "D": "2 1/2"
+      },
+      "answer": "B",
+      "deleted": false,
+      "explanation": {
+        "en": "Whole numbers: 3 + 5 − 6 = 2. Fractions: 1/2 + 1/4 − 1/8 = 4/8 + 2/8 − 1/8 = 5/8. Total = 2 5/8.",
+        "ml": "പൂർണസംഖ്യകൾ: 3 + 5 − 6 = 2. ഭിന്നങ്ങൾ: 1/2 + 1/4 − 1/8 = 4/8 + 2/8 − 1/8 = 5/8. ആകെ = 2 5/8."
+      },
+      "facts": [
+        {
+          "en": "Check with decimals: 3.5 + 5.25 − 6.125 = 2.625 = 2 5/8.",
+          "ml": "ദശാംശത്തിൽ: 3.5 + 5.25 − 6.125 = 2.625 = 2 5/8."
+        }
+      ],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "135-2026-OL-M-A-055",
+      "number": 55,
+      "topic": "Mathematics – Time and Work",
+      "question_ml": "ദീപ ഒരു ജോലി 20 ദിവസം കൊണ്ടും ധന്യ അതേ ജോലി 30 ദിവസം കൊണ്ടും ചെയ്തു തീർക്കും. രണ്ടുപേരും ഒരുമിച്ച് ആ ജോലി ചെയ്യുകയാണെങ്കിൽ എത്ര ദിവസം കൊണ്ട് ജോലി പൂർത്തിയാകും?",
+      "options": {
+        "A": "12",
+        "B": "18",
+        "C": "16",
+        "D": "10"
+      },
+      "answer": "A",
+      "deleted": false,
+      "explanation": {
+        "en": "One day's work together = 1/20 + 1/30 = 5/60 = 1/12. So they finish in 12 days.",
+        "ml": "ഒരു ദിവസം ഇരുവരും ചേർന്ന് ചെയ്യുന്ന ജോലി = 1/20 + 1/30 = 5/60 = 1/12. അതിനാൽ 12 ദിവസം."
+      },
+      "facts": [
+        {
+          "en": "Shortcut for two people: xy/(x + y) = (20 × 30)/50 = 12.",
+          "ml": "രണ്ടുപേർക്കുള്ള എളുപ്പവഴി: xy/(x + y) = (20 × 30)/50 = 12."
+        }
+      ],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "135-2026-OL-M-A-056",
+      "number": 56,
+      "topic": "Reasoning – Letter Series",
+      "question_ml": "ശ്രേണിയിലെ അടുത്ത പദം ഏത്?\nPKB, RNF, TQJ, VTN, ____",
+      "options": {
+        "A": "XVP",
+        "B": "XWR",
+        "C": "YUO",
+        "D": "YVP"
+      },
+      "answer": "B",
+      "deleted": false,
+      "explanation": {
+        "en": "First letters go up by 2: P, R, T, V, X. Second letters go up by 3: K, N, Q, T, W. Third letters go up by 4: B, F, J, N, R. The next term is XWR.",
+        "ml": "ആദ്യ അക്ഷരം 2 വീതം കൂടുന്നു: P, R, T, V, X. രണ്ടാമത്തേത് 3 വീതം: K, N, Q, T, W. മൂന്നാമത്തേത് 4 വീതം: B, F, J, N, R. അടുത്ത പദം XWR."
+      },
+      "facts": [
+        {
+          "en": "In groups of letters, check the first, second and third letters as separate series.",
+          "ml": "അക്ഷരക്കൂട്ടങ്ങളുടെ ശ്രേണിയിൽ ഒന്നാമത്തെയും രണ്ടാമത്തെയും മൂന്നാമത്തെയും അക്ഷരങ്ങളെ വെവ്വേറെ ശ്രേണികളായി നോക്കുക."
+        }
+      ],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "135-2026-OL-M-A-057",
+      "number": 57,
+      "topic": "Reasoning – Mathematical Operations",
+      "question_ml": "+ എന്നാൽ ×, × എന്നാൽ −, − എന്നാൽ ÷, ÷ എന്നാൽ + ആയാൽ 200 × 4 + [18 × (20 − 5)] എത്ര?",
+      "options": {
+        "A": "135",
+        "B": "144",
+        "C": "210",
+        "D": "225"
+      },
+      "answer": "B",
+      "deleted": false,
+      "explanation": {
+        "en": "Replace the signs: 200 − 4 × [18 − (20 ÷ 5)] = 200 − 4 × [18 − 4] = 200 − 4 × 14 = 200 − 56 = 144.",
+        "ml": "ചിഹ്നങ്ങൾ മാറ്റിയാൽ: 200 − 4 × [18 − (20 ÷ 5)] = 200 − 4 × [18 − 4] = 200 − 4 × 14 = 200 − 56 = 144."
+      },
+      "facts": [
+        {
+          "en": "After replacing the signs, use BODMAS: brackets first, then × and ÷, then + and −.",
+          "ml": "ചിഹ്നങ്ങൾ മാറ്റിയശേഷം BODMAS ക്രമം പാലിക്കുക: ആദ്യം ബ്രാക്കറ്റ്, പിന്നെ ×, ÷, അവസാനം +, −."
+        }
+      ],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "135-2026-OL-M-A-058",
+      "number": 58,
+      "topic": "Reasoning – Clock",
+      "question_ml": "ക്ലോക്കിലെ സമയം രാവിലെ 7:20 ആയിരുന്നാൽ മണിക്കൂർ സൂചിയും മിനിട്ട് സൂചിയും തമ്മിലുള്ള കോണളവ് എത്ര?",
+      "options": {
+        "A": "103 1/2°",
+        "B": "105°",
+        "C": "100°",
+        "D": "110°"
+      },
+      "answer": "C",
+      "deleted": false,
+      "explanation": {
+        "en": "Hour hand at 7:20 = 7 × 30° + 20 × 1/2° = 220°. Minute hand = 20 × 6° = 120°. Difference = 100°.",
+        "ml": "7:20-ന് മണിക്കൂർ സൂചി = 7 × 30° + 20 × 1/2° = 220°. മിനിറ്റ് സൂചി = 20 × 6° = 120°. വ്യത്യാസം = 100°."
+      },
+      "facts": [
+        {
+          "en": "Formula: angle = |30H − (11/2)M| = |210 − 110| = 100°.",
+          "ml": "സൂത്രവാക്യം: കോൺ = |30H − (11/2)M| = |210 − 110| = 100°."
+        },
+        {
+          "en": "The hour hand moves 1/2° per minute and the minute hand 6° per minute.",
+          "ml": "മണിക്കൂർ സൂചി മിനിറ്റിൽ 1/2°യും മിനിറ്റ് സൂചി മിനിറ്റിൽ 6°യും നീങ്ങുന്നു."
+        }
+      ],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "135-2026-OL-M-A-059",
+      "number": 59,
+      "topic": "Reasoning – Odd One Out",
+      "question_ml": "ഒറ്റയാനെ കണ്ടെത്തുക",
+      "options": {
+        "A": "835",
+        "B": "642",
+        "C": "725",
+        "D": "946"
+      },
+      "answer": "D",
+      "deleted": false,
+      "explanation": {
+        "en": "In the others the first digit is the sum of the other two: 8 = 3 + 5, 6 = 4 + 2, 7 = 2 + 5. In 946, 4 + 6 = 10, not 9.",
+        "ml": "മറ്റുള്ളവയിൽ ആദ്യ അക്കം ബാക്കി രണ്ട് അക്കങ്ങളുടെ തുകയാണ്: 8 = 3 + 5, 6 = 4 + 2, 7 = 2 + 5. 946-ൽ 4 + 6 = 10, 9 അല്ല."
+      },
+      "facts": [
+        {
+          "en": "For three-digit odd-one-out questions, check the sum, difference and product of the digits.",
+          "ml": "മൂന്നക്ക സംഖ്യകളിലെ ഒറ്റയാനെ കണ്ടെത്താൻ അക്കങ്ങളുടെ തുക, വ്യത്യാസം, ഗുണനഫലം എന്നിവ പരിശോധിക്കുക."
+        }
+      ],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "135-2026-OL-M-A-060",
+      "number": 60,
+      "topic": "Reasoning – Direction Sense",
+      "question_ml": "ഒരു കാർ പടിഞ്ഞാറ് നിന്ന് കിഴക്കോട്ട് 30 കിലോമീറ്റർ സഞ്ചരിക്കുന്നു. പിന്നീട് ഇടത്തോട്ട് തിരിഞ്ഞ് 15 കിലോമീറ്റർ സഞ്ചരിക്കുന്നു. വീണ്ടും ഇടത്തോട്ട് തിരിഞ്ഞ് 10 കിലോമീറ്റർ സഞ്ചരിക്കുന്നു. എന്നാൽ യാത്ര ആരംഭിച്ച സ്ഥലത്തുനിന്ന് കാർ ഇപ്പോൾ എത്ര അകലെയായിരിക്കും?",
+      "options": {
+        "A": "25 കി.മീ.",
+        "B": "35 കി.മീ.",
+        "C": "20 കി.മീ.",
+        "D": "28 കി.മീ."
+      },
+      "answer": "A",
+      "deleted": false,
+      "explanation": {
+        "en": "East 30 km, left (north) 15 km, left again (west) 10 km. The car is 30 − 10 = 20 km east and 15 km north of the start. Distance = √(20² + 15²) = √625 = 25 km.",
+        "ml": "കിഴക്കോട്ട് 30 കി.മീ., ഇടത്തോട്ട് (വടക്ക്) 15 കി.മീ., വീണ്ടും ഇടത്തോട്ട് (പടിഞ്ഞാറ്) 10 കി.മീ. തുടങ്ങിയ സ്ഥലത്തുനിന്ന് 30 − 10 = 20 കി.മീ. കിഴക്കും 15 കി.മീ. വടക്കുമാണ് കാർ. ദൂരം = √(20² + 15²) = √625 = 25 കി.മീ."
+      },
+      "facts": [
+        {
+          "en": "15, 20, 25 is a Pythagorean triple (3, 4, 5 multiplied by 5).",
+          "ml": "15, 20, 25 ഒരു പൈതഗോറിയൻ ത്രയമാണ് (3, 4, 5-ന്റെ 5 മടങ്ങ്)."
+        },
+        {
+          "en": "Facing east, left is north and right is south.",
+          "ml": "കിഴക്കോട്ട് തിരിഞ്ഞുനിൽക്കുമ്പോൾ ഇടത് വടക്കും വലത് തെക്കുമാണ്."
+        }
+      ],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "135-2026-OL-M-A-061",
+      "number": 61,
+      "topic": "English Vocabulary – Word Choice",
+      "question_ml": "He lost his ____________ and could not find the page he was reading.",
+      "options": {
+        "A": "bookcase",
+        "B": "bookmark",
+        "C": "booklet",
+        "D": "bookworm"
+      },
+      "answer": "B",
+      "deleted": false,
+      "explanation": {
+        "en": "A bookmark is a strip of paper or card that marks the page where you stopped reading.",
+        "ml": "വായിച്ചുനിർത്തിയ പേജ് അടയാളപ്പെടുത്താൻ വയ്ക്കുന്നതാണ് bookmark."
+      },
+      "facts": [
+        {
+          "en": "Bookcase: a piece of furniture with shelves for books.",
+          "ml": "Bookcase: പുസ്തകങ്ങൾ വയ്ക്കുന്ന അലമാര."
+        },
+        {
+          "en": "Booklet: a small, thin book.",
+          "ml": "Booklet: ചെറുപുസ്തകം."
+        },
+        {
+          "en": "Bookworm: a person who loves reading.",
+          "ml": "Bookworm: വായന ഏറെ ഇഷ്ടപ്പെടുന്നയാൾ, പുസ്തകപ്പുഴു."
+        }
+      ],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "135-2026-OL-M-A-062",
+      "number": 62,
+      "topic": "English Vocabulary – Prefixes",
+      "question_ml": "The mechanic ___________ the bicycle after repairing it.",
+      "options": {
+        "A": "reassembled",
+        "B": "preassembled",
+        "C": "disassembled",
+        "D": "unassembled"
+      },
+      "answer": "A",
+      "deleted": false,
+      "explanation": {
+        "en": "After a repair the parts are put back together, so the word is reassembled (re- = again).",
+        "ml": "നന്നാക്കിയശേഷം ഭാഗങ്ങൾ വീണ്ടും കൂട്ടിയോജിപ്പിക്കുന്നു; അതിനാൽ reassembled (re- = വീണ്ടും)."
+      },
+      "facts": [
+        {
+          "en": "Preassembled: put together beforehand (pre- = before).",
+          "ml": "Preassembled: മുൻകൂട്ടി കൂട്ടിയോജിപ്പിച്ചത് (pre- = മുമ്പ്)."
+        },
+        {
+          "en": "Disassembled: taken apart; this is done before the repair.",
+          "ml": "Disassembled: ഭാഗങ്ങളായി അഴിച്ചെടുത്തു; ഇത് നന്നാക്കുന്നതിനു മുമ്പാണ് ചെയ്യുന്നത്."
+        },
+        {
+          "en": "Unassembled: not yet put together (an adjective).",
+          "ml": "Unassembled: കൂട്ടിയോജിപ്പിച്ചിട്ടില്ലാത്ത (adjective)."
+        }
+      ],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "135-2026-OL-M-A-063",
+      "number": 63,
+      "topic": "English Grammar – Subject-Verb Agreement",
+      "question_ml": "Each of the students ___________ present.",
+      "options": {
+        "A": "are",
+        "B": "were",
+        "C": "is",
+        "D": "will"
+      },
+      "answer": "C",
+      "deleted": false,
+      "explanation": {
+        "en": "'Each of' + plural noun takes a singular verb, because 'each' is the subject: Each of the students is present.",
+        "ml": "'Each of' + ബഹുവചന നാമത്തിനു ശേഷം ഏകവചന ക്രിയ വരും; 'each' ആണ് കർത്താവ്: Each of the students is present."
+      },
+      "facts": [
+        {
+          "en": "Either of, neither of, one of and every one of also take a singular verb in standard exam grammar.",
+          "ml": "Either of, neither of, one of, every one of എന്നിവയ്ക്കും പരീക്ഷാവ്യാകരണത്തിൽ ഏകവചന ക്രിയയാണ്."
+        },
+        {
+          "en": "'Are' and 'were' are plural; 'will' would need 'be' (will be present).",
+          "ml": "'Are', 'were' എന്നിവ ബഹുവചനമാണ്; 'will' വന്നാൽ 'be' കൂടി വേണം (will be present)."
+        }
+      ],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "135-2026-OL-M-A-064",
+      "number": 64,
+      "topic": "English Grammar – Prepositions",
+      "question_ml": "He is interested __________ music.",
+      "options": {
+        "A": "on",
+        "B": "with",
+        "C": "over",
+        "D": "in"
+      },
+      "answer": "D",
+      "deleted": false,
+      "explanation": {
+        "en": "The adjective 'interested' takes the preposition 'in'.",
+        "ml": "'Interested' എന്ന വിശേഷണത്തോടൊപ്പം 'in' ആണ് ഉപയോഗിക്കുന്നത്."
+      },
+      "facts": [
+        {
+          "en": "Keen on music; fond of music; good at music.",
+          "ml": "Keen on music; fond of music; good at music എന്നിങ്ങനെയാണ് മറ്റു പ്രയോഗങ്ങൾ."
+        }
+      ],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "135-2026-OL-M-A-065",
+      "number": 65,
+      "topic": "English Vocabulary – Collective Nouns",
+      "question_ml": "A _______________ of beauties graced the stage at the dance festival.",
+      "options": {
+        "A": "blush",
+        "B": "galaxy",
+        "C": "bevy",
+        "D": "gang"
+      },
+      "answer": "B",
+      "deleted": false,
+      "explanation": {
+        "en": "PSC's key is 'galaxy': a galaxy is a brilliant group of notable or beautiful people (a galaxy of beauties, a galaxy of film stars). Doubtful: option C also fits, because 'a bevy of beauties' is a well-known standard phrase.",
+        "ml": "PSC ഉത്തരം 'galaxy': പ്രശസ്തരോ സുന്ദരികളോ ആയവരുടെ തിളക്കമുള്ള കൂട്ടമാണ് galaxy (a galaxy of beauties, a galaxy of film stars). സംശയം: ഓപ്ഷൻ C-യും യോജിക്കും; 'a bevy of beauties' പ്രസിദ്ധമായ പ്രയോഗമാണ്."
+      },
+      "facts": [
+        {
+          "en": "Bevy is used for a group of girls or women, and for birds such as quails.",
+          "ml": "സ്ത്രീകളുടെയോ പെൺകുട്ടികളുടെയോ കൂട്ടത്തിനും കാടപ്പക്ഷി പോലുള്ള പക്ഷികളുടെ കൂട്ടത്തിനും bevy ഉപയോഗിക്കുന്നു."
+        },
+        {
+          "en": "Gang is used for thieves, criminals or workers: a gang of thieves.",
+          "ml": "കള്ളന്മാർ, കുറ്റവാളികൾ, തൊഴിലാളികൾ എന്നിവരുടെ സംഘത്തിന് gang: a gang of thieves."
+        }
+      ],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "needs_check",
+      "attention": {
+        "en": "PSC's final key is \"galaxy\" (B). But \"a bevy of beauties\" is a well-known standard phrase, so C can be defended.",
+        "ml": "PSC-യുടെ അന്തിമ ഉത്തരസൂചിക ‘galaxy’ (B) ആണ്. എന്നാൽ ‘a bevy of beauties’ എന്നത് പ്രചാരത്തിലുള്ള പ്രയോഗമാണ്; അതിനാൽ C-യും ന്യായീകരിക്കാം."
+      }
+    },
+    {
+      "id": "135-2026-OL-M-A-066",
+      "number": 66,
+      "topic": "English Grammar – Conjunctions",
+      "question_ml": "___________ was her kindness ___________ everyone admired her.",
+      "options": {
+        "A": "not only - but also",
+        "B": "either - or",
+        "C": "as much - as",
+        "D": "such - that"
+      },
+      "answer": "D",
+      "deleted": false,
+      "explanation": {
+        "en": "'Such ... that' shows a result: Such was her kindness that everyone admired her (her kindness was so great that everyone admired her). The verb comes before the subject after 'Such'.",
+        "ml": "'Such ... that' ഫലത്തെ കാണിക്കുന്നു: Such was her kindness that everyone admired her (എല്ലാവരും ആദരിക്കുംവിധം വലുതായിരുന്നു അവളുടെ ദയ). 'Such' ആദ്യം വരുമ്പോൾ ക്രിയ കർത്താവിനു മുമ്പിൽ വരുന്നു."
+      },
+      "facts": [
+        {
+          "en": "'So' goes with an adjective: She was so kind that everyone admired her.",
+          "ml": "'So' വിശേഷണത്തോടൊപ്പം വരുന്നു: She was so kind that everyone admired her."
+        },
+        {
+          "en": "Not only ... but also adds two things; either ... or gives a choice between two.",
+          "ml": "Not only ... but also രണ്ടു കാര്യങ്ങൾ കൂട്ടിച്ചേർക്കുന്നു; either ... or രണ്ടിൽ ഒന്ന് എന്ന് കാണിക്കുന്നു."
+        }
+      ],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "135-2026-OL-M-A-067",
+      "number": 67,
+      "topic": "English Grammar – Question Tags",
+      "question_ml": "I am late, ___________ ?",
+      "options": {
+        "A": "aren't I?",
+        "B": "amn't I?",
+        "C": "am I?",
+        "D": "will I?"
+      },
+      "answer": "A",
+      "deleted": false,
+      "explanation": {
+        "en": "The question tag for 'I am' is 'aren't I?', because standard English does not use 'amn't I'.",
+        "ml": "'I am' എന്നതിന്റെ question tag 'aren't I?' ആണ്; മാനക ഇംഗ്ലീഷിൽ 'amn't I' ഉപയോഗിക്കാറില്ല."
+      },
+      "facts": [
+        {
+          "en": "For the negative 'I am not late', the tag is 'am I?'.",
+          "ml": "'I am not late' എന്ന നിഷേധവാക്യത്തിന് tag 'am I?' ആണ്."
+        },
+        {
+          "en": "A positive statement takes a negative tag, and a negative statement takes a positive tag.",
+          "ml": "പോസിറ്റീവ് വാക്യത്തിന് നെഗറ്റീവ് tag, നെഗറ്റീവ് വാക്യത്തിന് പോസിറ്റീവ് tag."
+        }
+      ],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "135-2026-OL-M-A-068",
+      "number": 68,
+      "topic": "English Grammar – Conditionals",
+      "question_ml": "If they hurry, they __________ the bus.",
+      "options": {
+        "A": "would catch",
+        "B": "might catch",
+        "C": "will catch",
+        "D": "could catch"
+      },
+      "answer": "C",
+      "deleted": false,
+      "explanation": {
+        "en": "First conditional: If + simple present, will + verb. If they hurry, they will catch the bus.",
+        "ml": "First conditional: If + simple present വന്നാൽ പ്രധാന വാക്യത്തിൽ will + verb. If they hurry, they will catch the bus."
+      },
+      "facts": [
+        {
+          "en": "Second conditional: If they hurried, they would catch the bus.",
+          "ml": "Second conditional: If they hurried, they would catch the bus."
+        },
+        {
+          "en": "Third conditional: If they had hurried, they would have caught the bus.",
+          "ml": "Third conditional: If they had hurried, they would have caught the bus."
+        }
+      ],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "135-2026-OL-M-A-069",
+      "number": 69,
+      "topic": "English Vocabulary – One Word Substitution",
+      "question_ml": "A person who studies the stars and planets is called a ___________",
+      "options": {
+        "A": "astronaut",
+        "B": "skywatcher",
+        "C": "astrophysicist",
+        "D": "astronomer"
+      },
+      "answer": "D",
+      "deleted": false,
+      "explanation": {
+        "en": "An astronomer studies the stars, planets and other objects in space. (The printed article 'a' should be 'an' before astronomer.)",
+        "ml": "നക്ഷത്രങ്ങളെയും ഗ്രഹങ്ങളെയും കുറിച്ച് പഠിക്കുന്നയാളാണ് astronomer (ജ്യോതിശ്ശാസ്ത്രജ്ഞൻ). (astronomer-നു മുമ്പ് 'a' അല്ല, 'an' ആണ് വേണ്ടത്.)"
+      },
+      "facts": [
+        {
+          "en": "Astronaut: a person trained to travel in space.",
+          "ml": "Astronaut: ബഹിരാകാശയാത്രികൻ."
+        },
+        {
+          "en": "Astrophysicist: studies the physics of stars and other space objects.",
+          "ml": "Astrophysicist: നക്ഷത്രങ്ങളുടെയും മറ്റും ഭൗതികശാസ്ത്രം പഠിക്കുന്നയാൾ."
+        },
+        {
+          "en": "Astrologer: claims to predict the future from the stars.",
+          "ml": "Astrologer: ജ്യോത്സ്യൻ."
+        }
+      ],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "135-2026-OL-M-A-070",
+      "number": 70,
+      "topic": "English Grammar – Voice",
+      "question_ml": "''The teacher praised the student'' can also be written as",
+      "options": {
+        "A": "The student will be praised by the teacher",
+        "B": "The student was praised by the teacher",
+        "C": "The student might be praised by the teacher",
+        "D": "The student was being praised by the teacher"
+      },
+      "answer": "B",
+      "deleted": false,
+      "explanation": {
+        "en": "'Praised' is simple past, so the passive is was/were + past participle: The student was praised by the teacher.",
+        "ml": "'Praised' simple past ആണ്; passive രൂപം was/were + past participle: The student was praised by the teacher."
+      },
+      "facts": [
+        {
+          "en": "'Will be praised' is the passive of 'will praise'.",
+          "ml": "'Will be praised' എന്നത് 'will praise'-ന്റെ passive ആണ്."
+        },
+        {
+          "en": "'Was being praised' is the passive of 'was praising' (past continuous).",
+          "ml": "'Was being praised' എന്നത് 'was praising'-ന്റെ (past continuous) passive ആണ്."
+        }
+      ],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "135-2026-OL-M-A-071",
+      "number": 71,
+      "topic": "Malayalam Grammar – Correct Sentence",
+      "question_ml": "വാക്യത്തെറ്റ് ഇല്ലാത്തത് കണ്ടെത്തുക",
+      "options": {
+        "A": "ഗാനം സുന്ദരവും ശ്രദ്ധാലുക്കളായ ശ്രോതാക്കളുമായിരുന്നതിനാൽ സമയം പോയതറിഞ്ഞില്ല",
+        "B": "വിനയത്താലും അറിവുകൊണ്ടും ഗുണമുണ്ടാവുകയും ഭാവി ശുഭമായിട്ടുമുണ്ട്",
+        "C": "ആരേയും നിർബന്ധിക്കുന്നതിനോ പ്രേരിപ്പിക്കുവാനോ ശ്രമിക്കുന്നത് നല്ലതല്ല",
+        "D": "മലയാളം ഉച്ചരിക്കുന്നതുപോലെ എഴുതുകയും എഴുതുന്നതുപോലെ ഉച്ചരിക്കുകയും ചെയ്യുന്ന ഭാഷയാണ്"
+      },
+      "answer": "D",
+      "deleted": false,
+      "explanation": {
+        "en": "In D the two joined parts have the same form (എഴുതുകയും ... ഉച്ചരിക്കുകയും ചെയ്യുന്ന), so the sentence is correct. In the others the parts joined by ഉം or ഓ do not match in form.",
+        "ml": "D-യിൽ ചേർത്തുപറയുന്ന രണ്ടു ഭാഗങ്ങൾക്കും ഒരേ രൂപമാണ് (എഴുതുകയും ... ഉച്ചരിക്കുകയും ചെയ്യുന്ന); അതിനാൽ വാക്യം ശരി. മറ്റുള്ളവയിൽ 'ഉം', 'ഓ' എന്നിവ കൊണ്ട് ചേർത്ത ഭാഗങ്ങൾ ഒരേ രൂപത്തിലല്ല."
+      },
+      "facts": [
+        {
+          "en": "A corrected: ഗാനം സുന്ദരവും ശ്രോതാക്കൾ ശ്രദ്ധാലുക്കളുമായിരുന്നതിനാൽ സമയം പോയതറിഞ്ഞില്ല.",
+          "ml": "A ശരിയാക്കിയാൽ: ഗാനം സുന്ദരവും ശ്രോതാക്കൾ ശ്രദ്ധാലുക്കളുമായിരുന്നതിനാൽ സമയം പോയതറിഞ്ഞില്ല."
+        },
+        {
+          "en": "B corrected: വിനയംകൊണ്ടും അറിവുകൊണ്ടും ഗുണമുണ്ടാവുകയും ഭാവി ശുഭമാവുകയും ചെയ്തിട്ടുണ്ട്.",
+          "ml": "B ശരിയാക്കിയാൽ: വിനയംകൊണ്ടും അറിവുകൊണ്ടും ഗുണമുണ്ടാവുകയും ഭാവി ശുഭമാവുകയും ചെയ്തിട്ടുണ്ട്."
+        },
+        {
+          "en": "C corrected: ആരേയും നിർബന്ധിക്കുന്നതിനോ പ്രേരിപ്പിക്കുന്നതിനോ ശ്രമിക്കുന്നത് നല്ലതല്ല.",
+          "ml": "C ശരിയാക്കിയാൽ: ആരേയും നിർബന്ധിക്കുന്നതിനോ പ്രേരിപ്പിക്കുന്നതിനോ ശ്രമിക്കുന്നത് നല്ലതല്ല."
+        }
+      ],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "135-2026-OL-M-A-072",
+      "number": 72,
+      "topic": "Malayalam Grammar – Word Splitting",
+      "question_ml": "'പെണ്ണിൻറെ' എന്ന പദം ശരിയായി എങ്ങനെ പിരിച്ചെഴുതാം?",
+      "options": {
+        "A": "പെണ്ണ് + ഇൻറെ",
+        "B": "പെണ്ണ് + ൻറെ",
+        "C": "പെൺ + ഇൻറെ",
+        "D": "പെൺ + ൻറെ"
+      },
+      "answer": "C",
+      "deleted": false,
+      "explanation": {
+        "en": "The base word is പെൺ. When ഇന്റെ is added, the final ൺ doubles before the vowel: പെൺ + ഇന്റെ = പെണ്ണിന്റെ.",
+        "ml": "മൂലപദം പെൺ ആണ്. ഇന്റെ ചേരുമ്പോൾ സ്വരത്തിനു മുമ്പുള്ള ൺ ഇരട്ടിക്കുന്നു: പെൺ + ഇന്റെ = പെണ്ണിന്റെ."
+      },
+      "facts": [
+        {
+          "en": "The same doubling is seen in കൺ + ഇൽ = കണ്ണിൽ and മൺ + ഇൽ = മണ്ണിൽ.",
+          "ml": "ഇതേ ഇരട്ടിപ്പ്: കൺ + ഇൽ = കണ്ണിൽ, മൺ + ഇൽ = മണ്ണിൽ."
+        },
+        {
+          "en": "ഉടെ/ഇന്റെ are endings of സംബന്ധികാ വിഭക്തി (possessive case).",
+          "ml": "ഉടെ, ഇന്റെ എന്നിവ സംബന്ധികാ വിഭക്തിയുടെ പ്രത്യയങ്ങളാണ്."
+        }
+      ],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "135-2026-OL-M-A-073",
+      "number": 73,
+      "topic": "Malayalam Vocabulary – Meaning",
+      "question_ml": "പടുത്വം എന്ന വാക്കിൻറെ അർത്ഥം",
+      "options": {
+        "A": "സാമർഥ്യം",
+        "B": "സമ്പത്ത്",
+        "C": "വിദ്യാഭ്യാസം",
+        "D": "ദാനധർമ്മം"
+      },
+      "answer": "A",
+      "deleted": false,
+      "explanation": {
+        "en": "പടുത്വം means skill or cleverness (സാമർഥ്യം). It comes from പടു, meaning skilled.",
+        "ml": "പടുത്വം = സാമർഥ്യം, വൈദഗ്ധ്യം. സമർഥൻ എന്നർഥമുള്ള പടു എന്ന വാക്കിൽ നിന്നാണിത്."
+      },
+      "facts": [
+        {
+          "en": "പാടവം has the same meaning as പടുത്വം.",
+          "ml": "പാടവം എന്ന വാക്കിനും ഇതേ അർഥമാണ്."
+        },
+        {
+          "en": "Words for സമ്പത്ത് (wealth): ധനം, അർഥം, വിത്തം.",
+          "ml": "സമ്പത്തിന്റെ പര്യായങ്ങൾ: ധനം, അർഥം, വിത്തം."
+        }
+      ],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "135-2026-OL-M-A-074",
+      "number": 74,
+      "topic": "Malayalam Vocabulary – Idioms",
+      "question_ml": "'കടലിൽ കായം കലക്കുക' എന്ന ശൈലിയുടെ അർത്ഥം",
+      "options": {
+        "A": "വലിയൊരു സമൂഹത്തെ ദുഷിപ്പിക്കുക",
+        "B": "അധികം വേണ്ടിടത്ത് അല്പം കൊടുക്കുക",
+        "C": "പരസ്പര വിരുദ്ധമായ കാര്യം ചെയ്യുക",
+        "D": "പ്രയോജനമില്ലാത്ത പ്രവൃത്തിയിലേർപ്പെടുക"
+      },
+      "answer": "B",
+      "deleted": false,
+      "explanation": {
+        "en": "PSC's key: giving a little where a lot is needed. A little asafoetida (കായം) stirred into the sea makes no difference. Doubtful: the idiom is also commonly explained as a useless effort, which is close to option D; this could not be checked in a dictionary.",
+        "ml": "PSC ഉത്തരം: അധികം വേണ്ടിടത്ത് അല്പം കൊടുക്കുക. കടലിൽ അല്പം കായം കലക്കിയാൽ ഒരു മാറ്റവും ഉണ്ടാകില്ല. സംശയം: നിഷ്ഫലമായ പ്രവൃത്തി എന്നും ഈ ശൈലിക്ക് അർഥം പറയാറുണ്ട്; അത് ഓപ്ഷൻ D-യോട് അടുത്താണ്. നിഘണ്ടുവിൽ പരിശോധിക്കാൻ കഴിഞ്ഞിട്ടില്ല."
+      },
+      "facts": [
+        {
+          "en": "ആനവായിൽ അമ്പഴങ്ങ has a similar sense: something too small for the need.",
+          "ml": "ആനവായിൽ അമ്പഴങ്ങ എന്നതിനും സമാന അർഥമാണ്: ആവശ്യത്തിന് തികയാത്തത്ര ചെറുത്."
+        },
+        {
+          "en": "വെള്ളത്തിൽ വരച്ച വര means something that does not last.",
+          "ml": "വെള്ളത്തിൽ വരച്ച വര = നിലനിൽക്കാത്തത്."
+        }
+      ],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "needs_check"
+    },
+    {
+      "id": "135-2026-OL-M-A-075",
+      "number": 75,
+      "topic": "Malayalam Grammar – Correct Word",
+      "question_ml": "ശരിയായ പദം കണ്ടെത്തുക",
+      "options": {
+        "A": "സങ്കൽപം",
+        "B": "സങ്കല്പം",
+        "C": "സങ്കൽപ്പം",
+        "D": "സങ്കല്‌പ്പം"
+      },
+      "answer": "B",
+      "deleted": false,
+      "explanation": {
+        "en": "PSC's key is സങ്കല്പം, the traditional spelling with the conjunct ല്പ (Sanskrit സങ്കല്പ). The പ is not doubled, so C and D are wrong. Doubtful: option A, സങ്കൽപം, is the same word written with a chillu and is also seen in print.",
+        "ml": "PSC ഉത്തരം സങ്കല്പം; സംസ്കൃതത്തിലെ 'സങ്കല്പ' എന്ന രൂപത്തിലെ ല്പ എന്ന കൂട്ടക്ഷരം ചേർന്ന പരമ്പരാഗത രൂപം. പ ഇരട്ടിക്കേണ്ടതില്ല; അതിനാൽ C, D തെറ്റ്. സംശയം: ഓപ്ഷൻ A (സങ്കൽപം) ഇതേ വാക്ക് ചില്ലുപയോഗിച്ച് എഴുതിയതാണ്; ഇതും അച്ചടിയിൽ കാണാറുണ്ട്."
+      },
+      "facts": [
+        {
+          "en": "Similar words: കല്പന, ശില്പം, അല്പം.",
+          "ml": "സമാന പദങ്ങൾ: കല്പന, ശില്പം, അല്പം."
+        }
+      ],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "needs_check",
+      "attention": {
+        "en": "PSC's final key is സങ്കല്പം (B). Option A, സങ്കൽപം, is the same word written with a chillu and is also seen in print.",
+        "ml": "PSC-യുടെ അന്തിമ ഉത്തരസൂചിക സങ്കല്പം (B) ആണ്. ഓപ്ഷൻ A-യിലെ സങ്കൽപം ഇതേ പദം ചില്ലക്ഷരം ഉപയോഗിച്ച് എഴുതിയതാണ്; അച്ചടിയിൽ ഇതും കാണാറുണ്ട്."
+      }
+    },
+    {
+      "id": "135-2026-OL-M-A-076",
+      "number": 76,
+      "topic": "Malayalam Grammar – Gender",
+      "question_ml": "'മനുഷ്യൻ' എന്ന പദം",
+      "options": {
+        "A": "സ്ത്രീലിംഗമാണ്",
+        "B": "പുല്ലിംഗമാണ്",
+        "C": "നപുംസകലിംഗമാണ്",
+        "D": "ഇതൊന്നുമല്ല"
+      },
+      "answer": "C",
+      "deleted": false,
+      "explanation": {
+        "en": "PSC's key is നപുംസകലിംഗം (C), perhaps because the word can mean human beings of either sex. This looks wrong: മനുഷ്യൻ ends in the masculine suffix അൻ, so by the usual grammar rule it is പുല്ലിംഗം (option B).",
+        "ml": "PSC ഉത്തരം നപുംസകലിംഗം (C); സ്ത്രീപുരുഷഭേദമില്ലാതെ മനുഷ്യവർഗത്തെ കുറിക്കാനും ഈ പദം ഉപയോഗിക്കുന്നതിനാലാകാം. ഇത് തെറ്റാണെന്നു തോന്നുന്നു: 'അൻ' എന്ന പുല്ലിംഗപ്രത്യയം ചേർന്ന പദമായതിനാൽ സാധാരണ നിയമപ്രകാരം മനുഷ്യൻ പുല്ലിംഗമാണ് (ഓപ്ഷൻ B)."
+      },
+      "facts": [
+        {
+          "en": "Kerala Paniniyam gives the noun gender suffixes as അൻ (masculine), ഇ (feminine) and അം (neuter).",
+          "ml": "കേരളപാണിനീയപ്രകാരം നാമങ്ങളിലെ ലിംഗപ്രത്യയങ്ങൾ: പുല്ലിംഗം – അൻ, സ്ത്രീലിംഗം – ഇ, നപുംസകം – അം."
+        },
+        {
+          "en": "Kerala Paniniyam treats animals without reasoning power as neuter too.",
+          "ml": "വിശേഷബുദ്ധിയില്ലാത്ത ജന്തുക്കളും ഭാഷയിൽ നപുംസകലിംഗമാണെന്ന് കേരളപാണിനീയം പറയുന്നു."
+        },
+        {
+          "en": "The plural മനുഷ്യർ is അലിംഗബഹുവചനം, covering both men and women.",
+          "ml": "മനുഷ്യർ എന്ന ബഹുവചനം സ്ത്രീപുരുഷന്മാരെ ഒരുപോലെ കുറിക്കുന്ന അലിംഗബഹുവചനമാണ്."
+        }
+      ],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "needs_check",
+      "attention": {
+        "en": "PSC's final key says neuter (C). The word ends in the masculine suffix -അൻ, so by the usual grammar rule it is masculine (B). If your grammar book calls it neuter, please tell us which one.",
+        "ml": "PSC-യുടെ അന്തിമ ഉത്തരസൂചിക നപുംസകലിംഗം (C) ആണ്. എന്നാൽ പദം അവസാനിക്കുന്നത് ‘അൻ’ എന്ന പുല്ലിംഗ പ്രത്യയത്തിലായതിനാൽ സാധാരണ വ്യാകരണ നിയമപ്രകാരം ഇത് പുല്ലിംഗമാണ് (B). നിങ്ങളുടെ വ്യാകരണ പുസ്തകത്തിൽ നപുംസകലിംഗം എന്നാണെങ്കിൽ ഏത് പുസ്തകമാണെന്ന് അറിയിക്കുക."
+      }
+    },
+    {
+      "id": "135-2026-OL-M-A-077",
+      "number": 77,
+      "topic": "Malayalam Vocabulary – Antonyms",
+      "question_ml": "വിപരീതപദം കണ്ടെത്തുക : 'അമരം' X ______",
+      "options": {
+        "A": "അപരം",
+        "B": "അനാഥം",
+        "C": "അധികം",
+        "D": "അണിയം"
+      },
+      "answer": "D",
+      "deleted": false,
+      "explanation": {
+        "en": "അമരം is the stern (back end) of a boat and അണിയം is the bow (front end).",
+        "ml": "വള്ളത്തിന്റെ പിൻഭാഗമാണ് അമരം; മുൻഭാഗമാണ് അണിയം."
+      },
+      "facts": [
+        {
+          "en": "അപരം means other or another.",
+          "ml": "അപരം = മറ്റൊന്ന്, വേറെയുള്ളത്."
+        },
+        {
+          "en": "The opposite of അധികം is അല്പം or ന്യൂനം.",
+          "ml": "അധികം എന്നതിന്റെ വിപരീതം അല്പം/ന്യൂനം."
+        },
+        {
+          "en": "The opposite of അനാഥം is സനാഥം.",
+          "ml": "അനാഥം എന്നതിന്റെ വിപരീതം സനാഥം."
+        }
+      ],
+      "memory_tip": {
+        "en": "The അമരക്കാരൻ steers from the back, so അമരം = back, അണിയം = front.",
+        "ml": "അമരക്കാരൻ പിന്നിൽ നിന്നാണ് വള്ളം നയിക്കുന്നത്: അമരം = പിന്ന്, അണിയം = മുന്ന്."
+      },
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "135-2026-OL-M-A-078",
+      "number": 78,
+      "topic": "Malayalam Vocabulary – Synonyms",
+      "question_ml": "'കണ്ണ്'-ൻറെ പര്യായപദം ഏത്?",
+      "options": {
+        "A": "അക്ഷി",
+        "B": "കല്മഷം",
+        "C": "അചലം",
+        "D": "ലലാമം"
+      },
+      "answer": "A",
+      "deleted": false,
+      "explanation": {
+        "en": "അക്ഷി means eye. Other synonyms: നേത്രം, നയനം, ലോചനം, ചക്ഷുസ്സ്, മിഴി.",
+        "ml": "അക്ഷി = കണ്ണ്. മറ്റു പര്യായങ്ങൾ: നേത്രം, നയനം, ലോചനം, ചക്ഷുസ്സ്, മിഴി."
+      },
+      "facts": [
+        {
+          "en": "കല്മഷം means sin or dirt.",
+          "ml": "കല്മഷം = പാപം, അഴുക്ക്."
+        },
+        {
+          "en": "അചലം means mountain (that which does not move).",
+          "ml": "അചലം = പർവതം (ചലിക്കാത്തത്)."
+        },
+        {
+          "en": "ലലാമം means an ornament, especially a mark on the forehead.",
+          "ml": "ലലാമം = അലങ്കാരം, തൊടുകുറി."
+        }
+      ],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "135-2026-OL-M-A-079",
+      "number": 79,
+      "topic": "Malayalam Grammar – Samasam",
+      "question_ml": "ശരിയായ സമാസമേത്?",
+      "options": {
+        "A": "നിലംകൊണ്ട് തല്ലുന്ന - നിലംതല്ലി",
+        "B": "അടിച്ചുകൊണ്ട് തളിക്കുന്ന - അടിച്ചുതളി",
+        "C": "പാക്കുകൊണ്ട് വെട്ടുന്ന - പാക്കുവെട്ടി",
+        "D": "നാണം കൊണ്ട് കുണുങ്ങുന്ന - നാണം കുണുങ്ങി"
+      },
+      "answer": "D",
+      "deleted": false,
+      "explanation": {
+        "en": "നാണംകുണുങ്ങി is correctly expanded as one who is coy out of shyness (നാണം കൊണ്ട് കുണുങ്ങുന്ന). In the other three, കൊണ്ട് gives a wrong meaning.",
+        "ml": "നാണം കൊണ്ട് കുണുങ്ങുന്ന ആൾ എന്നതാണ് നാണംകുണുങ്ങിയുടെ ശരിയായ വിഗ്രഹം. മറ്റു മൂന്നിലും 'കൊണ്ട്' ചേർത്താൽ അർഥം തെറ്റും."
+      },
+      "facts": [
+        {
+          "en": "നിലംതല്ലി: a tool that beats the ground (നിലം തല്ലുന്നത്), not one that beats with the ground.",
+          "ml": "നിലംതല്ലി: നിലം തല്ലാനുള്ള ഉപകരണം (നിലത്തെ തല്ലുന്നത്)."
+        },
+        {
+          "en": "അടിച്ചുതളി: sweeping and sprinkling (അടിക്കലും തളിക്കലും).",
+          "ml": "അടിച്ചുതളി: അടിക്കലും തളിക്കലും."
+        },
+        {
+          "en": "പാക്കുവെട്ടി: a tool that cuts areca nut (പാക്ക് വെട്ടുന്നത്).",
+          "ml": "പാക്കുവെട്ടി: പാക്ക് വെട്ടാനുള്ള ഉപകരണം (പാക്കിനെ വെട്ടുന്നത്)."
+        }
+      ],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "135-2026-OL-M-A-080",
+      "number": 80,
+      "topic": "Malayalam – Translation",
+      "question_ml": "'Ones in a blue moon' എന്ന ഇംഗ്ലീഷ് ശൈലിയുടെ അർത്ഥം",
+      "options": {
+        "A": "അത്യപൂർവ്വമായത്",
+        "B": "നീലാകാശത്തെ നിലാവ്",
+        "C": "ഒരിക്കലും സംഭവിക്കാത്തത്",
+        "D": "ചന്ദ്രനെപ്പോലെ ശോഭയുള്ളത്"
+      },
+      "answer": "A",
+      "deleted": false,
+      "explanation": {
+        "en": "'Once in a blue moon' means very rarely. ('Ones' in the question is a misprint for 'Once'.)",
+        "ml": "'Once in a blue moon' = വളരെ അപൂർവമായി. (ചോദ്യത്തിലെ 'Ones' എന്നത് 'Once' എന്നതിന്റെ അച്ചടിപ്പിശകാണ്.)"
+      },
+      "facts": [
+        {
+          "en": "It does not mean 'never' (option C); the event does happen, but rarely.",
+          "ml": "'ഒരിക്കലും സംഭവിക്കാത്തത്' (ഓപ്ഷൻ C) എന്നല്ല; അപൂർവമായി സംഭവിക്കുന്നത് എന്നാണ്."
+        },
+        {
+          "en": "A blue moon is commonly the second full moon in one calendar month.",
+          "ml": "ഒരു മാസത്തിൽ വരുന്ന രണ്ടാമത്തെ പൗർണമിയെയാണ് സാധാരണ ബ്ലൂ മൂൺ എന്നു പറയുന്നത്."
+        }
+      ],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "135-2026-OL-M-A-081",
+      "number": 81,
+      "topic": "Mathematics – Average",
+      "question_ml": "ഒരു ഓഫീസിലെ 10 ജീവനക്കാരുടെ വയസ്സ് 50, 25, 46, 35, 34, 28, 42, 53, x, 37 എന്നിങ്ങനെയാണ്. ജീവനക്കാരുടെ ശരാശരി വയസ്സ് 40 ആണെങ്കിൽ x =",
+      "options": {
+        "A": "50",
+        "B": "35",
+        "C": "40",
+        "D": "45"
+      },
+      "answer": "A",
+      "deleted": false,
+      "explanation": {
+        "en": "Total age = 10 × 40 = 400. Sum of the nine known ages = 350. So x = 400 − 350 = 50.",
+        "ml": "ആകെ വയസ്സ് = 10 × 40 = 400. തന്നിരിക്കുന്ന ഒമ്പതു വയസ്സുകളുടെ തുക = 350. x = 400 − 350 = 50."
+      },
+      "facts": [
+        {
+          "en": "Average = sum of values ÷ number of values.",
+          "ml": "ശരാശരി = വിലകളുടെ തുക ÷ വിലകളുടെ എണ്ണം."
+        }
+      ],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "135-2026-OL-M-A-082",
+      "number": 82,
+      "topic": "Mathematics – Data Interpretation",
+      "question_ml": "തന്നിരിക്കുന്ന ബാർ ഡയഗ്രം ഒരു ഗ്രൂപ്പ് ഡിഗ്രി വിദ്യാർത്ഥികൾ ചെയ്തുകൊണ്ടിരിക്കുന്ന പാർട്ട് ടൈം ജോലിയെ സൂചിപ്പിക്കുന്നു. എങ്കിൽ ഏകദേശം എത്ര ശതമാനം കുട്ടികൾ ഓൺ ലൈൻ വിതരണവുമായി ബന്ധപ്പെട്ട ജോലി നോക്കുന്നു?\n[ബാർ ഡയഗ്രം – പാർട്ട് ടൈം ജോലി: വിദ്യാർത്ഥികളുടെ എണ്ണം. ഫാസ്റ്റ് ഫുഡ് വിതരണം: 12, കേറ്ററിംഗ്: 16, കച്ചവട സ്ഥാപനങ്ങൾ: 10, ഓൺലൈൻ വിതരണം: 14, ട്യൂഷൻ: 6]",
+      "options": {
+        "A": "27.5",
+        "B": "30.23",
+        "C": "35.32",
+        "D": "24.14"
+      },
+      "answer": "D",
+      "deleted": false,
+      "explanation": {
+        "en": "Total students = 12 + 16 + 10 + 14 + 6 = 58. Online delivery = 14. Percentage = 14/58 × 100 ≈ 24.14%.",
+        "ml": "ആകെ വിദ്യാർഥികൾ = 12 + 16 + 10 + 14 + 6 = 58. ഓൺലൈൻ വിതരണം = 14. ശതമാനം = 14/58 × 100 ≈ 24.14%."
+      },
+      "facts": [
+        {
+          "en": "Catering has the largest share: 16/58 ≈ 27.59%.",
+          "ml": "ഏറ്റവും കൂടുതൽ പേർ കേറ്ററിംഗിലാണ്: 16/58 ≈ 27.59%."
+        }
+      ],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "135-2026-OL-M-A-083",
+      "number": 83,
+      "topic": "Mathematics – Statistics",
+      "question_ml": "ഒരു ആഴ്ചയിലെ പ്രവൃത്തി ദിവസങ്ങളിൽ ഉണ്ടാകുന്ന റോഡ് അപകടങ്ങളുടെ എണ്ണത്തെ സൂചിപ്പിക്കുന്ന ആവൃത്തി പട്ടിക താഴെ തന്നിരിക്കുന്നു. ഒരു ദിവസത്തെ ശരാശരി അപകടങ്ങളുടെ എണ്ണം __________ ആണ്.",
+      "statements": [
+        "X (അപകടങ്ങളുടെ എണ്ണം): 2 | 4 | 6 | 8 | 10",
+        "ആവൃത്തി (ടാലി അടയാളത്തിൽ): ||| (3) | [അച്ചടിയിൽ ശൂന്യം] | ||| (3) | || (2) | | (1)"
+      ],
+      "options": {
+        "A": "5",
+        "B": "6",
+        "C": "4",
+        "D": "3"
+      },
+      "answer": "A",
+      "deleted": false,
+      "explanation": {
+        "en": "The tally for X = 4 is blank in PSC's PDF, so the printed table does not give an exact option: with 0 there, the mean is 50/9 ≈ 5.56. The key (5) is obtained if the missing tally is 5: (2×3 + 4×5 + 6×3 + 8×2 + 10×1)/(3 + 5 + 3 + 2 + 1) = 70/14 = 5. The tally for five was probably lost in printing.",
+        "ml": "PSC-യുടെ PDF-ൽ X = 4-ന്റെ ടാലി ശൂന്യമാണ്; അതിനാൽ അച്ചടിച്ച പട്ടികയിൽ നിന്ന് ഓപ്ഷനുകളിലെ ഒരു വില കൃത്യമായി കിട്ടില്ല (അവിടെ 0 എടുത്താൽ മാധ്യം 50/9 ≈ 5.56). വിട്ടുപോയ ടാലി 5 ആണെങ്കിൽ ഉത്തരസൂചികയിലെ 5 കിട്ടും: (2×3 + 4×5 + 6×3 + 8×2 + 10×1)/(3 + 5 + 3 + 2 + 1) = 70/14 = 5. അഞ്ചിന്റെ ടാലി അച്ചടിയിൽ നഷ്ടപ്പെട്ടതാകാം."
+      },
+      "facts": [
+        {
+          "en": "Mean of a frequency table = Σfx ÷ Σf.",
+          "ml": "ആവൃത്തി പട്ടികയുടെ മാധ്യം = Σfx ÷ Σf."
+        },
+        {
+          "en": "In tally marks, five is shown as four strokes crossed by a fifth.",
+          "ml": "ടാലി അടയാളത്തിൽ നാലു വരകളെ അഞ്ചാമത്തെ വര കൊണ്ട് കുറുകെ വെട്ടിയാണ് അഞ്ച് കാണിക്കുന്നത്."
+        }
+      ],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "needs_check",
+      "attention": {
+        "en": "The tally mark under 4 is missing in PSC's paper, so the question cannot be solved as printed. PSC's key, 5 (A), is right if the missing number is 5.",
+        "ml": "PSC-യുടെ ചോദ്യപേപ്പറിൽ 4-ന് താഴെയുള്ള ടാലി അടയാളം അച്ചടിച്ചിട്ടില്ല; അതിനാൽ അച്ചടിച്ച രൂപത്തിൽ ഉത്തരം കണ്ടെത്താനാവില്ല. വിട്ടുപോയ സംഖ്യ 5 ആണെങ്കിൽ PSC-യുടെ ഉത്തരമായ 5 (A) ശരിയാണ്."
+      }
+    },
+    {
+      "id": "135-2026-OL-M-A-084",
+      "number": 84,
+      "topic": "Mathematics – Average",
+      "question_ml": "5 സംഖ്യകളുടെ ശരാശരി 30 ആണ്. അതിൽ നിന്നും ഒരു സംഖ്യ ഒഴിവാക്കിയാൽ ശരാശരി 4 കുറയും. എങ്കിൽ ഒഴിവാക്കിയ സംഖ്യ =",
+      "options": {
+        "A": "43",
+        "B": "46",
+        "C": "38",
+        "D": "40"
+      },
+      "answer": "B",
+      "deleted": false,
+      "explanation": {
+        "en": "Sum of 5 numbers = 5 × 30 = 150. The new average is 26, so the sum of the remaining 4 = 4 × 26 = 104. Removed number = 150 − 104 = 46.",
+        "ml": "5 സംഖ്യകളുടെ തുക = 5 × 30 = 150. പുതിയ ശരാശരി 26; ബാക്കി 4 സംഖ്യകളുടെ തുക = 4 × 26 = 104. ഒഴിവാക്കിയ സംഖ്യ = 150 − 104 = 46."
+      },
+      "facts": [
+        {
+          "en": "Shortcut: old average + (fall in average × remaining count) = 30 + 4 × 4 = 46.",
+          "ml": "എളുപ്പവഴി: പഴയ ശരാശരി + (കുറവ് × ബാക്കി എണ്ണം) = 30 + 4 × 4 = 46."
+        }
+      ],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "135-2026-OL-M-A-085",
+      "number": 85,
+      "topic": "Mathematics – Data Interpretation",
+      "question_ml": "2022, 2023 വർഷങ്ങളിലായി ഒരു പുസ്തകപ്രസാധക കമ്പനിയുടെ 5 ബ്രാഞ്ചുകളിലായി വിറ്റഴിഞ്ഞ പുസ്തകങ്ങളുടെ കണക്കാണ് താഴെയുള്ള ബാർ ഡയഗ്രം സൂചിപ്പിക്കുന്നത്.\n[ബാർ ഡയഗ്രം – വിറ്റ പുസ്തകങ്ങളുടെ എണ്ണം (2022, 2023). ബ്രാഞ്ച് A: 800, 1000; B: 700, 600; C: 1000, 800; D: 800, 900; E: 500, 700]\n2022-ൽ വിറ്റ പുസ്തകങ്ങളുടെയും 2023-ൽ വിറ്റ പുസ്തകങ്ങളുടെയും എണ്ണങ്ങൾ തമ്മിലുള്ള അംശബന്ധം ______________ ആണ്.",
+      "options": {
+        "A": "12 : 17",
+        "B": "13 : 15",
+        "C": "15 : 22",
+        "D": "19 : 20"
+      },
+      "answer": "D",
+      "deleted": false,
+      "explanation": {
+        "en": "2022: 800 + 700 + 1000 + 800 + 500 = 3800. 2023: 1000 + 600 + 800 + 900 + 700 = 4000. Ratio = 3800 : 4000 = 19 : 20.",
+        "ml": "2022: 800 + 700 + 1000 + 800 + 500 = 3800. 2023: 1000 + 600 + 800 + 900 + 700 = 4000. അംശബന്ധം = 3800 : 4000 = 19 : 20."
+      },
+      "facts": [
+        {
+          "en": "Sales fell in 2023 in branches B and C, and rose in A, D and E.",
+          "ml": "2023-ൽ B, C ബ്രാഞ്ചുകളിൽ വിൽപ്പന കുറഞ്ഞു; A, D, E ബ്രാഞ്ചുകളിൽ കൂടി."
+        }
+      ],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "135-2026-OL-M-A-086",
+      "number": 86,
+      "topic": "Mathematics – Data Interpretation",
+      "question_ml": "താഴെ കൊടുത്തിരിക്കുന്ന പൈ ചാർട്ടിൽ ഒരു കുടുംബത്തിൻറെ ഒരു മാസത്തെ വീട്ടുചെലവുകൾ ശതമാനത്തിൽ കൊടുത്തിരിക്കുന്നു. കുടുംബത്തിൻറെ മാസവരുമാനം 45,250 രൂപ ആണെങ്കിൽ പ്രൊവിഡൻറ് ഫണ്ടിൽ ഒരു വർഷം നിക്ഷേപിക്കുന്ന തുക എത്ര?\n[പൈ ചാർട്ട് – ഭക്ഷണം: 25%, വിനോദം: 9%, കുട്ടികളുടെ വിദ്യാഭ്യാസം: 23%, പ്രൊവിഡൻറ് ഫണ്ട്: 12%, ലോൺ തിരിച്ചടവ്: 13%, വീട്ടുവാടക: 18%]",
+      "options": {
+        "A": "56,320 രൂപ",
+        "B": "36,720 രൂപ",
+        "C": "65,160 രൂപ",
+        "D": "43,730 രൂപ"
+      },
+      "answer": "C",
+      "deleted": false,
+      "explanation": {
+        "en": "Provident fund per month = 12% of 45,250 = ₹5,430. For a year = 5,430 × 12 = ₹65,160.",
+        "ml": "മാസം പ്രൊവിഡന്റ് ഫണ്ടിലേക്ക് = 45,250-ന്റെ 12% = 5,430 രൂപ. ഒരു വർഷം = 5,430 × 12 = 65,160 രൂപ."
+      },
+      "facts": [
+        {
+          "en": "The sectors of a pie chart add up to 100%: 25 + 9 + 23 + 12 + 13 + 18 = 100.",
+          "ml": "പൈ ചാർട്ടിലെ ഭാഗങ്ങളുടെ ആകെത്തുക 100% ആണ്: 25 + 9 + 23 + 12 + 13 + 18 = 100."
+        },
+        {
+          "en": "Central angle of a 12% sector = 12/100 × 360° = 43.2°.",
+          "ml": "12% ഭാഗത്തിന്റെ കേന്ദ്രകോൺ = 12/100 × 360° = 43.2°."
+        }
+      ],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "135-2026-OL-M-A-087",
+      "number": 87,
+      "topic": "Mathematics – Data Interpretation",
+      "question_ml": "ഒരു ക്ലാസ്സിൽ 40 കുട്ടികൾ ഉണ്ട്. 30 മാർക്കിൻറെ ഒരു പരീക്ഷയിൽ കുട്ടികൾക്ക് കിട്ടിയ മാർക്കുകളെ ഒരു ഹിസ്റ്റോഗ്രാം ഉപയോഗിച്ച് സൂചിപ്പിച്ചിരിക്കുന്നു. പരീക്ഷ പാസ്സാകാൻ ഒരു കുട്ടിക്ക് 10 മാർക്ക് ആണ് വേണ്ടതെങ്കിൽ പരീക്ഷയിൽ എത്ര ശതമാനം കുട്ടികൾ പാസ്സായി?\n[ഹിസ്റ്റോഗ്രാം – മാർക്ക്: കുട്ടികളുടെ എണ്ണം. 0–5: 2, 5–10: 8, 10–15: 7, 15–20: 8, 20–25: 10, 25–30: 5]",
+      "options": {
+        "A": "30",
+        "B": "75",
+        "C": "50",
+        "D": "ഇതൊന്നുമല്ല"
+      },
+      "answer": "B",
+      "deleted": false,
+      "explanation": {
+        "en": "Students with 10 marks or more = 7 + 8 + 10 + 5 = 30. Percentage = 30/40 × 100 = 75%.",
+        "ml": "10-ഓ അതിൽ കൂടുതലോ മാർക്ക് കിട്ടിയവർ = 7 + 8 + 10 + 5 = 30. ശതമാനം = 30/40 × 100 = 75%."
+      },
+      "facts": [
+        {
+          "en": "30 (option A) is the number of students who passed, not the percentage.",
+          "ml": "30 (ഓപ്ഷൻ A) പാസ്സായ കുട്ടികളുടെ എണ്ണമാണ്, ശതമാനമല്ല."
+        },
+        {
+          "en": "In the class 10–15, a mark of exactly 10 is counted in this class and not in 5–10.",
+          "ml": "കൃത്യം 10 മാർക്ക് കിട്ടിയവരെ 5–10-ൽ അല്ല, 10–15 എന്ന ക്ലാസിലാണ് ഉൾപ്പെടുത്തുന്നത്."
+        }
+      ],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "135-2026-OL-M-A-088",
+      "number": 88,
+      "topic": "Mathematics – Average",
+      "question_ml": "10, 12, 15, X തുടങ്ങിയ സംഖ്യകളുടെ മാധ്യം 14 ആയാൽ x-ൻറെ മൂല്യം എന്ത്?",
+      "options": {
+        "A": "12",
+        "B": "15",
+        "C": "14",
+        "D": "19"
+      },
+      "answer": "D",
+      "deleted": false,
+      "explanation": {
+        "en": "Sum = 4 × 14 = 56. x = 56 − (10 + 12 + 15) = 56 − 37 = 19.",
+        "ml": "തുക = 4 × 14 = 56. x = 56 − (10 + 12 + 15) = 56 − 37 = 19."
+      },
+      "facts": [
+        {
+          "en": "മാധ്യം = mean, മധ്യമം = median, മോഡ് (ബഹുലകം) = mode.",
+          "ml": "മാധ്യം = mean, മധ്യമം = median, മോഡ് (ബഹുലകം) = mode."
+        }
+      ],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "135-2026-OL-M-A-089",
+      "number": 89,
+      "topic": "Mathematics – Average",
+      "question_ml": "ഒന്നു മുതൽ 'n' വരെയുള്ള ആദ്യത്തെ 'n' എണ്ണൽ സംഖ്യകളുടെ ശരാശരി താഴെ തന്നിട്ടുള്ളവയിൽ ഏതാണ്?",
+      "options": {
+        "A": "n(n + 1)/2",
+        "B": "(n + 1)/2",
+        "C": "n(n + 1)(2n + 1)/2",
+        "D": "(n + 1)/n"
+      },
+      "answer": "B",
+      "deleted": false,
+      "explanation": {
+        "en": "Sum of the first n natural numbers = n(n + 1)/2. Divide by n: average = (n + 1)/2.",
+        "ml": "ആദ്യ n എണ്ണൽ സംഖ്യകളുടെ തുക = n(n + 1)/2. ഇതിനെ n കൊണ്ട് ഹരിച്ചാൽ ശരാശരി = (n + 1)/2."
+      },
+      "facts": [
+        {
+          "en": "n(n + 1)/2 (option A) is the sum, not the average.",
+          "ml": "n(n + 1)/2 (ഓപ്ഷൻ A) തുകയാണ്, ശരാശരിയല്ല."
+        },
+        {
+          "en": "Sum of the squares of the first n natural numbers = n(n + 1)(2n + 1)/6.",
+          "ml": "ആദ്യ n എണ്ണൽ സംഖ്യകളുടെ വർഗങ്ങളുടെ തുക = n(n + 1)(2n + 1)/6."
+        }
+      ],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "135-2026-OL-M-A-090",
+      "number": 90,
+      "topic": "Mathematics – Statistics",
+      "question_ml": "500, 480, 320, 700, 600, 540 എന്നീ സംഖ്യകളുടെ മധ്യമം താഴെ പറയുന്നവയിൽ ഏതാണ്?",
+      "options": {
+        "A": "520",
+        "B": "320",
+        "C": "500",
+        "D": "ഇവ ഒന്നുമല്ല"
+      },
+      "answer": "A",
+      "deleted": false,
+      "explanation": {
+        "en": "In order: 320, 480, 500, 540, 600, 700. With 6 values, the median is the average of the 3rd and 4th: (500 + 540)/2 = 520.",
+        "ml": "ക്രമത്തിൽ: 320, 480, 500, 540, 600, 700. 6 സംഖ്യകളുള്ളതിനാൽ 3-ഉം 4-ഉം സംഖ്യകളുടെ ശരാശരിയാണ് മധ്യമം: (500 + 540)/2 = 520."
+      },
+      "facts": [
+        {
+          "en": "With an odd number of values, the median is the single middle value.",
+          "ml": "സംഖ്യകളുടെ എണ്ണം ഒറ്റയാണെങ്കിൽ നടുവിലെ സംഖ്യയാണ് മധ്യമം."
+        }
+      ],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "135-2026-OL-M-A-091",
+      "number": 91,
+      "topic": "Mathematics – Statistics",
+      "question_ml": "[പട്ടിക] സംഖ്യ: 2 | 4 | 5 | 8\nആവൃത്തി: x | 3 | 2x | 2\nമുകളിൽ തന്നിരിക്കുന്ന ആവൃത്തിപ്പട്ടികയുടെ മാധ്യം 5 ആയാൽ x-ൻറെ വില എന്ത് ?",
+      "options": {
+        "A": "5",
+        "B": "3",
+        "C": "2",
+        "D": "1"
+      },
+      "answer": "D",
+      "deleted": false,
+      "explanation": {
+        "en": "Σfx = 2x + 12 + 10x + 16 = 12x + 28. Σf = x + 3 + 2x + 2 = 3x + 5. Mean = 5, so 12x + 28 = 15x + 25, 3x = 3 and x = 1.",
+        "ml": "Σfx = 2x + 12 + 10x + 16 = 12x + 28. Σf = x + 3 + 2x + 2 = 3x + 5. മാധ്യം 5 ആയതിനാൽ 12x + 28 = 15x + 25; 3x = 3; x = 1."
+      },
+      "facts": [
+        {
+          "en": "Check: with x = 1, Σfx = 40 and Σf = 8, so the mean is 5.",
+          "ml": "പരിശോധന: x = 1 ആയാൽ Σfx = 40, Σf = 8; മാധ്യം 5."
+        }
+      ],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "135-2026-OL-M-A-092",
+      "number": 92,
+      "topic": "Mathematics – Average",
+      "question_ml": "ഒരു കണക്കുപരീക്ഷയിലെ 5 കുട്ടികളുടെ ശരാശരി മാർക്ക് 'a' ആണ്. ശരാശരി 'b' മാർക്കുള്ള 2 കുട്ടികൾ പിരിഞ്ഞു പോയാൽ ബാക്കിയുള്ള കുട്ടികളുടെ ശരാശരി മാർക്ക് എത്ര?",
+      "options": {
+        "A": "(5a − 2b)/5",
+        "B": "(5a − 2b)/3",
+        "C": "(5a + 2b)/5",
+        "D": "(5a + 2b)/3"
+      },
+      "answer": "B",
+      "deleted": false,
+      "explanation": {
+        "en": "Total marks of 5 students = 5a. Total of the 2 who left = 2b. The remaining 3 students have 5a − 2b, so the average is (5a − 2b)/3.",
+        "ml": "5 കുട്ടികളുടെ ആകെ മാർക്ക് = 5a. പോയ 2 പേരുടെ ആകെ മാർക്ക് = 2b. ബാക്കി 3 പേരുടെ ആകെ 5a − 2b; ശരാശരി = (5a − 2b)/3."
+      },
+      "facts": [
+        {
+          "en": "If 2 students with average b had joined instead, the new average would be (5a + 2b)/7.",
+          "ml": "ശരാശരി b ഉള്ള 2 കുട്ടികൾ പുതുതായി ചേർന്നിരുന്നെങ്കിൽ ശരാശരി (5a + 2b)/7 ആകുമായിരുന്നു."
+        }
+      ],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "135-2026-OL-M-A-093",
+      "number": 93,
+      "topic": "Mathematics – Statistics",
+      "question_ml": "ഏത് കേന്ദ്രപ്രവണതാമാനത്തിനെയാണ് സംഖ്യകളെ ആരോഹണക്രമത്തിലും അവരോഹണക്രമത്തിലും എഴുതിയതിനുശേഷം കണ്ടുപിടിക്കാൻ കഴിയുന്നത്?",
+      "options": {
+        "A": "മാധ്യം",
+        "B": "മോഡ്",
+        "C": "മധ്യമം",
+        "D": "ഇവയെല്ലാം"
+      },
+      "answer": "C",
+      "deleted": false,
+      "explanation": {
+        "en": "The median (മധ്യമം) is the middle value, so the numbers must first be put in ascending or descending order.",
+        "ml": "നടുവിലെ വിലയാണ് മധ്യമം (median); അതിനാൽ ആദ്യം സംഖ്യകളെ ആരോഹണക്രമത്തിലോ അവരോഹണക്രമത്തിലോ എഴുതണം."
+      },
+      "facts": [
+        {
+          "en": "Mean (മാധ്യം) = sum ÷ number of values; no ordering is needed.",
+          "ml": "മാധ്യം (mean) = തുക ÷ എണ്ണം; ക്രമത്തിൽ എഴുതേണ്ട ആവശ്യമില്ല."
+        },
+        {
+          "en": "Mode is the value that occurs most often; no ordering is needed.",
+          "ml": "ഏറ്റവും കൂടുതൽ തവണ വരുന്ന വിലയാണ് മോഡ്; ക്രമത്തിൽ എഴുതേണ്ട ആവശ്യമില്ല."
+        }
+      ],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "135-2026-OL-M-A-094",
+      "number": 94,
+      "topic": "Mathematics – Statistics",
+      "question_ml": "12, 10, P, 25, 30, 5 എന്നീ സംഖ്യകളുടെ മധ്യമം 14 ഉം 'P' യുടെ സ്ഥാനം 12 നും 25 നും ഇടയ്ക്ക് ആണെങ്കിൽ 'P'യുടെ വില എന്ത്?",
+      "options": {
+        "A": "16",
+        "B": "14",
+        "C": "13",
+        "D": "12"
+      },
+      "answer": "A",
+      "deleted": false,
+      "explanation": {
+        "en": "In order: 5, 10, 12, P, 25, 30. Median = (12 + P)/2 = 14, so P = 28 − 12 = 16.",
+        "ml": "ക്രമത്തിൽ: 5, 10, 12, P, 25, 30. മധ്യമം = (12 + P)/2 = 14; P = 28 − 12 = 16."
+      },
+      "facts": [
+        {
+          "en": "With an even number of values, the median is the average of the two middle values.",
+          "ml": "സംഖ്യകളുടെ എണ്ണം ഇരട്ടയാണെങ്കിൽ നടുവിലെ രണ്ടു സംഖ്യകളുടെ ശരാശരിയാണ് മധ്യമം."
+        }
+      ],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "135-2026-OL-M-A-095",
+      "number": 95,
+      "topic": "Mathematics – Probability",
+      "question_ml": "ഒരാളോട് 15-ൽ കുറവായ ഒരു എണ്ണൽ സംഖ്യ പറയാനാവശ്യപ്പെടുന്നു. അയാൾ പറയുന്ന സംഖ്യ അഭാജ്യസംഖ്യയാകാനുള്ള സാധ്യത എന്താണ്?",
+      "options": {
+        "A": "5/15",
+        "B": "5/14",
+        "C": "6/15",
+        "D": "6/14"
+      },
+      "answer": "D",
+      "deleted": false,
+      "explanation": {
+        "en": "Natural numbers less than 15: 1 to 14, so 14 numbers. Primes among them: 2, 3, 5, 7, 11, 13, so 6. Probability = 6/14.",
+        "ml": "15-ൽ കുറവായ എണ്ണൽ സംഖ്യകൾ 1 മുതൽ 14 വരെ: 14 എണ്ണം. അഭാജ്യസംഖ്യകൾ 2, 3, 5, 7, 11, 13: 6 എണ്ണം. സാധ്യത = 6/14."
+      },
+      "facts": [
+        {
+          "en": "1 is neither prime nor composite.",
+          "ml": "1 അഭാജ്യസംഖ്യയോ ഭാജ്യസംഖ്യയോ അല്ല."
+        },
+        {
+          "en": "2 is the only even prime number.",
+          "ml": "ഇരട്ടസംഖ്യയായ ഏക അഭാജ്യസംഖ്യ 2 ആണ്."
+        }
+      ],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "135-2026-OL-M-A-096",
+      "number": 96,
+      "topic": "Mathematics – Probability",
+      "question_ml": "ഒരു വർഷത്തിലെ കലണ്ടറിൽ ഡിസംബർ മാസത്തിൽ 5 ഞായറാഴ്ചകൾ വരാതിരിക്കാനുള്ള സാധ്യത എത്ര?",
+      "options": {
+        "A": "4/7",
+        "B": "3/7",
+        "C": "6/7",
+        "D": "5/7"
+      },
+      "answer": "A",
+      "deleted": false,
+      "explanation": {
+        "en": "December has 31 days = 4 weeks + 3 days. Those 3 extra days are consecutive, and 3 of the 7 possible sets include a Sunday, so P(5 Sundays) = 3/7. P(not 5 Sundays) = 1 − 3/7 = 4/7.",
+        "ml": "ഡിസംബറിൽ 31 ദിവസം = 4 ആഴ്ച + 3 ദിവസം. അധികമുള്ള തുടർച്ചയായ 3 ദിവസങ്ങളിൽ ഞായർ വരാൻ 7-ൽ 3 സാധ്യത; 5 ഞായറാഴ്ച വരാനുള്ള സാധ്യത 3/7. വരാതിരിക്കാനുള്ള സാധ്യത = 1 − 3/7 = 4/7."
+      },
+      "facts": [
+        {
+          "en": "3/7 (option B) is the probability that December does have 5 Sundays.",
+          "ml": "3/7 (ഓപ്ഷൻ B) ഡിസംബറിൽ 5 ഞായറാഴ്ച വരാനുള്ള സാധ്യതയാണ്."
+        },
+        {
+          "en": "For a 30-day month, the probability of 5 Sundays is 2/7.",
+          "ml": "30 ദിവസമുള്ള മാസത്തിൽ 5 ഞായറാഴ്ച വരാനുള്ള സാധ്യത 2/7 ആണ്."
+        }
+      ],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "135-2026-OL-M-A-097",
+      "number": 97,
+      "topic": "Mathematics – Probability",
+      "question_ml": "52 കാർഡുകളുടെ ഒരു പാക്കിൽ നിന്നും ഒരു കാർഡ് എടുക്കുന്നു. അത് കിംഗ് ഡയമണ്ട് കാർഡ് കിട്ടാനുള്ള സാധ്യത എത്ര?",
+      "options": {
+        "A": "26/1",
+        "B": "52/1",
+        "C": "1/26",
+        "D": "1/52"
+      },
+      "answer": "D",
+      "deleted": false,
+      "explanation": {
+        "en": "There is only one king of diamonds in a pack of 52 cards, so the probability is 1/52.",
+        "ml": "52 കാർഡുകളിൽ ഒരേയൊരു കിംഗ് ഡയമണ്ട് മാത്രം; സാധ്യത = 1/52."
+      },
+      "facts": [
+        {
+          "en": "Probability is never more than 1, so options A and B are impossible.",
+          "ml": "സാധ്യത ഒരിക്കലും 1-ൽ കൂടില്ല; അതിനാൽ A, B അസാധ്യം."
+        },
+        {
+          "en": "Probability of any king = 4/52 = 1/13; of any diamond = 13/52 = 1/4.",
+          "ml": "ഏതെങ്കിലും കിംഗ് = 4/52 = 1/13; ഏതെങ്കിലും ഡയമണ്ട് = 13/52 = 1/4."
+        }
+      ],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "135-2026-OL-M-A-098",
+      "number": 98,
+      "topic": "Mathematics – Probability",
+      "question_ml": "ഒരു പെട്ടിയിൽ 3 ചുവന്ന പന്തുകളും 8 പച്ച പന്തുകളും ഉണ്ട്. പെട്ടിയിൽ നിന്നും എത്ര പച്ച പന്തുകൾ എടുത്തുമാറ്റിയാൽ പെട്ടിയിൽ നിന്നും ഒരു പന്തെടുക്കുമ്പോൾ അത് ചുവന്ന പന്ത് കിട്ടാനുള്ള സാധ്യത 1/3 ആകും?",
+      "options": {
+        "A": "0",
+        "B": "1",
+        "C": "2",
+        "D": "5"
+      },
+      "answer": "C",
+      "deleted": false,
+      "explanation": {
+        "en": "For 3 red balls to give a probability of 1/3, there must be 9 balls in all. There are 11 now, so 2 green balls must be removed.",
+        "ml": "3 ചുവന്ന പന്തുകൾക്ക് സാധ്യത 1/3 ആകാൻ ആകെ 9 പന്തുകൾ വേണം. ഇപ്പോൾ 11 ഉണ്ട്; അതിനാൽ 2 പച്ച പന്തുകൾ മാറ്റണം."
+      },
+      "facts": [
+        {
+          "en": "Before removing any ball, the probability of red is 3/11.",
+          "ml": "പന്തുകൾ മാറ്റുന്നതിനു മുമ്പ് ചുവന്ന പന്ത് കിട്ടാനുള്ള സാധ്യത 3/11 ആണ്."
+        },
+        {
+          "en": "Removing 5 green balls leaves 3 red and 3 green, a probability of 1/2.",
+          "ml": "5 പച്ച പന്തുകൾ മാറ്റിയാൽ 3 ചുവപ്പും 3 പച്ചയും; സാധ്യത 1/2."
+        }
+      ],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "135-2026-OL-M-A-099",
+      "number": 99,
+      "topic": "Mathematics – Probability",
+      "question_ml": "മൂന്നു പകിടകൾ ഒരേ സമയം എറിയുന്നു. സംഖ്യകളുടെ തുക 24 കിട്ടാനുള്ള സാധ്യത എത്രയാണ്?",
+      "options": {
+        "A": "0",
+        "B": "1/2",
+        "C": "1",
+        "D": "1/216"
+      },
+      "answer": "A",
+      "deleted": false,
+      "explanation": {
+        "en": "The largest possible sum with three dice is 6 + 6 + 6 = 18. A sum of 24 is impossible, so the probability is 0.",
+        "ml": "മൂന്നു പകിടകളിൽ കിട്ടാവുന്ന ഏറ്റവും വലിയ തുക 6 + 6 + 6 = 18. 24 അസാധ്യമായതിനാൽ സാധ്യത 0."
+      },
+      "facts": [
+        {
+          "en": "1/216 is the probability of getting a sum of 18 (or of 3) with three dice.",
+          "ml": "മൂന്നു പകിടകളിൽ തുക 18 (അല്ലെങ്കിൽ 3) കിട്ടാനുള്ള സാധ്യതയാണ് 1/216."
+        },
+        {
+          "en": "An impossible event has probability 0 and a certain event has probability 1.",
+          "ml": "അസാധ്യമായ സംഭവത്തിന്റെ സാധ്യത 0; തീർച്ചയായ സംഭവത്തിന്റേത് 1."
+        }
+      ],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "135-2026-OL-M-A-100",
+      "number": 100,
+      "topic": "Mathematics – Probability",
+      "question_ml": "2¹, 2², 2³, 2⁴, ... 2²⁵ എന്നീ സംഖ്യകളുടെ വിലകൾ ഓരോന്നും ഓരോ കടലാസിൽ എഴുതി ഒരു പെട്ടിയിലിട്ടിരിക്കുന്നു. ഇതിൽ നിന്നും നോക്കാതെ ഒരെണ്ണമെടുത്താൽ കിട്ടുന്ന സംഖ്യയുടെ ഒറ്റയുടെ സ്ഥാനത്തു 4 വരാനുള്ള സാധ്യത എന്ത്?",
+      "options": {
+        "A": "5/25",
+        "B": "6/25",
+        "C": "0",
+        "D": "1/25"
+      },
+      "answer": "B",
+      "deleted": false,
+      "explanation": {
+        "en": "The last digits of powers of 2 repeat as 2, 4, 8, 6. The last digit is 4 for the exponents 2, 6, 10, 14, 18 and 22, which is 6 numbers out of 25. Probability = 6/25.",
+        "ml": "2-ന്റെ കൃതികളുടെ അവസാന അക്കം 2, 4, 8, 6 എന്ന ക്രമത്തിൽ ആവർത്തിക്കുന്നു. കൃത്യങ്കം 2, 6, 10, 14, 18, 22 ആകുമ്പോൾ അവസാന അക്കം 4; 25-ൽ 6 എണ്ണം. സാധ്യത = 6/25."
+      },
+      "facts": [
+        {
+          "en": "The last digit is 2 for 7 of these numbers: exponents 1, 5, 9, 13, 17, 21 and 25.",
+          "ml": "അവസാന അക്കം 2 വരുന്നത് 7 എണ്ണത്തിലാണ്: കൃത്യങ്കം 1, 5, 9, 13, 17, 21, 25."
+        }
+      ],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    }
+  ]
+}

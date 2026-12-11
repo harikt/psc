@@ -1,0 +1,3277 @@
+{
+  "paper": {
+    "code": "120/2025-M",
+    "exam": "Field Officer (KFDC)",
+    "post": "Field Officer",
+    "category_codes": [],
+    "date_of_test": "2025-09-25",
+    "medium": "Malayalam",
+    "booklet": "A",
+    "answer_key_status": "final",
+    "sources": {
+      "question_paper": "https://www.keralapsc.gov.in/sites/default/files/2025-09/120-2025-M-A.pdf",
+      "answer_key": "https://www.keralapsc.gov.in/sites/default/files/2025-10/final_key_field_officer_1__m_.pdf"
+    }
+  },
+  "questions": [
+    {
+      "id": "120-2025-M-A-001",
+      "number": 1,
+      "topic": "Indian Economy – Demonetisation",
+      "question_ml": "Which of the following statement/s about 'demonetisation' is/are true?",
+      "question_tr_ml": "'നോട്ട് നിരോധനം' (demonetisation) സംബന്ധിച്ച താഴെ പറയുന്ന പ്രസ്താവനകളിൽ ശരിയായത് ഏത്/ഏതെല്ലാം?",
+      "statements": [
+        "(i) Demonetisation is the process by which a nation's economic unit of exchange loses its legally enforceable validity.",
+        "(ii) Raghuram Rajan was the Governor of Reserve Bank at the time of demonetization of 2016.",
+        "(iii) On November 8, 2016, the central government has notified that the specified bank notes of denominations of the existing series of the value, of Rs. 500 and Rs. 1,000 shall cease to be legal tender with effect from November 9, 2016.",
+        "(iv) Demonetisation of 2016 was presented as an initiative of the central government targeted to address disparate evils plaguing the nation's economy including practices of hoarding black money and money laundering."
+      ],
+      "options": {
+        "A": "(i), (ii), (iii) and (iv)",
+        "B": "(i), (iii) and (iv)",
+        "C": "(i) and (iv)",
+        "D": "(i), (ii) and (iv)"
+      },
+      "answer": "B",
+      "deleted": false,
+      "explanation": {
+        "en": "(i), (iii) and (iv) are true. (ii) is false: the RBI Governor in November 2016 was Urjit Patel, who took over from Raghuram Rajan in September 2016.",
+        "ml": "(i), (iii), (iv) ശരി. (ii) തെറ്റ്: 2016 നവംബറിൽ റിസർവ് ബാങ്ക് ഗവർണർ ഉർജിത് പട്ടേൽ ആയിരുന്നു; രഘുറാം രാജൻ 2016 സെപ്റ്റംബറിൽ സ്ഥാനമൊഴിഞ്ഞിരുന്നു."
+      },
+      "facts": [
+        {
+          "en": "Raghuram Rajan was RBI Governor from September 2013 to September 2016.",
+          "ml": "രഘുറാം രാജൻ 2013 സെപ്റ്റംബർ മുതൽ 2016 സെപ്റ്റംബർ വരെ ആർ.ബി.ഐ. ഗവർണറായിരുന്നു."
+        },
+        {
+          "en": "The 2016 demonetisation was announced by PM Narendra Modi on the night of 8 November 2016; new ₹500 and ₹2000 notes were issued.",
+          "ml": "2016-ലെ നോട്ട് നിരോധനം 2016 നവംബർ 8-ന് രാത്രി പ്രധാനമന്ത്രി നരേന്ദ്ര മോദി പ്രഖ്യാപിച്ചു; പുതിയ ₹500, ₹2000 നോട്ടുകൾ ഇറക്കി."
+        },
+        {
+          "en": "India had earlier demonetised high-value notes in 1946 and 1978.",
+          "ml": "ഇന്ത്യയിൽ ഇതിനുമുമ്പ് 1946-ലും 1978-ലും ഉയർന്ന മൂല്യമുള്ള നോട്ടുകൾ പിൻവലിച്ചിരുന്നു."
+        }
+      ],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "120-2025-M-A-002",
+      "number": 2,
+      "topic": "Current Affairs – Nobel Prize",
+      "question_ml": "Which of the following statement/s about Han Kang who won the Nobel Prize for Literature in 2024 is/are incorrect?",
+      "question_tr_ml": "2024-ലെ സാഹിത്യ നൊബേൽ സമ്മാനം നേടിയ ഹാൻ കാങ്ങിനെക്കുറിച്ചുള്ള താഴെ പറയുന്ന പ്രസ്താവനകളിൽ തെറ്റായത് ഏത്/ഏതെല്ലാം?",
+      "statements": [
+        "(i) Han Kang began her career in 1993 as a poet, but has since written mainly novels and short stories.",
+        "(ii) Her most famous works are 'The Vegetarian', 'Human Acts' and 'We Do Not Part'.",
+        "(iii) 'The Vegetarian' was first published in 2017.",
+        "(iv) 'The Vegetarian' tells the story of a graphic designer who suddenly decides to stop eating meat."
+      ],
+      "options": {
+        "A": "(i) and (iv)",
+        "B": "(i) only",
+        "C": "(iii) only",
+        "D": "(iv) only"
+      },
+      "answer": "C",
+      "deleted": false,
+      "explanation": {
+        "en": "Only (iii) is incorrect: 'The Vegetarian' was first published in Korean in 2007; Deborah Smith's English translation came in 2015 and won the International Booker Prize in 2016.",
+        "ml": "(iii) മാത്രം തെറ്റ്: 'ദ വെജിറ്റേറിയൻ' കൊറിയൻ ഭാഷയിൽ ആദ്യം പ്രസിദ്ധീകരിച്ചത് 2007-ലാണ്; ഡെബോറ സ്മിത്തിന്റെ ഇംഗ്ലീഷ് പരിഭാഷ 2015-ൽ ഇറങ്ങി, 2016-ൽ ഇന്റർനാഷണൽ ബുക്കർ സമ്മാനം നേടി."
+      },
+      "facts": [
+        {
+          "en": "Han Kang (South Korea) is the first Asian woman to win the Nobel Prize in Literature (2024).",
+          "ml": "സാഹിത്യ നൊബേൽ നേടുന്ന ആദ്യ ഏഷ്യൻ വനിതയാണ് ദക്ഷിണ കൊറിയക്കാരിയായ ഹാൻ കാങ് (2024)."
+        },
+        {
+          "en": "She debuted in 1993 with poems in the magazine 'Literature and Society'.",
+          "ml": "1993-ൽ 'ലിറ്ററേച്ചർ ആൻഡ് സൊസൈറ്റി' മാസികയിൽ കവിതകൾ പ്രസിദ്ധീകരിച്ചാണ് അവർ സാഹിത്യരംഗത്തെത്തിയത്."
+        },
+        {
+          "en": "'Human Acts' deals with the 1980 Gwangju uprising; 'We Do Not Part' with the Jeju massacre.",
+          "ml": "'ഹ്യൂമൻ ആക്ട്സ്' 1980-ലെ ഗ്വാങ്ജു പ്രക്ഷോഭവും 'വീ ഡു നോട്ട് പാർട്ട്' ജെജു കൂട്ടക്കൊലയും പ്രമേയമാക്കുന്നു."
+        }
+      ],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "120-2025-M-A-003",
+      "number": 3,
+      "topic": "Indian Economy – NITI Aayog",
+      "question_ml": "Which of the following statement/s about Niti Ayog is/are incorrect?",
+      "question_tr_ml": "നീതി ആയോഗിനെക്കുറിച്ചുള്ള താഴെ പറയുന്ന പ്രസ്താവനകളിൽ തെറ്റായത് ഏത്/ഏതെല്ലാം?",
+      "statements": [
+        "(i) It started functioning since 01/04/2016.",
+        "(ii) Its full form is National Institution for Transforming India.",
+        "(iii) One of its declared objectives is to foster cooperative federalism.",
+        "(iv) Narendra Damodardas Modi was its first chairman."
+      ],
+      "options": {
+        "A": "(i) only",
+        "B": "(ii) and (iii)",
+        "C": "(iv) only",
+        "D": "(i) and (iv)"
+      },
+      "answer": "A",
+      "deleted": false,
+      "explanation": {
+        "en": "Only (i) is incorrect: NITI Aayog was set up on 1 January 2015, replacing the Planning Commission. The Prime Minister is its ex-officio chairperson, so Narendra Modi was its first chairman.",
+        "ml": "(i) മാത്രം തെറ്റ്: ആസൂത്രണ കമ്മീഷനു പകരം നീതി ആയോഗ് നിലവിൽ വന്നത് 2015 ജനുവരി 1-നാണ്. പ്രധാനമന്ത്രിയാണ് അതിന്റെ എക്സ്-ഒഫീഷ്യോ ചെയർപേഴ്സൺ; അതിനാൽ നരേന്ദ്ര മോദി ആദ്യ ചെയർമാൻ."
+      },
+      "facts": [
+        {
+          "en": "NITI = National Institution for Transforming India.",
+          "ml": "NITI = നാഷണൽ ഇൻസ്റ്റിറ്റ്യൂഷൻ ഫോർ ട്രാൻസ്ഫോമിംഗ് ഇന്ത്യ."
+        },
+        {
+          "en": "Its first Vice-Chairperson was Arvind Panagariya.",
+          "ml": "ആദ്യ വൈസ് ചെയർമാൻ അരവിന്ദ് പനഗരിയ ആയിരുന്നു."
+        },
+        {
+          "en": "Its Governing Council includes all Chief Ministers, reflecting cooperative federalism.",
+          "ml": "എല്ലാ മുഖ്യമന്ത്രിമാരും ഉൾപ്പെടുന്ന ഗവേണിംഗ് കൗൺസിൽ സഹകരണ ഫെഡറലിസത്തിന്റെ പ്രതിഫലനമാണ്."
+        }
+      ],
+      "memory_tip": {
+        "en": "NITI: born on New Year's Day 2015.",
+        "ml": "നീതി ആയോഗ്: 2015-ലെ പുതുവത്സര ദിനത്തിൽ."
+      },
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "120-2025-M-A-004",
+      "number": 4,
+      "topic": "Indian History – Viceroys",
+      "question_ml": "Which of the following does not match?",
+      "question_tr_ml": "താഴെ പറയുന്നവയിൽ ശരിയായി യോജിക്കാത്തത് ഏത്?",
+      "statements": [
+        "(i) Lord Lytton — Vernacular Press Act",
+        "(ii) Lord Ripon — Local Self Government",
+        "(iii) Lord Linlithgow — Delhi Durbar",
+        "(iv) Lord Mayo — Census"
+      ],
+      "options": {
+        "A": "(i) and (iii)",
+        "B": "(iii) only",
+        "C": "(i) and (iv)",
+        "D": "(iv) only"
+      },
+      "answer": "B",
+      "deleted": false,
+      "explanation": {
+        "en": "Only (iii) is wrong. The Delhi Durbars were held under Lytton (1877), Curzon (1903) and Hardinge II (1911), not Linlithgow. Lytton passed the Vernacular Press Act (1878), Ripon is the father of local self-government (1882), and the first (non-synchronous) census of 1872 was under Mayo.",
+        "ml": "(iii) മാത്രം തെറ്റ്. ഡൽഹി ദർബാറുകൾ നടന്നത് ലിട്ടൺ (1877), കഴ്സൺ (1903), ഹാർഡിഞ്ച് II (1911) എന്നിവരുടെ കാലത്താണ്, ലിൻലിത്ഗോയുടെ കാലത്തല്ല. ലിട്ടൺ – പ്രാദേശിക ഭാഷാ പത്രനിയമം (1878), റിപ്പൺ – തദ്ദേശ സ്വയംഭരണത്തിന്റെ പിതാവ് (1882), മേയോ – ആദ്യ സെൻസസ് (1872)."
+      },
+      "facts": [
+        {
+          "en": "Lord Linlithgow was Viceroy during the August Offer (1940), Cripps Mission (1942) and Quit India Movement (1942).",
+          "ml": "ലിൻലിത്ഗോ വൈസ്രോയി ആയിരിക്കെയാണ് ഓഗസ്റ്റ് ഓഫർ (1940), ക്രിപ്സ് മിഷൻ (1942), ക്വിറ്റ് ഇന്ത്യാ സമരം (1942) എന്നിവ നടന്നത്."
+        },
+        {
+          "en": "The first regular (synchronous) census was held in 1881 under Lord Ripon.",
+          "ml": "ആദ്യ സമഗ്ര (ഒരേസമയ) സെൻസസ് 1881-ൽ റിപ്പണിന്റെ കാലത്ത് നടന്നു."
+        }
+      ],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "120-2025-M-A-005",
+      "number": 5,
+      "topic": "Indian Economy – Five Year Plans",
+      "question_ml": "To which of the following five year plans, the motto 'gharibi hatao' (Removal of Poverty) is associated?",
+      "question_tr_ml": "'ഗരീബി ഹഠാവോ' (ദാരിദ്ര്യ നിർമ്മാർജ്ജനം) എന്ന മുദ്രാവാക്യം ഏത് പഞ്ചവത്സര പദ്ധതിയുമായി ബന്ധപ്പെട്ടിരിക്കുന്നു?",
+      "options": {
+        "A": "Third Five Year Plan",
+        "B": "Fourth Five Year Plan",
+        "C": "Second Five Year Plan",
+        "D": "Fifth Five Year Plan"
+      },
+      "answer": "D",
+      "deleted": false,
+      "explanation": {
+        "en": "The Fifth Five Year Plan (1974–79) had removal of poverty (garibi hatao) and self-reliance as its main goals.",
+        "ml": "അഞ്ചാം പഞ്ചവത്സര പദ്ധതിയുടെ (1974–79) പ്രധാന ലക്ഷ്യങ്ങൾ ദാരിദ്ര്യ നിർമ്മാർജ്ജനവും (ഗരീബി ഹഠാവോ) സ്വാശ്രയത്വവുമായിരുന്നു."
+      },
+      "facts": [
+        {
+          "en": "Second Plan (1956–61): Mahalanobis model, heavy industry.",
+          "ml": "രണ്ടാം പദ്ധതി (1956–61): മഹലനോബിസ് മാതൃക, ഘനവ്യവസായം."
+        },
+        {
+          "en": "Third Plan (1961–66): self-reliant economy; Fourth Plan (1969–74): growth with stability.",
+          "ml": "മൂന്നാം പദ്ധതി (1961–66): സ്വാശ്രയ സമ്പദ്‌വ്യവസ്ഥ; നാലാം പദ്ധതി (1969–74): സ്ഥിരതയോടെയുള്ള വളർച്ച."
+        }
+      ],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "120-2025-M-A-006",
+      "number": 6,
+      "topic": "Indian National Movement – Events of 1919",
+      "question_ml": "Arrange the following events occurred in 1919 in exact chronological sequence",
+      "question_tr_ml": "1919-ൽ നടന്ന താഴെ പറയുന്ന സംഭവങ്ങളെ കൃത്യമായ കാലക്രമത്തിൽ ക്രമീകരിക്കുക",
+      "statements": [
+        "(i) Formation of the 'Disorders Inquiry Committee'",
+        "(ii) Rowlatt Act",
+        "(iii) Jalianwala Bagh Massacre",
+        "(iv) Renunciation of Knighthood by Rabindranath Tagore"
+      ],
+      "options": {
+        "A": "(iii), (i), (ii), (iv)",
+        "B": "(ii), (iii), (iv), (i)",
+        "C": "(ii), (iii), (i), (iv)",
+        "D": "(iii), (i), (iv), (ii)"
+      },
+      "answer": "B",
+      "deleted": false,
+      "explanation": {
+        "en": "Rowlatt Act (March 1919) → Jallianwala Bagh massacre (13 April 1919) → Tagore renounces knighthood (30 May 1919) → Disorders Inquiry (Hunter) Committee formed (October 1919).",
+        "ml": "റൗലറ്റ് നിയമം (1919 മാർച്ച്) → ജാലിയൻവാലാബാഗ് കൂട്ടക്കൊല (1919 ഏപ്രിൽ 13) → ടാഗോർ നൈറ്റ് പദവി ഉപേക്ഷിച്ചു (1919 മേയ് 30) → ഡിസോർഡേഴ്സ് ഇൻക്വയറി (ഹണ്ടർ) കമ്മിറ്റി രൂപീകരണം (1919 ഒക്ടോബർ)."
+      },
+      "facts": [
+        {
+          "en": "The Disorders Inquiry Committee was headed by Lord William Hunter.",
+          "ml": "ഡിസോർഡേഴ്സ് ഇൻക്വയറി കമ്മിറ്റിയുടെ അധ്യക്ഷൻ ലോർഡ് വില്യം ഹണ്ടർ ആയിരുന്നു."
+        },
+        {
+          "en": "Gandhiji called the Rowlatt Satyagraha (6 April 1919) against the Rowlatt Act, the \"Black Act\".",
+          "ml": "\"കരിനിയമം\" എന്നറിയപ്പെട്ട റൗലറ്റ് നിയമത്തിനെതിരെ ഗാന്ധിജി റൗലറ്റ് സത്യാഗ്രഹം (1919 ഏപ്രിൽ 6) ആഹ്വാനം ചെയ്തു."
+        }
+      ],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "120-2025-M-A-007",
+      "number": 7,
+      "topic": "Kerala History – Renaissance Leaders",
+      "question_ml": "Which of the following does not match?",
+      "question_tr_ml": "താഴെ പറയുന്നവയിൽ ശരിയായി യോജിക്കാത്തത് ഏത്?",
+      "statements": [
+        "(i) Brahmananda Sivayogi — Adwaitha chintha paddhathi",
+        "(ii) Sri Narayana Guru — Darsanamala",
+        "(iii) Chattampi Swamikal — Pracheena malayalam",
+        "(iv) V.T. Bhattathirippad — Markkudakkullile mahanarakam"
+      ],
+      "options": {
+        "A": "(i) and (iv)",
+        "B": "(i) only",
+        "C": "(iv) only",
+        "D": "(iii) only"
+      },
+      "answer": "A",
+      "deleted": false,
+      "explanation": {
+        "en": "(i) and (iv) are wrong. 'Advaita Chinthapaddhathi' is by Chattampi Swamikal (not Brahmananda Sivayogi), and 'Marakkudakkullile Mahanarakam' is by M.R. Bhattathiripad (M.R.B.), not V.T. Darsanamala (Narayana Guru) and Pracheena Malayalam (Chattampi Swamikal) are correct.",
+        "ml": "(i), (iv) തെറ്റ്. 'അദ്വൈതചിന്താപദ്ധതി' ചട്ടമ്പിസ്വാമികളുടേതാണ് (ബ്രഹ്മാനന്ദ ശിവയോഗിയുടേതല്ല); 'മറക്കുടയ്ക്കുള്ളിലെ മഹാനരകം' എം.ആർ. ഭട്ടതിരിപ്പാടിന്റേതാണ് (എം.ആർ.ബി.), വി.ടി.യുടേതല്ല. ദർശനമാല (ശ്രീനാരായണഗുരു), പ്രാചീന മലയാളം (ചട്ടമ്പിസ്വാമികൾ) ശരി."
+      },
+      "facts": [
+        {
+          "en": "Brahmananda Sivayogi's works include 'Siddhanubhuti' and 'Mokshapradeepam'.",
+          "ml": "ബ്രഹ്മാനന്ദ ശിവയോഗിയുടെ കൃതികൾ: 'സിദ്ധാനുഭൂതി', 'മോക്ഷപ്രദീപം'."
+        },
+        {
+          "en": "V.T. Bhattathiripad wrote the play 'Adukkalayil Ninnu Arangathekku' (1929) and the autobiography 'Kanneerum Kinavum'.",
+          "ml": "വി.ടി. ഭട്ടതിരിപ്പാട്: 'അടുക്കളയിൽ നിന്ന് അരങ്ങത്തേക്ക്' (നാടകം, 1929), 'കണ്ണീരും കിനാവും' (ആത്മകഥ)."
+        },
+        {
+          "en": "Chattampi Swamikal also wrote 'Vedadhikara Niroopanam' and 'Kristumatha Chhedanam'.",
+          "ml": "ചട്ടമ്പിസ്വാമികളുടെ മറ്റു കൃതികൾ: 'വേദാധികാരനിരൂപണം', 'ക്രിസ്തുമതച്ഛേദനം'."
+        }
+      ],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "120-2025-M-A-008",
+      "number": 8,
+      "topic": "Current Affairs – Film Awards",
+      "question_ml": "Which of the following statement/s about the 71st National Film Awards declared on 1st August 2025 is/are incorrect?",
+      "question_tr_ml": "2025 ഓഗസ്റ്റ് 1-ന് പ്രഖ്യാപിച്ച 71-ാമത് ദേശീയ ചലച്ചിത്ര പുരസ്കാരങ്ങളെക്കുറിച്ചുള്ള താഴെ പറയുന്ന പ്രസ്താവനകളിൽ തെറ്റായത് ഏത്/ഏതെല്ലാം?",
+      "statements": [
+        "(i) '12th Fail', the Hindi language biographical film directed by Vidhu Vinod Chopra won the Best Feature Film Award.",
+        "(ii) Shah Rukh Khan and Vikrant Massey shared the Best Actor award for their performances in Jawan and 12th Fail respectively.",
+        "(iii) Ullozhukku directed by Christo Tomy is adjudged the Best Malayalam Feature Film.",
+        "(iv) Vijayaraghavan has won the award for 'Best Actor in a Supporting Role' for his role in the Malayalam movie Ullozhukku."
+      ],
+      "options": {
+        "A": "(iii) and (iv)",
+        "B": "(iii) only",
+        "C": "(iv) only",
+        "D": "(i) and (iii) only"
+      },
+      "answer": "C",
+      "deleted": false,
+      "explanation": {
+        "en": "Only (iv) is incorrect: Vijayaraghavan won Best Supporting Actor (shared with M.S. Bhaskar for 'Parking') for 'Pookkaalam', not 'Ullozhukku'. From 'Ullozhukku', Urvashi won Best Supporting Actress.",
+        "ml": "(iv) മാത്രം തെറ്റ്: വിജയരാഘവൻ മികച്ച സഹനടനുള്ള പുരസ്കാരം നേടിയത് 'പൂക്കാലം' എന്ന ചിത്രത്തിനാണ് ('പാർക്കിംഗ്'-ലെ എം.എസ്. ഭാസ്കറുമായി പങ്കിട്ടു), 'ഉള്ളൊഴുക്ക്'-ന് അല്ല. 'ഉള്ളൊഴുക്ക്'-ലെ അഭിനയത്തിന് ഉർവശി മികച്ച സഹനടിയായി."
+      },
+      "facts": [
+        {
+          "en": "The 71st National Film Awards honoured films certified in 2023.",
+          "ml": "71-ാമത് ദേശീയ ചലച്ചിത്ര പുരസ്കാരങ്ങൾ 2023-ൽ സെൻസർ ചെയ്ത ചിത്രങ്ങൾക്കായിരുന്നു."
+        },
+        {
+          "en": "Rani Mukerji won Best Actress for 'Mrs. Chatterjee vs Norway'.",
+          "ml": "'മിസിസ് ചാറ്റർജി vs നോർവേ'യിലെ അഭിനയത്തിന് റാണി മുഖർജി മികച്ച നടിയായി."
+        },
+        {
+          "en": "Mohanlal received the Dadasaheb Phalke Award for 2023, announced in September 2025.",
+          "ml": "2023-ലെ ദാദാസാഹെബ് ഫാൽക്കെ പുരസ്കാരം മോഹൻലാലിന് ലഭിച്ചു (2025 സെപ്റ്റംബറിൽ പ്രഖ്യാപിച്ചു)."
+        }
+      ],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "120-2025-M-A-009",
+      "number": 9,
+      "topic": "Sports – Cricket",
+      "question_ml": "What was the result of the cricket test match between India and England held at Edgbaston in July 2025",
+      "question_tr_ml": "2025 ജൂലൈയിൽ എഡ്ജ്ബാസ്റ്റണിൽ നടന്ന ഇന്ത്യ-ഇംഗ്ലണ്ട് ക്രിക്കറ്റ് ടെസ്റ്റ് മത്സരത്തിന്റെ ഫലം എന്തായിരുന്നു?",
+      "options": {
+        "A": "India beat England for 336 runs",
+        "B": "England won the match by 3 wickets",
+        "C": "India won the match by 3 wickets",
+        "D": "Ended in a draw"
+      },
+      "answer": "A",
+      "deleted": false,
+      "explanation": {
+        "en": "India won the second Test at Edgbaston (2–6 July 2025) by 336 runs, India's first Test win at Edgbaston. Captain Shubman Gill scored 269 and 161; Akash Deep took 10 wickets in the match.",
+        "ml": "എഡ്ജ്ബാസ്റ്റണിൽ നടന്ന രണ്ടാം ടെസ്റ്റിൽ (2025 ജൂലൈ 2–6) ഇന്ത്യ 336 റൺസിന് ജയിച്ചു; എഡ്ജ്ബാസ്റ്റണിൽ ഇന്ത്യയുടെ ആദ്യ ടെസ്റ്റ് ജയം. ക്യാപ്റ്റൻ ശുഭ്മൻ ഗിൽ 269-ഉം 161-ഉം റൺസ് നേടി; ആകാശ് ദീപ് മത്സരത്തിൽ 10 വിക്കറ്റ് വീഴ്ത്തി."
+      },
+      "facts": [
+        {
+          "en": "The 2025 India–England series (Anderson–Tendulkar Trophy) ended 2–2.",
+          "ml": "2025-ലെ ഇന്ത്യ–ഇംഗ്ലണ്ട് പരമ്പര (ആൻഡേഴ്സൺ–ടെണ്ടുൽക്കർ ട്രോഫി) 2–2 സമനിലയിൽ അവസാനിച്ചു."
+        }
+      ],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "120-2025-M-A-010",
+      "number": 10,
+      "topic": "Geography – Kerala",
+      "question_ml": "Which of the following statement/s about Marayoor is/are true?",
+      "question_tr_ml": "മറയൂരിനെക്കുറിച്ചുള്ള താഴെ പറയുന്ന പ്രസ്താവനകളിൽ ശരിയായത് ഏത്/ഏതെല്ലാം?",
+      "statements": [
+        "(i) Marayoor is a small town situated in Idukki Taluk.",
+        "(ii) There exist some prehistoric rock paintings in Marayoor.",
+        "(iii) Marayoor was famous for its sandalwood forests.",
+        "(iv) A beautiful sight in Marayoor is the scenic Pambar river."
+      ],
+      "options": {
+        "A": "All the above",
+        "B": "(i), (ii) and (iii)",
+        "C": "(ii), (iii) and (iv)",
+        "D": "(i), (iii) and (iv)"
+      },
+      "answer": "C",
+      "deleted": false,
+      "explanation": {
+        "en": "(ii), (iii) and (iv) are true. (i) is wrong: Marayoor is in Devikulam taluk of Idukki district, not in Idukki taluk. It has prehistoric rock paintings (Ezhuthu Guha) and dolmens (muniyaras), natural sandalwood forests, and the Pambar river flows through it.",
+        "ml": "(ii), (iii), (iv) ശരി. (i) തെറ്റ്: മറയൂർ ഇടുക്കി ജില്ലയിലെ ദേവികുളം താലൂക്കിലാണ്, ഇടുക്കി താലൂക്കിലല്ല. ഇവിടെ ചരിത്രാതീത ശിലാചിത്രങ്ങളും (എഴുത്തുഗുഹ) മുനിയറകളും, സ്വാഭാവിക ചന്ദനക്കാടുകളും ഉണ്ട്; പാമ്പാർ നദി ഇതുവഴി ഒഴുകുന്നു."
+      },
+      "facts": [
+        {
+          "en": "Marayoor sandalwood (Marayoor Chandanam) and Marayoor jaggery (Marayoor Sarkara) have GI tags.",
+          "ml": "മറയൂർ ചന്ദനത്തിനും മറയൂർ ശർക്കരയ്ക്കും ഭൗമസൂചികാ പദവിയുണ്ട്."
+        },
+        {
+          "en": "Pambar is one of the three east-flowing rivers of Kerala, along with Kabani and Bhavani.",
+          "ml": "കബനി, ഭവാനി എന്നിവയ്ക്കൊപ്പം കേരളത്തിലെ മൂന്ന് കിഴക്കോട്ടൊഴുകുന്ന നദികളിലൊന്നാണ് പാമ്പാർ."
+        }
+      ],
+      "memory_tip": {
+        "en": "East-flowing rivers: Kabani, Bhavani, Pambar.",
+        "ml": "കിഴക്കോട്ടൊഴുകുന്നവ: കബനി, ഭവാനി, പാമ്പാർ."
+      },
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "120-2025-M-A-011",
+      "number": 11,
+      "topic": "English Grammar – Question Tags",
+      "question_ml": "Choose the appropriate question tag :\nPlease stop talking, ________?",
+      "options": {
+        "A": "won't you?",
+        "B": "will you?",
+        "C": "don't you?",
+        "D": "do you?"
+      },
+      "answer": "B",
+      "deleted": false,
+      "explanation": {
+        "en": "An imperative (request/command) takes the tag 'will you?' (or 'won't you?' for invitations). 'Please stop talking' is a polite request, so 'will you?' is standard.",
+        "ml": "ആജ്ഞാ/അഭ്യർത്ഥനാ വാക്യങ്ങൾക്ക് (imperative) സാധാരണ 'will you?' എന്ന ടാഗ് ആണ് (ക്ഷണത്തിന് 'won't you?'). 'Please stop talking' ഒരു അഭ്യർത്ഥനയാണ്, അതിനാൽ 'will you?'."
+      },
+      "facts": [
+        {
+          "en": "Let's ... takes 'shall we?' (Let's go, shall we?).",
+          "ml": "Let's ... എന്ന വാക്യത്തിന് 'shall we?' (Let's go, shall we?)."
+        },
+        {
+          "en": "Negative imperatives take 'will you?' (Don't be late, will you?).",
+          "ml": "നിഷേധ ആജ്ഞാവാക്യങ്ങൾക്കും 'will you?' (Don't be late, will you?)."
+        }
+      ],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "120-2025-M-A-012",
+      "number": 12,
+      "topic": "English Vocabulary – Antonyms",
+      "question_ml": "Choose the word which is opposite in meaning to the given word :\nDiscrepancy",
+      "options": {
+        "A": "consistency",
+        "B": "respectful",
+        "C": "disrespectful",
+        "D": "inconsistency"
+      },
+      "answer": "A",
+      "deleted": false,
+      "explanation": {
+        "en": "Discrepancy means a lack of agreement or a difference between things that should match. Its opposite is 'consistency'.",
+        "ml": "Discrepancy എന്നാൽ പൊരുത്തക്കേട്. വിപരീതം 'consistency' (പൊരുത്തം)."
+      },
+      "facts": [
+        {
+          "en": "'Inconsistency' is a synonym of discrepancy, not an antonym.",
+          "ml": "'Inconsistency' discrepancy-യുടെ പര്യായമാണ്, വിപരീതമല്ല."
+        }
+      ],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "120-2025-M-A-013",
+      "number": 13,
+      "topic": "English Vocabulary – Synonyms",
+      "question_ml": "Pick out the right synonym for the word, awful from the options given :",
+      "options": {
+        "A": "nice",
+        "B": "fight",
+        "C": "friendly",
+        "D": "terrible"
+      },
+      "answer": "D",
+      "deleted": false,
+      "explanation": {
+        "en": "Awful means very bad or unpleasant, so its synonym is 'terrible'.",
+        "ml": "Awful എന്നാൽ വളരെ മോശം/ഭയങ്കരം; പര്യായം 'terrible'."
+      },
+      "facts": [
+        {
+          "en": "'Nice' and 'friendly' are nearly opposite in meaning to 'awful'.",
+          "ml": "'Nice', 'friendly' എന്നിവ 'awful'-ന്റെ ഏകദേശ വിപരീതങ്ങളാണ്."
+        }
+      ],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "120-2025-M-A-014",
+      "number": 14,
+      "topic": "English Vocabulary – Idioms",
+      "question_ml": "Find the meaning of idiom, \"beat around the bush\".",
+      "options": {
+        "A": "to agree completely",
+        "B": "avoid saying something",
+        "C": "clear the forest",
+        "D": "pamper one's baby"
+      },
+      "answer": "B",
+      "deleted": false,
+      "explanation": {
+        "en": "'Beat around the bush' means to avoid saying something directly or to avoid the main point.",
+        "ml": "'Beat around the bush' എന്നാൽ കാര്യം നേരിട്ട് പറയാതെ ചുറ്റിത്തിരിയുക."
+      },
+      "facts": [
+        {
+          "en": "Opposite idiom: 'come to the point' / 'call a spade a spade'.",
+          "ml": "വിപരീത ശൈലി: 'come to the point' / 'call a spade a spade'."
+        }
+      ],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "120-2025-M-A-015",
+      "number": 15,
+      "topic": "English Grammar – Prepositions",
+      "question_ml": "Complete the sentence with the correct preposition from the choices given :\nWe are very excited ________ our trip to Dubai next week.",
+      "options": {
+        "A": "at",
+        "B": "with",
+        "C": "over",
+        "D": "about"
+      },
+      "answer": "D",
+      "deleted": false,
+      "explanation": {
+        "en": "'Excited' takes 'about' for something that is going to happen: excited about our trip.",
+        "ml": "വരാനിരിക്കുന്ന കാര്യത്തെക്കുറിച്ച് 'excited about' എന്നാണ് ഉപയോഗിക്കുന്നത്: excited about our trip."
+      },
+      "facts": [
+        {
+          "en": "Similar: anxious about, worried about, happy about.",
+          "ml": "സമാനം: anxious about, worried about, happy about."
+        }
+      ],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "120-2025-M-A-016",
+      "number": 16,
+      "topic": "English Grammar – Subject-Verb Agreement",
+      "question_ml": "Write the right form of the verb that agrees with the subject :\nIn his garden, the lights ________ on automatically.",
+      "options": {
+        "A": "turns",
+        "B": "turning",
+        "C": "is turning",
+        "D": "turn"
+      },
+      "answer": "D",
+      "deleted": false,
+      "explanation": {
+        "en": "The subject 'the lights' is plural, so it takes the plural present verb 'turn' (no -s).",
+        "ml": "'The lights' ബഹുവചനമാണ്; അതിനാൽ ക്രിയ 'turn' (-s ഇല്ലാതെ)."
+      },
+      "facts": [
+        {
+          "en": "'Turns' is for a singular subject (the light turns on).",
+          "ml": "'Turns' ഏകവചന കർത്താവിനാണ് (the light turns on)."
+        }
+      ],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "120-2025-M-A-017",
+      "number": 17,
+      "topic": "English Grammar – Degrees of Comparison",
+      "question_ml": "Write the comparative form of the adjective in the sentence given :\nMichelle is ________ (tall) than her sister.",
+      "options": {
+        "A": "tallest",
+        "B": "tall",
+        "C": "taller",
+        "D": "the tallest"
+      },
+      "answer": "C",
+      "deleted": false,
+      "explanation": {
+        "en": "'Than' signals the comparative degree: tall → taller.",
+        "ml": "'Than' ഉള്ളതിനാൽ comparative degree: tall → taller."
+      },
+      "facts": [
+        {
+          "en": "Tallest / the tallest are superlative forms, used when comparing more than two.",
+          "ml": "Tallest / the tallest എന്നിവ superlative ആണ്; രണ്ടിലധികം പേരെ താരതമ്യം ചെയ്യുമ്പോൾ."
+        }
+      ],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "120-2025-M-A-018",
+      "number": 18,
+      "topic": "English Grammar – Articles",
+      "question_ml": "Fill in the blank with suitable article :\nThis is ________ man I saw in Malaysia.",
+      "options": {
+        "A": "an",
+        "B": "a",
+        "C": "the",
+        "D": "none"
+      },
+      "answer": "C",
+      "deleted": false,
+      "explanation": {
+        "en": "The man is made specific by the clause 'I saw in Malaysia', so the definite article 'the' is used.",
+        "ml": "'I saw in Malaysia' എന്ന ഉപവാക്യം ആ മനുഷ്യനെ നിർദിഷ്ടമാക്കുന്നതിനാൽ 'the' ഉപയോഗിക്കുന്നു."
+      },
+      "facts": [
+        {
+          "en": "'A/an' is for a non-specific, first-mentioned noun.",
+          "ml": "'A/an' നിർദിഷ്ടമല്ലാത്ത, ആദ്യമായി പരാമർശിക്കുന്ന നാമത്തിന്."
+        }
+      ],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "120-2025-M-A-019",
+      "number": 19,
+      "topic": "English Grammar – Phrasal Verbs",
+      "question_ml": "Choose the right one from the option to form the correct phrasal verb :\nWe couldn't take ________ our jackets in the whole trip. It was very cold everywhere.",
+      "options": {
+        "A": "down",
+        "B": "up",
+        "C": "off",
+        "D": "in to"
+      },
+      "answer": "C",
+      "deleted": false,
+      "explanation": {
+        "en": "'Take off' means to remove clothing. It was cold, so they couldn't take off their jackets.",
+        "ml": "'Take off' എന്നാൽ വസ്ത്രം അഴിച്ചുമാറ്റുക. തണുപ്പായതിനാൽ ജാക്കറ്റ് അഴിക്കാനായില്ല."
+      },
+      "facts": [
+        {
+          "en": "Take down = write down / remove from a high place; take up = start a hobby or occupy space.",
+          "ml": "Take down = എഴുതിയെടുക്കുക/താഴെയിറക്കുക; take up = ഒരു ശീലം തുടങ്ങുക/സ്ഥലം അപഹരിക്കുക."
+        }
+      ],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "120-2025-M-A-020",
+      "number": 20,
+      "topic": "English Vocabulary – Spelling",
+      "question_ml": "Select the word with correct spelling :\nMrs. Naveen introduced the new ________ to the PTA members.",
+      "options": {
+        "A": "principle",
+        "B": "prinsiple",
+        "C": "principal",
+        "D": "prinsipal"
+      },
+      "answer": "C",
+      "deleted": false,
+      "explanation": {
+        "en": "A head of a school is a 'principal'. 'Principle' (a rule or belief) is spelt correctly but does not fit here.",
+        "ml": "സ്കൂൾ മേധാവി 'principal' ആണ്. 'Principle' (തത്ത്വം) ശരിയായ വാക്കാണെങ്കിലും ഇവിടെ യോജിക്കില്ല."
+      },
+      "facts": [
+        {
+          "en": "Memory aid: the principal is your PAL; a principle is a ruLE.",
+          "ml": "ഓർക്കാൻ: principal is your PAL; principle is a ruLE."
+        }
+      ],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "120-2025-M-A-021",
+      "number": 21,
+      "topic": "Science – Physics",
+      "question_ml": "A wire of length 3 m and cross-sectional area 2 mm² is stretched by a force of 200 N. If Young's modulus of the material is 1.5 × 10¹¹ Pa, what is the extension produced :",
+      "question_tr_ml": "3 m നീളവും 2 mm² ഛേദതല വിസ്തീർണ്ണവുമുള്ള ഒരു കമ്പി 200 N ബലം ഉപയോഗിച്ച് വലിച്ചുനീട്ടുന്നു. പദാർത്ഥത്തിന്റെ യങ്സ് മോഡുലസ് 1.5 × 10¹¹ Pa ആണെങ്കിൽ ഉണ്ടാകുന്ന നീളവർദ്ധനവ് എത്ര?",
+      "options": {
+        "A": "0.2 mm",
+        "B": "2 mm",
+        "C": "4 mm",
+        "D": "0.02 mm"
+      },
+      "answer": "B",
+      "deleted": false,
+      "explanation": {
+        "en": "ΔL = FL/(AY) = (200 × 3)/(2 × 10⁻⁶ × 1.5 × 10¹¹) = 600/(3 × 10⁵) = 2 × 10⁻³ m = 2 mm.",
+        "ml": "ΔL = FL/(AY) = (200 × 3)/(2 × 10⁻⁶ × 1.5 × 10¹¹) = 600/(3 × 10⁵) = 2 × 10⁻³ m = 2 mm."
+      },
+      "facts": [
+        {
+          "en": "Young's modulus Y = stress/strain = (F/A)/(ΔL/L).",
+          "ml": "യങ്സ് മോഡുലസ് Y = stress/strain = (F/A)/(ΔL/L)."
+        },
+        {
+          "en": "1 mm² = 10⁻⁶ m².",
+          "ml": "1 mm² = 10⁻⁶ m²."
+        }
+      ],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "120-2025-M-A-022",
+      "number": 22,
+      "topic": "Science – Physics",
+      "question_ml": "Estimate the work done against the surface tension in blowing a soap bubble of diameter 2 cm. The surface tension of soap solution is 2.5×10⁻² N/m :",
+      "question_tr_ml": "2 cm വ്യാസമുള്ള ഒരു സോപ്പുകുമിള ഊതിവീർപ്പിക്കുമ്പോൾ പ്രതലബലത്തിനെതിരെ ചെയ്യുന്ന പ്രവൃത്തി കണക്കാക്കുക. സോപ്പുലായനിയുടെ പ്രതലബലം 2.5×10⁻² N/m ആണ്.",
+      "options": {
+        "A": "6.28×10⁻⁵ J",
+        "B": "3.14×10⁻⁵ J",
+        "C": "6.28×10⁻³ J",
+        "D": "3.14×10⁻³ J"
+      },
+      "answer": "A",
+      "deleted": false,
+      "explanation": {
+        "en": "A soap bubble has two surfaces. W = T × 2 × 4πr² = 2.5×10⁻² × 8π × (10⁻²)² = 2π × 10⁻⁵ ≈ 6.28×10⁻⁵ J.",
+        "ml": "സോപ്പുകുമിളയ്ക്ക് രണ്ട് പ്രതലങ്ങളുണ്ട്. W = T × 2 × 4πr² = 2.5×10⁻² × 8π × (10⁻²)² = 2π × 10⁻⁵ ≈ 6.28×10⁻⁵ J."
+      },
+      "facts": [
+        {
+          "en": "Forgetting the second surface gives 3.14×10⁻⁵ J (option B), a common trap.",
+          "ml": "രണ്ടാം പ്രതലം മറന്നാൽ 3.14×10⁻⁵ J (ഓപ്ഷൻ B) കിട്ടും; ഇതൊരു സാധാരണ കെണിയാണ്."
+        },
+        {
+          "en": "Radius = diameter/2 = 1 cm = 10⁻² m.",
+          "ml": "ആരം = വ്യാസം/2 = 1 cm = 10⁻² m."
+        }
+      ],
+      "memory_tip": {
+        "en": "Soap bubble: 2 surfaces; liquid drop: 1 surface.",
+        "ml": "സോപ്പുകുമിള: 2 പ്രതലം; ദ്രാവകത്തുള്ളി: 1 പ്രതലം."
+      },
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "120-2025-M-A-023",
+      "number": 23,
+      "topic": "Science – Physics",
+      "question_ml": "When two pipes having diameter (d), converge to form a pipe of diameter (D). What should be the relation between d and D, such that the velocity in the third pipe becomes one by fourth of that in each of the two pipes?",
+      "question_tr_ml": "(d) വ്യാസമുള്ള രണ്ട് കുഴലുകൾ ചേർന്ന് (D) വ്യാസമുള്ള ഒരു കുഴൽ രൂപപ്പെടുന്നു. മൂന്നാമത്തെ കുഴലിലെ പ്രവേഗം ആദ്യ രണ്ട് കുഴലുകളിലെ ഓരോന്നിലെയും പ്രവേഗത്തിന്റെ നാലിലൊന്ന് ആകണമെങ്കിൽ d-യും D-യും തമ്മിലുള്ള ബന്ധം എന്തായിരിക്കണം?",
+      "options": {
+        "A": "d = D/(2√2)",
+        "B": "d = D/√2",
+        "C": "d = √2 D",
+        "D": "d = D/2"
+      },
+      "answer": "A",
+      "deleted": false,
+      "explanation": {
+        "en": "Continuity: 2 × (πd²/4) × v = (πD²/4) × (v/4) ⇒ 2d² = D²/4 ⇒ d² = D²/8 ⇒ d = D/(2√2).",
+        "ml": "തുടർച്ചാ സമവാക്യം: 2 × (πd²/4) × v = (πD²/4) × (v/4) ⇒ 2d² = D²/4 ⇒ d² = D²/8 ⇒ d = D/(2√2)."
+      },
+      "facts": [
+        {
+          "en": "Equation of continuity: A₁v₁ = A₂v₂ for an incompressible fluid in steady flow.",
+          "ml": "തുടർച്ചാ സമവാക്യം: സ്ഥിരപ്രവാഹത്തിൽ A₁v₁ = A₂v₂."
+        }
+      ],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "120-2025-M-A-024",
+      "number": 24,
+      "topic": "Science – Physics",
+      "question_ml": "Water from a tap emerges vertically downwards with an initial speed of √2.0 m/s. The cross-sectional area of the tap is 10⁻⁴ m². Assume that the pressure is constant throughout the stream of water and that the flow is steady, the cross-sectional area of stream 0.10 m below the tap is (Given g = 10 m/s²) :",
+      "question_tr_ml": "ഒരു ടാപ്പിൽ നിന്ന് വെള്ളം √2.0 m/s പ്രാരംഭവേഗത്തിൽ ലംബമായി താഴേക്ക് ഒഴുകുന്നു. ടാപ്പിന്റെ ഛേദതല വിസ്തീർണ്ണം 10⁻⁴ m² ആണ്. ജലധാരയിലുടനീളം മർദ്ദം സ്ഥിരമാണെന്നും പ്രവാഹം സ്ഥിരമാണെന്നും കരുതുക. ടാപ്പിന് 0.10 m താഴെ ജലധാരയുടെ ഛേദതല വിസ്തീർണ്ണം എത്ര? (g = 10 m/s²)",
+      "options": {
+        "A": "2×10⁻⁴ m²",
+        "B": "√2×10⁻⁴ m²",
+        "C": "(10⁻⁴/2) m²",
+        "D": "(10⁻⁴/√2) m²"
+      },
+      "answer": "D",
+      "deleted": false,
+      "explanation": {
+        "en": "v² = u² + 2gh = 2 + 2 × 10 × 0.1 = 4 ⇒ v = 2 m/s. A₂ = A₁v₁/v₂ = 10⁻⁴ × √2/2 = 10⁻⁴/√2 m².",
+        "ml": "v² = u² + 2gh = 2 + 2 × 10 × 0.1 = 4 ⇒ v = 2 m/s. A₂ = A₁v₁/v₂ = 10⁻⁴ × √2/2 = 10⁻⁴/√2 m²."
+      },
+      "facts": [
+        {
+          "en": "As falling water speeds up, the stream narrows (continuity equation).",
+          "ml": "വീഴുന്ന വെള്ളത്തിന്റെ വേഗം കൂടുമ്പോൾ ധാര നേർത്തുവരുന്നു (തുടർച്ചാ സമവാക്യം)."
+        }
+      ],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "120-2025-M-A-025",
+      "number": 25,
+      "topic": "Science – Physics",
+      "question_ml": "A Carnot's engine whose temperature of the source is 500 K takes 2000 J of heat at this temperature and rejects 1500 J of heat to the sink. Calculate the efficiency of the engine :",
+      "question_tr_ml": "സ്രോതസ്സിന്റെ താപനില 500 K ആയ ഒരു കാർണോ എഞ്ചിൻ ഈ താപനിലയിൽ 2000 J താപം സ്വീകരിക്കുകയും 1500 J താപം സിങ്കിലേക്ക് പുറന്തള്ളുകയും ചെയ്യുന്നു. എഞ്ചിന്റെ ക്ഷമത കണക്കാക്കുക.",
+      "options": {
+        "A": "20%",
+        "B": "25%",
+        "C": "15%",
+        "D": "30%"
+      },
+      "answer": "B",
+      "deleted": false,
+      "explanation": {
+        "en": "η = 1 − Q₂/Q₁ = 1 − 1500/2000 = 0.25 = 25%.",
+        "ml": "η = 1 − Q₂/Q₁ = 1 − 1500/2000 = 0.25 = 25%."
+      },
+      "facts": [
+        {
+          "en": "For a Carnot engine Q₂/Q₁ = T₂/T₁, so the sink here is at 375 K.",
+          "ml": "കാർണോ എഞ്ചിനിൽ Q₂/Q₁ = T₂/T₁; അതിനാൽ സിങ്കിന്റെ താപനില 375 K."
+        }
+      ],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "120-2025-M-A-026",
+      "number": 26,
+      "topic": "Science – Physics",
+      "question_ml": "10 g at 0°C is mixed with 10 g of steam at 100°C. What is the final temperature of the mixture?",
+      "question_tr_ml": "0°C-ലുള്ള 10 g, 100°C-ലുള്ള 10 g നീരാവിയുമായി കലർത്തുന്നു. മിശ്രിതത്തിന്റെ അന്തിമ താപനില എത്ര?",
+      "options": {
+        "A": "50°C",
+        "B": "25°C",
+        "C": "100°C",
+        "D": "75°C"
+      },
+      "answer": "C",
+      "deleted": false,
+      "explanation": {
+        "en": "The word 'ice' is missing in print. Heat to melt 10 g ice and warm it to 100°C = 10×80 + 10×1×100 = 1800 cal. Heat released by 10 g steam condensing = 10×540 = 5400 cal, which is more than enough, so the mixture stays at 100°C (only part of the steam condenses).",
+        "ml": "ചോദ്യത്തിൽ 'ice' (ഐസ്) എന്ന വാക്ക് വിട്ടുപോയിരിക്കുന്നു. 10 g ഐസ് ഉരുക്കി 100°C ആക്കാൻ വേണ്ട താപം = 10×80 + 10×1×100 = 1800 cal. 10 g നീരാവി ഘനീഭവിക്കുമ്പോൾ പുറത്തുവിടുന്നത് = 10×540 = 5400 cal; ഇത് ആവശ്യത്തിലധികമായതിനാൽ മിശ്രിതം 100°C-ൽ തുടരുന്നു (നീരാവിയുടെ ഒരു ഭാഗം മാത്രം ഘനീഭവിക്കുന്നു)."
+      },
+      "facts": [
+        {
+          "en": "Latent heat of fusion of ice ≈ 80 cal/g; latent heat of vaporisation of water ≈ 540 cal/g.",
+          "ml": "ഐസിന്റെ ദ്രവീകരണ ലീനതാപം ≈ 80 cal/g; ജലത്തിന്റെ ബാഷ്പീകരണ ലീനതാപം ≈ 540 cal/g."
+        },
+        {
+          "en": "Even if the 10 g were water at 0°C, it needs only 1000 cal, so the answer is still 100°C.",
+          "ml": "10 g 0°C-ലെ വെള്ളമായാലും 1000 cal മാത്രം മതി; ഉത്തരം അപ്പോഴും 100°C."
+        }
+      ],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "120-2025-M-A-027",
+      "number": 27,
+      "topic": "Science – Physics",
+      "question_ml": "An ice cube at 0°C is dropped on the ground melts to water at 0°C. If all the kinetic energy of the ice went into melting it, from what height did it fall. (Latent heat of fusion of ice = 3.35×10⁵ J/Kg); g = 10 m/s²?",
+      "question_tr_ml": "0°C-ലുള്ള ഒരു ഐസ് കട്ട നിലത്തുവീണ് 0°C-ലുള്ള വെള്ളമായി ഉരുകുന്നു. ഐസിന്റെ മുഴുവൻ ഗതികോർജ്ജവും അതിനെ ഉരുക്കാൻ ഉപയോഗിക്കപ്പെട്ടുവെങ്കിൽ എത്ര ഉയരത്തിൽ നിന്നാണ് അത് വീണത്? (ഐസിന്റെ ദ്രവീകരണ ലീനതാപം = 3.35×10⁵ J/kg; g = 10 m/s²)",
+      "options": {
+        "A": "3.35 × 10⁵ m",
+        "B": "3.35 × 10³ m",
+        "C": "3.35 × 10⁴ m",
+        "D": "3.35 × 10⁶ m"
+      },
+      "answer": "C",
+      "deleted": false,
+      "explanation": {
+        "en": "mgh = mL ⇒ h = L/g = 3.35×10⁵/10 = 3.35×10⁴ m.",
+        "ml": "mgh = mL ⇒ h = L/g = 3.35×10⁵/10 = 3.35×10⁴ m."
+      },
+      "facts": [
+        {
+          "en": "The mass cancels, so the height does not depend on the size of the ice cube.",
+          "ml": "പിണ്ഡം റദ്ദാകുന്നതിനാൽ ഉയരം ഐസ് കട്ടയുടെ വലിപ്പത്തെ ആശ്രയിക്കുന്നില്ല."
+        }
+      ],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "120-2025-M-A-028",
+      "number": 28,
+      "topic": "Science – Physics",
+      "question_ml": "In Newton's rings experiment, diameter of the 5th and 25th rings were 0.562 cm and 0.762 cm. Find the radius of curvature of the plano convex lens if the wavelength of the light used was 662 nm. :",
+      "question_tr_ml": "ന്യൂട്ടന്റെ വലയ പരീക്ഷണത്തിൽ 5-ാമത്തെയും 25-ാമത്തെയും വലയങ്ങളുടെ വ്യാസം 0.562 cm, 0.762 cm ആണ്. ഉപയോഗിച്ച പ്രകാശത്തിന്റെ തരംഗദൈർഘ്യം 662 nm ആണെങ്കിൽ സമതല-ഉത്തല ലെൻസിന്റെ വക്രതാ ആരം കണ്ടെത്തുക.",
+      "options": {
+        "A": "0.5 m",
+        "B": "0.05 m",
+        "C": "0.75 m",
+        "D": "0.075 m"
+      },
+      "answer": "A",
+      "deleted": false,
+      "explanation": {
+        "en": "R = (D²ₙ₊ₚ − D²ₙ)/(4pλ), p = 20. D²₂₅ − D²₅ = 0.580644 − 0.315844 = 0.2648 cm² = 2.648×10⁻⁵ m². 4pλ = 4 × 20 × 662×10⁻⁹ = 5.296×10⁻⁵ m. R = 0.5 m.",
+        "ml": "R = (D²ₙ₊ₚ − D²ₙ)/(4pλ), p = 20. D²₂₅ − D²₅ = 0.580644 − 0.315844 = 0.2648 cm² = 2.648×10⁻⁵ m². 4pλ = 4 × 20 × 662×10⁻⁹ = 5.296×10⁻⁵ m. R = 0.5 m."
+      },
+      "facts": [
+        {
+          "en": "For dark rings in reflected light, D²ₙ = 4nλR.",
+          "ml": "പ്രതിഫലിത പ്രകാശത്തിലെ ഇരുണ്ട വലയങ്ങൾക്ക് D²ₙ = 4nλR."
+        }
+      ],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "120-2025-M-A-029",
+      "number": 29,
+      "topic": "Science – Physics",
+      "question_ml": "The core and cladding of a silica optical fiber have refractive index n₁ = 1.55 and n₂ = 1.44. Calculate the acceptance angle of the optical fiber :",
+      "question_tr_ml": "ഒരു സിലിക്ക ഓപ്റ്റിക്കൽ ഫൈബറിന്റെ കോറിന്റെയും ക്ലാഡിംഗിന്റെയും അപവർത്തനാങ്കം n₁ = 1.55, n₂ = 1.44 ആണ്. ഓപ്റ്റിക്കൽ ഫൈബറിന്റെ സ്വീകരണ കോൺ (acceptance angle) കണക്കാക്കുക.",
+      "options": {
+        "A": "25°",
+        "B": "35°",
+        "C": "45°",
+        "D": "50°"
+      },
+      "answer": "B",
+      "deleted": false,
+      "explanation": {
+        "en": "NA = √(n₁² − n₂²) = √(2.4025 − 2.0736) = √0.3289 ≈ 0.574. Acceptance angle = sin⁻¹(0.574) ≈ 35°.",
+        "ml": "NA = √(n₁² − n₂²) = √(2.4025 − 2.0736) = √0.3289 ≈ 0.574. സ്വീകരണ കോൺ = sin⁻¹(0.574) ≈ 35°."
+      },
+      "facts": [
+        {
+          "en": "Light travels in an optical fibre by total internal reflection; the core has a higher refractive index than the cladding.",
+          "ml": "ഓപ്റ്റിക്കൽ ഫൈബറിൽ പ്രകാശം സഞ്ചരിക്കുന്നത് പൂർണ്ണ ആന്തര പ്രതിഫലനം വഴിയാണ്; കോറിന്റെ അപവർത്തനാങ്കം ക്ലാഡിംഗിനേക്കാൾ കൂടുതലാണ്."
+        }
+      ],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "120-2025-M-A-030",
+      "number": 30,
+      "topic": "Science – Physics",
+      "question_ml": "How many half period elements are there in a circular portion of 2×10⁻² m radius of a plane wavefront given that the wavelength is 500×10⁻⁷ m and the distance of the point of observation of the wavefront is 2 meter?",
+      "question_tr_ml": "തരംഗദൈർഘ്യം 500×10⁻⁷ m-ഉം നിരീക്ഷണ ബിന്ദുവിലേക്കുള്ള ദൂരം 2 മീറ്ററും ആണെങ്കിൽ, ഒരു സമതല തരംഗമുഖത്തിലെ 2×10⁻² m ആരമുള്ള വൃത്താകാര ഭാഗത്ത് എത്ര അർദ്ധ-ആവർത്തന മേഖലകൾ (half period zones) ഉണ്ട്?",
+      "options": {
+        "A": "8",
+        "B": "2",
+        "C": "4",
+        "D": "6"
+      },
+      "answer": "C",
+      "deleted": false,
+      "explanation": {
+        "en": "Radius of the nth half-period zone: rₙ = √(nbλ) ⇒ n = r²/(bλ) = (2×10⁻²)²/(2 × 500×10⁻⁷) = 4×10⁻⁴/10⁻⁴ = 4.",
+        "ml": "n-ാം അർദ്ധ-ആവർത്തന മേഖലയുടെ ആരം rₙ = √(nbλ) ⇒ n = r²/(bλ) = (2×10⁻²)²/(2 × 500×10⁻⁷) = 4×10⁻⁴/10⁻⁴ = 4."
+      },
+      "facts": [
+        {
+          "en": "Half-period (Fresnel) zones: successive zones differ in path by λ/2; the zone plate is based on this.",
+          "ml": "അർദ്ധ-ആവർത്തന (ഫ്രെനൽ) മേഖലകൾ തമ്മിൽ λ/2 പാതാവ്യത്യാസമുണ്ട്; സോൺ പ്ലേറ്റ് ഇതിനെ അടിസ്ഥാനമാക്കിയുള്ളതാണ്."
+        }
+      ],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "120-2025-M-A-031",
+      "number": 31,
+      "topic": "Science – Physics",
+      "question_ml": "Which of the following is not a possible value for the magnitude of the orbital angular momentum in hydrogen atom?",
+      "question_tr_ml": "ഹൈഡ്രജൻ ആറ്റത്തിലെ ഓർബിറ്റൽ കോണീയ ആക്കത്തിന്റെ (orbital angular momentum) അളവിന് സാധ്യമല്ലാത്ത മൂല്യം ഏത്?",
+      "options": {
+        "A": "√(12ħ)",
+        "B": "√(20ħ)",
+        "C": "√(30ħ)",
+        "D": "√(40ħ)"
+      },
+      "answer": "D",
+      "deleted": false,
+      "explanation": {
+        "en": "L = √(l(l+1)) ħ. For l = 0, 1, 2, 3, 4, 5, 6…, l(l+1) = 0, 2, 6, 12, 20, 30, 42… So √12, √20, √30 (×ħ) are possible, but 40 is not of the form l(l+1). (The options are printed with ħ under the root; read them as √12 ħ etc.)",
+        "ml": "L = √(l(l+1)) ħ. l = 0, 1, 2, 3, 4, 5, 6… ആകുമ്പോൾ l(l+1) = 0, 2, 6, 12, 20, 30, 42… അതിനാൽ √12, √20, √30 (×ħ) സാധ്യമാണ്; 40 l(l+1) രൂപത്തിലല്ല. (ഓപ്ഷനുകളിൽ ħ മൂലചിഹ്നത്തിനുള്ളിൽ അച്ചടിച്ചിരിക്കുന്നു; √12 ħ എന്നിങ്ങനെ വായിക്കുക.)"
+      },
+      "facts": [
+        {
+          "en": "√12 ħ ↔ l = 3 (f), √20 ħ ↔ l = 4 (g), √30 ħ ↔ l = 5 (h).",
+          "ml": "√12 ħ ↔ l = 3 (f), √20 ħ ↔ l = 4 (g), √30 ħ ↔ l = 5 (h)."
+        },
+        {
+          "en": "Bohr's model instead gives L = nħ.",
+          "ml": "ബോർ മാതൃകയിൽ L = nħ ആണ്."
+        }
+      ],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "120-2025-M-A-032",
+      "number": 32,
+      "topic": "Science – Physics",
+      "question_ml": "Obtain the Miller Indices of a plane parallel to y and z axis :",
+      "question_tr_ml": "y, z അക്ഷങ്ങൾക്ക് സമാന്തരമായ ഒരു തലത്തിന്റെ മില്ലർ സൂചകങ്ങൾ (Miller Indices) കണ്ടെത്തുക.",
+      "options": {
+        "A": "(010)",
+        "B": "(111)",
+        "C": "(001)",
+        "D": "(100)"
+      },
+      "answer": "D",
+      "deleted": false,
+      "explanation": {
+        "en": "A plane parallel to y and z cuts only the x-axis: intercepts 1, ∞, ∞. Reciprocals 1, 0, 0 → (100).",
+        "ml": "y, z അക്ഷങ്ങൾക്ക് സമാന്തരമായ തലം x-അക്ഷത്തെ മാത്രം ഖണ്ഡിക്കുന്നു: ഖണ്ഡങ്ങൾ 1, ∞, ∞. വ്യുൽക്രമങ്ങൾ 1, 0, 0 → (100)."
+      },
+      "facts": [
+        {
+          "en": "(010) is parallel to x and z; (001) is parallel to x and y; (111) cuts all three axes equally.",
+          "ml": "(010) x, z-ന് സമാന്തരം; (001) x, y-ന് സമാന്തരം; (111) മൂന്ന് അക്ഷങ്ങളെയും തുല്യമായി ഖണ്ഡിക്കുന്നു."
+        }
+      ],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "120-2025-M-A-033",
+      "number": 33,
+      "topic": "Science – Physics",
+      "question_ml": "The photoelectric threshold wavelength of silver is 275 nm. Find the maximum kinetic energy of the ejected electron when the surface of the silver is illuminated with ultra violet light of wavelength 200 nm. (where h = 6.63×10⁻³⁴ J/s) :",
+      "question_tr_ml": "വെള്ളിയുടെ പ്രകാശവൈദ്യുത ത്രെഷോൾഡ് തരംഗദൈർഘ്യം 275 nm ആണ്. 200 nm തരംഗദൈർഘ്യമുള്ള അൾട്രാവയലറ്റ് പ്രകാശം വെള്ളിയുടെ പ്രതലത്തിൽ പതിക്കുമ്പോൾ പുറത്തുവരുന്ന ഇലക്ട്രോണിന്റെ പരമാവധി ഗതികോർജ്ജം കണ്ടെത്തുക. (h = 6.63×10⁻³⁴ J/s)",
+      "options": {
+        "A": "1.98×10⁻¹⁹ J",
+        "B": "1.98×10⁻²⁰ J",
+        "C": "1.98×10⁻¹⁸ J",
+        "D": "1.98×10⁻²¹ J"
+      },
+      "answer": "A",
+      "deleted": false,
+      "explanation": {
+        "en": "PSC's answer: A, 1.98×10⁻¹⁹ J. Use KEmax = hc(1/λ − 1/λ₀) = 6.63×10⁻³⁴ × 3×10⁸ × (1/200 − 1/275)×10⁹ ≈ 1.989×10⁻²⁵ × 1.364×10⁶ ≈ 2.7×10⁻¹⁹ J (about 1.7 eV). The answer is of the order 10⁻¹⁹ J, which only option A matches. Note: the exact value works out to about 2.71×10⁻¹⁹ J, not 1.98×10⁻¹⁹ J.",
+        "ml": "PSC ഉത്തരം: A, 1.98×10⁻¹⁹ J. KEmax = hc(1/λ − 1/λ₀) = 6.63×10⁻³⁴ × 3×10⁸ × (1/200 − 1/275)×10⁹ ≈ 1.989×10⁻²⁵ × 1.364×10⁶ ≈ 2.7×10⁻¹⁹ J (ഏകദേശം 1.7 eV). ഉത്തരം 10⁻¹⁹ J ക്രമത്തിലാണ്; അതുമായി യോജിക്കുന്നത് A മാത്രം. ശ്രദ്ധിക്കുക: കൃത്യമായ മൂല്യം ഏകദേശം 2.71×10⁻¹⁹ J ആണ്, 1.98×10⁻¹⁹ J അല്ല."
+      },
+      "facts": [
+        {
+          "en": "Einstein's photoelectric equation: KEmax = hν − φ, where φ = hc/λ₀ is the work function.",
+          "ml": "ഐൻസ്റ്റീന്റെ പ്രകാശവൈദ്യുത സമവാക്യം: KEmax = hν − φ; φ = hc/λ₀ ആണ് പ്രവൃത്തി ഫലനം (work function)."
+        },
+        {
+          "en": "The unit of Planck's constant is J·s (printed as J/s).",
+          "ml": "പ്ലാങ്ക് സ്ഥിരാങ്കത്തിന്റെ യൂണിറ്റ് J·s ആണ് (ചോദ്യത്തിൽ J/s എന്ന് അച്ചടിച്ചിരിക്കുന്നു)."
+        }
+      ],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "needs_check"
+    },
+    {
+      "id": "120-2025-M-A-034",
+      "number": 34,
+      "topic": "Science – Physics",
+      "question_ml": "Archeologists unearth charcoal from an ancient campfire and find its carbon-14 activity per unit mass to be 7.4% activity measured in living wood. Find the half-life period of the charcoal :",
+      "question_tr_ml": "ഒരു പുരാതന തീക്കുണ്ഡത്തിൽ നിന്ന് പുരാവസ്തു ഗവേഷകർ കരി കണ്ടെടുക്കുന്നു; അതിന്റെ യൂണിറ്റ് പിണ്ഡത്തിലുള്ള കാർബൺ-14 ആക്ടിവിറ്റി ജീവനുള്ള മരത്തിലേതിന്റെ 7.4% ആണ്. കരിയുടെ അർദ്ധായുസ്സ് കണ്ടെത്തുക.",
+      "options": {
+        "A": "5370 y",
+        "B": "5730 y",
+        "C": "3750 y",
+        "D": "3570 y"
+      },
+      "answer": "B",
+      "deleted": false,
+      "explanation": {
+        "en": "Key: 5730 y, the half-life of carbon-14, which is the basis of radiocarbon dating. The 7.4% figure is not needed for this; it would give the age of the charcoal: t = (5730/0.693) × ln(1/0.074) ≈ 21,500 years.",
+        "ml": "ഉത്തരം 5730 വർഷം: കാർബൺ-14-ന്റെ അർദ്ധായുസ്സ്; റേഡിയോകാർബൺ ഡേറ്റിംഗിന്റെ അടിസ്ഥാനം ഇതാണ്. 7.4% എന്ന കണക്ക് ഇതിന് ആവശ്യമില്ല; അത് കരിയുടെ പ്രായം കണ്ടെത്താനാണ്: t = (5730/0.693) × ln(1/0.074) ≈ 21,500 വർഷം."
+      },
+      "facts": [
+        {
+          "en": "Radiocarbon dating was developed by Willard Libby (Nobel Prize in Chemistry, 1960).",
+          "ml": "റേഡിയോകാർബൺ ഡേറ്റിംഗ് വികസിപ്പിച്ചത് വില്ലാർഡ് ലിബി (1960 രസതന്ത്ര നൊബേൽ)."
+        },
+        {
+          "en": "5370, 3750 and 3570 are digit swaps of 5730, meant to confuse.",
+          "ml": "5370, 3750, 3570 എന്നിവ 5730-ന്റെ അക്കങ്ങൾ മാറ്റിയെഴുതിയ കെണികളാണ്."
+        }
+      ],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "120-2025-M-A-035",
+      "number": 35,
+      "topic": "Science – Physics",
+      "question_ml": "If the position of a particle is known with high accuracy, then according to Heisenberg's principle :",
+      "question_tr_ml": "ഒരു കണത്തിന്റെ സ്ഥാനം ഉയർന്ന കൃത്യതയോടെ അറിയാമെങ്കിൽ, ഹൈസൻബർഗിന്റെ തത്ത്വമനുസരിച്ച്:",
+      "options": {
+        "A": "Its momentum is exactly known",
+        "B": "Its momentum becomes highly uncertain",
+        "C": "Its momentum is zero",
+        "D": "Nothing can be predicted"
+      },
+      "answer": "B",
+      "deleted": false,
+      "explanation": {
+        "en": "Uncertainty principle: Δx · Δp ≥ h/4π. If Δx is very small, Δp must be large, so the momentum becomes highly uncertain.",
+        "ml": "അനിശ്ചിതത്വ തത്ത്വം: Δx · Δp ≥ h/4π. Δx വളരെ ചെറുതാണെങ്കിൽ Δp വലുതാകണം; അതിനാൽ ആക്കം വളരെ അനിശ്ചിതമാകുന്നു."
+      },
+      "facts": [
+        {
+          "en": "Werner Heisenberg stated the uncertainty principle in 1927.",
+          "ml": "വെർണർ ഹൈസൻബർഗ് 1927-ൽ അനിശ്ചിതത്വ തത്ത്വം അവതരിപ്പിച്ചു."
+        }
+      ],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "120-2025-M-A-036",
+      "number": 36,
+      "topic": "Science – Chemistry",
+      "question_ml": "Which of the following statements about para-hydrogen is correct?",
+      "question_tr_ml": "പാരാ-ഹൈഡ്രജനെക്കുറിച്ചുള്ള താഴെ പറയുന്ന പ്രസ്താവനകളിൽ ശരിയായത് ഏത്?",
+      "options": {
+        "A": "It is more stable at room temperature",
+        "B": "It has parallel nuclear spins",
+        "C": "It has antiparallel nuclear spins and total spin = 0",
+        "D": "It is unstable below 20 K"
+      },
+      "answer": "C",
+      "deleted": false,
+      "explanation": {
+        "en": "In para-hydrogen the two nuclear spins are antiparallel (total nuclear spin 0); in ortho-hydrogen they are parallel.",
+        "ml": "പാരാ-ഹൈഡ്രജനിൽ രണ്ട് ന്യൂക്ലിയർ സ്പിന്നുകളും വിപരീത ദിശയിലാണ് (ആകെ സ്പിൻ 0); ഓർത്തോ-ഹൈഡ്രജനിൽ സമാന്തരം."
+      },
+      "facts": [
+        {
+          "en": "At room temperature ordinary hydrogen is about 75% ortho and 25% para.",
+          "ml": "സാധാരണ താപനിലയിൽ ഹൈഡ്രജൻ ഏകദേശം 75% ഓർത്തോയും 25% പാരായുമാണ്."
+        },
+        {
+          "en": "Para-hydrogen is the lower-energy form and is favoured at very low temperatures (nearly 100% near 20 K).",
+          "ml": "പാരാ-ഹൈഡ്രജൻ കുറഞ്ഞ ഊർജ്ജമുള്ള രൂപമാണ്; വളരെ താഴ്ന്ന താപനിലയിൽ (20 K-ന് സമീപം ഏകദേശം 100%) അതാണ് കൂടുതൽ."
+        }
+      ],
+      "memory_tip": {
+        "en": "Para = oPPosite spins.",
+        "ml": "പാരാ = വിപരീത സ്പിൻ."
+      },
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "120-2025-M-A-037",
+      "number": 37,
+      "topic": "Science – Chemistry",
+      "question_ml": "Which of the following is an example of intermolecular hydrogen bonding?",
+      "question_tr_ml": "താഴെ പറയുന്നവയിൽ അന്തർതന്മാത്രാ ഹൈഡ്രജൻ ബന്ധനത്തിന് (intermolecular hydrogen bonding) ഉദാഹരണം ഏത്?",
+      "options": {
+        "A": "Para-nitrophenol",
+        "B": "Ortho-nitrophenol",
+        "C": "Both (A) and (B)",
+        "D": "None"
+      },
+      "answer": "A",
+      "deleted": false,
+      "explanation": {
+        "en": "In p-nitrophenol the –OH and –NO₂ groups are far apart, so H-bonds form between molecules (intermolecular). In o-nitrophenol they are adjacent and form an intramolecular H-bond (chelation).",
+        "ml": "p-നൈട്രോഫിനോളിൽ –OH, –NO₂ ഗ്രൂപ്പുകൾ അകലെയായതിനാൽ തന്മാത്രകൾക്കിടയിൽ ഹൈഡ്രജൻ ബന്ധനം (intermolecular) ഉണ്ടാകുന്നു. o-നൈട്രോഫിനോളിൽ അവ അടുത്തായതിനാൽ തന്മാത്രയ്ക്കുള്ളിൽ (intramolecular) ബന്ധനം."
+      },
+      "facts": [
+        {
+          "en": "Because of intramolecular H-bonding, o-nitrophenol is steam volatile and has a lower boiling point than p-nitrophenol.",
+          "ml": "അന്തഃതന്മാത്രാ ബന്ധനം കാരണം o-നൈട്രോഫിനോൾ നീരാവിയിൽ ബാഷ്പശീലമുള്ളതും p-നൈട്രോഫിനോളിനേക്കാൾ കുറഞ്ഞ തിളനിലയുള്ളതുമാണ്."
+        }
+      ],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "120-2025-M-A-038",
+      "number": 38,
+      "topic": "Science – Chemistry",
+      "question_ml": "Peroxyacetyl nitrate (PAN), a constituent of photochemical smog, is formed from the reaction of nitrogen dioxide with :",
+      "question_tr_ml": "പ്രകാശരാസ പുകമഞ്ഞിന്റെ (photochemical smog) ഘടകമായ പെറോക്സിഅസറ്റൈൽ നൈട്രേറ്റ് (PAN) നൈട്രജൻ ഡൈഓക്സൈഡ് ഏതുമായി പ്രവർത്തിച്ചാണ് ഉണ്ടാകുന്നത്?",
+      "options": {
+        "A": "Sulfur dioxide",
+        "B": "Ozone",
+        "C": "Volatile organic compounds",
+        "D": "Carbon dioxide"
+      },
+      "answer": "C",
+      "deleted": false,
+      "explanation": {
+        "en": "In sunlight, volatile organic compounds (hydrocarbons) are oxidised to peroxyacetyl radicals, which combine with NO₂ to form PAN.",
+        "ml": "സൂര്യപ്രകാശത്തിൽ ബാഷ്പശീല ഓർഗാനിക് സംയുക്തങ്ങൾ (ഹൈഡ്രോകാർബണുകൾ) ഓക്സീകരിക്കപ്പെട്ട് പെറോക്സിഅസറ്റൈൽ റാഡിക്കലുകളാകുന്നു; ഇവ NO₂-മായി ചേർന്ന് PAN ഉണ്ടാകുന്നു."
+      },
+      "facts": [
+        {
+          "en": "Photochemical smog (Los Angeles type) is oxidising; classical smog (London type) is reducing and contains SO₂.",
+          "ml": "പ്രകാശരാസ പുകമഞ്ഞ് (ലോസ് ആഞ്ചലസ് തരം) ഓക്സീകാരിയാണ്; ക്ലാസിക്കൽ പുകമഞ്ഞ് (ലണ്ടൻ തരം) നിരോക്സീകാരിയാണ്, SO₂ അടങ്ങിയത്."
+        },
+        {
+          "en": "Ozone is another product of photochemical smog, not a reactant forming PAN.",
+          "ml": "ഓസോണും പ്രകാശരാസ പുകമഞ്ഞിന്റെ ഒരു ഉൽപ്പന്നമാണ്."
+        }
+      ],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "120-2025-M-A-039",
+      "number": 39,
+      "topic": "Science – Chemistry",
+      "question_ml": "Which of the following contains a coordinate covalent bond?",
+      "question_tr_ml": "താഴെ പറയുന്നവയിൽ ഉപസംയോജക സഹസംയോജക ബന്ധനം (coordinate covalent bond) അടങ്ങിയിരിക്കുന്നത് ഏതിൽ?",
+      "options": {
+        "A": "H₂ molecule",
+        "B": "O₂ molecule",
+        "C": "NaCl",
+        "D": "H₃O⁺ ion"
+      },
+      "answer": "D",
+      "deleted": false,
+      "explanation": {
+        "en": "In H₃O⁺, the oxygen of water donates a lone pair to H⁺, forming a coordinate (dative) bond.",
+        "ml": "H₃O⁺-ൽ ജലത്തിലെ ഓക്സിജൻ ഒരു ഏകാന്ത ഇലക്ട്രോൺ ജോഡി H⁺-ന് നൽകി ഉപസംയോജക (dative) ബന്ധനം ഉണ്ടാക്കുന്നു."
+      },
+      "facts": [
+        {
+          "en": "H₂ has a single covalent bond and O₂ a double covalent bond; NaCl is ionic.",
+          "ml": "H₂-ൽ ഏക സഹസംയോജക ബന്ധനവും O₂-ൽ ദ്വിബന്ധനവും; NaCl അയോണിക് ആണ്."
+        },
+        {
+          "en": "NH₄⁺ is another common example of a coordinate bond.",
+          "ml": "NH₄⁺ ഉപസംയോജക ബന്ധനത്തിന്റെ മറ്റൊരു ഉദാഹരണമാണ്."
+        }
+      ],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "120-2025-M-A-040",
+      "number": 40,
+      "topic": "Science – Chemistry",
+      "question_ml": "Markovnikov's rule specifically applies to :",
+      "question_tr_ml": "മാർക്കോവ്നിക്കോവ് നിയമം പ്രത്യേകിച്ച് ബാധകമാകുന്നത് ഏതിനാണ്?",
+      "options": {
+        "A": "Radical addition reactions",
+        "B": "Elimination reactions",
+        "C": "All nucleophilic substitutions",
+        "D": "Electrophilic additions where the electrophile is H⁺"
+      },
+      "answer": "D",
+      "deleted": false,
+      "explanation": {
+        "en": "Markovnikov's rule: in electrophilic addition of HX to an unsymmetrical alkene, H⁺ adds to the carbon with more hydrogens and X⁻ to the more substituted carbon (via the more stable carbocation).",
+        "ml": "മാർക്കോവ്നിക്കോവ് നിയമം: അസമമിതിയുള്ള ആൽക്കീനിലേക്ക് HX ചേരുമ്പോൾ H⁺ കൂടുതൽ ഹൈഡ്രജനുള്ള കാർബണിലും X⁻ കുറവ് ഹൈഡ്രജനുള്ള കാർബണിലും ചേരുന്നു (കൂടുതൽ സ്ഥിരതയുള്ള കാർബോകാറ്റയോൺ വഴി)."
+      },
+      "facts": [
+        {
+          "en": "Radical addition of HBr in the presence of peroxide gives the anti-Markovnikov product (Kharasch / peroxide effect).",
+          "ml": "പെറോക്സൈഡ് സാന്നിധ്യത്തിൽ HBr-ന്റെ റാഡിക്കൽ സങ്കലനം ആന്റി-മാർക്കോവ്നിക്കോവ് ഉൽപ്പന്നം നൽകുന്നു (ഖരാഷ് / പെറോക്സൈഡ് പ്രഭാവം)."
+        },
+        {
+          "en": "Saytzeff's (Zaitsev's) rule governs elimination reactions.",
+          "ml": "നിർമ്മാർജ്ജന പ്രവർത്തനങ്ങൾക്ക് ബാധകം സെയ്റ്റ്സെഫ് നിയമമാണ്."
+        }
+      ],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "120-2025-M-A-041",
+      "number": 41,
+      "topic": "Science – Chemistry",
+      "question_ml": "The Lucas test is most useful for alcohols containing :",
+      "question_tr_ml": "ലൂക്കാസ് ടെസ്റ്റ് ഏറ്റവും പ്രയോജനകരമാകുന്നത് ഏത് തരം ആൽക്കഹോളുകൾക്കാണ്?",
+      "options": {
+        "A": "More than six carbons",
+        "B": "Less than six carbons",
+        "C": "Aromatic rings only",
+        "D": "Polyhydroxy compounds only"
+      },
+      "answer": "B",
+      "deleted": false,
+      "explanation": {
+        "en": "The Lucas test relies on the alcohol dissolving in the reagent and the alkyl chloride then separating as turbidity. Only alcohols with fewer than about six carbons are soluble in Lucas reagent, so it works for them.",
+        "ml": "ലൂക്കാസ് ടെസ്റ്റിൽ ആൽക്കഹോൾ റിയേജന്റിൽ ലയിക്കുകയും ഉണ്ടാകുന്ന ആൽക്കൈൽ ക്ലോറൈഡ് കലക്കമായി വേർപിരിയുകയും വേണം. ഏകദേശം ആറിൽ താഴെ കാർബണുള്ള ആൽക്കഹോളുകൾ മാത്രമേ ലൂക്കാസ് റിയേജന്റിൽ ലയിക്കൂ."
+      },
+      "facts": [
+        {
+          "en": "Lucas reagent = conc. HCl + anhydrous ZnCl₂.",
+          "ml": "ലൂക്കാസ് റിയേജന്റ് = ഗാഢ HCl + അൻഹൈഡ്രസ് ZnCl₂."
+        },
+        {
+          "en": "Tertiary alcohols give turbidity at once, secondary in about 5 minutes, primary not at room temperature.",
+          "ml": "ടെർഷ്യറി ആൽക്കഹോൾ ഉടനെയും സെക്കൻഡറി ഏകദേശം 5 മിനിറ്റിലും കലക്കമുണ്ടാക്കുന്നു; പ്രൈമറി സാധാരണ താപനിലയിൽ ഇല്ല."
+        }
+      ],
+      "memory_tip": {
+        "en": "Lucas: 3° instantly, 2° in 5 min, 1° no reaction.",
+        "ml": "ലൂക്കാസ്: 3° ഉടനെ, 2° 5 മിനിറ്റ്, 1° ഇല്ല."
+      },
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "120-2025-M-A-042",
+      "number": 42,
+      "topic": "Science – Chemistry",
+      "question_ml": "The configuration of natural rubber is predominantly :",
+      "question_tr_ml": "പ്രകൃതിദത്ത റബ്ബറിന്റെ ഘടന (configuration) പ്രധാനമായും:",
+      "options": {
+        "A": "cis-1, 4-polyisoprene",
+        "B": "trans- 1, 4-polyisoprene",
+        "C": "cis-1, 2-polyisoprene",
+        "D": "trans-1, 2-polyisoprene"
+      },
+      "answer": "A",
+      "deleted": false,
+      "explanation": {
+        "en": "Natural rubber is cis-1,4-polyisoprene; the cis arrangement gives its elasticity.",
+        "ml": "പ്രകൃതിദത്ത റബ്ബർ സിസ്-1,4-പോളിഐസോപ്രീൻ ആണ്; സിസ് ക്രമീകരണമാണ് ഇലാസ്തികത നൽകുന്നത്."
+      },
+      "facts": [
+        {
+          "en": "trans-1,4-polyisoprene is gutta-percha, which is hard and non-elastic.",
+          "ml": "ട്രാൻസ്-1,4-പോളിഐസോപ്രീൻ ഗട്ടാപെർച്ചയാണ്; കടുപ്പമുള്ളതും ഇലാസ്തികതയില്ലാത്തതും."
+        },
+        {
+          "en": "Vulcanisation (heating with sulphur) introduces cross-links and improves rubber.",
+          "ml": "വൾക്കനൈസേഷൻ (സൾഫറുമായി ചൂടാക്കൽ) ക്രോസ്-ലിങ്കുകൾ ഉണ്ടാക്കി റബ്ബറിനെ മെച്ചപ്പെടുത്തുന്നു."
+        }
+      ],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "120-2025-M-A-043",
+      "number": 43,
+      "topic": "Science – Chemistry",
+      "question_ml": "Which of the following is currently used as an octane booster instead of TEL?",
+      "question_tr_ml": "ടി.ഇ.എൽ.-ന് (TEL) പകരം ഇപ്പോൾ ഒക്ടേൻ ബൂസ്റ്ററായി ഉപയോഗിക്കുന്നത് ഏത്?",
+      "options": {
+        "A": "Benzene and Toluene",
+        "B": "Cyclohexane and n-Heptane",
+        "C": "MTBE and ETBE",
+        "D": "Carbon tetrachloride and Chloroform"
+      },
+      "answer": "C",
+      "deleted": false,
+      "explanation": {
+        "en": "Tetraethyl lead (TEL) was phased out because of lead pollution; oxygenates such as MTBE (methyl tert-butyl ether) and ETBE (ethyl tert-butyl ether) are used as anti-knock agents.",
+        "ml": "ലെഡ് മലിനീകരണം കാരണം ടെട്രാഈഥൈൽ ലെഡ് (TEL) ഒഴിവാക്കി; MTBE (മീഥൈൽ ടെർഷ്യറി-ബ്യൂട്ടൈൽ ഈഥർ), ETBE (ഈഥൈൽ ടെർഷ്യറി-ബ്യൂട്ടൈൽ ഈഥർ) എന്നിവ ആന്റി-നോക്ക് ഏജന്റുകളായി ഉപയോഗിക്കുന്നു."
+      },
+      "facts": [
+        {
+          "en": "n-Heptane has octane number 0 and iso-octane 100.",
+          "ml": "n-ഹെപ്റ്റേനിന്റെ ഒക്ടേൻ നമ്പർ 0, ഐസോ-ഒക്ടേനിന്റേത് 100."
+        },
+        {
+          "en": "Benzene is carcinogenic and its content in petrol is restricted.",
+          "ml": "ബെൻസീൻ അർബുദകാരിയായതിനാൽ പെട്രോളിൽ അതിന്റെ അളവ് നിയന്ത്രിച്ചിരിക്കുന്നു."
+        }
+      ],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "120-2025-M-A-044",
+      "number": 44,
+      "topic": "Science – Chemistry",
+      "question_ml": "The expression PV = (1/3) mNc² represents :",
+      "question_tr_ml": "PV = (1/3) mNc² എന്ന സമവാക്യം എന്തിനെ പ്രതിനിധീകരിക്കുന്നു?",
+      "options": {
+        "A": "Van der Waals equation",
+        "B": "Kinetic gas equation",
+        "C": "Dalton's law of partial pressures",
+        "D": "Joule-Thomson effect"
+      },
+      "answer": "B",
+      "deleted": false,
+      "explanation": {
+        "en": "PV = (1/3) mNc² is the kinetic gas equation, where m is the mass of a molecule, N the number of molecules and c the root mean square speed.",
+        "ml": "PV = (1/3) mNc² ഗതിക വാതക സമവാക്യമാണ്; m – ഒരു തന്മാത്രയുടെ പിണ്ഡം, N – തന്മാത്രകളുടെ എണ്ണം, c – വർഗ്ഗമാധ്യമൂല (rms) വേഗം."
+      },
+      "facts": [
+        {
+          "en": "Van der Waals equation: (P + a/V²)(V − b) = RT for real gases.",
+          "ml": "വാൻ ഡെർ വാൾസ് സമവാക്യം: (P + a/V²)(V − b) = RT (യഥാർത്ഥ വാതകങ്ങൾക്ക്)."
+        },
+        {
+          "en": "Joule–Thomson effect: change in temperature of a real gas on adiabatic expansion through a porous plug.",
+          "ml": "ജൂൾ–തോംസൺ പ്രഭാവം: സുഷിരമുള്ള പ്ലഗിലൂടെ അഡയബാറ്റിക് വികാസത്തിൽ യഥാർത്ഥ വാതകത്തിന്റെ താപനില മാറുന്നത്."
+        }
+      ],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "120-2025-M-A-045",
+      "number": 45,
+      "topic": "Science – Chemistry",
+      "question_ml": "If the internal energy of a system increases by 40 J and at the same time the system does 10 J of work, the heat absorbed is :",
+      "question_tr_ml": "ഒരു വ്യവസ്ഥയുടെ ആന്തരിക ഊർജ്ജം 40 J വർദ്ധിക്കുകയും അതേസമയം വ്യവസ്ഥ 10 J പ്രവൃത്തി ചെയ്യുകയും ചെയ്താൽ, ആഗിരണം ചെയ്ത താപം എത്ര?",
+      "options": {
+        "A": "30 J",
+        "B": "–50 J",
+        "C": "–30 J",
+        "D": "50 J"
+      },
+      "answer": "D",
+      "deleted": false,
+      "explanation": {
+        "en": "First law: q = ΔU + w (work done by the system) = 40 + 10 = 50 J.",
+        "ml": "ഒന്നാം നിയമം: q = ΔU + w (വ്യവസ്ഥ ചെയ്ത പ്രവൃത്തി) = 40 + 10 = 50 J."
+      },
+      "facts": [
+        {
+          "en": "In the IUPAC convention ΔU = q + w, with w = −10 J for work done by the system, giving the same q = 50 J.",
+          "ml": "IUPAC രീതിയിൽ ΔU = q + w; വ്യവസ്ഥ ചെയ്ത പ്രവൃത്തി w = −10 J; അപ്പോഴും q = 50 J."
+        }
+      ],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "120-2025-M-A-046",
+      "number": 46,
+      "topic": "Science – Chemistry",
+      "question_ml": "Which of the following terms correctly describes the turnover frequency (TOF) of a catalyst?",
+      "question_tr_ml": "ഒരു ഉൽപ്രേരകത്തിന്റെ ടേൺഓവർ ഫ്രീക്വൻസി (TOF) ശരിയായി വിവരിക്കുന്നത് ഏത്?",
+      "options": {
+        "A": "The number of substrate molecules adsorbed per unit surface area",
+        "B": "The number of catalytic cycles a site undergoes per unit time",
+        "C": "The reciprocal of the activation energy",
+        "D": "The rate of desorption of products per gram of catalyst"
+      },
+      "answer": "B",
+      "deleted": false,
+      "explanation": {
+        "en": "Turnover frequency = number of catalytic cycles (molecules converted) per active site per unit time.",
+        "ml": "ടേൺഓവർ ഫ്രീക്വൻസി = ഒരു സജീവ സൈറ്റ് യൂണിറ്റ് സമയത്തിൽ പൂർത്തിയാക്കുന്ന ഉൽപ്രേരക ചക്രങ്ങളുടെ (മാറ്റപ്പെടുന്ന തന്മാത്രകളുടെ) എണ്ണം."
+      },
+      "facts": [
+        {
+          "en": "Turnover number (TON) is the total number of cycles before the catalyst is deactivated; TOF = TON per unit time.",
+          "ml": "ഉൽപ്രേരകം നിർജ്ജീവമാകുന്നതിന് മുമ്പുള്ള ആകെ ചക്രങ്ങളുടെ എണ്ണമാണ് ടേൺഓവർ നമ്പർ (TON); TOF = യൂണിറ്റ് സമയത്തിലെ TON."
+        }
+      ],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "120-2025-M-A-047",
+      "number": 47,
+      "topic": "Science – Chemistry",
+      "question_ml": "The Hittorf method for determining transport numbers is based on :",
+      "question_tr_ml": "ട്രാൻസ്പോർട്ട് നമ്പറുകൾ കണ്ടെത്തുന്നതിനുള്ള ഹിറ്റോർഫ് രീതി എന്തിനെ അടിസ്ഥാനമാക്കിയുള്ളതാണ്?",
+      "options": {
+        "A": "The speed of ion migration",
+        "B": "The difference in ionic conductance",
+        "C": "The change in concentration of ions observed in the vicinity of the electrodes",
+        "D": "The emf of a concentration cell"
+      },
+      "answer": "C",
+      "deleted": false,
+      "explanation": {
+        "en": "In Hittorf's method, electrolysis is carried out and the change in concentration of the electrolyte around the anode and cathode is measured; this gives the transport numbers.",
+        "ml": "ഹിറ്റോർഫ് രീതിയിൽ വൈദ്യുതവിശ്ലേഷണം നടത്തി ആനോഡിനും കാഥോഡിനും ചുറ്റുമുള്ള ഇലക്ട്രോലൈറ്റിന്റെ ഗാഢതാ മാറ്റം അളക്കുന്നു; ഇതിൽ നിന്ന് ട്രാൻസ്പോർട്ട് നമ്പർ കിട്ടുന്നു."
+      },
+      "facts": [
+        {
+          "en": "The moving boundary method measures the speed of ion migration directly.",
+          "ml": "ചലിക്കുന്ന അതിർത്തി (moving boundary) രീതിയിൽ അയോണുകളുടെ ചലനവേഗം നേരിട്ട് അളക്കുന്നു."
+        },
+        {
+          "en": "Transport numbers can also be found from the emf of concentration cells with and without transference.",
+          "ml": "ട്രാൻസ്ഫറൻസോടുകൂടിയതും ഇല്ലാത്തതുമായ ഗാഢതാ സെല്ലുകളുടെ emf വഴിയും ട്രാൻസ്പോർട്ട് നമ്പർ കണ്ടെത്താം."
+        }
+      ],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "120-2025-M-A-048",
+      "number": 48,
+      "topic": "Science – Chemistry",
+      "question_ml": "In aliphatic ketones, the carbonyl stretching frequency is usually observed in the range :",
+      "question_tr_ml": "ആലിഫാറ്റിക് കീറ്റോണുകളിൽ കാർബണൈൽ സ്ട്രെച്ചിംഗ് ആവൃത്തി സാധാരണയായി കാണപ്പെടുന്ന പരിധി:",
+      "options": {
+        "A": "1710 – 1720 cm⁻¹",
+        "B": "1660 – 1700 cm⁻¹",
+        "C": "1600 – 1650 cm⁻¹",
+        "D": "1750 – 1800 cm⁻¹"
+      },
+      "answer": "A",
+      "deleted": false,
+      "explanation": {
+        "en": "Saturated aliphatic ketones show C=O stretching near 1715 cm⁻¹ (about 1710–1720 cm⁻¹) in the IR spectrum.",
+        "ml": "പൂരിത ആലിഫാറ്റിക് കീറ്റോണുകളുടെ C=O സ്ട്രെച്ചിംഗ് IR സ്പെക്ട്രത്തിൽ ഏകദേശം 1715 cm⁻¹ (1710–1720 cm⁻¹) ആണ്."
+      },
+      "facts": [
+        {
+          "en": "Conjugation (α,β-unsaturated or aryl ketones) lowers it to about 1660–1700 cm⁻¹.",
+          "ml": "സംയുഗ്മനം (α,β-അപൂരിത / ആരൈൽ കീറ്റോണുകൾ) ഇതിനെ ഏകദേശം 1660–1700 cm⁻¹ ആയി കുറയ്ക്കുന്നു."
+        },
+        {
+          "en": "Esters absorb near 1735–1750 cm⁻¹ and acid anhydrides/acid chlorides near 1750–1800 cm⁻¹.",
+          "ml": "എസ്റ്ററുകൾ ഏകദേശം 1735–1750 cm⁻¹-ലും ആസിഡ് അൻഹൈഡ്രൈഡ്/ആസിഡ് ക്ലോറൈഡ് 1750–1800 cm⁻¹-ലും."
+        }
+      ],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "120-2025-M-A-049",
+      "number": 49,
+      "topic": "Science – Botany",
+      "question_ml": "Find out the algae which shows multiaxial thallus organization :",
+      "question_tr_ml": "ബഹു-അക്ഷ (multiaxial) താലസ് ഘടന കാണിക്കുന്ന ആൽഗ ഏത്?",
+      "options": {
+        "A": "Batrachospermum",
+        "B": "Polysiphonia",
+        "C": "Oedogonium",
+        "D": "Volvox"
+      },
+      "answer": "B",
+      "deleted": false,
+      "explanation": {
+        "en": "Key: B, Polysiphonia. Polysiphonia is a red alga whose thallus has a central (siphon) cell surrounded by a ring of pericentral cells, so each axis is made of several parallel rows of cells ('polysiphonous'); PSC treats this as the multi-axial type. Batrachospermum has a single central axis with whorls of branches, and Oedogonium and Volvox are green algae (filamentous and colonial). Needs check: strictly, many texts call Polysiphonia uniaxial with a polysiphonous axis.",
+        "ml": "ഉത്തരം B: പോളിസൈഫോണിയ. ഈ ചുവന്ന ആൽഗയുടെ തല്ലസിൽ ഒരു കേന്ദ്രകോശത്തിന് ചുറ്റും പെരിസെൻട്രൽ കോശങ്ങളുടെ വലയമുണ്ട്; അതിനാൽ അക്ഷം പല കോശനിരകളാൽ (polysiphonous) നിർമ്മിതമാണ്. ബട്രാക്കോസ്പെർമത്തിന് ഒരു കേന്ദ്ര അക്ഷം മാത്രം; ഈഡോഗോണിയം, വോൾവോക്സ് എന്നിവ പച്ച ആൽഗകളാണ്. ശ്രദ്ധിക്കുക: കർശനമായി പല പുസ്തകങ്ങളും പോളിസൈഫോണിയയെ ഏകാക്ഷ (uniaxial) എന്ന് വിവരിക്കുന്നു."
+      },
+      "facts": [
+        {
+          "en": "Polysiphonia: red alga whose central axis is surrounded by pericentral cells, giving a polysiphonous look.",
+          "ml": "പോളിസൈഫോണിയ: കേന്ദ്ര അക്ഷത്തിനു ചുറ്റും പെരിസെൻട്രൽ കോശങ്ങളുള്ള ചുവന്ന ആൽഗ."
+        },
+        {
+          "en": "Oedogonium is an unbranched filamentous green alga; Volvox is a motile colonial green alga (coenobium).",
+          "ml": "ഈഡോഗോണിയം ശാഖകളില്ലാത്ത തന്തുരൂപ പച്ച ആൽഗയാണ്; വോൾവോക്സ് ചലിക്കുന്ന കോളനി (സീനോബിയം) പച്ച ആൽഗയാണ്."
+        }
+      ],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "needs_check"
+    },
+    {
+      "id": "120-2025-M-A-050",
+      "number": 50,
+      "topic": "Science – Botany",
+      "question_ml": "Which among the following is an adaptation of hydrophytes?",
+      "question_tr_ml": "ജലസസ്യങ്ങളുടെ (hydrophytes) അനുകൂലനം താഴെ പറയുന്നവയിൽ ഏത്?",
+      "options": {
+        "A": "Velamen tissue",
+        "B": "Sunken stomata",
+        "C": "Heterophily",
+        "D": "Salt glands"
+      },
+      "answer": "C",
+      "deleted": false,
+      "explanation": {
+        "en": "Heterophylly (different leaf forms on the same plant: dissected submerged leaves and broad floating/aerial leaves) is a typical hydrophyte adaptation, e.g. Limnophila, Sagittaria.",
+        "ml": "ഒരേ ചെടിയിൽ വ്യത്യസ്ത ഇലകൾ (വെള്ളത്തിനടിയിൽ വിഭജിത ഇലകൾ, മുകളിൽ വീതിയുള്ള ഇലകൾ) ഉണ്ടാകുന്ന ഹെറ്ററോഫില്ലി ജലസസ്യങ്ങളുടെ സാധാരണ അനുകൂലനമാണ്; ഉദാ: ലിംനോഫില, സജിറ്റേറിയ."
+      },
+      "facts": [
+        {
+          "en": "Velamen tissue absorbs moisture in the aerial roots of epiphytes such as orchids.",
+          "ml": "ഓർക്കിഡ് പോലുള്ള എപ്പിഫൈറ്റുകളുടെ വായവ വേരുകളിൽ ഈർപ്പം ആഗിരണം ചെയ്യുന്നത് വെലാമെൻ കലയാണ്."
+        },
+        {
+          "en": "Sunken stomata reduce water loss in xerophytes (e.g. Nerium).",
+          "ml": "കുഴിഞ്ഞ ആസ്യരന്ധ്രങ്ങൾ മരുസസ്യങ്ങളിൽ (ഉദാ: അരളി) ജലനഷ്ടം കുറയ്ക്കുന്നു."
+        },
+        {
+          "en": "Salt glands are an adaptation of halophytes (mangroves).",
+          "ml": "ലവണഗ്രന്ഥികൾ ലവണസസ്യങ്ങളുടെ (കണ്ടൽ) അനുകൂലനമാണ്."
+        }
+      ],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "120-2025-M-A-051",
+      "number": 51,
+      "topic": "Science – Botany (Plant Morphology)",
+      "question_ml": "Which among the following is correct regarding potato tuber?",
+      "question_tr_ml": "ഉരുളക്കിഴങ്ങിനെ സംബന്ധിച്ച് താഴെ പറയുന്നവയിൽ ശരിയായത് ഏത്?",
+      "options": {
+        "A": "Stem tuber",
+        "B": "Root tuber",
+        "C": "Bulbil",
+        "D": "Corm"
+      },
+      "answer": "A",
+      "deleted": false,
+      "explanation": {
+        "en": "Potato is a modified underground stem (stem tuber): its 'eyes' are nodes bearing buds, which a root never has.",
+        "ml": "ഉരുളക്കിഴങ്ങ് രൂപാന്തരം പ്രാപിച്ച ഭൂകാണ്ഡമാണ് (stem tuber). അതിലെ 'കണ്ണുകൾ' മുകുളങ്ങളുള്ള പർവ്വങ്ങളാണ് (nodes); വേരിൽ ഇവ ഉണ്ടാകില്ല."
+      },
+      "facts": [
+        {
+          "en": "Sweet potato and dahlia have root tubers.",
+          "ml": "മധുരക്കിഴങ്ങ്, ഡാലിയ എന്നിവയിൽ കിഴങ്ങ് വേരാണ് (root tuber)."
+        },
+        {
+          "en": "Bulbils are small buds that drop off and grow, e.g. in Dioscorea (yam) and Agave.",
+          "ml": "കാച്ചിൽ (Dioscorea), അഗേവ് എന്നിവയിൽ കാണുന്ന, അടർന്നുവീണ് വളരുന്ന ചെറുമുകുളങ്ങളാണ് ബൾബിലുകൾ."
+        },
+        {
+          "en": "Colocasia (chembu), Amorphophallus (chena) and Crocus have corms.",
+          "ml": "ചേമ്പ്, ചേന, ക്രോക്കസ് എന്നിവ കോം (corm) ആണ്."
+        }
+      ],
+      "memory_tip": {
+        "en": "Potato has eyes = nodes = stem.",
+        "ml": "ഉരുളക്കിഴങ്ങിന് കണ്ണ് (മുകുളം) ഉണ്ട് → കാണ്ഡം."
+      },
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "120-2025-M-A-052",
+      "number": 52,
+      "topic": "Science – Botany (Fruits)",
+      "question_ml": "The fruit type in arecanut is :",
+      "question_tr_ml": "അടയ്ക്കയുടെ (കമുക്) ഫലം ഏത് തരമാണ്?",
+      "options": {
+        "A": "Achene",
+        "B": "Capsule",
+        "C": "Drupe",
+        "D": "Follicle"
+      },
+      "answer": "C",
+      "deleted": false,
+      "explanation": {
+        "en": "Arecanut is a fibrous drupe: a fleshy-fibrous outer wall (husk) around a single hard seed, like coconut and mango.",
+        "ml": "അടയ്ക്ക നാരുള്ള ഡ്രൂപ്പ് (drupe) ആണ്: ഒറ്റ വിത്തിനെ ചുറ്റി നാരുള്ള പുറംതോട്; തേങ്ങയും മാങ്ങയും ഡ്രൂപ്പുകളാണ്."
+      },
+      "facts": [
+        {
+          "en": "Achene: a small dry one-seeded fruit that does not split, e.g. Clematis; the 'seeds' on strawberry are achenes.",
+          "ml": "അക്കീൻ: പൊട്ടാത്ത ഒറ്റവിത്തുള്ള ചെറിയ ഉണക്കഫലം; സ്ട്രോബെറിയുടെ പുറത്തുള്ള 'വിത്തുകൾ' അക്കീനുകളാണ്."
+        },
+        {
+          "en": "Capsule: a dry fruit that splits open, e.g. cotton, lady's finger (okra).",
+          "ml": "കാപ്സ്യൂൾ: പൊട്ടിത്തുറക്കുന്ന ഉണക്കഫലം, ഉദാ. പരുത്തി, വെണ്ട."
+        },
+        {
+          "en": "Follicle: dry fruit splitting along one side, e.g. Calotropis (erukku).",
+          "ml": "ഫോളിക്കിൾ: ഒരു വശത്തുകൂടി മാത്രം പൊട്ടുന്ന ഉണക്കഫലം, ഉദാ. എരുക്ക്."
+        }
+      ],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "120-2025-M-A-053",
+      "number": 53,
+      "topic": "Science – Botany (Plant Anatomy)",
+      "question_ml": "Which among the following is not correct regarding secondary growth in dicot root?",
+      "question_tr_ml": "ദ്വിബീജപത്ര സസ്യങ്ങളുടെ വേരിലെ ദ്വിതീയ വളർച്ചയെ സംബന്ധിച്ച് ശരിയല്ലാത്തത് ഏത്?",
+      "options": {
+        "A": "Cambial ring is completely secondary in origin",
+        "B": "The cambial ring is wavy initially",
+        "C": "Lenticels are not very prominent",
+        "D": "Periderm originates from cortical cells"
+      },
+      "answer": "D",
+      "deleted": false,
+      "explanation": {
+        "en": "In a dicot root the cork cambium (phellogen) that forms the periderm arises from the pericycle, not from the cortex. So D is wrong. (In dicot stems the cork cambium usually arises in the cortex.)",
+        "ml": "ദ്വിബീജപത്ര വേരിൽ പെരിഡേം ഉണ്ടാക്കുന്ന കോർക്ക് കാമ്പിയം (ഫെല്ലോജൻ) പെരിസൈക്കിളിൽ നിന്നാണ് ഉണ്ടാകുന്നത്, കോർട്ടെക്സിൽ നിന്നല്ല. അതിനാൽ D തെറ്റാണ്. (കാണ്ഡത്തിൽ സാധാരണ കോർട്ടെക്സിൽ നിന്നാണ്.)"
+      },
+      "facts": [
+        {
+          "en": "Root vascular cambium forms from conjunctive parenchyma below phloem and pericycle opposite protoxylem, so it is entirely secondary in origin.",
+          "ml": "വേരിലെ വാസ്കുലാർ കാമ്പിയം ഫ്ലോയത്തിനടിയിലെ കൺജങ്റ്റീവ് പാരൻകൈമയിൽ നിന്നും പ്രോട്ടോസൈലത്തിനെതിരെയുള്ള പെരിസൈക്കിളിൽ നിന്നും രൂപപ്പെടുന്നു; അതിനാൽ പൂർണ്ണമായും ദ്വിതീയ ഉത്ഭവം."
+        },
+        {
+          "en": "The cambial ring is wavy at first and becomes circular later.",
+          "ml": "കാമ്പിയം വലയം ആദ്യം തരംഗരൂപത്തിലാണ്; പിന്നീട് വൃത്താകൃതിയാകുന്നു."
+        }
+      ],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "120-2025-M-A-054",
+      "number": 54,
+      "topic": "Science – Botany (Plant Hormones)",
+      "question_ml": "Which among the following hormone can destroy weeds?",
+      "question_tr_ml": "താഴെ പറയുന്നവയിൽ കളകളെ നശിപ്പിക്കാൻ കഴിയുന്ന ഹോർമോൺ ഏത്?",
+      "options": {
+        "A": "Ethylene",
+        "B": "2,4-D",
+        "C": "Abscisic acid",
+        "D": "Gibberellins"
+      },
+      "answer": "B",
+      "deleted": false,
+      "explanation": {
+        "en": "2,4-D (2,4-dichlorophenoxyacetic acid) is a synthetic auxin used as a selective weedicide: it kills broad-leaved (dicot) weeds without harming cereal crops.",
+        "ml": "2,4-D (2,4-ഡൈക്ലോറോഫിനോക്സി അസറ്റിക് ആസിഡ്) കൃത്രിമ ഓക്സിൻ ആണ്; ധാന്യവിളകളെ ബാധിക്കാതെ വീതിയുള്ള ഇലകളുള്ള (ദ്വിബീജപത്ര) കളകളെ നശിപ്പിക്കുന്ന കളനാശിനിയായി ഉപയോഗിക്കുന്നു."
+      },
+      "facts": [
+        {
+          "en": "Ethylene is a gaseous hormone that ripens fruits.",
+          "ml": "ഫലങ്ങൾ പഴുപ്പിക്കുന്ന വാതക ഹോർമോണാണ് എഥിലീൻ."
+        },
+        {
+          "en": "Abscisic acid is the 'stress hormone'; it closes stomata and causes dormancy.",
+          "ml": "അബ്സിസിക് ആസിഡ് 'സ്ട്രെസ് ഹോർമോൺ' ആണ്; ആസ്യരന്ധ്രങ്ങൾ അടയ്ക്കുകയും സുഷുപ്തി ഉണ്ടാക്കുകയും ചെയ്യുന്നു."
+        },
+        {
+          "en": "Gibberellins cause stem elongation and bolting.",
+          "ml": "ഗിബ്ബറെല്ലിനുകൾ കാണ്ഡം നീളുന്നതിനും ബോൾട്ടിങ്ങിനും കാരണമാകുന്നു."
+        }
+      ],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "120-2025-M-A-055",
+      "number": 55,
+      "topic": "Science – Botany (Photosynthesis)",
+      "question_ml": "Which is the final electron donor in non-cyclic photophosphorylation?",
+      "question_tr_ml": "അചാക്രിക ഫോട്ടോഫോസ്ഫോറിലേഷനിലെ ആത്യന്തിക ഇലക്ട്രോൺ ദാതാവ് ഏത്?",
+      "options": {
+        "A": "Water",
+        "B": "ATP",
+        "C": "Cytochrome",
+        "D": "Ferredoxin"
+      },
+      "answer": "A",
+      "deleted": false,
+      "explanation": {
+        "en": "In non-cyclic photophosphorylation, water is split (photolysis) at Photosystem II and supplies the electrons; NADP⁺ is the final electron acceptor.",
+        "ml": "അചാക്രിക ഫോട്ടോഫോസ്ഫോറിലേഷനിൽ ഫോട്ടോസിസ്റ്റം II-ൽ ജലം വിഘടിച്ച് (ഫോട്ടോലിസിസ്) ഇലക്ട്രോണുകൾ നൽകുന്നു; ആത്യന്തിക ഇലക്ട്രോൺ സ്വീകർത്താവ് NADP⁺ ആണ്."
+      },
+      "facts": [
+        {
+          "en": "Ferredoxin passes electrons from PS I towards NADP⁺; it is a carrier, not the source.",
+          "ml": "ഫെറിഡോക്സിൻ PS I-ൽ നിന്ന് NADP⁺-ലേക്ക് ഇലക്ട്രോൺ കൈമാറുന്ന വാഹകം മാത്രമാണ്."
+        },
+        {
+          "en": "Cytochromes (b6f complex) are carriers between PS II and PS I.",
+          "ml": "സൈറ്റോക്രോമുകൾ (b6f) PS II-നും PS I-നും ഇടയിലെ വാഹകങ്ങളാണ്."
+        }
+      ],
+      "memory_tip": {
+        "en": "Non-cyclic: Water in, NADPH and O₂ out.",
+        "ml": "അചാക്രികം: ജലം ദാതാവ്, NADP⁺ സ്വീകർത്താവ്, O₂ പുറത്ത്."
+      },
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "120-2025-M-A-056",
+      "number": 56,
+      "topic": "Science – Botany (Transport in Plants)",
+      "question_ml": "Find out the major drawback of transpiration pull theory from the following :",
+      "question_tr_ml": "സ്വേദനവലി (transpiration pull) സിദ്ധാന്തത്തിന്റെ പ്രധാന പോരായ്മ താഴെ പറയുന്നവയിൽ നിന്ന് കണ്ടെത്തുക.",
+      "options": {
+        "A": "It fails to explain the cohesion and adhesion of water molecules",
+        "B": "It fails to explain the role of stomata",
+        "C": "It could not explain how plants handle cavitation",
+        "D": "Mineral absorption mechanism is not explained"
+      },
+      "answer": "C",
+      "deleted": false,
+      "explanation": {
+        "en": "The cohesion–tension (transpiration pull) theory needs an unbroken water column. Under high tension air bubbles form (cavitation) and break the column; the theory does not explain well how plants overcome this.",
+        "ml": "കൊഹിഷൻ–ടെൻഷൻ (സ്വേദനവലി) സിദ്ധാന്തത്തിന് മുറിയാത്ത ജലസ്തംഭം ആവശ്യമാണ്. ഉയർന്ന വലിവിൽ വായുകുമിളകൾ ഉണ്ടായി (cavitation) സ്തംഭം മുറിയുന്നു; സസ്യങ്ങൾ ഇതിനെ എങ്ങനെ മറികടക്കുന്നു എന്ന് സിദ്ധാന്തം വ്യക്തമാക്കുന്നില്ല."
+      },
+      "facts": [
+        {
+          "en": "Cohesion and adhesion are the very basis of the theory, so A is not a drawback.",
+          "ml": "കൊഹിഷനും അഡ്ഹിഷനുമാണ് സിദ്ധാന്തത്തിന്റെ അടിസ്ഥാനം; അതിനാൽ A പോരായ്മയല്ല."
+        },
+        {
+          "en": "The theory was proposed by Dixon and Joly (1894).",
+          "ml": "ഡിക്സണും ജോളിയും (1894) ആണ് ഈ സിദ്ധാന്തം അവതരിപ്പിച്ചത്."
+        }
+      ],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "120-2025-M-A-057",
+      "number": 57,
+      "topic": "Science – Botany (Economic Botany)",
+      "question_ml": "Edible palm oil is obtained from ___________ part of the oil palm fruit.",
+      "question_tr_ml": "എണ്ണപ്പനയുടെ ഫലത്തിന്റെ ________ ഭാഗത്തുനിന്നാണ് ഭക്ഷ്യയോഗ്യമായ പാമോയിൽ ലഭിക്കുന്നത്.",
+      "options": {
+        "A": "Endocarp",
+        "B": "Epicarp",
+        "C": "Endosperm",
+        "D": "Mesocarp"
+      },
+      "answer": "D",
+      "deleted": false,
+      "explanation": {
+        "en": "Palm oil is pressed from the fleshy mesocarp of the oil palm (Elaeis guineensis) fruit.",
+        "ml": "എണ്ണപ്പനയുടെ (Elaeis guineensis) ഫലത്തിലെ മാംസളമായ മീസോകാർപ്പിൽ നിന്നാണ് പാമോയിൽ എടുക്കുന്നത്."
+      },
+      "facts": [
+        {
+          "en": "Palm kernel oil comes from the endosperm (kernel) of the same fruit.",
+          "ml": "അതേ ഫലത്തിന്റെ എൻഡോസ്പേമിൽ (കുരു) നിന്നാണ് പാം കേർണൽ ഓയിൽ."
+        },
+        {
+          "en": "Coconut oil comes from the endosperm (copra) of coconut.",
+          "ml": "വെളിച്ചെണ്ണ ലഭിക്കുന്നത് തേങ്ങയുടെ എൻഡോസ്പേമിൽ (കൊപ്ര) നിന്നാണ്."
+        },
+        {
+          "en": "Coir comes from the mesocarp of coconut.",
+          "ml": "ചകിരി തേങ്ങയുടെ മീസോകാർപ്പാണ്."
+        }
+      ],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "120-2025-M-A-058",
+      "number": 58,
+      "topic": "Science – Botany (Economic Botany)",
+      "question_ml": "Find out the wrong statement regarding hemp :",
+      "question_tr_ml": "ചണത്തെ (hemp) സംബന്ധിച്ച തെറ്റായ പ്രസ്താവന കണ്ടെത്തുക.",
+      "options": {
+        "A": "Hemp is obtained from bast fibers",
+        "B": "Sun hemp is Crotalaria juncea",
+        "C": "Hemp is obtained from the seed of Corchorus capsularis",
+        "D": "The botanical name of hemp is Cannabis sativa"
+      },
+      "answer": "C",
+      "deleted": false,
+      "explanation": {
+        "en": "Corchorus capsularis is jute, and jute fibre comes from the stem (bast), not the seed. So C is wrong.",
+        "ml": "Corchorus capsularis ചണച്ചെടിയാണ് (jute); അതിന്റെ നാര് കാണ്ഡത്തിൽ (ബാസ്റ്റ്) നിന്നാണ്, വിത്തിൽ നിന്നല്ല. അതിനാൽ C തെറ്റാണ്."
+      },
+      "facts": [
+        {
+          "en": "Hemp (Cannabis sativa) fibre is a bast fibre from the stem phloem.",
+          "ml": "ഹെംപ് (Cannabis sativa) നാര് കാണ്ഡത്തിലെ ഫ്ലോയത്തിൽ നിന്നുള്ള ബാസ്റ്റ് നാരാണ്."
+        },
+        {
+          "en": "Sunn hemp is Crotalaria juncea, a legume grown for fibre and green manure.",
+          "ml": "സൺ ഹെംപ് Crotalaria juncea ആണ്; നാരിനും പച്ചിലവളത്തിനും വളർത്തുന്ന പയറുവർഗ്ഗസസ്യം."
+        },
+        {
+          "en": "Cotton is the fibre obtained from seeds (seed hairs).",
+          "ml": "വിത്തിൽ നിന്ന് (വിത്തുരോമം) ലഭിക്കുന്ന നാരാണ് പരുത്തി."
+        }
+      ],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "120-2025-M-A-059",
+      "number": 59,
+      "topic": "Science – Environment (Pollution)",
+      "question_ml": "A rain is considered as acid rain when the pH is less than :",
+      "question_tr_ml": "pH എത്രയിൽ കുറവായാലാണ് മഴയെ അമ്ലമഴയായി കണക്കാക്കുന്നത്?",
+      "options": {
+        "A": "5.6",
+        "B": "6.2",
+        "C": "7.0",
+        "D": "6.0"
+      },
+      "answer": "A",
+      "deleted": false,
+      "explanation": {
+        "en": "Normal rain is slightly acidic (pH about 5.6) because CO₂ dissolves in it to form carbonic acid. Rain with pH below 5.6 is called acid rain.",
+        "ml": "അന്തരീക്ഷത്തിലെ CO₂ ലയിച്ച് കാർബോണിക് ആസിഡ് ഉണ്ടാകുന്നതിനാൽ സാധാരണ മഴയ്ക്ക് pH ഏകദേശം 5.6 ആണ്. pH 5.6-ൽ കുറഞ്ഞ മഴയാണ് അമ്ലമഴ."
+      },
+      "facts": [
+        {
+          "en": "Acid rain is caused mainly by oxides of sulphur and nitrogen (SO₂, NO₂).",
+          "ml": "സൾഫറിന്റെയും നൈട്രജന്റെയും ഓക്സൈഡുകളാണ് (SO₂, NO₂) അമ്ലമഴയ്ക്ക് പ്രധാന കാരണം."
+        },
+        {
+          "en": "pH 7.0 is neutral (pure water at 25 °C).",
+          "ml": "pH 7.0 നിർവീര്യമാണ് (25 °C-ലെ ശുദ്ധജലം)."
+        }
+      ],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "120-2025-M-A-060",
+      "number": 60,
+      "topic": "Science – Environment (Conservation)",
+      "question_ml": "Which among the following is/are correct?",
+      "question_tr_ml": "താഴെ പറയുന്നവയിൽ ശരിയായത്/ശരിയായവ ഏത്?",
+      "statements": [
+        "(i) Olive ridley sea turtles are conserved in Gahirmatha Marine Wildlife Sanctuary",
+        "(ii) First marine national park in India is located at Gulf of Kutch, Gujarat",
+        "(iii) Jim Corbett national park is the first national park in India",
+        "(iv) African cheetahs were recently introduced in Kaziranga national park"
+      ],
+      "options": {
+        "A": "All of the above (i), (ii), (iii), (iv)",
+        "B": "Only (i) and (ii)",
+        "C": "Only (iii)",
+        "D": "(i), (ii) and (iii)"
+      },
+      "answer": "D",
+      "deleted": false,
+      "explanation": {
+        "en": "(i), (ii) and (iii) are correct. (iv) is wrong: the cheetahs from Namibia and South Africa (2022–23) were released in Kuno National Park, Madhya Pradesh, not Kaziranga.",
+        "ml": "(i), (ii), (iii) ശരി. (iv) തെറ്റ്: നമീബിയയിൽ നിന്നും ദക്ഷിണാഫ്രിക്കയിൽ നിന്നും കൊണ്ടുവന്ന ചീറ്റകളെ (2022–23) വിട്ടത് മധ്യപ്രദേശിലെ കുനോ ദേശീയോദ്യാനത്തിലാണ്, കാസിരംഗയിലല്ല."
+      },
+      "facts": [
+        {
+          "en": "Gahirmatha (Odisha) is the world's largest mass-nesting (arribada) site of olive ridley turtles.",
+          "ml": "ഒലിവ് റിഡ്ലി കടലാമകളുടെ ഏറ്റവും വലിയ കൂട്ടമുട്ടയിടൽ കേന്ദ്രമാണ് ഒഡീഷയിലെ ഗഹിർമാത."
+        },
+        {
+          "en": "Marine National Park, Gulf of Kutch (Gujarat), 1980/1982, is India's first marine national park.",
+          "ml": "ഇന്ത്യയിലെ ആദ്യ സമുദ്ര ദേശീയോദ്യാനം ഗുജറാത്തിലെ കച്ച് ഉൾക്കടലിലാണ് (1980/82)."
+        },
+        {
+          "en": "Jim Corbett NP (Uttarakhand) was set up in 1936 as Hailey National Park, India's first.",
+          "ml": "ഇന്ത്യയിലെ ആദ്യ ദേശീയോദ്യാനമായ ജിം കോർബറ്റ് (ഉത്തരാഖണ്ഡ്) 1936-ൽ ഹെയ്‌ലി ദേശീയോദ്യാനം എന്ന പേരിൽ സ്ഥാപിച്ചു."
+        },
+        {
+          "en": "Kaziranga (Assam) is famous for the one-horned rhinoceros.",
+          "ml": "ഒറ്റക്കൊമ്പൻ കാണ്ടാമൃഗത്തിന് പ്രശസ്തമാണ് അസമിലെ കാസിരംഗ."
+        }
+      ],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "120-2025-M-A-061",
+      "number": 61,
+      "topic": "Science – Environment (Conservation)",
+      "question_ml": "Choose the incorrect statement :",
+      "question_tr_ml": "തെറ്റായ പ്രസ്താവന തിരഞ്ഞെടുക്കുക.",
+      "options": {
+        "A": "The concept of biodiversity hotspots was developed by Norman Myers",
+        "B": "The Great Banyan is a banyan tree (Ficus benghalensis) is conserved in Acharya Jagadish Chandra Bose Indian Botanic Garden, Kolkata",
+        "C": "The botanical garden in Kerala is famous for aquatic plant conservation is Malabar Botanical Garden and Institute for Plant Sciences",
+        "D": "Nilgiri Tahr is conserved in Aaralam wildlife sanctuary"
+      },
+      "answer": "D",
+      "deleted": false,
+      "explanation": {
+        "en": "The Nilgiri tahr is protected mainly in Eravikulam National Park (Idukki), not Aralam. Aralam Wildlife Sanctuary (Kannur) is not a tahr habitat.",
+        "ml": "വരയാട് (നീലഗിരി താർ) സംരക്ഷിക്കപ്പെടുന്നത് പ്രധാനമായും ഇടുക്കിയിലെ ഇരവികുളം ദേശീയോദ്യാനത്തിലാണ്, ആറളത്തല്ല. കണ്ണൂരിലെ ആറളം വന്യജീവി സങ്കേതം വരയാടിന്റെ ആവാസകേന്ദ്രമല്ല."
+      },
+      "facts": [
+        {
+          "en": "Norman Myers proposed the biodiversity hotspot concept in 1988.",
+          "ml": "1988-ൽ നോർമൻ മയേഴ്സാണ് ജൈവവൈവിധ്യ ഹോട്ട്‌സ്പോട്ട് ആശയം അവതരിപ്പിച്ചത്."
+        },
+        {
+          "en": "The Great Banyan, one of the widest trees in the world, is in the AJC Bose Indian Botanic Garden, Howrah (near Kolkata).",
+          "ml": "ലോകത്തിലെ ഏറ്റവും പടർന്ന മരങ്ങളിലൊന്നായ ഗ്രേറ്റ് ബനിയൻ കൊൽക്കത്തയ്ക്കടുത്ത് ഹൗറയിലെ ആചാര്യ ജഗദീഷ് ചന്ദ്രബോസ് ഇന്ത്യൻ ബൊട്ടാണിക് ഗാർഡനിലാണ്."
+        },
+        {
+          "en": "Malabar Botanical Garden (Olavanna, Kozhikode) is known for its aquatic plant collection.",
+          "ml": "കോഴിക്കോട് ഒളവണ്ണയിലെ മലബാർ ബൊട്ടാണിക്കൽ ഗാർഡൻ ജലസസ്യ ശേഖരത്തിന് പ്രശസ്തമാണ്."
+        }
+      ],
+      "memory_tip": {
+        "en": "Tahr → Eravikulam (Rajamala).",
+        "ml": "വരയാട് → ഇരവികുളം (രാജമല)."
+      },
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "120-2025-M-A-062",
+      "number": 62,
+      "topic": "Science – Environment (Pollution)",
+      "question_ml": "Choose the correct statement from the following :",
+      "question_tr_ml": "താഴെ പറയുന്നവയിൽ നിന്ന് ശരിയായ പ്രസ്താവന തിരഞ്ഞെടുക്കുക.",
+      "statements": [
+        "(i) Noise above 65 decibels (dB) is considered as noise pollution",
+        "(ii) Bromine can cause depletion of ozone layer",
+        "(iii) CFCs can cause ozone layer depletion",
+        "(iv) Deepwater Horizon oil spill, largest marine oil spill occurred in the Gulf of Mexico"
+      ],
+      "options": {
+        "A": "Only (iii) and (iv) correct",
+        "B": "All are correct (i), (ii), (iii) and (iv)",
+        "C": "Only (i), (iii) and (iv) are correct",
+        "D": "Only (iii) is correct"
+      },
+      "answer": "B",
+      "deleted": false,
+      "explanation": {
+        "en": "All four are accepted as correct: WHO treats noise above 65 dB as noise pollution; bromine (from halons, methyl bromide) and chlorine (from CFCs) both destroy ozone; the Deepwater Horizon spill (2010, Gulf of Mexico) is the largest accidental marine oil spill.",
+        "ml": "നാലും ശരി: 65 dB-ൽ കൂടിയ ശബ്ദം ശബ്ദമലിനീകരണമായി (WHO) കണക്കാക്കുന്നു; ഹാലോണുകളിലെയും മീഥൈൽ ബ്രോമൈഡിലെയും ബ്രോമിനും CFC-യിലെ ക്ലോറിനും ഓസോൺ നശിപ്പിക്കുന്നു; 2010-ലെ ഡീപ്‌വാട്ടർ ഹൊറൈസൺ (മെക്സിക്കോ ഉൾക്കടൽ) ഏറ്റവും വലിയ ആകസ്മിക സമുദ്ര എണ്ണച്ചോർച്ചയാണ്."
+      },
+      "facts": [
+        {
+          "en": "Per atom, bromine destroys ozone far more effectively than chlorine.",
+          "ml": "ഓരോ ആറ്റത്തിനും കണക്കാക്കിയാൽ ക്ലോറിനെക്കാൾ വളരെ കൂടുതൽ ഓസോൺ നശിപ്പിക്കുന്നത് ബ്രോമിനാണ്."
+        },
+        {
+          "en": "The Montreal Protocol (1987) phases out ozone-depleting substances.",
+          "ml": "ഓസോൺ നശിപ്പിക്കുന്ന വസ്തുക്കൾ നിർത്തലാക്കാനുള്ള ഉടമ്പടിയാണ് മോൺട്രിയൽ പ്രോട്ടോക്കോൾ (1987)."
+        }
+      ],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "120-2025-M-A-063",
+      "number": 63,
+      "topic": "Science – Zoology (Human Physiology)",
+      "question_ml": "Angina pectoris means :",
+      "question_tr_ml": "ആൻജൈന പെക്ടോറിസ് എന്നാൽ :",
+      "options": {
+        "A": "Interference with the blood supply to the brain",
+        "B": "The volume of water retained in the vascular system regulated by hormones",
+        "C": "Chest pain occurs in the heart and often also in the left arm and shoulder",
+        "D": "The volume of blood pumped by each ventricle per minute"
+      },
+      "answer": "C",
+      "deleted": false,
+      "explanation": {
+        "en": "Angina pectoris is chest pain caused when the heart muscle gets too little oxygen (reduced coronary blood flow); the pain often spreads to the left arm and shoulder.",
+        "ml": "ഹൃദയപേശികൾക്ക് ആവശ്യത്തിന് ഓക്സിജൻ (കൊറോണറി രക്തപ്രവാഹം) ലഭിക്കാത്തപ്പോഴുണ്ടാകുന്ന നെഞ്ചുവേദനയാണ് ആൻജൈന പെക്ടോറിസ്; വേദന പലപ്പോഴും ഇടതുകൈയിലേക്കും തോളിലേക്കും പടരും."
+      },
+      "facts": [
+        {
+          "en": "Interrupted blood supply to the brain causes a stroke.",
+          "ml": "തലച്ചോറിലേക്കുള്ള രക്തപ്രവാഹം തടസ്സപ്പെടുന്നതാണ് സ്ട്രോക്ക് (പക്ഷാഘാതം)."
+        },
+        {
+          "en": "Blood pumped by each ventricle per minute is the cardiac output (about 5 L/min).",
+          "ml": "ഓരോ വെൻട്രിക്കിളും ഒരു മിനിറ്റിൽ പമ്പ് ചെയ്യുന്ന രക്തമാണ് കാർഡിയാക് ഔട്ട്പുട്ട് (ഏകദേശം 5 ലിറ്റർ/മിനിറ്റ്)."
+        }
+      ],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "120-2025-M-A-064",
+      "number": 64,
+      "topic": "Science – Zoology (Blood)",
+      "question_ml": "Which of the following clotting factor known as factor IV?",
+      "question_tr_ml": "ഫാക്ടർ IV എന്നറിയപ്പെടുന്ന രക്തം കട്ടപിടിക്കൽ ഘടകം ഏത്?",
+      "options": {
+        "A": "Prothrombin",
+        "B": "Hageman factor",
+        "C": "Calcium",
+        "D": "Fletcher factor"
+      },
+      "answer": "C",
+      "deleted": false,
+      "explanation": {
+        "en": "Factor IV is calcium ions (Ca²⁺), needed at several steps of blood clotting.",
+        "ml": "ഫാക്ടർ IV കാൽസ്യം അയോൺ (Ca²⁺) ആണ്; രക്തം കട്ടപിടിക്കലിന്റെ പല ഘട്ടങ്ങളിലും ഇത് ആവശ്യമാണ്."
+      },
+      "facts": [
+        {
+          "en": "Factor I = fibrinogen, Factor II = prothrombin, Factor III = thromboplastin (tissue factor).",
+          "ml": "ഫാക്ടർ I = ഫൈബ്രിനോജൻ, II = പ്രോത്രോംബിൻ, III = ത്രോംബോപ്ലാസ്റ്റിൻ (ടിഷ്യു ഫാക്ടർ)."
+        },
+        {
+          "en": "Hageman factor is Factor XII.",
+          "ml": "ഹേഗ്മാൻ ഫാക്ടർ ഫാക്ടർ XII ആണ്."
+        },
+        {
+          "en": "Fletcher factor is prekallikrein, with no Roman numeral.",
+          "ml": "ഫ്ലെച്ചർ ഫാക്ടർ പ്രീകാലിക്രിൻ ആണ്; ഇതിന് റോമൻ സംഖ്യ ഇല്ല."
+        }
+      ],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "120-2025-M-A-065",
+      "number": 65,
+      "topic": "Science – Zoology (Respiration)",
+      "question_ml": "A shift of oxygen hemoglobin dissociation curve to the right in response to increased blood carbondioxide and hydrogen ions are known as :",
+      "question_tr_ml": "രക്തത്തിലെ കാർബൺ ഡൈ ഓക്സൈഡും ഹൈഡ്രജൻ അയോണുകളും കൂടുമ്പോൾ ഓക്സിജൻ–ഹീമോഗ്ലോബിൻ വിയോജന വക്രം വലത്തോട്ട് മാറുന്നത് എന്ത് പേരിൽ അറിയപ്പെടുന്നു?",
+      "options": {
+        "A": "Bohr effect",
+        "B": "Buffer effect",
+        "C": "Phosphate effect",
+        "D": "Shift effect"
+      },
+      "answer": "A",
+      "deleted": false,
+      "explanation": {
+        "en": "The Bohr effect: more CO₂ and H⁺ (lower pH) reduce haemoglobin's affinity for O₂, shifting the curve right so that more O₂ is released to active tissues.",
+        "ml": "ബോർ പ്രഭാവം: CO₂-ഉം H⁺-ഉം കൂടുമ്പോൾ (pH കുറയുമ്പോൾ) ഹീമോഗ്ലോബിന് O₂-നോടുള്ള ആകർഷണം കുറയുന്നു; വക്രം വലത്തോട്ട് മാറി കലകൾക്ക് കൂടുതൽ O₂ ലഭിക്കുന്നു."
+      },
+      "facts": [
+        {
+          "en": "The Haldane effect is the reverse: oxygenation of blood helps release CO₂ in the lungs.",
+          "ml": "ഹാൽഡേൻ പ്രഭാവം തിരിച്ചാണ്: ശ്വാസകോശത്തിൽ O₂ ചേരുമ്പോൾ CO₂ പുറത്തുവിടാൻ സഹായിക്കുന്നു."
+        },
+        {
+          "en": "Higher temperature and 2,3-BPG also shift the curve to the right.",
+          "ml": "താപനിലയും 2,3-BPG-യും കൂടുമ്പോഴും വക്രം വലത്തോട്ട് മാറും."
+        }
+      ],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "120-2025-M-A-066",
+      "number": 66,
+      "topic": "Science – Zoology (Muscles)",
+      "question_ml": "The portion of myofibril that lies between two successive 'Z' disc is called :",
+      "question_tr_ml": "തുടർച്ചയായ രണ്ട് 'Z' ഡിസ്കുകൾക്കിടയിലുള്ള മയോഫൈബ്രിലിന്റെ ഭാഗം അറിയപ്പെടുന്നത് :",
+      "options": {
+        "A": "Sarcolemma",
+        "B": "Sarcomere",
+        "C": "H-zone",
+        "D": "Actomere"
+      },
+      "answer": "B",
+      "deleted": false,
+      "explanation": {
+        "en": "The sarcomere, the functional unit of muscle contraction, is the part of a myofibril between two successive Z-lines.",
+        "ml": "പേശീസങ്കോചത്തിന്റെ പ്രവർത്തന ഏകകമായ സാർക്കോമിയർ രണ്ട് Z-രേഖകൾക്കിടയിലുള്ള മയോഫൈബ്രിൽ ഭാഗമാണ്."
+      },
+      "facts": [
+        {
+          "en": "Sarcolemma is the plasma membrane of a muscle fibre.",
+          "ml": "പേശീതന്തുവിന്റെ പ്ലാസ്മാസ്തരമാണ് സാർക്കോലെമ്മ."
+        },
+        {
+          "en": "The H-zone is the central part of the A-band with only thick (myosin) filaments; it shortens during contraction.",
+          "ml": "A-ബാൻഡിന്റെ മധ്യത്തിൽ മയോസിൻ മാത്രമുള്ള ഭാഗമാണ് H-സോൺ; സങ്കോചസമയത്ത് ഇത് ചുരുങ്ങും."
+        }
+      ],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "120-2025-M-A-067",
+      "number": 67,
+      "topic": "Science – Zoology (Hormones)",
+      "question_ml": "Relaxin is secreted by :",
+      "question_tr_ml": "റിലാക്സിൻ സ്രവിക്കുന്നത് :",
+      "options": {
+        "A": "Pituitary gland",
+        "B": "Pineal gland",
+        "C": "Thyroid gland",
+        "D": "None of these"
+      },
+      "answer": "D",
+      "deleted": false,
+      "explanation": {
+        "en": "Relaxin is secreted by the corpus luteum of the ovary and the placenta in late pregnancy; it relaxes the pubic symphysis and softens the cervix for childbirth. None of the listed glands make it.",
+        "ml": "അണ്ഡാശയത്തിലെ കോർപ്പസ് ല്യൂട്ടിയവും ഗർഭത്തിന്റെ അവസാനഘട്ടത്തിൽ പ്ലാസന്റയുമാണ് റിലാക്സിൻ സ്രവിക്കുന്നത്; പ്രസവത്തിനായി പ്യൂബിക് സിംഫിസിസ് അയയ്ക്കുകയും സെർവിക്സ് മൃദുവാക്കുകയും ചെയ്യുന്നു. നൽകിയ ഗ്രന്ഥികളൊന്നുമല്ല."
+      },
+      "facts": [
+        {
+          "en": "Pineal gland secretes melatonin.",
+          "ml": "പീനിയൽ ഗ്രന്ഥി മെലാടോണിൻ സ്രവിക്കുന്നു."
+        },
+        {
+          "en": "Thyroid secretes thyroxine (T₄), T₃ and calcitonin.",
+          "ml": "തൈറോയ്ഡ് തൈറോക്സിൻ (T₄), T₃, കാൽസിടോണിൻ എന്നിവ സ്രവിക്കുന്നു."
+        }
+      ],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "120-2025-M-A-068",
+      "number": 68,
+      "topic": "Science – Zoology (Immunity)",
+      "question_ml": "Most abundant immunoglobulin in human plasma is :",
+      "question_tr_ml": "മനുഷ്യ പ്ലാസ്മയിൽ ഏറ്റവും കൂടുതലുള്ള ഇമ്മ്യൂണോഗ്ലോബുലിൻ ഏത്?",
+      "options": {
+        "A": "IgG",
+        "B": "IgM",
+        "C": "IgE",
+        "D": "IgA"
+      },
+      "answer": "A",
+      "deleted": false,
+      "explanation": {
+        "en": "IgG is about 75–80% of plasma antibodies; it is also the only antibody that crosses the placenta.",
+        "ml": "പ്ലാസ്മയിലെ ആന്റിബോഡികളുടെ ഏകദേശം 75–80% IgG ആണ്; പ്ലാസന്റ കടക്കുന്ന ഏക ആന്റിബോഡിയും ഇതാണ്."
+      },
+      "facts": [
+        {
+          "en": "IgM is the largest (pentamer) and the first antibody made in an infection.",
+          "ml": "ഏറ്റവും വലുത് (പെന്റാമർ) IgM ആണ്; അണുബാധയിൽ ആദ്യം ഉണ്ടാകുന്നതും ഇതാണ്."
+        },
+        {
+          "en": "IgA is the main antibody in secretions such as colostrum, tears and saliva.",
+          "ml": "കൊളസ്ട്രം, കണ്ണീർ, ഉമിനീർ തുടങ്ങിയ സ്രവങ്ങളിലെ പ്രധാന ആന്റിബോഡി IgA ആണ്."
+        },
+        {
+          "en": "IgE is involved in allergy and acts on mast cells.",
+          "ml": "അലർജിയിൽ പങ്കുവഹിക്കുന്നത് IgE ആണ്; മാസ്റ്റ് കോശങ്ങളിൽ പ്രവർത്തിക്കുന്നു."
+        }
+      ],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "120-2025-M-A-069",
+      "number": 69,
+      "topic": "Science – Zoology (Circulation)",
+      "question_ml": "Which of the following statements are correct?",
+      "question_tr_ml": "താഴെ പറയുന്ന പ്രസ്താവനകളിൽ ശരിയായവ ഏവ?",
+      "statements": [
+        "(i) The 'T' wave on the ECG corresponds to the repolarisation of the ventricles",
+        "(ii) The AV node provides the only pathway for conduction of the depolarisation from atria to the ventricles",
+        "(iii) The second peak QRS in ECG, is produced by ventricular repolarisation",
+        "(iv) Baroreceptors located in the arch of aorta detects changes in arterial blood pressure"
+      ],
+      "options": {
+        "A": "All of the above",
+        "B": "Only (i), (ii) and (iv)",
+        "C": "Only (iii) is correct",
+        "D": "Only (ii) and (iv)"
+      },
+      "answer": "B",
+      "deleted": false,
+      "explanation": {
+        "en": "(iii) is wrong: the QRS complex represents ventricular depolarisation, not repolarisation. (i), (ii) and (iv) are correct.",
+        "ml": "(iii) തെറ്റാണ്: QRS കോംപ്ലക്സ് വെൻട്രിക്കിളുകളുടെ ഡീപോളറൈസേഷനെയാണ് സൂചിപ്പിക്കുന്നത്, റീപോളറൈസേഷനെയല്ല. (i), (ii), (iv) ശരി."
+      },
+      "facts": [
+        {
+          "en": "The P wave shows atrial depolarisation; the T wave shows ventricular repolarisation.",
+          "ml": "P തരംഗം ഏട്രിയൽ ഡീപോളറൈസേഷനും T തരംഗം വെൻട്രിക്കുലാർ റീപോളറൈസേഷനും സൂചിപ്പിക്കുന്നു."
+        },
+        {
+          "en": "Baroreceptors are in the aortic arch and carotid sinus.",
+          "ml": "ബാരോറിസപ്റ്ററുകൾ അയോർട്ടിക് ആർച്ചിലും കരോട്ടിഡ് സൈനസിലുമാണ്."
+        }
+      ],
+      "memory_tip": {
+        "en": "P = atria, QRS = ventricles contract (depolarise), T = ventricles relax (repolarise).",
+        "ml": "P = ഏട്രിയ, QRS = വെൻട്രിക്കിൾ ഡീപോളറൈസേഷൻ, T = വെൻട്രിക്കിൾ റീപോളറൈസേഷൻ."
+      },
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "120-2025-M-A-070",
+      "number": 70,
+      "topic": "Science – Zoology (Genetics)",
+      "question_ml": "The domains of chromatin that are not expressed are called :",
+      "question_tr_ml": "പ്രകടമാകാത്ത (പ്രവർത്തനരഹിതമായ) ക്രൊമാറ്റിൻ ഭാഗങ്ങൾ അറിയപ്പെടുന്നത് :",
+      "options": {
+        "A": "Euchromatin",
+        "B": "Nucleosome",
+        "C": "Heterochromatin",
+        "D": "Demochromatin"
+      },
+      "answer": "C",
+      "deleted": false,
+      "explanation": {
+        "en": "Heterochromatin is densely packed, darkly stained and transcriptionally inactive.",
+        "ml": "ദൃഢമായി ചുരുണ്ട്, കടുത്ത നിറം സ്വീകരിക്കുന്ന, ട്രാൻസ്ക്രിപ്ഷൻ നടക്കാത്ത ക്രൊമാറ്റിനാണ് ഹെറ്ററോക്രൊമാറ്റിൻ."
+      },
+      "facts": [
+        {
+          "en": "Euchromatin is loosely packed, lightly stained and transcriptionally active.",
+          "ml": "അയഞ്ഞ, ഇളം നിറമുള്ള, പ്രവർത്തനക്ഷമമായ ക്രൊമാറ്റിനാണ് യൂക്രൊമാറ്റിൻ."
+        },
+        {
+          "en": "A nucleosome is DNA wrapped around a histone octamer, the basic unit of chromatin.",
+          "ml": "ഹിസ്റ്റോൺ ഒക്ടാമറിനെ ചുറ്റിയ DNA ആണ് ന്യൂക്ലിയോസോം, ക്രൊമാറ്റിന്റെ അടിസ്ഥാന ഏകകം."
+        }
+      ],
+      "memory_tip": {
+        "en": "Hetero = Hidden (inactive); Eu = Expressed.",
+        "ml": "ഹെറ്ററോ = മറഞ്ഞത് (നിഷ്ക്രിയം); യൂ = പ്രവർത്തനക്ഷമം."
+      },
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "120-2025-M-A-071",
+      "number": 71,
+      "topic": "Science – Zoology (Genetics)",
+      "question_ml": "Read the following statements :",
+      "question_tr_ml": "താഴെ പറയുന്ന പ്രസ്താവനകൾ വായിക്കുക :",
+      "statements": [
+        "(i) Bacterial cell wall consist of peptidoglycan",
+        "(ii) Down syndrome is a developmental defect produced by trisomy 21",
+        "(iii) Each strand of DNA is made up of repeating sugar and phosphate units joined by hydrogen bonds",
+        "(iv) Satellite DNAs are unique to an individual"
+      ],
+      "options": {
+        "A": "All the statements are correct",
+        "B": "All the statements are wrong",
+        "C": "Only (i) is correct",
+        "D": "Only (iii) is incorrect"
+      },
+      "answer": "D",
+      "deleted": false,
+      "explanation": {
+        "en": "(iii) is wrong: in each DNA strand, sugar and phosphate units are joined by phosphodiester (covalent) bonds. Hydrogen bonds join the bases of the two strands. The other three are accepted as correct.",
+        "ml": "(iii) തെറ്റാണ്: ഓരോ DNA ഇഴയിലും ഷുഗറും ഫോസ്ഫേറ്റും ഫോസ്ഫോഡൈഎസ്റ്റർ (സഹസംയോജക) ബന്ധനം വഴിയാണ് ചേർന്നിരിക്കുന്നത്. ഹൈഡ്രജൻ ബന്ധനം രണ്ട് ഇഴകളിലെ ബേസുകളെയാണ് ചേർക്കുന്നത്. മറ്റ് മൂന്നും ശരിയായി കണക്കാക്കുന്നു."
+      },
+      "facts": [
+        {
+          "en": "Satellite DNA repeats vary greatly between individuals (polymorphism), which is the basis of DNA fingerprinting.",
+          "ml": "സാറ്റലൈറ്റ് DNA ആവർത്തനങ്ങൾ ഓരോ വ്യക്തിയിലും വ്യത്യസ്തമാണ് (പോളിമോർഫിസം); ഇതാണ് DNA ഫിംഗർപ്രിന്റിങ്ങിന്റെ അടിസ്ഥാനം."
+        },
+        {
+          "en": "Down syndrome = an extra copy of chromosome 21 (47 chromosomes).",
+          "ml": "ഡൗൺ സിൻഡ്രോം = 21-ാം ക്രോമസോമിന്റെ അധിക പകർപ്പ് (47 ക്രോമസോമുകൾ)."
+        }
+      ],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "120-2025-M-A-072",
+      "number": 72,
+      "topic": "Science – Zoology (Genetic Disorders)",
+      "question_ml": "Identify Klinefelter's syndrome :",
+      "question_tr_ml": "ക്ലൈൻഫെൽട്ടർ സിൻഡ്രോം തിരിച്ചറിയുക :",
+      "options": {
+        "A": "44A + XXY",
+        "B": "44A + XO",
+        "C": "45A + XX",
+        "D": "45A + XXY"
+      },
+      "answer": "A",
+      "deleted": false,
+      "explanation": {
+        "en": "Klinefelter's syndrome is 44 autosomes + XXY (47 chromosomes): a sterile male with some female features such as gynaecomastia.",
+        "ml": "ക്ലൈൻഫെൽട്ടർ സിൻഡ്രോം = 44 ഓട്ടോസോമുകൾ + XXY (ആകെ 47): ഗൈനക്കോമാസ്റ്റിയ പോലുള്ള സ്ത്രീലക്ഷണങ്ങളുള്ള വന്ധ്യനായ പുരുഷൻ."
+      },
+      "facts": [
+        {
+          "en": "44A + XO (45 chromosomes) is Turner's syndrome, a sterile female.",
+          "ml": "44A + XO (45 ക്രോമസോം) ടർണർ സിൻഡ്രോം ആണ്, വന്ധ്യയായ സ്ത്രീ."
+        },
+        {
+          "en": "45A + XX would be an autosomal trisomy female, e.g. Down syndrome (trisomy 21).",
+          "ml": "45A + XX ഓട്ടോസോമൽ ട്രൈസോമിയുള്ള സ്ത്രീയാണ്, ഉദാ. ഡൗൺ സിൻഡ്രോം (ട്രൈസോമി 21)."
+        }
+      ],
+      "memory_tip": {
+        "en": "Klinefelter = XXY (extra X in a male); Turner = XO (one X missing).",
+        "ml": "ക്ലൈൻഫെൽട്ടർ = XXY; ടർണർ = XO."
+      },
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "120-2025-M-A-073",
+      "number": 73,
+      "topic": "Science – Zoology (Genetics)",
+      "question_ml": "DNA duplex is coiled around a core of eight histone proteins forms :",
+      "question_tr_ml": "എട്ട് ഹിസ്റ്റോൺ പ്രോട്ടീനുകളുടെ കേന്ദ്രത്തെ ചുറ്റി DNA ഇരട്ടയിഴ ചുരുളുമ്പോൾ ഉണ്ടാകുന്നത് :",
+      "options": {
+        "A": "Scaffolden",
+        "B": "Solenoid",
+        "C": "Nucleosome",
+        "D": "Rosette"
+      },
+      "answer": "C",
+      "deleted": false,
+      "explanation": {
+        "en": "A nucleosome is about 200 bp of DNA wrapped around a histone octamer (two each of H2A, H2B, H3, H4); they look like 'beads on a string'.",
+        "ml": "ഹിസ്റ്റോൺ ഒക്ടാമറിനെ (H2A, H2B, H3, H4 എന്നിവ രണ്ടുവീതം) ചുറ്റിയ ഏകദേശം 200 bp DNA ആണ് ന്യൂക്ലിയോസോം; 'നൂലിൽ കോർത്ത മുത്തുകൾ' പോലെ കാണപ്പെടുന്നു."
+      },
+      "facts": [
+        {
+          "en": "A solenoid is the 30 nm fibre formed by coiling of nucleosomes (about 6 per turn).",
+          "ml": "ന്യൂക്ലിയോസോമുകൾ ചുരുണ്ട് (ഒരു ചുറ്റിൽ ഏകദേശം 6) ഉണ്ടാകുന്ന 30 nm നാരാണ് സോളിനോയ്ഡ്."
+        },
+        {
+          "en": "Histone H1 is the linker histone, outside the octamer.",
+          "ml": "ഒക്ടാമറിന് പുറത്തുള്ള ലിങ്കർ ഹിസ്റ്റോൺ ആണ് H1."
+        }
+      ],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "120-2025-M-A-074",
+      "number": 74,
+      "topic": "Science – Zoology (Immunity)",
+      "question_ml": "Cell mediated immunity is :",
+      "question_tr_ml": "കോശമാധ്യമ പ്രതിരോധം (cell mediated immunity) എന്നാൽ :",
+      "options": {
+        "A": "One type of innate immunity",
+        "B": "Develops by circulating antibodies",
+        "C": "Activated through activated B-lymphocytes",
+        "D": "Acquired immunity activated by T-lymphocytes"
+      },
+      "answer": "D",
+      "deleted": false,
+      "explanation": {
+        "en": "Cell-mediated immunity is a type of acquired (adaptive) immunity carried out by T-lymphocytes; it is responsible for graft rejection.",
+        "ml": "ടി-ലിംഫോസൈറ്റുകൾ വഴി നടക്കുന്ന ആർജ്ജിത പ്രതിരോധമാണ് കോശമാധ്യമ പ്രതിരോധം; അവയവമാറ്റത്തിലെ നിരാകരണത്തിന് കാരണം ഇതാണ്."
+      },
+      "facts": [
+        {
+          "en": "Antibodies made by B-lymphocytes give humoral immunity.",
+          "ml": "ബി-ലിംഫോസൈറ്റുകൾ ഉണ്ടാക്കുന്ന ആന്റിബോഡികൾ വഴിയുള്ളതാണ് ഹ്യൂമറൽ പ്രതിരോധം."
+        },
+        {
+          "en": "Innate immunity is non-specific and present from birth, e.g. skin, phagocytes.",
+          "ml": "ജന്മനാ ഉള്ള, വിശിഷ്ടമല്ലാത്ത പ്രതിരോധമാണ് സഹജ പ്രതിരോധം, ഉദാ. ത്വക്ക്, ഭക്ഷകകോശങ്ങൾ."
+        }
+      ],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "120-2025-M-A-075",
+      "number": 75,
+      "topic": "Science – Zoology (Nervous System)",
+      "question_ml": "Which of the following statement is incorrect?",
+      "question_tr_ml": "താഴെ പറയുന്നവയിൽ തെറ്റായ പ്രസ്താവന ഏത്?",
+      "options": {
+        "A": "The resting membrane potential of large nerve fibers when not transmitting nerve signal is about –90 millivolts",
+        "B": "GABA is an example of neuro transmitter",
+        "C": "Broca's area in brain is associated with vision",
+        "D": "Dyslexia is the condition in which person may able to see words but not be able to interpret their meanings"
+      },
+      "answer": "C",
+      "deleted": false,
+      "explanation": {
+        "en": "Broca's area (frontal lobe) controls speech production, not vision. Vision is handled by the occipital lobe.",
+        "ml": "ബ്രോക്കാസ് ഏരിയ (ഫ്രണ്ടൽ ലോബ്) സംസാരം നിയന്ത്രിക്കുന്നു, കാഴ്ചയല്ല. കാഴ്ച ഓക്സിപിറ്റൽ ലോബിന്റെ ചുമതലയാണ്."
+      },
+      "facts": [
+        {
+          "en": "The resting potential of large nerve fibres is about −90 mV (Guyton); −70 mV is the usual textbook figure for a typical neuron.",
+          "ml": "വലിയ നാഡീതന്തുക്കളുടെ വിശ്രമ സ്തരവിഭവം ഏകദേശം −90 mV ആണ് (ഗൈറ്റൺ); സാധാരണ ന്യൂറോണിന് −70 mV എന്നാണ് പാഠപുസ്തകങ്ങളിൽ."
+        },
+        {
+          "en": "GABA is the main inhibitory neurotransmitter of the brain.",
+          "ml": "തലച്ചോറിലെ പ്രധാന നിരോധക ന്യൂറോട്രാൻസ്മിറ്ററാണ് GABA."
+        },
+        {
+          "en": "Wernicke's area is linked to understanding speech.",
+          "ml": "സംസാരം മനസ്സിലാക്കുന്നതുമായി ബന്ധപ്പെട്ടതാണ് വെർണിക്കിസ് ഏരിയ."
+        }
+      ],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "120-2025-M-A-076",
+      "number": 76,
+      "topic": "Science – Zoology (Immunity)",
+      "question_ml": "Which among the following is not related to allergy?",
+      "question_tr_ml": "താഴെ പറയുന്നവയിൽ അലർജിയുമായി ബന്ധമില്ലാത്തത് ഏത്?",
+      "options": {
+        "A": "Histamine",
+        "B": "Mast cells",
+        "C": "Basophils",
+        "D": "Autograft"
+      },
+      "answer": "D",
+      "deleted": false,
+      "explanation": {
+        "en": "An autograft is tissue moved from one part of a person's own body to another (e.g. skin graft); it is not related to allergy and is not rejected.",
+        "ml": "ഒരാളുടെ സ്വന്തം ശരീരത്തിന്റെ ഒരു ഭാഗത്തുനിന്ന് മറ്റൊരു ഭാഗത്തേക്ക് മാറ്റിവയ്ക്കുന്ന കലയാണ് ഓട്ടോഗ്രാഫ്റ്റ് (ഉദാ. ത്വക്ക്); ഇതിന് അലർജിയുമായി ബന്ധമില്ല, നിരാകരിക്കപ്പെടുന്നുമില്ല."
+      },
+      "facts": [
+        {
+          "en": "In allergy, IgE on mast cells and basophils triggers release of histamine and serotonin.",
+          "ml": "അലർജിയിൽ മാസ്റ്റ് കോശങ്ങളിലെയും ബേസോഫിലുകളിലെയും IgE ഹിസ്റ്റമിൻ, സെറോടോണിൻ എന്നിവ പുറത്തുവിടാൻ കാരണമാകുന്നു."
+        },
+        {
+          "en": "Antihistamines and steroids are used to reduce allergy symptoms.",
+          "ml": "അലർജി ലക്ഷണങ്ങൾ കുറയ്ക്കാൻ ആന്റിഹിസ്റ്റമിനുകളും സ്റ്റിറോയിഡുകളും ഉപയോഗിക്കുന്നു."
+        }
+      ],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "120-2025-M-A-077",
+      "number": 77,
+      "topic": "Mathematics – Matrices",
+      "question_ml": "If A and B are two square matrices of same order, then AB = I implies :",
+      "question_tr_ml": "A, B ഒരേ ക്രമത്തിലുള്ള രണ്ട് സമചതുര മാട്രിക്സുകളാണെങ്കിൽ AB = I എന്നതിൽ നിന്ന് ലഭിക്കുന്നത് :",
+      "options": {
+        "A": "Only A is invertible",
+        "B": "Only B is invertible",
+        "C": "Both A and B are invertible",
+        "D": "None of the above"
+      },
+      "answer": "D",
+      "deleted": false,
+      "explanation": {
+        "en": "Key: D (None of the above). Possible key error: for square matrices, AB = I gives det(A)·det(B) = 1, so det A ≠ 0 and det B ≠ 0. Both A and B are invertible and B = A⁻¹, which is option C.",
+        "ml": "ഉത്തരസൂചിക: D (ഇവയൊന്നുമല്ല). ഉത്തരസൂചികയിൽ പിശക് ആകാം: സമചതുര മാട്രിക്സുകളിൽ AB = I ആണെങ്കിൽ det(A)·det(B) = 1; അതിനാൽ det A ≠ 0, det B ≠ 0. A-യും B-യും വിപരീതക്ഷമമാണ്, B = A⁻¹; ഇത് ഓപ്ഷൻ C ആണ്."
+      },
+      "facts": [
+        {
+          "en": "A square matrix is invertible exactly when its determinant is non-zero.",
+          "ml": "ഒരു സമചതുര മാട്രിക്സിന്റെ ഡിറ്റർമിനന്റ് പൂജ്യമല്ലെങ്കിൽ മാത്രമേ അതിന് വിപരീതം ഉള്ളൂ."
+        },
+        {
+          "en": "For square matrices, AB = I automatically gives BA = I.",
+          "ml": "സമചതുര മാട്രിക്സുകളിൽ AB = I ആണെങ്കിൽ BA = I-ഉം ആയിരിക്കും."
+        }
+      ],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "needs_check",
+      "correct_answer": "C",
+      "correction": {
+        "en": "For square matrices of the same order, AB = I gives det(A)·det(B) = det(I) = 1, so det(A) ≠ 0 and det(B) ≠ 0. Both A and B are invertible, and B = A⁻¹ (a standard theorem). So C is correct; PSC’s key gives D (None of the above).",
+        "ml": "ഒരേ ഓർഡറിലുള്ള സമചതുര മാട്രിക്സുകളിൽ AB = I ആണെങ്കിൽ det(A)·det(B) = det(I) = 1. അതിനാൽ det(A) ≠ 0, det(B) ≠ 0; A-യും B-യും ഇൻവെർട്ടിബിൾ ആണ്, B = A⁻¹. ശരിയുത്തരം C. PSC സൂചിക D (ഇവയൊന്നുമല്ല) നൽകുന്നു."
+      }
+    },
+    {
+      "id": "120-2025-M-A-078",
+      "number": 78,
+      "topic": "Mathematics – Matrices",
+      "question_ml": "Characteristic roots of a Hermitian matrix are :",
+      "question_tr_ml": "ഒരു ഹെർമിഷ്യൻ മാട്രിക്സിന്റെ സ്വഭാവമൂലങ്ങൾ (characteristic roots) :",
+      "options": {
+        "A": "All equal",
+        "B": "All real numbers",
+        "C": "Conjugate pairs",
+        "D": "All complex numbers"
+      },
+      "answer": "B",
+      "deleted": false,
+      "explanation": {
+        "en": "A Hermitian matrix (equal to its own conjugate transpose) always has real eigenvalues.",
+        "ml": "സ്വന്തം കോൺജുഗേറ്റ് ട്രാൻസ്പോസിന് തുല്യമായ ഹെർമിഷ്യൻ മാട്രിക്സിന്റെ ഐഗൻ മൂല്യങ്ങൾ എല്ലാം വാസ്തവിക സംഖ്യകളാണ്."
+      },
+      "facts": [
+        {
+          "en": "Skew-Hermitian matrices have eigenvalues that are purely imaginary or zero.",
+          "ml": "സ്ക്യൂ-ഹെർമിഷ്യൻ മാട്രിക്സിന്റെ ഐഗൻ മൂല്യങ്ങൾ പൂർണ്ണമായും അവാസ്തവികമോ പൂജ്യമോ ആണ്."
+        },
+        {
+          "en": "Unitary matrices have eigenvalues of modulus 1.",
+          "ml": "യൂണിറ്ററി മാട്രിക്സിന്റെ ഐഗൻ മൂല്യങ്ങളുടെ മോഡുലസ് 1 ആണ്."
+        },
+        {
+          "en": "A real symmetric matrix is a special Hermitian matrix, so its eigenvalues are also real.",
+          "ml": "വാസ്തവിക സിമട്രിക് മാട്രിക്സ് ഹെർമിഷ്യന്റെ പ്രത്യേക രൂപമാണ്; അതിന്റെ ഐഗൻ മൂല്യങ്ങളും വാസ്തവികമാണ്."
+        }
+      ],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "120-2025-M-A-079",
+      "number": 79,
+      "topic": "Mathematics – Complex Numbers",
+      "question_ml": "If a,b,c are the distinct cube roots of unity (1), then which of the following is true?",
+      "question_tr_ml": "a, b, c ഏകകത്തിന്റെ (1) വ്യത്യസ്ത ഘനമൂലങ്ങളാണെങ്കിൽ താഴെ പറയുന്നവയിൽ ശരിയായത് ഏത്?",
+      "options": {
+        "A": "a + b² + c³ = 0",
+        "B": "a + b + c = 1",
+        "C": "abc = 1",
+        "D": "abc = 0"
+      },
+      "answer": "C",
+      "deleted": false,
+      "explanation": {
+        "en": "The cube roots of unity are 1, ω, ω². Their product = 1·ω·ω² = ω³ = 1, so abc = 1.",
+        "ml": "ഏകകത്തിന്റെ ഘനമൂലങ്ങൾ 1, ω, ω². ഗുണനഫലം = 1·ω·ω² = ω³ = 1; അതിനാൽ abc = 1."
+      },
+      "facts": [
+        {
+          "en": "Their sum is 1 + ω + ω² = 0, not 1.",
+          "ml": "തുക 1 + ω + ω² = 0 ആണ്, 1 അല്ല."
+        },
+        {
+          "en": "ω = (−1 + i√3)/2 and ω² = conjugate of ω.",
+          "ml": "ω = (−1 + i√3)/2; ω² ഇതിന്റെ കോൺജുഗേറ്റ് ആണ്."
+        }
+      ],
+      "memory_tip": {
+        "en": "Sum 0, product 1.",
+        "ml": "തുക 0, ഗുണനഫലം 1."
+      },
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "120-2025-M-A-080",
+      "number": 80,
+      "topic": "Mathematics – Complex Numbers",
+      "question_ml": "Which of the following is the polar form of the complex number 1 + i ?",
+      "question_tr_ml": "1 + i എന്ന സമ്മിശ്രസംഖ്യയുടെ ധ്രുവരൂപം (polar form) ഏത്?",
+      "options": {
+        "A": "2e^(πi/3)",
+        "B": "2e^(πi/4)",
+        "C": "√2 e^(πi/3)",
+        "D": "√2 e^(πi/4)"
+      },
+      "answer": "D",
+      "deleted": false,
+      "explanation": {
+        "en": "|1 + i| = √(1² + 1²) = √2 and arg = tan⁻¹(1/1) = π/4. So 1 + i = √2 e^(iπ/4).",
+        "ml": "|1 + i| = √(1² + 1²) = √2; ആർഗ്യുമെന്റ് = tan⁻¹(1/1) = π/4. അതിനാൽ 1 + i = √2 e^(iπ/4)."
+      },
+      "facts": [
+        {
+          "en": "Euler's formula: e^(iθ) = cos θ + i sin θ.",
+          "ml": "ഓയിലർ സൂത്രം: e^(iθ) = cos θ + i sin θ."
+        }
+      ],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "120-2025-M-A-081",
+      "number": 81,
+      "topic": "Mathematics – Coordinate Geometry",
+      "question_ml": "Polar equation of the line bisecting the 1st and 3rd quadrants of the Cartesian plane is :",
+      "question_tr_ml": "കാർട്ടീഷ്യൻ തലത്തിലെ ഒന്നും മൂന്നും ചതുർഥാംശങ്ങളെ സമഭാഗം ചെയ്യുന്ന രേഖയുടെ ധ്രുവ സമവാക്യം :",
+      "options": {
+        "A": "r sin θ = 1",
+        "B": "r = θ",
+        "C": "θ = 5π/4",
+        "D": "r = π/4"
+      },
+      "answer": "C",
+      "deleted": false,
+      "explanation": {
+        "en": "The line bisecting the 1st and 3rd quadrants is y = x. In polar form it is θ = π/4, which as a full line (r can be negative) is the same as θ = 5π/4, the ray into the 3rd quadrant. Only C gives this line.",
+        "ml": "ഒന്നും മൂന്നും ചതുർഥാംശങ്ങളെ സമഭാഗം ചെയ്യുന്ന രേഖ y = x ആണ്. ധ്രുവരൂപത്തിൽ θ = π/4; r നെഗറ്റീവ് ആകാമെന്നതിനാൽ ഇതേ രേഖ θ = 5π/4 ആയും എഴുതാം (മൂന്നാം ചതുർഥാംശത്തിലേക്കുള്ള ദിശ). C മാത്രമാണ് ഈ രേഖ."
+      },
+      "facts": [
+        {
+          "en": "r sin θ = 1 is the horizontal line y = 1.",
+          "ml": "r sin θ = 1 എന്നത് y = 1 എന്ന തിരശ്ചീന രേഖയാണ്."
+        },
+        {
+          "en": "r = θ is the spiral of Archimedes; r = π/4 is a circle about the origin.",
+          "ml": "r = θ ആർക്കിമിഡീസ് സർപ്പിളമാണ്; r = π/4 മൂലബിന്ദു കേന്ദ്രമായ വൃത്തമാണ്."
+        }
+      ],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "120-2025-M-A-082",
+      "number": 82,
+      "topic": "Mathematics – Coordinate Geometry",
+      "question_ml": "The acute angle between the lines x − 2y − 2 = 0 and 3x + 2y − 6 = 0 is :",
+      "question_tr_ml": "x − 2y − 2 = 0, 3x + 2y − 6 = 0 എന്നീ രേഖകൾക്കിടയിലെ ന്യൂനകോൺ :",
+      "options": {
+        "A": "tan⁻¹ 8",
+        "B": "tan⁻¹ 6",
+        "C": "tan⁻¹ (3/2)",
+        "D": "tan⁻¹ (2/3)"
+      },
+      "answer": "A",
+      "deleted": false,
+      "explanation": {
+        "en": "Slopes: m₁ = 1/2, m₂ = −3/2. tan θ = |(m₁ − m₂)/(1 + m₁m₂)| = |2 / (1 − 3/4)| = 2 / (1/4) = 8. So θ = tan⁻¹ 8.",
+        "ml": "ചരിവുകൾ: m₁ = 1/2, m₂ = −3/2. tan θ = |(m₁ − m₂)/(1 + m₁m₂)| = |2 / (1 − 3/4)| = 2 / (1/4) = 8. അതിനാൽ θ = tan⁻¹ 8."
+      },
+      "facts": [
+        {
+          "en": "Slope of ax + by + c = 0 is −a/b.",
+          "ml": "ax + by + c = 0 എന്ന രേഖയുടെ ചരിവ് −a/b ആണ്."
+        }
+      ],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "120-2025-M-A-083",
+      "number": 83,
+      "topic": "Mathematics – Calculus",
+      "question_ml": "What is the value of lim(x→1) (1 − x)/log x ?",
+      "question_tr_ml": "lim(x→1) (1 − x)/log x-ന്റെ വില എത്ര?",
+      "options": {
+        "A": "–1",
+        "B": "1",
+        "C": "0",
+        "D": "Does not exist"
+      },
+      "answer": "A",
+      "deleted": false,
+      "explanation": {
+        "en": "At x = 1 it is 0/0. By L'Hôpital's rule: lim (−1)/(1/x) = lim (−x) = −1.",
+        "ml": "x = 1-ൽ 0/0 രൂപം. ലോപിറ്റാൽ നിയമപ്രകാരം: lim (−1)/(1/x) = lim (−x) = −1."
+      },
+      "facts": [
+        {
+          "en": "Standard limit: lim(x→1) (log x)/(x − 1) = 1, so (1 − x)/log x → −1.",
+          "ml": "അടിസ്ഥാന പരിധി: lim(x→1) (log x)/(x − 1) = 1; അതിനാൽ (1 − x)/log x → −1."
+        }
+      ],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "120-2025-M-A-084",
+      "number": 84,
+      "topic": "Mathematics – Calculus",
+      "question_ml": "Which of the following is a point of inflection of the curve y = 3x⁴ − 4x³ + 1 ?",
+      "question_tr_ml": "y = 3x⁴ − 4x³ + 1 എന്ന വക്രത്തിന്റെ ഇൻഫ്ലക്ഷൻ ബിന്ദു (point of inflection) ഏത്?",
+      "options": {
+        "A": "(0,1)",
+        "B": "(1,0)",
+        "C": "(2/3, 8/3)",
+        "D": "(8/3, 2/3)"
+      },
+      "answer": "B",
+      "deleted": false,
+      "explanation": {
+        "en": "Key: B (1,0). Possible key error: y′ = 12x³ − 12x², y″ = 36x² − 24x = 12x(3x − 2). y″ changes sign at x = 0 and x = 2/3, so the inflection points are (0, 1) and (2/3, 11/27). At x = 1, y = 0 but y′ = 0 and y″ = 12 > 0, so (1, 0) is a local minimum, not an inflection point. Option A (0,1) appears correct.",
+        "ml": "ഉത്തരസൂചിക: B (1,0). ഉത്തരസൂചികയിൽ പിശക് ആകാം: y′ = 12x³ − 12x², y″ = 36x² − 24x = 12x(3x − 2). x = 0, x = 2/3 എന്നിവിടങ്ങളിൽ y″-ന്റെ ചിഹ്നം മാറുന്നതിനാൽ ഇൻഫ്ലക്ഷൻ ബിന്ദുക്കൾ (0, 1), (2/3, 11/27). x = 1-ൽ y = 0, y′ = 0, y″ = 12 > 0; അതിനാൽ (1, 0) ലോക്കൽ മിനിമം ആണ്, ഇൻഫ്ലക്ഷൻ ബിന്ദുവല്ല. ഓപ്ഷൻ A (0,1) ആണ് ശരിയെന്ന് തോന്നുന്നു."
+      },
+      "facts": [
+        {
+          "en": "A point of inflection is where the curve changes concavity, i.e. y″ changes sign.",
+          "ml": "വക്രത്തിന്റെ കോൺകേവിറ്റി മാറുന്ന ബിന്ദുവാണ് ഇൻഫ്ലക്ഷൻ ബിന്ദു, അതായത് y″-ന്റെ ചിഹ്നം മാറുന്നിടം."
+        },
+        {
+          "en": "(2/3, 8/3) is not on the curve: y(2/3) = 11/27.",
+          "ml": "(2/3, 8/3) വക്രത്തിലില്ല: y(2/3) = 11/27."
+        }
+      ],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "needs_check",
+      "correct_answer": "A",
+      "correction": {
+        "en": "y = 3x⁴ − 4x³ + 1 gives y′ = 12x³ − 12x² and y″ = 36x² − 24x = 12x(3x − 2). y″ = 0 at x = 0 and x = 2/3, and y″ changes sign at both, so the inflection points are (0, 1) and (2/3, 11/27). At (1, 0), y′ = 0 and y″ = 12 > 0, so it is a local minimum, not an inflection point. Option C (2/3, 8/3) has the wrong y-value. So A (0,1) is correct; PSC’s key gives B (1,0).",
+        "ml": "y = 3x⁴ − 4x³ + 1 ⇒ y′ = 12x³ − 12x², y″ = 12x(3x − 2). x = 0-ലും x = 2/3-ലും y″ = 0, രണ്ടിടത്തും ചിഹ്നം മാറുന്നു; അതിനാൽ ഇൻഫ്ലക്ഷൻ ബിന്ദുക്കൾ (0, 1), (2/3, 11/27). (1, 0)-ൽ y′ = 0, y″ = 12 > 0 — അത് ലോക്കൽ മിനിമം ആണ്. ഓപ്ഷൻ C-യിലെ y-മൂല്യം തെറ്റാണ്. ശരിയുത്തരം A (0,1). PSC സൂചിക B (1,0) നൽകുന്നു."
+      }
+    },
+    {
+      "id": "120-2025-M-A-085",
+      "number": 85,
+      "topic": "Mathematics – Differential Equations",
+      "question_ml": "Order and degree of the differential equation d²y/dx² + (dy/dx)³ + 2xy² = 0 are respectively :",
+      "question_tr_ml": "d²y/dx² + (dy/dx)³ + 2xy² = 0 എന്ന അവകലസമവാക്യത്തിന്റെ ഓർഡറും ഡിഗ്രിയും യഥാക്രമം :",
+      "options": {
+        "A": "1, 2",
+        "B": "2, 1",
+        "C": "2, 3",
+        "D": "3, 2"
+      },
+      "answer": "B",
+      "deleted": false,
+      "explanation": {
+        "en": "The highest derivative is d²y/dx², so order = 2. Its power is 1, so degree = 1. The cube on dy/dx does not affect the degree.",
+        "ml": "ഏറ്റവും ഉയർന്ന ഡെറിവേറ്റീവ് d²y/dx² ആയതിനാൽ ഓർഡർ = 2. അതിന്റെ ഘാതം 1 ആയതിനാൽ ഡിഗ്രി = 1. dy/dx-ന്റെ ക്യൂബ് ഡിഗ്രിയെ ബാധിക്കില്ല."
+      },
+      "facts": [
+        {
+          "en": "Degree is the power of the highest-order derivative after the equation is made free of radicals and fractions in derivatives.",
+          "ml": "ഡെറിവേറ്റീവുകളിലെ മൂലങ്ങളും ഭിന്നങ്ങളും ഒഴിവാക്കിയ ശേഷം ഏറ്റവും ഉയർന്ന ഓർഡർ ഡെറിവേറ്റീവിന്റെ ഘാതമാണ് ഡിഗ്രി."
+        }
+      ],
+      "memory_tip": {
+        "en": "Order = highest derivative; degree = its power.",
+        "ml": "ഓർഡർ = ഏറ്റവും ഉയർന്ന ഡെറിവേറ്റീവ്; ഡിഗ്രി = അതിന്റെ ഘാതം."
+      },
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "120-2025-M-A-086",
+      "number": 86,
+      "topic": "Mathematics – Differential Equations",
+      "question_ml": "Which of the following is an exact differential equation?",
+      "question_tr_ml": "താഴെ പറയുന്നവയിൽ കൃത്യ അവകലസമവാക്യം (exact differential equation) ഏത്?",
+      "options": {
+        "A": "sec y (x tan y dy + dx) = 0",
+        "B": "sin y (x cos y dy + dx) = 0",
+        "C": "xy dx + x² dy = 0",
+        "D": "xy dy + y² dx = 0"
+      },
+      "answer": "A",
+      "deleted": false,
+      "explanation": {
+        "en": "M dx + N dy = 0 is exact if ∂M/∂y = ∂N/∂x. In A, M = sec y and N = x sec y tan y: ∂M/∂y = sec y tan y = ∂N/∂x. Exact (it is d(x sec y) = 0).",
+        "ml": "M dx + N dy = 0 കൃത്യമാകാൻ ∂M/∂y = ∂N/∂x ആകണം. A-യിൽ M = sec y, N = x sec y tan y: ∂M/∂y = sec y tan y = ∂N/∂x. കൃത്യമാണ് (d(x sec y) = 0)."
+      },
+      "facts": [
+        {
+          "en": "B: M = sin y, N = x sin y cos y; ∂M/∂y = cos y ≠ sin y cos y. Not exact.",
+          "ml": "B: ∂M/∂y = cos y, ∂N/∂x = sin y cos y; കൃത്യമല്ല."
+        },
+        {
+          "en": "C: M = xy, N = x²; ∂M/∂y = x ≠ 2x. D: M = y², N = xy; 2y ≠ y. Neither is exact.",
+          "ml": "C: x ≠ 2x; D: 2y ≠ y; രണ്ടും കൃത്യമല്ല."
+        }
+      ],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "120-2025-M-A-087",
+      "number": 87,
+      "topic": "Mathematics – Vectors",
+      "question_ml": "Angle between the vectors 3î − 4k̂ and −3ĵ + 4k̂ is",
+      "question_tr_ml": "3î − 4k̂, −3ĵ + 4k̂ എന്നീ സദിശങ്ങൾക്കിടയിലെ കോൺ",
+      "options": {
+        "A": "tan⁻¹ (−16/25)",
+        "B": "sec⁻¹ (−16/25)",
+        "C": "sin⁻¹ (−16/25)",
+        "D": "cos⁻¹ (−16/25)"
+      },
+      "answer": "D",
+      "deleted": false,
+      "explanation": {
+        "en": "a·b = (3)(0) + (0)(−3) + (−4)(4) = −16; |a| = 5, |b| = 5. cos θ = −16/25, so θ = cos⁻¹(−16/25).",
+        "ml": "a·b = (3)(0) + (0)(−3) + (−4)(4) = −16; |a| = 5, |b| = 5. cos θ = −16/25; അതിനാൽ θ = cos⁻¹(−16/25)."
+      },
+      "facts": [
+        {
+          "en": "cos θ = (a·b)/(|a||b|); a negative value means the angle is obtuse.",
+          "ml": "cos θ = (a·b)/(|a||b|); ഇത് നെഗറ്റീവ് ആണെങ്കിൽ കോൺ ബൃഹത്കോൺ ആണ്."
+        },
+        {
+          "en": "sec⁻¹(−16/25) is undefined, since |sec θ| ≥ 1.",
+          "ml": "|sec θ| ≥ 1 ആയതിനാൽ sec⁻¹(−16/25) നിർവചിക്കപ്പെട്ടിട്ടില്ല."
+        }
+      ],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "120-2025-M-A-088",
+      "number": 88,
+      "topic": "Mathematics – Vectors",
+      "question_ml": "Which of the following vector is a solenoidal vector?",
+      "question_tr_ml": "താഴെ പറയുന്നവയിൽ സോളിനോയ്ഡൽ സദിശം ഏത്?",
+      "options": {
+        "A": "3xî + (2y + z)ĵ − 4k̂",
+        "B": "(x + 3y)î + (y − 2z)ĵ + (x − 2z)k̂",
+        "C": "(−2x + z)î + 3yĵ + 2zk̂",
+        "D": "(x − 2z)î − (x + 3y)j + (x + 2y)k̂"
+      },
+      "answer": "B",
+      "deleted": false,
+      "explanation": {
+        "en": "A vector is solenoidal when its divergence is zero. B: ∂(x + 3y)/∂x + ∂(y − 2z)/∂y + ∂(x − 2z)/∂z = 1 + 1 − 2 = 0.",
+        "ml": "ഡൈവർജൻസ് പൂജ്യമായ സദിശമാണ് സോളിനോയ്ഡൽ. B: ∂(x + 3y)/∂x + ∂(y − 2z)/∂y + ∂(x − 2z)/∂z = 1 + 1 − 2 = 0."
+      },
+      "facts": [
+        {
+          "en": "Divergences of the others: A = 3 + 2 + 0 = 5; C = −2 + 3 + 2 = 3; D = 1 − 3 + 0 = −2.",
+          "ml": "മറ്റുള്ളവയുടെ ഡൈവർജൻസ്: A = 5, C = 3, D = −2."
+        },
+        {
+          "en": "A vector with zero curl is called irrotational.",
+          "ml": "കേൾ പൂജ്യമായ സദിശത്തെ ഇറോട്ടേഷണൽ എന്ന് പറയുന്നു."
+        }
+      ],
+      "memory_tip": {
+        "en": "Solenoidal: div = 0; irrotational: curl = 0.",
+        "ml": "സോളിനോയ്ഡൽ: div = 0; ഇറോട്ടേഷണൽ: curl = 0."
+      },
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "120-2025-M-A-089",
+      "number": 89,
+      "topic": "Mathematics – Group Theory",
+      "question_ml": "In the cyclic group Z₁₂ (under addition modulo 12), Which of the following is a generator?",
+      "question_tr_ml": "Z₁₂ എന്ന ചാക്രിക ഗ്രൂപ്പിൽ (സങ്കലനം മോഡുലോ 12) താഴെ പറയുന്നവയിൽ ജനറേറ്റർ ഏത്?",
+      "options": {
+        "A": "2",
+        "B": "3",
+        "C": "5",
+        "D": "8"
+      },
+      "answer": "C",
+      "deleted": false,
+      "explanation": {
+        "en": "k generates Zₙ exactly when gcd(k, n) = 1. gcd(5, 12) = 1, so 5 is a generator. 2, 3 and 8 share a factor with 12.",
+        "ml": "gcd(k, n) = 1 ആണെങ്കിൽ മാത്രമേ k, Zₙ-ന്റെ ജനറേറ്റർ ആകൂ. gcd(5, 12) = 1 ആയതിനാൽ 5 ജനറേറ്റർ ആണ്. 2, 3, 8 എന്നിവയ്ക്ക് 12-മായി പൊതുഘടകമുണ്ട്."
+      },
+      "facts": [
+        {
+          "en": "Generators of Z₁₂ are 1, 5, 7 and 11; their number is φ(12) = 4.",
+          "ml": "Z₁₂-ന്റെ ജനറേറ്ററുകൾ 1, 5, 7, 11; എണ്ണം φ(12) = 4."
+        }
+      ],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "120-2025-M-A-090",
+      "number": 90,
+      "topic": "Mathematics – Abstract Algebra",
+      "question_ml": "Which of the following is a possible number of elements in a field?",
+      "question_tr_ml": "ഒരു ഫീൽഡിലെ (field) അംഗങ്ങളുടെ എണ്ണം ആകാവുന്നത് ഏത്?",
+      "options": {
+        "A": "1",
+        "B": "6",
+        "C": "15",
+        "D": "16"
+      },
+      "answer": "D",
+      "deleted": false,
+      "explanation": {
+        "en": "A finite field has pⁿ elements (p prime). 16 = 2⁴, so a field of 16 elements exists.",
+        "ml": "പരിമിത ഫീൽഡിലെ അംഗങ്ങളുടെ എണ്ണം pⁿ ആയിരിക്കും (p അഭാജ്യം). 16 = 2⁴ ആയതിനാൽ 16 അംഗങ്ങളുള്ള ഫീൽഡ് ഉണ്ട്."
+      },
+      "facts": [
+        {
+          "en": "A field needs 0 ≠ 1, so it has at least 2 elements; 1 is impossible.",
+          "ml": "ഫീൽഡിൽ 0 ≠ 1 ആകണം; അതിനാൽ കുറഞ്ഞത് 2 അംഗങ്ങൾ വേണം."
+        },
+        {
+          "en": "6 = 2·3 and 15 = 3·5 are not prime powers, so no field has 6 or 15 elements.",
+          "ml": "6 = 2·3, 15 = 3·5 എന്നിവ അഭാജ്യഘാതങ്ങളല്ല; അതിനാൽ ഇത്രയും അംഗങ്ങളുള്ള ഫീൽഡ് ഇല്ല."
+        }
+      ],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "120-2025-M-A-091",
+      "number": 91,
+      "topic": "Malayalam Grammar – Correct Spelling",
+      "question_ml": "ശരിയായ പദങ്ങൾ മാത്രം കണ്ടെത്തുക :",
+      "statements": [
+        "(i) നിഘണ്ടു",
+        "(ii) ഗരുഢൻ",
+        "(iii) മഠയൻ",
+        "(iv) സാമ്രാട്ട്"
+      ],
+      "options": {
+        "A": "എല്ലാം ശരി",
+        "B": "(i) മാത്രം ശരി",
+        "C": "(i)-ഉം, (ii)-ഉം, (iv)-ഉം ശരി",
+        "D": "(i)-ഉം, (iv)-ഉം ശരി"
+      },
+      "answer": "B",
+      "deleted": false,
+      "explanation": {
+        "en": "Key: only (i) നിഘണ്ടു is correct. ഗരുഢൻ should be ഗരുഡൻ (with ഡ), and സാമ്രാട്ട് should be സമ്രാട്ട്. The key also treats (iii) മഠയൻ as wrong (the form മടയൻ is preferred), although മഠയൻ is widely used; no option other than 'all correct' includes (iii).",
+        "ml": "ഉത്തരസൂചിക: (i) നിഘണ്ടു മാത്രം ശരി. ഗരുഢൻ എന്നത് ഗരുഡൻ (ഡ) ആകണം; സാമ്രാട്ട് എന്നത് സമ്രാട്ട് ആകണം. (iii) മഠയൻ എന്നതും ഉത്തരസൂചിക തെറ്റായി കണക്കാക്കുന്നു (മടയൻ എന്ന രൂപം); മഠയൻ എന്ന രൂപവും പ്രചാരത്തിലുണ്ട്. 'എല്ലാം ശരി' ഒഴികെ ഒരു ഓപ്ഷനിലും (iii) ഇല്ല."
+      },
+      "facts": [
+        {
+          "en": "Garuda (ഗരുഡൻ), the eagle vehicle of Vishnu, is spelt with ഡ, not ഢ.",
+          "ml": "വിഷ്ണുവിന്റെ വാഹനമായ ഗരുഡൻ 'ഡ' ഉപയോഗിച്ചാണ് എഴുതുന്നത്, 'ഢ' അല്ല."
+        },
+        {
+          "en": "Emperor = സമ്രാട്ട് (സം + രാട്ട്); സാമ്രാജ്യം has the long ā, സമ്രാട്ട് does not.",
+          "ml": "ചക്രവർത്തി = സമ്രാട്ട്; സാമ്രാജ്യം എന്നതിലാണ് 'സാ'."
+        }
+      ],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "needs_check"
+    },
+    {
+      "id": "120-2025-M-A-092",
+      "number": 92,
+      "topic": "Malayalam Grammar – Sentence Correction",
+      "question_ml": "ശരിയായ വാക്യം കണ്ടെത്തുക :",
+      "options": {
+        "A": "ഒരേ ഒരു കുട്ടി മാത്രമേ ഇനി വരാനുള്ളൂ",
+        "B": "ഒരേ ഒരു കുട്ടിയേ ഇനി വരാനുള്ളൂ",
+        "C": "ഒരേ ഒരു കുട്ടി മാത്രമേ ഇനിയും വരാനുള്ളൂ",
+        "D": "ഒരു കുട്ടി മാത്രമേ ഇനിയും വരാനുള്ളൂ"
+      },
+      "answer": "B",
+      "deleted": false,
+      "explanation": {
+        "en": "'ഒരേ ഒരു', 'മാത്രം' and the particle 'ഏ' all mean 'only'. Using 'ഒരേ ഒരു' with 'മാത്രമേ' repeats the idea. B uses 'ഒരേ ഒരു കുട്ടിയേ' without 'മാത്രം', and 'ഇനി' (not 'ഇനിയും') fits 'still to come'.",
+        "ml": "'ഒരേ ഒരു', 'മാത്രം', 'ഏ' എന്ന നിപാതം എന്നിവയ്ക്കെല്ലാം 'മാത്രം' എന്ന അർത്ഥമാണ്. 'ഒരേ ഒരു'-വിനൊപ്പം 'മാത്രമേ' ചേർക്കുന്നത് പുനരുക്തിയാണ്. B-യിൽ 'മാത്രം' ഇല്ലാതെ 'ഒരേ ഒരു കുട്ടിയേ' എന്നും 'ഇനിയും' എന്നതിന് പകരം 'ഇനി' എന്നും ശരിയായി ഉപയോഗിച്ചിരിക്കുന്നു."
+      },
+      "facts": [
+        {
+          "en": "Avoiding duplication of meaning (പുനരുക്തി) is a common PSC sentence-correction rule.",
+          "ml": "പുനരുക്തി ഒഴിവാക്കുക എന്നത് PSC വാക്യശുദ്ധി ചോദ്യങ്ങളിലെ പ്രധാന നിയമമാണ്."
+        }
+      ],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "120-2025-M-A-093",
+      "number": 93,
+      "topic": "Malayalam Vocabulary – Idioms",
+      "question_ml": "പമ്പ കടക്കുക എന്ന ശൈലിയുടെ അർത്ഥമെന്ത്?",
+      "options": {
+        "A": "വിഷമത്തിലാവുക",
+        "B": "പമ്പാനദി മുറിച്ച് കടക്കുക",
+        "C": "പ്രയാസപ്പെടുത്തുക",
+        "D": "തോറ്റോടുക"
+      },
+      "answer": "D",
+      "deleted": false,
+      "explanation": {
+        "en": "The idiom പമ്പ കടക്കുക means to flee in defeat / run away completely (തോറ്റോടുക).",
+        "ml": "പമ്പ കടക്കുക എന്ന ശൈലിക്ക് തോറ്റോടുക, പൂർണ്ണമായി ഓടിപ്പോവുക എന്നാണ് അർത്ഥം."
+      },
+      "facts": [
+        {
+          "en": "Option B is the literal meaning; idiom questions ask for the figurative meaning.",
+          "ml": "ഓപ്ഷൻ B വാച്യാർത്ഥമാണ്; ശൈലീചോദ്യങ്ങളിൽ ലക്ഷ്യാർത്ഥമാണ് വേണ്ടത്."
+        }
+      ],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "120-2025-M-A-094",
+      "number": 94,
+      "topic": "Malayalam Vocabulary – Antonyms",
+      "question_ml": "'ധനം' എന്ന പദത്തിന്റെ വിപരീതപദം താഴെ തന്നിരിക്കുന്നവയിൽ ഏതാണ്?",
+      "options": {
+        "A": "അധനം",
+        "B": "ആധനം",
+        "C": "ഋണം",
+        "D": "ഋതം"
+      },
+      "answer": "C",
+      "deleted": false,
+      "explanation": {
+        "en": "ധനം (credit, positive) and ഋണം (debt, negative) are opposites; in maths too ധന/ഋണ mean positive/negative.",
+        "ml": "ധനം × ഋണം (കടം). ഗണിതത്തിലും ധനസംഖ്യ × ഋണസംഖ്യ എന്നാണ് പ്രയോഗം."
+      },
+      "facts": [
+        {
+          "en": "ഋതം means truth or cosmic order; its opposite is അനൃതം.",
+          "ml": "ഋതം എന്നാൽ സത്യം/പ്രപഞ്ചനിയമം; വിപരീതം അനൃതം."
+        }
+      ],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "120-2025-M-A-095",
+      "number": 95,
+      "topic": "Malayalam Vocabulary – Synonyms",
+      "question_ml": "'മാംസഭുക്ക്' പര്യായപദം താഴെ തന്നിരിക്കുന്നവയിൽ ഏതാണ്?",
+      "options": {
+        "A": "ആമിഷാശി",
+        "B": "മാംസികൻ",
+        "C": "വൈതംസികൻ",
+        "D": "കൗടികൻ"
+      },
+      "answer": "A",
+      "deleted": false,
+      "explanation": {
+        "en": "ആമിഷം = meat, അശി = eater; so ആമിഷാശി = meat-eater, a synonym of മാംസഭുക്ക്.",
+        "ml": "ആമിഷം = മാംസം, അശി = ഭക്ഷിക്കുന്നവൻ; ആമിഷാശി = മാംസഭുക്ക്."
+      },
+      "facts": [
+        {
+          "en": "മാംസികൻ, വൈതംസികൻ and കൗടികൻ are words for a butcher or meat-seller, not a meat-eater.",
+          "ml": "മാംസികൻ, വൈതംസികൻ, കൗടികൻ എന്നിവ ഇറച്ചി വിൽക്കുന്നവൻ/കശാപ്പുകാരൻ എന്ന അർത്ഥത്തിലുള്ള പദങ്ങളാണ്."
+        },
+        {
+          "en": "The opposite of മാംസഭുക്ക് is സസ്യഭുക്ക്.",
+          "ml": "മാംസഭുക്കിന്റെ വിപരീതം സസ്യഭുക്ക്."
+        }
+      ],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "120-2025-M-A-096",
+      "number": 96,
+      "topic": "Malayalam Grammar – Sandhi",
+      "question_ml": "തിരു + പാദം ചേർത്തെഴുതുമ്പോൾ :",
+      "options": {
+        "A": "തിരുപ്പാദം",
+        "B": "തിരുപാദം",
+        "C": "തൃപാദം",
+        "D": "തൃപ്പാദം"
+      },
+      "answer": "D",
+      "deleted": false,
+      "explanation": {
+        "en": "Before a word, 'തിരു' becomes 'തൃ' and the following hard consonant doubles: തിരു + പാദം = തൃപ്പാദം (like തൃക്കൈ, തൃപ്പാദം, തൃച്ചേവടി).",
+        "ml": "'തിരു' തൃ ആയി മാറുകയും തുടർന്നുള്ള ഖരം ഇരട്ടിക്കുകയും ചെയ്യുന്നു: തിരു + പാദം = തൃപ്പാദം (തൃക്കൈ, തൃച്ചേവടി പോലെ)."
+      },
+      "facts": [
+        {
+          "en": "Doubling of a consonant at a word join is ദ്വിത്വസന്ധി.",
+          "ml": "സന്ധിയിൽ വ്യഞ്ജനം ഇരട്ടിക്കുന്നത് ദ്വിത്വസന്ധി ആണ്."
+        }
+      ],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "120-2025-M-A-097",
+      "number": 97,
+      "topic": "Malayalam Grammar – Compound Words",
+      "question_ml": "'ആദ്യന്തം' ഘടകപദങ്ങളാക്കുക :",
+      "options": {
+        "A": "ആദ്യം അന്തം",
+        "B": "ആദിയും അന്തവും",
+        "C": "ആദ്യവും അന്തവും",
+        "D": "ആദിയായുള്ളതും അന്തമായിട്ടുള്ളതും"
+      },
+      "answer": "C",
+      "deleted": false,
+      "explanation": {
+        "en": "Key: C (ആദ്യവും അന്തവും), treating it as a dvandva of 'first and last'. Possible key error: in Sanskrit sandhi ആദി + അന്തം = ആദ്യന്തം (ഇ → യ് before അ, as in ഇതി + ആദി = ഇത്യാദി), so the components are ആദിയും അന്തവും (B). ആദ്യ + അന്ത would give ആദ്യാന്തം.",
+        "ml": "ഉത്തരസൂചിക: C (ആദ്യവും അന്തവും), ദ്വന്ദ്വസമാസമായി. ഉത്തരസൂചികയിൽ പിശക് ആകാം: സംസ്കൃതസന്ധിയിൽ ആദി + അന്തം = ആദ്യന്തം (ഇതി + ആദി = ഇത്യാദി പോലെ 'ഇ' യകാരമാകുന്നു); അതിനാൽ ഘടകപദങ്ങൾ ആദിയും അന്തവും (B). ആദ്യ + അന്ത ചേർന്നാൽ ആദ്യാന്തം എന്നാകും."
+      },
+      "facts": [
+        {
+          "en": "A dvandva compound joins two equal words with 'and': ആദിയും അന്തവും = ആദ്യന്തം.",
+          "ml": "തുല്യപ്രാധാന്യമുള്ള പദങ്ങൾ 'ഉം' ചേർത്ത് വിഗ്രഹിക്കുന്നത് ദ്വന്ദ്വസമാസം."
+        }
+      ],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "needs_check",
+      "correct_answer": "B",
+      "correction": {
+        "en": "ആദ്യന്തം is a dvandva compound of ആദി (beginning) and അന്തം (end), from Sanskrit ādyanta = ādi + anta. When ആദി meets അന്തം, the final ഇ becomes യ് (yan sandhi), as in ഇതി + ആദി = ഇത്യാദി. ആദ്യം + അന്തം would instead give ആദ്യാന്തം. So the split is ആദിയും അന്തവും. PSC's key gives C.",
+        "ml": "ആദ്യന്തം എന്നത് ആദി, അന്തം എന്നിവ ചേർന്ന ദ്വന്ദ്വസമാസമാണ് (സംസ്കൃതം ādyanta = ādi + anta). ആദി + അന്തം ചേരുമ്പോൾ 'ഇ' യകാരമാകുന്നു (യൺ സന്ധി), ഇതി + ആദി = ഇത്യാദി എന്നതുപോലെ. ആദ്യം + അന്തം ചേർന്നാൽ ആദ്യാന്തം എന്നാണ് കിട്ടുക. അതിനാൽ ഘടകപദങ്ങൾ ആദിയും അന്തവും. PSC സൂചിക C നൽകുന്നു.",
+        "source_url": "https://www.wisdomlib.org/definition/adyanta"
+      }
+    },
+    {
+      "id": "120-2025-M-A-098",
+      "number": 98,
+      "topic": "Malayalam Grammar – Number",
+      "question_ml": "താഴെ തന്നിരിക്കുന്നവയിൽ സലിംഗബഹുവചനത്തിന് ഉദാഹരണം ഏത്?",
+      "options": {
+        "A": "പശുക്കൾ",
+        "B": "കുട്ടികൾ",
+        "C": "മിടുക്കർ",
+        "D": "പണിക്കാർ"
+      },
+      "answer": "A",
+      "deleted": false,
+      "explanation": {
+        "en": "Key: പശുക്കൾ. സലിംഗബഹുവചനം keeps the gender of the noun; പശു is feminine (cow), so പശുക്കൾ remains feminine. കുട്ടികൾ, മിടുക്കർ and പണിക്കാർ cover both genders, so they are അലിംഗബഹുവചനം.",
+        "ml": "ഉത്തരസൂചിക: പശുക്കൾ. ലിംഗം നിലനിർത്തുന്ന ബഹുവചനമാണ് സലിംഗബഹുവചനം; പശു സ്ത്രീലിംഗമായതിനാൽ പശുക്കൾ സ്ത്രീലിംഗം തന്നെ. കുട്ടികൾ, മിടുക്കർ, പണിക്കാർ എന്നിവ ഇരുലിംഗങ്ങളെയും ഉൾക്കൊള്ളുന്നതിനാൽ അലിംഗബഹുവചനം."
+      },
+      "facts": [
+        {
+          "en": "Other സലിംഗബഹുവചനം examples: ബാലികമാർ (girls), നടികൾ (actresses), അധ്യാപികമാർ (women teachers).",
+          "ml": "സലിംഗബഹുവചനത്തിന് മറ്റ് ഉദാഹരണങ്ങൾ: ബാലികമാർ, നടികൾ."
+        },
+        {
+          "en": "അലിംഗബഹുവചനം examples: മനുഷ്യർ, വീട്ടുകാർ, മക്കൾ.",
+          "ml": "അലിംഗബഹുവചനം: മനുഷ്യർ, വീട്ടുകാർ, മക്കൾ."
+        }
+      ],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "120-2025-M-A-099",
+      "number": 99,
+      "topic": "Malayalam Grammar – Gender",
+      "question_ml": "താഴെ തന്നിരിക്കുന്നവയിൽ പുല്ലിംഗത്തിന് ഉദാഹരണം ഏത്?",
+      "options": {
+        "A": "കണ്ടിതു",
+        "B": "കണ്ടാൻ",
+        "C": "വന്നിതു",
+        "D": "വന്നാൾ"
+      },
+      "answer": "B",
+      "deleted": false,
+      "explanation": {
+        "en": "In old Malayalam verbs carried gender endings: -ആൻ masculine (കണ്ടാൻ = he saw), -ആൾ feminine (വന്നാൾ = she came), -ഇതു neuter (കണ്ടിതു, വന്നിതു).",
+        "ml": "പ്രാചീന മലയാളത്തിൽ ക്രിയയ്ക്ക് ലിംഗപ്രത്യയം ഉണ്ടായിരുന്നു: -ആൻ പുല്ലിംഗം (കണ്ടാൻ), -ആൾ സ്ത്രീലിംഗം (വന്നാൾ), -ഇതു നപുംസകം (കണ്ടിതു, വന്നിതു)."
+      },
+      "facts": [
+        {
+          "en": "Modern Malayalam verbs no longer change with gender (അവൻ വന്നു, അവൾ വന്നു).",
+          "ml": "ആധുനിക മലയാളത്തിൽ ക്രിയ ലിംഗമനുസരിച്ച് മാറുന്നില്ല (അവൻ വന്നു, അവൾ വന്നു)."
+        }
+      ],
+      "memory_tip": {
+        "en": "-ആൻ = അവൻ, -ആൾ = അവൾ, -ഇതു = അത്.",
+        "ml": "-ആൻ = അവൻ, -ആൾ = അവൾ, -ഇതു = അത്."
+      },
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "120-2025-M-A-100",
+      "number": 100,
+      "topic": "Malayalam Vocabulary – One Word Substitution",
+      "question_ml": "'കേട്ടേ തീരൂ എന്നുള്ളത്' എന്നതിന്റെ ഒറ്റപ്പദം ഏതാണ്?",
+      "options": {
+        "A": "വാചാലൻ",
+        "B": "സർവംസഹ",
+        "C": "ശ്രവ്യം",
+        "D": "ശ്രാവ്യം"
+      },
+      "answer": "D",
+      "deleted": false,
+      "explanation": {
+        "en": "ശ്രാവ്യം = that which must be heard (കേട്ടേ തീരൂ എന്നുള്ളത്). ശ്രവ്യം means simply 'audible / fit to be heard' (കേൾക്കാൻ കൊള്ളാവുന്നത്).",
+        "ml": "കേട്ടേ തീരൂ എന്നുള്ളത് = ശ്രാവ്യം. ശ്രവ്യം = കേൾക്കാൻ കഴിയുന്നത്/കൊള്ളാവുന്നത്."
+      },
+      "facts": [
+        {
+          "en": "വാചാലൻ = one who talks a lot.",
+          "ml": "വാചാലൻ = അധികം സംസാരിക്കുന്നവൻ."
+        },
+        {
+          "en": "സർവംസഹ = one who endures everything; a name for the Earth.",
+          "ml": "സർവംസഹ = എല്ലാം സഹിക്കുന്നവൾ; ഭൂമിയുടെ പര്യായം."
+        }
+      ],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    }
+  ]
+}

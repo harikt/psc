@@ -1,0 +1,3594 @@
+{
+  "paper": {
+    "code": "034/2023-M",
+    "exam": "Junior Assistant / LDC",
+    "post": "Junior Assistant / Clerk / LD Clerk (SSLC Level Main Exam 2022)",
+    "category_codes": [],
+    "date_of_test": "2023-05-06",
+    "medium": "Malayalam",
+    "booklet": "A",
+    "answer_key_status": "final",
+    "sources": {
+      "question_paper": "https://www.keralapsc.gov.in/sites/default/files/2023-05/034_2023_m_a.pdf",
+      "answer_key": "https://www.keralapsc.gov.in/sites/default/files/2023-07/fky-034-2023_m.pdf"
+    }
+  },
+  "questions": [
+    {
+      "id": "034-2023-M-A-001",
+      "number": 1,
+      "topic": "Kerala History – Renaissance Leaders",
+      "question_ml": "പൊയ്കയിൽ ശ്രീകുമാര ഗുരുദേവനുമായി യോജിക്കാത്ത പ്രസ്താവന ഏത്?",
+      "statements": [
+        "(1) പത്തനംതിട്ട ജില്ലയിലെ ഇരവിപേരൂരിൽ ജനനം",
+        "(2) പ്രത്യക്ഷ രക്ഷാ ദൈവസഭ സ്ഥാപിച്ചു",
+        "(3) യോഗക്ഷേമ സഭയുമായി ചേർന്ന് പ്രവർത്തിച്ചു",
+        "(4) ശ്രീമൂലം പ്രജാസഭയിൽ 1921 ലും 1931 ലും അംഗമായി"
+      ],
+      "options": {
+        "A": "(1) മാത്രം",
+        "B": "(3) മാത്രം",
+        "C": "(3), (4)",
+        "D": "(1), (3), (4)"
+      },
+      "answer": "B",
+      "deleted": false,
+      "explanation": {
+        "en": "Only statement (3) does not fit. The Yogakshema Sabha was a Namboothiri reform organisation; Poikayil Sree Kumara Gurudevan worked for Dalit communities through his own Prathyaksha Raksha Daiva Sabha (PRDS).",
+        "ml": "പ്രസ്താവന (3) മാത്രമാണ് യോജിക്കാത്തത്. യോഗക്ഷേമ സഭ നമ്പൂതിരി സമുദായ പരിഷ്കരണ സംഘടനയാണ്; പൊയ്കയിൽ ശ്രീകുമാര ഗുരുദേവൻ ദളിത് വിഭാഗങ്ങൾക്കായി പ്രവർത്തിച്ചത് സ്വന്തം സംഘടനയായ പ്രത്യക്ഷ രക്ഷാ ദൈവസഭ (PRDS) വഴിയാണ്."
+      },
+      "facts": [
+        {
+          "en": "He was born at Eraviperoor in the present Pathanamthitta district and is also known as Poikayil Yohannan and Poikayil Appachan.",
+          "ml": "ഇന്നത്തെ പത്തനംതിട്ട ജില്ലയിലെ ഇരവിപേരൂരിൽ ജനിച്ചു; പൊയ്കയിൽ യോഹന്നാൻ, പൊയ്കയിൽ അപ്പച്ചൻ എന്നീ പേരുകളിലും അറിയപ്പെടുന്നു."
+        },
+        {
+          "en": "He founded the PRDS in 1909; its headquarters is at Eraviperoor.",
+          "ml": "1909-ൽ PRDS സ്ഥാപിച്ചു; ആസ്ഥാനം ഇരവിപേരൂർ."
+        },
+        {
+          "en": "He was nominated to the Sree Moolam Praja Sabha in 1921 and 1931.",
+          "ml": "1921-ലും 1931-ലും ശ്രീമൂലം പ്രജാസഭയിൽ അംഗമായി."
+        },
+        {
+          "en": "The Yogakshema Sabha was formed in 1908; V.T. Bhattathiripad was one of its best-known leaders.",
+          "ml": "യോഗക്ഷേമ സഭ രൂപീകരിച്ചത് 1908-ൽ; വി.ടി. ഭട്ടതിരിപ്പാട് അതിന്റെ പ്രമുഖ നേതാക്കളിൽ ഒരാളാണ്."
+        }
+      ],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "034-2023-M-A-002",
+      "number": 2,
+      "topic": "Kerala History – Books and Authors",
+      "question_ml": "ശരിയായ ജോഡി കണ്ടെത്തുക :",
+      "statements": [
+        "(1) മൂഷകവംശകാവ്യം – അതുലൻ",
+        "(2) തൂഹ്ഫത്തുൽ മുജാഹിദീൻ – മക്തി തങ്ങൾ",
+        "(3) കേരളപ്പഴമ – ഹെർമൻ ഗുണ്ടർട്ട്",
+        "(4) കേരള സിംഹം – സി.വി. രാമൻ പിള്ള"
+      ],
+      "options": {
+        "A": "(1), (2)",
+        "B": "(2), (3), (4)",
+        "C": "(2), (4)",
+        "D": "(1), (3)"
+      },
+      "answer": "D",
+      "deleted": false,
+      "explanation": {
+        "en": "Pairs (1) and (3) are correct: Mushakavamsa Kavya is by Atula and Keralappazhama is by Hermann Gundert.",
+        "ml": "(1), (3) ജോഡികളാണ് ശരി: മൂഷകവംശകാവ്യം – അതുലൻ, കേരളപ്പഴമ – ഹെർമൻ ഗുണ്ടർട്ട്."
+      },
+      "facts": [
+        {
+          "en": "Tuhfat-ul-Mujahideen was written by Sheikh Zainuddin Makhdum (II). It describes the resistance to the Portuguese in Malabar.",
+          "ml": "തുഹ്ഫത്തുൽ മുജാഹിദീൻ രചിച്ചത് ശൈഖ് സൈനുദ്ദീൻ മഖ്ദൂം (രണ്ടാമൻ) ആണ്. മലബാറിലെ പോർച്ചുഗീസ് വിരുദ്ധ ചെറുത്തുനിൽപ്പാണ് വിഷയം."
+        },
+        {
+          "en": "Kerala Simham is a novel by Sardar K.M. Panikkar, based on Pazhassi Raja.",
+          "ml": "കേരള സിംഹം സർദാർ കെ.എം. പണിക്കരുടെ നോവലാണ്; പഴശ്ശിരാജയാണ് കേന്ദ്രകഥാപാത്രം."
+        },
+        {
+          "en": "C.V. Raman Pillai wrote Marthandavarma, Dharmaraja and Ramaraja Bahadur.",
+          "ml": "മാർത്താണ്ഡവർമ്മ, ധർമ്മരാജാ, രാമരാജ ബഹദൂർ എന്നിവ സി.വി. രാമൻപിള്ളയുടെ നോവലുകളാണ്."
+        },
+        {
+          "en": "Makthi Thangal (Sayyid Sanaullah Makthi Thangal) was a Muslim social reformer of Kerala.",
+          "ml": "മക്തി തങ്ങൾ (സയ്യിദ് സനാഉല്ല മക്തി തങ്ങൾ) കേരളത്തിലെ മുസ്ലിം സാമൂഹിക പരിഷ്കർത്താവായിരുന്നു."
+        }
+      ],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "034-2023-M-A-003",
+      "number": 3,
+      "topic": "Indian National Movement – Indian National Congress",
+      "question_ml": "ഇന്ത്യൻ നാഷണൽ കോൺഗ്രസ്സ് സംഘടനയുമായി യോജിക്കാത്ത പ്രസ്താവന ഏത്?",
+      "statements": [
+        "(1) ഇന്ത്യൻ നാഷണൽ കോൺഗ്രസ്സിന്റെ ആദ്യത്തെ സെക്രട്ടറി W.C. ബാനർജി ആയിരുന്നു",
+        "(2) INC ന്റെ ആദ്യ സമ്മേളനം നടത്താൻ തീരുമാനിച്ചത് പൂനയിൽ ആയിരുന്നു",
+        "(3) INC ന്റെ ആദ്യ സമ്മേളനത്തിൽ പങ്കെടുത്തത് 72 പേരായിരുന്നു",
+        "(4) INC രണ്ടാം സമ്മേളനം നടന്നത് മദ്രാസിൽ ആയിരുന്നു"
+      ],
+      "options": {
+        "A": "(1), (2)",
+        "B": "(1), (2), (3)",
+        "C": "(3), (4)",
+        "D": "(1), (4)"
+      },
+      "answer": "D",
+      "deleted": false,
+      "explanation": {
+        "en": "Statements (1) and (4) are wrong. W.C. Bonnerjee was the first president; the first (general) secretary was A.O. Hume. The second session (1886) was held in Calcutta, not Madras.",
+        "ml": "(1), (4) പ്രസ്താവനകൾ തെറ്റാണ്. W.C. ബാനർജി ആദ്യ പ്രസിഡന്റായിരുന്നു; ആദ്യ (ജനറൽ) സെക്രട്ടറി എ.ഒ. ഹ്യൂം ആണ്. രണ്ടാം സമ്മേളനം (1886) നടന്നത് മദ്രാസിലല്ല, കൽക്കട്ടയിലാണ്."
+      },
+      "facts": [
+        {
+          "en": "The first session was planned for Poona but was shifted to Bombay because of a cholera outbreak.",
+          "ml": "ആദ്യ സമ്മേളനം പൂനയിൽ നടത്താനാണ് തീരുമാനിച്ചിരുന്നത്; കോളറ പടർന്നതിനാൽ ബോംബെയിലേക്ക് മാറ്റി."
+        },
+        {
+          "en": "It met in December 1885 at Gokuldas Tejpal Sanskrit College, Bombay, with 72 delegates.",
+          "ml": "1885 ഡിസംബറിൽ ബോംബെയിലെ ഗോകുൽദാസ് തേജ്പാൽ സംസ്കൃത കോളേജിൽ 72 പ്രതിനിധികളുമായി സമ്മേളനം നടന്നു."
+        },
+        {
+          "en": "The Calcutta session of 1886 was presided over by Dadabhai Naoroji.",
+          "ml": "1886-ലെ കൽക്കട്ട സമ്മേളനത്തിന്റെ അധ്യക്ഷൻ ദാദാഭായ് നവറോജി ആയിരുന്നു."
+        },
+        {
+          "en": "The third session (1887) was in Madras, with Badruddin Tyabji as president.",
+          "ml": "മൂന്നാം സമ്മേളനമാണ് (1887) മദ്രാസിൽ നടന്നത്; അധ്യക്ഷൻ ബദറുദ്ദീൻ തയാബ്ജി."
+        }
+      ],
+      "memory_tip": {
+        "en": "First three sessions: Bombay, Calcutta, Madras (B-C-M).",
+        "ml": "ആദ്യ മൂന്ന് സമ്മേളനങ്ങൾ: ബോംബെ, കൽക്കട്ട, മദ്രാസ് (B-C-M)."
+      },
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "034-2023-M-A-004",
+      "number": 4,
+      "topic": "Indian History – Reorganisation of States",
+      "question_ml": "ഭാഷാ അടിസ്ഥാനത്തിലുള്ള സംസ്ഥാന പുനഃസംഘടനയുമായി ബന്ധപ്പെട്ട ശരിയായ പ്രസ്താവന കണ്ടെത്തുക :",
+      "statements": [
+        "(1) 1953 ഒക്ടോബർ ഒന്നിന് ആന്ധ്ര സംസ്ഥാനം നിലവിൽ വന്നു",
+        "(2) 1956 ൽ 14 സംസ്ഥാനങ്ങളും 6 കേന്ദ്ര ഭരണപ്രദേശങ്ങളും ഭാഷ അടിസ്ഥാനത്തിൽ രൂപീകരിക്കപ്പെട്ടു",
+        "(3) 1953 നിലവിൽ വന്ന ഭാഷ അടിസ്ഥാനത്തിലുള്ള സംസ്ഥാന പുനഃസംഘടനകമ്മീഷനിൽ ഫസൽ അലി, എസ്.കെ. ധർ, പട്ടാഭി സീതാരാമയ്യ എന്നിവർ അംഗങ്ങൾ ആയിരുന്നു",
+        "(4) ആന്ധ്രാ സംസ്ഥാന രൂപീകരണത്തിന് വേണ്ടി പോറ്റി ശ്രീരാമലു മരണം വരെ നിരാഹാരം അനുഷ്ഠിച്ചു"
+      ],
+      "options": {
+        "A": "(2), (3)",
+        "B": "(3), (4)",
+        "C": "(1), (2), (4)",
+        "D": "(1), (2), (3), (4)"
+      },
+      "answer": "C",
+      "deleted": false,
+      "explanation": {
+        "en": "Statements (1), (2) and (4) are correct. (3) is wrong: the States Reorganisation Commission of 1953 had Fazl Ali (chairman), H.N. Kunzru and K.M. Panikkar.",
+        "ml": "(1), (2), (4) ശരിയാണ്. (3) തെറ്റാണ്: 1953-ലെ സംസ്ഥാന പുനഃസംഘടനാ കമ്മീഷനിൽ ഫസൽ അലി (അധ്യക്ഷൻ), എച്ച്.എൻ. കുൻസ്രു, കെ.എം. പണിക്കർ എന്നിവരായിരുന്നു."
+      },
+      "facts": [
+        {
+          "en": "S.K. Dhar headed the Linguistic Provinces Commission of 1948.",
+          "ml": "1948-ലെ ഭാഷാ പ്രവിശ്യാ കമ്മീഷന്റെ അധ്യക്ഷനായിരുന്നു എസ്.കെ. ധർ."
+        },
+        {
+          "en": "Pattabhi Sitaramayya was in the JVP Committee with Jawaharlal Nehru and Vallabhbhai Patel.",
+          "ml": "പട്ടാഭി സീതാരാമയ്യ ജവഹർലാൽ നെഹ്റു, വല്ലഭ്ഭായ് പട്ടേൽ എന്നിവർക്കൊപ്പം ജെ.വി.പി. കമ്മിറ്റിയിൽ അംഗമായിരുന്നു."
+        },
+        {
+          "en": "Potti Sriramulu died in December 1952 after a fast of more than 50 days.",
+          "ml": "50 ദിവസത്തിലധികം നീണ്ട നിരാഹാരത്തെ തുടർന്ന് 1952 ഡിസംബറിൽ പോറ്റി ശ്രീരാമലു മരിച്ചു."
+        },
+        {
+          "en": "The reorganised states, including Kerala, came into being on 1 November 1956.",
+          "ml": "കേരളം ഉൾപ്പെടെയുള്ള പുനഃസംഘടിത സംസ്ഥാനങ്ങൾ നിലവിൽ വന്നത് 1956 നവംബർ 1-ന്."
+        }
+      ],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "034-2023-M-A-005",
+      "number": 5,
+      "topic": "World History – French Revolution",
+      "question_ml": "ഫ്രഞ്ച് വിപ്ലവവുമായി യോജിക്കാത്ത പ്രസ്താവന കണ്ടെത്തുക :",
+      "statements": [
+        "(1) ഫ്രഞ്ച് വിപ്ലവത്തിന്റെ സമയത്ത് ഫ്രാൻസിലെ ചക്രവർത്തി ലൂയിസ് XIV ആയിരുന്നു",
+        "(2) ടെന്നീസ് കോർട്ടിലെ പ്രതിജ്ഞ ഫ്രഞ്ച് വിപ്ലവവുമായി ബന്ധപ്പെട്ടതാണ്",
+        "(3) പ്രാതിനിധ്യം ഇല്ലാത്ത നികുതിയില്ല എന്നത് ഫ്രഞ്ച് വിപ്ലവത്തിന്റെ പ്രധാന മുദ്രാവാക്യമാണ്",
+        "(4) മൊണ്ടേസ്ക്യു, റൂസോ, ജോൺ ലോക്ക്, തുടങ്ങിയവർ ഫ്രഞ്ച് വിപ്ലവത്തെ സ്വാധീനിച്ച ചിന്തകരായിരുന്നു"
+      ],
+      "options": {
+        "A": "(2), (4)",
+        "B": "(1), (3)",
+        "C": "(1), (2), (3), (4)",
+        "D": "(2), (3), (4)"
+      },
+      "answer": null,
+      "deleted": true,
+      "explanation": {
+        "en": "PSC deleted this question and the reason is not clear from the print. Statements (1) and (3) do not fit: the king at the time was Louis XVI, not Louis XIV, and 'No taxation without representation' was the slogan of the American Revolution. That would point to option B.",
+        "ml": "PSC ഈ ചോദ്യം ഒഴിവാക്കി; കാരണം ചോദ്യത്തിൽ നിന്ന് വ്യക്തമല്ല. (1), (3) പ്രസ്താവനകളാണ് യോജിക്കാത്തത്: അന്നത്തെ രാജാവ് ലൂയി പതിനാലാമനല്ല, ലൂയി പതിനാറാമനാണ്; 'പ്രാതിനിധ്യം ഇല്ലാത്ത നികുതിയില്ല' അമേരിക്കൻ വിപ്ലവത്തിന്റെ മുദ്രാവാക്യമാണ്. ഇതനുസരിച്ച് ഓപ്ഷൻ B ആണ് വരിക."
+      },
+      "facts": [
+        {
+          "en": "The Tennis Court Oath was taken by the Third Estate on 20 June 1789.",
+          "ml": "ടെന്നീസ് കോർട്ട് പ്രതിജ്ഞ എടുത്തത് മൂന്നാം എസ്റ്റേറ്റാണ്, 1789 ജൂൺ 20-ന്."
+        },
+        {
+          "en": "The slogan of the French Revolution was 'Liberty, Equality, Fraternity'.",
+          "ml": "ഫ്രഞ്ച് വിപ്ലവത്തിന്റെ മുദ്രാവാക്യം 'സ്വാതന്ത്ര്യം, സമത്വം, സാഹോദര്യം' എന്നതാണ്."
+        },
+        {
+          "en": "Montesquieu wrote The Spirit of Laws and Rousseau wrote The Social Contract.",
+          "ml": "മൊണ്ടെസ്ക്യു 'ദ സ്പിരിറ്റ് ഓഫ് ലോസ്', റൂസ്സോ 'ദ സോഷ്യൽ കോൺട്രാക്ട്' എന്നിവ രചിച്ചു."
+        },
+        {
+          "en": "John Locke was an English philosopher whose ideas influenced both the American and French revolutions.",
+          "ml": "ജോൺ ലോക്ക് ഇംഗ്ലീഷ് തത്ത്വചിന്തകനാണ്; അദ്ദേഹത്തിന്റെ ആശയങ്ങൾ അമേരിക്കൻ, ഫ്രഞ്ച് വിപ്ലവങ്ങളെ സ്വാധീനിച്ചു."
+        }
+      ],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "needs_check"
+    },
+    {
+      "id": "034-2023-M-A-006",
+      "number": 6,
+      "topic": "International Organisations – United Nations",
+      "question_ml": "ഐക്യരാഷ്ട്ര സഭയുമായി ബന്ധപ്പെട്ട ശരിയായ പ്രസ്താവന കണ്ടെത്തുക :",
+      "statements": [
+        "(1) യുഎൻ കാലാവസ്ഥാ വ്യതിയാനസമ്മേളനം (COP 27) 2022-നവംബറിൽ ഈജിപ്തിലാണ് നടന്നത്",
+        "(2) ഐക്യരാഷ്ട്രസഭയുടെ ഇപ്പോഴത്തെ സെക്രട്ടറി ജനറൽ അന്റോണിയോ ഗുട്ടേ രാസാണ്",
+        "(3) 2022 ലെ മനുഷ്യാവകാശ ദിന മുദ്രാവാക്യം “എല്ലാവർക്കും അന്തസ്സും സ്വാതന്ത്ര്യവും നീതിയും” എന്നുള്ളതാണ്",
+        "(4) മനുഷ്യാവകാശങ്ങളുടെ സാർവ്വത്രിക പ്രഖ്യാപനത്തിന്റെ 75-ാം വാർഷികം ഐക്യരാഷ്ടസഭ 2022 ഡിസംബർ 10 ന് ആഘോഷിച്ചു"
+      ],
+      "options": {
+        "A": "(1), (2), (3)",
+        "B": "(2), (3), (4)",
+        "C": "(1), (2), (3), (4)",
+        "D": "(3), (4)"
+      },
+      "answer": "A",
+      "deleted": false,
+      "explanation": {
+        "en": "Statements (1), (2) and (3) are correct. (4) is wrong: the Universal Declaration of Human Rights was adopted on 10 December 1948, so its 75th anniversary fell on 10 December 2023.",
+        "ml": "(1), (2), (3) ശരിയാണ്. (4) തെറ്റാണ്: മനുഷ്യാവകാശങ്ങളുടെ സാർവ്വത്രിക പ്രഖ്യാപനം അംഗീകരിച്ചത് 1948 ഡിസംബർ 10-നാണ്; അതിനാൽ 75-ാം വാർഷികം 2023 ഡിസംബർ 10-നാണ്."
+      },
+      "facts": [
+        {
+          "en": "COP 27 was held at Sharm el-Sheikh, Egypt, in November 2022.",
+          "ml": "COP 27 നടന്നത് 2022 നവംബറിൽ ഈജിപ്തിലെ ഷാം എൽ-ഷെയ്ഖിലാണ്."
+        },
+        {
+          "en": "António Guterres of Portugal became UN Secretary-General on 1 January 2017.",
+          "ml": "പോർച്ചുഗലുകാരനായ അന്റോണിയോ ഗുട്ടെറസ് 2017 ജനുവരി 1-ന് യു.എൻ. സെക്രട്ടറി ജനറലായി."
+        },
+        {
+          "en": "The 2022 Human Rights Day theme was 'Dignity, Freedom, and Justice for All'. On that day the UN began a year-long campaign leading up to the 75th anniversary.",
+          "ml": "2022-ലെ മനുഷ്യാവകാശ ദിന പ്രമേയം 'എല്ലാവർക്കും അന്തസ്സും സ്വാതന്ത്ര്യവും നീതിയും'. അന്നാണ് 75-ാം വാർഷികത്തിലേക്കുള്ള ഒരു വർഷത്തെ പ്രചാരണം യു.എൻ. തുടങ്ങിയത്."
+        }
+      ],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "needs_check"
+    },
+    {
+      "id": "034-2023-M-A-007",
+      "number": 7,
+      "topic": "Geography – Structure of the Earth",
+      "question_ml": "ഭൂമിയുടെ ആന്തരിക ഘടനയുമായി ബന്ധപ്പെട്ട ശരിയായ പ്രസ്താവന ഏത്?",
+      "statements": [
+        "(1) ഭൂവൽക്കത്തിലെ ഭൂഖണ്ഡങ്ങളുടെ ഭാഗം SIAL എന്നും സിയാലിന് താഴെ കടൽത്തറ ഭാഗം സിമ എന്നും അറിയപ്പെടുന്നു",
+        "(2) ഭൂവൽക്കവും മാന്റിലും തമ്മിൽ വേർതിരിക്കുന്ന വരമ്പാണ് ഗുട്ടൻബർഗ് വിച്ഛിന്നത",
+        "(3) ഭൂവൽക്കവും പുറക്കാമ്പും ചേരുന്നതാണ് ലിത്തോസ്ഫിയർ",
+        "(4) മാന്റിലിന്റെ ദുർബലമായ മുകൾ ഭാഗത്തെ അസ്തനോസ്ഫിയർ എന്ന് വിളിക്കുന്നു"
+      ],
+      "options": {
+        "A": "(1), (4)",
+        "B": "(3), (4)",
+        "C": "(2), (3)",
+        "D": "(2), (4)"
+      },
+      "answer": "A",
+      "deleted": false,
+      "explanation": {
+        "en": "Statements (1) and (4) are correct. The crust and mantle are separated by the Mohorovicic discontinuity, not Gutenberg, and the lithosphere is the crust plus the uppermost mantle, not the outer core.",
+        "ml": "(1), (4) ശരിയാണ്. ഭൂവൽക്കത്തെയും മാന്റിലിനെയും വേർതിരിക്കുന്നത് ഗുട്ടൻബർഗ് അല്ല, മൊഹോറോവിസിക് വിച്ഛിന്നതയാണ്. ഭൂവൽക്കവും മാന്റിലിന്റെ ഏറ്റവും മുകൾഭാഗവും ചേർന്നതാണ് ലിത്തോസ്ഫിയർ; പുറക്കാമ്പ് അതിൽ പെടില്ല."
+      },
+      "facts": [
+        {
+          "en": "The Gutenberg discontinuity separates the mantle from the core.",
+          "ml": "മാന്റിലിനെയും കാമ്പിനെയും (കോർ) വേർതിരിക്കുന്നതാണ് ഗുട്ടൻബർഗ് വിച്ഛിന്നത."
+        },
+        {
+          "en": "SIAL = silica + aluminium; SIMA = silica + magnesium.",
+          "ml": "സിയാൽ = സിലിക്ക + അലുമിനിയം; സിമ = സിലിക്ക + മഗ്നീഷ്യം."
+        },
+        {
+          "en": "The asthenosphere is the weak, partly molten layer below the lithosphere and is the source of magma.",
+          "ml": "ലിത്തോസ്ഫിയറിനു താഴെ ഭാഗികമായി ഉരുകിയ ദുർബലമായ പാളിയാണ് അസ്തനോസ്ഫിയർ; മാഗ്മയുടെ ഉറവിടം ഇതാണ്."
+        }
+      ],
+      "memory_tip": {
+        "en": "Moho comes before Gutenberg as you go down: crust–Moho–mantle–Gutenberg–core.",
+        "ml": "താഴേക്കു പോകുമ്പോൾ: ഭൂവൽക്കം – മോഹോ – മാന്റിൽ – ഗുട്ടൻബർഗ് – കോർ."
+      },
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "034-2023-M-A-008",
+      "number": 8,
+      "topic": "Geography – Atmosphere",
+      "question_ml": "താഴെപ്പറയുന്നവയിൽ ശരിയായ ജോഡിയേത്?",
+      "statements": [
+        "(1) ട്രോപോസ്ഫിയർ – കാലാവസ്ഥ പ്രതിഭാസങ്ങൾ",
+        "(2) അയണോസ്ഫിയർ – റേഡിയോതരംഗങ്ങൾ",
+        "(3) സ്ട്രാറ്റോസ്ഫിയർ – അറോറ",
+        "(4) മിസോസ്ഫിയർ – ഓസോൺ പാളി"
+      ],
+      "options": {
+        "A": "(2), (3)",
+        "B": "(1), (2)",
+        "C": "(3), (4)",
+        "D": "(1), (4)"
+      },
+      "answer": "B",
+      "deleted": false,
+      "explanation": {
+        "en": "Pairs (1) and (2) are correct: weather phenomena occur in the troposphere, and the ionosphere reflects radio waves back to earth.",
+        "ml": "(1), (2) ജോഡികൾ ശരിയാണ്: കാലാവസ്ഥാ പ്രതിഭാസങ്ങൾ നടക്കുന്നത് ട്രോപോസ്ഫിയറിലാണ്; റേഡിയോ തരംഗങ്ങളെ ഭൂമിയിലേക്ക് പ്രതിഫലിപ്പിക്കുന്നത് അയണോസ്ഫിയറാണ്."
+      },
+      "facts": [
+        {
+          "en": "Auroras occur in the ionosphere, not the stratosphere.",
+          "ml": "അറോറ ഉണ്ടാകുന്നത് സ്ട്രാറ്റോസ്ഫിയറിലല്ല, അയണോസ്ഫിയറിലാണ്."
+        },
+        {
+          "en": "The ozone layer lies in the stratosphere, not the mesosphere.",
+          "ml": "ഓസോൺ പാളി മിസോസ്ഫിയറിലല്ല, സ്ട്രാറ്റോസ്ഫിയറിലാണ്."
+        },
+        {
+          "en": "Most meteors burn up in the mesosphere, the coldest layer.",
+          "ml": "ഉൽക്കകൾ ഭൂരിഭാഗവും കത്തിത്തീരുന്നത് ഏറ്റവും തണുപ്പുള്ള പാളിയായ മിസോസ്ഫിയറിലാണ്."
+        }
+      ],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "034-2023-M-A-009",
+      "number": 9,
+      "topic": "Geography – Mountains",
+      "question_ml": "ശരിയായ ജോഡി കണ്ടെത്തുക :",
+      "statements": [
+        "(1) ഹിമാലയ – മടക്കു പർവ്വതം",
+        "(2) വിന്ധ്യാ-സത്പുര – അവശിഷ്ട പർവ്വതം",
+        "(3) ആരവല്ലി – ഖണ്ഡ പർവ്വതം",
+        "(4) ബാരൻ ദ്വീപുകൾ – അഗ്നിപർവ്വതം"
+      ],
+      "options": {
+        "A": "(1), (3)",
+        "B": "(1), (4)",
+        "C": "(2), (3)",
+        "D": "(3), (4)"
+      },
+      "answer": "B",
+      "deleted": false,
+      "explanation": {
+        "en": "Pairs (1) and (4) are correct: the Himalaya is a fold mountain range and Barren Island (Andaman) is a volcano.",
+        "ml": "(1), (4) ജോഡികൾ ശരിയാണ്: ഹിമാലയം മടക്കുപർവ്വതമാണ്; ബാരൻ ദ്വീപ് (ആൻഡമാൻ) അഗ്നിപർവ്വതമാണ്."
+      },
+      "facts": [
+        {
+          "en": "In the standard textbook classification, the Vindhya–Satpura ranges are block mountains.",
+          "ml": "പാഠപുസ്തക വർഗ്ഗീകരണമനുസരിച്ച് വിന്ധ്യാ-സത്പുര ഖണ്ഡപർവ്വതങ്ങളാണ്."
+        },
+        {
+          "en": "The Aravallis are residual (relict) mountains, among the oldest mountain ranges in the world.",
+          "ml": "ആരവല്ലി അവശിഷ്ട പർവ്വതമാണ്; ലോകത്തിലെ ഏറ്റവും പഴക്കമുള്ള പർവ്വതനിരകളിൽ ഒന്ന്."
+        },
+        {
+          "en": "Barren Island is India's only active volcano.",
+          "ml": "ഇന്ത്യയിലെ ഏക സജീവ അഗ്നിപർവ്വതമാണ് ബാരൻ ദ്വീപ്."
+        }
+      ],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "034-2023-M-A-010",
+      "number": 10,
+      "topic": "Geography – Rivers of Kerala",
+      "question_ml": "താഴെപ്പറയുന്നവയിൽ ശരിയായ പ്രസ്താവന കണ്ടെത്തുക :",
+      "statements": [
+        "(1) അർത്ഥശാസ്ത്രത്തിൽ ചൂർണി എന്ന് പരാമർശിച്ചിരിക്കുന്നത് പെരിയാർ നദിയെയാണ്?",
+        "(2) ചാലക്കുടി പുഴ ആനമലയിൽ നിന്ന് ഉത്ഭവിച്ചിരിക്കുന്നു",
+        "(3) പമ്പാനദി അഷ്ടമുടി കായലിൽ ചേരുന്നു",
+        "(4) കബനി നദി കാവേരി നദിയിൽ ചേരുന്നു"
+      ],
+      "options": {
+        "A": "(3), (4)",
+        "B": "(2), (4)",
+        "C": "(1), (2), (4)",
+        "D": "(1), (3)"
+      },
+      "answer": "C",
+      "deleted": false,
+      "explanation": {
+        "en": "Statements (1), (2) and (4) are correct. (3) is wrong: the Pamba flows into Vembanad Lake, not Ashtamudi Lake.",
+        "ml": "(1), (2), (4) ശരിയാണ്. (3) തെറ്റാണ്: പമ്പാനദി ചേരുന്നത് അഷ്ടമുടി കായലിലല്ല, വേമ്പനാട് കായലിലാണ്."
+      },
+      "facts": [
+        {
+          "en": "The Kallada river flows into Ashtamudi Lake.",
+          "ml": "അഷ്ടമുടി കായലിൽ ചേരുന്ന നദിയാണ് കല്ലടയാർ."
+        },
+        {
+          "en": "Kerala's three east-flowing rivers, Kabani, Bhavani and Pambar, are tributaries of the Kaveri system.",
+          "ml": "കേരളത്തിലെ കിഴക്കോട്ടൊഴുകുന്ന മൂന്ന് നദികളായ കബനി, ഭവാനി, പാമ്പാർ എന്നിവ കാവേരി നദീവ്യൂഹത്തിൽ പെടുന്നു."
+        },
+        {
+          "en": "The Periyar (244 km) is the longest river in Kerala. Athirappilly waterfalls are on the Chalakudy river.",
+          "ml": "പെരിയാർ (244 കി.മീ.) കേരളത്തിലെ ഏറ്റവും നീളമുള്ള നദിയാണ്. അതിരപ്പിള്ളി വെള്ളച്ചാട്ടം ചാലക്കുടിപ്പുഴയിലാണ്."
+        }
+      ],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "034-2023-M-A-011",
+      "number": 11,
+      "topic": "Geography – Dams and Rivers",
+      "question_ml": "ശരിയായ ജോഡി കണ്ടെത്തുക :",
+      "statements": [
+        "(1) പോങ് ഡാം – ചമ്പൽ",
+        "(2) മേട്ടൂർ ഡാം – കാവേരി",
+        "(3) തെഹരി ഡാം – ഭഗീരഥി നദി",
+        "(4) ജവഹർ സാഗർ ഡാം – ബിയാസ്"
+      ],
+      "options": {
+        "A": "(1), (4)",
+        "B": "(2), (3)",
+        "C": "(3), (4)",
+        "D": "(1), (2)"
+      },
+      "answer": "B",
+      "deleted": false,
+      "explanation": {
+        "en": "Pairs (2) and (3) are correct: Mettur dam is on the Kaveri (Tamil Nadu) and Tehri dam is on the Bhagirathi (Uttarakhand). Pairs (1) and (4) have their rivers interchanged.",
+        "ml": "(2), (3) ജോഡികൾ ശരിയാണ്: മേട്ടൂർ ഡാം കാവേരിയിലും (തമിഴ്നാട്) തെഹരി ഡാം ഭഗീരഥിയിലും (ഉത്തരാഖണ്ഡ്) ആണ്. (1), (4) ജോഡികളിൽ നദികൾ പരസ്പരം മാറിപ്പോയി."
+      },
+      "facts": [
+        {
+          "en": "Pong dam is on the Beas river in Himachal Pradesh. Its reservoir is called Maharana Pratap Sagar.",
+          "ml": "പോങ് ഡാം ഹിമാചൽ പ്രദേശിൽ ബിയാസ് നദിയിലാണ്. അതിന്റെ ജലസംഭരണി മഹാറാണാ പ്രതാപ് സാഗർ എന്നറിയപ്പെടുന്നു."
+        },
+        {
+          "en": "Jawahar Sagar dam is on the Chambal river in Rajasthan, as is Rana Pratap Sagar dam.",
+          "ml": "ജവഹർ സാഗർ ഡാം രാജസ്ഥാനിൽ ചമ്പൽ നദിയിലാണ്; റാണാ പ്രതാപ് സാഗർ ഡാമും ചമ്പലിലാണ്."
+        },
+        {
+          "en": "Tehri is the tallest dam in India (260.5 m).",
+          "ml": "ഇന്ത്യയിലെ ഏറ്റവും ഉയരമുള്ള അണക്കെട്ടാണ് തെഹരി (260.5 മീ.)."
+        }
+      ],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "034-2023-M-A-012",
+      "number": 12,
+      "topic": "Kerala – Agricultural Research Stations",
+      "question_ml": "ശരിയായ ജോഡി തിരഞ്ഞെടുക്കുക :",
+      "statements": [
+        "(1) ഏത്തവാഴ ഗവേഷണ കേന്ദ്രം – കണ്ണാറ",
+        "(2) കുരുമുളക് ഗവേഷണ കേന്ദ്രം – പന്നിയൂർ",
+        "(3) കേന്ദ്ര തോട്ടവിള ഗവേഷണ കേന്ദ്രം – ശ്രീകാര്യം",
+        "(4) ഇഞ്ചി ഗവേഷണ കേന്ദ്രം – അമ്പലവയൽ"
+      ],
+      "options": {
+        "A": "(1), (2), (3)",
+        "B": "(2), (3), (4)",
+        "C": "(1), (2), (4)",
+        "D": "(1), (3), (4)"
+      },
+      "answer": "C",
+      "deleted": false,
+      "explanation": {
+        "en": "Pairs (1), (2) and (4) are correct. (3) is wrong: the Central Plantation Crops Research Institute (CPCRI) is at Kasaragod; Sreekaryam has the Central Tuber Crops Research Institute (CTCRI).",
+        "ml": "(1), (2), (4) ജോഡികൾ ശരിയാണ്. (3) തെറ്റാണ്: കേന്ദ്ര തോട്ടവിള ഗവേഷണ കേന്ദ്രം (CPCRI) കാസർഗോഡാണ്; ശ്രീകാര്യത്തുള്ളത് കേന്ദ്ര കിഴങ്ങുവർഗ്ഗ ഗവേഷണ കേന്ദ്രം (CTCRI) ആണ്."
+      },
+      "facts": [
+        {
+          "en": "The Banana Research Station at Kannara is in Thrissur district.",
+          "ml": "കണ്ണാറയിലെ വാഴ ഗവേഷണ കേന്ദ്രം തൃശ്ശൂർ ജില്ലയിലാണ്."
+        },
+        {
+          "en": "The Pepper Research Station at Panniyur is in Kannur district. The hybrid pepper Panniyur-1 was developed there.",
+          "ml": "പന്നിയൂരിലെ കുരുമുളക് ഗവേഷണ കേന്ദ്രം കണ്ണൂർ ജില്ലയിലാണ്. സങ്കരയിനം കുരുമുളകായ പന്നിയൂർ-1 വികസിപ്പിച്ചത് ഇവിടെയാണ്."
+        },
+        {
+          "en": "Ambalavayal is in Wayanad district.",
+          "ml": "അമ്പലവയൽ വയനാട് ജില്ലയിലാണ്."
+        }
+      ],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "034-2023-M-A-013",
+      "number": 13,
+      "topic": "Indian Economy – Monetary Policy",
+      "question_ml": "07/12/2022 ലെ പണനയ കമ്മിറ്റി തീരുമാന പ്രകാരം താഴെപ്പറയുന്ന പണനയ ഉപാധികളിൽ ഏറ്റവും ഉയർന്ന നിരക്ക് ഏതിനാണ്?",
+      "options": {
+        "A": "ബാങ്ക് നിരക്ക്",
+        "B": "റിപ്പോ നിരക്ക്",
+        "C": "റിവേഴ്സ് റിപ്പോ നിരക്ക്",
+        "D": "സിആർആർ"
+      },
+      "answer": null,
+      "deleted": true,
+      "explanation": {
+        "en": "PSC deleted this question and the reason is not clear from the print. On 7 December 2022 the repo rate was raised by 0.35 points to 6.25% and the Bank Rate became 6.50%, so the Bank Rate (A) was the highest of the four listed.",
+        "ml": "PSC ഈ ചോദ്യം ഒഴിവാക്കി; കാരണം ചോദ്യത്തിൽ നിന്ന് വ്യക്തമല്ല. 2022 ഡിസംബർ 7-ന് റിപ്പോ നിരക്ക് 0.35 ശതമാനം പോയിന്റ് കൂട്ടി 6.25% ആക്കി; ബാങ്ക് നിരക്ക് 6.50% ആയി. അതിനാൽ നൽകിയ നാലിൽ ഏറ്റവും ഉയർന്നത് ബാങ്ക് നിരക്കാണ് (A)."
+      },
+      "facts": [
+        {
+          "en": "On that date the Marginal Standing Facility (MSF) rate was also 6.50% and the Standing Deposit Facility (SDF) rate was 6.00%.",
+          "ml": "അന്ന് MSF നിരക്കും 6.50% ആയിരുന്നു; SDF നിരക്ക് 6.00%."
+        },
+        {
+          "en": "CRR was 4.50% and the fixed reverse repo rate was 3.35% at that time.",
+          "ml": "അക്കാലത്ത് CRR 4.50 ശതമാനവും സ്ഥിര റിവേഴ്സ് റിപ്പോ നിരക്ക് 3.35 ശതമാനവും ആയിരുന്നു."
+        },
+        {
+          "en": "Repo rate is the rate at which the RBI lends short-term money to banks against securities.",
+          "ml": "സെക്യൂരിറ്റികളുടെ ഈടിൽ RBI ബാങ്കുകൾക്ക് ഹ്രസ്വകാല വായ്പ നൽകുന്ന നിരക്കാണ് റിപ്പോ നിരക്ക്."
+        }
+      ],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "needs_check"
+    },
+    {
+      "id": "034-2023-M-A-014",
+      "number": 14,
+      "topic": "Indian Economy – Economic Reforms 1991",
+      "question_ml": "1991 ലെ സാമ്പത്തികപ്പരിഷ്കരണവുമായി ബന്ധപ്പെട്ട ശരിയായ പ്രസ്താവനകൾ ഏതെല്ലാം?",
+      "statements": [
+        "പ്രസ്താവന I : വിദേശ നിക്ഷേപ സ്ഥാപനങ്ങൾക്ക് ഇന്ത്യൻ ധനകാര്യ വിപണിയിൽ നിക്ഷേപം നടത്താൻ അനുമതി ലഭിച്ചു",
+        "പ്രസ്താവന II : ഇറക്കുമതി നികുതിയിൽ കുറവ് വരുത്തി",
+        "പ്രസ്താവന III : ഇറക്കുമതിക്കുള്ള ലൈസൻസിംഗ് നടപടിക്രമങ്ങൾ ഒഴിവാക്കി"
+      ],
+      "options": {
+        "A": "പ്രസ്താവന I, II ശരിയാണ് III ശരിയല്ല",
+        "B": "പ്രസ്താവന I, III ശരിയാണ് II ശരിയല്ല",
+        "C": "പ്രസ്താവന II, III ശരിയാണ് I ശരിയല്ല",
+        "D": "പ്രസ്താവന I, II, III എല്ലാം ശരിയാണ്"
+      },
+      "answer": "D",
+      "deleted": false,
+      "explanation": {
+        "en": "All three were part of the reforms: foreign institutional investors were allowed into Indian financial markets, import tariffs were reduced, and import licensing was dismantled for most goods.",
+        "ml": "മൂന്നും പരിഷ്കരണത്തിന്റെ ഭാഗമായിരുന്നു: വിദേശ നിക്ഷേപ സ്ഥാപനങ്ങൾക്ക് ഇന്ത്യൻ ധനകാര്യ വിപണിയിൽ നിക്ഷേപാനുമതി നൽകി, ഇറക്കുമതി നികുതി കുറച്ചു, മിക്ക ഉൽപ്പന്നങ്ങൾക്കും ഇറക്കുമതി ലൈസൻസിംഗ് ഒഴിവാക്കി."
+      },
+      "facts": [
+        {
+          "en": "The New Economic Policy of 1991 is summed up as LPG: Liberalisation, Privatisation and Globalisation.",
+          "ml": "1991-ലെ പുതിയ സാമ്പത്തിക നയം LPG എന്നറിയപ്പെടുന്നു: ഉദാരവൽക്കരണം, സ്വകാര്യവൽക്കരണം, ആഗോളവൽക്കരണം."
+        },
+        {
+          "en": "P.V. Narasimha Rao was Prime Minister and Dr. Manmohan Singh was Finance Minister.",
+          "ml": "അന്ന് പ്രധാനമന്ത്രി പി.വി. നരസിംഹ റാവു; ധനമന്ത്രി ഡോ. മൻമോഹൻ സിംഗ്."
+        },
+        {
+          "en": "The immediate cause was the balance of payments crisis of 1991.",
+          "ml": "പെട്ടെന്നുള്ള കാരണം 1991-ലെ വിദേശനാണ്യ (അടവുശിഷ്ട) പ്രതിസന്ധിയായിരുന്നു."
+        }
+      ],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "034-2023-M-A-015",
+      "number": 15,
+      "topic": "Indian Economy – Sectoral Contribution",
+      "question_ml": "2021-22 ലെ സാമ്പത്തിക സർവ്വേ റിപ്പോർട്ട് അനുസരിച്ച് ഇന്ത്യയിൽ ജി ഡി പി യിലേക്ക് വിവിധ മേഖലകൾ നൽകുന്ന സംഭാവനകളെ കുറിച്ചുള്ള പ്രസ്താവനകളിൽ ശരിയായത് ഏത്?",
+      "statements": [
+        "പ്രസ്താവന I : തൃതീയ മേഖല 50 ശതമാനത്തിൽ കൂടുതൽ സംഭാവന നൽകുന്നു",
+        "പ്രസ്താവന II : ദ്വിതീയ മേഖലയുടെ സംഭാവന 30 ശതമാനത്തിൽ കുറവാണ്",
+        "പ്രസ്താവന III : ഏറ്റവും കുറവ് സംഭാവന ചെയ്യുന്നത് പ്രാഥമിക മേഖലയാണ്"
+      ],
+      "options": {
+        "A": "പ്രസ്താവന II, III ശരിയാണ് , I ശരിയല്ല",
+        "B": "പ്രസ്താവന I, III ശരിയാണ് II ശരിയല്ല",
+        "C": "പ്രസ്താവന I, II, III ശരിയല്ല",
+        "D": "പ്രസ്താവന I, II, III എല്ലാം ശരിയാണ്"
+      },
+      "answer": "D",
+      "deleted": false,
+      "explanation": {
+        "en": "All three are correct. The Economic Survey 2021-22 put the shares in GVA for 2021-22 at about 53% for services, 28.2% for industry and 18.8% for agriculture and allied activities.",
+        "ml": "മൂന്നും ശരിയാണ്. 2021-22 സാമ്പത്തിക സർവ്വേ പ്രകാരം GVA-യിലെ വിഹിതം: സേവന മേഖല ഏകദേശം 53%, വ്യവസായം 28.2%, കൃഷിയും അനുബന്ധ മേഖലയും 18.8%."
+      },
+      "facts": [
+        {
+          "en": "Tertiary sector = services, secondary = industry and construction, primary = agriculture, fishing, forestry and the like.",
+          "ml": "തൃതീയ മേഖല = സേവനങ്ങൾ, ദ്വിതീയം = വ്യവസായവും നിർമ്മാണവും, പ്രാഥമികം = കൃഷി, മത്സ്യബന്ധനം, വനവിഭവങ്ങൾ മുതലായവ."
+        },
+        {
+          "en": "Although its share of output is the smallest, the primary sector employs the largest share of India's workers.",
+          "ml": "ഉൽപ്പാദന വിഹിതം ഏറ്റവും കുറവാണെങ്കിലും ഇന്ത്യയിൽ ഏറ്റവും കൂടുതൽ പേർക്ക് തൊഴിൽ നൽകുന്നത് പ്രാഥമിക മേഖലയാണ്."
+        }
+      ],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "needs_check"
+    },
+    {
+      "id": "034-2023-M-A-016",
+      "number": 16,
+      "topic": "Indian Economy – Milk Production",
+      "question_ml": "പാലുല്പാദനവുമായി ബന്ധപ്പെട്ട രണ്ടു പ്രസ്താവനകൾ താഴെ നൽകുന്നു. ശരിയായ പ്രസ്താവന കണ്ടെത്തുക :",
+      "statements": [
+        "പ്രസ്താവന I : ലോകത്ത് ഏറ്റവും കൂടുതൽ പാലുല്പാദിപ്പിക്കുന്നത് ഇന്ത്യയാണ്",
+        "പ്രസ്താവന II : ഇന്ത്യയിൽ ഏറ്റവും കൂടുതൽ പാലുല്പാദിപ്പിക്കുന്ന സംസ്ഥാനം ആന്ധ്രാപ്രദേശ് ആണ്"
+      ],
+      "options": {
+        "A": "പ്രസ്താവന I ശരിയാണ്, II ശരിയല്ല",
+        "B": "പ്രസ്താവന II ശരിയാണ്, I ശരിയല്ല",
+        "C": "പ്രസ്താവന I, II ശരിയാണ്",
+        "D": "പ്രസ്താവന I, II, ശരിയല്ല"
+      },
+      "answer": "A",
+      "deleted": false,
+      "explanation": {
+        "en": "India is the world's largest milk producer, so I is correct. II is wrong: in the 2021-22 figures Rajasthan was first (15.05%) and Uttar Pradesh second (14.93%). Andhra Pradesh was fifth (6.97%).",
+        "ml": "ലോകത്ത് ഏറ്റവും കൂടുതൽ പാൽ ഉൽപ്പാദിപ്പിക്കുന്നത് ഇന്ത്യയാണ്; I ശരി. II തെറ്റ്: 2021-22 കണക്കിൽ രാജസ്ഥാൻ ഒന്നാമതും (15.05%) ഉത്തർപ്രദേശ് രണ്ടാമതുമാണ് (14.93%). ആന്ധ്രാപ്രദേശ് അഞ്ചാമതാണ് (6.97%)."
+      },
+      "facts": [
+        {
+          "en": "India's milk production in 2021-22 was 221.06 million tonnes.",
+          "ml": "2021-22-ൽ ഇന്ത്യയുടെ പാലുൽപ്പാദനം 221.06 ദശലക്ഷം ടൺ ആയിരുന്നു."
+        },
+        {
+          "en": "The rise in milk production is called the White Revolution (Operation Flood). Verghese Kurien is its father in India.",
+          "ml": "പാലുൽപ്പാദന വർധന ധവളവിപ്ലവം (ഓപ്പറേഷൻ ഫ്ലഡ്) എന്നറിയപ്പെടുന്നു. ഇന്ത്യയിൽ ഇതിന്റെ പിതാവ് വർഗീസ് കുര്യൻ."
+        },
+        {
+          "en": "National Milk Day is 26 November, Kurien's birthday.",
+          "ml": "വർഗീസ് കുര്യന്റെ ജന്മദിനമായ നവംബർ 26 ദേശീയ ക്ഷീരദിനമാണ്."
+        }
+      ],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "needs_check"
+    },
+    {
+      "id": "034-2023-M-A-017",
+      "number": 17,
+      "topic": "Geography – Minerals of India",
+      "question_ml": "ധാതുക്കളുടെ ശേഖരമുള്ള സ്ഥലം ലിസ്റ്റ് 1 ലും അവിടെ ഏറ്റവും കൂടുതൽ കാണപ്പെടുന്ന ധാതുക്കൾ ലിസ്റ്റ് 2 ലും നൽകിയിരിക്കുന്നു. ശരിയായ ജോഡികൾ കണ്ടെത്തി ഉത്തരം നൽകുക :",
+      "statements": [
+        "(I) മയൂർഭഞ്ജ് – (a) കൽക്കരി",
+        "(II) കോലാർ – (b) ചെമ്പ്",
+        "(III) റാണിഗഞ്ച് – (c) സ്വർണ്ണം",
+        "(IV) മലഞ്ച്ഖണ്ഡ് – (d) ഇരുമ്പ്"
+      ],
+      "options": {
+        "A": "I-(a), II-(c), III-(b), IV-(d)",
+        "B": "I-(b), II-(d), III-(c), IV-(a)",
+        "C": "I-(d), II-(c), III-(a), IV-(b)",
+        "D": "I-(d), II-(c), III-(b), IV-(a)"
+      },
+      "answer": "C",
+      "deleted": false,
+      "explanation": {
+        "en": "Mayurbhanj (Odisha) – iron, Kolar (Karnataka) – gold, Raniganj (West Bengal) – coal, Malanjkhand (Madhya Pradesh) – copper. So I-d, II-c, III-a, IV-b.",
+        "ml": "മയൂർഭഞ്ജ് (ഒഡീഷ) – ഇരുമ്പ്, കോലാർ (കർണാടക) – സ്വർണ്ണം, റാണിഗഞ്ച് (പശ്ചിമ ബംഗാൾ) – കൽക്കരി, മലഞ്ച്ഖണ്ഡ് (മധ്യപ്രദേശ്) – ചെമ്പ്. അതിനാൽ I-d, II-c, III-a, IV-b."
+      },
+      "facts": [
+        {
+          "en": "Raniganj is the site of India's first coal mine (1774).",
+          "ml": "ഇന്ത്യയിലെ ആദ്യത്തെ കൽക്കരി ഖനി റാണിഗഞ്ചിലാണ് (1774)."
+        },
+        {
+          "en": "The Kolar Gold Fields were closed in 2001. Hutti, also in Karnataka, still produces gold.",
+          "ml": "കോലാർ സ്വർണ്ണഖനി 2001-ൽ അടച്ചു. കർണാടകയിലെ തന്നെ ഹട്ടിയിൽ സ്വർണ്ണം ഖനനം ചെയ്യുന്നു."
+        },
+        {
+          "en": "Khetri in Rajasthan is another well-known copper mining area.",
+          "ml": "ചെമ്പുഖനനത്തിന് പ്രസിദ്ധമായ മറ്റൊരു സ്ഥലമാണ് രാജസ്ഥാനിലെ ഖേത്രി."
+        }
+      ],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "034-2023-M-A-018",
+      "number": 18,
+      "topic": "Indian Economy – NITI Aayog",
+      "question_ml": "നീതി ആയോഗിന്റെ ലക്ഷ്യങ്ങളെ കുറിച്ചുള്ള പ്രസ്താവനകളിൽ ശരിയായത് കണ്ടെത്തി എഴുതുക :",
+      "statements": [
+        "പ്രസ്താവന I : സംസ്ഥാനങ്ങളുടെ സജീവ പങ്കാളിത്തത്തോടെ ദേശീയ വികസന മുൻഗണനകൾ, തന്ത്രങ്ങൾ എന്നിവ സംബന്ധിച്ച കാഴ്ചപ്പാടുകൾ വികസിപ്പിക്കുക.",
+        "പ്രസ്താവന II : സംസ്ഥാനങ്ങളുമായുള്ള ഘടനാപരമായ പിന്തുണ സംവിധാനങ്ങളിലൂടെ സഹകരണ ഫെഡറലിസം വളർത്തിയെടുക്കുക",
+        "പ്രസ്താവന III : സാമ്പത്തിക പുരോഗതിയിൽ നിന്ന് വേണ്ടത്ര പ്രയോജനം ലഭിക്കാത്ത സമൂഹത്തിലെ വിഭാഗങ്ങൾക്കു പ്രത്യേക ശ്രദ്ധ നൽകുക"
+      ],
+      "options": {
+        "A": "പ്രസ്താവന II, III ശരിയാണ്, I ശരിയല്ല",
+        "B": "പ്രസ്താവന I, II ശരിയാണ്, III ശരിയല്ല",
+        "C": "പ്രസ്താവന I, II, III ശരിയല്ല",
+        "D": "പ്രസ്താവന I, II, III എല്ലാം ശരിയാണ്"
+      },
+      "answer": "D",
+      "deleted": false,
+      "explanation": {
+        "en": "All three are among NITI Aayog's stated objectives: a shared vision of national development priorities with the states, cooperative federalism through structured support to states, and special attention to sections that may not benefit enough from economic progress.",
+        "ml": "മൂന്നും നീതി ആയോഗിന്റെ പ്രഖ്യാപിത ലക്ഷ്യങ്ങളാണ്: സംസ്ഥാനങ്ങളുടെ പങ്കാളിത്തത്തോടെ ദേശീയ വികസന മുൻഗണനകളുടെ കാഴ്ചപ്പാട്, സംസ്ഥാനങ്ങൾക്കുള്ള പിന്തുണയിലൂടെ സഹകരണ ഫെഡറലിസം, സാമ്പത്തിക പുരോഗതിയുടെ പ്രയോജനം വേണ്ടത്ര ലഭിക്കാത്തവർക്ക് പ്രത്യേക ശ്രദ്ധ."
+      },
+      "facts": [
+        {
+          "en": "NITI Aayog replaced the Planning Commission on 1 January 2015.",
+          "ml": "2015 ജനുവരി 1-ന് ആസൂത്രണ കമ്മീഷനു പകരം നീതി ആയോഗ് നിലവിൽ വന്നു."
+        },
+        {
+          "en": "NITI = National Institution for Transforming India. The Prime Minister is its chairperson.",
+          "ml": "NITI = National Institution for Transforming India. പ്രധാനമന്ത്രിയാണ് അധ്യക്ഷൻ."
+        },
+        {
+          "en": "It is a policy think tank and does not allot funds to states.",
+          "ml": "ഇത് നയരൂപീകരണ ഉപദേശക സ്ഥാപനമാണ്; സംസ്ഥാനങ്ങൾക്ക് ഫണ്ട് അനുവദിക്കുന്നില്ല."
+        }
+      ],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "034-2023-M-A-019",
+      "number": 19,
+      "topic": "Indian Economy – Planning Commission",
+      "question_ml": "ഇന്ത്യൻ ആസൂത്രണ കമ്മീഷനെക്കുറിച്ചു താഴെപ്പറയുന്ന പ്രസ്താവനകളിൽ ശരിയല്ലാത്തവ ഏത്?",
+      "options": {
+        "A": "ഇന്ത്യൻ ആസൂത്രണ കമ്മീഷൻ 1950 മാർച്ച് 15 നു നിലവിൽ വന്നു",
+        "B": "ഇന്ത്യൻ ആസൂത്രണ കമ്മീഷൻ ഒരു ഭരണഘടനാ സ്ഥാപനമായിരുന്നു",
+        "C": "1950 മുതൽ 2014 വരെ ഇന്ത്യൻ ആസൂത്രണ കമ്മീഷൻ 12 പഞ്ചവത്സരപദ്ധതികൾ നടപ്പിലാക്കി",
+        "D": "2014 ൽ ഇന്ത്യൻ ആസൂത്രണ കമ്മീഷന്റെ പ്രവർത്തനം അവസാനിച്ചു"
+      },
+      "answer": "B",
+      "deleted": false,
+      "explanation": {
+        "en": "B is wrong. The Planning Commission was not a constitutional body; it was set up by a resolution of the Union Cabinet in March 1950.",
+        "ml": "B ആണ് തെറ്റ്. ആസൂത്രണ കമ്മീഷൻ ഭരണഘടനാ സ്ഥാപനമായിരുന്നില്ല; 1950 മാർച്ചിൽ കേന്ദ്ര മന്ത്രിസഭയുടെ പ്രമേയത്തിലൂടെ രൂപീകരിച്ചതാണ്."
+      },
+      "facts": [
+        {
+          "en": "The Prime Minister was its ex-officio chairman; Jawaharlal Nehru was the first.",
+          "ml": "പ്രധാനമന്ത്രിയായിരുന്നു എക്സ്-ഒഫീഷ്യോ ചെയർമാൻ; ആദ്യത്തേത് ജവഹർലാൽ നെഹ്റു."
+        },
+        {
+          "en": "The First Five Year Plan ran from 1951 to 1956 and the twelfth, the last, from 2012 to 2017.",
+          "ml": "ഒന്നാം പഞ്ചവത്സര പദ്ധതി 1951–56; അവസാനത്തേതായ പന്ത്രണ്ടാം പദ്ധതി 2012–17."
+        },
+        {
+          "en": "Finance Commission (Article 280) and Election Commission (Article 324) are examples of constitutional bodies.",
+          "ml": "ധനകാര്യ കമ്മീഷൻ (ആർട്ടിക്കിൾ 280), തിരഞ്ഞെടുപ്പ് കമ്മീഷൻ (ആർട്ടിക്കിൾ 324) എന്നിവ ഭരണഘടനാ സ്ഥാപനങ്ങളാണ്."
+        }
+      ],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "034-2023-M-A-020",
+      "number": 20,
+      "topic": "Indian Constitution – Constituent Assembly",
+      "question_ml": "ഇന്ത്യയുടെ ഭരണഘടനാ നിർമ്മാണ സമിതിയുടെ തെരഞ്ഞെടുപ്പുമായി ബന്ധപ്പെട്ട പ്രസ്താവനകളിൽ ശരിയായത് കണ്ടെത്തുക :",
+      "statements": [
+        "(I) നാട്ടുരാജ്യങ്ങളെ പ്രതിനിധീകരിച്ച് 93 അംഗങ്ങൾ ഉണ്ടായിരുന്നു",
+        "(II) ബ്രിട്ടീഷ് പ്രവശ്യകളിൽ നിന്ന് 296 അംഗങ്ങളെ തെരഞ്ഞെടുത്തു",
+        "(III) ആനുപാതിക പ്രാതിനിധ്യ വ്യവസ്ഥ അടിസ്ഥാനത്തിലാണ് പ്രവശ്യകളിൽ തെരഞ്ഞെടുപ്പ് നടന്നത്",
+        "(IV) ഇന്ത്യ - പാക് വിഭജനത്തിനുശേഷം സമിതിയുടെ അംഗസംഖ്യ 199 ആയി ചുരുങ്ങി"
+      ],
+      "options": {
+        "A": "എല്ലാ പ്രസ്താവനകളും ശരിയാണ്",
+        "B": "I, II, III പ്രസ്താവനകൾ മാത്രം ശരിയാണ്",
+        "C": "III, IV പ്രസ്താവനകൾ തെറ്റാണ്",
+        "D": "I, IV പ്രസ്താവനകൾ മാത്രം ശരിയാണ്"
+      },
+      "answer": "B",
+      "deleted": false,
+      "explanation": {
+        "en": "I, II and III are correct. IV is wrong: after Partition the membership came down to 299, not 199.",
+        "ml": "I, II, III ശരിയാണ്. IV തെറ്റാണ്: വിഭജനത്തിനുശേഷം അംഗസംഖ്യ 199 അല്ല, 299 ആയാണ് കുറഞ്ഞത്."
+      },
+      "facts": [
+        {
+          "en": "The original strength was 389: 296 from British India and 93 from the princely states.",
+          "ml": "ആദ്യ അംഗസംഖ്യ 389: ബ്രിട്ടീഷ് ഇന്ത്യയിൽ നിന്ന് 296, നാട്ടുരാജ്യങ്ങളിൽ നിന്ന് 93."
+        },
+        {
+          "en": "The provincial members were elected indirectly by the provincial legislatures through proportional representation by single transferable vote.",
+          "ml": "പ്രവിശ്യാ അംഗങ്ങളെ തിരഞ്ഞെടുത്തത് പ്രവിശ്യാ നിയമസഭകളാണ്; ഒറ്റക്കൈമാറ്റ വോട്ടോടുകൂടിയ ആനുപാതിക പ്രാതിനിധ്യ രീതിയിൽ."
+        },
+        {
+          "en": "The Assembly was formed under the Cabinet Mission Plan of 1946 and first met on 9 December 1946.",
+          "ml": "1946-ലെ ക്യാബിനറ്റ് മിഷൻ പദ്ധതി പ്രകാരമാണ് സമിതി രൂപീകരിച്ചത്; ആദ്യ സമ്മേളനം 1946 ഡിസംബർ 9-ന്."
+        }
+      ],
+      "memory_tip": {
+        "en": "389 − 90 = 299.",
+        "ml": "389 − 90 = 299."
+      },
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "034-2023-M-A-021",
+      "number": 21,
+      "topic": "Current Affairs – Office Holders",
+      "question_ml": "കേരള സാഹിത്യ അക്കാദമിയുടെ ഇപ്പോഴത്തെ അദ്ധ്യക്ഷൻ/അദ്ധ്യക്ഷ ആരാണ്?",
+      "options": {
+        "A": "ശ്രീമതി സാറാ ജോസഫ്",
+        "B": "ശ്രീ . സി.പി. അബൂബക്കർ",
+        "C": "ശ്രീ. അശോകൻ ചെരുവിൽ",
+        "D": "ശ്രീ. സച്ചിദാനന്ദൻ"
+      },
+      "answer": "D",
+      "deleted": false,
+      "explanation": {
+        "en": "At the time of this exam (May 2023), poet K. Satchidanandan was the president of the Kerala Sahitya Akademi. He took charge in 2022.",
+        "ml": "ഈ പരീക്ഷയുടെ സമയത്ത് (2023 മേയ്) കവി കെ. സച്ചിദാനന്ദനായിരുന്നു കേരള സാഹിത്യ അക്കാദമി അധ്യക്ഷൻ. 2022-ലാണ് അദ്ദേഹം ചുമതലയേറ്റത്."
+      },
+      "facts": [
+        {
+          "en": "C.P. Aboobacker was the secretary of the Akademi at that time.",
+          "ml": "അന്ന് അക്കാദമി സെക്രട്ടറി സി.പി. അബൂബക്കർ ആയിരുന്നു."
+        },
+        {
+          "en": "Asokan Charuvil was the vice-president.",
+          "ml": "വൈസ് പ്രസിഡന്റ് അശോകൻ ചരുവിൽ ആയിരുന്നു."
+        },
+        {
+          "en": "Sarah Joseph is a novelist; Alahayude Penmakkal won her the Kendra Sahitya Akademi Award.",
+          "ml": "സാറാ ജോസഫ് നോവലിസ്റ്റാണ്; 'ആലാഹയുടെ പെണ്മക്കൾ' കേന്ദ്ര സാഹിത്യ അക്കാദമി അവാർഡ് നേടി."
+        },
+        {
+          "en": "The Kerala Sahitya Akademi was set up in 1956 and its headquarters is in Thrissur.",
+          "ml": "1956-ൽ സ്ഥാപിതമായ കേരള സാഹിത്യ അക്കാദമിയുടെ ആസ്ഥാനം തൃശ്ശൂരാണ്."
+        }
+      ],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "needs_check"
+    },
+    {
+      "id": "034-2023-M-A-022",
+      "number": 22,
+      "topic": "Indian Constitution – Amendments",
+      "question_ml": "രാജ്യത്ത് ഒരേ തരത്തിലുള്ള നഗര പാലികാ സംവിധാനങ്ങൾ നടപ്പിൽ വരുത്തിയ ഭരണഘടനാ ഭേദഗതി തെരഞ്ഞെടുക്കുക :",
+      "options": {
+        "A": "നാല്പത്തിനാലാം ഭേദഗതി",
+        "B": "എഴുപത്തി മൂന്നാം ഭേദഗതി",
+        "C": "തൊണ്ണൂറ്റി ഒന്നാം ഭേദഗതി",
+        "D": "എഴുപത്തി നാലാം ഭേദഗതി"
+      },
+      "answer": "D",
+      "deleted": false,
+      "explanation": {
+        "en": "The 74th Amendment Act, 1992 gave constitutional status to urban local bodies (municipalities) and a uniform structure for them. It came into force on 1 June 1993.",
+        "ml": "74-ാം ഭേദഗതി നിയമം (1992) നഗരപാലികകൾക്ക് ഭരണഘടനാ പദവിയും രാജ്യത്താകെ ഏകീകൃത ഘടനയും നൽകി. 1993 ജൂൺ 1-ന് നിലവിൽ വന്നു."
+      },
+      "facts": [
+        {
+          "en": "73rd Amendment (1992): Panchayati Raj institutions; in force from 24 April 1993.",
+          "ml": "73-ാം ഭേദഗതി (1992): പഞ്ചായത്തീരാജ് സ്ഥാപനങ്ങൾ; 1993 ഏപ്രിൽ 24 മുതൽ പ്രാബല്യത്തിൽ."
+        },
+        {
+          "en": "44th Amendment (1978): the right to property was removed from the Fundamental Rights.",
+          "ml": "44-ാം ഭേദഗതി (1978): സ്വത്തവകാശത്തെ മൗലികാവകാശങ്ങളിൽ നിന്ന് ഒഴിവാക്കി."
+        },
+        {
+          "en": "91st Amendment (2003): the size of the Council of Ministers was limited to 15% of the strength of the Lok Sabha or the State Assembly.",
+          "ml": "91-ാം ഭേദഗതി (2003): മന്ത്രിസഭയുടെ വലുപ്പം ലോക്സഭയുടെ/നിയമസഭയുടെ അംഗസംഖ്യയുടെ 15 ശതമാനമായി പരിമിതപ്പെടുത്തി."
+        }
+      ],
+      "memory_tip": {
+        "en": "73 = villages (Panchayat), 74 = towns (Nagarapalika).",
+        "ml": "73 = ഗ്രാമം (പഞ്ചായത്ത്), 74 = നഗരം (നഗരപാലിക)."
+      },
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "034-2023-M-A-023",
+      "number": 23,
+      "topic": "Kerala – Administration",
+      "question_ml": "സംസ്ഥാനത്തിന്റെ ഗവണ്മെന്റ് ഓഫീസുകളിലെ അഴിമതിയെക്കുറിച്ച് അന്വേഷിക്കുന്നതിനായി സ്ഥാപിക്കപ്പെട്ട ഏജൻസി :",
+      "options": {
+        "A": "സംസ്ഥാന ഭരണ പരിഷ്കാര കമ്മീഷൻ",
+        "B": "സംസ്ഥാന വിജിലൻസ് കമ്മീഷൻ",
+        "C": "ലോക് പാൽ",
+        "D": "കേരള അഡ്മിനിസ്ട്രേറ്റീവ് ട്രിബ്യൂണൽ"
+      },
+      "answer": "B",
+      "deleted": false,
+      "explanation": {
+        "en": "The State Vigilance Commission is the agency meant to look into corruption in state government offices. Its central counterpart is the Central Vigilance Commission (CVC).",
+        "ml": "സംസ്ഥാന സർക്കാർ ഓഫീസുകളിലെ അഴിമതി അന്വേഷിക്കാനുള്ള ഏജൻസിയാണ് സംസ്ഥാന വിജിലൻസ് കമ്മീഷൻ. കേന്ദ്രതലത്തിൽ ഇതിനു തുല്യമായത് കേന്ദ്ര വിജിലൻസ് കമ്മീഷനാണ് (CVC)."
+      },
+      "facts": [
+        {
+          "en": "Lokpal looks into corruption at the national level; the state-level body is the Lokayukta.",
+          "ml": "ദേശീയതലത്തിലെ അഴിമതി അന്വേഷിക്കുന്നത് ലോക്പാലാണ്; സംസ്ഥാനതലത്തിൽ ലോകായുക്ത."
+        },
+        {
+          "en": "The Administrative Reforms Commission suggests ways to improve government administration. E.M.S. Namboodiripad headed Kerala's first one.",
+          "ml": "ഭരണം മെച്ചപ്പെടുത്താനുള്ള നിർദ്ദേശങ്ങൾ നൽകുന്നതാണ് ഭരണപരിഷ്കാര കമ്മീഷൻ. കേരളത്തിലെ ആദ്യത്തേതിന്റെ അധ്യക്ഷൻ ഇ.എം.എസ്. നമ്പൂതിരിപ്പാട്."
+        },
+        {
+          "en": "The Kerala Administrative Tribunal settles service disputes of state government employees.",
+          "ml": "സംസ്ഥാന സർക്കാർ ജീവനക്കാരുടെ സർവീസ് തർക്കങ്ങൾ തീർപ്പാക്കുന്നത് കേരള അഡ്മിനിസ്ട്രേറ്റീവ് ട്രിബ്യൂണലാണ്."
+        }
+      ],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "034-2023-M-A-024",
+      "number": 24,
+      "topic": "Indian Constitution – Supreme Court",
+      "question_ml": "ഇന്ത്യയുടെ അമ്പതാമത്തെ സുപ്രീം കോടതി ചീഫ് ജസ്റ്റിസ് ആയി അടുത്തിടെ നിയമിതനായ ജഡ്ജി ആര്?",
+      "options": {
+        "A": "ജസ്റ്റിസ് യു.യു. ലളിത്",
+        "B": "ജസ്റ്റിസ് എസ്.എ. ബോബ്ഡെ",
+        "C": "ജസ്റ്റിസ് എൻ.വി. രമണ",
+        "D": "ജസ്റ്റിസ് ഡി.വൈ. ചന്ദ്രചൂഡ്"
+      },
+      "answer": "D",
+      "deleted": false,
+      "explanation": {
+        "en": "Justice D.Y. Chandrachud was sworn in as the 50th Chief Justice of India on 9 November 2022.",
+        "ml": "2022 നവംബർ 9-ന് ജസ്റ്റിസ് ഡി.വൈ. ചന്ദ്രചൂഡ് ഇന്ത്യയുടെ 50-ാമത് ചീഫ് ജസ്റ്റിസായി സത്യപ്രതിജ്ഞ ചെയ്തു."
+      },
+      "facts": [
+        {
+          "en": "Justice S.A. Bobde was the 47th Chief Justice.",
+          "ml": "ജസ്റ്റിസ് എസ്.എ. ബോബ്ഡെ 47-ാമത് ചീഫ് ജസ്റ്റിസായിരുന്നു."
+        },
+        {
+          "en": "Justice N.V. Ramana was the 48th.",
+          "ml": "ജസ്റ്റിസ് എൻ.വി. രമണ 48-ാമത്."
+        },
+        {
+          "en": "Justice U.U. Lalit was the 49th, with a term of only 74 days.",
+          "ml": "ജസ്റ്റിസ് യു.യു. ലളിത് 49-ാമത്; കാലാവധി 74 ദിവസം മാത്രം."
+        },
+        {
+          "en": "His father Y.V. Chandrachud was the longest-serving Chief Justice of India.",
+          "ml": "അദ്ദേഹത്തിന്റെ പിതാവ് വൈ.വി. ചന്ദ്രചൂഡാണ് ഏറ്റവും കൂടുതൽ കാലം ചീഫ് ജസ്റ്റിസായിരുന്നത്."
+        }
+      ],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "034-2023-M-A-025",
+      "number": 25,
+      "topic": "Laws – Right to Service Act",
+      "question_ml": "സേവന അവകാശ നിയമവുമായി ബന്ധപ്പെട്ട പ്രസ്താവനകളിൽ ശരിയായത് തെരഞ്ഞെടുക്കുക :",
+      "statements": [
+        "(I) ഓരോ ഓഫീസും നൽകുന്ന സേവനങ്ങൾ ലഭ്യമാക്കുന്ന കാലപരിധി വ്യക്തമാക്കണം",
+        "(II) അർഹതപ്പെട്ട സേവനം നിശ്ചിത കാലപരിധിക്കുള്ളിൽ ലഭ്യമാക്കിയില്ലെങ്കിൽ ഉത്തരവാദപ്പെട്ട ഉദ്യോഗസ്ഥൻ പിഴ ഒടുക്കണം",
+        "(III) എല്ലാ ഓഫീസുകളിലും അപേക്ഷകർക്ക് മാർഗ്ഗനിർദ്ദേശം നൽകുന്നതിന് ഒരു ഉദ്യോഗസ്ഥനെ നിയമിക്കണം"
+      ],
+      "options": {
+        "A": "എല്ലാ പ്രസ്താവനകളും ശരിയാണ്",
+        "B": "I, II പ്രസ്താവനകൾ മാത്രം ശരിയാണ്",
+        "C": "II, III പ്രസ്താവനകൾ മാത്രം ശരിയാണ്",
+        "D": "I, III പ്രസ്താവനകൾ മാത്രം ശരിയാണ്"
+      },
+      "answer": "A",
+      "deleted": false,
+      "explanation": {
+        "en": "The key accepts all three. Under the Kerala State Right to Service Act, 2012, each service has a notified time limit and a designated officer, and the officer responsible for a failure can be fined. Needs checking: we could not confirm the exact wording of statement III (an officer to guide applicants) in the Act.",
+        "ml": "ഉത്തരസൂചിക പ്രകാരം മൂന്നും ശരിയാണ്. 2012-ലെ കേരള സംസ്ഥാന സേവനാവകാശ നിയമപ്രകാരം ഓരോ സേവനത്തിനും സമയപരിധിയും നിയുക്ത ഉദ്യോഗസ്ഥനും വിജ്ഞാപനം ചെയ്യണം; വീഴ്ച വരുത്തുന്ന ഉദ്യോഗസ്ഥനിൽ നിന്ന് പിഴ ഈടാക്കാം. പരിശോധിക്കേണ്ടത്: പ്രസ്താവന III (മാർഗ്ഗനിർദ്ദേശത്തിന് ഉദ്യോഗസ്ഥൻ) ഇതേ വാക്കുകളിൽ നിയമത്തിലുണ്ടോ എന്ന് ഉറപ്പാക്കാനായില്ല."
+      },
+      "facts": [
+        {
+          "en": "The Act came into force in Kerala on 1 November 2012.",
+          "ml": "കേരളത്തിൽ നിയമം നിലവിൽ വന്നത് 2012 നവംബർ 1-ന്."
+        },
+        {
+          "en": "If the service is delayed or refused, the applicant can appeal to the first and then the second appellate authority.",
+          "ml": "സേവനം വൈകുകയോ നിഷേധിക്കുകയോ ചെയ്താൽ ഒന്നാം അപ്പീൽ അധികാരിക്കും തുടർന്ന് രണ്ടാം അപ്പീൽ അധികാരിക്കും അപ്പീൽ നൽകാം."
+        },
+        {
+          "en": "When an application is rejected, the reason must be given in writing.",
+          "ml": "അപേക്ഷ നിരസിച്ചാൽ കാരണം രേഖാമൂലം അറിയിക്കണം."
+        }
+      ],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "needs_check"
+    },
+    {
+      "id": "034-2023-M-A-026",
+      "number": 26,
+      "topic": "Indian Constitution – Preamble",
+      "question_ml": "താഴെ തന്നിരിക്കുന്നതിൽ ഇന്ത്യൻ ഭരണഘടനയുടെ ആമുഖത്തിൽ പരാമർശം ഇല്ലാത്ത ആശയം ഏത്?",
+      "options": {
+        "A": "സമത്വം",
+        "B": "സാഹോദര്യം",
+        "C": "ജനാധിപത്യം",
+        "D": "വോട്ടവകാശം"
+      },
+      "answer": "D",
+      "deleted": false,
+      "explanation": {
+        "en": "The right to vote is not mentioned in the Preamble. Adult suffrage is provided for in Article 326.",
+        "ml": "വോട്ടവകാശത്തെക്കുറിച്ച് ആമുഖത്തിൽ പരാമർശമില്ല. പ്രായപൂർത്തി വോട്ടവകാശം പറയുന്നത് ആർട്ടിക്കിൾ 326-ലാണ്."
+      },
+      "facts": [
+        {
+          "en": "The Preamble declares India a Sovereign Socialist Secular Democratic Republic.",
+          "ml": "ഇന്ത്യയെ പരമാധികാര, സ്ഥിതിസമത്വ, മതനിരപേക്ഷ, ജനാധിപത്യ റിപ്പബ്ലിക്കായി ആമുഖം പ്രഖ്യാപിക്കുന്നു."
+        },
+        {
+          "en": "It secures Justice, Liberty and Equality, and promotes Fraternity.",
+          "ml": "നീതി, സ്വാതന്ത്ര്യം, സമത്വം എന്നിവ ഉറപ്പാക്കാനും സാഹോദര്യം വളർത്താനും ആമുഖം ലക്ഷ്യമിടുന്നു."
+        },
+        {
+          "en": "'Socialist', 'Secular' and 'Integrity' were added by the 42nd Amendment (1976).",
+          "ml": "'സോഷ്യലിസ്റ്റ്', 'സെക്കുലർ', 'ഇന്റഗ്രിറ്റി' എന്നീ വാക്കുകൾ ചേർത്തത് 42-ാം ഭേദഗതിയാണ് (1976)."
+        },
+        {
+          "en": "The voting age was lowered from 21 to 18 by the 61st Amendment (1988).",
+          "ml": "വോട്ടിംഗ് പ്രായം 21-ൽ നിന്ന് 18 ആക്കിയത് 61-ാം ഭേദഗതിയാണ് (1988)."
+        }
+      ],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "034-2023-M-A-027",
+      "number": 27,
+      "topic": "Kerala – IT Parks",
+      "question_ml": "ഇന്ത്യയിലെ ആദ്യത്തെ ടെക്നോളജി പാർക്ക് സ്ഥിതിചെയ്യുന്നത് എവിടെ?",
+      "options": {
+        "A": "കൊച്ചി",
+        "B": "ന്യൂഡെൽഹി",
+        "C": "തിരുവനന്തപുരം",
+        "D": "ബാംഗ്ലൂർ"
+      },
+      "answer": "C",
+      "deleted": false,
+      "explanation": {
+        "en": "Technopark in Thiruvananthapuram, set up in 1990, was India's first technology park.",
+        "ml": "1990-ൽ സ്ഥാപിതമായ തിരുവനന്തപുരത്തെ ടെക്നോപാർക്കാണ് ഇന്ത്യയിലെ ആദ്യത്തെ ടെക്നോളജി പാർക്ക്."
+      },
+      "facts": [
+        {
+          "en": "Technopark is at Kazhakkoottam.",
+          "ml": "ടെക്നോപാർക്ക് കഴക്കൂട്ടത്താണ്."
+        },
+        {
+          "en": "Infopark is in Kochi (Kakkanad).",
+          "ml": "ഇൻഫോപാർക്ക് കൊച്ചിയിലാണ് (കാക്കനാട്)."
+        },
+        {
+          "en": "Cyberpark is in Kozhikode.",
+          "ml": "സൈബർപാർക്ക് കോഴിക്കോട്ടാണ്."
+        },
+        {
+          "en": "Bengaluru is known as the Silicon Valley of India.",
+          "ml": "ഇന്ത്യയുടെ സിലിക്കൺ വാലി എന്നറിയപ്പെടുന്നത് ബംഗളൂരുവാണ്."
+        }
+      ],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "034-2023-M-A-028",
+      "number": 28,
+      "topic": "Indian Constitution – Fundamental Duties",
+      "question_ml": "‘മൗലിക കടമകൾ’ ഉൾക്കൊള്ളുന്ന ഭരണഘടനാ വകുപ്പ് ഏത്?",
+      "options": {
+        "A": "ആർട്ടിക്കിൾ 51A",
+        "B": "ആർട്ടിക്കിൾ 32",
+        "C": "ആർട്ടിക്കിൾ 101 A",
+        "D": "ആർട്ടിക്കിൾ 256"
+      },
+      "answer": "A",
+      "deleted": false,
+      "explanation": {
+        "en": "Fundamental Duties are in Article 51A (Part IV A), added by the 42nd Amendment in 1976.",
+        "ml": "മൗലിക കടമകൾ ആർട്ടിക്കിൾ 51A-യിലാണ് (ഭാഗം IV A); 1976-ലെ 42-ാം ഭേദഗതിയിലൂടെ കൂട്ടിച്ചേർത്തു."
+      },
+      "facts": [
+        {
+          "en": "There were 10 duties at first; the 86th Amendment (2002) added the eleventh, on education for children aged 6 to 14.",
+          "ml": "ആദ്യം 10 കടമകളായിരുന്നു; 6–14 വയസ്സുള്ള കുട്ടികളുടെ വിദ്യാഭ്യാസം സംബന്ധിച്ച 11-ാമത്തേത് 86-ാം ഭേദഗതി (2002) ചേർത്തു."
+        },
+        {
+          "en": "They were recommended by the Swaran Singh Committee and borrowed from the Soviet constitution.",
+          "ml": "സ്വരൺ സിംഗ് കമ്മിറ്റിയാണ് ശുപാർശ ചെയ്തത്; ആശയം സോവിയറ്റ് ഭരണഘടനയിൽ നിന്ന്."
+        },
+        {
+          "en": "Article 32 is the right to constitutional remedies; Ambedkar called it the heart and soul of the Constitution.",
+          "ml": "ആർട്ടിക്കിൾ 32 ഭരണഘടനാപരമായ പരിഹാരത്തിനുള്ള അവകാശമാണ്; അംബേദ്കർ ഇതിനെ ഭരണഘടനയുടെ ഹൃദയവും ആത്മാവും എന്ന് വിശേഷിപ്പിച്ചു."
+        },
+        {
+          "en": "Article 256 deals with the obligation of the states to comply with laws made by Parliament.",
+          "ml": "പാർലമെന്റ് നിർമ്മിച്ച നിയമങ്ങൾ പാലിക്കാനുള്ള സംസ്ഥാനങ്ങളുടെ ബാധ്യതയാണ് ആർട്ടിക്കിൾ 256."
+        }
+      ],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "034-2023-M-A-029",
+      "number": 29,
+      "topic": "Kerala – Education",
+      "question_ml": "കേരളത്തിലെ സ്കൂളുകളുടെ ‘മികവിന്റെ കേന്ദ്രങ്ങൾ’ ആക്കി മാറ്റുന്ന ഹൈടെക് പദ്ധതി നടപ്പിലാക്കിയ പൊതുമേഖലാ സ്ഥാപനം ഏത്?",
+      "options": {
+        "A": "കേരള സ്റ്റേറ്റ് ഐ ടി മിഷൻ",
+        "B": "കേരള സ്റ്റേറ്റ് ഇൻഫ്രാസ്ട്രക്ചർ ആൻഡ് ടെക്നോളജി ഫോർ എഡ്യൂക്കേഷൻ",
+        "C": "കേരള സ്റ്റേറ്റ് ഫിനാൻഷ്യൻ എന്റർപ്രൈസസ് ലിമിറ്റഡ്",
+        "D": "കേരള ഇൻഡസ്ട്രിയൽ ഇൻഫ്രാസ്ട്രക്ചർ ഡവലപ്മെന്റ് കോർപ്പറേഷൻ"
+      },
+      "answer": "B",
+      "deleted": false,
+      "explanation": {
+        "en": "The Hi-Tech School project was implemented by KITE (Kerala Infrastructure and Technology for Education), a government company under the General Education Department.",
+        "ml": "ഹൈടെക് സ്കൂൾ പദ്ധതി നടപ്പാക്കിയത് പൊതുവിദ്യാഭ്യാസ വകുപ്പിനു കീഴിലുള്ള സർക്കാർ കമ്പനിയായ കൈറ്റ് (KITE – Kerala Infrastructure and Technology for Education) ആണ്."
+      },
+      "facts": [
+        {
+          "en": "KITE grew out of the IT@School project and became a company in 2017.",
+          "ml": "ഐടി@സ്കൂൾ പ്രോജക്റ്റാണ് 2017-ൽ കൈറ്റ് എന്ന കമ്പനിയായി മാറിയത്."
+        },
+        {
+          "en": "KITE VICTERS is its educational television channel, and Little KITEs is its student IT club network.",
+          "ml": "കൈറ്റ് വിക്ടേഴ്സ് ഇതിന്റെ വിദ്യാഭ്യാസ ചാനലാണ്; ലിറ്റിൽ കൈറ്റ്സ് വിദ്യാർത്ഥികളുടെ ഐ.ടി. ക്ലബ് കൂട്ടായ്മ."
+        },
+        {
+          "en": "KSFE, a chit fund and finance company of the state government, has its headquarters in Thrissur.",
+          "ml": "സംസ്ഥാന സർക്കാരിന്റെ ചിട്ടി-ധനകാര്യ സ്ഥാപനമായ KSFE-യുടെ ആസ്ഥാനം തൃശ്ശൂരാണ്."
+        },
+        {
+          "en": "KINFRA develops industrial parks in Kerala.",
+          "ml": "കേരളത്തിൽ വ്യവസായ പാർക്കുകൾ വികസിപ്പിക്കുന്നത് കിൻഫ്രയാണ് (KINFRA)."
+        }
+      ],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "034-2023-M-A-030",
+      "number": 30,
+      "topic": "Indian Constitution – Fundamental Rights",
+      "question_ml": "നമ്മുടെ മൗലികാവകാശങ്ങൾ സംബന്ധിച്ച തെറ്റായ പ്രസ്താവന തെരഞ്ഞെടുക്കുക :",
+      "options": {
+        "A": "മൗലികാവകാശങ്ങൾ ഭരണഘടനയുടെ മൂന്നാം ഭാഗമാണ്",
+        "B": "മൗലികാവകാശങ്ങൾ നിഷേധിക്കപ്പെട്ടാൽ കോടതിയെ സമീപിക്കാം",
+        "C": "സ്വത്തവകാശം ഒരു മൗലികാവകാശമാണ്",
+        "D": "സുപ്രീംകോടതിയെ മൗലികാവകാശങ്ങളുടെ സംരക്ഷകൻ എന്ന് വിശേഷിപ്പിക്കുന്നു"
+      },
+      "answer": "C",
+      "deleted": false,
+      "explanation": {
+        "en": "C is wrong. The 44th Amendment (1978) removed the right to property from the Fundamental Rights. It is now only a legal right under Article 300A.",
+        "ml": "C ആണ് തെറ്റ്. 44-ാം ഭേദഗതി (1978) സ്വത്തവകാശത്തെ മൗലികാവകാശങ്ങളിൽ നിന്ന് ഒഴിവാക്കി. ഇപ്പോൾ അത് ആർട്ടിക്കിൾ 300A പ്രകാരമുള്ള നിയമപരമായ അവകാശം മാത്രമാണ്."
+      },
+      "facts": [
+        {
+          "en": "Fundamental Rights are in Part III, Articles 12 to 35.",
+          "ml": "മൗലികാവകാശങ്ങൾ ഭാഗം III-ൽ, ആർട്ടിക്കിൾ 12 മുതൽ 35 വരെ."
+        },
+        {
+          "en": "A person can approach the Supreme Court under Article 32 and a High Court under Article 226.",
+          "ml": "ആർട്ടിക്കിൾ 32 പ്രകാരം സുപ്രീംകോടതിയെയും 226 പ്രകാരം ഹൈക്കോടതിയെയും സമീപിക്കാം."
+        },
+        {
+          "en": "There are now six groups of Fundamental Rights; originally there were seven.",
+          "ml": "ഇപ്പോൾ ആറ് വിഭാഗം മൗലികാവകാശങ്ങളുണ്ട്; തുടക്കത്തിൽ ഏഴായിരുന്നു."
+        }
+      ],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "034-2023-M-A-031",
+      "number": 31,
+      "topic": "Kerala – Census 2011",
+      "question_ml": "2011 ലെ സെൻസസ് പ്രകാരം കേരളത്തിൽ സ്ത്രീ-പുരുഷാനുപാതം ഏറ്റവും കൂടുതലുള്ള ജില്ല ഏത്?",
+      "options": {
+        "A": "കണ്ണൂർ",
+        "B": "കോട്ടയം",
+        "C": "പത്തനംതിട്ട",
+        "D": "എറണാകുളം"
+      },
+      "answer": "A",
+      "deleted": false,
+      "explanation": {
+        "en": "Kannur had the highest sex ratio in Kerala in the 2011 Census: 1136 females per 1000 males.",
+        "ml": "2011 സെൻസസ് പ്രകാരം കേരളത്തിൽ ഏറ്റവും ഉയർന്ന സ്ത്രീ-പുരുഷാനുപാതം കണ്ണൂരിലാണ്: 1000 പുരുഷന്മാർക്ക് 1136 സ്ത്രീകൾ."
+      },
+      "facts": [
+        {
+          "en": "Pathanamthitta was second with 1132.",
+          "ml": "1132-ഓടെ പത്തനംതിട്ട രണ്ടാമതാണ്."
+        },
+        {
+          "en": "Idukki had the lowest ratio, 1006.",
+          "ml": "ഏറ്റവും കുറവ് ഇടുക്കിയിലാണ്, 1006."
+        },
+        {
+          "en": "Kerala's overall sex ratio was 1084, the highest among the states.",
+          "ml": "കേരളത്തിന്റെ ആകെ അനുപാതം 1084; സംസ്ഥാനങ്ങളിൽ ഏറ്റവും ഉയർന്നത്."
+        }
+      ],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "034-2023-M-A-032",
+      "number": 32,
+      "topic": "Kerala – Government Schemes",
+      "question_ml": "‘എല്ലാവർക്കും പാർപ്പിടം നൽകുക’ എന്ന ലക്ഷ്യത്തോടെ കേരള സർക്കാർ നടപ്പിലാക്കിവരുന്ന പദ്ധതിയുടെ പേര് :",
+      "options": {
+        "A": "ആർദ്രം പദ്ധതി",
+        "B": "സുഭിക്ഷ കേരളം പദ്ധതി",
+        "C": "റീബിൽഡ് കേരള ഇനിഷ്യേറ്റീവ്",
+        "D": "ലൈഫ് മിഷൻ പദ്ധതി"
+      },
+      "answer": "D",
+      "deleted": false,
+      "explanation": {
+        "en": "LIFE Mission (Livelihood, Inclusion and Financial Empowerment) is the Kerala government's housing scheme for the landless and homeless.",
+        "ml": "ഭൂരഹിതർക്കും ഭവനരഹിതർക്കും വീട് നൽകുന്ന കേരള സർക്കാർ പദ്ധതിയാണ് ലൈഫ് മിഷൻ (Livelihood, Inclusion and Financial Empowerment)."
+      },
+      "facts": [
+        {
+          "en": "Aardram Mission aims at making government hospitals people-friendly and upgrading primary health centres to family health centres.",
+          "ml": "സർക്കാർ ആശുപത്രികൾ ജനസൗഹൃദമാക്കാനും പ്രാഥമികാരോഗ്യ കേന്ദ്രങ്ങളെ കുടുംബാരോഗ്യ കേന്ദ്രങ്ങളാക്കാനുമുള്ളതാണ് ആർദ്രം മിഷൻ."
+        },
+        {
+          "en": "Subhiksha Keralam is a scheme for food self-sufficiency, started during the Covid-19 period in 2020.",
+          "ml": "ഭക്ഷ്യസ്വയംപര്യാപ്തതയ്ക്കായി 2020-ൽ കോവിഡ് കാലത്ത് ആരംഭിച്ച പദ്ധതിയാണ് സുഭിക്ഷ കേരളം."
+        },
+        {
+          "en": "The Rebuild Kerala Initiative was set up for reconstruction after the 2018 floods.",
+          "ml": "2018-ലെ പ്രളയത്തിനു ശേഷമുള്ള പുനർനിർമ്മാണത്തിനുള്ളതാണ് റീബിൽഡ് കേരള ഇനിഷ്യേറ്റീവ്."
+        }
+      ],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "034-2023-M-A-033",
+      "number": 33,
+      "topic": "Indian Constitution – Citizenship",
+      "question_ml": "ഭരണഘടനാ വ്യവസ്ഥകൾ പ്രകാരം ഇന്ത്യൻ പൗരത്വം ലഭിക്കുന്നതിന് അടിസ്ഥാനമല്ലാത്ത മാനദണ്ഡം ഏത്?",
+      "options": {
+        "A": "1950 ജനുവരി 26 ന് ശേഷം ഇന്ത്യൻ ഭൂപ്രദേശത്തു ജനിച്ച വ്യക്തി ആയിരിക്കണം",
+        "B": "മാതാപിതാക്കളിൽ ഒരാൾ ഇന്ത്യൻ പൗരൻ ആയിരിക്കണം",
+        "C": "18 വയസ്സ് പൂർത്തിയായിരിക്കണം",
+        "D": "5 വർഷമോ അതിലധികമോ കാലമായി ഇന്ത്യൻ ഭൂപ്രദേശത്തു താമസിക്കുന്ന ആളായിരിക്കണം"
+      },
+      "answer": "C",
+      "deleted": false,
+      "explanation": {
+        "en": "Age is not a condition for citizenship. Completing 18 years is the qualification to vote. Birth, descent and residence are the recognised bases.",
+        "ml": "പൗരത്വത്തിന് പ്രായം മാനദണ്ഡമല്ല. 18 വയസ്സ് പൂർത്തിയാകുന്നത് വോട്ടവകാശത്തിനുള്ള യോഗ്യതയാണ്. ജനനം, പിന്തുടർച്ച, താമസം എന്നിവയാണ് പൗരത്വത്തിന്റെ അടിസ്ഥാനങ്ങൾ."
+      },
+      "facts": [
+        {
+          "en": "Citizenship is in Part II of the Constitution, Articles 5 to 11.",
+          "ml": "പൗരത്വം ഭരണഘടനയുടെ ഭാഗം II-ൽ, ആർട്ടിക്കിൾ 5 മുതൽ 11 വരെ."
+        },
+        {
+          "en": "Article 5 covers those domiciled in India at the commencement of the Constitution: by birth in India, birth of either parent in India, or ordinary residence for at least five years before it.",
+          "ml": "ഭരണഘടന നിലവിൽ വന്നപ്പോൾ ഇന്ത്യയിൽ സ്ഥിരവാസമുള്ളവരെക്കുറിച്ചാണ് ആർട്ടിക്കിൾ 5: ഇന്ത്യയിൽ ജനനം, മാതാപിതാക്കളിൽ ഒരാളുടെ ഇന്ത്യയിലെ ജനനം, അല്ലെങ്കിൽ തൊട്ടുമുമ്പ് അഞ്ചു വർഷമെങ്കിലും താമസം."
+        },
+        {
+          "en": "The Citizenship Act, 1955 gives five ways to acquire citizenship: birth, descent, registration, naturalisation and incorporation of territory.",
+          "ml": "1955-ലെ പൗരത്വ നിയമപ്രകാരം പൗരത്വം നേടാൻ അഞ്ച് വഴികൾ: ജനനം, പിന്തുടർച്ച, രജിസ്ട്രേഷൻ, ചിരകാലവാസം, പ്രദേശ സംയോജനം."
+        }
+      ],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "034-2023-M-A-034",
+      "number": 34,
+      "topic": "Kerala – Wildlife Sanctuaries",
+      "question_ml": "പക്ഷികളുടെ സംരക്ഷണത്തിനായി നീക്കിവച്ചിരിക്കുന്ന പ്രദേശം :",
+      "options": {
+        "A": "സൈലന്റ് വാലി",
+        "B": "തട്ടേക്കാട്",
+        "C": "ഇരവികുളം",
+        "D": "മുത്തങ്ങ"
+      },
+      "answer": "B",
+      "deleted": false,
+      "explanation": {
+        "en": "Thattekkad in Ernakulam district is a bird sanctuary, the first in Kerala (1983). It is named after ornithologist Dr. Salim Ali.",
+        "ml": "എറണാകുളം ജില്ലയിലെ തട്ടേക്കാട് പക്ഷിസങ്കേതമാണ്; കേരളത്തിലെ ആദ്യത്തേത് (1983). പക്ഷിശാസ്ത്രജ്ഞൻ ഡോ. സലിം അലിയുടെ പേരിലാണ് അറിയപ്പെടുന്നത്."
+      },
+      "facts": [
+        {
+          "en": "Silent Valley is a national park in Palakkad district, known for the lion-tailed macaque.",
+          "ml": "സൈലന്റ് വാലി പാലക്കാട് ജില്ലയിലെ ദേശീയോദ്യാനമാണ്; സിംഹവാലൻ കുരങ്ങുകൾക്ക് പ്രസിദ്ധം."
+        },
+        {
+          "en": "Eravikulam National Park in Idukki protects the Nilgiri tahr.",
+          "ml": "ഇടുക്കിയിലെ ഇരവികുളം ദേശീയോദ്യാനം വരയാടുകളുടെ സംരക്ഷണ കേന്ദ്രമാണ്."
+        },
+        {
+          "en": "Muthanga is part of the Wayanad Wildlife Sanctuary and is known for elephants.",
+          "ml": "മുത്തങ്ങ വയനാട് വന്യജീവി സങ്കേതത്തിന്റെ ഭാഗമാണ്; ആനകൾക്ക് പ്രസിദ്ധം."
+        }
+      ],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "034-2023-M-A-035",
+      "number": 35,
+      "topic": "Science – Biology",
+      "question_ml": "മനുഷ്യശരീരത്തിൽ തരുണാസ്ഥികൾ കാണപ്പെടുന്നത് :",
+      "statements": [
+        "(i) ചെവിക്കുടയിൽ",
+        "(ii) കശേരുകൾക്കിടയിൽ",
+        "(iii) രണ്ട് അസ്ഥികൾ ചേരുന്ന ഭാഗത്ത്",
+        "(iv) നേസൽ സെപ്റ്റത്തിൽ"
+      ],
+      "options": {
+        "A": "(i), (ii), (iii)",
+        "B": "(i), (iii), (iv)",
+        "C": "(ii), (iii), (iv)",
+        "D": "(i), (ii), (iii), (iv)"
+      },
+      "answer": "D",
+      "deleted": false,
+      "explanation": {
+        "en": "Cartilage is found in all four places: the ear pinna, the discs between the vertebrae, the ends of bones at joints, and the nasal septum.",
+        "ml": "നാലിടത്തും തരുണാസ്ഥിയുണ്ട്: ചെവിക്കുട, കശേരുക്കൾക്കിടയിലെ ഡിസ്കുകൾ, സന്ധികളിൽ അസ്ഥികളുടെ അഗ്രഭാഗം, മൂക്കിന്റെ പാലം (നേസൽ സെപ്റ്റം)."
+      },
+      "facts": [
+        {
+          "en": "Cartilage is a flexible connective tissue that reduces friction between bones at joints.",
+          "ml": "സന്ധികളിൽ അസ്ഥികൾ തമ്മിലുള്ള ഘർഷണം കുറയ്ക്കുന്ന, വഴക്കമുള്ള യോജകകലയാണ് തരുണാസ്ഥി."
+        },
+        {
+          "en": "Wearing away of joint cartilage leads to osteoarthritis.",
+          "ml": "സന്ധികളിലെ തരുണാസ്ഥി തേയുന്നത് ഓസ്റ്റിയോ ആർത്രൈറ്റിസിന് കാരണമാകുന്നു."
+        },
+        {
+          "en": "Sharks have a skeleton made of cartilage.",
+          "ml": "സ്രാവുകളുടെ അസ്ഥികൂടം തരുണാസ്ഥി കൊണ്ടാണ്."
+        }
+      ],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "034-2023-M-A-036",
+      "number": 36,
+      "topic": "Science – Biology",
+      "question_ml": "എല്ലുകളുടേയും പല്ലുകളുടേയും വളർച്ചയ്ക്ക് ആവശ്യമില്ലാത്ത ഘടകമേത്?",
+      "options": {
+        "A": "ഇരുമ്പ്",
+        "B": "കാൽസ്യം",
+        "C": "മഗ്നീഷ്യം",
+        "D": "ഫോസ്ഫറസ്"
+      },
+      "answer": "A",
+      "deleted": false,
+      "explanation": {
+        "en": "Iron is needed for making haemoglobin, not for building bones and teeth. Calcium, phosphorus and magnesium go into bones and teeth.",
+        "ml": "ഇരുമ്പ് വേണ്ടത് ഹീമോഗ്ലോബിൻ നിർമ്മാണത്തിനാണ്; എല്ലിന്റെയും പല്ലിന്റെയും ഘടകങ്ങൾ കാൽസ്യം, ഫോസ്ഫറസ്, മഗ്നീഷ്യം എന്നിവയാണ്."
+      },
+      "facts": [
+        {
+          "en": "Iron deficiency causes anaemia.",
+          "ml": "ഇരുമ്പിന്റെ കുറവ് വിളർച്ച (അനീമിയ) ഉണ്ടാക്കുന്നു."
+        },
+        {
+          "en": "Calcium is the most abundant mineral in the human body and is also needed for blood clotting.",
+          "ml": "മനുഷ്യശരീരത്തിൽ ഏറ്റവും കൂടുതലുള്ള ധാതുവാണ് കാൽസ്യം; രക്തം കട്ടപിടിക്കാനും ഇത് വേണം."
+        },
+        {
+          "en": "Vitamin D helps the body absorb calcium; its deficiency causes rickets in children.",
+          "ml": "കാൽസ്യം ആഗിരണം ചെയ്യാൻ വിറ്റാമിൻ D സഹായിക്കുന്നു; ഇതിന്റെ കുറവ് കുട്ടികളിൽ കണ (റിക്കറ്റ്സ്) ഉണ്ടാക്കുന്നു."
+        }
+      ],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "034-2023-M-A-037",
+      "number": 37,
+      "topic": "Science – Diseases",
+      "question_ml": "കോവിഡ് -19 ന് കാരണമായ സൂക്ഷ്മജീവി :",
+      "options": {
+        "A": "ബാക്ടീരിയ",
+        "B": "ഫംഗസ്",
+        "C": "വൈറസ്",
+        "D": "ഫൈലേറിയൽ വിര"
+      },
+      "answer": "C",
+      "deleted": false,
+      "explanation": {
+        "en": "Covid-19 is caused by a virus, SARS-CoV-2, which belongs to the coronavirus family.",
+        "ml": "കൊറോണ വൈറസ് കുടുംബത്തിൽപ്പെട്ട SARS-CoV-2 എന്ന വൈറസാണ് കോവിഡ്-19-ന് കാരണം."
+      },
+      "facts": [
+        {
+          "en": "Bacterial diseases: tuberculosis, cholera, typhoid, leprosy.",
+          "ml": "ബാക്ടീരിയ രോഗങ്ങൾ: ക്ഷയം, കോളറ, ടൈഫോയ്ഡ്, കുഷ്ഠം."
+        },
+        {
+          "en": "Fungal diseases: ringworm, athlete's foot.",
+          "ml": "ഫംഗസ് രോഗങ്ങൾ: വട്ടച്ചൊറി, അത്‌ലറ്റ്സ് ഫൂട്ട്."
+        },
+        {
+          "en": "Filarial worms cause filariasis (elephantiasis), spread by Culex mosquitoes.",
+          "ml": "ഫൈലേറിയൽ വിരകൾ മന്ത് രോഗത്തിന് കാരണമാകുന്നു; പരത്തുന്നത് ക്യൂലക്സ് കൊതുക്."
+        },
+        {
+          "en": "India's first Covid-19 case was reported in Thrissur, Kerala, on 30 January 2020.",
+          "ml": "ഇന്ത്യയിലെ ആദ്യ കോവിഡ് കേസ് 2020 ജനുവരി 30-ന് തൃശ്ശൂരിൽ സ്ഥിരീകരിച്ചു."
+        }
+      ],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "034-2023-M-A-038",
+      "number": 38,
+      "topic": "Science – Biology",
+      "question_ml": "ജന്തുകോശങ്ങളിൽ കൂടുതലായി ഉൽപ്പാദിപ്പിക്കപ്പെടുന്ന വാതകം :",
+      "options": {
+        "A": "കാർബൺ ഡൈ ഓക്സൈഡ്",
+        "B": "ഓക്സിജൻ",
+        "C": "നൈട്രജൻ",
+        "D": "അമോണിയ"
+      },
+      "answer": "A",
+      "deleted": false,
+      "explanation": {
+        "en": "Animal cells break down glucose during respiration and release carbon dioxide, water and energy.",
+        "ml": "കോശശ്വസനത്തിൽ ഗ്ലൂക്കോസ് വിഘടിച്ച് കാർബൺ ഡൈ ഓക്സൈഡ്, ജലം, ഊർജ്ജം എന്നിവ ഉണ്ടാകുന്നു."
+      },
+      "facts": [
+        {
+          "en": "Cellular respiration: C₆H₁₂O₆ + 6O₂ → 6CO₂ + 6H₂O + energy. Most of the energy is released in the mitochondria.",
+          "ml": "കോശശ്വസനം: C₆H₁₂O₆ + 6O₂ → 6CO₂ + 6H₂O + ഊർജ്ജം. ഊർജ്ജത്തിന്റെ ഭൂരിഭാഗവും മൈറ്റോകോൺഡ്രിയയിലാണ് ഉണ്ടാകുന്നത്."
+        },
+        {
+          "en": "Oxygen is released by green plants during photosynthesis.",
+          "ml": "ഹരിതസസ്യങ്ങൾ പ്രകാശസംശ്ലേഷണ സമയത്ത് ഓക്സിജൻ പുറത്തുവിടുന്നു."
+        },
+        {
+          "en": "Ammonia forms when amino acids are broken down; the liver converts it into urea.",
+          "ml": "അമിനോ ആസിഡുകളുടെ വിഘടനത്തിൽ അമോണിയ ഉണ്ടാകുന്നു; കരൾ അതിനെ യൂറിയയാക്കുന്നു."
+        },
+        {
+          "en": "Nitrogen is the most abundant gas in the atmosphere (about 78%).",
+          "ml": "അന്തരീക്ഷത്തിൽ ഏറ്റവും കൂടുതലുള്ള വാതകം നൈട്രജനാണ് (ഏകദേശം 78%)."
+        }
+      ],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "034-2023-M-A-039",
+      "number": 39,
+      "topic": "Kerala – Agricultural Research Stations",
+      "question_ml": "കേന്ദ്ര സുഗന്ധവിള ഗവേഷണ കേന്ദ്രം സ്ഥിതിചെയ്യുന്ന ജില്ല(കൾ) :",
+      "statements": [
+        "(i) കോഴിക്കോട്",
+        "(ii) തിരുവനന്തപുരം",
+        "(iii) ഇടുക്കി",
+        "(iv) കാസർഗോഡ്"
+      ],
+      "options": {
+        "A": "(i), (ii) മാത്രം",
+        "B": "(iii), (iv) മാത്രം",
+        "C": "(i) മാത്രം",
+        "D": "(i), (iv) മാത്രം"
+      },
+      "answer": "C",
+      "deleted": false,
+      "explanation": {
+        "en": "The Indian Institute of Spices Research (ICAR-IISR) is in Kozhikode district only, at Marikunnu.",
+        "ml": "കേന്ദ്ര സുഗന്ധവിള ഗവേഷണ കേന്ദ്രം (ICAR-IISR) കോഴിക്കോട് ജില്ലയിൽ മാത്രമാണ്; മേരിക്കുന്നിൽ."
+      },
+      "facts": [
+        {
+          "en": "Thiruvananthapuram has the Central Tuber Crops Research Institute (Sreekaryam).",
+          "ml": "തിരുവനന്തപുരത്തുള്ളത് കേന്ദ്ര കിഴങ്ങുവർഗ്ഗ ഗവേഷണ കേന്ദ്രമാണ് (ശ്രീകാര്യം)."
+        },
+        {
+          "en": "Kasaragod has the Central Plantation Crops Research Institute (CPCRI).",
+          "ml": "കാസർഗോഡുള്ളത് കേന്ദ്ര തോട്ടവിള ഗവേഷണ കേന്ദ്രമാണ് (CPCRI)."
+        },
+        {
+          "en": "Idukki has the Spices Board's Indian Cardamom Research Institute at Myladumpara.",
+          "ml": "ഇടുക്കിയിലെ മൈലാടുംപാറയിൽ സ്പൈസസ് ബോർഡിന്റെ ഇന്ത്യൻ ഏലം ഗവേഷണ കേന്ദ്രമുണ്ട്."
+        }
+      ],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "034-2023-M-A-040",
+      "number": 40,
+      "topic": "Science – Biology",
+      "question_ml": "എബി (AB) രക്ത ഗ്രൂപ്പുള്ള ഒരാൾക്ക് ഏതൊക്കെ ഗ്രൂപ്പുകാർക്ക് രക്തം ദാനം ചെയ്യാൻ സാധിക്കും?",
+      "options": {
+        "A": "രക്തഗ്രൂപ്പ് എ (A)",
+        "B": "രക്തഗ്രൂപ്പ് ബി (B)",
+        "C": "രക്തഗ്രൂപ്പ് ഒ (O)",
+        "D": "രക്തഗ്രൂപ്പ് എബി (AB)"
+      },
+      "answer": "D",
+      "deleted": false,
+      "explanation": {
+        "en": "AB red cells carry both A and B antigens, so AB blood can be given only to AB persons. People of groups A, B and O have antibodies against one or both antigens.",
+        "ml": "AB രക്തകോശങ്ങളിൽ A, B ആന്റിജനുകൾ രണ്ടും ഉള്ളതിനാൽ AB രക്തം AB ഗ്രൂപ്പുകാർക്കു മാത്രമേ നൽകാനാകൂ. A, B, O ഗ്രൂപ്പുകാരിൽ ഇവയിലൊന്നിനോ രണ്ടിനുമോ എതിരായ ആന്റിബോഡിയുണ്ട്."
+      },
+      "facts": [
+        {
+          "en": "AB is the universal recipient: it has no anti-A or anti-B antibodies in the plasma.",
+          "ml": "AB സാർവ്വിക സ്വീകർത്താവാണ്: പ്ലാസ്മയിൽ ആന്റി-A, ആന്റി-B ആന്റിബോഡികളില്ല."
+        },
+        {
+          "en": "O is the universal donor: its red cells have neither A nor B antigen.",
+          "ml": "O സാർവ്വിക ദാതാവാണ്: രക്തകോശങ്ങളിൽ A, B ആന്റിജനുകളില്ല."
+        },
+        {
+          "en": "Karl Landsteiner discovered the ABO blood groups.",
+          "ml": "ABO രക്തഗ്രൂപ്പുകൾ കണ്ടെത്തിയത് കാൾ ലാൻഡ്സ്റ്റെയ്നർ ആണ്."
+        }
+      ],
+      "memory_tip": {
+        "en": "AB takes from all, gives only to AB. O gives to all, takes only from O.",
+        "ml": "AB എല്ലാവരിൽ നിന്നും വാങ്ങും, AB-ക്കു മാത്രം കൊടുക്കും. O എല്ലാവർക്കും കൊടുക്കും, O-യിൽ നിന്നു മാത്രം വാങ്ങും."
+      },
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "034-2023-M-A-041",
+      "number": 41,
+      "topic": "Geography – Western Ghats",
+      "question_ml": "പശ്ചിമഘട്ടത്തിൽ ഉൾപ്പെടാത്ത സംസ്ഥാനമേത്?",
+      "options": {
+        "A": "കർണ്ണാടക",
+        "B": "രാജസ്ഥാൻ",
+        "C": "തമിഴ്നാട്",
+        "D": "ഗുജറാത്ത്"
+      },
+      "answer": "B",
+      "deleted": false,
+      "explanation": {
+        "en": "The Western Ghats pass through six states: Gujarat, Maharashtra, Goa, Karnataka, Kerala and Tamil Nadu. Rajasthan is not one of them.",
+        "ml": "പശ്ചിമഘട്ടം ആറ് സംസ്ഥാനങ്ങളിലൂടെ കടന്നുപോകുന്നു: ഗുജറാത്ത്, മഹാരാഷ്ട്ര, ഗോവ, കർണാടക, കേരളം, തമിഴ്നാട്. രാജസ്ഥാൻ ഇതിലില്ല."
+      },
+      "facts": [
+        {
+          "en": "The main mountain range of Rajasthan is the Aravalli.",
+          "ml": "രാജസ്ഥാനിലെ പ്രധാന പർവ്വതനിര ആരവല്ലിയാണ്."
+        },
+        {
+          "en": "Anamudi (2695 m) in Kerala is the highest peak of the Western Ghats.",
+          "ml": "കേരളത്തിലെ ആനമുടി (2695 മീ.) പശ്ചിമഘട്ടത്തിലെ ഏറ്റവും ഉയരമുള്ള കൊടുമുടിയാണ്."
+        },
+        {
+          "en": "The Western Ghats became a UNESCO World Heritage site in 2012.",
+          "ml": "2012-ൽ പശ്ചിമഘട്ടം യുനെസ്കോ ലോക പൈതൃക പട്ടികയിൽ ഇടംനേടി."
+        }
+      ],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "034-2023-M-A-042",
+      "number": 42,
+      "topic": "Science – Physics",
+      "question_ml": "ഭൂഗുരുത്വത്വരണം g യെ സംബന്ധിക്കുന്ന ശരിയായ പ്രസ്താവന / നകൾ ഏത്?",
+      "statements": [
+        "(1) g യുടെ മൂല്യം ഭൂമിയുടെ മാസ്സിനേയും ആരത്തേയും ആശ്രയിച്ചിരിക്കുന്നു",
+        "(2) ധ്രുവപ്രദേശങ്ങളിലെ g യുടെ മൂല്യം ഭൂമദ്ധ്യരേഖാപ്രദേശത്തേക്കാൾ കൂടുതലായിരിക്കും",
+        "(3) ഒരു വസ്തുവിന്റെ ഭാരം തീരുമാനിക്കുന്നത് g യുടെ മൂല്യം കണക്കിലെടുത്തുകൊണ്ടാണ്",
+        "(4) ഒരു ആനയും ഒരു ഉറുമ്പും നിർബാധം താഴേക്കു പതിക്കുമ്പോൾ g യുടെ മൂല്യം രണ്ടു പേർക്കും തുല്യമായിരിക്കും"
+      ],
+      "options": {
+        "A": "(1), (2) & (3)",
+        "B": "(2) & (3)",
+        "C": "(1) & (3)",
+        "D": "എല്ലാം ശരിയാണ്"
+      },
+      "answer": "D",
+      "deleted": false,
+      "explanation": {
+        "en": "All four are correct. g = GM/R² depends on the earth's mass and radius; it is greater at the poles because the polar radius is smaller; weight = mg; and g does not depend on the mass of the falling body.",
+        "ml": "നാലും ശരിയാണ്. g = GM/R² ഭൂമിയുടെ മാസിനെയും ആരത്തെയും ആശ്രയിക്കുന്നു; ധ്രുവത്തിൽ ആരം കുറവായതിനാൽ g കൂടുതൽ; ഭാരം = mg; വീഴുന്ന വസ്തുവിന്റെ മാസിനെ g ആശ്രയിക്കുന്നില്ല."
+      },
+      "facts": [
+        {
+          "en": "The average value of g on the earth's surface is 9.8 m/s².",
+          "ml": "ഭൂമിയുടെ ഉപരിതലത്തിൽ g-യുടെ ശരാശരി മൂല്യം 9.8 m/s²."
+        },
+        {
+          "en": "g is zero at the centre of the earth, and it decreases with both height and depth.",
+          "ml": "ഭൂമിയുടെ കേന്ദ്രത്തിൽ g പൂജ്യമാണ്; ഉയരം കൂടുമ്പോഴും ആഴം കൂടുമ്പോഴും g കുറയുന്നു."
+        },
+        {
+          "en": "On the Moon g is about one-sixth of its value on the earth.",
+          "ml": "ചന്ദ്രനിൽ g ഭൂമിയിലേതിന്റെ ഏകദേശം ആറിലൊന്നാണ്."
+        }
+      ],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "034-2023-M-A-043",
+      "number": 43,
+      "topic": "Science – Physics",
+      "question_ml": "ഒരു ഗോളീയ ദർപ്പണത്തിന്റെ വക്രതാ ആരം 40 cm ആണ്. ഈ ദർപ്പണത്തിന്റെ ഫോക്കസ് ദൂരം എത്ര?",
+      "options": {
+        "A": "80 cm",
+        "B": "20 m",
+        "C": "200 cm",
+        "D": "20 cm"
+      },
+      "answer": "D",
+      "deleted": false,
+      "explanation": {
+        "en": "Focal length is half the radius of curvature: f = R/2 = 40/2 = 20 cm. Note the unit: option B is 20 m, not 20 cm.",
+        "ml": "ഫോക്കസ് ദൂരം വക്രതാ ആരത്തിന്റെ പകുതിയാണ്: f = R/2 = 40/2 = 20 cm. യൂണിറ്റ് ശ്രദ്ധിക്കുക: ഓപ്ഷൻ B 20 m ആണ്, 20 cm അല്ല."
+      },
+      "facts": [
+        {
+          "en": "Concave mirrors are used as shaving mirrors and in headlights; convex mirrors are used as rear-view mirrors.",
+          "ml": "കോൺകേവ് ദർപ്പണം ഷേവിംഗ് മിററായും ഹെഡ്‌ലൈറ്റിലും, കോൺവെക്സ് ദർപ്പണം വാഹനങ്ങളിലെ റിയർ വ്യൂ മിററായും ഉപയോഗിക്കുന്നു."
+        }
+      ],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "034-2023-M-A-044",
+      "number": 44,
+      "topic": "Science – Physics",
+      "question_ml": "താഴെ തന്നിരിക്കുന്ന പ്രസ്താവനകളിൽ തെറ്റായ പ്രസ്താവന / നകൾ ഏത്?",
+      "statements": [
+        "(1) ഒരു ദ്രാവകത്തിൽ ഒരു വസ്തുവിന് അനുഭവപ്പെടുന്ന പ്ലവക്ഷമബലം വസ്തുവിന്റെ സാന്ദ്രതയെ മാത്രം ആശ്രയിച്ചിരിക്കുന്നു",
+        "(2) ഒരു വസ്തു ഭാഗികമായോ പൂർണ്ണമായോ ഒരു ദ്രവത്തിൽ മുങ്ങിയിരിക്കുമ്പോൾ അതിൽ അനുഭവപ്പെടുന്ന പ്ലവക്ഷമബലം വസ്തു ആദേശം ചെയ്ത ദ്രവത്തിന്റെ ഭാരത്തിനു തുല്യമായിരിക്കും",
+        "(3) ഒരു കല്ല് ജലത്തിൽ മുങ്ങിയിരിക്കുമ്പോൾ കല്ലിനുണ്ടായ ഭാരക്കുറവ് അതിന് അനുഭവപ്പെടുന്ന പ്ലവക്ഷമ ബലത്തിന് തുല്യമായിരിക്കും",
+        "(4) കടലിൽ നിന്ന് ശുദ്ധജലതടാകത്തിലേക്കു കടക്കുന്ന കപ്പൽ കൂടുതൽ താഴുന്നത് കടൽ ജലത്തിന്റേയും ശുദ്ധജലത്തിന്റേയും സാന്ദ്രതാ വ്യത്യാസം കൊണ്ടാണ്"
+      ],
+      "options": {
+        "A": "(1) മാത്രം",
+        "B": "(2) & (3)",
+        "C": "(1) & (4)",
+        "D": "(4) മാത്രം"
+      },
+      "answer": "A",
+      "deleted": false,
+      "explanation": {
+        "en": "Only (1) is wrong. Buoyant force depends on the density of the liquid and the volume of liquid displaced (F = ρVg), not on the density of the object alone.",
+        "ml": "(1) മാത്രമാണ് തെറ്റ്. പ്ലവക്ഷമബലം ആശ്രയിക്കുന്നത് ദ്രവത്തിന്റെ സാന്ദ്രതയെയും ആദേശം ചെയ്ത ദ്രവത്തിന്റെ വ്യാപ്തത്തെയുമാണ് (F = ρVg); വസ്തുവിന്റെ സാന്ദ്രതയെ മാത്രമല്ല."
+      },
+      "facts": [
+        {
+          "en": "Statement (2) is Archimedes' principle.",
+          "ml": "പ്രസ്താവന (2) ആർക്കിമിഡീസ് തത്ത്വമാണ്."
+        },
+        {
+          "en": "The apparent loss of weight in water equals the buoyant force.",
+          "ml": "ജലത്തിൽ വസ്തുവിനുണ്ടാകുന്ന ഭാരക്കുറവ് പ്ലവക്ഷമബലത്തിന് തുല്യമാണ്."
+        },
+        {
+          "en": "Sea water is denser because of dissolved salt, so a ship sinks a little deeper when it enters fresh water.",
+          "ml": "ഉപ്പ് അലിഞ്ഞിരിക്കുന്നതിനാൽ കടൽജലത്തിന് സാന്ദ്രത കൂടുതലാണ്; അതിനാൽ ശുദ്ധജലത്തിലെത്തുമ്പോൾ കപ്പൽ അൽപ്പം കൂടുതൽ താഴുന്നു."
+        },
+        {
+          "en": "A hydrometer measures the density of liquids; it works on the law of flotation.",
+          "ml": "ദ്രാവകങ്ങളുടെ സാന്ദ്രത അളക്കുന്ന ഉപകരണമാണ് ഹൈഡ്രോമീറ്റർ; പ്ലവനതത്ത്വമാണ് അടിസ്ഥാനം."
+        }
+      ],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "034-2023-M-A-045",
+      "number": 45,
+      "topic": "Science – Chemistry",
+      "question_ml": "ലിക്വിഫൈഡ് നാച്വറൽ ഗ്യാസുമായി (LNG) ബന്ധപ്പെട്ട പ്രസ്താവനകൾ താഴെ തന്നിരിക്കുന്നു. അതിൽ നിന്നും ശരിയായവ കണ്ടെത്തുക :",
+      "statements": [
+        "(1) വാഹനങ്ങളിലും വ്യവസായ ശാലകളിലും തെർമൽ പവർ സ്റ്റേഷനുകളിലും ഇന്ധനമായി ലിക്വിഫൈഡ് നാച്വറൽ ഗ്യാസ് ഉപയോഗിക്കുന്നു",
+        "(2) പ്രകൃതിവാതകത്തെ ദ്രവീകരിച്ച് ദൂരസ്ഥലങ്ങളിലേക്ക് കൊണ്ടുപോകാൻ സാധിക്കും",
+        "(3) അന്തരീക്ഷ താപനിലയിൽ വീണ്ടും വാതകമാക്കി പൈപ്പ് ലൈനുകളിലൂടെ വിതരണം ചെയ്യാനും കഴിയും",
+        "(4) ലിക്വിഫൈഡ് നാച്വറൽ ഗ്യാസിലെ പ്രധാന ഘടകം ബ്യൂട്ടെയ്ൻ ആണ്"
+      ],
+      "options": {
+        "A": "(1), (3) & (4)",
+        "B": "(1), (2) & (4)",
+        "C": "(1), (2) & (3)",
+        "D": "എല്ലാം ശരിയാണ്"
+      },
+      "answer": "C",
+      "deleted": false,
+      "explanation": {
+        "en": "Statements (1), (2) and (3) are correct. (4) is wrong: the main component of LNG is methane. Butane is the main component of LPG.",
+        "ml": "(1), (2), (3) ശരിയാണ്. (4) തെറ്റാണ്: LNG-യുടെ പ്രധാന ഘടകം മീഥെയ്ൻ ആണ്. ബ്യൂട്ടെയ്ൻ LPG-യുടെ പ്രധാന ഘടകമാണ്."
+      },
+      "facts": [
+        {
+          "en": "Natural gas is liquefied by cooling it to about −162 °C, which reduces its volume about 600 times.",
+          "ml": "പ്രകൃതിവാതകത്തെ ഏകദേശം −162 °C വരെ തണുപ്പിച്ചാണ് ദ്രവീകരിക്കുന്നത്; വ്യാപ്തം ഏകദേശം 600 മടങ്ങ് കുറയുന്നു."
+        },
+        {
+          "en": "CNG is compressed natural gas; its main component is also methane.",
+          "ml": "CNG മർദ്ദം പ്രയോഗിച്ച പ്രകൃതിവാതകമാണ്; ഇതിന്റെയും പ്രധാന ഘടകം മീഥെയ്ൻ."
+        },
+        {
+          "en": "Ethyl mercaptan is added to LPG so that leaks can be smelt.",
+          "ml": "LPG ചോർച്ച മണത്തറിയാൻ ഈഥൈൽ മെർക്യാപ്റ്റൻ ചേർക്കുന്നു."
+        },
+        {
+          "en": "Kerala's LNG terminal is at Puthuvype, Kochi.",
+          "ml": "കേരളത്തിലെ LNG ടെർമിനൽ കൊച്ചിയിലെ പുതുവൈപ്പിലാണ്."
+        }
+      ],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "034-2023-M-A-046",
+      "number": 46,
+      "topic": "Science – Physics",
+      "question_ml": "താഴെ തന്നിരിക്കുന്നവയിൽ ബ്രൗൺ എനർജി ഏത്?",
+      "options": {
+        "A": "ബയോഗ്യാസ്",
+        "B": "ന്യൂക്ലിയർ ഊർജ്ജം",
+        "C": "സൗരോർജ്ജം",
+        "D": "കാറ്റിൽ നിന്നുള്ള ഊർജ്ജം"
+      },
+      "answer": "B",
+      "deleted": false,
+      "explanation": {
+        "en": "In the Kerala textbook classification, energy from non-renewable sources such as petroleum, coal and nuclear fuel is brown energy. The other three options are green energy.",
+        "ml": "കേരള പാഠപുസ്തക വർഗ്ഗീകരണമനുസരിച്ച് പെട്രോളിയം, കൽക്കരി, ന്യൂക്ലിയർ ഇന്ധനം തുടങ്ങിയ പുനഃസ്ഥാപിക്കാനാവാത്ത സ്രോതസ്സുകളിൽ നിന്നുള്ള ഊർജ്ജമാണ് ബ്രൗൺ എനർജി. മറ്റു മൂന്നും ഗ്രീൻ എനർജിയാണ്."
+      },
+      "facts": [
+        {
+          "en": "Green energy comes from sources that cause little pollution: sunlight, wind, tides, small hydro and biogas.",
+          "ml": "പരിസ്ഥിതി മലിനീകരണം കുറഞ്ഞ സ്രോതസ്സുകളിൽ നിന്നുള്ളതാണ് ഗ്രീൻ എനർജി: സൂര്യപ്രകാശം, കാറ്റ്, തിരമാല, ചെറുകിട ജലവൈദ്യുതി, ബയോഗ്യാസ്."
+        },
+        {
+          "en": "The main component of biogas is methane.",
+          "ml": "ബയോഗ്യാസിന്റെ പ്രധാന ഘടകം മീഥെയ്ൻ ആണ്."
+        },
+        {
+          "en": "Nuclear power stations work by nuclear fission.",
+          "ml": "ആണവ നിലയങ്ങൾ പ്രവർത്തിക്കുന്നത് ന്യൂക്ലിയർ ഫിഷൻ വഴിയാണ്."
+        }
+      ],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "034-2023-M-A-047",
+      "number": 47,
+      "topic": "Science – Chemistry",
+      "question_ml": "കേരളത്തിൽ പ്രളയമുണ്ടായപ്പോൾ അണുനാശിനി എന്ന നിലയിൽ ബ്ലീച്ചിങ് പൗഡർ വ്യാപകമായി ശുചീകരണ പ്രവർത്തനങ്ങളിൽ ഉപയോഗിച്ചു. അതിനു കാരണം ബ്ലീച്ചിങ് പൗഡർ ജലവുമായി പ്രവർത്തിച്ച് ഏതു വാതകം ഉണ്ടാകുന്നതുകൊണ്ടാണ്?",
+      "options": {
+        "A": "ഓക്സിജൻ",
+        "B": "ഹൈഡ്രജൻ",
+        "C": "നൈട്രജൻ",
+        "D": "ക്ലോറിൻ"
+      },
+      "answer": "D",
+      "deleted": false,
+      "explanation": {
+        "en": "Bleaching powder releases chlorine when it reacts with water, and chlorine kills germs: CaOCl₂ + H₂O → Ca(OH)₂ + Cl₂.",
+        "ml": "ബ്ലീച്ചിങ് പൗഡർ ജലവുമായി പ്രവർത്തിക്കുമ്പോൾ ക്ലോറിൻ ഉണ്ടാകുന്നു; ക്ലോറിൻ അണുക്കളെ നശിപ്പിക്കുന്നു: CaOCl₂ + H₂O → Ca(OH)₂ + Cl₂."
+      },
+      "facts": [
+        {
+          "en": "Bleaching powder is made by passing chlorine over dry slaked lime.",
+          "ml": "ഉണങ്ങിയ നീറ്റുകക്കയിലൂടെ (കാൽസ്യം ഹൈഡ്രോക്സൈഡ്) ക്ലോറിൻ കടത്തിവിട്ടാണ് ബ്ലീച്ചിങ് പൗഡർ നിർമ്മിക്കുന്നത്."
+        },
+        {
+          "en": "Chlorine is a greenish-yellow gas, also used to purify drinking water.",
+          "ml": "പച്ചകലർന്ന മഞ്ഞ നിറമുള്ള വാതകമാണ് ക്ലോറിൻ; കുടിവെള്ള ശുദ്ധീകരണത്തിനും ഉപയോഗിക്കുന്നു."
+        },
+        {
+          "en": "The major floods in Kerala took place in August 2018.",
+          "ml": "കേരളത്തിലെ മഹാപ്രളയം 2018 ഓഗസ്റ്റിലായിരുന്നു."
+        }
+      ],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "034-2023-M-A-048",
+      "number": 48,
+      "topic": "Science – Chemistry",
+      "question_ml": "താഴെ തന്നിരിക്കുന്ന ലായനിയെ സംബന്ധിച്ച പ്രസ്താവനകളിൽ ശരിയായവ തിരഞ്ഞെടുക്കുക :",
+      "statements": [
+        "(1) ലീനത്തിന്റെ സ്വഭാവം ലേയത്വത്തെ സ്വാധീനിക്കുന്ന ഒരു ഘടകമാണ്",
+        "(2) പൂരിതലായനി ഉണ്ടാകുന്നതിനുമുമ്പുള്ള അവസ്ഥയിൽ ലായനിയെ അതിപൂരിതലായനി എന്ന് വിളിക്കുന്നു",
+        "(3) ഒരു നിശ്ചിത താപനിലയിൽ പരമാവധി ലീനം ലയിച്ചു ചേർന്നു കിട്ടുന്ന ലായനിയാണ് പൂരിതലായനി",
+        "(4) എല്ലാ ലവണങ്ങളുടെയും ലേയത്വം താപനില കൂടുമ്പോൾ കൂടുന്നു"
+      ],
+      "options": {
+        "A": "(1) & (3)",
+        "B": "(2) & (4)",
+        "C": "(1), (3) & (4)",
+        "D": "(1), (2), (3) & (4)"
+      },
+      "answer": "A",
+      "deleted": false,
+      "explanation": {
+        "en": "Statements (1) and (3) are correct. (2) is wrong: before saturation the solution is unsaturated, not supersaturated. (4) is wrong: the solubility of some salts, such as cerium sulphate, falls as temperature rises.",
+        "ml": "(1), (3) ശരിയാണ്. (2) തെറ്റ്: പൂരിതമാകുന്നതിനു മുമ്പുള്ള ലായനി അപൂരിത ലായനിയാണ്, അതിപൂരിതമല്ല. (4) തെറ്റ്: സീറിയം സൾഫേറ്റ് പോലുള്ള ചില ലവണങ്ങളുടെ ലേയത്വം താപനില കൂടുമ്പോൾ കുറയുന്നു."
+      },
+      "facts": [
+        {
+          "en": "A supersaturated solution holds more solute than a saturated solution at the same temperature, and the extra solute crystallises easily.",
+          "ml": "ഒരേ താപനിലയിൽ പൂരിതലായനിയിലുള്ളതിനെക്കാൾ കൂടുതൽ ലീനം അടങ്ങിയതാണ് അതിപൂരിത ലായനി; അധികമുള്ള ലീനം എളുപ്പം പരലുകളായി വേർതിരിയും."
+        },
+        {
+          "en": "The nature of the solute, the nature of the solvent and temperature affect solubility.",
+          "ml": "ലീനത്തിന്റെ സ്വഭാവം, ലായകത്തിന്റെ സ്വഭാവം, താപനില എന്നിവ ലേയത്വത്തെ സ്വാധീനിക്കുന്നു."
+        },
+        {
+          "en": "The solubility of gases in water decreases as temperature rises.",
+          "ml": "താപനില കൂടുമ്പോൾ ജലത്തിൽ വാതകങ്ങളുടെ ലേയത്വം കുറയുന്നു."
+        }
+      ],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "034-2023-M-A-049",
+      "number": 49,
+      "topic": "Science – Chemistry",
+      "question_ml": "ആറ്റം മാതൃകയുമായി ബന്ധമുള്ള ഏതാനും ചില പ്രസ്താവനകൾ താഴെ തന്നിരിക്കുന്നു. അതിൽ ശരിയായ പ്രസ്താവന/നകൾ ഏതാണ്?",
+      "statements": [
+        "(1) റൂഥർഫോർഡിന്റെ സൗരയൂഥമാതൃകയിൽ ഇലക്ട്രോണുകൾ ന്യൂക്ലിയസിനു ചുറ്റും സഞ്ചരിക്കുമ്പോൾ ഊർജ്ജം നഷ്ടമാവുകയും ക്രമേണ അത് ന്യൂക്ലിയസിൽ പതിക്കുകയും ചെയ്യുന്നു",
+        "(2) ബോർ മാതൃകയിൽ ഒരു നിശ്ചിത ഷെല്ലിൽ പ്രദക്ഷിണം ചെയ്യുന്നിടത്തോളം കാലം ഇലക്ട്രോണുകൾക്ക് ഊർജ്ജം കൂടുകയോ കുറയുകയോ ചെയ്യുന്നില്ല",
+        "(3) ബോർ മാതൃകാപ്രകാരം ന്യൂക്ലിയസിൽ നിന്നുള്ള അകലം കൂടുന്തോറും ഷെല്ലുകളുടെ ഊർജ്ജം കൂടി വരുന്നു",
+        "(4) തോംസൺ മാതൃകയിൽ തണ്ണിമത്തന്റെ ഭക്ഷ്യയോഗ്യമായ ഭാഗത്തിലുടനീളം പോസിറ്റീവ് ചാർജ്ജും വിത്ത് പോലെ ഇലക്ട്രോണുകളും വിതരണം ചെയ്യുന്ന ഒരു തണ്ണിമത്തനുമായി ആറ്റത്തെ ഉപമിച്ചിരിക്കുന്നു"
+      ],
+      "options": {
+        "A": "(2) & (3)",
+        "B": "(1), (2) & (4)",
+        "C": "(1), (2) & (3)",
+        "D": "(1), (2), (3) & (4)"
+      },
+      "answer": "D",
+      "deleted": false,
+      "explanation": {
+        "en": "All four are correct. Statement (1) is the main drawback of Rutherford's model: a revolving electron should lose energy and fall into the nucleus. Bohr's model answered this with fixed shells of definite energy.",
+        "ml": "നാലും ശരിയാണ്. പ്രസ്താവന (1) റൂഥർഫോർഡ് മാതൃകയുടെ പ്രധാന പരിമിതിയാണ്: ചുറ്റുന്ന ഇലക്ട്രോൺ ഊർജ്ജം നഷ്ടപ്പെട്ട് ന്യൂക്ലിയസിൽ പതിക്കേണ്ടതാണ്. നിശ്ചിത ഊർജ്ജമുള്ള ഷെല്ലുകൾ എന്ന ആശയത്തിലൂടെ ബോർ ഇതിന് പരിഹാരം നൽകി."
+      },
+      "facts": [
+        {
+          "en": "J.J. Thomson discovered the electron (1897). His model is also called the plum pudding model.",
+          "ml": "ഇലക്ട്രോൺ കണ്ടെത്തിയത് ജെ.ജെ. തോംസൺ ആണ് (1897). അദ്ദേഹത്തിന്റെ മാതൃക പ്ലം പുഡ്ഡിംഗ് മാതൃക എന്നും അറിയപ്പെടുന്നു."
+        },
+        {
+          "en": "Rutherford discovered the nucleus through the gold foil (alpha scattering) experiment.",
+          "ml": "സ്വർണ്ണത്തകിട് (ആൽഫാ കണ വിസരണ) പരീക്ഷണത്തിലൂടെ റൂഥർഫോർഡ് ന്യൂക്ലിയസ് കണ്ടെത്തി."
+        },
+        {
+          "en": "The shells are named K, L, M, N; the K shell, nearest the nucleus, has the least energy.",
+          "ml": "ഷെല്ലുകൾ K, L, M, N എന്നറിയപ്പെടുന്നു; ന്യൂക്ലിയസിനോട് ഏറ്റവും അടുത്ത K ഷെല്ലിനാണ് ഏറ്റവും കുറഞ്ഞ ഊർജ്ജം."
+        }
+      ],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "034-2023-M-A-050",
+      "number": 50,
+      "topic": "Science – Nobel Prize",
+      "question_ml": "2022 ലെ രസതന്ത്രത്തിനുള്ള നോബൽ സമ്മാനം കരോലിൻ ആർ. ബെർട്ടോസി, മോർട്ടൻ മെൽഡൽ, കെ. ബാരി ഷാർപ്ലെസ് എന്നിവർക്കു ലഭിച്ചു. എന്ത് വികസിപ്പിച്ചെടുത്തതിനാണ് ഇവർക്ക് നോബൽ സമ്മാനം കിട്ടിയത്?",
+      "options": {
+        "A": "ലിഥിയം അയൺ ബാറ്ററികളുടെ വികസനത്തിന്",
+        "B": "അസിമട്രിക് ഓർഗാനോ കറ്റാലിസിസ് വികസനം",
+        "C": "ജീനോം എഡിറ്റിംഗിനുള്ള ഒരു രീതി വികസിപ്പിച്ചതിന്",
+        "D": "ക്ലിക്ക് കെമിസ്ട്രിയുടേയും ബയോഓർത്തോഗണൽ കെമിസ്ട്രിയുടെയും വികസനം"
+      },
+      "answer": "D",
+      "deleted": false,
+      "explanation": {
+        "en": "The 2022 Nobel Prize in Chemistry was given for the development of click chemistry and bioorthogonal chemistry.",
+        "ml": "ക്ലിക്ക് കെമിസ്ട്രിയുടെയും ബയോഓർത്തോഗണൽ കെമിസ്ട്രിയുടെയും വികസനത്തിനാണ് 2022-ലെ രസതന്ത്ര നോബൽ."
+      },
+      "facts": [
+        {
+          "en": "2019: lithium-ion batteries – John Goodenough, Stanley Whittingham and Akira Yoshino.",
+          "ml": "2019: ലിഥിയം അയൺ ബാറ്ററി – ജോൺ ഗുഡിനഫ്, സ്റ്റാൻലി വിറ്റിംഗ്ഹാം, അകിര യോഷിനോ."
+        },
+        {
+          "en": "2020: genome editing (CRISPR-Cas9) – Emmanuelle Charpentier and Jennifer Doudna.",
+          "ml": "2020: ജീനോം എഡിറ്റിംഗ് (CRISPR-Cas9) – ഇമ്മാനുവൽ ഷാർപന്റിയർ, ജെന്നിഫർ ഡൗഡ്ന."
+        },
+        {
+          "en": "2021: asymmetric organocatalysis – Benjamin List and David MacMillan.",
+          "ml": "2021: അസിമട്രിക് ഓർഗാനോ കറ്റാലിസിസ് – ബെഞ്ചമിൻ ലിസ്റ്റ്, ഡേവിഡ് മാക്മില്ലൻ."
+        },
+        {
+          "en": "2022 was Barry Sharpless's second Nobel Prize in Chemistry; his first was in 2001.",
+          "ml": "ബാരി ഷാർപ്ലെസിന്റെ രണ്ടാമത്തെ രസതന്ത്ര നോബലാണ് 2022-ലേത്; ആദ്യത്തേത് 2001-ൽ."
+        }
+      ],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "034-2023-M-A-051",
+      "number": 51,
+      "topic": "Science – Environment",
+      "question_ml": "ഇന്ത്യയിലെ വലിയ നഗരങ്ങളിലെ വായു മലിനീകരണത്തിന് കാരണമാകുന്നത് ഏതു ലോഹത്തിന്റെ സാന്നിധ്യമാണ്?",
+      "options": {
+        "A": "അമോണിയ",
+        "B": "ലെഡ്",
+        "C": "മഗ്നീഷ്യം",
+        "D": "ഓസോൺ"
+      },
+      "answer": "B",
+      "deleted": false,
+      "explanation": {
+        "en": "Lead is a toxic heavy metal found in polluted city air. It came mainly from leaded petrol, and also comes from battery and metal industries.",
+        "ml": "മലിനമായ നഗരവായുവിൽ കാണുന്ന വിഷസ്വഭാവമുള്ള ഘനലോഹമാണ് ലെഡ് (ഈയം). ലെഡ് ചേർത്ത പെട്രോളായിരുന്നു പ്രധാന ഉറവിടം; ബാറ്ററി, ലോഹ വ്യവസായങ്ങളിൽ നിന്നും ഇത് വായുവിലെത്തുന്നു."
+      },
+      "facts": [
+        {
+          "en": "Ammonia (NH₃) and ozone (O₃) are gases, not metals.",
+          "ml": "അമോണിയയും (NH₃) ഓസോണും (O₃) വാതകങ്ങളാണ്, ലോഹങ്ങളല്ല."
+        },
+        {
+          "en": "Magnesium is a light metal; it is the central atom in chlorophyll.",
+          "ml": "മഗ്നീഷ്യം ഭാരം കുറഞ്ഞ ലോഹമാണ്; ഹരിതകത്തിലെ (ക്ലോറോഫിൽ) കേന്ദ്ര ആറ്റം ഇതാണ്."
+        },
+        {
+          "en": "Lead poisoning is called plumbism.",
+          "ml": "ലെഡ് മൂലമുള്ള വിഷബാധയാണ് പ്ലംബിസം."
+        }
+      ],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "034-2023-M-A-052",
+      "number": 52,
+      "topic": "Sports – Paralympics",
+      "question_ml": "അവനി ലഖര പാരാലിബിക്സിൽ സ്വർണ്ണം നേടിയത് ഏത് ഇനത്തിലാണ്?",
+      "options": {
+        "A": "10 മീ. എയർ റൈഫിൾ വിഭാഗം",
+        "B": "25 മീ. എയർ റൈഫിൾ വിഭാഗം",
+        "C": "75 മീ. എയർ റൈഫിൾ വിഭാഗം",
+        "D": "100 മീ. എയർ റൈഫിൾ വിഭാഗം"
+      },
+      "answer": "A",
+      "deleted": false,
+      "explanation": {
+        "en": "Avani Lekhara won gold in the women's 10 m air rifle standing SH1 event at the Tokyo 2020 Paralympics (held in 2021).",
+        "ml": "ടോക്കിയോ 2020 പാരാലിമ്പിക്സിൽ (നടന്നത് 2021-ൽ) വനിതകളുടെ 10 മീറ്റർ എയർ റൈഫിൾ സ്റ്റാൻഡിങ് SH1 ഇനത്തിലാണ് അവനി ലേഖര സ്വർണം നേടിയത്."
+      },
+      "facts": [
+        {
+          "en": "She was the first Indian woman to win a Paralympic gold medal.",
+          "ml": "പാരാലിമ്പിക്സിൽ സ്വർണം നേടിയ ആദ്യ ഇന്ത്യൻ വനിതയാണ് അവനി."
+        },
+        {
+          "en": "At the same Games she also won bronze in the 50 m rifle 3 positions SH1 event.",
+          "ml": "അതേ ഗെയിംസിൽ 50 മീറ്റർ റൈഫിൾ 3 പൊസിഷൻസ് SH1 ഇനത്തിൽ വെങ്കലവും നേടി."
+        }
+      ],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "034-2023-M-A-053",
+      "number": 53,
+      "topic": "Indian National Movement – Salt Satyagraha in Kerala",
+      "question_ml": "‘വരിക വരിക സഹജരേ’ എന്നു തുടങ്ങുന്ന ദേശഭക്തി ഗാനത്തിന്റെ രചയിതാവ് ആര്?",
+      "options": {
+        "A": "സഹോദരൻ അയ്യപ്പൻ",
+        "B": "അംശി നാരായണപിള്ള",
+        "C": "കുമാരനാശാൻ",
+        "D": "എ.കെ. ഗോപാലൻ"
+      },
+      "answer": "B",
+      "deleted": false,
+      "explanation": {
+        "en": "Amsi Narayana Pillai wrote 'Varika varika sahajare', the marching song of the Salt Satyagraha in Kerala (1930).",
+        "ml": "കേരളത്തിലെ ഉപ്പുസത്യഗ്രഹത്തിന്റെ (1930) ജാഥാഗാനമായ ‘വരിക വരിക സഹജരേ’ എഴുതിയത് അംശി നാരായണപിള്ളയാണ്."
+      },
+      "facts": [
+        {
+          "en": "Sahodaran Ayyappan organised the inter-dining (Misrabhojanam) at Cherai in 1917.",
+          "ml": "1917-ൽ ചെറായിയിൽ മിശ്രഭോജനം സംഘടിപ്പിച്ചത് സഹോദരൻ അയ്യപ്പനാണ്."
+        },
+        {
+          "en": "Kumaranasan wrote Veenapoovu, Duravastha and Chandalabhikshuki.",
+          "ml": "വീണപൂവ്, ദുരവസ്ഥ, ചണ്ഡാലഭിക്ഷുകി എന്നിവ കുമാരനാശാന്റെ കൃതികളാണ്."
+        },
+        {
+          "en": "A.K. Gopalan was the volunteer captain of the Guruvayur Satyagraha (1931–32).",
+          "ml": "ഗുരുവായൂർ സത്യഗ്രഹത്തിന്റെ (1931–32) വോളന്റിയർ ക്യാപ്റ്റനായിരുന്നു എ.കെ. ഗോപാലൻ."
+        },
+        {
+          "en": "K. Kelappan led the Salt Satyagraha march from Kozhikode to Payyannur.",
+          "ml": "കോഴിക്കോട്ടുനിന്ന് പയ്യന്നൂരിലേക്കുള്ള ഉപ്പുസത്യഗ്രഹ ജാഥ നയിച്ചത് കെ. കേളപ്പനാണ്."
+        }
+      ],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "034-2023-M-A-054",
+      "number": 54,
+      "topic": "Kerala Culture – Kathakali",
+      "question_ml": "കഥകളിയിലെ ആദ്യത്തെ ചടങ്ങിന്റെ പേര് എന്ത്?",
+      "options": {
+        "A": "തിരനോട്ടം",
+        "B": "പുറപ്പാട്",
+        "C": "കേളികൊട്ട്",
+        "D": "തോടയം"
+      },
+      "answer": "C",
+      "deleted": false,
+      "explanation": {
+        "en": "Kelikottu is the first ceremony. It is the drumming at dusk that announces the Kathakali performance.",
+        "ml": "കഥകളിയിലെ ആദ്യ ചടങ്ങ് കേളികൊട്ടാണ്. കഥകളി നടക്കുന്ന വിവരം നാട്ടുകാരെ അറിയിക്കാൻ സന്ധ്യയ്ക്ക് നടത്തുന്ന കൊട്ടാണിത്."
+      },
+      "facts": [
+        {
+          "en": "Thodayam is an invocatory dance performed behind the curtain.",
+          "ml": "തിരശ്ശീലയ്ക്ക് പിന്നിൽ നടത്തുന്ന പ്രാർഥനാപരമായ നൃത്തമാണ് തോടയം."
+        },
+        {
+          "en": "Purappadu comes after thodayam and the vandana slokam.",
+          "ml": "തോടയത്തിനും വന്ദനശ്ലോകത്തിനും ശേഷമാണ് പുറപ്പാട്."
+        },
+        {
+          "en": "Thiranottam is the dramatic first appearance of characters such as kathi over a partly lowered curtain.",
+          "ml": "കത്തി തുടങ്ങിയ വേഷങ്ങൾ തിരശ്ശീല താഴ്ത്തി ആദ്യമായി പ്രത്യക്ഷപ്പെടുന്ന ചടങ്ങാണ് തിരനോട്ടം."
+        }
+      ],
+      "memory_tip": {
+        "en": "Order: kelikottu – arangukeli – thodayam – vandana slokam – purappadu – melappadam – story – dhanasi.",
+        "ml": "ക്രമം: കേളികൊട്ട് – അരങ്ങുകേളി – തോടയം – വന്ദനശ്ലോകം – പുറപ്പാട് – മേളപ്പദം – കഥ – ധനാശി."
+      },
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "034-2023-M-A-055",
+      "number": 55,
+      "topic": "Malayalam Literature – Novels",
+      "question_ml": "പി. കേശവദേവ് രചിച്ച ‘ഉലക്ക’ എന്ന നോവൽ ഏത് സമരത്തെ പശ്ചാത്തലമാക്കി എഴുതിയിട്ടുള്ളതാണ്?",
+      "options": {
+        "A": "പുന്നപ്ര വയലാർ സമരം",
+        "B": "കയ്യൂർ സമരം",
+        "C": "കല്ലുമാല സമരം",
+        "D": "വൈക്കം സത്യാഗ്രഹം"
+      },
+      "answer": "A",
+      "deleted": false,
+      "explanation": {
+        "en": "P. Kesavadev's novel 'Ulakka' is set against the Punnapra-Vayalar uprising of October 1946.",
+        "ml": "1946 ഒക്ടോബറിലെ പുന്നപ്ര-വയലാർ സമരത്തിന്റെ പശ്ചാത്തലത്തിൽ പി. കേശവദേവ് എഴുതിയ നോവലാണ് ‘ഉലക്ക’."
+      },
+      "facts": [
+        {
+          "en": "The Kayyur struggle (1941) is the background of the Kannada novel 'Chirasmarane' by Niranjana.",
+          "ml": "കയ്യൂർ സമരം (1941) പശ്ചാത്തലമായ കന്നഡ നോവലാണ് നിരഞ്ജനയുടെ ‘ചിരസ്മരണ’."
+        },
+        {
+          "en": "The Kallumala struggle (Perinad, 1915) was inspired by Ayyankali.",
+          "ml": "കല്ലുമാല സമരം (പെരിനാട്, 1915) അയ്യങ്കാളിയുമായി ബന്ധപ്പെട്ടതാണ്."
+        },
+        {
+          "en": "The Vaikom Satyagraha took place in 1924–25.",
+          "ml": "വൈക്കം സത്യഗ്രഹം നടന്നത് 1924–25-ലാണ്."
+        },
+        {
+          "en": "Kesavadev's other novels include Odayil Ninnu and Ayalkkar.",
+          "ml": "ഓടയിൽ നിന്ന്, അയൽക്കാർ എന്നിവ കേശവദേവിന്റെ മറ്റ് നോവലുകളാണ്."
+        }
+      ],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "034-2023-M-A-056",
+      "number": 56,
+      "topic": "Malayalam Literature – Poetry",
+      "question_ml": "‘വാ കുരുവി വരു കുരുവി,\nവാഴക്കൈമേലിരികുരുവി’ - ഈ പ്രസിദ്ധമായ വരികൾ ആരുടേതാണ്?",
+      "options": {
+        "A": "ഉള്ളൂർ",
+        "B": "എം.കെ. സാനു",
+        "C": "കുമാരനാശാൻ",
+        "D": "ജി. ശങ്കരപ്പിള്ള"
+      },
+      "answer": null,
+      "deleted": true,
+      "explanation": {
+        "en": "PSC deleted this question. PSC gave no reason; the likely one is that the authorship of this popular children's rhyme could not be settled from the options. We could not confirm the author from a reliable source either.",
+        "ml": "ഈ ചോദ്യം PSC ഒഴിവാക്കി. കാരണം വ്യക്തമാക്കിയിട്ടില്ല; പ്രസിദ്ധമായ ഈ കുട്ടിക്കവിതയുടെ രചയിതാവ് ആരെന്ന് ഓപ്ഷനുകളിൽ നിന്ന് ഉറപ്പിക്കാൻ കഴിയാത്തതാകാം കാരണം. വിശ്വസനീയമായ ഉറവിടത്തിൽ നിന്ന് രചയിതാവിനെ സ്ഥിരീകരിക്കാൻ ഞങ്ങൾക്കും കഴിഞ്ഞില്ല."
+      },
+      "facts": [
+        {
+          "en": "Ulloor S. Parameswara Iyer wrote Umakeralam, Karnabhooshanam and Pingala.",
+          "ml": "ഉമാകേരളം, കർണ്ണഭൂഷണം, പിംഗള എന്നിവ ഉള്ളൂർ എസ്. പരമേശ്വരയ്യരുടെ കൃതികളാണ്."
+        },
+        {
+          "en": "Kumaranasan wrote Pushpavadi, a collection that includes poems for children.",
+          "ml": "കുട്ടികൾക്കുള്ള കവിതകളും ഉൾപ്പെടുന്ന ‘പുഷ്പവാടി’ കുമാരനാശാന്റെ കൃതിയാണ്."
+        },
+        {
+          "en": "M.K. Sanu is known as a critic and biographer.",
+          "ml": "നിരൂപകനും ജീവചരിത്രകാരനുമായി അറിയപ്പെടുന്നയാളാണ് എം.കെ. സാനു."
+        },
+        {
+          "en": "G. Sankara Pillai was a playwright and the first director of the School of Drama, Thrissur.",
+          "ml": "നാടകകൃത്തും തൃശ്ശൂർ സ്കൂൾ ഓഫ് ഡ്രാമയുടെ ആദ്യ ഡയറക്ടറുമായിരുന്നു ജി. ശങ്കരപ്പിള്ള."
+        }
+      ],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "needs_check"
+    },
+    {
+      "id": "034-2023-M-A-057",
+      "number": 57,
+      "topic": "Kerala – Agriculture",
+      "question_ml": "ഇന്ത്യയിലെ ആദ്യത്തെ കാർബൺ ന്യൂട്രൽ ഫാം (സീഡ് ഫാം) എവിടെ സ്ഥിതിചെയ്യുന്നു?",
+      "options": {
+        "A": "പറവൂർ താലൂക്കിലെ പല്ലം തുരുത്ത്",
+        "B": "ചെറുതുരുത്ത്",
+        "C": "ഗോതുരുത്ത്",
+        "D": "ആലുവ താലൂക്കിലെ തുരുത്ത്"
+      },
+      "answer": "D",
+      "deleted": false,
+      "explanation": {
+        "en": "The State Seed Farm on Thuruthu island, Aluva, was declared India's first carbon neutral farm on 10 December 2022.",
+        "ml": "ആലുവയിലെ തുരുത്തിലുള്ള സംസ്ഥാന സീഡ് ഫാമിനെ 2022 ഡിസംബർ 10-ന് ഇന്ത്യയിലെ ആദ്യ കാർബൺ ന്യൂട്രൽ ഫാമായി പ്രഖ്യാപിച്ചു."
+      },
+      "facts": [
+        {
+          "en": "The farm stands on an island in the Periyar river.",
+          "ml": "പെരിയാറിലെ ഒരു തുരുത്തിലാണ് ഈ ഫാം."
+        },
+        {
+          "en": "A carbon neutral farm absorbs at least as much carbon as it emits.",
+          "ml": "പുറത്തുവിടുന്ന കാർബണിന്റെ അത്രയെങ്കിലും കാർബൺ വലിച്ചെടുക്കുന്ന ഫാമാണ് കാർബൺ ന്യൂട്രൽ ഫാം."
+        },
+        {
+          "en": "The declaration was made by Chief Minister Pinarayi Vijayan.",
+          "ml": "പ്രഖ്യാപനം നടത്തിയത് മുഖ്യമന്ത്രി പിണറായി വിജയനാണ്."
+        }
+      ],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "034-2023-M-A-058",
+      "number": 58,
+      "topic": "Sports – Sports Administration",
+      "question_ml": "ഇന്ത്യൻ ഒളിമ്പിക് അസ്സോസിയേഷന്റെ ആദ്യ വനിതാ പ്രസിഡന്റ് :",
+      "options": {
+        "A": "അഡില സുമാരിവാല",
+        "B": "പി.ടി. ഉഷ",
+        "C": "ഷൈനി വിൽസൺ",
+        "D": "മേരികോം"
+      },
+      "answer": "B",
+      "deleted": false,
+      "explanation": {
+        "en": "P.T. Usha was elected unopposed as president of the Indian Olympic Association in December 2022. She is the first woman to hold the post.",
+        "ml": "2022 ഡിസംബറിൽ പി.ടി. ഉഷ ഇന്ത്യൻ ഒളിമ്പിക് അസോസിയേഷൻ പ്രസിഡന്റായി എതിരില്ലാതെ തിരഞ്ഞെടുക്കപ്പെട്ടു. ഈ പദവിയിലെത്തുന്ന ആദ്യ വനിതയാണ്."
+      },
+      "facts": [
+        {
+          "en": "Adille Sumariwalla, a former sprinter, headed the Athletics Federation of India at the time of this exam.",
+          "ml": "മുൻ സ്പ്രിന്ററായ ആദിൽ സുമാരിവാല ഈ പരീക്ഷാസമയത്ത് അത്‌ലറ്റിക്സ് ഫെഡറേഷൻ ഓഫ് ഇന്ത്യയുടെ പ്രസിഡന്റായിരുന്നു."
+        },
+        {
+          "en": "Shiny Wilson reached the 800 m semi-final at the 1984 Olympics.",
+          "ml": "1984 ഒളിമ്പിക്സിൽ 800 മീറ്റർ സെമിഫൈനലിലെത്തിയ താരമാണ് ഷൈനി വിൽസൺ."
+        },
+        {
+          "en": "Mary Kom won boxing bronze at the 2012 London Olympics.",
+          "ml": "2012 ലണ്ടൻ ഒളിമ്പിക്സിൽ ബോക്സിങ്ങിൽ വെങ്കലം നേടിയ താരമാണ് മേരി കോം."
+        },
+        {
+          "en": "P.T. Usha missed the 400 m hurdles bronze by 1/100 second at the 1984 Olympics.",
+          "ml": "1984 ഒളിമ്പിക്സിൽ 400 മീറ്റർ ഹർഡിൽസിൽ സെക്കൻഡിന്റെ നൂറിലൊരംശത്തിനാണ് പി.ടി. ഉഷയ്ക്ക് വെങ്കലം നഷ്ടമായത്."
+        }
+      ],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "034-2023-M-A-059",
+      "number": 59,
+      "topic": "Computer Science – Software",
+      "question_ml": "ഉയർന്ന തലത്തിലുള്ള ഭാഷകളിൽ എഴുതിയ പ്രോഗ്രാമുകൾ യന്ത്രഭാഷകളിലേക്ക് മാറ്റുന്നതിന് —————— ഉപയോഗിക്കുന്നു.",
+      "options": {
+        "A": "ലാംഗ്വേജ് പ്രോസസ്സർ",
+        "B": "പ്രോഗ്രാം ട്രാൻസ്ലേറ്റർ",
+        "C": "യൂട്ടിലിറ്റി സോഫ്റ്റ്‌വെയർ",
+        "D": "അപ്ലിക്കേഷൻ സോഫ്റ്റ്‌വെയർ"
+      },
+      "answer": null,
+      "deleted": true,
+      "explanation": {
+        "en": "PSC deleted this question. The likely reason is that both A and B fit: compilers and interpreters are called language processors and also program translators.",
+        "ml": "ഈ ചോദ്യം PSC ഒഴിവാക്കി. A-യും B-യും ശരിയാകുന്നതാകാം കാരണം: കംപൈലറും ഇന്റർപ്രെറ്ററും ലാംഗ്വേജ് പ്രോസസ്സർ എന്നും പ്രോഗ്രാം ട്രാൻസ്ലേറ്റർ എന്നും അറിയപ്പെടുന്നു."
+      },
+      "facts": [
+        {
+          "en": "A compiler translates the whole program at once; an interpreter works line by line.",
+          "ml": "കംപൈലർ പ്രോഗ്രാം മുഴുവൻ ഒന്നിച്ച് വിവർത്തനം ചെയ്യുന്നു; ഇന്റർപ്രെറ്റർ ഓരോ വരിയായി."
+        },
+        {
+          "en": "An assembler converts assembly language to machine language.",
+          "ml": "അസംബ്ലി ഭാഷയെ യന്ത്രഭാഷയാക്കുന്നത് അസംബ്ലർ."
+        },
+        {
+          "en": "Utility software does maintenance jobs, such as antivirus, backup and disk cleanup.",
+          "ml": "ആന്റിവൈറസ്, ബാക്കപ്പ്, ഡിസ്ക് ക്ലീനപ്പ് തുടങ്ങിയ പരിപാലന ജോലികൾക്കുള്ളതാണ് യൂട്ടിലിറ്റി സോഫ്റ്റ്‌വെയർ."
+        },
+        {
+          "en": "Application software is for user tasks, such as word processors and spreadsheets.",
+          "ml": "വേഡ് പ്രോസസ്സർ, സ്പ്രെഡ്ഷീറ്റ് പോലെ ഉപയോക്താവിന്റെ ആവശ്യങ്ങൾക്കുള്ളതാണ് ആപ്ലിക്കേഷൻ സോഫ്റ്റ്‌വെയർ."
+        }
+      ],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "034-2023-M-A-060",
+      "number": 60,
+      "topic": "Computer Science – Networking",
+      "question_ml": "വിവിധ തരത്തിലും പ്രോട്ടോക്കോളിലും പ്രവർത്തിക്കുന്ന കമ്പ്യൂട്ടർ ശൃംഖലകളെ ബന്ധിപ്പിക്കാൻ —————— ഉപയോഗിക്കുന്നു.",
+      "options": {
+        "A": "റൂട്ടർ",
+        "B": "ഗേറ്റ്‌വേ",
+        "C": "ബ്രിഡ്ജ്",
+        "D": "സ്വിച്ച്"
+      },
+      "answer": "B",
+      "deleted": false,
+      "explanation": {
+        "en": "A gateway connects networks of different types that use different protocols. It converts data from one protocol to another.",
+        "ml": "വ്യത്യസ്ത തരത്തിലുള്ളതും വ്യത്യസ്ത പ്രോട്ടോക്കോളുകൾ ഉപയോഗിക്കുന്നതുമായ ശൃംഖലകളെ ബന്ധിപ്പിക്കുന്നത് ഗേറ്റ്‌വേയാണ്. ഇത് ഡാറ്റയെ ഒരു പ്രോട്ടോക്കോളിൽ നിന്ന് മറ്റൊന്നിലേക്ക് മാറ്റുന്നു."
+      },
+      "facts": [
+        {
+          "en": "A router connects networks using the same protocol and finds the best path for data packets.",
+          "ml": "ഒരേ പ്രോട്ടോക്കോൾ ഉപയോഗിക്കുന്ന ശൃംഖലകളെ ബന്ധിപ്പിച്ച് ഡാറ്റാ പാക്കറ്റുകൾക്ക് മികച്ച പാത കണ്ടെത്തുന്നത് റൂട്ടർ."
+        },
+        {
+          "en": "A bridge joins segments of a network.",
+          "ml": "ഒരു നെറ്റ്‌വർക്കിന്റെ ഭാഗങ്ങളെ (സെഗ്‌മെന്റുകൾ) ബന്ധിപ്പിക്കുന്നത് ബ്രിഡ്ജ്."
+        },
+        {
+          "en": "A switch connects devices within a network and sends data only to the intended device.",
+          "ml": "ഒരു നെറ്റ്‌വർക്കിലെ ഉപകരണങ്ങളെ ബന്ധിപ്പിച്ച് ഡാറ്റ ലക്ഷ്യ ഉപകരണത്തിലേക്ക് മാത്രം അയക്കുന്നത് സ്വിച്ച്."
+        }
+      ],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "034-2023-M-A-061",
+      "number": 61,
+      "topic": "Computer Science – Internet",
+      "question_ml": "‘ഡക്ക്ഡക്ക്ഗോ’ എന്നത് :",
+      "options": {
+        "A": "പ്രോഗ്രാമിങ് ലാംഗ്വേജ് ആണ്",
+        "B": "ഒരു ബ്രൌസർ ആണ്",
+        "C": "ഓൺലൈൻ ഗെയിം ആണ്",
+        "D": "ഒരു സെർച്ച് എൻജിൻ ആണ്"
+      },
+      "answer": "D",
+      "deleted": false,
+      "explanation": {
+        "en": "DuckDuckGo is an internet search engine known for protecting user privacy.",
+        "ml": "ഉപയോക്താക്കളുടെ സ്വകാര്യതയ്ക്ക് പ്രാധാന്യം നൽകുന്ന ഇന്റർനെറ്റ് സെർച്ച് എൻജിനാണ് ഡക്ക്ഡക്ക്ഗോ."
+      },
+      "facts": [
+        {
+          "en": "The company also offers a browser, but DuckDuckGo is mainly known as a search engine.",
+          "ml": "കമ്പനിക്ക് ബ്രൗസറും ഉണ്ടെങ്കിലും ഡക്ക്ഡക്ക്ഗോ പ്രധാനമായും അറിയപ്പെടുന്നത് സെർച്ച് എൻജിനായാണ്."
+        },
+        {
+          "en": "Google, Bing and Yahoo are other search engines.",
+          "ml": "ഗൂഗിൾ, ബിങ്, യാഹൂ എന്നിവ മറ്റ് സെർച്ച് എൻജിനുകളാണ്."
+        },
+        {
+          "en": "Chrome, Firefox and Safari are web browsers.",
+          "ml": "ക്രോം, ഫയർഫോക്സ്, സഫാരി എന്നിവ വെബ് ബ്രൗസറുകളാണ്."
+        },
+        {
+          "en": "Python, Java and C++ are programming languages.",
+          "ml": "പൈത്തൺ, ജാവ, C++ എന്നിവ പ്രോഗ്രാമിങ് ഭാഷകളാണ്."
+        }
+      ],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "034-2023-M-A-062",
+      "number": 62,
+      "topic": "Computer Science – Cyber Security",
+      "question_ml": "ഇ-മെയിൽ ഉപയോക്താക്കളുടെ സമ്മതമില്ലാതെ ഒരു സേവനത്തിന്റെയോ ഉത്പന്നത്തിന്റെയോ പ്രചാരണത്തിന് അയക്കുന്ന സന്ദേശമാണ് :",
+      "options": {
+        "A": "ഹാക്കിങ്",
+        "B": "ഫിഷിങ്",
+        "C": "സ്പാംസ്",
+        "D": "വൈറസ്"
+      },
+      "answer": "C",
+      "deleted": false,
+      "explanation": {
+        "en": "Spam is unwanted bulk e-mail sent without the user's consent, usually to advertise a product or service.",
+        "ml": "ഉപയോക്താവിന്റെ സമ്മതമില്ലാതെ, സാധാരണയായി ഉത്പന്നങ്ങളുടെയോ സേവനങ്ങളുടെയോ പരസ്യത്തിനായി, കൂട്ടത്തോടെ അയക്കുന്ന ഇ-മെയിലുകളാണ് സ്പാം."
+      },
+      "facts": [
+        {
+          "en": "Phishing uses fake messages or websites to steal passwords and bank details.",
+          "ml": "വ്യാജ സന്ദേശങ്ങളോ വെബ്സൈറ്റുകളോ വഴി പാസ്‌വേഡും ബാങ്ക് വിവരങ്ങളും തട്ടിയെടുക്കുന്നതാണ് ഫിഷിങ്."
+        },
+        {
+          "en": "Hacking commonly means gaining unauthorised access to a computer or network.",
+          "ml": "കമ്പ്യൂട്ടറിലോ നെറ്റ്‌വർക്കിലോ അനധികൃതമായി കടന്നുകയറുന്നതിനെയാണ് സാധാരണ ഹാക്കിങ് എന്ന് പറയുന്നത്."
+        },
+        {
+          "en": "A virus is a harmful program that copies itself by attaching to other files.",
+          "ml": "മറ്റ് ഫയലുകളിൽ കടന്നുകൂടി സ്വയം പെരുകുന്ന ദോഷകരമായ പ്രോഗ്രാമാണ് വൈറസ്."
+        }
+      ],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "034-2023-M-A-063",
+      "number": 63,
+      "topic": "Computer Science – Hardware",
+      "question_ml": "കമ്പ്യൂട്ടറിൽ ഉപയോഗിക്കുന്ന ഒരു ഇൻപുട്ട് ഉപകരണമാണ് :",
+      "options": {
+        "A": "പ്രിന്റർ",
+        "B": "പ്ലോറ്റെർ",
+        "C": "സ്കാനർ",
+        "D": "ബ്ലൂ-റേ ഡിവിഡി"
+      },
+      "answer": "C",
+      "deleted": false,
+      "explanation": {
+        "en": "A scanner is an input device. It converts printed text or pictures into digital form for the computer.",
+        "ml": "സ്കാനർ ഒരു ഇൻപുട്ട് ഉപകരണമാണ്. അച്ചടിച്ച എഴുത്തും ചിത്രങ്ങളും ഡിജിറ്റൽ രൂപത്തിലാക്കി ഇത് കമ്പ്യൂട്ടറിലെത്തിക്കുന്നു."
+      },
+      "facts": [
+        {
+          "en": "A printer is an output device.",
+          "ml": "പ്രിന്റർ ഔട്ട്പുട്ട് ഉപകരണമാണ്."
+        },
+        {
+          "en": "A plotter is an output device used for large drawings such as maps and engineering designs.",
+          "ml": "ഭൂപടം, എൻജിനീയറിങ് ഡിസൈൻ പോലുള്ള വലിയ ചിത്രങ്ങൾ വരയ്ക്കാനുള്ള ഔട്ട്പുട്ട് ഉപകരണമാണ് പ്ലോട്ടർ."
+        },
+        {
+          "en": "A Blu-ray disc is an optical storage medium.",
+          "ml": "ബ്ലൂ-റേ ഡിസ്ക് ഒപ്റ്റിക്കൽ സംഭരണ മാധ്യമമാണ്."
+        }
+      ],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "034-2023-M-A-064",
+      "number": 64,
+      "topic": "Laws – Right to Information Act",
+      "question_ml": "അറിയാനുള്ള അവകാശ നിയമം, 2005 ന്റെ ഉദ്ദേശ്യലക്ഷ്യത്തെ സംബന്ധിച്ച് ശരിയായ പ്രസ്താവന തിരഞ്ഞെടുക്കുക :",
+      "statements": [
+        "(i) പൊതു അധികാരികളുടെ (Public Authorities) അധീനതയിലുള്ള വിവരങ്ങൾ പൗരന്മാർക്ക് നിർബാധം ലഭ്യമാക്കുക",
+        "(ii) സർക്കാരുദ്യോഗസ്ഥരുടെ പ്രവർത്തനങ്ങളിൽ സുതാര്യതയും ഉത്തരവാദിത്തവും വർദ്ധിപ്പിക്കുക",
+        "(iii) പൊതു അധികാരികളുടെ അധീനതയിലുള്ള എല്ലാ വിവരങ്ങൾ നിശ്ചിത സമയപരിധിക്കുള്ളിൽ ഡിജിറ്റൽ രൂപത്തിലാക്കുക",
+        "(iv) കേന്ദ്ര ഇൻഫർമേഷൻ കമ്മീഷൻ, സംസ്ഥാന ഇൻഫർമേഷൻ കമ്മീഷൻ എന്നിവയുടെ രൂപവത്ക്കരണം"
+      ],
+      "options": {
+        "A": "(i) & (ii) മാത്രം",
+        "B": "(i), (ii), (iv) മാത്രം",
+        "C": "(i), (ii), (iii) മാത്രം",
+        "D": "എല്ലാ പ്രസ്താവനകളും ശരിയാണ്"
+      },
+      "answer": "B",
+      "deleted": false,
+      "explanation": {
+        "en": "The Act's long title names these objects: access to information held by public authorities, transparency and accountability, and setting up the Central and State Information Commissions. So (i), (ii) and (iv) are correct. Digitising all records within a fixed time is not a stated object.",
+        "ml": "പൊതു അധികാരികളുടെ പക്കലുള്ള വിവരങ്ങൾ ലഭ്യമാക്കൽ, സുതാര്യതയും ഉത്തരവാദിത്തവും, കേന്ദ്ര-സംസ്ഥാന വിവരാവകാശ കമ്മീഷനുകളുടെ രൂപവത്കരണം എന്നിവ നിയമത്തിന്റെ ആമുഖത്തിൽ പറയുന്ന ലക്ഷ്യങ്ങളാണ്. അതിനാൽ (i), (ii), (iv) ശരി. എല്ലാ വിവരങ്ങളും നിശ്ചിത സമയത്തിനുള്ളിൽ ഡിജിറ്റലാക്കുക എന്നത് നിയമം പറയുന്ന ലക്ഷ്യമല്ല."
+      },
+      "facts": [
+        {
+          "en": "On (iii): section 4 only asks authorities to computerise suitable records within a reasonable time, subject to resources.",
+          "ml": "(iii): അനുയോജ്യമായ രേഖകൾ ന്യായമായ സമയത്തിനുള്ളിൽ, വിഭവലഭ്യതയ്ക്കനുസരിച്ച് കമ്പ്യൂട്ടർവത്കരിക്കണമെന്നു മാത്രമാണ് 4-ാം വകുപ്പ് പറയുന്നത്."
+        },
+        {
+          "en": "The Act came fully into force on 12 October 2005.",
+          "ml": "നിയമം പൂർണമായി പ്രാബല്യത്തിൽ വന്നത് 2005 ഒക്ടോബർ 12-നാണ്."
+        },
+        {
+          "en": "Information must normally be given within 30 days, or within 48 hours if it concerns life or liberty.",
+          "ml": "സാധാരണയായി 30 ദിവസത്തിനകം വിവരം നൽകണം; ജീവനെയോ സ്വാതന്ത്ര്യത്തെയോ ബാധിക്കുന്നതാണെങ്കിൽ 48 മണിക്കൂറിനകം."
+        }
+      ],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "034-2023-M-A-065",
+      "number": 65,
+      "topic": "Laws – Consumer Protection",
+      "question_ml": "തത്വം : നിർമ്മാതാവിന് അവസാനത്തെ (ആത്യന്തികമായി ഉപഭോഗം നടത്തുന്ന) ഉപഭോക്താവിനോടുവരെ ബാധ്യത ഉണ്ട്\nവസ്തുതകൾ : ‘X’ നിർമ്മാതാവിൽ നിന്ന് സുതാര്യമല്ലാത്ത കുപ്പിയിൽ അടച്ച വൈൻ വാങ്ങുകയും തന്റെ സുഹൃത്തായ ‘Y’ ക്കു പകർന്നു നൽകുകയും ചെയ്തു. അവസാനത്തെ ഗ്ലാസ്സ് വൈൻ പകർന്നപ്പോൾ കുപ്പിയിൽ നിന്നും അഴുകിയ ഒച്ചിന്റെ അവശിഷ്ടം ‘Y’ യുടെ ഗ്ലാസ്സിൽ വീഴുകയും, തത്ഫലമായി ‘Y’ കടുത്ത അസ്വാസ്ഥ്യം ബാധിക്കുകയും ചെയ്തു.",
+      "options": {
+        "A": "നിർമ്മാതാവിനു ‘Y’ ക്കു നഷ്ടപരിഹാരം നൽകാൻ ബാധ്യത ഉണ്ട്",
+        "B": "നിർമ്മാതാവിനു ‘X’ മായിട്ടാണ് ഉടമ്പടി എന്നതിനാൽ ‘Y’ ക്കു നഷ്ടപരിഹാരം നൽകാൻ ബാധ്യത ഇല്ല",
+        "C": "‘X’ ‘Y’ ക്കു നഷ്ടപരിഹാരം നൽകണം",
+        "D": "മേൽപ്പറഞ്ഞവ ഒന്നുമല്ല"
+      },
+      "answer": "A",
+      "deleted": false,
+      "explanation": {
+        "en": "Under the given principle the manufacturer is liable to the final consumer. Y drank the wine, so the manufacturer must compensate Y even though the contract was with X.",
+        "ml": "തന്നിരിക്കുന്ന തത്വപ്രകാരം നിർമ്മാതാവിന് അവസാനത്തെ ഉപഭോക്താവിനോടും ബാധ്യതയുണ്ട്. വൈൻ കുടിച്ചത് Y ആണ്; അതിനാൽ ഉടമ്പടി X-മായിട്ടാണെങ്കിലും Y-ക്ക് നഷ്ടപരിഹാരം നൽകണം."
+      },
+      "facts": [
+        {
+          "en": "The facts follow Donoghue v. Stevenson (1932), where a decomposed snail was found in a ginger beer bottle. The case set out the 'neighbour principle'.",
+          "ml": "ജിഞ്ചർ ബിയർ കുപ്പിയിൽ അഴുകിയ ഒച്ചിനെ കണ്ട ഡൊണോഗ് v. സ്റ്റീവൻസൺ (1932) കേസിന് സമാനമാണിത്. ‘അയൽക്കാരൻ തത്വം’ (neighbour principle) ഈ കേസിലാണ് അവതരിപ്പിച്ചത്."
+        },
+        {
+          "en": "Option B relies on privity of contract, which does not protect a manufacturer from a negligence claim.",
+          "ml": "ഓപ്ഷൻ B ഉടമ്പടിബന്ധത്തെ (privity of contract) ആശ്രയിക്കുന്നു; അശ്രദ്ധയുടെ പേരിലുള്ള ബാധ്യതയിൽ നിന്ന് അത് നിർമ്മാതാവിനെ ഒഴിവാക്കുന്നില്ല."
+        },
+        {
+          "en": "In India the Consumer Protection Act, 2019 includes provisions on product liability.",
+          "ml": "ഇന്ത്യയിൽ ഉപഭോക്തൃ സംരക്ഷണ നിയമം, 2019-ൽ ഉത്പന്ന ബാധ്യത (product liability) സംബന്ധിച്ച വ്യവസ്ഥകളുണ്ട്."
+        }
+      ],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "034-2023-M-A-066",
+      "number": 66,
+      "topic": "Indian Constitution – Fundamental Rights",
+      "question_ml": "താഴെ കൊടുത്തിട്ടുള്ള ഏത് മൗലികാവകാശ വിഭാഗത്തിലാണ് ‘തൊട്ടുകൂടായ്മ നിർമ്മാർജ്ജനം’ ഉൾപ്പെടുത്തിയിരിക്കുന്നത്?",
+      "options": {
+        "A": "മതസ്വാതന്ത്ര്യത്തിനുള്ള അവകാശം",
+        "B": "തുല്യതയ്ക്കുള്ള അവകാശം",
+        "C": "സ്വാതന്ത്ര്യത്തിനുള്ള അവകാശം",
+        "D": "ചൂഷണത്തിനെതിരായുള്ള അവകാശം"
+      },
+      "answer": "B",
+      "deleted": false,
+      "explanation": {
+        "en": "Article 17 abolishes untouchability. It is part of the Right to Equality (Articles 14–18).",
+        "ml": "തൊട്ടുകൂടായ്മ നിർത്തലാക്കുന്നത് അനുച്ഛേദം 17 ആണ്. ഇത് സമത്വത്തിനുള്ള അവകാശത്തിൽ (അനുച്ഛേദം 14–18) ഉൾപ്പെടുന്നു."
+      },
+      "facts": [
+        {
+          "en": "Right to Freedom: Articles 19–22.",
+          "ml": "സ്വാതന്ത്ര്യത്തിനുള്ള അവകാശം: അനുച്ഛേദം 19–22."
+        },
+        {
+          "en": "Right against Exploitation: Articles 23–24.",
+          "ml": "ചൂഷണത്തിനെതിരായ അവകാശം: അനുച്ഛേദം 23–24."
+        },
+        {
+          "en": "Right to Freedom of Religion: Articles 25–28.",
+          "ml": "മതസ്വാതന്ത്ര്യത്തിനുള്ള അവകാശം: അനുച്ഛേദം 25–28."
+        },
+        {
+          "en": "Article 18 abolishes titles.",
+          "ml": "പദവികൾ നിർത്തലാക്കുന്നത് അനുച്ഛേദം 18."
+        }
+      ],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "034-2023-M-A-067",
+      "number": 67,
+      "topic": "Laws – Domestic Violence Act",
+      "question_ml": "പ്രസ്താവന [A] : പരാതിക്കാരിയായ സ്ത്രീക്ക് നിയമപ്രകാരം അർഹതപ്പെട്ട സ്വത്തിന്റെ ഓഹരി നിഷേധിച്ചാൽ അത് ഗാർഹിക പീഡനമാണ്\nപ്രസ്താവന [R] : പരാതിക്കാരിക്ക് നിയമപരമായോ, ആചാരപ്രകാരമോ, അർഹതയുള്ള സ്ത്രീധനമോ, സ്വത്തോ, ജീവനാംശമോ, പങ്കുപാർക്കുന്ന വീടിന്റെ വാടകയോ അപഹരിക്കുക, നിഷേധിക്കുക, ലഭ്യമാക്കുന്നത് തടയുക, പരാതിക്കാരിയുടെ സ്വത്തുക്കൾ അന്യാധീനപ്പെടുത്തുക തുടങ്ങിയ ഗാർഹിക പീഡനത്തിന്റ പരിധിയിൽ വരുന്ന സാമ്പത്തിക പീഡനമാണ്",
+      "options": {
+        "A": "[A] യും [R] ഉം ശരിയാണ് [R], [A] യുടെ ശരിയായ വിശദീകരണവുമാണ്",
+        "B": "[A] യും [R] ഉം ശരിയാണ്, എന്നാൽ [R] [A] യുടെ ശരിയായ വിശദീകരണമല്ല",
+        "C": "[A] ശരിയാണ്, പക്ഷേ [R] തെറ്റാണ്",
+        "D": "[A] തെറ്റാണ്, പക്ഷേ [R] ശരിയാണ്"
+      },
+      "answer": "A",
+      "deleted": false,
+      "explanation": {
+        "en": "Section 3 of the Protection of Women from Domestic Violence Act, 2005 includes 'economic abuse', which covers depriving a woman of money or property she is entitled to by law or custom. So both are true, and R explains A.",
+        "ml": "ഗാർഹിക പീഡനത്തിൽ നിന്നുള്ള സ്ത്രീകളുടെ സംരക്ഷണ നിയമം, 2005-ലെ 3-ാം വകുപ്പിൽ ‘സാമ്പത്തിക പീഡനവും’ ഉൾപ്പെടുന്നു. നിയമപ്രകാരമോ ആചാരപ്രകാരമോ അർഹതയുള്ള പണമോ സ്വത്തോ നിഷേധിക്കുന്നത് ഇതിൽ വരും. അതിനാൽ രണ്ടും ശരി; R, A-യെ വിശദീകരിക്കുന്നു."
+      },
+      "facts": [
+        {
+          "en": "The Act recognises physical, sexual, verbal and emotional, and economic abuse.",
+          "ml": "ശാരീരികം, ലൈംഗികം, വാചികവും വൈകാരികവും, സാമ്പത്തികം എന്നീ പീഡനങ്ങൾ നിയമം അംഗീകരിക്കുന്നു."
+        },
+        {
+          "en": "The Act came into force on 26 October 2006.",
+          "ml": "നിയമം പ്രാബല്യത്തിൽ വന്നത് 2006 ഒക്ടോബർ 26-നാണ്."
+        }
+      ],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "034-2023-M-A-068",
+      "number": 68,
+      "topic": "Laws – POCSO Act",
+      "question_ml": "താഴെ പറയുന്ന പ്രസ്താവനകളിൽ ശരിയായ പ്രസ്താവന / പ്രസ്താവനകൾ തിരഞ്ഞെടുക്കുക :",
+      "statements": [
+        "(i) കുട്ടികൾക്ക് എതിരായിട്ടുള്ള എല്ലാ കുറ്റകൃത്യങ്ങളും പോക്സോ നിയമത്തിന്റെ പരിധിയിൽ വരും",
+        "(ii) കുട്ടികൾക്ക് എതിരായിട്ടുള്ള ലൈംഗിക അതിക്രമങ്ങൾ റിപ്പോർട്ട് ചെയ്യാതിരിക്കുന്നത് പോക്സോ നിയമപ്രകാരം കുറ്റകരമാണ്"
+      ],
+      "options": {
+        "A": "(i) ശരി (ii) തെറ്റ്",
+        "B": "(i) തെറ്റ് (ii) ശരി",
+        "C": "(i) ഉം (ii) ഉം ശരിയാണ്",
+        "D": "(i) ഉം (ii) ഉം തെറ്റാണ്"
+      },
+      "answer": "B",
+      "deleted": false,
+      "explanation": {
+        "en": "(i) is wrong because POCSO covers only sexual offences against children, not every crime. (ii) is right because reporting is compulsory under section 19 and failure to report is punishable under section 21.",
+        "ml": "പോക്സോ കുട്ടികൾക്കെതിരായ ലൈംഗിക കുറ്റങ്ങൾക്ക് മാത്രമുള്ളതാണ്, എല്ലാ കുറ്റങ്ങൾക്കുമല്ല; അതിനാൽ (i) തെറ്റ്. 19-ാം വകുപ്പ് പ്രകാരം കുറ്റം റിപ്പോർട്ട് ചെയ്യണം; ചെയ്യാതിരുന്നാൽ 21-ാം വകുപ്പ് പ്രകാരം ശിക്ഷയുണ്ട്; അതിനാൽ (ii) ശരി."
+      },
+      "facts": [
+        {
+          "en": "POCSO stands for Protection of Children from Sexual Offences Act, 2012.",
+          "ml": "POCSO – Protection of Children from Sexual Offences Act, 2012."
+        },
+        {
+          "en": "Under the Act a child is any person below 18 years.",
+          "ml": "നിയമപ്രകാരം 18 വയസ്സിന് താഴെയുള്ള ഏതൊരാളും കുട്ടിയാണ്."
+        },
+        {
+          "en": "It came into force on 14 November 2012.",
+          "ml": "പ്രാബല്യത്തിൽ വന്നത് 2012 നവംബർ 14-ന്."
+        }
+      ],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "034-2023-M-A-069",
+      "number": 69,
+      "topic": "Current Affairs – National Human Rights Commission",
+      "question_ml": "ദേശീയ മനുഷ്യാവകാശ കമ്മീഷൻ ചെയർമാൻ ആരാണ്?",
+      "options": {
+        "A": "ശ്രീ ജസ്റ്റീസ് കെ.ജി. ബാലകൃഷ്ണൻ",
+        "B": "ശ്രീ ജസ്റ്റീസ് അരുൺ കുമാർ മിശ്ര",
+        "C": "ശ്രീ ജസ്റ്റീസ് ആർ.എൽ. ലോധ",
+        "D": "ഇവർ ആരുമല്ല"
+      },
+      "answer": "B",
+      "deleted": false,
+      "explanation": {
+        "en": "At the time of this exam (May 2023) the NHRC chairperson was Justice Arun Kumar Mishra. He took charge on 2 June 2021.",
+        "ml": "ഈ പരീക്ഷയുടെ സമയത്ത് (2023 മേയ്) ദേശീയ മനുഷ്യാവകാശ കമ്മീഷൻ ചെയർപേഴ്സൺ ജസ്റ്റിസ് അരുൺ കുമാർ മിശ്രയായിരുന്നു. 2021 ജൂൺ 2-നാണ് ചുമതലയേറ്റത്."
+      },
+      "facts": [
+        {
+          "en": "Justice K.G. Balakrishnan was NHRC chairperson from 2010 to 2015. He was also the first Malayali Chief Justice of India.",
+          "ml": "ജസ്റ്റിസ് കെ.ജി. ബാലകൃഷ്ണൻ 2010 മുതൽ 2015 വരെ NHRC ചെയർപേഴ്സണായിരുന്നു. ഇന്ത്യയുടെ ചീഫ് ജസ്റ്റിസായ ആദ്യ മലയാളിയുമാണ്."
+        },
+        {
+          "en": "Justice R.M. Lodha was Chief Justice of India in 2014 and headed the committee on BCCI reforms (the paper prints his initials as R.L.).",
+          "ml": "ജസ്റ്റിസ് ആർ.എം. ലോധ 2014-ൽ ഇന്ത്യയുടെ ചീഫ് ജസ്റ്റിസായിരുന്നു; ബി.സി.സി.ഐ. പരിഷ്കരണ സമിതിയെ നയിച്ചു (ചോദ്യപേപ്പറിൽ ആർ.എൽ. എന്നാണ് അച്ചടിച്ചിരിക്കുന്നത്)."
+        },
+        {
+          "en": "The NHRC was set up on 12 October 1993. Its first chairperson was Justice Ranganath Misra.",
+          "ml": "ദേശീയ മനുഷ്യാവകാശ കമ്മീഷൻ നിലവിൽ വന്നത് 1993 ഒക്ടോബർ 12-ന്. ആദ്യ ചെയർപേഴ്സൺ ജസ്റ്റിസ് രംഗനാഥ് മിശ്ര."
+        }
+      ],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "needs_check"
+    },
+    {
+      "id": "034-2023-M-A-070",
+      "number": 70,
+      "topic": "International Organisations – United Nations",
+      "question_ml": "മനുഷ്യാവകാശങ്ങളെക്കുറിച്ചുള്ള പൊതുപ്രഖ്യാപനം (Universal Declaration of Human Rights) ഐക്യരാഷ്ട്രസഭയുടെ പൊതുസഭ പാസ്സാക്കി അംഗീകരിച്ചത് എന്നാണ്?",
+      "options": {
+        "A": "ഡിസംബർ 1, 1948",
+        "B": "ഡിസംബർ 10, 1948",
+        "C": "ജനുവരി 1, 1948",
+        "D": "ഡിസംബർ 31, 1948"
+      },
+      "answer": "B",
+      "deleted": false,
+      "explanation": {
+        "en": "The UN General Assembly adopted the Universal Declaration of Human Rights in Paris on 10 December 1948.",
+        "ml": "1948 ഡിസംബർ 10-ന് പാരീസിൽ വെച്ചാണ് യു.എൻ. പൊതുസഭ സാർവത്രിക മനുഷ്യാവകാശ പ്രഖ്യാപനം അംഗീകരിച്ചത്."
+      },
+      "facts": [
+        {
+          "en": "10 December is observed as Human Rights Day.",
+          "ml": "ഡിസംബർ 10 മനുഷ്യാവകാശ ദിനമായി ആചരിക്കുന്നു."
+        },
+        {
+          "en": "The Declaration has 30 articles.",
+          "ml": "പ്രഖ്യാപനത്തിൽ 30 അനുച്ഛേദങ്ങളുണ്ട്."
+        },
+        {
+          "en": "Eleanor Roosevelt chaired the UN commission that drafted it.",
+          "ml": "ഇത് തയ്യാറാക്കിയ യു.എൻ. കമ്മീഷന്റെ അധ്യക്ഷ എലനോർ റൂസ്‌വെൽറ്റ് ആയിരുന്നു."
+        },
+        {
+          "en": "1 December is World AIDS Day.",
+          "ml": "ഡിസംബർ 1 ലോക എയ്ഡ്സ് ദിനമാണ്."
+        }
+      ],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "034-2023-M-A-071",
+      "number": 71,
+      "topic": "Mathematics – Time, Speed and Distance",
+      "question_ml": "250 മീറ്റർ നീളമുള്ള ഒരു ട്രെയിൻ 150 മീറ്റർ നീളമുള്ള ഒരു പാലം കടക്കാൻ 30 സെക്കന്റ് എടുത്താൽ അതിന്റെ വേഗത എന്ത്?",
+      "options": {
+        "A": "44 കി.മീ./മണിക്കൂർ",
+        "B": "52 കി.മീ./മണിക്കൂർ",
+        "C": "48 കി.മീ./മണിക്കൂർ",
+        "D": "40 കി.മീ./മണിക്കൂർ"
+      },
+      "answer": "C",
+      "deleted": false,
+      "explanation": {
+        "en": "Distance = train + bridge = 250 + 150 = 400 m. Speed = 400/30 m/s = (400/30) × (18/5) = 48 km/h.",
+        "ml": "ദൂരം = ട്രെയിൻ + പാലം = 250 + 150 = 400 മീ. വേഗത = 400/30 മീ./സെ. = (400/30) × (18/5) = 48 കി.മീ./മണിക്കൂർ."
+      },
+      "facts": [],
+      "memory_tip": {
+        "en": "To change m/s to km/h, multiply by 18/5.",
+        "ml": "മീ./സെ. → കി.മീ./മണിക്കൂർ ആക്കാൻ 18/5 കൊണ്ട് ഗുണിക്കുക."
+      },
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "034-2023-M-A-072",
+      "number": 72,
+      "topic": "Mathematics – Arithmetic Progression",
+      "question_ml": "10 നും 100 നും ഇടയിൽ 3 കൊണ്ട് നിശ്ശേഷം ഹരിക്കാവുന്ന എത്ര സംഖ്യകൾ ഉണ്ട്?",
+      "options": {
+        "A": "30",
+        "B": "28",
+        "C": "32",
+        "D": "26"
+      },
+      "answer": "A",
+      "deleted": false,
+      "explanation": {
+        "en": "The numbers are 12, 15, …, 99. Count = (99 − 12)/3 + 1 = 29 + 1 = 30.",
+        "ml": "സംഖ്യകൾ 12, 15, …, 99. എണ്ണം = (99 − 12)/3 + 1 = 29 + 1 = 30."
+      },
+      "facts": [],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "034-2023-M-A-073",
+      "number": 73,
+      "topic": "Mathematics – Simple Interest",
+      "question_ml": "4000 രൂപ 10% പലിശ നിരക്കിൽ ഇരട്ടിക്കാൻ എത്ര വർഷം കഴിയണം?",
+      "options": {
+        "A": "8",
+        "B": "10",
+        "C": "12",
+        "D": "6"
+      },
+      "answer": "B",
+      "deleted": false,
+      "explanation": {
+        "en": "Taking simple interest, the interest must equal 4000. Yearly interest = 10% of 4000 = 400, so time = 4000/400 = 10 years.",
+        "ml": "സാധാരണ പലിശയിൽ പലിശ 4000 ആകണം. ഒരു വർഷത്തെ പലിശ = 4000-ന്റെ 10% = 400; കാലം = 4000/400 = 10 വർഷം."
+      },
+      "facts": [],
+      "memory_tip": {
+        "en": "At simple interest, money doubles in 100 ÷ rate years.",
+        "ml": "സാധാരണ പലിശയിൽ തുക ഇരട്ടിക്കാൻ 100 ÷ നിരക്ക് വർഷം വേണം."
+      },
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "034-2023-M-A-074",
+      "number": 74,
+      "topic": "Mathematics – Profit and Loss",
+      "question_ml": "500 രൂപയുടെ ഹെഡ് സെറ്റ് 15% വില കൂട്ടിയശേഷം 15% വില കുറയ്ക്കുന്നുവെങ്കിൽ ലാഭമോ നഷ്ടമോ? എത്ര രൂപ?",
+      "options": {
+        "A": "നഷ്ടം, 11.20 രൂപ",
+        "B": "ലാഭം, 11.15 രൂപ",
+        "C": "ലാഭം, 11.35 രൂപ",
+        "D": "നഷ്ടം, 11.25 രൂപ"
+      },
+      "answer": "D",
+      "deleted": false,
+      "explanation": {
+        "en": "After a 15% rise: 500 × 1.15 = 575. After a 15% cut: 575 × 0.85 = 488.75. Loss = 500 − 488.75 = ₹11.25.",
+        "ml": "15% കൂട്ടിയാൽ 500 × 1.15 = 575. 15% കുറച്ചാൽ 575 × 0.85 = 488.75. നഷ്ടം = 500 − 488.75 = 11.25 രൂപ."
+      },
+      "facts": [],
+      "memory_tip": {
+        "en": "Raising and then cutting by x% always gives a loss of x²/100 %. Here 225/100 = 2.25% of 500 = 11.25.",
+        "ml": "x% കൂട്ടി x% കുറച്ചാൽ എപ്പോഴും x²/100 % നഷ്ടം. ഇവിടെ 2.25%; 500-ന്റെ 2.25% = 11.25."
+      },
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "034-2023-M-A-075",
+      "number": 75,
+      "topic": "Mathematics – Exponents",
+      "question_ml": "4^x = 4/2^x ആയാൽ ‘x’ ന്റെ വില എന്ത്?",
+      "options": {
+        "A": "3/4",
+        "B": "2/3",
+        "C": "1/4",
+        "D": "4/3"
+      },
+      "answer": "B",
+      "deleted": false,
+      "explanation": {
+        "en": "4^x = 2^(2x) and 4/2^x = 2^(2 − x). So 2x = 2 − x, 3x = 2, x = 2/3.",
+        "ml": "4^x = 2^(2x); 4/2^x = 2^(2 − x). അതിനാൽ 2x = 2 − x, 3x = 2, x = 2/3."
+      },
+      "facts": [],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "034-2023-M-A-076",
+      "number": 76,
+      "topic": "Reasoning – Number Series",
+      "question_ml": "10, 11, 16, 15, 22, 20, 28, 23, 24 എന്ന ശ്രേണിയിലെ തെറ്റായ പദം ഏത്?",
+      "options": {
+        "A": "20",
+        "B": "15",
+        "C": "23",
+        "D": "11"
+      },
+      "answer": null,
+      "deleted": true,
+      "explanation": {
+        "en": "PSC deleted this question. The likely reason is that the series has two wrong terms. Alternate terms are 10, 16, 22, 28, 24 (+6, so the last should be 34) and 11, 15, 20, 23 (+4, so 20 should be 19). Both 20 and 24 break the pattern.",
+        "ml": "ഈ ചോദ്യം PSC ഒഴിവാക്കി. ശ്രേണിയിൽ രണ്ട് തെറ്റുകളുള്ളതാകാം കാരണം. ഒന്നിടവിട്ട പദങ്ങൾ: 10, 16, 22, 28, 24 (+6; അവസാനത്തേത് 34 ആകണം), 11, 15, 20, 23 (+4; 20-നു പകരം 19 വേണം). 20-ഉം 24-ഉം ക്രമം തെറ്റിക്കുന്നു."
+      },
+      "facts": [
+        {
+          "en": "With the last term printed as 34, the only wrong term would be 20 (option A).",
+          "ml": "അവസാന പദം 34 എന്ന് അച്ചടിച്ചിരുന്നെങ്കിൽ തെറ്റായ പദം 20 (ഓപ്ഷൻ A) മാത്രമാകുമായിരുന്നു."
+        }
+      ],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "034-2023-M-A-077",
+      "number": 77,
+      "topic": "Reasoning – Clock",
+      "question_ml": "ഒരു ക്ലോക്കിലെ സമയം 8 മണി 10 മിനിറ്റ് എങ്കിൽ മിനിറ്റ് സൂചിക്കും മണിക്കൂർ സൂചിക്കും ഇടയിലുള്ള കോണളവ് എത്ര?",
+      "options": {
+        "A": "175°",
+        "B": "180°",
+        "C": "178°",
+        "D": "185°"
+      },
+      "answer": "D",
+      "deleted": false,
+      "explanation": {
+        "en": "Hour hand: 8 × 30 + 10 × ½ = 245°. Minute hand: 10 × 6 = 60°. Difference = 245 − 60 = 185°, which is the key's answer (D). Doubtful key: the angle between the hands normally means the smaller one, 360 − 185 = 175° (option A).",
+        "ml": "മണിക്കൂർ സൂചി: 8 × 30 + 10 × ½ = 245°. മിനിറ്റ് സൂചി: 10 × 6 = 60°. വ്യത്യാസം = 245 − 60 = 185° – ഇതാണ് ഉത്തരസൂചികയിലെ ഉത്തരം (D). എന്നാൽ സംശയമുണ്ട്: സൂചികൾക്കിടയിലെ കോൺ എന്നാൽ സാധാരണ ചെറിയ കോണാണ്, 360 − 185 = 175° (ഓപ്ഷൻ A)."
+      },
+      "facts": [],
+      "memory_tip": {
+        "en": "Angle between the hands = |30H − 5.5M|. If it is over 180°, subtract it from 360° to get the smaller angle.",
+        "ml": "സൂചികൾക്കിടയിലെ കോൺ = |30H − 5.5M|. 180°-ൽ കൂടുതലെങ്കിൽ 360°-ൽ നിന്ന് കുറച്ചാൽ ചെറിയ കോൺ കിട്ടും."
+      },
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "needs_check",
+      "attention": {
+        "en": "PSC's final key says 185° (D). The angle between clock hands normally means the smaller one, 360° − 185° = 175° (A), and both are among the options.",
+        "ml": "PSC-യുടെ അന്തിമ ഉത്തരസൂചിക 185° (D) എന്നാണ്. ക്ലോക്കിലെ സൂചികൾക്കിടയിലെ കോൺ എന്നാൽ സാധാരണ ചെറിയ കോണാണ്: 360° − 185° = 175° (A). രണ്ടും ഓപ്ഷനുകളിലുണ്ട്."
+      }
+    },
+    {
+      "id": "034-2023-M-A-078",
+      "number": 78,
+      "topic": "Reasoning – Coded Operations",
+      "question_ml": "÷ എന്നാൽ – ഉം, + എന്നാൽ ÷ ഉം, × എന്നാൽ + ഉം, – എന്നാൽ × ഉം ആണെങ്കിൽ 15+3÷7×3–4 എത്ര?",
+      "options": {
+        "A": "24",
+        "B": "–4",
+        "C": "12",
+        "D": "10"
+      },
+      "answer": "D",
+      "deleted": false,
+      "explanation": {
+        "en": "Replace the signs: 15 ÷ 3 − 7 + 3 × 4 = 5 − 7 + 12 = 10.",
+        "ml": "ചിഹ്നങ്ങൾ മാറ്റിയാൽ: 15 ÷ 3 − 7 + 3 × 4 = 5 − 7 + 12 = 10."
+      },
+      "facts": [],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "034-2023-M-A-079",
+      "number": 79,
+      "topic": "Reasoning – Clock",
+      "question_ml": "ഒരു ക്ലോക്കിലെ സമയം 1 മണി 10 മിനിറ്റ് കാണിക്കുന്നു എങ്കിൽ അതിന്റെ പ്രതിബിംബത്തിലെ സമയം എത്ര ആയിരിക്കും?",
+      "options": {
+        "A": "10 മ. 50 മി.",
+        "B": "10 മ. 40 മി.",
+        "C": "11 മ. 05 മി.",
+        "D": "12 മ. 05 മി."
+      },
+      "answer": "A",
+      "deleted": false,
+      "explanation": {
+        "en": "Mirror time = 11:60 − actual time = 11:60 − 1:10 = 10:50.",
+        "ml": "പ്രതിബിംബ സമയം = 11:60 − യഥാർഥ സമയം = 11:60 − 1:10 = 10:50."
+      },
+      "facts": [],
+      "memory_tip": {
+        "en": "The real time and the mirror time always add up to 12 hours.",
+        "ml": "യഥാർഥ സമയവും പ്രതിബിംബ സമയവും കൂട്ടിയാൽ എപ്പോഴും 12 മണിക്കൂർ."
+      },
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "034-2023-M-A-080",
+      "number": 80,
+      "topic": "Reasoning – Analogy",
+      "question_ml": "‘ഫ്രെയി’മിനു ‘ചിത്രം’ എങ്ങനെയോ അങ്ങനെയാണ് :",
+      "options": {
+        "A": "മേശക്കു നിലം",
+        "B": "കപ്പിന് സോസ്സർ",
+        "C": "പുറംചട്ടക്ക് പുസ്തകം",
+        "D": "ഇതൊന്നുമല്ല"
+      },
+      "answer": "C",
+      "deleted": false,
+      "explanation": {
+        "en": "A frame surrounds and protects a picture. In the same way a cover surrounds and protects a book.",
+        "ml": "ഫ്രെയിം ചിത്രത്തെ ചുറ്റി സംരക്ഷിക്കുന്നു. അതുപോലെ പുറംചട്ട പുസ്തകത്തെ പൊതിഞ്ഞ് സംരക്ഷിക്കുന്നു."
+      },
+      "facts": [
+        {
+          "en": "A table stands on the floor and a cup is placed on a saucer; neither encloses the other.",
+          "ml": "മേശ നിലത്ത് നിൽക്കുന്നു, കപ്പ് സോസറിൽ വയ്ക്കുന്നു; ഇവയിൽ ഒന്ന് മറ്റൊന്നിനെ പൊതിയുന്നില്ല."
+        }
+      ],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "034-2023-M-A-081",
+      "number": 81,
+      "topic": "English Grammar – Reflexive Pronouns",
+      "question_ml": "We have moved —————— from that location.",
+      "options": {
+        "A": "themselves",
+        "B": "himself",
+        "C": "ourselves",
+        "D": "itself"
+      },
+      "answer": "C",
+      "deleted": false,
+      "explanation": {
+        "en": "The reflexive pronoun must match the subject. 'We' takes 'ourselves'.",
+        "ml": "കർത്താവിന് ചേരുന്ന reflexive pronoun വേണം. 'We'-യുടേത് 'ourselves' ആണ്."
+      },
+      "facts": [
+        {
+          "en": "they – themselves, he – himself, it – itself.",
+          "ml": "they – themselves, he – himself, it – itself."
+        }
+      ],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "034-2023-M-A-082",
+      "number": 82,
+      "topic": "English Grammar – Prepositions",
+      "question_ml": "The cat was sleeping —————— the tree.",
+      "options": {
+        "A": "under",
+        "B": "for",
+        "C": "from",
+        "D": "about"
+      },
+      "answer": "A",
+      "deleted": false,
+      "explanation": {
+        "en": "'Under' shows a position below something, so the cat was sleeping under the tree.",
+        "ml": "ഒന്നിന്റെ താഴെയുള്ള സ്ഥാനം കാണിക്കാൻ 'under' ഉപയോഗിക്കുന്നു: മരത്തിനു താഴെ."
+      },
+      "facts": [
+        {
+          "en": "'For' shows purpose or duration, 'from' a starting point, 'about' a topic.",
+          "ml": "'For' ഉദ്ദേശ്യമോ കാലയളവോ, 'from' ആരംഭസ്ഥാനം, 'about' വിഷയം എന്നിവ കാണിക്കുന്നു."
+        }
+      ],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "034-2023-M-A-083",
+      "number": 83,
+      "topic": "English Grammar – Tenses",
+      "question_ml": "By the time it started raining, we —————— home.",
+      "options": {
+        "A": "has reached",
+        "B": "had reached",
+        "C": "reached",
+        "D": "reach"
+      },
+      "answer": "B",
+      "deleted": false,
+      "explanation": {
+        "en": "With 'by the time' + simple past, the action that finished earlier takes the past perfect: 'had reached'.",
+        "ml": "'By the time' + simple past വരുമ്പോൾ, അതിനു മുൻപേ പൂർത്തിയായ പ്രവൃത്തിക്ക് past perfect വേണം: 'had reached'."
+      },
+      "facts": [
+        {
+          "en": "'Has reached' is wrong with 'we', which takes 'have'.",
+          "ml": "'We'-യുടെ കൂടെ 'has' വരില്ല; 'have' ആണ് വേണ്ടത്."
+        },
+        {
+          "en": "By the time + simple present → future perfect: By the time it rains, we will have reached home.",
+          "ml": "By the time + simple present → future perfect: By the time it rains, we will have reached home."
+        }
+      ],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "034-2023-M-A-084",
+      "number": 84,
+      "topic": "English Grammar – Modal Verbs",
+      "question_ml": "I —————— play violin when I was a child.",
+      "options": {
+        "A": "shall",
+        "B": "will",
+        "C": "must",
+        "D": "could"
+      },
+      "answer": "D",
+      "deleted": false,
+      "explanation": {
+        "en": "'Could' is used for an ability in the past, as shown by 'when I was a child'.",
+        "ml": "ഭൂതകാലത്തെ കഴിവ് കാണിക്കാൻ 'could' ഉപയോഗിക്കുന്നു; 'when I was a child' ഭൂതകാലം കാണിക്കുന്നു."
+      },
+      "facts": [
+        {
+          "en": "'Shall' and 'will' refer to the future.",
+          "ml": "'Shall', 'will' എന്നിവ ഭാവികാലത്തെ കാണിക്കുന്നു."
+        },
+        {
+          "en": "'Must' shows necessity or obligation.",
+          "ml": "'Must' നിർബന്ധമോ അനിവാര്യതയോ കാണിക്കുന്നു."
+        }
+      ],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "034-2023-M-A-085",
+      "number": 85,
+      "topic": "English Grammar – Reported Speech",
+      "question_ml": "Identify the correct indirect/reported speech of the given sentence :\n“I am waiting for Meenu”, she said.",
+      "options": {
+        "A": "She said (that) she is waiting for Meenu",
+        "B": "She said (that) she was waiting for Meenu",
+        "C": "She said (that) she had been waiting for Meenu",
+        "D": "She said (that) she has been waiting for Meenu"
+      },
+      "answer": "B",
+      "deleted": false,
+      "explanation": {
+        "en": "The reporting verb 'said' is in the past, so present continuous 'am waiting' becomes past continuous 'was waiting', and 'I' becomes 'she'.",
+        "ml": "'Said' ഭൂതകാലമായതിനാൽ present continuous ആയ 'am waiting' past continuous ആയ 'was waiting' ആകും; 'I' എന്നത് 'she' ആകും."
+      },
+      "facts": [
+        {
+          "en": "'Had been waiting' would report 'I was waiting' or 'I have been waiting'.",
+          "ml": "'I was waiting' അല്ലെങ്കിൽ 'I have been waiting' എന്നത് മാറ്റുമ്പോഴാണ് 'had been waiting' വരുന്നത്."
+        }
+      ],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "034-2023-M-A-086",
+      "number": 86,
+      "topic": "English Vocabulary – Phrasal Verbs",
+      "question_ml": "I —————— my friend’s pet dog when he is away.",
+      "options": {
+        "A": "look through",
+        "B": "look round",
+        "C": "look after",
+        "D": "look ahead"
+      },
+      "answer": "C",
+      "deleted": false,
+      "explanation": {
+        "en": "'Look after' means to take care of.",
+        "ml": "'Look after' = പരിപാലിക്കുക, സംരക്ഷിക്കുക."
+      },
+      "facts": [
+        {
+          "en": "look through – to read or examine quickly.",
+          "ml": "look through – വേഗത്തിൽ വായിച്ചു/പരിശോധിച്ചു നോക്കുക."
+        },
+        {
+          "en": "look round – to visit and see a place.",
+          "ml": "look round – ഒരു സ്ഥലം ചുറ്റിനടന്നു കാണുക."
+        },
+        {
+          "en": "look ahead – to think about the future.",
+          "ml": "look ahead – ഭാവിയെക്കുറിച്ച് ചിന്തിക്കുക."
+        }
+      ],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "034-2023-M-A-087",
+      "number": 87,
+      "topic": "English Vocabulary – Homophones",
+      "question_ml": "The king’s eldest son is the —————— to the throne.",
+      "options": {
+        "A": "heir",
+        "B": "hare",
+        "C": "hire",
+        "D": "hair"
+      },
+      "answer": "A",
+      "deleted": false,
+      "explanation": {
+        "en": "An heir is a person who will inherit property or a position, here the throne.",
+        "ml": "സ്വത്തിനോ പദവിക്കോ അവകാശിയായ ആളാണ് 'heir'; ഇവിടെ സിംഹാസനത്തിന്റെ അവകാശി."
+      },
+      "facts": [
+        {
+          "en": "hare – an animal like a large rabbit.",
+          "ml": "hare – കാട്ടുമുയൽ."
+        },
+        {
+          "en": "hire – to employ or to rent.",
+          "ml": "hire – ജോലിക്കെടുക്കുക, വാടകയ്ക്കെടുക്കുക."
+        },
+        {
+          "en": "hair – what grows on the head. The 'h' in 'heir' is silent, so 'heir' sounds like 'air'.",
+          "ml": "hair – മുടി. 'Heir'-ലെ 'h' ഉച്ചരിക്കില്ല; 'air' പോലെയാണ് ഉച്ചാരണം."
+        }
+      ],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "034-2023-M-A-088",
+      "number": 88,
+      "topic": "English Vocabulary – One Word Substitution",
+      "question_ml": "One who is engaged in charitable works :",
+      "options": {
+        "A": "Anthropologist",
+        "B": "Philanthropist",
+        "C": "Philosopher",
+        "D": "Ambidexter"
+      },
+      "answer": "B",
+      "deleted": false,
+      "explanation": {
+        "en": "A philanthropist helps others, especially by giving money to good causes.",
+        "ml": "പരോപകാര പ്രവർത്തനങ്ങൾ ചെയ്യുന്ന, പ്രത്യേകിച്ച് സംഭാവന നൽകി സഹായിക്കുന്ന ആളാണ് philanthropist (മനുഷ്യസ്നേഹി)."
+      },
+      "facts": [
+        {
+          "en": "Anthropologist – one who studies human beings and their societies.",
+          "ml": "Anthropologist – മനുഷ്യനെയും സമൂഹങ്ങളെയും കുറിച്ച് പഠിക്കുന്നയാൾ (നരവംശശാസ്ത്രജ്ഞൻ)."
+        },
+        {
+          "en": "Philosopher – one who studies philosophy.",
+          "ml": "Philosopher – തത്ത്വചിന്തകൻ."
+        },
+        {
+          "en": "Ambidexter – one who can use both hands equally well.",
+          "ml": "Ambidexter – ഇരുകൈകളും ഒരുപോലെ ഉപയോഗിക്കാൻ കഴിയുന്നയാൾ."
+        }
+      ],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "034-2023-M-A-089",
+      "number": 89,
+      "topic": "English Vocabulary – Synonyms",
+      "question_ml": "Synonym of the word ‘betray’ is :",
+      "options": {
+        "A": "seize",
+        "B": "rectify",
+        "C": "deceive",
+        "D": "admit"
+      },
+      "answer": "C",
+      "deleted": false,
+      "explanation": {
+        "en": "'Betray' means to be disloyal to or cheat someone who trusts you. 'Deceive' is the closest in meaning.",
+        "ml": "'Betray' = വിശ്വാസവഞ്ചന ചെയ്യുക. ഏറ്റവും അടുത്ത അർഥമുള്ള പദം 'deceive' (വഞ്ചിക്കുക)."
+      },
+      "facts": [
+        {
+          "en": "seize – to take hold of suddenly.",
+          "ml": "seize – പിടിച്ചെടുക്കുക."
+        },
+        {
+          "en": "rectify – to correct.",
+          "ml": "rectify – തിരുത്തുക."
+        },
+        {
+          "en": "admit – to accept as true, or to allow to enter.",
+          "ml": "admit – സമ്മതിക്കുക, പ്രവേശിപ്പിക്കുക."
+        }
+      ],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "034-2023-M-A-090",
+      "number": 90,
+      "topic": "English Vocabulary – Idioms",
+      "question_ml": "Identify the meaning of the idiom ‘to cry over split milk’ :",
+      "options": {
+        "A": "to solve two problems at once",
+        "B": "to do something badly or cheaply",
+        "C": "to take advantage of a good situation",
+        "D": "to feel sorry or sad about something that has already happened"
+      },
+      "answer": null,
+      "deleted": true,
+      "explanation": {
+        "en": "PSC deleted this question. The likely reason is the misprint 'split milk' for 'spilt milk'. The real idiom, 'to cry over spilt milk', means to feel sorry about something that has already happened and cannot be changed (option D).",
+        "ml": "ഈ ചോദ്യം PSC ഒഴിവാക്കി. 'Spilt milk' എന്നതിനു പകരം 'split milk' എന്ന് അച്ചടിച്ചതാകാം കാരണം. 'To cry over spilt milk' എന്ന ശരിയായ ശൈലിയുടെ അർഥം: കഴിഞ്ഞുപോയതും മാറ്റാനാവാത്തതുമായ കാര്യത്തെ ഓർത്ത് ദുഃഖിക്കുക (ഓപ്ഷൻ D)."
+      },
+      "facts": [
+        {
+          "en": "To solve two problems at once – 'kill two birds with one stone'.",
+          "ml": "രണ്ടു പ്രശ്നങ്ങൾ ഒന്നിച്ച് പരിഹരിക്കുക – 'kill two birds with one stone'."
+        },
+        {
+          "en": "To do something badly or cheaply – 'cut corners'.",
+          "ml": "മോശമായോ ചെലവു ചുരുക്കിയോ ചെയ്യുക – 'cut corners'."
+        },
+        {
+          "en": "To take advantage of a good situation – 'make hay while the sun shines'.",
+          "ml": "നല്ല അവസരം പ്രയോജനപ്പെടുത്തുക – 'make hay while the sun shines'."
+        }
+      ],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "034-2023-M-A-091",
+      "number": 91,
+      "topic": "Malayalam Vocabulary – Antonyms",
+      "question_ml": "—————— ആണ് ഉൻമീലനത്തിന്റെ വിപരീത രൂപം :",
+      "options": {
+        "A": "അനുക്രമം",
+        "B": "നിമീലനം",
+        "C": "ലോചനം",
+        "D": "ഉല്ലേഖം"
+      },
+      "answer": "B",
+      "deleted": false,
+      "explanation": {
+        "en": "Unmeelanam means opening (the eyes). Its opposite is nimeelanam, closing the eyes.",
+        "ml": "ഉന്മീലനം = (കണ്ണ്) തുറക്കൽ. വിപരീതം നിമീലനം = കണ്ണടയ്ക്കൽ."
+      },
+      "facts": [
+        {
+          "en": "Lochanam means eye.",
+          "ml": "ലോചനം = കണ്ണ്."
+        },
+        {
+          "en": "Anukramam means order or sequence.",
+          "ml": "അനുക്രമം = ക്രമം, മുറ."
+        },
+        {
+          "en": "Ullekham means mention or description.",
+          "ml": "ഉല്ലേഖം = പരാമർശം, വർണന."
+        }
+      ],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "034-2023-M-A-092",
+      "number": 92,
+      "topic": "Malayalam Grammar – Splitting Words",
+      "question_ml": "കണ്ടു എന്നത് പിരിച്ചെഴുതുക :",
+      "options": {
+        "A": "കൺ + ടു",
+        "B": "കൻ + ടു",
+        "C": "കൺ + തു",
+        "D": "ക + ണ്ടു"
+      },
+      "answer": "C",
+      "deleted": false,
+      "explanation": {
+        "en": "The past tense suffix is 'thu'. After the retroflex ൺ the ത changes to ട: കൺ + തു = കണ്ടു.",
+        "ml": "ഭൂതകാല പ്രത്യയം ‘തു’ ആണ്. മൂർധന്യമായ ൺ-നു ശേഷം വരുന്ന ത, ട ആയി മാറുന്നു: കൺ + തു = കണ്ടു."
+      },
+      "facts": [
+        {
+          "en": "This replacement of one sound by another is adesha sandhi.",
+          "ml": "ഒരു വർണം പോയി മറ്റൊന്ന് വരുന്ന ഈ മാറ്റം ആദേശസന്ധിയാണ്."
+        },
+        {
+          "en": "A similar example is ഉൺ + തു = ഉണ്ടു.",
+          "ml": "സമാന ഉദാഹരണം: ഉൺ + തു = ഉണ്ടു."
+        }
+      ],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "034-2023-M-A-093",
+      "number": 93,
+      "topic": "Malayalam Vocabulary – Synonyms",
+      "question_ml": "കൂട്ടത്തിൽ പെടാത്തത് ഏത്?",
+      "options": {
+        "A": "ആദർശം",
+        "B": "ദർപ്പണം",
+        "C": "കണ്ണാടി",
+        "D": "കൈതവം"
+      },
+      "answer": "D",
+      "deleted": false,
+      "explanation": {
+        "en": "Adarsham, darppanam and kannadi all mean mirror. Kaithavam means deceit, so it is the odd one out.",
+        "ml": "ആദർശം, ദർപ്പണം, കണ്ണാടി എന്നിവ പര്യായങ്ങളാണ്. കൈതവം = കാപട്യം, ചതി; അതിനാൽ അത് കൂട്ടത്തിൽ പെടില്ല."
+      },
+      "facts": [
+        {
+          "en": "Adarsham also has the meaning 'ideal'.",
+          "ml": "ആദർശത്തിന് ‘മാതൃകയായ ആശയം’ എന്ന അർഥവുമുണ്ട്."
+        },
+        {
+          "en": "Mukuram is another word for mirror.",
+          "ml": "മുകുരം എന്നതും കണ്ണാടിയുടെ പര്യായമാണ്."
+        }
+      ],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "034-2023-M-A-094",
+      "number": 94,
+      "topic": "Malayalam Grammar – Sandhi",
+      "question_ml": "അ + അൻ – അവൻ ഇവിടെ സന്ധിയേത്?",
+      "options": {
+        "A": "ദിത്വം",
+        "B": "ആദേശം",
+        "C": "ആഗമം",
+        "D": "ലോപം"
+      },
+      "answer": "C",
+      "deleted": false,
+      "explanation": {
+        "en": "When അ and അൻ join, a new sound വ comes in between: അ + അൻ = അവൻ. Adding a new sound is agama sandhi.",
+        "ml": "അ + അൻ ചേരുമ്പോൾ ഇടയിൽ ‘വ’ എന്ന പുതിയ വർണം വരുന്നു: അവൻ. പുതിയ വർണം വന്നുചേരുന്നതാണ് ആഗമസന്ധി."
+      },
+      "facts": [
+        {
+          "en": "Lopa sandhi: a sound is lost, as in കണ്ടു + ഇല്ല = കണ്ടില്ല.",
+          "ml": "ലോപസന്ധി: ഒരു വർണം നഷ്ടപ്പെടുന്നു – കണ്ടു + ഇല്ല = കണ്ടില്ല."
+        },
+        {
+          "en": "Dvitva sandhi: a sound is doubled, as in അ + കാലം = അക്കാലം.",
+          "ml": "ദിത്വസന്ധി: ഒരു വർണം ഇരട്ടിക്കുന്നു – അ + കാലം = അക്കാലം."
+        },
+        {
+          "en": "Adesha sandhi: one sound is replaced by another, as in നെൽ + മണി = നെന്മണി.",
+          "ml": "ആദേശസന്ധി: ഒരു വർണത്തിനു പകരം മറ്റൊന്ന് വരുന്നു – നെൽ + മണി = നെന്മണി."
+        }
+      ],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "034-2023-M-A-095",
+      "number": 95,
+      "topic": "Malayalam Vocabulary – Idioms",
+      "question_ml": "Apple of the eye എന്ന ഇംഗ്ലീഷ് ശൈലിയുടെ വിവർത്തനമാണ് :",
+      "options": {
+        "A": "മുതലക്കണ്ണീർ",
+        "B": "കണ്ണിലുണ്ണി",
+        "C": "ഉള്ളുകളികൾ",
+        "D": "കണ്ടതും കേട്ടതും"
+      },
+      "answer": "B",
+      "deleted": false,
+      "explanation": {
+        "en": "'Apple of the eye' means a person who is dearly loved. The Malayalam equivalent is 'kannilunni'.",
+        "ml": "‘Apple of the eye’ = ഏറ്റവും പ്രിയപ്പെട്ടയാൾ. സമാനമായ മലയാള ശൈലി ‘കണ്ണിലുണ്ണി’."
+      },
+      "facts": [
+        {
+          "en": "'Muthalakkanneer' is 'crocodile tears', meaning false sorrow.",
+          "ml": "മുതലക്കണ്ണീർ = crocodile tears, കപടദുഃഖം."
+        },
+        {
+          "en": "'Ullukalikal' means secret dealings.",
+          "ml": "ഉള്ളുകളികൾ = രഹസ്യമായ ഇടപാടുകൾ."
+        }
+      ],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "034-2023-M-A-096",
+      "number": 96,
+      "topic": "Malayalam Vocabulary – Proverbs",
+      "question_ml": "‘കൊച്ചി കണ്ടവനച്ചി വേണ്ട’ എന്ന ചെല്ലിന്റെ അർത്ഥം :",
+      "options": {
+        "A": "കൊച്ചിയുടെ മാഹാത്മ്യം",
+        "B": "കൊല്ലത്തിന്റെ വൈശിഷ്ട്യം",
+        "C": "സമയദോഷം",
+        "D": "കാഴ്ചയുടെ കുറവ്"
+      },
+      "answer": "A",
+      "deleted": false,
+      "explanation": {
+        "en": "The proverb says that a man who has seen Kochi will not even want his wife. It praises the greatness and attraction of Kochi.",
+        "ml": "കൊച്ചി കണ്ടയാൾക്ക് അച്ചി (ഭാര്യ) പോലും വേണ്ടെന്നു തോന്നും എന്നാണ് ചൊല്ല്. കൊച്ചിയുടെ മാഹാത്മ്യവും ആകർഷണവുമാണ് ഇത് കാണിക്കുന്നത്."
+      },
+      "facts": [
+        {
+          "en": "The companion proverb 'Kollam kandavanillam venda' praises Kollam in the same way.",
+          "ml": "‘കൊല്ലം കണ്ടവനില്ലം വേണ്ട’ എന്ന ചൊല്ല് ഇതുപോലെ കൊല്ലത്തിന്റെ വൈശിഷ്ട്യം പറയുന്നു."
+        }
+      ],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "034-2023-M-A-097",
+      "number": 97,
+      "topic": "Malayalam Grammar – Joining Words",
+      "question_ml": "മടി + ശീല ചേർത്തെഴുതിയ രൂപമാണ് :",
+      "options": {
+        "A": "മടിശീല",
+        "B": "മടിച്ചീല",
+        "C": "മടിശ്ചീല",
+        "D": "മടിശ്ശീല"
+      },
+      "answer": "D",
+      "deleted": false,
+      "explanation": {
+        "en": "When the words join, the ശ at the start of the second word doubles: മടി + ശീല = മടിശ്ശീല. This is dvitva sandhi.",
+        "ml": "ചേരുമ്പോൾ രണ്ടാം പദത്തിന്റെ ആദിയിലെ ‘ശ’ ഇരട്ടിക്കുന്നു: മടി + ശീല = മടിശ്ശീല. ഇത് ദിത്വസന്ധിയാണ്."
+      },
+      "facts": [
+        {
+          "en": "Madisseela means a money pouch.",
+          "ml": "മടിശ്ശീല = പണസഞ്ചി."
+        },
+        {
+          "en": "A similar example is തിര + ശീല = തിരശ്ശീല (curtain).",
+          "ml": "സമാന ഉദാഹരണം: തിര + ശീല = തിരശ്ശീല."
+        }
+      ],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "034-2023-M-A-098",
+      "number": 98,
+      "topic": "Malayalam Vocabulary – Correct Spelling",
+      "question_ml": "ശരിയായ രൂപം കണ്ടെത്തി എഴുതുക :",
+      "options": {
+        "A": "യാദൃശ്ചികം",
+        "B": "യാദൃശ്ശികം",
+        "C": "യാദൃച്ഛികം",
+        "D": "യാദൃച്ചികം"
+      },
+      "answer": "C",
+      "deleted": false,
+      "explanation": {
+        "en": "The correct spelling is യാദൃച്ഛികം, formed from യദൃച്ഛ. It means accidental or by chance.",
+        "ml": "ശരിയായ രൂപം യാദൃച്ഛികം ആണ്; ‘യദൃച്ഛ’ എന്ന പദത്തിൽ നിന്നുണ്ടായത്. അർഥം: അവിചാരിതമായ, ആകസ്മികമായ."
+      },
+      "facts": [
+        {
+          "en": "യാദൃശ്ചികം is a very common misspelling.",
+          "ml": "‘യാദൃശ്ചികം’ സാധാരണയായി കാണുന്ന തെറ്റായ രൂപമാണ്."
+        }
+      ],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "034-2023-M-A-099",
+      "number": 99,
+      "topic": "Malayalam Vocabulary – One Word Substitution",
+      "question_ml": "കുടിക്കുവാൻ ആഗ്രഹിക്കുന്ന ആൾ - ഒറ്റപ്പദമാക്കുക :",
+      "options": {
+        "A": "പിപഠിഷു",
+        "B": "ബുഭുക്ഷു",
+        "C": "പിപാസു",
+        "D": "ദിദൃക്ഷു"
+      },
+      "answer": "C",
+      "deleted": false,
+      "explanation": {
+        "en": "Pipasu is a person who wants to drink. The desire to drink is pipasa (thirst).",
+        "ml": "കുടിക്കാൻ ആഗ്രഹിക്കുന്ന ആൾ പിപാസു. കുടിക്കാനുള്ള ആഗ്രഹം പിപാസ (ദാഹം)."
+      },
+      "facts": [
+        {
+          "en": "Pipatishu – one who wants to read or study.",
+          "ml": "പിപഠിഷു – പഠിക്കാൻ (വായിക്കാൻ) ആഗ്രഹിക്കുന്ന ആൾ."
+        },
+        {
+          "en": "Bubhukshu – one who wants to eat.",
+          "ml": "ബുഭുക്ഷു – ഭക്ഷിക്കാൻ ആഗ്രഹിക്കുന്ന ആൾ."
+        },
+        {
+          "en": "Didrukshu – one who wants to see.",
+          "ml": "ദിദൃക്ഷു – കാണാൻ ആഗ്രഹിക്കുന്ന ആൾ."
+        }
+      ],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "034-2023-M-A-100",
+      "number": 100,
+      "topic": "Malayalam Vocabulary – Idioms",
+      "question_ml": "‘വെള്ളത്തിലെഴുതുക’ എന്ന പ്രയോഗത്തിനർത്ഥം :",
+      "options": {
+        "A": "ഫലമില്ലാതെ പ്രവർത്തിക്കുക",
+        "B": "കരുണ കാണിക്കുക",
+        "C": "കേൾവിക്കുറവ്",
+        "D": "ശ്രദ്ധക്കുറവ്"
+      },
+      "answer": "A",
+      "deleted": false,
+      "explanation": {
+        "en": "Writing on water leaves no mark, so the idiom means doing something that brings no result.",
+        "ml": "വെള്ളത്തിലെഴുതിയാൽ ഒന്നും ശേഷിക്കില്ല. അതിനാൽ ഫലമില്ലാതെ പ്രവർത്തിക്കുക എന്നാണ് അർഥം."
+      },
+      "facts": [],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    }
+  ]
+}

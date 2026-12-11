@@ -1,0 +1,3977 @@
+{
+  "paper": {
+    "code": "174/2026-OL-M",
+    "exam": "Receptionist",
+    "post": "Receptionist (Kerala State Industrial Enterprises)",
+    "category_codes": [
+      "745/2025"
+    ],
+    "date_of_test": "2026-11-05",
+    "medium": "Malayalam",
+    "booklet": "Online",
+    "answer_key_status": "final",
+    "sources": {
+      "question_paper": "https://www.keralapsc.gov.in/sites/default/files/2026-11/174-CE-OL-FK-M.pdf",
+      "answer_key": "https://www.keralapsc.gov.in/sites/default/files/2026-11/174-CE-OL-FK-M.pdf"
+    }
+  },
+  "questions": [
+    {
+      "id": "174-2026-OL-M-A-001",
+      "number": 1,
+      "topic": "Kerala History – Battle of Colachel",
+      "question_ml": "വാദം (A) : കേരള ചരിത്രത്തിലെ ഒരു പ്രധാന സംഭവമാണ് കുളച്ചൽ യുദ്ധം\nകാരണം (R) : തിരുവിതാംകൂറിലെ ഡച്ച് സൈനിക അഭിലാഷങ്ങളെ ഇത് തടഞ്ഞു",
+      "question_en": "Assertion (A) : Battle of Colachel is an important event in Keral history.\nReason (R) : It checked Dutch military ambitions in Travancore.",
+      "options": {
+        "A": "രണ്ടും ശരിയാണ്. (A) യുടെ ശരിയായ വിശദീകരണമാണ് (R)",
+        "B": "രണ്ടും ശരിയാണ് എന്നാൽ ശരിയായ വിശദീകരണമല്ല (R)",
+        "C": "(A) ശരിയാണ്, (R) തെറ്റാണ്",
+        "D": "രണ്ടും തെറ്റാണ്"
+      },
+      "options_en": {
+        "A": "Both true and (R) explains (A)",
+        "B": "Both true but (R) not explanation",
+        "C": "(A) true, (R) false",
+        "D": "Both false"
+      },
+      "answer": "A",
+      "deleted": false,
+      "explanation": {
+        "en": "Both are true. In the Battle of Colachel (1741) Marthanda Varma of Travancore defeated the Dutch East India Company. The battle is important because it ended Dutch hopes of military power in Travancore, so R explains A.",
+        "ml": "രണ്ടും ശരിയാണ്. കുളച്ചൽ യുദ്ധത്തിൽ (1741) തിരുവിതാംകൂർ രാജാവ് മാർത്താണ്ഡവർമ്മ ഡച്ച് ഈസ്റ്റ് ഇന്ത്യാ കമ്പനിയെ തോൽപ്പിച്ചു. തിരുവിതാംകൂറിലെ ഡച്ച് സൈനിക മോഹങ്ങൾ അവസാനിപ്പിച്ചതിനാലാണ് യുദ്ധം പ്രധാനമാകുന്നത്; അതിനാൽ R, A-യെ വിശദീകരിക്കുന്നു."
+      },
+      "facts": [
+        {
+          "en": "The Dutch officer Eustachius De Lannoy was captured in the battle. He later trained and modernised the Travancore army.",
+          "ml": "യുദ്ധത്തിൽ പിടിയിലായ ഡച്ച് ഉദ്യോഗസ്ഥൻ ഡിലനോയ് പിന്നീട് തിരുവിതാംകൂർ സൈന്യത്തെ പരിശീലിപ്പിച്ച് ആധുനികവൽക്കരിച്ചു."
+        },
+        {
+          "en": "Colachel is now in Kanyakumari district, Tamil Nadu.",
+          "ml": "കുളച്ചൽ ഇന്ന് തമിഴ്നാട്ടിലെ കന്യാകുമാരി ജില്ലയിലാണ്."
+        }
+      ],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "174-2026-OL-M-A-002",
+      "number": 2,
+      "topic": "Kerala History – Social Reform",
+      "question_ml": "കേരളത്തിലെ താഴെ പറയുന്ന സാമൂഹ്യ പരിഷ്കരണ നാഴികക്കല്ലുകൾ അവയുടെ ശരിയായ കാലക്രമത്തിൽ ക്രമീകരിക്കുക",
+      "question_en": "Arrange the following social reform milestones in Kerala in their correct chronological order.",
+      "statements": [
+        "(I) അരുവിപ്പുറം ഇൻസ്റ്റലേഷൻ",
+        "(II) അയ്യങ്കാളിയുടെ വില്ലുവണ്ടി യാത്ര",
+        "(III) സഹോദരൻ അയ്യപ്പൻ സംഘടിപ്പിച്ച മിശ്രഭോജനം",
+        "(IV) സമത്വ സമാജത്തിൻറെ രൂപീകരണം"
+      ],
+      "statements_en": [
+        "(I) Aruvippuram Installation",
+        "(II) Villuvandi Yatra by Ayyankali",
+        "(III) Misrabhojanam organized by Sahodaran Ayyappan",
+        "(IV) Formation of the Samathwa Samajam"
+      ],
+      "options": {
+        "A": "I, IV, II, III",
+        "B": "IV, I, II, III",
+        "C": "I, II, IV, III",
+        "D": "IV, II, I, III"
+      },
+      "options_en": {
+        "A": "I, IV, II, III",
+        "B": "IV, I, II, III",
+        "C": "I, II, IV, III",
+        "D": "IV, II, I, III"
+      },
+      "answer": "B",
+      "deleted": false,
+      "explanation": {
+        "en": "Samathwa Samajam (1836) → Aruvippuram installation (1888) → Villuvandi Yatra (1893) → Misrabhojanam (1917). So the order is IV, I, II, III.",
+        "ml": "സമത്വ സമാജം (1836) → അരുവിപ്പുറം പ്രതിഷ്ഠ (1888) → വില്ലുവണ്ടി യാത്ര (1893) → മിശ്രഭോജനം (1917). അതിനാൽ ക്രമം IV, I, II, III."
+      },
+      "facts": [
+        {
+          "en": "Samathwa Samajam was founded by Vaikunda Swamikal.",
+          "ml": "സമത്വ സമാജം സ്ഥാപിച്ചത് വൈകുണ്ഠ സ്വാമികൾ."
+        },
+        {
+          "en": "Sree Narayana Guru consecrated the Siva idol at Aruvippuram.",
+          "ml": "അരുവിപ്പുറത്ത് ശിവപ്രതിഷ്ഠ നടത്തിയത് ശ്രീനാരായണ ഗുരു."
+        },
+        {
+          "en": "Sahodaran Ayyappan held the Misrabhojanam (inter-caste dining) at Cherai.",
+          "ml": "സഹോദരൻ അയ്യപ്പൻ മിശ്രഭോജനം നടത്തിയത് ചെറായിയിലാണ്."
+        }
+      ],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "174-2026-OL-M-A-003",
+      "number": 3,
+      "topic": "World History – Contemporary Events",
+      "question_ml": "താഴെപ്പറയുന്നവ കാലക്രമത്തിൽ ക്രമീകരിക്കുക :",
+      "question_en": "Arrange the following in chronological order:",
+      "statements": [
+        "(I) കോവിഡ്-19 പാൻഡെമിക്",
+        "(II) അറബ് വസന്തം",
+        "(III) ഉക്രെയ്നിലെ റഷ്യൻ അധിനിവേശം",
+        "(IV) ബ്രെക്സിറ്റ് റഫറണ്ടം"
+      ],
+      "statements_en": [
+        "(I) COVID-19 Pandemic",
+        "(II) Arab Spring",
+        "(III) Russian Invasion of Ukraine",
+        "(IV) Brexit Referendum"
+      ],
+      "options": {
+        "A": "II-IV-I-III",
+        "B": "IV-II-I-III",
+        "C": "II-I-IV-III",
+        "D": "I-II-IV-III"
+      },
+      "options_en": {
+        "A": "II-IV-I-III",
+        "B": "IV-II-I-III",
+        "C": "II-I-IV-III",
+        "D": "I-II-IV-III"
+      },
+      "answer": "A",
+      "deleted": false,
+      "explanation": {
+        "en": "Arab Spring (from December 2010) → Brexit referendum (June 2016) → COVID-19 pandemic (2020) → Russian invasion of Ukraine (February 2022). So the order is II-IV-I-III.",
+        "ml": "അറബ് വസന്തം (2010 ഡിസംബർ മുതൽ) → ബ്രെക്സിറ്റ് റഫറണ്ടം (2016 ജൂൺ) → കോവിഡ്-19 (2020) → റഷ്യയുടെ ഉക്രെയ്ൻ അധിനിവേശം (2022 ഫെബ്രുവരി). അതിനാൽ ക്രമം II-IV-I-III."
+      },
+      "facts": [
+        {
+          "en": "The Arab Spring began in Tunisia.",
+          "ml": "അറബ് വസന്തം തുടങ്ങിയത് ടുണീഷ്യയിലാണ്."
+        },
+        {
+          "en": "The UK voted to leave the EU on 23 June 2016 and left on 31 January 2020.",
+          "ml": "2016 ജൂൺ 23-ന് യൂറോപ്യൻ യൂണിയൻ വിടാൻ ബ്രിട്ടൻ വോട്ട് ചെയ്തു; 2020 ജനുവരി 31-ന് പുറത്തുപോയി."
+        },
+        {
+          "en": "WHO declared COVID-19 a pandemic on 11 March 2020.",
+          "ml": "2020 മാർച്ച് 11-ന് WHO കോവിഡ്-19 മഹാമാരിയായി പ്രഖ്യാപിച്ചു."
+        }
+      ],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "174-2026-OL-M-A-004",
+      "number": 4,
+      "topic": "Indian National Movement – Newspapers",
+      "question_ml": "പട്ടിക I (പത്രം) – പട്ടിക II (ഭാഷ)\nതാഴെ നൽകിയിരിക്കുന്ന കോഡുകളിൽ നിന്ന് ശരിയായ ഉത്തരം തിരഞ്ഞെടുക്കുക:",
+      "question_en": "Match the following\nList I (Newspaper) – List II (Language)\nChoose the correct answer from the codes given below:",
+      "statements": [
+        "A. കേസരി – 1. ഇംഗ്ലീഷ്/ബംഗാളി",
+        "B. അമൃത ബസാർ പത്രിക – 2. മറാത്തി",
+        "C. അൽ-ഹിലാൽ – 3. ഉറുദു"
+      ],
+      "statements_en": [
+        "A. Kesari – 1. English/Bengali",
+        "B. Amrita Bazar Patrika – 2. Marathi",
+        "C. Al-Hilal – 3. Urdu"
+      ],
+      "options": {
+        "A": "A-2, B-1, C-3",
+        "B": "A-1, B-2, C-3",
+        "C": "A-2, B-3, C-1",
+        "D": "A-3, B-1, C-2"
+      },
+      "options_en": {
+        "A": "A-2, B-1, C-3",
+        "B": "A-1, B-2, C-3",
+        "C": "A-2, B-3, C-1",
+        "D": "A-3, B-1, C-2"
+      },
+      "answer": "A",
+      "deleted": false,
+      "explanation": {
+        "en": "Kesari was in Marathi (A-2), Amrita Bazar Patrika in Bengali and later English (B-1), and Al-Hilal in Urdu (C-3).",
+        "ml": "കേസരി മറാത്തിയിലും (A-2), അമൃത ബസാർ പത്രിക ബംഗാളിയിലും പിന്നീട് ഇംഗ്ലീഷിലും (B-1), അൽ-ഹിലാൽ ഉറുദുവിലും (C-3) ആയിരുന്നു."
+      },
+      "facts": [
+        {
+          "en": "Bal Gangadhar Tilak started Kesari (Marathi) and Mahratta (English).",
+          "ml": "കേസരി (മറാത്തി), മറാത്ത (ഇംഗ്ലീഷ്) എന്നിവ തുടങ്ങിയത് ബാലഗംഗാധര തിലകൻ."
+        },
+        {
+          "en": "Amrita Bazar Patrika switched to English in 1878 to escape the Vernacular Press Act.",
+          "ml": "1878-ലെ വെർണാക്കുലർ പ്രസ് ആക്ടിൽ നിന്ന് രക്ഷപ്പെടാൻ അമൃത ബസാർ പത്രിക ഇംഗ്ലീഷിലേക്ക് മാറി."
+        },
+        {
+          "en": "Maulana Abul Kalam Azad started Al-Hilal in 1912.",
+          "ml": "അൽ-ഹിലാൽ 1912-ൽ തുടങ്ങിയത് മൗലാനാ അബുൾ കലാം ആസാദ്."
+        }
+      ],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "174-2026-OL-M-A-005",
+      "number": 5,
+      "topic": "Kerala History – Aikya Kerala Movement",
+      "question_ml": "1947-ലെ ഐക്യകേരള സമ്മേളനം നടന്നത് :",
+      "question_en": "The Aikya Kerala Conference of 1947 was held at:",
+      "options": {
+        "A": "ആലുവ",
+        "B": "തൃശ്ശൂർ",
+        "C": "കോഴിക്കോട്",
+        "D": "പാലക്കാട്"
+      },
+      "options_en": {
+        "A": "Aluva",
+        "B": "Thrissur",
+        "C": "Kozhikode",
+        "D": "Palakkad"
+      },
+      "answer": "B",
+      "deleted": false,
+      "explanation": {
+        "en": "The Aikya Kerala Conference (United Kerala Convention) was held at Thrissur in April 1947, with K. Kelappan as president.",
+        "ml": "1947 ഏപ്രിലിൽ തൃശ്ശൂരിലാണ് ഐക്യകേരള സമ്മേളനം നടന്നത്. കെ. കേളപ്പനായിരുന്നു അധ്യക്ഷൻ."
+      },
+      "facts": [
+        {
+          "en": "Travancore and Cochin were merged on 1 July 1949.",
+          "ml": "തിരുവിതാംകൂറും കൊച്ചിയും ലയിച്ചത് 1949 ജൂലൈ 1-ന്."
+        },
+        {
+          "en": "The state of Kerala was formed on 1 November 1956.",
+          "ml": "കേരള സംസ്ഥാനം രൂപീകരിച്ചത് 1956 നവംബർ 1-ന്."
+        }
+      ],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "174-2026-OL-M-A-006",
+      "number": 6,
+      "topic": "World History – Russian Revolution",
+      "question_ml": "രാഷ്ട്രീയ എതിരാളികളെയും പ്രതിവിപ്ലവകാരികളെയും ഇല്ലാതാക്കുന്നതിനായി 1917 ഡിസംബറിൽ ലെനിൻ സ്ഥാപിച്ച രഹസ്യ പോലീസ് സേനയുടെ പേര്:",
+      "question_en": "The secret police force established by Lenin in December 1917 to eliminate political opponents and counter-revolutionaries was known as:",
+      "options": {
+        "A": "കെജിബി",
+        "B": "ചേക",
+        "C": "എൻകെവിഡി",
+        "D": "ഗസ്റ്റപ്പോ"
+      },
+      "options_en": {
+        "A": "KGB",
+        "B": "Cheka",
+        "C": "NKVD",
+        "D": "Gestapo"
+      },
+      "answer": "B",
+      "deleted": false,
+      "explanation": {
+        "en": "The Cheka was the first Soviet secret police, set up in December 1917 under Felix Dzerzhinsky.",
+        "ml": "ആദ്യത്തെ സോവിയറ്റ് രഹസ്യ പോലീസാണ് ചേക. 1917 ഡിസംബറിൽ ഫെലിക്സ് ഡിസർഷിൻസ്കിയുടെ നേതൃത്വത്തിൽ സ്ഥാപിച്ചു."
+      },
+      "facts": [
+        {
+          "en": "KGB: the Soviet security agency from 1954 to 1991.",
+          "ml": "കെജിബി: 1954 മുതൽ 1991 വരെയുള്ള സോവിയറ്റ് സുരക്ഷാ ഏജൻസി."
+        },
+        {
+          "en": "NKVD: carried out Stalin's Great Purge in the 1930s.",
+          "ml": "എൻകെവിഡി: 1930-കളിൽ സ്റ്റാലിന്റെ 'ഗ്രേറ്റ് പർജ്' നടപ്പാക്കി."
+        },
+        {
+          "en": "Gestapo: the secret police of Nazi Germany.",
+          "ml": "ഗസ്റ്റപ്പോ: നാസി ജർമ്മനിയുടെ രഹസ്യ പോലീസ്."
+        }
+      ],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "174-2026-OL-M-A-007",
+      "number": 7,
+      "topic": "Geography – Climate of India",
+      "question_ml": "താഴെ പറയുന്നവയിൽ ഏതാണ് ശരിയായി പൊരുത്തപ്പെടാത്തത്?",
+      "question_en": "Which one of the following is not correctly matched?",
+      "options": {
+        "A": "ബ്ലോസം ഷവേഴ്സ് — കർണാടക",
+        "B": "നോർവെസ്റ്റേഴ്സ് - പശ്ചിമ ബംഗാൾ, അസം, ഒഡീഷ",
+        "C": "ലൂ — വടക്കേ ഇന്ത്യ",
+        "D": "മാംഗോ ഷവേഴ്സ്— മഹാരാഷ്ട്ര"
+      },
+      "options_en": {
+        "A": "Blossom showers — Karnataka",
+        "B": "Norwesters — West Bengal, Assam and Odisha",
+        "C": "Loo — North India",
+        "D": "Mango showers— Maharashtra"
+      },
+      "answer": "D",
+      "deleted": false,
+      "explanation": {
+        "en": "Mango showers are pre-monsoon rains common in Kerala and coastal Karnataka, not Maharashtra. They help mangoes ripen early.",
+        "ml": "മാംഗോ ഷവേഴ്സ് (മാമ്പഴക്കാലത്തെ വേനൽമഴ) കേരളത്തിലും കർണാടക തീരത്തുമാണ് സാധാരണം, മഹാരാഷ്ട്രയിലല്ല. മാങ്ങ നേരത്തേ പഴുക്കാൻ ഇത് സഹായിക്കുന്നു."
+      },
+      "facts": [
+        {
+          "en": "Blossom showers help coffee plants flower in Karnataka and Kerala.",
+          "ml": "കർണാടകയിലും കേരളത്തിലും കാപ്പി പൂക്കാൻ സഹായിക്കുന്ന മഴയാണ് ബ്ലോസം ഷവേഴ്സ്."
+        },
+        {
+          "en": "Norwesters are called Kalbaisakhi in West Bengal and Bardoli Chheerha in Assam.",
+          "ml": "നോർവെസ്റ്റേഴ്സ് പശ്ചിമ ബംഗാളിൽ കാൽബൈശാഖി എന്നും അസമിൽ ബർദോളി ഛീർഹ എന്നും അറിയപ്പെടുന്നു."
+        },
+        {
+          "en": "Loo is a hot, dry summer wind of the northern plains.",
+          "ml": "ഉത്തരേന്ത്യൻ സമതലത്തിലെ ചൂടുള്ള വരണ്ട വേനൽക്കാറ്റാണ് ലൂ."
+        }
+      ],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "174-2026-OL-M-A-008",
+      "number": 8,
+      "topic": "Geography – Mountain Passes",
+      "question_ml": "താഴെ പറയുന്ന മൗണ്ടൻ ചുരങ്ങളും സ്റ്റേറ്റുകളും പൊരുത്തപ്പെടുത്തുക\nലിസ്റ്റ് I ഉം ലിസ്റ്റ് II ഉം തമ്മിൽ പൊരുത്തപ്പെടുത്തുക.\nലിസ്റ്റ് I (മൗണ്ടൻ ചുരങ്ങൾ) – ലിസ്റ്റ് II (സംസ്ഥാനം/യുടി)",
+      "question_en": "Match the following Mountain Passes and State\nMatch List I with List II\nList I (Mountain Passes) – List II (State/UT)",
+      "statements": [
+        "A. ബനിഹാൽ ചുരം – I. ഉത്തരാഖണ്ഡ്",
+        "B. ബാര ലാച്ച ലാ ചുരം – II. സിക്കിം",
+        "C. ജെലെപ് ലാ ചുരം – III. ജമ്മു & കശ്മീർ",
+        "D. ലിപു ലേഖ് ചുരം – IV. ഹിമാചൽ പ്രദേശ്"
+      ],
+      "statements_en": [
+        "A. Banihal Pass – I. Uttarakhand",
+        "B. Bara Lacha La Pass – II. Sikkim",
+        "C. Jelep La Pass – III. Jammu & Kashmir",
+        "D. Lipu Lekh Pass – IV. Himachal Pradesh"
+      ],
+      "options": {
+        "A": "A-I, B-IV, C-III, D-II",
+        "B": "A-II, B-I, C-IV, D-III",
+        "C": "A-III, B-II, C-IV, D-I",
+        "D": "A-III, B-IV, C-II, D-I"
+      },
+      "options_en": {
+        "A": "A-I, B-IV, C-III, D-II",
+        "B": "A-II, B-I, C-IV, D-III",
+        "C": "A-III, B-II, C-IV, D-I",
+        "D": "A-III, B-IV, C-II, D-I"
+      },
+      "answer": "D",
+      "deleted": false,
+      "explanation": {
+        "en": "Banihal – Jammu & Kashmir (III), Bara Lacha La – Himachal Pradesh (IV), Jelep La – Sikkim (II), Lipu Lekh – Uttarakhand (I).",
+        "ml": "ബനിഹാൽ – ജമ്മു & കശ്മീർ (III), ബാര ലാച്ച ലാ – ഹിമാചൽ പ്രദേശ് (IV), ജെലെപ് ലാ – സിക്കിം (II), ലിപു ലേഖ് – ഉത്തരാഖണ്ഡ് (I)."
+      },
+      "facts": [
+        {
+          "en": "Banihal links Jammu with the Kashmir Valley.",
+          "ml": "ജമ്മുവിനെ കശ്മീർ താഴ്‌വരയുമായി ബന്ധിപ്പിക്കുന്നത് ബനിഹാൽ."
+        },
+        {
+          "en": "Nathu La is another pass in Sikkim.",
+          "ml": "സിക്കിമിലെ മറ്റൊരു ചുരമാണ് നാഥുല."
+        },
+        {
+          "en": "Kailash–Mansarovar pilgrims use the Lipu Lekh pass.",
+          "ml": "കൈലാസ്–മാനസരോവർ തീർത്ഥാടകർ ലിപു ലേഖ് ചുരം ഉപയോഗിക്കുന്നു."
+        }
+      ],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "174-2026-OL-M-A-009",
+      "number": 9,
+      "topic": "Current Affairs – Climate Conferences",
+      "question_ml": "ഐക്യരാഷ്ട്രസഭയുടെ കാലാവസ്ഥാ വ്യതിയാന ചട്ടക്കൂട് കൺവെൻഷൻറെ (UNFCCC) കക്ഷികളുടെ സമ്മേളനത്തിൻറെ (COP29) 29-ാമത് സെഷൻ നടന്നത്:",
+      "question_en": "The 29th session of the Conference of the Parties (COP29) to the United Nations Framework Convention on Climate change (UNFCCC) was held in:",
+      "options": {
+        "A": "ദുബായ്, യുണൈറ്റഡ് അറബ് എമിറേറ്റ്സ്",
+        "B": "ബാക്കു, അസർബൈജാൻ",
+        "C": "ബെലെം, ബ്രസീൽ",
+        "D": "ഗ്ലാസ്ഗോ, യുണൈറ്റഡ് കിംഗ്ഡം"
+      },
+      "options_en": {
+        "A": "Dubai, United Arab Emirates",
+        "B": "Baku, Azerbaijan",
+        "C": "Belém, Brazil",
+        "D": "Giasgow, United Kingdom"
+      },
+      "answer": "B",
+      "deleted": false,
+      "explanation": {
+        "en": "COP29 was held in Baku, Azerbaijan, in November 2024.",
+        "ml": "2024 നവംബറിൽ അസർബൈജാനിലെ ബാക്കുവിലാണ് COP29 നടന്നത്."
+      },
+      "facts": [
+        {
+          "en": "COP28 (2023): Dubai, UAE.",
+          "ml": "COP28 (2023): ദുബായ്, UAE."
+        },
+        {
+          "en": "COP30 (2025): Belém, Brazil.",
+          "ml": "COP30 (2025): ബെലെം, ബ്രസീൽ."
+        },
+        {
+          "en": "COP26 (2021): Glasgow, UK.",
+          "ml": "COP26 (2021): ഗ്ലാസ്ഗോ, UK."
+        }
+      ],
+      "memory_tip": {
+        "en": "COP26 Glasgow (2021) → COP28 Dubai (2023) → COP29 Baku (2024) → COP30 Belém (2025).",
+        "ml": "COP26 ഗ്ലാസ്ഗോ (2021) → COP28 ദുബായ് (2023) → COP29 ബാക്കു (2024) → COP30 ബെലെം (2025)."
+      },
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "174-2026-OL-M-A-010",
+      "number": 10,
+      "topic": "Geography – Soil Erosion",
+      "question_ml": "വാദം ( A): മണ്ണിൻറെ ഉപരിതലത്തിന് താഴെ സംഭവിക്കുന്ന ആന്തരിക മണ്ണൊലിപ്പാണ് മണ്ണിൻറെ പൈപ്പിംഗ്.\nകാരണം (R): സഫ്യൂഷൻ, പൈപ്പിംഗ് എന്നിവയിലൂടെ മണ്ണിൻറെ കണികകൾ ഉപരിതലത്തിലേക്ക് കുടിയേറുന്നത് മൂലമാണ് ഇത് സംഭവിക്കുന്നത്, ഇത് താഴ്ന്ന ജലത്തിൽ നിന്ന് മുകളിലേക്ക് പിന്തിരിപ്പൻ മണ്ണൊലിപ്പ് വഴി പുരോഗമിക്കാം.\nശരിയായ ഉത്തരം തിരഞ്ഞെടുക്കുക:",
+      "question_en": "Assertion (A): Soil piping is a process of internal erosion that occurs below the ground surface.\nReason (R): It is caused by the subsurface migration of Soil particles through suffusion and piping, which may progress by regressive erosion from downstream to upstream.\nChoose the correct answer:",
+      "options": {
+        "A": "A യും R യും ശരിയാണ്, R ആണ് A യുടെ ശരിയായ വിശദീകരണം.",
+        "B": "A യും R യും ശരിയാണ്, R ആണ് A യുടെ ശരിയായ വിശദീകരണമല്ല",
+        "C": "A ശരിയാണ്, പക്ഷേ R തെറ്റാണ്",
+        "D": "A തെറ്റാണ്, പക്ഷേ R ശരിയാണ്"
+      },
+      "options_en": {
+        "A": "Both A and R are true, and R is the correct explanation of A",
+        "B": "Both A and R are true, and R is not the correct explanation of A",
+        "C": "A is true, but R is false",
+        "D": "A is false, but R is true"
+      },
+      "version_diff": {
+        "en": "Reason (R): the English says soil particles move below the surface ('subsurface migration'); the Malayalam says they move to the surface (ഉപരിതലത്തിലേക്ക്). 'From downstream to upstream' is also translated as 'from the low water upwards'. The English is right, and the answer is based on it.",
+        "ml": "കാരണം (R): മണ്ണിന്റെ കണികകൾ ഉപരിതലത്തിനു താഴെ നീങ്ങുന്നു (subsurface migration) എന്നാണ് ഇംഗ്ലീഷിൽ; 'ഉപരിതലത്തിലേക്ക്' എന്നാണ് മലയാളത്തിൽ. 'From downstream to upstream' എന്നതും 'താഴ്ന്ന ജലത്തിൽ നിന്ന് മുകളിലേക്ക്' എന്നാണ് പരിഭാഷ. ഇംഗ്ലീഷാണ് ശരി; ഉത്തരം അതിനെ അടിസ്ഥാനമാക്കിയാണ്."
+      },
+      "answer": "A",
+      "deleted": false,
+      "explanation": {
+        "en": "Both are true. In soil piping, water flowing underground carries away soil particles and leaves tunnels below the surface. R describes how this happens, so it explains A.",
+        "ml": "രണ്ടും ശരിയാണ്. ഭൂമിക്കടിയിലൂടെ ഒഴുകുന്ന വെള്ളം മണ്ണിന്റെ കണികകളെ കൊണ്ടുപോയി ഉപരിതലത്തിനു താഴെ തുരങ്കങ്ങൾ ഉണ്ടാക്കുന്നതാണ് സോയിൽ പൈപ്പിംഗ്. ഇത് എങ്ങനെ സംഭവിക്കുന്നു എന്നാണ് R പറയുന്നത്; അതിനാൽ R, A-യെ വിശദീകരിക്കുന്നു."
+      },
+      "facts": [
+        {
+          "en": "Soil piping can make the land sink or trigger landslides.",
+          "ml": "സോയിൽ പൈപ്പിംഗ് ഭൂമി ഇടിഞ്ഞുതാഴാനും ഉരുൾപൊട്ടലിനും കാരണമാകാം."
+        },
+        {
+          "en": "It has been reported in Kerala's hilly areas such as Idukki and Wayanad.",
+          "ml": "കേരളത്തിൽ ഇടുക്കി, വയനാട് തുടങ്ങിയ മലയോര മേഖലകളിൽ ഇത് കണ്ടിട്ടുണ്ട്."
+        }
+      ],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "needs_check"
+    },
+    {
+      "id": "174-2026-OL-M-A-011",
+      "number": 11,
+      "topic": "Geography – Rivers",
+      "question_ml": "താഴെ പറയുന്ന നദികളെ അവയുടെ പോഷകനദികളുമായി പൊരുത്തപ്പെടുത്തുക:\nനദി – പോഷകനദി\nകോഡുകൾ:",
+      "question_en": "Match the following rivers with their tributaries:\nRiver – Tributary\nCodes :",
+      "statements": [
+        "A. ഗോദാവരി – I. തുംഗഭദ്ര",
+        "B. കൃഷ്ണ – II. ഹിരൺ",
+        "C. നർമ്മദ – III. ഭവാനി",
+        "D. കാവേരി – IV. ശബരി"
+      ],
+      "statements_en": [
+        "A. Godavari – I. Tungabhadra",
+        "B. Krishna – II. Hiran",
+        "C. Narmada – III. Bhavani",
+        "D. Kaveri – IV. Shabari"
+      ],
+      "options": {
+        "A": "A-IV, B-I, C-II, D-III",
+        "B": "A-I, B-IV, C-III, D-II",
+        "C": "A-II, B-III, C-IV, D-I",
+        "D": "A-III, B-II, C-I, D-IV"
+      },
+      "options_en": {
+        "A": "A-IV, B-I, C-II, D-III",
+        "B": "A-I, B-IV, C-III, D-II",
+        "C": "A-II, B-III, C-IV, D-I",
+        "D": "A-III, B-II, C-I, D-IV"
+      },
+      "answer": "A",
+      "deleted": false,
+      "explanation": {
+        "en": "Godavari – Shabari (IV), Krishna – Tungabhadra (I), Narmada – Hiran (II), Kaveri – Bhavani (III).",
+        "ml": "ഗോദാവരി – ശബരി (IV), കൃഷ്ണ – തുംഗഭദ്ര (I), നർമ്മദ – ഹിരൺ (II), കാവേരി – ഭവാനി (III)."
+      },
+      "facts": [
+        {
+          "en": "The Narmada flows west and joins the Arabian Sea. The other three flow east into the Bay of Bengal.",
+          "ml": "നർമ്മദ പടിഞ്ഞാറോട്ടൊഴുകി അറബിക്കടലിൽ ചേരുന്നു. മറ്റു മൂന്നും കിഴക്കോട്ടൊഴുകി ബംഗാൾ ഉൾക്കടലിൽ ചേരുന്നു."
+        },
+        {
+          "en": "Bhavani is one of Kerala's three east-flowing rivers. The others are Kabani and Pambar.",
+          "ml": "കേരളത്തിലെ കിഴക്കോട്ടൊഴുകുന്ന മൂന്ന് നദികളിൽ ഒന്നാണ് ഭവാനി. കബനി, പാമ്പാർ എന്നിവയാണ് മറ്റുള്ളവ."
+        }
+      ],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "174-2026-OL-M-A-012",
+      "number": 12,
+      "topic": "Geography – Rocks",
+      "question_ml": "വാദം (A): അവശിഷ്ടങ്ങളുടെ ശേഖരണത്തിലൂടെയും സംയോജിതീകരണത്തിലൂടെയും അവശിഷ്ട പാറകൾ രൂപം കൊള്ളുന്നു.\nകാരണം (R): എല്ലാ അവശിഷ്ട പാറകളും ഉരുകിയ മാഗ്മയിൽ നിന്ന് നേരിട്ട് രൂപം കൊള്ളുന്നു.\nശരിയായ ഉത്തരം തിരഞ്ഞെടുക്കുക:",
+      "question_en": "Assertion (A): Sedimentary rocks are formed from the accumulation and compaction of sediments.\nReason (R): All sedimentary rocks are directly formed from molten magma.\nChoose the correct answer:",
+      "options": {
+        "A": "A ഉം R ഉം ശരിയാണ്, കൂടാതെ R എന്നത് A യുടെ ശരിയായ വിശദീകരണമാണ്.",
+        "B": "A ഉം R ഉം ശരിയാണ്, പക്ഷേ R എന്നത് A യുടെ ശരിയായ വിശദീകരണമല്ല",
+        "C": "A ശരിയാണ്, പക്ഷേ R തെറ്റാണ്.",
+        "D": "A തെറ്റാണ്, പക്ഷേ R ശരിയാണ്"
+      },
+      "options_en": {
+        "A": "Both A and R are true, and R is the correct explanation of A.",
+        "B": "Both A and R are true, but R is not the correct explanation of A",
+        "C": "A is true, but R is false.",
+        "D": "A is false, but R is true"
+      },
+      "answer": "C",
+      "deleted": false,
+      "explanation": {
+        "en": "A is true: sediments pile up in layers and harden into sedimentary rock. R is false: rocks formed directly from molten magma are igneous rocks.",
+        "ml": "A ശരി: അവശിഷ്ടങ്ങൾ പാളികളായി അടിഞ്ഞ് ഉറച്ചാണ് അവസാദശിലകൾ ഉണ്ടാകുന്നത്. R തെറ്റ്: ഉരുകിയ മാഗ്മയിൽ നിന്ന് നേരിട്ട് ഉണ്ടാകുന്നത് ആഗ്നേയശിലകളാണ്."
+      },
+      "facts": [
+        {
+          "en": "Sedimentary rocks: sandstone, limestone, shale.",
+          "ml": "അവസാദശിലകൾ: മണൽക്കല്ല്, ചുണ്ണാമ്പുകല്ല്, ഷെയ്ൽ."
+        },
+        {
+          "en": "Igneous rocks: granite, basalt.",
+          "ml": "ആഗ്നേയശിലകൾ: ഗ്രാനൈറ്റ്, ബസാൾട്ട്."
+        },
+        {
+          "en": "Metamorphic rocks form when heat and pressure change other rocks, e.g. limestone becomes marble.",
+          "ml": "ചൂടും മർദവും മൂലം മറ്റു ശിലകൾക്ക് മാറ്റം വന്നാണ് കായാന്തരിതശിലകൾ ഉണ്ടാകുന്നത്; ഉദാ: ചുണ്ണാമ്പുകല്ല് മാർബിളാകുന്നു."
+        }
+      ],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "174-2026-OL-M-A-013",
+      "number": 13,
+      "topic": "Geography – Minerals of India",
+      "question_ml": "2021-22 വർഷത്തെ ഇന്ത്യയിലെ ധാതു ഉൽപാദന മൂല്യത്തിൽ സംസ്ഥാനങ്ങളുടെ വിഹിതം സംബന്ധിച്ച് താഴെ പറയുന്ന പ്രസ്താവനകളിൽ ഏതാണ് ശരി?",
+      "question_en": "Which among the following statement is/are true regarding the share of states in the value of mineral production for the year 2021-22 in India?",
+      "statements": [
+        "(I) ഇന്ത്യയിലെ 19 സംസ്ഥാനങ്ങളിൽ നിന്നാണ് ധാതു ഉൽപാദനം റിപ്പോർട്ട് ചെയ്യപ്പെട്ടത്.",
+        "(II) ഏകദേശം 97.04% ധാതു ഉൽപാദനത്തിൻറെ ഭൂരിഭാഗവും 7 സംസ്ഥാനങ്ങളിൽ മാത്രമായി ഒതുങ്ങി.",
+        "(III) ധാതു ഉൽപാദന മൂല്യത്തിൽ ഛത്തീസ്ഗഢിൻറെ സംഭാവന ഏറ്റവും ഉയർന്നതായിരുന്നു."
+      ],
+      "statements_en": [
+        "(I) Mineral production was reported from 19 states in India.",
+        "(II) The bulk of value of mineral production of about 97.04% was confined to 7 states only.",
+        "(III) The contribution of Chattisgarh in the value of mineral production was the highest."
+      ],
+      "options": {
+        "A": "I മാത്രം",
+        "B": "I, II",
+        "C": "I, III",
+        "D": "I, II, III"
+      },
+      "options_en": {
+        "A": "Only I",
+        "B": "I and II",
+        "C": "I and III",
+        "D": "I, II and III"
+      },
+      "version_diff": {
+        "en": "Statement II: the English speaks of 97.04% of the value of mineral production; the Malayalam leaves out 'value' and speaks of mineral production only. The answer is not affected.",
+        "ml": "പ്രസ്താവന II: ധാതു ഉൽപാദനത്തിന്റെ മൂല്യത്തിന്റെ 97.04% എന്നാണ് ഇംഗ്ലീഷിൽ; മലയാളത്തിൽ 'മൂല്യം' എന്ന വാക്കില്ല. ഉത്തരത്തെ ബാധിക്കില്ല."
+      },
+      "answer": "B",
+      "deleted": false,
+      "explanation": {
+        "en": "Statement III is wrong: Odisha, not Chhattisgarh, had the highest share of the value of mineral production. PSC's key takes statements I and II as correct. Needs checking: we could not confirm the figures '19 states' and '97.04%' for 2021-22 from an official source.",
+        "ml": "പ്രസ്താവന III തെറ്റാണ്: ധാതു ഉൽപാദന മൂല്യത്തിൽ ഒന്നാമത് ഛത്തീസ്ഗഢല്ല, ഒഡീഷയാണ്. PSC ഉത്തരസൂചിക I, II എന്നിവ ശരിയായി കണക്കാക്കുന്നു. പരിശോധന വേണം: 2021-22-ലെ '19 സംസ്ഥാനങ്ങൾ', '97.04%' എന്നീ കണക്കുകൾ ഔദ്യോഗിക സ്രോതസ്സിൽ നിന്ന് ഉറപ്പിക്കാനായില്ല."
+      },
+      "facts": [
+        {
+          "en": "Odisha is also the largest producer of iron ore in India.",
+          "ml": "ഇന്ത്യയിൽ ഏറ്റവും കൂടുതൽ ഇരുമ്പയിര് ഉൽപാദിപ്പിക്കുന്നതും ഒഡീഷയാണ്."
+        }
+      ],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "needs_check"
+    },
+    {
+      "id": "174-2026-OL-M-A-014",
+      "number": 14,
+      "topic": "Indian Economy – NITI Aayog",
+      "question_ml": "നിതി ആയോഗിനെക്കുറിച്ചുള്ള താഴെപ്പറയുന്ന പ്രസ്താവനകൾ പരിഗണിക്കുക:\nതാഴെ നൽകിയിരിക്കുന്ന കോഡ് ഉപയോഗിച്ച് ശരിയായ പ്രസ്താവനകൾ തിരഞ്ഞെടുക്കുക.",
+      "question_en": "Consider the following statements about NITI Aayog:\nSelect the correct statements using the code given below.",
+      "statements": [
+        "(I) 2015 ജനുവരി 1-ന് കേന്ദ്ര മന്ത്രിസഭയുടെ പ്രമേയത്തിലൂടെയാണ് നിതി ആയോഗ് രൂപീകരിച്ചത്.",
+        "(II) ഇന്ത്യാ ഗവൺമെൻറിനുവേണ്ടി ദീർഘകാല നയങ്ങളും പരിപാടികളും രൂപകൽപ്പന ചെയ്യാൻ നിതി ആയോഗിനെ ചുമതലപ്പെടുത്തിയിരിക്കുന്നു.",
+        "(III) നിതി ആയോഗിനെ അടൽ ഇന്നൊവേഷൻ മിഷൻ (AIM) പിന്തുണയ്ക്കുന്നു.",
+        "(IV) നാഷണൽ ഇൻസ്റ്റിറ്റ്യൂട്ട് ഓഫ് ലേബർ ഇക്കണോമിക്സ് റിസർച്ച് ആൻഡ് ഡെവലപ്മെൻറ് (NILERD) നിതി ആയോഗുമായി ബന്ധപ്പെട്ട ഒരു കേന്ദ്ര സ്വയംഭരണ സ്ഥാപനമാണ്."
+      ],
+      "statements_en": [
+        "(I) NITI Aayog was formed via a resolution of the Union Cabinet on 1 January 2015.",
+        "(II) NITI Aayog is entrusted with designing long term policies and programmes for Govt of india.",
+        "(III) NITI Aayog is supported by Atal Innovation Mission (AIM).",
+        "(IV) National Institute of Labour Economics Research and Development (NILERD) is a Central Autonomous Organization attached to NITI Aayog."
+      ],
+      "options": {
+        "A": "I, II",
+        "B": "I, III",
+        "C": "I, II, III",
+        "D": "I, II, III, IV"
+      },
+      "options_en": {
+        "A": "I and II",
+        "B": "I and III",
+        "C": "I, II and III",
+        "D": "I, II, III and IV"
+      },
+      "answer": "D",
+      "deleted": false,
+      "explanation": {
+        "en": "All four statements are correct. NITI Aayog was set up by a Cabinet resolution on 1 January 2015 as the government's policy think tank. AIM and NILERD both work with it.",
+        "ml": "നാല് പ്രസ്താവനകളും ശരിയാണ്. 2015 ജനുവരി 1-ന് കേന്ദ്ര മന്ത്രിസഭാ പ്രമേയത്തിലൂടെ സർക്കാരിന്റെ നയ ഉപദേശക സ്ഥാപനമായി നിതി ആയോഗ് രൂപീകരിച്ചു. AIM, NILERD എന്നിവ ഇതുമായി ബന്ധപ്പെട്ട് പ്രവർത്തിക്കുന്നു."
+      },
+      "facts": [
+        {
+          "en": "NITI Aayog replaced the Planning Commission, which was set up in 1950.",
+          "ml": "1950-ൽ രൂപീകരിച്ച ആസൂത്രണ കമ്മീഷന് പകരമാണ് നിതി ആയോഗ് വന്നത്."
+        },
+        {
+          "en": "The Prime Minister is its chairperson.",
+          "ml": "പ്രധാനമന്ത്രിയാണ് അധ്യക്ഷൻ."
+        },
+        {
+          "en": "NITI stands for National Institution for Transforming India.",
+          "ml": "NITI: National Institution for Transforming India."
+        },
+        {
+          "en": "It is neither a constitutional nor a statutory body.",
+          "ml": "ഇത് ഭരണഘടനാ സ്ഥാപനമോ നിയമപരമായ (statutory) സ്ഥാപനമോ അല്ല."
+        }
+      ],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "174-2026-OL-M-A-015",
+      "number": 15,
+      "topic": "Indian Economy – Taxation",
+      "question_ml": "താഴെ പറയുന്നവയിൽ ഏതാണ് പരോക്ഷ നികുതിയുടെ ഉദാഹരണം(ങ്ങൾ)?",
+      "question_en": "Which among the following is /are example(s) of Indirect Tax?",
+      "statements": [
+        "(I) ഗിഫ്റ്റ് ടാക്സ്",
+        "(II) മിനിമം ആൾട്ടർനേറ്റ് ടാക്സ്",
+        "(III) ഗുഡ്സ് ആൻഡ് സർവീസസ് ടാക്സ്",
+        "(IV) സെക്യൂരിറ്റീസ് ട്രാൻസാക്ഷൻ ടാക്സ്"
+      ],
+      "statements_en": [
+        "(I) Gift Tax",
+        "(II) Minimum Alternate Tax",
+        "(III) Goods and Services Tax",
+        "(IV) Securities Transaction Tax"
+      ],
+      "options": {
+        "A": "I മാത്രം",
+        "B": "I, III",
+        "C": "III മാത്രം",
+        "D": "III, IV"
+      },
+      "options_en": {
+        "A": "Only I",
+        "B": "I and III",
+        "C": "Only III",
+        "D": "III and IV"
+      },
+      "answer": "C",
+      "deleted": false,
+      "explanation": {
+        "en": "Only GST is an indirect tax: the seller collects it and passes it on to the government, but the buyer bears it. Gift Tax, Minimum Alternate Tax and Securities Transaction Tax are classed as direct taxes.",
+        "ml": "GST മാത്രമാണ് പരോക്ഷ നികുതി: വിൽപ്പനക്കാരൻ പിരിച്ച് സർക്കാരിലേക്ക് അടയ്ക്കുന്നു, ഭാരം വഹിക്കുന്നത് വാങ്ങുന്നയാളാണ്. ഗിഫ്റ്റ് ടാക്സ്, മിനിമം ആൾട്ടർനേറ്റ് ടാക്സ്, സെക്യൂരിറ്റീസ് ട്രാൻസാക്ഷൻ ടാക്സ് എന്നിവ പ്രത്യക്ഷ നികുതികളായി കണക്കാക്കുന്നു."
+      },
+      "facts": [
+        {
+          "en": "The Gift Tax Act was abolished in 1998. Some gifts are now taxed as income of the receiver.",
+          "ml": "ഗിഫ്റ്റ് ടാക്സ് 1998-ൽ നിർത്തലാക്കി. ഇപ്പോൾ ചില സമ്മാനങ്ങൾക്ക് ലഭിക്കുന്നയാളുടെ വരുമാനമായി നികുതി ചുമത്തുന്നു."
+        },
+        {
+          "en": "MAT makes companies with book profits pay a minimum tax.",
+          "ml": "കണക്കുപുസ്തകത്തിൽ ലാഭമുള്ള കമ്പനികൾ കുറഞ്ഞ നികുതിയെങ്കിലും അടയ്ക്കണമെന്ന വ്യവസ്ഥയാണ് MAT."
+        },
+        {
+          "en": "STT is charged on buying and selling securities on a stock exchange.",
+          "ml": "സ്റ്റോക്ക് എക്സ്ചേഞ്ചിലെ ഓഹരി ഇടപാടുകൾക്കാണ് STT ചുമത്തുന്നത്."
+        }
+      ],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "174-2026-OL-M-A-016",
+      "number": 16,
+      "topic": "Indian Economy – GST",
+      "question_ml": "ജിഎസ്ടിയുടെ പശ്ചാത്തലത്തിൽ താഴെ പറയുന്ന സ്വഭാവസവിശേഷതകളിൽ ഏതാണ് തെറ്റ്?",
+      "question_en": "Which of the following characteristic(s) is/are incorrect in the context of GST?",
+      "statements": [
+        "(I) ഒറ്റ നികുതി സ്ലാബ്",
+        "(II) മൂല്യവർദ്ധനവിൽ ചുമത്തുന്നു",
+        "(III) മൂന്ന് തലങ്ങളിലുള്ള നികുതി സംവിധാനം",
+        "(IV) ലക്ഷ്യസ്ഥാനത്തെ അടിസ്ഥാനമാക്കിയുള്ള നികുതി"
+      ],
+      "statements_en": [
+        "(I) Single Tax Slab",
+        "(II) Levied on value addition",
+        "(III) Three tier tax system",
+        "(IV) Destination based tax"
+      ],
+      "options": {
+        "A": "I മാത്രം",
+        "B": "III മാത്രം",
+        "C": "I, III",
+        "D": "I, III, IV"
+      },
+      "options_en": {
+        "A": "Only I",
+        "B": "Only III",
+        "C": "I and III",
+        "D": "I, III and IV"
+      },
+      "answer": "A",
+      "deleted": false,
+      "explanation": {
+        "en": "Only statement I is incorrect: GST in India has several rate slabs, not one. The other three are features of GST. 'Three tier' refers to CGST, SGST/UTGST and IGST.",
+        "ml": "പ്രസ്താവന I മാത്രമാണ് തെറ്റ്: ഇന്ത്യയിലെ ജിഎസ്ടിക്ക് ഒറ്റ സ്ലാബല്ല, പല നിരക്കുകളുണ്ട്. മറ്റു മൂന്നും ജിഎസ്ടിയുടെ സവിശേഷതകളാണ്. CGST, SGST/UTGST, IGST എന്നിവയാണ് 'മൂന്ന് തലങ്ങൾ'."
+      },
+      "facts": [
+        {
+          "en": "From 22 September 2025 the main GST rates are 5% and 18%, with 40% for luxury and 'sin' goods.",
+          "ml": "2025 സെപ്റ്റംബർ 22 മുതൽ പ്രധാന ജിഎസ്ടി നിരക്കുകൾ 5%, 18% എന്നിവയാണ്; ആഡംബര, ഹാനികര വസ്തുക്കൾക്ക് 40%."
+        },
+        {
+          "en": "GST came into force on 1 July 2017.",
+          "ml": "ജിഎസ്ടി നിലവിൽ വന്നത് 2017 ജൂലൈ 1-ന്."
+        },
+        {
+          "en": "Destination based: the tax goes to the state where the goods or services are consumed.",
+          "ml": "ലക്ഷ്യസ്ഥാന അടിസ്ഥാനം: സാധനമോ സേവനമോ ഉപയോഗിക്കുന്ന സംസ്ഥാനത്തിനാണ് നികുതി ലഭിക്കുന്നത്."
+        }
+      ],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "174-2026-OL-M-A-017",
+      "number": 17,
+      "topic": "Indian Economy – Green Revolution",
+      "question_ml": "ഇന്ത്യയിലെ ഹരിത വിപ്ലവത്തെക്കുറിച്ചുള്ള താഴെപ്പറയുന്ന പ്രസ്താവനകൾ പരിഗണിക്കുക:\nതാഴെ നൽകിയിരിക്കുന്ന കോഡ് ഉപയോഗിച്ച് ശരിയായ പ്രസ്താവനകൾ തിരഞ്ഞെടുക്കുക.",
+      "question_en": "Consider the following statements about Green Revolution in India:\nSelect the correct statements using the code given below.",
+      "statements": [
+        "(I) ഹരിത വിപ്ലവം കാർഷിക ഉൽപാദനത്തിലും ഉൽപ്പാദനക്ഷമതയിലും പൊതുവായ വർദ്ധനവിനെ സൂചിപ്പിക്കുന്നു.",
+        "(II) ഹരിത വിപ്ലവം ഒരു സാങ്കേതിക പാക്കേജായിരുന്നു.",
+        "(III) ഗോതമ്പിൻറെ കാര്യത്തിൽ ഹരിത വിപ്ലവം ഏറ്റവും വിജയകരമായിരുന്നു.",
+        "(IV) വ്യത്യസ്ത പ്രദേശങ്ങൾ തമ്മിലുള്ള സാമ്പത്തിക അസമത്വങ്ങൾ ഹരിത വിപ്ലവം വർദ്ധിപ്പിച്ചു."
+      ],
+      "statements_en": [
+        "(I) Green Revolution signifies a general increase in agriculture production and productivity.",
+        "(II) Green Revolution was a technology package.",
+        "(III) Green Revolution has been most successful in the case of wheat.",
+        "(IV) Green Revolution widened economic disparities between different regions."
+      ],
+      "options": {
+        "A": "I, III",
+        "B": "I, II, III",
+        "C": "I, III, IV",
+        "D": "I, II, III, IV"
+      },
+      "options_en": {
+        "A": "I and III",
+        "B": "I, II and III",
+        "C": "I, III and IV",
+        "D": "I, II, III and IV"
+      },
+      "answer": "D",
+      "deleted": false,
+      "explanation": {
+        "en": "All four are correct. The Green Revolution raised farm output and yields through a package of high-yielding seeds, fertilisers, pesticides and irrigation. Wheat gained the most. Well-irrigated areas such as Punjab, Haryana and western Uttar Pradesh moved ahead of other regions.",
+        "ml": "നാലും ശരിയാണ്. അത്യുൽപാദനശേഷിയുള്ള വിത്ത്, രാസവളം, കീടനാശിനി, ജലസേചനം എന്നിവയടങ്ങിയ പാക്കേജിലൂടെ കാർഷിക ഉൽപാദനവും ഉൽപാദനക്ഷമതയും കൂടി. ഏറ്റവും നേട്ടം ഗോതമ്പിനായിരുന്നു. പഞ്ചാബ്, ഹരിയാന, പടിഞ്ഞാറൻ ഉത്തർപ്രദേശ് തുടങ്ങിയ ജലസേചനമുള്ള പ്രദേശങ്ങൾ മറ്റിടങ്ങളെക്കാൾ മുന്നേറി."
+      },
+      "facts": [
+        {
+          "en": "M.S. Swaminathan is called the father of the Green Revolution in India.",
+          "ml": "ഇന്ത്യൻ ഹരിത വിപ്ലവത്തിന്റെ പിതാവ് എം.എസ്. സ്വാമിനാഥൻ."
+        },
+        {
+          "en": "Norman Borlaug is called the father of the Green Revolution in the world.",
+          "ml": "ലോക ഹരിത വിപ്ലവത്തിന്റെ പിതാവ് നോർമൻ ബോർലോഗ്."
+        }
+      ],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "174-2026-OL-M-A-018",
+      "number": 18,
+      "topic": "Current Affairs – International Years",
+      "question_ml": "അന്താരാഷ്ട്ര മില്ലറ്റ് വർഷത്തെക്കുറിച്ച് (IYM 2023), താഴെപ്പറയുന്ന പ്രസ്താവനകളിൽ ഏതാണ് ശരി?",
+      "question_en": "Regarding the International Year of Millets (IYM 2023), which of the following statement(s) is/are correct?",
+      "statements": [
+        "(I) 2021 മാർച്ചിൽ നടന്ന 75-ാമത് സമ്മേളനത്തിൽ, ഐക്യരാഷ്ട്രസഭയുടെ പൊതുസഭ 2023-നെ 'അന്താരാഷ്ട്ര ചെറുധാന്യ വർഷം' ആയി പ്രഖ്യാപിച്ചു..",
+        "(II) IYM 2023 ൻറെ ഉദ്ഘാടന ചടങ്ങ് 2022 ഡിസംബർ 6 ന് സ്വിറ്റ്സർലൻഡിലെ ബേർണിൽ നടന്നു.",
+        "(III) മില്ലറ്റുകളുടെ പോഷക-ആരോഗ്യ ഗുണങ്ങളെക്കുറിച്ചുള്ള അവബോധം വർദ്ധിപ്പിക്കുന്നതിനും മില്ലറ്റിൻറെ സുസ്ഥിര ഉൽപാദനം പ്രോത്സാഹിപ്പിക്കുന്നതിനും IYM 2023 ശ്രദ്ധ കേന്ദ്രീകരിക്കുന്നു.",
+        "(IV) മറ്റ് പ്രസക്തമായ പങ്കാളികളുമായി സഹകരിച്ച് ഈ വർഷം ആചരിക്കുന്നതിനുള്ള പ്രധാന ഏജൻസി WHO ആണ്."
+      ],
+      "statements_en": [
+        "(I) The United Nations General Assembly at its 75th session in March 2021, declared 2023 as the International Year of Millets.",
+        "(II) The opening ceremony for the IYM 2023 was held at Bern, Switzerland on 6th December 2022.",
+        "(III) IYM 2023 focuses to increase the awareness regarding nutritional and health benefits of millets and to promote sustainable production of millets.",
+        "(IV) WHO is the lead agency for celebrating the Year in collaboration with other relevant stakeholders."
+      ],
+      "options": {
+        "A": "I, II",
+        "B": "II, III",
+        "C": "I, III",
+        "D": "II, III, IV"
+      },
+      "options_en": {
+        "A": "I and II",
+        "B": "II and III",
+        "C": "I and III",
+        "D": "II, III and IV"
+      },
+      "answer": "C",
+      "deleted": false,
+      "explanation": {
+        "en": "I and III are correct. II is wrong: the opening ceremony on 6 December 2022 was in Rome, Italy, at the FAO headquarters. IV is wrong: the lead agency was FAO, not WHO.",
+        "ml": "I, III എന്നിവ ശരി. II തെറ്റ്: 2022 ഡിസംബർ 6-ന് ഉദ്ഘാടനം നടന്നത് ഇറ്റലിയിലെ റോമിൽ FAO ആസ്ഥാനത്താണ്. IV തെറ്റ്: പ്രധാന ഏജൻസി WHO അല്ല, FAO ആണ്."
+      },
+      "facts": [
+        {
+          "en": "India proposed the International Year of Millets to the UN.",
+          "ml": "അന്താരാഷ്ട്ര മില്ലറ്റ് വർഷം എന്ന നിർദേശം യു.എന്നിൽ മുന്നോട്ടുവച്ചത് ഇന്ത്യയാണ്."
+        },
+        {
+          "en": "Jowar, bajra and ragi are the major millets grown in India.",
+          "ml": "ജോവർ, ബജ്റ, റാഗി എന്നിവയാണ് ഇന്ത്യയിലെ പ്രധാന ചെറുധാന്യങ്ങൾ."
+        }
+      ],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "174-2026-OL-M-A-019",
+      "number": 19,
+      "topic": "Indian Constitution – Borrowed Features",
+      "question_ml": "മൗലികാവകാശങ്ങൾ എന്ന ആശയം ഏത് ഭരണഘടനയിൽ നിന്നാണ് കടമെടുത്തത്?",
+      "question_en": "The idea of Fundamental Rights is borrowed from which constitution?",
+      "options": {
+        "A": "യുകെ",
+        "B": "ഫ്രാൻസ്",
+        "C": "യുഎസ്എ",
+        "D": "അയർലൻഡ്"
+      },
+      "options_en": {
+        "A": "UK",
+        "B": "France",
+        "C": "USA",
+        "D": "Ireland"
+      },
+      "answer": "C",
+      "deleted": false,
+      "explanation": {
+        "en": "Fundamental Rights (Part III) are modelled on the Bill of Rights of the US Constitution.",
+        "ml": "അമേരിക്കൻ ഭരണഘടനയിലെ 'ബിൽ ഓഫ് റൈറ്റ്സ്' മാതൃകയിലാണ് മൗലികാവകാശങ്ങൾ (ഭാഗം III) ഉൾപ്പെടുത്തിയത്."
+      },
+      "facts": [
+        {
+          "en": "UK: parliamentary system, rule of law, single citizenship.",
+          "ml": "യുകെ: പാർലമെന്ററി സമ്പ്രദായം, നിയമവാഴ്ച, ഏക പൗരത്വം."
+        },
+        {
+          "en": "France: liberty, equality and fraternity in the Preamble.",
+          "ml": "ഫ്രാൻസ്: ആമുഖത്തിലെ സ്വാതന്ത്ര്യം, സമത്വം, സാഹോദര്യം."
+        },
+        {
+          "en": "Ireland: Directive Principles of State Policy.",
+          "ml": "അയർലൻഡ്: രാഷ്ട്രനയത്തിന്റെ നിർദേശക തത്വങ്ങൾ."
+        }
+      ],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "174-2026-OL-M-A-020",
+      "number": 20,
+      "topic": "Indian Constitution – Governor",
+      "question_ml": "സംസ്ഥാന സർക്കാരിനെ സംബന്ധിച്ചിടത്തോളം താഴെപ്പറയുന്ന പ്രസ്താവനകളിൽ ഏതാണ് ശരിയല്ലാത്തത്?",
+      "question_en": "Which one of the following statement is NOT correct as far as State Government is concerned?",
+      "options": {
+        "A": "ഗവർണർ മന്ത്രിമാരുടെ രാജി സ്വീകരിക്കുന്നു",
+        "B": "ഗവർണർക്ക് എല്ലാ വകുപ്പ് മേധാവികളുടെയും യോഗം വിളിക്കാം",
+        "C": "ഗവർണറെ കേന്ദ്ര സർക്കാരിൻറെ ഏജൻറായി നിയമിക്കുന്നു.",
+        "D": "ഗവർണർക്ക് ഒന്നോ അതിലധികമോ സംസ്ഥാനങ്ങളുടെ ചുമതല വഹിക്കാൻ കഴിയും."
+      },
+      "options_en": {
+        "A": "Governor accepts resignation of Ministers",
+        "B": "Governor can call a meeting of all Heads of Departments",
+        "C": "Governor is appointed as an agent of Central Government.",
+        "D": "Governor can hold the charge of one or more states."
+      },
+      "answer": "B",
+      "deleted": false,
+      "explanation": {
+        "en": "The Constitution gives the Governor no power to call meetings of Heads of Departments. Departments are run by the Council of Ministers, whose advice the Governor acts on (Article 163). Needs checking: option C is also disputed. The Governor is often called the Centre's agent in the state, but the Supreme Court has said the Governor is not an employee of the Union Government.",
+        "ml": "വകുപ്പ് മേധാവികളുടെ യോഗം വിളിക്കാൻ ഭരണഘടന ഗവർണർക്ക് അധികാരം നൽകുന്നില്ല. വകുപ്പുകൾ ഭരിക്കുന്നത് മന്ത്രിസഭയാണ്; അവരുടെ ഉപദേശപ്രകാരമാണ് ഗവർണർ പ്രവർത്തിക്കുന്നത് (അനുച്ഛേദം 163). പരിശോധന വേണം: ഓപ്ഷൻ C-യും തർക്കമുള്ളതാണ്. ഗവർണറെ കേന്ദ്രത്തിന്റെ ഏജന്റ് എന്ന് പറയാറുണ്ടെങ്കിലും ഗവർണർ കേന്ദ്ര സർക്കാരിന്റെ ജീവനക്കാരനല്ലെന്ന് സുപ്രീംകോടതി പറഞ്ഞിട്ടുണ്ട്."
+      },
+      "facts": [
+        {
+          "en": "The President appoints the Governor (Article 155).",
+          "ml": "ഗവർണറെ നിയമിക്കുന്നത് രാഷ്ട്രപതിയാണ് (അനുച്ഛേദം 155)."
+        },
+        {
+          "en": "One person can be Governor of two or more states. The 7th Amendment (1956) allowed this in Article 153.",
+          "ml": "ഒരാൾക്ക് രണ്ടോ അതിലധികമോ സംസ്ഥാനങ്ങളുടെ ഗവർണറാകാം. 7-ാം ഭേദഗതിയാണ് (1956) അനുച്ഛേദം 153-ൽ ഇത് അനുവദിച്ചത്."
+        },
+        {
+          "en": "Ministers hold office during the pleasure of the Governor (Article 164).",
+          "ml": "ഗവർണറുടെ ഇഷ്ടകാലത്തോളമാണ് മന്ത്രിമാർ പദവിയിലിരിക്കുന്നത് (അനുച്ഛേദം 164)."
+        }
+      ],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "needs_check"
+    },
+    {
+      "id": "174-2026-OL-M-A-021",
+      "number": 21,
+      "topic": "Indian Constitution – Election Commission",
+      "question_ml": "താഴെ നൽകിയിരിക്കുന്ന മുഖ്യ തിരഞ്ഞെടുപ്പ് കമ്മീഷണർമാരുടെ പേരുകളിൽ നിന്ന്, പേരും കാലാവധിയും തമ്മിലുള്ള പൊരുത്തം ശരിയായി സൂചിപ്പിക്കുന്ന ഉത്തരം തിരഞ്ഞെടുക്കുക",
+      "question_en": "Among the following names of Chief Election Commissioners choose the correct answer in accordance with the name and tenure.",
+      "options": {
+        "A": "വി.എസ്. രമാദേവി— 1990-1990",
+        "B": "ആർ.കെ. ത്രിവേദി — 1990-1996",
+        "C": "കല്യാൺ സുന്ദരം — 1986-1990",
+        "D": "എസ്.വൈ. ഖുറൈഷി - 2006-2009"
+      },
+      "options_en": {
+        "A": "V.S. Ramadevi— 1990 -1990",
+        "B": "R.K. Trivedi — 1990-1996",
+        "C": "Kalyan Sundaram — 1986-1990",
+        "D": "S.Y. Quraishi - 2006-2009"
+      },
+      "answer": "A",
+      "deleted": false,
+      "explanation": {
+        "en": "V.S. Ramadevi was Chief Election Commissioner for about two weeks, from 26 November to 11 December 1990. She is the first and, so far, only woman to hold the post.",
+        "ml": "1990 നവംബർ 26 മുതൽ ഡിസംബർ 11 വരെ ഏകദേശം രണ്ടാഴ്ചയാണ് വി.എസ്. രമാദേവി മുഖ്യ തിരഞ്ഞെടുപ്പ് കമ്മീഷണറായിരുന്നത്. ഈ പദവി വഹിച്ച ആദ്യത്തെയും ഇതുവരെയുള്ള ഏകയും വനിതയാണ്."
+      },
+      "facts": [
+        {
+          "en": "T.N. Seshan held the post from 1990 to 1996.",
+          "ml": "1990–1996 കാലത്ത് ടി.എൻ. ശേഷനായിരുന്നു."
+        },
+        {
+          "en": "R.V.S. Peri Sastri held it from 1986 to 1990.",
+          "ml": "1986–1990 കാലത്ത് ആർ.വി.എസ്. പേരി ശാസ്ത്രി."
+        },
+        {
+          "en": "N. Gopalaswami held it from 2006 to 2009. S.Y. Quraishi's term was 2010 to 2012.",
+          "ml": "2006–2009 കാലത്ത് എൻ. ഗോപാലസ്വാമി. എസ്.വൈ. ഖുറൈഷിയുടെ കാലാവധി 2010–2012."
+        },
+        {
+          "en": "R.K. Trivedi held it from 1982 to 1985, and K.V.K. Sundaram from 1958 to 1967.",
+          "ml": "ആർ.കെ. ത്രിവേദി 1982–1985, കെ.വി.കെ. സുന്ദരം 1958–1967."
+        }
+      ],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "174-2026-OL-M-A-022",
+      "number": 22,
+      "topic": "Indian Constitution – National Commission for Backward Classes",
+      "question_ml": "പിന്നോക്ക വിഭാഗങ്ങൾക്കായുള്ള ദേശീയ കമ്മീഷനിൽ എത്ര അംഗങ്ങളുണ്ട്?",
+      "question_en": "How many members are there in the National Commission for Backward Classes?",
+      "options": {
+        "A": "ചെയർമാനും മൂന്ന് അംഗങ്ങളും",
+        "B": "ചെയർമാനും രണ്ട് അംഗങ്ങളും",
+        "C": "ചെയർമാനും അഞ്ച് അംഗങ്ങളും",
+        "D": "ചെയർമാനും നാല് അംഗങ്ങളും"
+      },
+      "options_en": {
+        "A": "Chairman and three Members",
+        "B": "Chairman and two Members",
+        "C": "Chairman and five Members",
+        "D": "Chairman and four Members"
+      },
+      "answer": "D",
+      "deleted": false,
+      "explanation": {
+        "en": "The Commission has five people in all, so PSC's key is 'Chairman and four Members'. Needs checking: Article 338B describes them as a Chairperson, a Vice-Chairperson and three other Members. The key counts the Vice-Chairperson as one of the four members.",
+        "ml": "കമ്മീഷനിൽ ആകെ അഞ്ച് പേരാണുള്ളത്; അതിനാൽ 'ചെയർമാനും നാല് അംഗങ്ങളും' എന്നാണ് PSC ഉത്തരം. പരിശോധന വേണം: ചെയർപേഴ്സൺ, വൈസ് ചെയർപേഴ്സൺ, മറ്റ് മൂന്ന് അംഗങ്ങൾ എന്നാണ് അനുച്ഛേദം 338B പറയുന്നത്. വൈസ് ചെയർപേഴ്സണെയും നാല് അംഗങ്ങളിൽ ഉൾപ്പെടുത്തിയാണ് ഉത്തരസൂചിക."
+      },
+      "facts": [
+        {
+          "en": "The 102nd Amendment (2018) gave the Commission constitutional status through Article 338B.",
+          "ml": "102-ാം ഭേദഗതി (2018) അനുച്ഛേദം 338B വഴി കമ്മീഷന് ഭരണഘടനാ പദവി നൽകി."
+        },
+        {
+          "en": "It was first set up as a statutory body under a 1993 Act.",
+          "ml": "1993-ലെ നിയമപ്രകാരം നിയമപരമായ സ്ഥാപനമായാണ് ഇത് ആദ്യം രൂപീകരിച്ചത്."
+        },
+        {
+          "en": "Article 338 is about the SC Commission and Article 338A about the ST Commission.",
+          "ml": "അനുച്ഛേദം 338 പട്ടികജാതി കമ്മീഷനെയും 338A പട്ടികവർഗ കമ്മീഷനെയും കുറിച്ചാണ്."
+        }
+      ],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "needs_check"
+    },
+    {
+      "id": "174-2026-OL-M-A-023",
+      "number": 23,
+      "topic": "Indian Constitution – Amendments",
+      "question_ml": "ലോക്സഭയിലും സംസ്ഥാന അസംബ്ലികളിലും ആംഗ്ലോ ഇന്ത്യക്കാർക്കുള്ള പ്രത്യേക സംവരണം അവസാനിപ്പിച്ച ഭരണഘടനാ ഭേദഗതി നിയമം ഏതാണ്?",
+      "question_en": "Which Constitutional Amendment Act has ended the special reservation for Anglo Indians in Lok Sabha and State Assemblies?",
+      "options": {
+        "A": "103",
+        "B": "101",
+        "C": "104",
+        "D": "99"
+      },
+      "options_en": {
+        "A": "103",
+        "B": "101",
+        "C": "104",
+        "D": "99"
+      },
+      "answer": "C",
+      "deleted": false,
+      "explanation": {
+        "en": "The 104th Amendment Act (2019) ended the nomination of Anglo-Indians to the Lok Sabha and State Assemblies, with effect from January 2020.",
+        "ml": "104-ാം ഭേദഗതി നിയമം (2019) ലോക്സഭയിലേക്കും നിയമസഭകളിലേക്കുമുള്ള ആംഗ്ലോ ഇന്ത്യൻ നാമനിർദേശം 2020 ജനുവരി മുതൽ അവസാനിപ്പിച്ചു."
+      },
+      "facts": [
+        {
+          "en": "The same amendment extended SC/ST seat reservation up to January 2030.",
+          "ml": "ഇതേ ഭേദഗതി പട്ടികജാതി/പട്ടികവർഗ സീറ്റ് സംവരണം 2030 ജനുവരി വരെ നീട്ടി."
+        },
+        {
+          "en": "103rd Amendment (2019): 10% reservation for economically weaker sections.",
+          "ml": "103-ാം ഭേദഗതി (2019): സാമ്പത്തികമായി പിന്നോക്കം നിൽക്കുന്നവർക്ക് 10% സംവരണം."
+        },
+        {
+          "en": "101st Amendment (2016): GST.",
+          "ml": "101-ാം ഭേദഗതി (2016): ജിഎസ്ടി."
+        },
+        {
+          "en": "99th Amendment (2014): National Judicial Appointments Commission, struck down by the Supreme Court in 2015.",
+          "ml": "99-ാം ഭേദഗതി (2014): ദേശീയ ജുഡീഷ്യൽ നിയമന കമ്മീഷൻ; 2015-ൽ സുപ്രീംകോടതി റദ്ദാക്കി."
+        }
+      ],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "174-2026-OL-M-A-024",
+      "number": 24,
+      "topic": "Indian Constitution – GST Council",
+      "question_ml": "ചരക്ക് സേവന നികുതി (ജിഎസ്ടി) കൗൺസിലിനെ സംബന്ധിച്ചിടത്തോളം, താഴെപ്പറയുന്ന പ്രസ്താവനകളിൽ ഏതാണ് ശരി?",
+      "question_en": "As far as Goods and Services Tax (GST) Council is concerned, which one of the following statement is correct?",
+      "options": {
+        "A": "ഇത് ഒരു അർദ്ധ-ജുഡീഷ്യൽ ബോഡിയാണ്",
+        "B": "ഇതൊരു ഭരണഘടനേതര സമിതിയാണ്",
+        "C": "ഇത് വാണിജ്യ മന്ത്രാലയത്തിന് കീഴിലുള്ള ഒരു ബോഡിയാണ്",
+        "D": "ഇത് ഒരു ശുപാർശ നൽകുന്ന സ്ഥാപനമാണ്"
+      },
+      "options_en": {
+        "A": "It is a quasi-judicial body",
+        "B": "It is an extra constitutional body",
+        "C": "It is a body under Ministry of Commerce",
+        "D": "It is a recommendatory body"
+      },
+      "answer": "D",
+      "deleted": false,
+      "explanation": {
+        "en": "Under Article 279A the GST Council makes recommendations to the Union and the States on GST matters such as rates and exemptions. So it is a recommendatory body.",
+        "ml": "നിരക്കുകൾ, ഇളവുകൾ തുടങ്ങിയ ജിഎസ്ടി കാര്യങ്ങളിൽ കേന്ദ്രത്തിനും സംസ്ഥാനങ്ങൾക്കും ശുപാർശ നൽകുന്ന സ്ഥാപനമാണ് അനുച്ഛേദം 279A പ്രകാരമുള്ള ജിഎസ്ടി കൗൺസിൽ."
+      },
+      "facts": [
+        {
+          "en": "It is a constitutional body, created through the 101st Amendment (2016).",
+          "ml": "101-ാം ഭേദഗതി (2016) വഴി നിലവിൽ വന്ന ഭരണഘടനാ സ്ഥാപനമാണിത്."
+        },
+        {
+          "en": "The Union Finance Minister is its chairperson.",
+          "ml": "കേന്ദ്ര ധനമന്ത്രിയാണ് അധ്യക്ഷൻ."
+        },
+        {
+          "en": "In the Mohit Minerals case (2022) the Supreme Court said its recommendations are not binding.",
+          "ml": "കൗൺസിലിന്റെ ശുപാർശകൾ നിർബന്ധമായി പാലിക്കേണ്ടവയല്ലെന്ന് മോഹിത് മിനറൽസ് കേസിൽ (2022) സുപ്രീംകോടതി വിധിച്ചു."
+        }
+      ],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "174-2026-OL-M-A-025",
+      "number": 25,
+      "topic": "Indian Constitution – Constituent Assembly",
+      "question_ml": "വാദം (A) : ഭരണഘടനാ അസംബ്ലിയുടെ ഇടക്കാല പ്രസിഡൻറായിരുന്നു ഡോ. രാജേന്ദ്ര പ്രസാദ്.\nകാരണം (R) : ഭരണഘടനാ അസംബ്ലിയുടെ ഇടക്കാല പ്രസിഡൻറിനെ തിരഞ്ഞെടുക്കുന്നതിന്, നിർമ്മാതാക്കൾ ഏറ്റവും മുതിർന്ന അംഗത്തെ നിയമസഭയുടെ പ്രസിഡൻറായി നിയമിക്കുന്ന ഫ്രഞ്ച് രീതി സ്വീകരിച്ചു\nശരിയായ ഓപ്ഷൻ തിരഞ്ഞെടുക്കുക:",
+      "question_en": "Assertion (A) : Dr. Rajendra Prasad was the Interim President of the Constituent Assembly.\nReason (R) : To select the interim President of the Constituent Assembly, the makers took the French practice of appointing the eldest member as President of the Assembly.\nChoose the correct option:",
+      "options": {
+        "A": "(A) ഉം (R) ഉം ശരിയാണ്, (R), (A) വിശദീകരിക്കുന്നു",
+        "B": "(A) ഉം (R) ഉം ശരിയാണ്, പക്ഷേ (R) (A) വിശദീകരിക്കുന്നില്ല",
+        "C": "(A) ശരിയാണ്, പക്ഷേ (R) അല്ല",
+        "D": "(A) തെറ്റാണ്, പക്ഷേ (R) ശരിയാണ്"
+      },
+      "options_en": {
+        "A": "(A) and (R) are correct and (R) explains (A)",
+        "B": "(A) and (R) are correct but (R) does not explain (A)",
+        "C": "(A) is correct but (R) is not",
+        "D": "(A) is incorrect but (R) is correct"
+      },
+      "answer": "D",
+      "deleted": false,
+      "explanation": {
+        "en": "A is wrong: the interim (temporary) President was Dr. Sachchidananda Sinha. Dr. Rajendra Prasad was elected the permanent President on 11 December 1946. R is correct: Sinha was chosen as the oldest member, following the French practice.",
+        "ml": "A തെറ്റ്: ഇടക്കാല (താൽക്കാലിക) അധ്യക്ഷൻ ഡോ. സച്ചിദാനന്ദ സിൻഹയായിരുന്നു. ഡോ. രാജേന്ദ്ര പ്രസാദിനെ സ്ഥിരം അധ്യക്ഷനായി തിരഞ്ഞെടുത്തത് 1946 ഡിസംബർ 11-ന്. R ശരി: ഫ്രഞ്ച് രീതി പിന്തുടർന്ന് ഏറ്റവും മുതിർന്ന അംഗമായ സിൻഹയെ തിരഞ്ഞെടുത്തു."
+      },
+      "facts": [
+        {
+          "en": "The Constituent Assembly first met on 9 December 1946.",
+          "ml": "ഭരണഘടനാ നിർമ്മാണസഭ ആദ്യം ചേർന്നത് 1946 ഡിസംബർ 9-ന്."
+        },
+        {
+          "en": "H.C. Mookerjee was its Vice-President.",
+          "ml": "എച്ച്.സി. മുഖർജിയായിരുന്നു ഉപാധ്യക്ഷൻ."
+        },
+        {
+          "en": "Dr. B.R. Ambedkar headed the Drafting Committee.",
+          "ml": "ഡ്രാഫ്റ്റിംഗ് കമ്മിറ്റി ചെയർമാൻ ഡോ. ബി.ആർ. അംബേദ്കർ."
+        }
+      ],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "174-2026-OL-M-A-026",
+      "number": 26,
+      "topic": "Indian Constitution – Right to Education",
+      "question_ml": "താഴെ പറയുന്നവയിൽ നിന്ന് തെറ്റായ ജോഡി തിരഞ്ഞെടുക്കുക:",
+      "question_en": "Choose the wrong pair from the following:",
+      "statements": [
+        "A. ആറ് മുതൽ പതിനാല് വയസ്സ് വരെ പ്രായമുള്ള എല്ലാ കുട്ടികൾക്കും സംസ്ഥാനം സൗജന്യവും നിർബന്ധിതവുമായ വിദ്യാഭ്യാസം നൽകും - സംസ്ഥാന നയത്തിൻറെ നിർദ്ദേശക തത്വങ്ങൾ.",
+        "B. ആറ് മുതൽ പതിനാല് വയസ്സ് വരെ പ്രായമുള്ള അവൻറെ/അവളുടെ കുട്ടിക്കോ കുട്ടികൾക്കോ വിദ്യാഭ്യാസം നേടാനുള്ള അവസരങ്ങൾ ഒരുക്കുക - മൗലികാവകാശങ്ങൾ",
+        "C. തൊഴിൽ, വിദ്യാഭ്യാസം എന്നിവയ്ക്കുള്ള അവകാശവും, തൊഴിലില്ലായ്മ, വാർദ്ധക്യം, രോഗം, അവശത എന്നീ സാഹചര്യങ്ങളിൽ പൊതുസഹായം ലഭിക്കാനുള്ള അവകാശവും ഉറപ്പാക്കുക — മൗലിക കടമ"
+      ],
+      "statements_en": [
+        "A. The State shall provide free and compulsory education to all children of the age of six to fourteen years — Directive Principles of State Policy.",
+        "B. To provide opportunities for education to his/her child or ward between the age of six and fourteen years — Fundamental Rights",
+        "C. To secure the right to work, to education, and to public assistance in case of unemployment, old age. sickness and disablement — Fundamental Duty"
+      ],
+      "options": {
+        "A": "A & B മാത്രം",
+        "B": "A, B & C",
+        "C": "C മാത്രം",
+        "D": "മേൽപ്പറഞ്ഞവയൊന്നുമല്ല"
+      },
+      "options_en": {
+        "A": "A & B only",
+        "B": "A, B & C",
+        "C": "C only",
+        "D": "None of the above"
+      },
+      "version_diff": {
+        "en": "Pair B: the English says 'child or ward' (ward = a child under one's guardianship); the Malayalam says 'child or children' (കുട്ടിക്കോ കുട്ടികൾക്കോ). The answer is not affected.",
+        "ml": "ജോഡി B: 'child or ward' (ward = സംരക്ഷണയിലുള്ള കുട്ടി) എന്നാണ് ഇംഗ്ലീഷിൽ; 'കുട്ടിക്കോ കുട്ടികൾക്കോ' എന്നാണ് മലയാളത്തിൽ. ഉത്തരത്തെ ബാധിക്കില്ല."
+      },
+      "answer": "B",
+      "deleted": false,
+      "explanation": {
+        "en": "All three pairs are wrong. A is a Fundamental Right (Article 21A). B is a Fundamental Duty of parents and guardians (Article 51A(k)). C is a Directive Principle (Article 41).",
+        "ml": "മൂന്ന് ജോഡികളും തെറ്റാണ്. A മൗലികാവകാശമാണ് (അനുച്ഛേദം 21A). B മാതാപിതാക്കളുടെയും രക്ഷിതാക്കളുടെയും മൗലിക കടമയാണ് (അനുച്ഛേദം 51A(k)). C നിർദേശക തത്വമാണ് (അനുച്ഛേദം 41)."
+      },
+      "facts": [
+        {
+          "en": "The 86th Amendment (2002) added Articles 21A and 51A(k).",
+          "ml": "86-ാം ഭേദഗതി (2002) ആണ് അനുച്ഛേദം 21A, 51A(k) എന്നിവ ചേർത്തത്."
+        },
+        {
+          "en": "The same amendment changed Article 45, which now deals with early childhood care and education up to the age of six.",
+          "ml": "ഇതേ ഭേദഗതി അനുച്ഛേദം 45 മാറ്റി; ആറ് വയസ്സുവരെയുള്ള കുട്ടികളുടെ പരിപാലനവും വിദ്യാഭ്യാസവുമാണ് ഇപ്പോൾ അതിന്റെ വിഷയം."
+        }
+      ],
+      "memory_tip": {
+        "en": "One subject, three places: 21A = right, 45 = directive, 51A(k) = duty.",
+        "ml": "ഒരേ വിഷയം മൂന്നിടത്ത്: 21A = അവകാശം, 45 = നിർദേശക തത്വം, 51A(k) = കടമ."
+      },
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "174-2026-OL-M-A-027",
+      "number": 27,
+      "topic": "Kerala – Administrative Tribunal",
+      "question_ml": "കേരള അഡ്മിനിസ്ട്രേറ്റീവ് ട്രൈബ്യൂണലിനെ സംബന്ധിച്ച് ഇനിപ്പറയുന്നവയിൽ ഏതാണ് ശരി?",
+      "question_en": "Which of the following is/are true regarding the Kerala Administrative Tribunal?",
+      "statements": [
+        "i. 2011 ഡിസംബർ 22 ന് പ്രവർത്തനം ആരംഭിച്ചു",
+        "i. ചെയർമാനും നാല് അംഗങ്ങളും ഉൾപ്പെടുന്നു",
+        "iii. അംഗങ്ങളെ നിയമിക്കുന്നത് രാഷ്ട്രപതിയാണ്"
+      ],
+      "statements_en": [
+        "i. Started functioning on December 22, 2011",
+        "ii. Consist of Chairman and four members",
+        "iii. Appointed by the President"
+      ],
+      "options": {
+        "A": "(i) മാത്രം",
+        "B": "(ii), (iii) മാത്രം",
+        "C": "(i), (iii) മാത്രം",
+        "D": "മേൽപ്പറഞ്ഞവയെല്ലാം ((i), (ii), & (iii))"
+      },
+      "options_en": {
+        "A": "Only (i)",
+        "B": "Only (ii) & (iii)",
+        "C": "Only (i) & (iii)",
+        "D": "All of the above ((i), (ii), & (iii))"
+      },
+      "answer": "C",
+      "deleted": false,
+      "explanation": {
+        "en": "i and iii are correct by PSC's key. ii is wrong: the Tribunal's approved strength is six, that is, a Chairman and five members. Needs checking: court records show that an administrative member took charge on 22 December 2011 and sittings began after that, but we could not find an official page giving this as the starting date. (In the Malayalam list, statement ii is misprinted as i.)",
+        "ml": "PSC ഉത്തരസൂചിക പ്രകാരം i, iii എന്നിവ ശരി. ii തെറ്റ്: ട്രൈബ്യൂണലിന്റെ അംഗീകൃത അംഗബലം ആറാണ്; അതായത് ചെയർമാനും അഞ്ച് അംഗങ്ങളും. പരിശോധന വേണം: 2011 ഡിസംബർ 22-ന് ഒരു അഡ്മിനിസ്ട്രേറ്റീവ് അംഗം ചുമതലയേറ്റെന്നും അതിനുശേഷം സിറ്റിംഗ് തുടങ്ങിയെന്നും കോടതി രേഖകളിലുണ്ട്; എന്നാൽ ഇതാണ് പ്രവർത്തനം തുടങ്ങിയ തീയതി എന്ന് പറയുന്ന ഔദ്യോഗിക പേജ് കണ്ടെത്താനായില്ല. (മലയാളത്തിൽ ii എന്ന പ്രസ്താവനയ്ക്ക് i എന്ന് തെറ്റായി അച്ചടിച്ചിരിക്കുന്നു.)"
+      },
+      "facts": [
+        {
+          "en": "It decides service disputes of state government employees.",
+          "ml": "സംസ്ഥാന സർക്കാർ ജീവനക്കാരുടെ സർവീസ് തർക്കങ്ങളാണ് ട്രൈബ്യൂണൽ തീർപ്പാക്കുന്നത്."
+        },
+        {
+          "en": "Its principal bench is at Thiruvananthapuram, with an additional bench at Ernakulam.",
+          "ml": "പ്രിൻസിപ്പൽ ബെഞ്ച് തിരുവനന്തപുരത്താണ്; എറണാകുളത്ത് അഡീഷണൽ ബെഞ്ചുണ്ട്."
+        },
+        {
+          "en": "It works under the Administrative Tribunals Act, 1985, based on Article 323A.",
+          "ml": "അനുച്ഛേദം 323A-യുടെ അടിസ്ഥാനത്തിലുള്ള 1985-ലെ അഡ്മിനിസ്ട്രേറ്റീവ് ട്രൈബ്യൂണൽസ് ആക്ട് പ്രകാരമാണ് പ്രവർത്തനം."
+        }
+      ],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "needs_check"
+    },
+    {
+      "id": "174-2026-OL-M-A-028",
+      "number": 28,
+      "topic": "Indian Economy – Government Schemes",
+      "question_ml": "ജൽ ജീവൻ മിഷനെ സംബന്ധിച്ച്, താഴെപ്പറയുന്നവയിൽ ഏതാണ് ശരി?",
+      "question_en": "Regarding Jal Jeevan Mission, which of the following are correct?",
+      "statements": [
+        "(i) വ്യക്തിഗത ഫങ്ഷണൽ ഗാർഹിക ടാപ്പ് കണക്ഷൻ വഴി നഗരപ്രദേശങ്ങളിലെ വീടുകളിലേക്ക് സുരക്ഷിതമായ കുടിവെള്ളം",
+        "ii) പദ്ധതിയുടെ ലക്ഷ്യം 2024 ആണ്",
+        "(ii) കേന്ദ്ര-സംസ്ഥാന സർക്കാരുകൾ തമ്മിലുള്ള 50:50 വിഹിതം"
+      ],
+      "statements_en": [
+        "(i) Safe drinking water to urban household through individual functional household tap connection",
+        "(ii) Target of the project is 2024",
+        "(ii) 50:50 share between Central and State Governments"
+      ],
+      "options": {
+        "A": "(ii), (iii) മാത്രം",
+        "B": "(i), (iii) മാത്രം",
+        "C": "(i), (ii) മാത്രം",
+        "D": "മേൽപ്പറഞ്ഞവയെല്ലാം ((i), (ii) & (iii))"
+      },
+      "options_en": {
+        "A": "Only (ii) & (iii)",
+        "B": "Only (i) & (iii)",
+        "C": "Only (i) & (ii)",
+        "D": "All of the above ((i), (ii) & (iii))"
+      },
+      "answer": "A",
+      "deleted": false,
+      "explanation": {
+        "en": "(i) is wrong: Jal Jeevan Mission gives tap connections to rural households, not urban ones. (ii) and (iii) are taken as correct: the original target was 2024, and costs are shared 50:50 with most states. Needs checking: in March 2026, before this exam, the Union Cabinet extended the mission to December 2028. (The third statement is misprinted as (ii).)",
+        "ml": "(i) തെറ്റ്: നഗരങ്ങളിലല്ല, ഗ്രാമീണ വീടുകളിലാണ് ജൽ ജീവൻ മിഷൻ ടാപ്പ് കണക്ഷൻ നൽകുന്നത്. (ii), (iii) ശരിയായി കണക്കാക്കുന്നു: ആദ്യ ലക്ഷ്യം 2024 ആയിരുന്നു; മിക്ക സംസ്ഥാനങ്ങളുമായും ചെലവ് 50:50 ആയി പങ്കിടുന്നു. പരിശോധന വേണം: ഈ പരീക്ഷയ്ക്ക് മുമ്പ്, 2026 മാർച്ചിൽ, കേന്ദ്ര മന്ത്രിസഭ പദ്ധതി 2028 ഡിസംബർ വരെ നീട്ടി. (മൂന്നാമത്തെ പ്രസ്താവനയ്ക്ക് (ii) എന്ന് തെറ്റായി അച്ചടിച്ചിരിക്കുന്നു.)"
+      },
+      "facts": [
+        {
+          "en": "The mission was announced on 15 August 2019. Its slogan is 'Har Ghar Jal'.",
+          "ml": "2019 ഓഗസ്റ്റ് 15-നാണ് പദ്ധതി പ്രഖ്യാപിച്ചത്. മുദ്രാവാക്യം 'ഹർ ഘർ ജൽ'."
+        },
+        {
+          "en": "For North-Eastern and Himalayan states the share is 90:10.",
+          "ml": "വടക്കുകിഴക്കൻ, ഹിമാലയൻ സംസ്ഥാനങ്ങൾക്ക് വിഹിതം 90:10 ആണ്."
+        },
+        {
+          "en": "It comes under the Ministry of Jal Shakti.",
+          "ml": "ജൽ ശക്തി മന്ത്രാലയത്തിന് കീഴിലാണ് പദ്ധതി."
+        }
+      ],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "needs_check"
+    },
+    {
+      "id": "174-2026-OL-M-A-029",
+      "number": 29,
+      "topic": "Kerala – Welfare Schemes",
+      "question_ml": "താഴെ നൽകിയിരിക്കുന്നവയിൽ കേരളത്തിലെ കുട്ടികളുടെ വികസനവുമായി ബന്ധപ്പെട്ട നയം ഏതാണ്?",
+      "question_en": "Among the policies listed below which one is related to the development of Children in Kerala",
+      "statements": [
+        "i) നിർഭയ നയം",
+        "ii) എൻറെ കൂട്",
+        "iii) സ്നേഹപൂർവ്വം",
+        "iv) സഹായഹസ്തം"
+      ],
+      "statements_en": [
+        "i) Nirbhaya Policy",
+        "ii) Ente Koodu",
+        "iii) Snehapoorvam",
+        "iv) Sahayahastam"
+      ],
+      "options": {
+        "A": "(i), (iv) മാത്രം",
+        "B": "(i), (iii) മാത്രം",
+        "C": "(ii), (iii) മാത്രം",
+        "D": "മേൽപ്പറഞ്ഞവയെല്ലാം ((i), (ii), (iii) & (iv))"
+      },
+      "options_en": {
+        "A": "Only (i) & (iv)",
+        "B": "Only (i) & (iii)",
+        "C": "Only (ii) & (iii)",
+        "D": "All of the above ((i), (ii), (iii) & (iv))"
+      },
+      "answer": "B",
+      "deleted": false,
+      "explanation": {
+        "en": "By PSC's key, Nirbhaya Policy and Snehapoorvam are the ones for children. Nirbhaya Policy protects children and women from sexual violence. Snehapoorvam gives educational aid to children who have lost one or both parents. Needs checking: Ente Koodu is a night shelter for women that also takes in young children, so it is partly connected with children too.",
+        "ml": "PSC ഉത്തരസൂചിക പ്രകാരം നിർഭയ നയവും സ്നേഹപൂർവ്വവുമാണ് കുട്ടികളുമായി ബന്ധപ്പെട്ടത്. ലൈംഗികാതിക്രമങ്ങളിൽ നിന്ന് കുട്ടികളെയും സ്ത്രീകളെയും സംരക്ഷിക്കുന്നതാണ് നിർഭയ നയം. മാതാപിതാക്കളിൽ ഒരാളെയോ ഇരുവരെയുമോ നഷ്ടപ്പെട്ട കുട്ടികൾക്ക് വിദ്യാഭ്യാസ സഹായം നൽകുന്നതാണ് സ്നേഹപൂർവ്വം. പരിശോധന വേണം: സ്ത്രീകൾക്കുള്ള രാത്രികാല അഭയകേന്ദ്രമായ 'എന്റെ കൂട്' ചെറിയ കുട്ടികളെയും താമസിപ്പിക്കുന്നതിനാൽ ഭാഗികമായി കുട്ടികളുമായും ബന്ധപ്പെട്ടതാണ്."
+      },
+      "facts": [
+        {
+          "en": "Ente Koodu gives free, safe overnight stay to women and to boys below 12.",
+          "ml": "സ്ത്രീകൾക്കും 12 വയസ്സിൽ താഴെയുള്ള ആൺകുട്ടികൾക്കും രാത്രി സൗജന്യമായി സുരക്ഷിത താമസം നൽകുന്നതാണ് 'എന്റെ കൂട്'."
+        },
+        {
+          "en": "Sahayahastham helps widows start self-employment.",
+          "ml": "വിധവകൾക്ക് സ്വയംതൊഴിൽ തുടങ്ങാൻ സഹായം നൽകുന്നതാണ് സഹായഹസ്തം."
+        },
+        {
+          "en": "Snehapoorvam is run by the Kerala Social Security Mission.",
+          "ml": "സ്നേഹപൂർവ്വം നടപ്പാക്കുന്നത് കേരള സാമൂഹ്യ സുരക്ഷാ മിഷനാണ്."
+        }
+      ],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "needs_check"
+    },
+    {
+      "id": "174-2026-OL-M-A-030",
+      "number": 30,
+      "topic": "Kerala – Welfare Schemes",
+      "question_ml": "താഴെ പറയുന്നവയിൽ ഏതാണ് വയോരക്ഷ പദ്ധതിയുമായി ബന്ധപ്പെട്ടത്?",
+      "question_en": "Which of the following are related to Vayoraksha Scheme?",
+      "statements": [
+        "(i) മുതിർന്ന പൗരന്മാരുടെ പ്രശ്നങ്ങൾ പരിഹരിക്കുന്നതിനുള്ള ഒരു സമഗ്ര പദ്ധതി",
+        "ii) കേരള സർക്കാരിൻറെ സാമൂഹിക നീതി വകുപ്പ് ആരംഭിച്ചത്",
+        "(iii) APL അല്ലെങ്കിൽ BPL അടിസ്ഥാനമാക്കി മുതിർന്ന പൗരന്മാർക്കിടയിൽ വ്യത്യാസമില്ല",
+        "(iv) മുതിർന്ന പൗരന്മാർക്ക് നിയമസഹായം മാത്രം നൽകുക"
+      ],
+      "statements_en": [
+        "(i) A comprehensive plan for addressing the issues of Senior citizens",
+        "(ii) launched by the Social justice Department, Govt. of Kerala",
+        "(iii) No distinction between senior citizens based on APL or BPL",
+        "(iv) Deliver only legal aid to senior citizens"
+      ],
+      "options": {
+        "A": "(i), (iii) മാത്രം",
+        "B": "(i) & (iv) മാത്രം",
+        "C": "(i), (ii) മാത്രം",
+        "D": "മേൽപ്പറഞ്ഞവയെല്ലാം ((i), (ii), (iii) & (iv))"
+      },
+      "options_en": {
+        "A": "Only (i) & (iii)",
+        "B": "Only (i) & (iv)",
+        "C": "Only (i) & (ii)",
+        "D": "All of the above ((i), (ii), (iii) & (iv))"
+      },
+      "answer": "C",
+      "deleted": false,
+      "explanation": {
+        "en": "(i) and (ii) are correct. Vayoraksha is a Social Justice Department scheme that gives emergency help to senior citizens. (iii) is wrong: it is meant for senior citizens of BPL families. (iv) is wrong: it covers first aid, surgery, medical care, ambulance, caregivers and rehabilitation, not only legal aid.",
+        "ml": "(i), (ii) ശരി. മുതിർന്ന പൗരന്മാർക്ക് അടിയന്തര സഹായം നൽകുന്ന സാമൂഹ്യനീതി വകുപ്പ് പദ്ധതിയാണ് വയോരക്ഷ. (iii) തെറ്റ്: BPL കുടുംബങ്ങളിലെ മുതിർന്ന പൗരന്മാർക്കാണ് ഇത്. (iv) തെറ്റ്: നിയമസഹായം മാത്രമല്ല, പ്രാഥമിക ശുശ്രൂഷ, ശസ്ത്രക്രിയ, ചികിത്സ, ആംബുലൻസ്, പരിചാരകർ, പുനരധിവാസം എന്നിവയും ഉൾപ്പെടുന്നു."
+      },
+      "facts": [
+        {
+          "en": "Elderline, the national helpline for senior citizens, is 14567.",
+          "ml": "മുതിർന്ന പൗരന്മാർക്കുള്ള ദേശീയ ഹെൽപ്പ്‌ലൈൻ 'എൽഡർലൈൻ': 14567."
+        },
+        {
+          "en": "Mandahasam is a Kerala scheme that gives free dentures to poor senior citizens.",
+          "ml": "നിർധനരായ മുതിർന്ന പൗരന്മാർക്ക് സൗജന്യമായി കൃത്രിമ ദന്തനിര നൽകുന്ന കേരള പദ്ധതിയാണ് മന്ദഹാസം."
+        }
+      ],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "174-2026-OL-M-A-031",
+      "number": 31,
+      "topic": "Kerala – Digital Court",
+      "question_ml": "ഇന്ത്യയിൽ ഡിജിറ്റൽ കോടതികളുടെ ഉദ്ഘാടനവുമായി ബന്ധപ്പെട്ട്, താഴെ പറയുന്ന പ്രസ്താവനകളിൽ ഏതാണ് ശരി?",
+      "question_en": "Regarding the inauguration of digital Courts in India, which of the following statements are correct?",
+      "statements": [
+        "i) രാജ്യത്ത് ആദ്യമായി ഡിജിറ്റൽ കോടതി ആരംഭിച്ച സംസ്ഥാനമായി കേരളം മാറി",
+        "ii) നെഗോഷ്യബിൾ ഇൻസ്ട്രുമെൻറ്സ് ആക്ടിന് കീഴിലുള്ള കേസുകൾ കൈകാര്യം ചെയ്യുന്നതിന്",
+        "iii) കോടതിയുടെ മുഴുവൻ പ്രക്രിയയും ഓൺലൈനിലാണ് ചെയ്യുന്നത് — ഹർജി ഫയൽ ചെയ്യുന്നത് മുതൽ വിധി പുറപ്പെടുവിക്കുന്നത് വരെ"
+      ],
+      "statements_en": [
+        "i) Kerala became the first state to inaugurate Digital Court in the country",
+        "ii) For handling cases under Negotiable instruments Act",
+        "iii) The entire process of the court is done online —from filing petition to passing judgment"
+      ],
+      "options": {
+        "A": "(i), (iii) മാത്രം",
+        "B": "(i), (ii) മാത്രം",
+        "C": "(ii), (iii) മാത്രം",
+        "D": "മേൽപ്പറഞ്ഞവയെല്ലാം ((i), (ii) & (iii))"
+      },
+      "options_en": {
+        "A": "Only (i) & (iii)",
+        "B": "Only (i) & (ii)",
+        "C": "Only (ii) & (iii)",
+        "D": "All of the above ((i), (ii) & (iii))"
+      },
+      "answer": "D",
+      "deleted": false,
+      "explanation": {
+        "en": "All three are correct. The '24x7 ON Court' at Kollam is India's first fully digital court. It handles cheque bounce cases under Section 138 of the Negotiable Instruments Act, and everything from filing to judgment is online.",
+        "ml": "മൂന്നും ശരിയാണ്. കൊല്ലത്തെ '24x7 ഓൺ കോർട്ട്' ആണ് ഇന്ത്യയിലെ ആദ്യത്തെ പൂർണ്ണ ഡിജിറ്റൽ കോടതി. നെഗോഷ്യബിൾ ഇൻസ്ട്രുമെന്റ്സ് ആക്ടിലെ 138-ാം വകുപ്പ് പ്രകാരമുള്ള ചെക്ക് മടങ്ങിയ കേസുകളാണ് പരിഗണിക്കുന്നത്; ഫയലിംഗ് മുതൽ വിധി വരെ എല്ലാം ഓൺലൈനാണ്."
+      },
+      "facts": [
+        {
+          "en": "Justice B.R. Gavai of the Supreme Court inaugurated it in August 2024. It began working in November 2024.",
+          "ml": "2024 ഓഗസ്റ്റിൽ സുപ്രീംകോടതി ജഡ്ജി ജസ്റ്റിസ് ബി.ആർ. ഗവായ് ഉദ്ഘാടനം ചെയ്തു; 2024 നവംബറിൽ പ്രവർത്തനം തുടങ്ങി."
+        },
+        {
+          "en": "Cases can be filed at any time, 24 hours a day.",
+          "ml": "ദിവസത്തിൽ 24 മണിക്കൂറും കേസ് ഫയൽ ചെയ്യാം."
+        }
+      ],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "174-2026-OL-M-A-032",
+      "number": 32,
+      "topic": "Kerala – Employment Schemes",
+      "question_ml": "താഴെ പറയുന്നവയിൽ ഏതാണ് ഉന്നതി പദ്ധതിയുമായി ബന്ധപ്പെട്ടത്?",
+      "question_en": "Which of the following are related to Unnati Scheme?",
+      "statements": [
+        "(i) ഇന്ത്യാ ഗവണ്മെൻറ് ആരംഭിച്ചത്.",
+        "(ii) MGNREGS-നോടുള്ള തൊഴിലാളികളുടെ ആശ്രിതത്വം കുറയ്ക്കുക എന്നതാണ് ലക്ഷ്യം",
+        "(iii) നിലവിലുള്ള MGNREGS തൊഴിലാളികൾക്ക് നൈപുണ്യ പരിശീലനം നൽകുക",
+        "(iv) ഗുണഭോക്താക്കളെ തിരഞ്ഞെടുക്കുന്നത് പഞ്ചായത്തുകളാണ്"
+      ],
+      "statements_en": [
+        "i) launched by the Govt. of India",
+        "ii) aims to reduce workers dependence of MGNREGS",
+        "iii) Providing skill training to the existing MGNREGS workers",
+        "iv) The selection of beneficiaries is done by panchayats"
+      ],
+      "options": {
+        "A": "(ii), (iii) മാത്രം",
+        "B": "(i), (iii) മാത്രം",
+        "C": "(ii), (iv) മാത്രം",
+        "D": "മേൽപ്പറഞ്ഞവയെല്ലാം ((i), (ii), (iii) & (iv))"
+      },
+      "options_en": {
+        "A": "Only (ii) & (iii)",
+        "B": "Only (i) & (iii)",
+        "C": "Only (ii) & (iv)",
+        "D": "All of the above ((i), (ii), (iii) & (iv))"
+      },
+      "answer": "A",
+      "deleted": false,
+      "explanation": {
+        "en": "PSC's key takes (ii) and (iii) as correct. This fits the Kerala scheme 'Unnati', which gives skill training to MGNREGS worker families so that they depend less on the job scheme. In Kerala, Kudumbashree was given the selection of beneficiaries, not the panchayats. Needs checking: the Government of India also launched a 'Project UNNATI' for MGNREGA workers in December 2019. If the question means that project, (i) is also true, and no option has (i), (ii) and (iii) together.",
+        "ml": "PSC ഉത്തരസൂചിക (ii), (iii) എന്നിവ ശരിയായി കണക്കാക്കുന്നു. കേരളത്തിലെ 'ഉന്നതി' പദ്ധതിക്ക് ഇത് യോജിക്കുന്നു: തൊഴിലുറപ്പിനെ ആശ്രയിക്കുന്നത് കുറയ്ക്കാൻ തൊഴിലുറപ്പ് തൊഴിലാളി കുടുംബങ്ങൾക്ക് നൈപുണ്യ പരിശീലനം നൽകുന്നു. കേരളത്തിൽ ഗുണഭോക്താക്കളെ തിരഞ്ഞെടുക്കുന്ന ചുമതല പഞ്ചായത്തുകൾക്കല്ല, കുടുംബശ്രീക്കാണ് നൽകിയത്. പരിശോധന വേണം: തൊഴിലുറപ്പ് തൊഴിലാളികൾക്കായി കേന്ദ്ര സർക്കാരും 2019 ഡിസംബറിൽ 'Project UNNATI' തുടങ്ങിയിരുന്നു. ചോദ്യം അതിനെക്കുറിച്ചാണെങ്കിൽ (i)-ഉം ശരിയാണ്; (i), (ii), (iii) ഒരുമിച്ചുള്ള ഓപ്ഷനില്ല."
+      },
+      "facts": [
+        {
+          "en": "The training is given through DDU-GKY, a skill training programme for rural youth.",
+          "ml": "ഗ്രാമീണ യുവാക്കൾക്കുള്ള നൈപുണ്യ പരിശീലന പദ്ധതിയായ DDU-GKY വഴിയാണ് പരിശീലനം."
+        },
+        {
+          "en": "Trainees get 100 days of MGNREGS wages during the training.",
+          "ml": "പരിശീലന കാലത്ത് 100 ദിവസത്തെ തൊഴിലുറപ്പ് വേതനം ലഭിക്കും."
+        }
+      ],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "needs_check",
+      "attention": {
+        "en": "PSC's final key is (ii) and (iii) (A). This fits Kerala's Unnati scheme. But the Government of India also launched a \"Project UNNATI\" for MGNREGA workers, which would make (i) true as well, and no option has (i), (ii) and (iii).",
+        "ml": "PSC-യുടെ അന്തിമ ഉത്തരസൂചിക (ii), (iii) (A) ആണ്. ഇത് കേരളത്തിന്റെ ഉന്നതി പദ്ധതിക്ക് യോജിക്കുന്നു. എന്നാൽ MGNREGA തൊഴിലാളികൾക്കായി കേന്ദ്ര സർക്കാരും ‘പ്രോജക്ട് ഉന്നതി’ ആരംഭിച്ചിട്ടുണ്ട്; അങ്ങനെയെങ്കിൽ (i)-ഉം ശരിയാകും. (i), (ii), (iii) ഒരുമിച്ചുള്ള ഓപ്ഷനില്ല."
+      }
+    },
+    {
+      "id": "174-2026-OL-M-A-033",
+      "number": 33,
+      "topic": "Science – Vitamins and Deficiency Diseases",
+      "question_ml": "കുട്ടികളിൽ വിറ്റാമിൻ ഡിയുടെ കുറവ് ഏത് രോഗത്തിലേക്ക് നയിക്കുന്നു?",
+      "question_en": "Deficiency of Vitamin D in children leads to which disease?",
+      "options": {
+        "A": "സ്കർവി",
+        "B": "ബെറിബെറി",
+        "C": "റിക്കറ്റ്സ്",
+        "D": "പെല്ലാഗ്ര"
+      },
+      "options_en": {
+        "A": "Scurvy",
+        "B": "Beriberi",
+        "C": "Rickets",
+        "D": "Pellagra"
+      },
+      "answer": "C",
+      "deleted": false,
+      "explanation": {
+        "en": "Vitamin D helps the body absorb calcium. Without it, children's bones become soft and bent. This is rickets.",
+        "ml": "കാൽസ്യം ആഗിരണം ചെയ്യാൻ വിറ്റാമിൻ ഡി വേണം. ഇത് കുറഞ്ഞാൽ കുട്ടികളുടെ അസ്ഥികൾ മൃദുവാകുകയും വളയുകയും ചെയ്യും. ഇതാണ് റിക്കറ്റ്സ് (കണ)."
+      },
+      "facts": [
+        {
+          "en": "Scurvy: lack of vitamin C.",
+          "ml": "സ്കർവി: വിറ്റാമിൻ സി-യുടെ കുറവ്."
+        },
+        {
+          "en": "Beriberi: lack of vitamin B1 (thiamine).",
+          "ml": "ബെറിബെറി: വിറ്റാമിൻ ബി1 (തയാമിൻ) കുറവ്."
+        },
+        {
+          "en": "Pellagra: lack of vitamin B3 (niacin).",
+          "ml": "പെല്ലാഗ്ര: വിറ്റാമിൻ ബി3 (നിയാസിൻ) കുറവ്."
+        },
+        {
+          "en": "In adults, lack of vitamin D causes osteomalacia.",
+          "ml": "മുതിർന്നവരിൽ വിറ്റാമിൻ ഡി കുറവ് ഓസ്റ്റിയോമലേഷ്യ ഉണ്ടാക്കുന്നു."
+        }
+      ],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "174-2026-OL-M-A-034",
+      "number": 34,
+      "topic": "Science – Diseases",
+      "question_ml": "ക്ഷയരോഗത്തിന് കാരണമാകുന്നത്:",
+      "question_en": "Tuberculosis is caused by:",
+      "options": {
+        "A": "മൈകോബാക്ടീരിയം ലെപ്രേ",
+        "B": "മൈകോബാക്ടീരിയം ട്യൂബർക്കുലോസിസ്",
+        "C": "സ്ട്രെപ്റ്റോകോക്കസ് ന്യുമോണിയ",
+        "D": "ക്ലെബ്സിയല്ല ന്യൂമോണിയ"
+      },
+      "options_en": {
+        "A": "Mycobacterium leprae",
+        "B": "Mycobacterium tuberculosis",
+        "C": "Streptococcus pneumoniae",
+        "D": "Klebsiella pneumoniae"
+      },
+      "answer": "B",
+      "deleted": false,
+      "explanation": {
+        "en": "Tuberculosis is caused by the bacterium Mycobacterium tuberculosis. It spreads through the air and mainly affects the lungs.",
+        "ml": "മൈകോബാക്ടീരിയം ട്യൂബർക്കുലോസിസ് എന്ന ബാക്ടീരിയയാണ് ക്ഷയരോഗം ഉണ്ടാക്കുന്നത്. വായുവിലൂടെ പകരുന്ന ഇത് പ്രധാനമായും ശ്വാസകോശത്തെ ബാധിക്കുന്നു."
+      },
+      "facts": [
+        {
+          "en": "Mycobacterium leprae causes leprosy.",
+          "ml": "മൈകോബാക്ടീരിയം ലെപ്രേ കുഷ്ഠരോഗം ഉണ്ടാക്കുന്നു."
+        },
+        {
+          "en": "Streptococcus pneumoniae and Klebsiella pneumoniae can cause pneumonia.",
+          "ml": "സ്ട്രെപ്റ്റോകോക്കസ് ന്യുമോണിയ, ക്ലെബ്സിയല്ല ന്യുമോണിയ എന്നിവ ന്യുമോണിയ ഉണ്ടാക്കാം."
+        },
+        {
+          "en": "Robert Koch discovered the TB bacterium in 1882. World TB Day is 24 March. The vaccine is BCG.",
+          "ml": "ക്ഷയരോഗാണുവിനെ 1882-ൽ കണ്ടെത്തിയത് റോബർട്ട് കോക്ക്. ലോക ക്ഷയരോഗ ദിനം മാർച്ച് 24. വാക്സിൻ: BCG."
+        }
+      ],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "174-2026-OL-M-A-035",
+      "number": 35,
+      "topic": "Science – Human Brain",
+      "question_ml": "തലയ്ക്ക് പരിക്കേറ്റ ഒരു രോഗിക്ക് ശരീര താപനില നിയന്ത്രിക്കാനുള്ള കഴിവ് നഷ്ടപ്പെടുന്നു. തലച്ചോറിൻറെ ഏത് ഘടനയാണ് ഏറ്റവും കൂടുതൽ തകരാറിലാകാൻ സാധ്യത?",
+      "question_en": "A patient with a head injury loses the ability to regulate body temperature. Which brain structure is most likely damaged?",
+      "options": {
+        "A": "മെഡുള്ള ഒബ്ലോംഗാറ്റ",
+        "B": "തലാമസ്",
+        "C": "ഹൈപ്പോതലാമസ്",
+        "D": "പിറ്റ്യൂട്ടറി ഗ്രന്ഥി"
+      },
+      "options_en": {
+        "A": "Medulla oblongata",
+        "B": "Thalamus",
+        "C": "Hypothalamus",
+        "D": "Pituitary gland"
+      },
+      "answer": "C",
+      "deleted": false,
+      "explanation": {
+        "en": "The hypothalamus controls body temperature. It also controls hunger, thirst and the balance of water in the body.",
+        "ml": "ശരീര താപനില നിയന്ത്രിക്കുന്നത് ഹൈപ്പോതലാമസാണ്. വിശപ്പ്, ദാഹം, ശരീരത്തിലെ ജലസന്തുലനം എന്നിവയും ഇത് നിയന്ത്രിക്കുന്നു."
+      },
+      "facts": [
+        {
+          "en": "Medulla oblongata: controls involuntary actions such as heartbeat and breathing.",
+          "ml": "മെഡുള്ള ഒബ്ലോംഗാറ്റ: ഹൃദയമിടിപ്പ്, ശ്വസനം തുടങ്ങിയ അനൈച്ഛിക പ്രവർത്തനങ്ങൾ നിയന്ത്രിക്കുന്നു."
+        },
+        {
+          "en": "Thalamus: the relay station for messages to and from the cerebrum.",
+          "ml": "തലാമസ്: സെറിബ്രത്തിലേക്കും തിരിച്ചുമുള്ള സന്ദേശങ്ങളുടെ പുനഃപ്രസരണ കേന്ദ്രം."
+        },
+        {
+          "en": "Pituitary gland: releases hormones that control other glands, and growth hormone.",
+          "ml": "പിറ്റ്യൂട്ടറി ഗ്രന്ഥി: മറ്റു ഗ്രന്ഥികളെ നിയന്ത്രിക്കുന്ന ഹോർമോണുകളും വളർച്ചാ ഹോർമോണും ഉൽപാദിപ്പിക്കുന്നു."
+        }
+      ],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "174-2026-OL-M-A-036",
+      "number": 36,
+      "topic": "Science – Public Health",
+      "question_ml": "കേരളത്തിൽ വെള്ളപ്പൊക്കത്തിനുശേഷം ലെപ്റ്റോസ്പൈറോസിസ് പടർന്നുപിടിച്ചപ്പോൾ, ഏത് ഇടപെടലാണ് ഏറ്റവും വലിയ ഉടനടി പൊതുജനാരോഗ്യ സ്വാധീനം ചെലുത്തിയത്?",
+      "question_en": "During an outbreak of leptospirosis after floods in Kerala, which intervention has the highest immediate public health impact?",
+      "options": {
+        "A": "സ്ഥിരീകരിച്ച കേസുകളുടെ ഐസൊലേഷൻ",
+        "B": "ഡോക്സിസൈക്ലിൻ ഉപയോഗിച്ചുള്ള കൂട്ടായ കീമോപ്രൊഫിലാക്സിസ്",
+        "C": "വെള്ളപ്പൊക്ക ബാധിതരായ എല്ലാ താമസക്കാർക്കും വിരനശീകരണം",
+        "D": "ജലാശയങ്ങളിൽ കൊതുക് അകറ്റുന്ന മരുന്നുകൾ തളിക്കൽ"
+      },
+      "options_en": {
+        "A": "Isolation of confirmed cases",
+        "B": "Mass chemoprophylaxis with doxycycline",
+        "C": "Deworming of all flood-affected residents",
+        "D": "Spraying mosquito repellents in water bodies"
+      },
+      "answer": "B",
+      "deleted": false,
+      "explanation": {
+        "en": "Leptospirosis (rat fever) is a bacterial disease. Giving doxycycline tablets in advance to people exposed to flood water prevents many cases quickly.",
+        "ml": "ലെപ്റ്റോസ്പൈറോസിസ് (എലിപ്പനി) ബാക്ടീരിയ രോഗമാണ്. പ്രളയജലവുമായി സമ്പർക്കമുണ്ടായവർക്ക് മുൻകൂട്ടി ഡോക്സിസൈക്ലിൻ ഗുളിക നൽകുന്നത് രോഗബാധ പെട്ടെന്ന് കുറയ്ക്കും."
+      },
+      "facts": [
+        {
+          "en": "It spreads through water or soil contaminated with the urine of infected animals, mainly rats.",
+          "ml": "രോഗബാധയുള്ള മൃഗങ്ങളുടെ, പ്രധാനമായും എലികളുടെ, മൂത്രം കലർന്ന വെള്ളത്തിലൂടെയും മണ്ണിലൂടെയും പകരുന്നു."
+        },
+        {
+          "en": "It rarely spreads from person to person, so isolation does little.",
+          "ml": "മനുഷ്യരിൽ നിന്ന് മനുഷ്യരിലേക്ക് അപൂർവമായേ പകരൂ; അതിനാൽ ഐസൊലേഷൻ കൊണ്ട് കാര്യമായ ഗുണമില്ല."
+        },
+        {
+          "en": "It is not spread by mosquitoes and is not a worm disease.",
+          "ml": "ഇത് കൊതുക് പരത്തുന്ന രോഗമല്ല; വിരരോഗവുമല്ല."
+        }
+      ],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "174-2026-OL-M-A-037",
+      "number": 37,
+      "topic": "Science – Environment",
+      "question_ml": "ഓസോൺ പാളിയുടെ ശോഷണം താഴെപ്പറയുന്ന ഏത് ആരോഗ്യപ്രശ്നവുമായിട്ടാണ് ഏറ്റവും അടുത്ത ബന്ധമുള്ളത്?",
+      "question_en": "The depletion of the ozone layer is most closely associated with which of the following health effects?",
+      "options": {
+        "A": "ബ്രോങ്കിയൽ ആസ്ത്മ",
+        "B": "തിമിരത്തിനും ത്വക്ക് കാൻസറിനും സാധ്യത വർദ്ധിക്കുന്നു",
+        "C": "ഡെൻറൽ ഫ്ലൂറോസിസ്",
+        "D": "വേനൽക്കാലത്ത് ഹീറ്റ് സ്ട്രോക്ക്"
+      },
+      "options_en": {
+        "A": "Bronchial asthma",
+        "B": "Increased risk of cataracts and skin cancer",
+        "C": "Dental fluorosis",
+        "D": "Heat stroke during summer"
+      },
+      "answer": "B",
+      "deleted": false,
+      "explanation": {
+        "en": "The ozone layer blocks harmful ultraviolet (UV) rays from the sun. When it thins, more UV reaches us and raises the risk of cataracts and skin cancer.",
+        "ml": "സൂര്യനിൽ നിന്നുള്ള ഹാനികരമായ അൾട്രാവയലറ്റ് (UV) രശ്മികളെ തടയുന്നത് ഓസോൺ പാളിയാണ്. പാളി നേർത്താൽ കൂടുതൽ UV ഭൂമിയിലെത്തി തിമിരത്തിനും ത്വക്ക് കാൻസറിനും സാധ്യത കൂട്ടുന്നു."
+      },
+      "facts": [
+        {
+          "en": "Dental fluorosis is caused by too much fluoride, usually in drinking water.",
+          "ml": "കുടിവെള്ളത്തിലും മറ്റും ഫ്ലൂറൈഡ് അധികമാകുന്നതാണ് ഡെന്റൽ ഫ്ലൂറോസിസിന് കാരണം."
+        },
+        {
+          "en": "Chlorofluorocarbons (CFCs) are the main cause of ozone depletion.",
+          "ml": "ഓസോൺ ശോഷണത്തിന് പ്രധാന കാരണം ക്ലോറോഫ്ലൂറോകാർബണുകളാണ് (CFC)."
+        },
+        {
+          "en": "The Montreal Protocol (1987) controls ozone-depleting substances. World Ozone Day is 16 September.",
+          "ml": "ഓസോൺ ശോഷണ വസ്തുക്കളെ നിയന്ത്രിക്കുന്നത് മോൺട്രിയൽ പ്രോട്ടോക്കോൾ (1987). ലോക ഓസോൺ ദിനം സെപ്റ്റംബർ 16."
+        }
+      ],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "174-2026-OL-M-A-038",
+      "number": 38,
+      "topic": "Science – Physics",
+      "question_ml": "ഒരു ഗ്ലാസ് പ്രിസത്തിന് 10° അഗ്രകോണും 1.5 റിഫ്രാക്റ്റീവ് സൂചികയും ഉണ്ട്. ഏറ്റവും കുറഞ്ഞ വ്യതിയാന കോൺ ഏകദേശം:",
+      "question_en": "A glass prism has an apex angle of 10° and refractive index 1.5. The angle of minimum deviation is approximately:",
+      "options": {
+        "A": "2.5°",
+        "B": "5°",
+        "C": "10°",
+        "D": "15°"
+      },
+      "options_en": {
+        "A": "2.5°",
+        "B": "5°",
+        "C": "10°",
+        "D": "15°"
+      },
+      "answer": "B",
+      "deleted": false,
+      "explanation": {
+        "en": "For a thin prism (small angle), minimum deviation D = (n − 1) × A = (1.5 − 1) × 10° = 5°.",
+        "ml": "കോൺ ചെറുതായ പ്രിസത്തിന് കുറഞ്ഞ വ്യതിയാനം D = (n − 1) × A = (1.5 − 1) × 10° = 5°."
+      },
+      "facts": [
+        {
+          "en": "The exact formula is n = sin((A + D)/2) / sin(A/2). It gives about 5.02° here.",
+          "ml": "കൃത്യമായ സമവാക്യം n = sin((A + D)/2) / sin(A/2). ഇവിടെ ഏകദേശം 5.02° കിട്ടും."
+        }
+      ],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "174-2026-OL-M-A-039",
+      "number": 39,
+      "topic": "Science – Physics",
+      "question_ml": "ഒരു വസ്തു അതിൻറെ വ്യാപ്തത്തിൻറെ 57% വെള്ളത്തിൽ മുങ്ങിക്കിടക്കുമ്പോൾ, അതിൻറെ ആപേക്ഷിക സാന്ദ്രത ഏകദേശം",
+      "question_en": "If an object floats in water with 57% of its volume submerged, its relative density is approximately:",
+      "options": {
+        "A": "0.43",
+        "B": "0.57",
+        "C": "1.00",
+        "D": "1.75"
+      },
+      "options_en": {
+        "A": "0.43",
+        "B": "0.57",
+        "C": "1.00",
+        "D": "1.75"
+      },
+      "answer": "B",
+      "deleted": false,
+      "explanation": {
+        "en": "For a floating object, relative density = submerged volume ÷ total volume = 57/100 = 0.57.",
+        "ml": "പൊങ്ങിക്കിടക്കുന്ന വസ്തുവിന്റെ ആപേക്ഷിക സാന്ദ്രത = മുങ്ങിയ വ്യാപ്തം ÷ ആകെ വ്യാപ്തം = 57/100 = 0.57."
+      },
+      "facts": [
+        {
+          "en": "By the law of flotation, a floating object displaces water equal to its own weight.",
+          "ml": "പ്ലവന തത്വം: പൊങ്ങിക്കിടക്കുന്ന വസ്തു ആദേശം ചെയ്യുന്ന വെള്ളത്തിന്റെ ഭാരം വസ്തുവിന്റെ ഭാരത്തിന് തുല്യമാണ്."
+        },
+        {
+          "en": "0.43 is the part above water (43%). An object with relative density above 1 sinks in water.",
+          "ml": "0.43 എന്നത് വെള്ളത്തിനു മുകളിലുള്ള ഭാഗമാണ് (43%). ആപേക്ഷിക സാന്ദ്രത 1-ൽ കൂടിയ വസ്തു വെള്ളത്തിൽ താഴും."
+        }
+      ],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "174-2026-OL-M-A-040",
+      "number": 40,
+      "topic": "Science & Technology – Space",
+      "question_ml": "ഇന്ത്യയുടെ ആദ്യത്തെ സൗര നിരീക്ഷണ ദൗത്യമായ 'ആദിത്യ-L1', സൂര്യനും ഭൂമിക്കും ഇടയിലുള്ള L, ലഗ്രാഞ്ച് പോയിൻറിന് സമീപമായാണ് നിലയുറപ്പിച്ചിരിക്കുന്നത്. താഴെ പറയുന്നവയിൽ ഏത് പ്രസ്താവനയാണ് ശരിയല്ലാത്തത്?",
+      "question_en": "India's first solar observatory mission, Aditya-L1, is positioned near the Sun-Earth L, Lagrange point. Which of the following statements is NOT correct?",
+      "options": {
+        "A": "സൂര്യൻ–ഭൂമി L1 ബിന്ദു ഭൂമിയിൽ നിന്ന് സൂര്യൻറെ ദിശയിലേക്ക് ഏകദേശം 1.5 ദശലക്ഷം കിലോമീറ്റർ അകലെയായാണ് സ്ഥിതി ചെയ്യുന്നത്.",
+        "B": "ആദിത്യ-L1 ന് സൂര്യനെ തുടർച്ചയായി നിരീക്ഷിക്കാൻ കഴിയും, കാരണം L₁ പോയിൻറ് ഭൂമിക്കും സൂര്യനും ഇടയിലാണ് സ്ഥിതി ചെയ്യുന്നത്.",
+        "C": "സൂര്യ–ഭൂമി L1 ബിന്ദു ഒരു സ്ഥിരമായ സന്തുലിതാവസ്ഥാ ബിന്ദുവായതിനാൽ, ഭ്രമണപഥത്തിൽ മാറ്റങ്ങളൊന്നും വരുത്താതെ തന്നെ ആദിത്യ–L1–ന് അവിടെ നിലയുറപ്പിക്കാൻ സാധിക്കുന്നു.",
+        "D": "ആദിത്യ–L1, L1 മേഖലയ്ക്ക് ചുറ്റുമുള്ള ഒരു ഹാലോ ഭ്രമണപഥത്തിലൂടെയാണ് സഞ്ചരിക്കുന്നത്; ഇതിന് ഇടയ്ക്കിടെയുള്ള 'സ്റ്റേഷൻ–കീപ്പിംഗ്' അഭ്യാസങ്ങൾ (സ്ഥാനം നിലനിർത്താനുള്ള പ്രവർത്തനങ്ങൾ) ആവശ്യമാണ്.."
+      },
+      "options_en": {
+        "A": "The Sun-Earth L1 point is located approximately 1.5 million km from Earth towards the Sun.",
+        "B": "Aditya-L1 can continuously observe the Sun because the L₁ point lies between the Earth and the Sun.",
+        "C": "The Sun-Earth L1 point is a stable equilibrium point, allowing Aditya-L1 to remain there without any orbital corrections.",
+        "D": "Aditya-L1 follows a halo orbit around the L1 region and requires periodic station-keeping maneuvers."
+      },
+      "answer": "C",
+      "deleted": false,
+      "explanation": {
+        "en": "Statement C is wrong. L1 is an unstable balance point, so Aditya-L1 must fire its thrusters from time to time to stay in its halo orbit. The other three are correct. (In the question, 'L,' is a misprint for L1.)",
+        "ml": "പ്രസ്താവന C തെറ്റാണ്. L1 അസ്ഥിരമായ സന്തുലന ബിന്ദുവാണ്; അതിനാൽ ഹാലോ ഭ്രമണപഥത്തിൽ തുടരാൻ ആദിത്യ-L1 ഇടയ്ക്കിടെ ത്രസ്റ്ററുകൾ പ്രവർത്തിപ്പിക്കണം. മറ്റു മൂന്നും ശരിയാണ്. (ചോദ്യത്തിലെ 'L,' എന്നത് L1-ന്റെ അച്ചടിപ്പിശകാണ്.)"
+      },
+      "facts": [
+        {
+          "en": "L1, L2 and L3 are unstable. L4 and L5 are stable.",
+          "ml": "L1, L2, L3 എന്നിവ അസ്ഥിരമാണ്; L4, L5 എന്നിവ സ്ഥിരമാണ്."
+        },
+        {
+          "en": "ISRO launched Aditya-L1 on 2 September 2023 by PSLV-C57. It entered its halo orbit on 6 January 2024.",
+          "ml": "2023 സെപ്റ്റംബർ 2-ന് PSLV-C57 ഉപയോഗിച്ച് ISRO ആദിത്യ-L1 വിക്ഷേപിച്ചു; 2024 ജനുവരി 6-ന് ഹാലോ ഭ്രമണപഥത്തിലെത്തി."
+        }
+      ],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "174-2026-OL-M-A-041",
+      "number": 41,
+      "topic": "Science – Physics",
+      "question_ml": "ഫാരൻഹീറ്റ് സ്കെയിലിൽ കേവല പൂജ്യം ഏകദേശം:",
+      "question_en": "Absolute zero on the Fahrenheit scale is approximately:",
+      "options": {
+        "A": "0°F",
+        "B": "–273.15°F",
+        "C": "–459.67°F",
+        "D": "–32°F"
+      },
+      "options_en": {
+        "A": "0°F",
+        "B": "–273.15°F",
+        "C": "–459.67°F",
+        "D": "–32°F"
+      },
+      "answer": "C",
+      "deleted": false,
+      "explanation": {
+        "en": "Absolute zero is –273.15°C. F = (9/5 × C) + 32 = –491.67 + 32 = –459.67°F.",
+        "ml": "കേവല പൂജ്യം –273.15°C ആണ്. F = (9/5 × C) + 32 = –491.67 + 32 = –459.67°F."
+      },
+      "facts": [
+        {
+          "en": "Absolute zero is 0 K on the Kelvin scale.",
+          "ml": "കെൽവിൻ സ്കെയിലിൽ കേവല പൂജ്യം 0 K ആണ്."
+        },
+        {
+          "en": "–273.15 is the Celsius value, not Fahrenheit.",
+          "ml": "–273.15 സെൽഷ്യസിലെ മൂല്യമാണ്, ഫാരൻഹീറ്റിലേതല്ല."
+        },
+        {
+          "en": "The Celsius and Fahrenheit scales show the same reading at –40°.",
+          "ml": "സെൽഷ്യസ്, ഫാരൻഹീറ്റ് സ്കെയിലുകൾ ഒരേ അളവ് കാണിക്കുന്നത് –40°-ൽ ആണ്."
+        }
+      ],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "174-2026-OL-M-A-042",
+      "number": 42,
+      "topic": "Science – Gas Laws",
+      "question_ml": "ചാൾസ് നിയമം ഗണിതശാസ്ത്രപരമായി ഇങ്ങനെ പ്രസ്താവിക്കാം",
+      "question_en": "Charle's law can be mathematically stated as",
+      "options": {
+        "A": "V₁/T₁ = V₂/T₂",
+        "B": "V₁T₁ = V₂T₂",
+        "C": "P₁V₁ = P₂P₂",
+        "D": "P₁/V₁ = P₂/V₂"
+      },
+      "options_en": {
+        "A": "V₁/T₁ = V₂/T₂",
+        "B": "V₁T₁ = V₂T₂",
+        "C": "P₁V₁ = P₂P₂",
+        "D": "P₁/V₁ = P₂/V₂"
+      },
+      "answer": "A",
+      "deleted": false,
+      "explanation": {
+        "en": "Charles's law: at constant pressure, the volume of a fixed mass of gas is directly proportional to its absolute (Kelvin) temperature. So V/T is constant, and V₁/T₁ = V₂/T₂.",
+        "ml": "ചാൾസ് നിയമം: മർദം സ്ഥിരമായിരിക്കുമ്പോൾ, നിശ്ചിത മാസ് വാതകത്തിന്റെ വ്യാപ്തം കേവല താപനിലയ്ക്ക് (കെൽവിൻ) നേർ അനുപാതത്തിലാണ്. അതിനാൽ V/T സ്ഥിരം; V₁/T₁ = V₂/T₂."
+      },
+      "facts": [
+        {
+          "en": "Boyle's law: P₁V₁ = P₂V₂ at constant temperature. Option C looks like a misprint of this.",
+          "ml": "ബോയിൽ നിയമം: താപനില സ്ഥിരമായിരിക്കുമ്പോൾ P₁V₁ = P₂V₂. ഓപ്ഷൻ C ഇതിന്റെ അച്ചടിപ്പിശകാണെന്ന് തോന്നുന്നു."
+        },
+        {
+          "en": "Gay-Lussac's law: P₁/T₁ = P₂/T₂ at constant volume.",
+          "ml": "ഗേ-ലുസാക് നിയമം: വ്യാപ്തം സ്ഥിരമായിരിക്കുമ്പോൾ P₁/T₁ = P₂/T₂."
+        }
+      ],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "174-2026-OL-M-A-043",
+      "number": 43,
+      "topic": "Science – Periodic Table",
+      "question_ml": "മൂലകങ്ങളുടെ ഗുണങ്ങളിൽ ആവർത്തന സ്വഭാവത്തിന് കാരണം",
+      "question_en": "The cause of periodicity in the properties of elements is due to",
+      "options": {
+        "A": "അവയുടെ ആറ്റങ്ങളുടെ ബാഹ്യ ഇലക്ട്രോൺ വിന്യാസങ്ങളിൽ സമാനമായവ കൃത്യമായ ഇടവേളകളിൽ ആവർത്തിക്കുന്നത്",
+        "B": "അവയുടെ ആറ്റങ്ങളുടെ ബാഹ്യ ഇലക്ട്രോൺ വിന്യാസത്തിൽ സമാനമല്ലാത്തവയുടെ ആവർത്തനം കൃത്യമായ ഇടവേളകളിൽ സംഭവിക്കുന്നു",
+        "C": "തുല്യ എണ്ണം കോർ ഇലക്ട്രോണുകൾ കൃത്യമായ ഇടവേളകളിൽ ആവർത്തിച്ചു വരുന്നത്",
+        "D": "തുല്യ എണ്ണം ന്യൂട്രോണുകൾ കൃത്യമായ ഇടവേളകളിൽ ആവർത്തിച്ചുണ്ടാകുന്നത്"
+      },
+      "options_en": {
+        "A": "recurrence of similar outer electronic configurations of their atoms at regular intervals",
+        "B": "repetition of non similar outer electronic configuration of their atoms at regular intervals",
+        "C": "recurrence of similar number of core electrons at regular intervals",
+        "D": "recurrence of similar number of neutrons at regular intervals"
+      },
+      "answer": "A",
+      "deleted": false,
+      "explanation": {
+        "en": "Chemical properties depend mainly on the outermost electrons. When elements are arranged by atomic number, similar outer electron arrangements come back at regular intervals, so similar properties come back too.",
+        "ml": "രാസഗുണങ്ങൾ പ്രധാനമായും ബാഹ്യതമ ഇലക്ട്രോണുകളെ ആശ്രയിച്ചിരിക്കുന്നു. ആറ്റോമിക സംഖ്യയുടെ ക്രമത്തിൽ മൂലകങ്ങളെ നിരത്തുമ്പോൾ സമാനമായ ബാഹ്യ ഇലക്ട്രോൺ വിന്യാസം കൃത്യമായ ഇടവേളകളിൽ ആവർത്തിക്കുന്നു; അതിനാൽ ഗുണങ്ങളും ആവർത്തിക്കുന്നു."
+      },
+      "facts": [
+        {
+          "en": "Elements in the same group have the same number of outer electrons. For example, the alkali metals have one.",
+          "ml": "ഒരേ ഗ്രൂപ്പിലെ മൂലകങ്ങൾക്ക് ഒരേ എണ്ണം ബാഹ്യ ഇലക്ട്രോണുകളാണ്. ഉദാ: ആൽക്കലി ലോഹങ്ങൾക്ക് ഒന്ന്."
+        },
+        {
+          "en": "Moseley's modern periodic law is based on atomic number. Mendeleev's was based on atomic mass.",
+          "ml": "മോസ്‌ലിയുടെ ആധുനിക ആവർത്തന നിയമം ആറ്റോമിക സംഖ്യയെയും മെൻഡലീഫിന്റേത് ആറ്റോമിക മാസിനെയും അടിസ്ഥാനമാക്കിയാണ്."
+        }
+      ],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "174-2026-OL-M-A-044",
+      "number": 44,
+      "topic": "Science – Acids and Bases",
+      "question_ml": "CH₃COOH + H₂O ⇌ H₃O⁺ + CH₃COO⁻ എന്ന രാസപ്രവർത്തനത്തിൽ ഏതാണ് സംയുഗ്മ അമ്ല-ക്ഷാര ജോഡി ഏതാണ്?",
+      "question_en": "In the reaction CH₃COOH + H₂O ⇌ H₃O⁺ + CH₃COO⁻ which is the conjugate acid-base pair?",
+      "options": {
+        "A": "CH₃COOH – H₃O⁺",
+        "B": "CH₃COOH – CH₃COO⁻",
+        "C": "CH₃COO⁻ – H₃O⁺",
+        "D": "CH₃COOH – H₂O"
+      },
+      "options_en": {
+        "A": "CH₃COOH – H₃O⁺",
+        "B": "CH₃COOH – CH₃COO⁻",
+        "C": "CH₃COO⁻ – H₃O⁺",
+        "D": "CH₃COOH – H₂O"
+      },
+      "answer": "B",
+      "deleted": false,
+      "explanation": {
+        "en": "A conjugate acid-base pair differs by just one proton (H⁺). CH₃COOH gives away one H⁺ and becomes CH₃COO⁻, so they are a pair.",
+        "ml": "ഒരു പ്രോട്ടോണിന്റെ (H⁺) മാത്രം വ്യത്യാസമുള്ളതാണ് സംയുഗ്മ അമ്ല-ക്ഷാര ജോഡി. CH₃COOH ഒരു H⁺ നൽകി CH₃COO⁻ ആകുന്നു; അതിനാൽ ഇവ ജോഡിയാണ്."
+      },
+      "facts": [
+        {
+          "en": "The other pair in this reaction is H₃O⁺ (acid) – H₂O (base).",
+          "ml": "ഈ പ്രവർത്തനത്തിലെ മറ്റേ ജോഡി H₃O⁺ (അമ്ലം) – H₂O (ക്ഷാരം) ആണ്."
+        },
+        {
+          "en": "This is the Brønsted–Lowry idea: an acid gives a proton and a base accepts one.",
+          "ml": "ഇത് ബ്രോൺസ്റ്റഡ്–ലൗറി ആശയമാണ്: അമ്ലം പ്രോട്ടോൺ നൽകുന്നു, ക്ഷാരം സ്വീകരിക്കുന്നു."
+        }
+      ],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "174-2026-OL-M-A-045",
+      "number": 45,
+      "topic": "Current Affairs – World",
+      "question_ml": "ഹോർമുസ് കടലിടുക്ക് അടുത്തിടെ വാർത്തകളിൽ ഇടം നേടിയത് ഇതുമായി ബന്ധപ്പെട്ട ആശങ്കകൾ മൂലമാണ്",
+      "question_en": "The strait of Hormuz was recently in news due to concerns related to",
+      "options": {
+        "A": "തീവ്രവാദം",
+        "B": "ടൂറിസം",
+        "C": "പുരാവസ്തുശാസ്ത്രം",
+        "D": "ആഗോള ഊർജ്ജ വിതരണം"
+      },
+      "options_en": {
+        "A": "Terrorism",
+        "B": "Tourism",
+        "C": "Archaeology",
+        "D": "Global Energy supply"
+      },
+      "answer": "D",
+      "deleted": false,
+      "explanation": {
+        "en": "A large part of the world's oil and natural gas trade passes through the Strait of Hormuz. The war involving Iran that began on 28 February 2026 disrupted shipping there and badly hit global energy supply.",
+        "ml": "ലോകത്തെ എണ്ണ, പ്രകൃതിവാതക വ്യാപാരത്തിന്റെ വലിയൊരു ഭാഗം ഹോർമുസ് കടലിടുക്കിലൂടെയാണ്. 2026 ഫെബ്രുവരി 28-ന് തുടങ്ങിയ, ഇറാൻ ഉൾപ്പെട്ട യുദ്ധം ഇവിടത്തെ കപ്പൽഗതാഗതം തടസ്സപ്പെടുത്തി; ഇത് ആഗോള ഊർജ വിതരണത്തെ സാരമായി ബാധിച്ചു."
+      },
+      "facts": [
+        {
+          "en": "The strait joins the Persian Gulf with the Gulf of Oman.",
+          "ml": "പേർഷ്യൻ ഉൾക്കടലിനെ ഒമാൻ ഉൾക്കടലുമായി ബന്ധിപ്പിക്കുന്ന കടലിടുക്കാണിത്."
+        },
+        {
+          "en": "Iran lies to its north. Oman (Musandam) and the UAE lie to its south.",
+          "ml": "വടക്ക് ഇറാൻ; തെക്ക് ഒമാൻ (മുസന്ദം), യുഎഇ."
+        }
+      ],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "174-2026-OL-M-A-046",
+      "number": 46,
+      "topic": "World History – Arts",
+      "question_ml": "\"സെവൻ ആർട്സ്\" എന്ന ചരിത്രപരമായ വർഗ്ഗീകരണത്തിൽ താഴെപ്പറയുന്നവയിൽ ഏതാണ് ഉൾപ്പെടുത്തിയിട്ടില്ലാത്തത്?",
+      "question_en": "Which of the following is not included in the historical classification of \"Seven Arts\"?",
+      "options": {
+        "A": "തിയേറ്റർ",
+        "B": "പെയിൻറിംഗ്",
+        "C": "ജ്യോതിശാസ്ത്രം",
+        "D": "സാഹിത്യം"
+      },
+      "options_en": {
+        "A": "Theater",
+        "B": "Painting",
+        "C": "Astronomy",
+        "D": "Literature"
+      },
+      "answer": "C",
+      "deleted": false,
+      "explanation": {
+        "en": "PSC's key is Astronomy, because it is a science and not one of the fine arts. Theatre, painting and literature are usually listed among the arts. Needs checking: the medieval 'seven liberal arts' did include astronomy, and left out the other three options. So the key holds only if 'Seven Arts' means the fine arts.",
+        "ml": "PSC ഉത്തരം ജ്യോതിശാസ്ത്രം ആണ്; കാരണം അത് ശാസ്ത്രമാണ്, സുകുമാരകലയല്ല. നാടകം, ചിത്രകല, സാഹിത്യം എന്നിവ സാധാരണയായി കലകളിൽ ഉൾപ്പെടുത്തുന്നു. പരിശോധന വേണം: മധ്യകാലത്തെ 'ഏഴ് ലിബറൽ കലകളിൽ' (seven liberal arts) ജ്യോതിശാസ്ത്രം ഉണ്ടായിരുന്നു; മറ്റു മൂന്ന് ഓപ്ഷനുകളും ഇല്ലായിരുന്നു. അതിനാൽ 'സെവൻ ആർട്സ്' എന്നാൽ സുകുമാരകലകൾ എന്ന അർത്ഥത്തിലേ ഉത്തരസൂചിക ശരിയാകൂ."
+      },
+      "facts": [
+        {
+          "en": "Seven liberal arts: grammar, logic, rhetoric, arithmetic, geometry, music and astronomy.",
+          "ml": "ഏഴ് ലിബറൽ കലകൾ: വ്യാകരണം, തർക്കശാസ്ത്രം, പ്രസംഗകല, അങ്കഗണിതം, ജ്യാമിതി, സംഗീതം, ജ്യോതിശാസ്ത്രം."
+        },
+        {
+          "en": "Cinema is called the 'seventh art', a name given by Ricciotto Canudo. His other six were architecture, sculpture, painting, music, poetry and dance.",
+          "ml": "സിനിമയെ 'ഏഴാമത്തെ കല' എന്ന് വിളിച്ചത് റിച്ചിയോട്ടോ കനൂഡോ. മറ്റ് ആറെണ്ണം: വാസ്തുവിദ്യ, ശിൽപകല, ചിത്രകല, സംഗീതം, കവിത, നൃത്തം."
+        }
+      ],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "needs_check",
+      "attention": {
+        "en": "PSC's final key is Astronomy (C), which is right if \"Seven Arts\" means the fine arts. But the medieval \"seven liberal arts\" did include astronomy and left out the other three options.",
+        "ml": "PSC-യുടെ അന്തിമ ഉത്തരസൂചിക ജ്യോതിശാസ്ത്രം (C) ആണ്; ‘സെവൻ ആർട്സ്’ എന്നത് സുകുമാരകലകളാണെങ്കിൽ ഇത് ശരിയാണ്. എന്നാൽ മധ്യകാലത്തെ ‘seven liberal arts’-ൽ ജ്യോതിശാസ്ത്രം ഉൾപ്പെട്ടിരുന്നു; മറ്റ് മൂന്ന് ഓപ്ഷനുകൾ ഉൾപ്പെട്ടിരുന്നില്ല."
+      }
+    },
+    {
+      "id": "174-2026-OL-M-A-047",
+      "number": 47,
+      "topic": "World History – Greek Literature",
+      "question_ml": "\"ഈഡിപ്പസ് റെക്സ്\" എന്ന ഗ്രീക്ക് ദുരന്തം എഴുതിയത് ആരാണ്?",
+      "question_en": "Who wrote the Greek tragedy \"Oedipus Rex\"?",
+      "options": {
+        "A": "ജോൺ മിൽട്ടൺ",
+        "B": "സോഫോക്കിൾസ്",
+        "C": "ചാൾസ് ഡിക്കൻസ്",
+        "D": "മാർക്ക് ട്വെയിൻ"
+      },
+      "options_en": {
+        "A": "John Milton",
+        "B": "Sophocles",
+        "C": "Charles Dickens",
+        "D": "Mark Twain"
+      },
+      "answer": "B",
+      "deleted": false,
+      "explanation": {
+        "en": "'Oedipus Rex' (Oedipus the King) was written by the ancient Greek dramatist Sophocles.",
+        "ml": "പുരാതന ഗ്രീക്ക് നാടകകൃത്തായ സോഫോക്കിൾസാണ് 'ഈഡിപ്പസ് റെക്സ്' എഴുതിയത്."
+      },
+      "facts": [
+        {
+          "en": "Sophocles also wrote 'Antigone'. Aeschylus and Euripides were the other great Greek tragedians.",
+          "ml": "'ആന്റിഗണി'യും സോഫോക്കിൾസിന്റെ കൃതിയാണ്. ഈസ്കിലസ്, യൂറിപ്പിഡിസ് എന്നിവരാണ് മറ്റു പ്രമുഖ ഗ്രീക്ക് ദുരന്തനാടകകൃത്തുക്കൾ."
+        },
+        {
+          "en": "John Milton: 'Paradise Lost'.",
+          "ml": "ജോൺ മിൽട്ടൺ: 'പാരഡൈസ് ലോസ്റ്റ്'."
+        },
+        {
+          "en": "Charles Dickens: 'Oliver Twist', 'David Copperfield'.",
+          "ml": "ചാൾസ് ഡിക്കൻസ്: 'ഒലിവർ ട്വിസ്റ്റ്', 'ഡേവിഡ് കോപ്പർഫീൽഡ്'."
+        },
+        {
+          "en": "Mark Twain: 'The Adventures of Tom Sawyer'.",
+          "ml": "മാർക്ക് ട്വെയിൻ: 'ദി അഡ്വഞ്ചേഴ്സ് ഓഫ് ടോം സോയർ'."
+        }
+      ],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "174-2026-OL-M-A-048",
+      "number": 48,
+      "topic": "Sports – Badminton",
+      "question_ml": "ഒരു ഷട്ടിൽ കോക്കിലെ ഫെതറുകളുടെ എണ്ണം",
+      "question_en": "The number of feathers in a shuttle cock?",
+      "options": {
+        "A": "16",
+        "B": "18",
+        "C": "14",
+        "D": "20"
+      },
+      "options_en": {
+        "A": "16",
+        "B": "18",
+        "C": "14",
+        "D": "20"
+      },
+      "answer": "A",
+      "deleted": false,
+      "explanation": {
+        "en": "A feather shuttlecock used in badminton has 16 feathers fixed in a cork base.",
+        "ml": "ബാഡ്മിന്റണിലെ തൂവൽ ഷട്ടിൽകോക്കിൽ കോർക്ക് അടിത്തറയിൽ ഉറപ്പിച്ച 16 തൂവലുകളുണ്ട്."
+      },
+      "facts": [
+        {
+          "en": "A badminton game is played to 21 points, best of three games.",
+          "ml": "ബാഡ്മിന്റണിൽ ഒരു ഗെയിം 21 പോയിന്റിനാണ്; മൂന്ന് ഗെയിമിൽ രണ്ടെണ്ണം ജയിക്കുന്നയാൾ വിജയി."
+        },
+        {
+          "en": "The Thomas Cup (men) and Uber Cup (women) are badminton trophies.",
+          "ml": "തോമസ് കപ്പ് (പുരുഷന്മാർ), യൂബർ കപ്പ് (വനിതകൾ) എന്നിവ ബാഡ്മിന്റൺ ട്രോഫികളാണ്."
+        }
+      ],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "174-2026-OL-M-A-049",
+      "number": 49,
+      "topic": "Kerala Culture – Percussion",
+      "question_ml": "കേരളത്തിലെ പരമ്പരാഗത താളവാദ്യ മേളം ഏതാണ്?",
+      "question_en": "Which is the Traditional Percussion ensemble of Kerala?",
+      "options": {
+        "A": "തബല",
+        "B": "ചെണ്ടമേളം",
+        "C": "ധോൾ",
+        "D": "മൃദംഗം"
+      },
+      "options_en": {
+        "A": "Thabala",
+        "B": "Chenda Melam",
+        "C": "Dhol",
+        "D": "Mridangam"
+      },
+      "answer": "B",
+      "deleted": false,
+      "explanation": {
+        "en": "Chenda Melam is Kerala's traditional percussion ensemble, played at temple festivals. The other three options are single instruments, not ensembles.",
+        "ml": "ഉത്സവങ്ങളിൽ അവതരിപ്പിക്കുന്ന കേരളത്തിന്റെ പരമ്പരാഗത താളവാദ്യ മേളമാണ് ചെണ്ടമേളം. മറ്റു മൂന്നും ഒറ്റ വാദ്യോപകരണങ്ങളാണ്, മേളങ്ങളല്ല."
+      },
+      "facts": [
+        {
+          "en": "Panchari Melam and Pandi Melam are forms of chenda melam.",
+          "ml": "പഞ്ചാരിമേളവും പാണ്ടിമേളവും ചെണ്ടമേളത്തിന്റെ രൂപങ്ങളാണ്."
+        },
+        {
+          "en": "Ilanjithara Melam is a famous melam of Thrissur Pooram.",
+          "ml": "തൃശ്ശൂർ പൂരത്തിലെ പ്രസിദ്ധമായ മേളമാണ് ഇലഞ്ഞിത്തറ മേളം."
+        },
+        {
+          "en": "Tabla is used mainly in Hindustani music and mridangam in Carnatic music.",
+          "ml": "തബല പ്രധാനമായും ഹിന്ദുസ്ഥാനി സംഗീതത്തിലും മൃദംഗം കർണാടക സംഗീതത്തിലും ഉപയോഗിക്കുന്നു."
+        }
+      ],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "174-2026-OL-M-A-050",
+      "number": 50,
+      "topic": "Current Affairs – Office Holders",
+      "question_ml": "ആരാണ് കേരളത്തിലെ ചീഫ് ഇലക്ടറൽ ഓഫീസർ?",
+      "question_en": "Who is the Chief Electoral Officer of Kerala?",
+      "options": {
+        "A": "ഡോ. എ. കൗസിഗൻ",
+        "B": "ഡോ. രത്തൻ യു. കേൽക്കർ",
+        "C": "വി.ഭാസ്കരൻ",
+        "D": "ഗ്യാനേഷ് കുമാർ"
+      },
+      "options_en": {
+        "A": "Dr. A. Kowsigan",
+        "B": "Dr. Rathan U. Kelkar",
+        "C": "V. Bhaskaran",
+        "D": "Gyanesh Kumar"
+      },
+      "answer": "A",
+      "deleted": false,
+      "explanation": {
+        "en": "Dr. A. Kowsigan IAS was appointed Chief Electoral Officer of Kerala in May 2026 and held the post at the time of this exam by PSC's key.",
+        "ml": "2026 മേയിലാണ് ഡോ. എ. കൗസിഗൻ IAS-നെ കേരളത്തിലെ ചീഫ് ഇലക്ടറൽ ഓഫീസറായി നിയമിച്ചത്. PSC ഉത്തരസൂചിക പ്രകാരം പരീക്ഷാസമയത്തും അദ്ദേഹമാണ് ഈ പദവിയിൽ."
+      },
+      "facts": [
+        {
+          "en": "Dr. Rathan U. Kelkar held the post before him.",
+          "ml": "അദ്ദേഹത്തിന് മുമ്പ് ഡോ. രത്തൻ യു. കേൽക്കർ ആയിരുന്നു ഈ പദവിയിൽ."
+        },
+        {
+          "en": "V. Bhaskaran is a former State Election Commissioner of Kerala.",
+          "ml": "വി. ഭാസ്കരൻ കേരളത്തിന്റെ മുൻ സംസ്ഥാന തിരഞ്ഞെടുപ്പ് കമ്മീഷണറാണ്."
+        },
+        {
+          "en": "Gyanesh Kumar became Chief Election Commissioner of India in February 2025.",
+          "ml": "ഗ്യാനേഷ് കുമാർ 2025 ഫെബ്രുവരിയിൽ ഇന്ത്യയുടെ മുഖ്യ തിരഞ്ഞെടുപ്പ് കമ്മീഷണറായി."
+        },
+        {
+          "en": "The Chief Electoral Officer runs Lok Sabha and Assembly elections in the state. The State Election Commission runs local body elections.",
+          "ml": "സംസ്ഥാനത്തെ ലോക്സഭാ, നിയമസഭാ തിരഞ്ഞെടുപ്പുകളുടെ ചുമതല ചീഫ് ഇലക്ടറൽ ഓഫീസർക്കാണ്; തദ്ദേശ തിരഞ്ഞെടുപ്പുകൾ സംസ്ഥാന തിരഞ്ഞെടുപ്പ് കമ്മീഷനാണ് നടത്തുന്നത്."
+        }
+      ],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "needs_check"
+    },
+    {
+      "id": "174-2026-OL-M-A-051",
+      "number": 51,
+      "topic": "Mathematics – Exponents",
+      "question_ml": "5^(x−3) . 3^(2x−8) = 225 ആണെങ്കിൽ x-ൻറെ വില",
+      "question_en": "If 5^(x−3) . 3^(2x−8) = 225 then value of x is",
+      "options": {
+        "A": "5",
+        "B": "4",
+        "C": "12",
+        "D": "10"
+      },
+      "options_en": {
+        "A": "5",
+        "B": "4",
+        "C": "12",
+        "D": "10"
+      },
+      "answer": "A",
+      "deleted": false,
+      "explanation": {
+        "en": "225 = 25 × 9 = 5² × 3². Comparing powers: x − 3 = 2 and 2x − 8 = 2. Both give x = 5.",
+        "ml": "225 = 25 × 9 = 5² × 3². കൃത്യങ്കങ്ങൾ താരതമ്യം ചെയ്താൽ x − 3 = 2, 2x − 8 = 2. രണ്ടിൽ നിന്നും x = 5."
+      },
+      "facts": [],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "174-2026-OL-M-A-052",
+      "number": 52,
+      "topic": "Mathematics – Time and Distance",
+      "question_ml": "ഒരാൾ തൻറെ വേഗതയുടെ 6/7 വേഗതയിൽ നടക്കുമ്പോൾ 25 മിനിറ്റ് വൈകി. അയാളുടെ പതിവ് സമയം",
+      "question_en": "Walking at 6/7 of his speed a man is 25 minutes late. His usual time is",
+      "options": {
+        "A": "1 1/2 മണിക്കൂർ",
+        "B": "1 6/7 മണിക്കൂർ",
+        "C": "2 1/2 മണിക്കൂർ",
+        "D": "1 1/7 മണിക്കൂർ"
+      },
+      "options_en": {
+        "A": "1 1/2 hrs",
+        "B": "1 6/7 hrs",
+        "C": "2 1/2 hrs",
+        "D": "1 1/7 hrs"
+      },
+      "answer": "C",
+      "deleted": false,
+      "explanation": {
+        "en": "Speed becomes 6/7, so time becomes 7/6 of the usual time T. Extra time = 7T/6 − T = T/6 = 25 minutes. T = 150 minutes = 2 1/2 hours.",
+        "ml": "വേഗത 6/7 ആകുമ്പോൾ സമയം പതിവ് സമയത്തിന്റെ (T) 7/6 ആകും. അധികസമയം = 7T/6 − T = T/6 = 25 മിനിറ്റ്. T = 150 മിനിറ്റ് = 2 1/2 മണിക്കൂർ."
+      },
+      "facts": [],
+      "memory_tip": {
+        "en": "If the speed is a/b of the usual speed, usual time = late time × a/(b − a). Here 25 × 6/1 = 150 minutes.",
+        "ml": "വേഗത പതിവിന്റെ a/b ആയാൽ പതിവ് സമയം = വൈകിയ സമയം × a/(b − a). ഇവിടെ 25 × 6/1 = 150 മിനിറ്റ്."
+      },
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "174-2026-OL-M-A-053",
+      "number": 53,
+      "topic": "Mathematics – Profit and Loss",
+      "question_ml": "ഗൗതം 2,080 രൂപയ്ക്ക് 20% നഷ്ടത്തിൽ ഒരു മൊബൈൽ വിറ്റു. 30% ലാഭം ലഭിക്കാൻ അയാൾ അത് എത്ര വിലയ്ക്ക് വിൽക്കണം",
+      "question_en": "Gautham sold a mobile at the cost of Rs. 2,080 at a loss of 20%. At what cost he has to sell it to get a profit of 30%.",
+      "options": {
+        "A": "3300",
+        "B": "2600",
+        "C": "3380",
+        "D": "2535"
+      },
+      "options_en": {
+        "A": "3300",
+        "B": "2600",
+        "C": "3380",
+        "D": "2535"
+      },
+      "answer": "C",
+      "deleted": false,
+      "explanation": {
+        "en": "A 20% loss means the selling price is 80% of the cost price. Cost price = 2080 × 100/80 = Rs. 2600. For 30% profit, selling price = 2600 × 130/100 = Rs. 3380.",
+        "ml": "20% നഷ്ടം എന്നാൽ വിറ്റവില വാങ്ങിയവിലയുടെ 80%. വാങ്ങിയവില = 2080 × 100/80 = 2600 രൂപ. 30% ലാഭത്തിന് വിൽക്കേണ്ട വില = 2600 × 130/100 = 3380 രൂപ."
+      },
+      "facts": [
+        {
+          "en": "2600 (option B) is the cost price, not the required selling price.",
+          "ml": "2600 (ഓപ്ഷൻ B) വാങ്ങിയ വിലയാണ്, വിൽക്കേണ്ട വിലയല്ല."
+        }
+      ],
+      "memory_tip": {
+        "en": "Shortcut: 2080 × 130/80 = 3380.",
+        "ml": "എളുപ്പവഴി: 2080 × 130/80 = 3380."
+      },
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "174-2026-OL-M-A-054",
+      "number": 54,
+      "topic": "Mathematics – Time and Work",
+      "question_ml": "7 മണിക്കൂർ ജോലി ചെയ്യുന്ന 30 പുരുഷന്മാർക്ക് 18 ദിവസം കൊണ്ട് ഒരു ജോലി ചെയ്യാൻ കഴിയുമെങ്കിൽ. 8 മണിക്കൂർ ജോലി ചെയ്യുന്ന 21 പുരുഷന്മാർ അതേ ജോലി പൂർത്തിയാക്കുന്നതിന് എത്ര ദിവസം വേണ്ടിവരും?",
+      "question_en": "If 30 men working 7 hours a day can do a piece of work in 18 days. In how many days will 21 men working 8 hours a day do the same piece of work.",
+      "options": {
+        "A": "21 ദിവസം",
+        "B": "22 1/2 ദിവസം",
+        "C": "21 1/8 ദിവസം",
+        "D": "21 1/2 ദിവസം"
+      },
+      "options_en": {
+        "A": "21 days",
+        "B": "22 1/2 days",
+        "C": "21 1/8 days",
+        "D": "21 1/2 days"
+      },
+      "answer": "B",
+      "deleted": false,
+      "explanation": {
+        "en": "The total work (men × hours × days) is the same: 30 × 7 × 18 = 21 × 8 × D. D = 3780/168 = 22.5 = 22 1/2 days.",
+        "ml": "ആകെ ജോലി (ആളുകൾ × മണിക്കൂർ × ദിവസം) തുല്യമാണ്: 30 × 7 × 18 = 21 × 8 × D. D = 3780/168 = 22.5 = 22 1/2 ദിവസം."
+      },
+      "facts": [],
+      "memory_tip": {
+        "en": "M₁ × H₁ × D₁ = M₂ × H₂ × D₂",
+        "ml": "M₁ × H₁ × D₁ = M₂ × H₂ × D₂"
+      },
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "174-2026-OL-M-A-055",
+      "number": 55,
+      "topic": "Mathematics – Mensuration",
+      "question_ml": "ഒരു റോംബസിൻറെ വിസ്തീർണ്ണം 24 സെ.മീ.² ഉം അതിൻറെ ഒരു വികർണം 8 സെ.മീ. ആണെങ്കിൽ ഉയരം കണ്ടെത്തുക.",
+      "question_en": "If the area of a rhombus is 24 cm² and one of its diagonal is 8 cm. Find its altitude.",
+      "options": {
+        "A": "9.6 സെ.മീ.",
+        "B": "5 സെ.മീ.",
+        "C": "6 സെ.മീ.",
+        "D": "4.8 സെ.മീ."
+      },
+      "options_en": {
+        "A": "9.6 cm",
+        "B": "5 cm",
+        "C": "6 cm",
+        "D": "4.8 cm"
+      },
+      "answer": "D",
+      "deleted": false,
+      "explanation": {
+        "en": "Area = ½ × d₁ × d₂, so 24 = ½ × 8 × d₂ and d₂ = 6 cm. The half diagonals 4 and 3 form a right triangle with the side: side = √(4² + 3²) = 5 cm. Area = side × altitude, so altitude = 24/5 = 4.8 cm.",
+        "ml": "വിസ്തീർണ്ണം = ½ × d₁ × d₂. 24 = ½ × 8 × d₂, അതിനാൽ d₂ = 6 സെ.മീ. വികർണങ്ങളുടെ പകുതികളായ 4, 3 എന്നിവയും വശവും ചേർന്ന് മട്ടത്രികോണമാകുന്നു: വശം = √(4² + 3²) = 5 സെ.മീ. വിസ്തീർണ്ണം = വശം × ഉയരം, അതിനാൽ ഉയരം = 24/5 = 4.8 സെ.മീ."
+      },
+      "facts": [
+        {
+          "en": "6 cm is the other diagonal and 5 cm is the side of the rhombus.",
+          "ml": "6 സെ.മീ. രണ്ടാമത്തെ വികർണവും 5 സെ.മീ. റോംബസിന്റെ വശവുമാണ്."
+        },
+        {
+          "en": "The diagonals of a rhombus bisect each other at right angles.",
+          "ml": "റോംബസിന്റെ വികർണങ്ങൾ പരസ്പരം ലംബമായി സമഭാഗം ചെയ്യുന്നു."
+        }
+      ],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "174-2026-OL-M-A-056",
+      "number": 56,
+      "topic": "Reasoning – Number Series",
+      "question_ml": "പരമ്പരയിലെ അടുത്ത നമ്പർ തിരിച്ചറിയുക.\n3, 10, 29, 66, ____",
+      "question_en": "Identify the next number in the series.\n3, 10, 29, 66, ____",
+      "options": {
+        "A": "125",
+        "B": "127",
+        "C": "108",
+        "D": "98"
+      },
+      "options_en": {
+        "A": "125",
+        "B": "127",
+        "C": "108",
+        "D": "98"
+      },
+      "answer": "B",
+      "deleted": false,
+      "explanation": {
+        "en": "Each term is n³ + 2: 1³ + 2 = 3, 2³ + 2 = 10, 3³ + 2 = 29, 4³ + 2 = 66. Next: 5³ + 2 = 127.",
+        "ml": "ഓരോ പദവും n³ + 2 ആണ്: 1³ + 2 = 3, 2³ + 2 = 10, 3³ + 2 = 29, 4³ + 2 = 66. അടുത്തത് 5³ + 2 = 127."
+      },
+      "facts": [],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "174-2026-OL-M-A-057",
+      "number": 57,
+      "topic": "Reasoning – Letter Analogy",
+      "question_ml": "LJH : KKI :: CIA : ?",
+      "question_en": "LJH : KKI :: CIA : ?",
+      "options": {
+        "A": "BBZ",
+        "B": "BJZ",
+        "C": "BJB",
+        "D": "BHB"
+      },
+      "options_en": {
+        "A": "BBZ",
+        "B": "BJZ",
+        "C": "BJB",
+        "D": "BHB"
+      },
+      "answer": "C",
+      "deleted": false,
+      "explanation": {
+        "en": "The letters move −1, +1, +1: L→K, J→K, H→I. In the same way C→B, I→J, A→B, giving BJB.",
+        "ml": "അക്ഷരങ്ങൾ −1, +1, +1 എന്ന ക്രമത്തിൽ മാറുന്നു: L→K, J→K, H→I. അതുപോലെ C→B, I→J, A→B; ഉത്തരം BJB."
+      },
+      "facts": [],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "174-2026-OL-M-A-058",
+      "number": 58,
+      "topic": "Reasoning – Coding and Decoding",
+      "question_ml": "ഒരു കോഡ് ഭാഷയിൽ AT = 33 ഉം AN = 39 ഉം ആണെങ്കിൽ NET =",
+      "question_en": "If in certain code language AT = 33 and AN = 39 then NET = ?",
+      "options": {
+        "A": "42",
+        "B": "39",
+        "C": "93",
+        "D": "95"
+      },
+      "options_en": {
+        "A": "42",
+        "B": "39",
+        "C": "93",
+        "D": "95"
+      },
+      "answer": "A",
+      "deleted": false,
+      "explanation": {
+        "en": "Letters are numbered in reverse order (A = 26, B = 25, … Z = 1) and added. AT = 26 + 7 = 33; AN = 26 + 13 = 39. NET = 13 + 22 + 7 = 42.",
+        "ml": "അക്ഷരങ്ങൾക്ക് വിപരീത ക്രമത്തിൽ സംഖ്യ നൽകി (A = 26, B = 25, … Z = 1) കൂട്ടുന്നു. AT = 26 + 7 = 33; AN = 26 + 13 = 39. NET = 13 + 22 + 7 = 42."
+      },
+      "facts": [
+        {
+          "en": "With normal numbering (A = 1), NET = 14 + 5 + 20 = 39, which is the trap in option B.",
+          "ml": "സാധാരണ ക്രമത്തിൽ (A = 1) NET = 14 + 5 + 20 = 39; ഓപ്ഷൻ B ഈ കെണിയാണ്."
+        }
+      ],
+      "memory_tip": {
+        "en": "Reverse position = 27 − normal position.",
+        "ml": "വിപരീത സ്ഥാനം = 27 − സാധാരണ സ്ഥാനം."
+      },
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "174-2026-OL-M-A-059",
+      "number": 59,
+      "topic": "Reasoning – Calendar",
+      "question_ml": "നാളെ കഴിഞ്ഞുള്ള ദിവസം ക്രിസ്മസ് ദിനമായിരിക്കും. ഇന്ന് തിങ്കളാഴ്ചയാണെങ്കിൽ പുതുവത്സര ദിനം ഏത് ദിവസമായിരിക്കും?",
+      "question_en": "A day after tomorrow will be X'mas day. What will be the day on New Year day if today is Monday.",
+      "options": {
+        "A": "തിങ്കളാഴ്ച",
+        "B": "ഞായറാഴ്ച",
+        "C": "ചൊവ്വാഴ്ച",
+        "D": "ബുധനാഴ്ച"
+      },
+      "options_en": {
+        "A": "Monday",
+        "B": "Sunday",
+        "C": "Tuesday",
+        "D": "Wednesday"
+      },
+      "answer": "D",
+      "deleted": false,
+      "explanation": {
+        "en": "Today is Monday, so the day after tomorrow, December 25, is Wednesday. January 1 is exactly 7 days after December 25, so it is also a Wednesday.",
+        "ml": "ഇന്ന് തിങ്കൾ; നാളെ കഴിഞ്ഞുള്ള ദിവസം (ഡിസംബർ 25) ബുധൻ. ഡിസംബർ 25 കഴിഞ്ഞ് കൃത്യം 7 ദിവസമാകുമ്പോഴാണ് ജനുവരി 1; അതിനാൽ അതും ബുധനാഴ്ച."
+      },
+      "facts": [],
+      "memory_tip": {
+        "en": "Christmas and the New Year Day that follows it always fall on the same day of the week.",
+        "ml": "ക്രിസ്മസും തൊട്ടടുത്ത പുതുവത്സര ദിനവും എപ്പോഴും ആഴ്ചയിലെ ഒരേ ദിവസമായിരിക്കും."
+      },
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "174-2026-OL-M-A-060",
+      "number": 60,
+      "topic": "Reasoning – Clock",
+      "question_ml": "സമയം 7: 20 ആകുമ്പോൾ ഒരു ക്ലോക്കിൻറെ മിനിറ്റ് സൂചിക്കും മണിക്കൂർ സൂചിക്കും ഇടയിലുള്ള കോൺ കണ്ടെത്തുക.",
+      "question_en": "Find the angle between minutes hand and hour hand of a clock when time is 7 : 20.",
+      "options": {
+        "A": "110°",
+        "B": "105°",
+        "C": "103°",
+        "D": "100°"
+      },
+      "options_en": {
+        "A": "110°",
+        "B": "105°",
+        "C": "103°",
+        "D": "100°"
+      },
+      "answer": "D",
+      "deleted": false,
+      "explanation": {
+        "en": "Hour hand at 7:20 = 7 × 30° + 20 × ½° = 220°. Minute hand = 20 × 6° = 120°. Angle = 220° − 120° = 100°.",
+        "ml": "7:20-ന് മണിക്കൂർ സൂചി = 7 × 30° + 20 × ½° = 220°. മിനിറ്റ് സൂചി = 20 × 6° = 120°. കോൺ = 220° − 120° = 100°."
+      },
+      "facts": [],
+      "memory_tip": {
+        "en": "Angle = |30H − 5.5M| = |210 − 110| = 100°.",
+        "ml": "കോൺ = |30H − 5.5M| = |210 − 110| = 100°."
+      },
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "174-2026-OL-M-A-061",
+      "number": 61,
+      "topic": "English Grammar – Subject-Verb Agreement",
+      "question_ml": "Fill in with the correct verb :\nEach of the boys __________ going to get a prize.",
+      "options": {
+        "A": "Are",
+        "B": "Is",
+        "C": "May",
+        "D": "Has"
+      },
+      "answer": "B",
+      "deleted": false,
+      "explanation": {
+        "en": "'Each of' + plural noun takes a singular verb, because the real subject is 'each'. So: Each of the boys is going to get a prize.",
+        "ml": "'Each of' + ബഹുവചന നാമം വന്നാൽ ഏകവചന ക്രിയ ഉപയോഗിക്കണം; കാരണം യഥാർത്ഥ കർത്താവ് 'each' ആണ്. Each of the boys is going to get a prize."
+      },
+      "facts": [
+        {
+          "en": "'Has' is singular but cannot be followed by 'going' here; 'has been going' would be needed.",
+          "ml": "'Has' ഏകവചനമാണെങ്കിലും ഇവിടെ അതിനു ശേഷം നേരിട്ട് 'going' വരില്ല; 'has been going' എന്നു വേണം."
+        },
+        {
+          "en": "'May' must be followed by the base form of the verb: 'may go'.",
+          "ml": "'May'-ക്കു ശേഷം ക്രിയയുടെ മൂലരൂപം വരണം: 'may go'."
+        }
+      ],
+      "memory_tip": {
+        "en": "Each, every, either, neither and one of take a singular verb.",
+        "ml": "Each, every, either, neither, one of എന്നിവയ്ക്ക് ഏകവചന ക്രിയ."
+      },
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "174-2026-OL-M-A-062",
+      "number": 62,
+      "topic": "English Grammar – Question Tags",
+      "question_ml": "Supply the suitable question tag :\nThis house was painted last month, _______?",
+      "options": {
+        "A": "Isn't it",
+        "B": "Doesn't it?",
+        "C": "Wasn't it",
+        "D": "Right?"
+      },
+      "answer": "C",
+      "deleted": false,
+      "explanation": {
+        "en": "The statement is positive and its auxiliary verb is 'was', so the tag is negative: wasn't it? 'This house' becomes 'it' in the tag.",
+        "ml": "പ്രസ്താവന പോസിറ്റീവും സഹായക്രിയ 'was'-ഉം ആയതിനാൽ ടാഗ് നെഗറ്റീവ്: wasn't it? 'This house' ടാഗിൽ 'it' ആകുന്നു."
+      },
+      "facts": [
+        {
+          "en": "'Isn't it' is used when the statement has 'is': This house is old, isn't it?",
+          "ml": "പ്രസ്താവനയിൽ 'is' വരുമ്പോൾ 'isn't it': This house is old, isn't it?"
+        },
+        {
+          "en": "'Doesn't it' goes with a simple present main verb: This house looks old, doesn't it?",
+          "ml": "Simple present ക്രിയയ്ക്കൊപ്പം 'doesn't it': This house looks old, doesn't it?"
+        }
+      ],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "174-2026-OL-M-A-063",
+      "number": 63,
+      "topic": "English Grammar – Tenses",
+      "question_ml": "Choose the correct form of the verb :\nI ______ (see) Malathi Yesterday.",
+      "options": {
+        "A": "Saw",
+        "B": "Will see",
+        "C": "Have seen",
+        "D": "Seen"
+      },
+      "answer": "A",
+      "deleted": false,
+      "explanation": {
+        "en": "'Yesterday' is a finished past time, so the simple past is used: I saw Malathi yesterday.",
+        "ml": "'Yesterday' കഴിഞ്ഞുപോയ നിശ്ചിത സമയമായതിനാൽ simple past ഉപയോഗിക്കണം: I saw Malathi yesterday."
+      },
+      "facts": [
+        {
+          "en": "The present perfect ('have seen') is not used with finished past time words such as yesterday, last week or in 2020.",
+          "ml": "Yesterday, last week, in 2020 തുടങ്ങിയ കഴിഞ്ഞ സമയ സൂചനകൾക്കൊപ്പം present perfect ('have seen') ഉപയോഗിക്കില്ല."
+        },
+        {
+          "en": "see – saw – seen. The past participle 'seen' needs a helping verb such as have or was.",
+          "ml": "see – saw – seen. 'Seen' എന്ന past participle-ന് have, was പോലുള്ള സഹായക്രിയ വേണം."
+        }
+      ],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "174-2026-OL-M-A-064",
+      "number": 64,
+      "topic": "English Grammar – Conditional Clauses",
+      "question_ml": "Fill up with the suitable form of the verb :\nIf they offer me the job, I _______ accept it.",
+      "options": {
+        "A": "Would",
+        "B": "Will",
+        "C": "Will have",
+        "D": "Would have"
+      },
+      "answer": "B",
+      "deleted": false,
+      "explanation": {
+        "en": "The if-clause is in the simple present ('offer'), so this is the first conditional: If + simple present, will + base verb.",
+        "ml": "If-clause-ൽ simple present ('offer') ആയതിനാൽ ഇത് first conditional: If + simple present, will + ക്രിയയുടെ മൂലരൂപം."
+      },
+      "facts": [
+        {
+          "en": "Second conditional: If they offered me the job, I would accept it.",
+          "ml": "Second conditional: If they offered me the job, I would accept it."
+        },
+        {
+          "en": "Third conditional: If they had offered me the job, I would have accepted it.",
+          "ml": "Third conditional: If they had offered me the job, I would have accepted it."
+        }
+      ],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "174-2026-OL-M-A-065",
+      "number": 65,
+      "topic": "English Grammar – Prepositions",
+      "question_ml": "Fill up with a suitable preposition :\nI thought he was my friend, but he spoke _________ me.",
+      "options": {
+        "A": "Of",
+        "B": "For",
+        "C": "On",
+        "D": "Against"
+      },
+      "answer": "D",
+      "deleted": false,
+      "explanation": {
+        "en": "'But' shows a contrast with friendship, so he opposed the speaker. 'Speak against someone' means to criticise or oppose that person.",
+        "ml": "'But' സൗഹൃദത്തിന് വിപരീതമായ കാര്യത്തെ സൂചിപ്പിക്കുന്നു. 'Speak against' എന്നാൽ ഒരാൾക്കെതിരെ സംസാരിക്കുക."
+      },
+      "facts": [
+        {
+          "en": "Speak for = to express the views of, or support, someone.",
+          "ml": "Speak for = ഒരാൾക്കുവേണ്ടി സംസാരിക്കുക."
+        },
+        {
+          "en": "Speak of = to mention or talk about. Speak on = to give a talk about a subject.",
+          "ml": "Speak of = പരാമർശിക്കുക. Speak on = ഒരു വിഷയത്തെക്കുറിച്ച് പ്രസംഗിക്കുക."
+        }
+      ],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "174-2026-OL-M-A-066",
+      "number": 66,
+      "topic": "English Vocabulary – Idioms and Phrases",
+      "question_ml": "The phrase ''a bolt from the blue'' means",
+      "options": {
+        "A": "A bolt of thunder",
+        "B": "An unexpected event",
+        "C": "A rare incident",
+        "D": "Unexpected rain"
+      },
+      "answer": "B",
+      "deleted": false,
+      "explanation": {
+        "en": "'A bolt from the blue' means something sudden and completely unexpected, like lightning from a clear blue sky.",
+        "ml": "'A bolt from the blue' എന്നാൽ തികച്ചും അപ്രതീക്ഷിതമായ സംഭവം; തെളിഞ്ഞ നീലാകാശത്തു നിന്ന് മിന്നൽ വരുന്നതുപോലെ."
+      },
+      "facts": [
+        {
+          "en": "For something rare, the idiom is 'once in a blue moon'.",
+          "ml": "അപൂർവമായി സംഭവിക്കുന്നതിന് 'once in a blue moon' എന്നാണ് ശൈലി."
+        },
+        {
+          "en": "'Out of the blue' also means unexpectedly.",
+          "ml": "'Out of the blue' എന്നതിനും അപ്രതീക്ഷിതമായി എന്നാണ് അർത്ഥം."
+        }
+      ],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "174-2026-OL-M-A-067",
+      "number": 67,
+      "topic": "English Vocabulary – Confusing Words",
+      "question_ml": "Choose the correct word to fill the blank :\nThe colour of your jeans should _________ your shirt.",
+      "options": {
+        "A": "Complement",
+        "B": "Compliment",
+        "C": "Complete",
+        "D": "Compete"
+      },
+      "answer": "A",
+      "deleted": false,
+      "explanation": {
+        "en": "'Complement' means to go well with something or make it look better. The colour of the jeans should go well with the shirt.",
+        "ml": "'Complement' എന്നാൽ മറ്റൊന്നുമായി നന്നായി ചേരുക, അതിനെ മെച്ചപ്പെടുത്തുക. ജീൻസിന്റെ നിറം ഷർട്ടിനു ചേരണം എന്നർത്ഥം."
+      },
+      "facts": [
+        {
+          "en": "Compliment = to praise; praise.",
+          "ml": "Compliment = അഭിനന്ദിക്കുക; അഭിനന്ദനം."
+        },
+        {
+          "en": "Complete = to finish. Compete = to take part in a contest.",
+          "ml": "Complete = പൂർത്തിയാക്കുക. Compete = മത്സരിക്കുക."
+        }
+      ],
+      "memory_tip": {
+        "en": "Complement has an e, like 'complete': it completes the look. Compliment has an i: 'I like praise'.",
+        "ml": "Complement-ൽ 'complete'-ലെ പോലെ e: ചേർന്ന് പൂർണമാക്കുന്നു. Compliment-ൽ i: 'I like praise'."
+      },
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "174-2026-OL-M-A-068",
+      "number": 68,
+      "topic": "English Vocabulary – Confusing Words",
+      "question_ml": "Take care of your belongings so that you won't _____ them.",
+      "options": {
+        "A": "Loose",
+        "B": "Lose",
+        "C": "Loss",
+        "D": "Lost"
+      },
+      "answer": "B",
+      "deleted": false,
+      "explanation": {
+        "en": "After 'won't' (will not) the base form of a verb is needed. 'Lose' is the verb meaning to no longer have something.",
+        "ml": "'Won't' (will not)-നു ശേഷം ക്രിയയുടെ മൂലരൂപം വേണം. 'Lose' (നഷ്ടപ്പെടുക) ആണ് ആ ക്രിയ."
+      },
+      "facts": [
+        {
+          "en": "Loose is usually an adjective: not tight (a loose shirt).",
+          "ml": "Loose സാധാരണ നാമവിശേഷണമാണ്: അയഞ്ഞ (a loose shirt)."
+        },
+        {
+          "en": "Loss is a noun. Lost is the past tense and past participle of lose.",
+          "ml": "Loss നാമമാണ്. Lost എന്നത് lose-ന്റെ past tense, past participle രൂപം."
+        }
+      ],
+      "memory_tip": {
+        "en": "Lose has lost one 'o'.",
+        "ml": "Lose-ന് ഒരു 'o' നഷ്ടപ്പെട്ടു എന്ന് ഓർക്കുക."
+      },
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "174-2026-OL-M-A-069",
+      "number": 69,
+      "topic": "English Vocabulary – One Word Substitution",
+      "question_ml": "One who helps someone to commit a crime is called :",
+      "options": {
+        "A": "Accompanist",
+        "B": "Acquaintance",
+        "C": "Convict",
+        "D": "Accomplice"
+      },
+      "answer": "D",
+      "deleted": false,
+      "explanation": {
+        "en": "An accomplice is a person who helps another to commit a crime.",
+        "ml": "കുറ്റകൃത്യം ചെയ്യാൻ മറ്റൊരാളെ സഹായിക്കുന്ന ആളാണ് accomplice (കൂട്ടുപ്രതി)."
+      },
+      "facts": [
+        {
+          "en": "Accompanist: one who plays a musical instrument to support a singer or another musician.",
+          "ml": "Accompanist: ഗായകനോ മറ്റൊരു സംഗീതജ്ഞനോ അകമ്പടിയായി വാദ്യം വായിക്കുന്നയാൾ."
+        },
+        {
+          "en": "Acquaintance: a person one knows slightly.",
+          "ml": "Acquaintance: അല്പം മാത്രം പരിചയമുള്ളയാൾ."
+        },
+        {
+          "en": "Convict: a person found guilty of a crime and serving a sentence.",
+          "ml": "Convict: കുറ്റക്കാരനെന്നു കണ്ടെത്തി ശിക്ഷ അനുഭവിക്കുന്നയാൾ."
+        }
+      ],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "174-2026-OL-M-A-070",
+      "number": 70,
+      "topic": "English Vocabulary – Antonyms",
+      "question_ml": "Choose the correct antonym for the underlined word :\nMy application was rejected.\n(Underlined word: rejected)",
+      "options": {
+        "A": "Returned",
+        "B": "Forwarded",
+        "C": "Accepted",
+        "D": "Expected"
+      },
+      "answer": "C",
+      "deleted": false,
+      "explanation": {
+        "en": "'Rejected' means refused or turned down. Its opposite is 'accepted'.",
+        "ml": "'Rejected' എന്നാൽ നിരസിച്ചു. വിപരീതം 'accepted' (സ്വീകരിച്ചു)."
+      },
+      "facts": [
+        {
+          "en": "Returned = sent back; forwarded = sent on to another person; expected = thought likely to happen.",
+          "ml": "Returned = തിരിച്ചയച്ചു; forwarded = മറ്റൊരാൾക്ക് അയച്ചുകൊടുത്തു; expected = പ്രതീക്ഷിച്ചു."
+        }
+      ],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "174-2026-OL-M-A-071",
+      "number": 71,
+      "topic": "Malayalam Vocabulary – പദാർത്ഥം",
+      "question_ml": "താഴെപ്പറയുന്നവയിൽ ശരിയായവ ഏതൊക്കെ?",
+      "statements": [
+        "1. ദാശരഥി - ദശരഥ പുത്രൻ",
+        "2. പിപഠിഷു - പഠിക്കാൻ ആഗ്രഹിക്കുന്നവൻ",
+        "3. പിപാസ - കുടിക്കാനുള്ള ആഗ്രഹം",
+        "4. വ്യാഴവട്ടം - ഇരുപതുവർഷം"
+      ],
+      "options": {
+        "A": "2, 3, 4 മാത്രം ശരി",
+        "B": "1, 2, 3 മാത്രം ശരി",
+        "C": "എല്ലാം ശരി",
+        "D": "1, 2 മാത്രം ശരി"
+      },
+      "answer": "B",
+      "deleted": false,
+      "explanation": {
+        "en": "Statements 1, 2 and 3 are right. Statement 4 is wrong: വ്യാഴവട്ടം is 12 years, not 20.",
+        "ml": "1, 2, 3 ശരിയാണ്. 4 തെറ്റാണ്: വ്യാഴവട്ടം എന്നാൽ പന്ത്രണ്ടു വർഷമാണ്, ഇരുപതു വർഷമല്ല."
+      },
+      "facts": [
+        {
+          "en": "വ്യാഴവട്ടം comes from Jupiter (വ്യാഴം), which takes about 12 years to go round the Sun once.",
+          "ml": "വ്യാഴം സൂര്യനെ ഒരു തവണ ചുറ്റാൻ ഏകദേശം 12 വർഷമെടുക്കും; അതിൽ നിന്നാണ് വ്യാഴവട്ടം എന്ന പദം."
+        },
+        {
+          "en": "ദാശരഥി (son of Dasharatha) usually refers to Sri Rama.",
+          "ml": "ദാശരഥി (ദശരഥപുത്രൻ) സാധാരണയായി ശ്രീരാമനെ കുറിക്കുന്നു."
+        },
+        {
+          "en": "പിപാസ also means thirst. One who wishes to drink is പിപാസു.",
+          "ml": "പിപാസ എന്നാൽ ദാഹം. കുടിക്കാൻ ആഗ്രഹിക്കുന്നവൻ പിപാസു."
+        }
+      ],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "174-2026-OL-M-A-072",
+      "number": 72,
+      "topic": "Malayalam Grammar – പദശുദ്ധി",
+      "question_ml": "താഴെപ്പറയുന്നതിൽ ശരിയല്ലാത്തത് ഏത്?",
+      "statements": [
+        "1. അച്ചുതൻ",
+        "2. ആസ്തിത്വം",
+        "3. ആജാനുബാഹു",
+        "4. കർക്കിടകം"
+      ],
+      "options": {
+        "A": "1, 2 മാത്രം",
+        "B": "1, 4 മാത്രം",
+        "C": "2, 3 മാത്രം",
+        "D": "3, 4 മാത്രം"
+      },
+      "answer": "B",
+      "deleted": false,
+      "explanation": {
+        "en": "PSC's key marks 1 and 4 as wrong. The correct forms are അച്യുതൻ and കർക്കടകം. Doubt: the usual spelling of the word in item 2 is അസ്തിത്വം (existence), so the printed ആസ്തിത്വം also looks wrong, and no option covers 1, 2 and 4.",
+        "ml": "PSC ഉത്തരസൂചിക പ്രകാരം 1, 4 എന്നിവയാണ് തെറ്റ്. ശരിയായ രൂപങ്ങൾ: അച്യുതൻ, കർക്കടകം. സംശയം: 2-ലെ പദത്തിന്റെ പ്രചാരത്തിലുള്ള ശരിരൂപം അസ്തിത്വം (നിലനിൽപ്പ്) ആണ്; അതിനാൽ അച്ചടിച്ച 'ആസ്തിത്വം' എന്നതും തെറ്റായി തോന്നുന്നു. 1, 2, 4 എന്ന ഓപ്ഷൻ ഇല്ല."
+      },
+      "facts": [
+        {
+          "en": "ആജാനുബാഹു is correct: one whose arms reach down to the knees (ജാനു = knee).",
+          "ml": "ആജാനുബാഹു ശരിയാണ്: കാൽമുട്ടുവരെ എത്തുന്ന കൈകളുള്ളവൻ (ജാനു = കാൽമുട്ട്)."
+        },
+        {
+          "en": "അച്യുതൻ = one who does not fall (Vishnu): അ + ച്യുതൻ.",
+          "ml": "അച്യുതൻ = ച്യുതിയില്ലാത്തവൻ (വിഷ്ണു): അ + ച്യുതൻ."
+        }
+      ],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "needs_check",
+      "attention": {
+        "en": "PSC's final key marks 1 and 4 as wrong (B). The printed ആസ്തിത്വം (2) also looks wrong, as the usual form is അസ്തിത്വം. No option has 1, 2 and 4.",
+        "ml": "PSC-യുടെ അന്തിമ ഉത്തരസൂചിക പ്രകാരം 1, 4 എന്നിവയാണ് തെറ്റ് (B). അച്ചടിച്ചിരിക്കുന്ന ആസ്തിത്വം (2) എന്നതും തെറ്റാണെന്ന് തോന്നുന്നു; സാധാരണ രൂപം അസ്തിത്വം എന്നാണ്. 1, 2, 4 ഒരുമിച്ചുള്ള ഓപ്ഷനില്ല."
+      }
+    },
+    {
+      "id": "174-2026-OL-M-A-073",
+      "number": 73,
+      "topic": "Malayalam – പരിഭാഷ",
+      "question_ml": "ശരിയായ പരിഭാഷ ഏത്?\n'Catch someone red handed'",
+      "options": {
+        "A": "വഴിവിട്ട് സഹായിക്കുക",
+        "B": "കയ്യോടെ പിടികൂടുക",
+        "C": "ഒഴുക്കിനൊപ്പം നീന്തുക",
+        "D": "അപായമണി മുഴക്കുക"
+      },
+      "answer": "B",
+      "deleted": false,
+      "explanation": {
+        "en": "'Catch someone red-handed' means to catch a person in the act of doing something wrong. The Malayalam expression is കയ്യോടെ പിടികൂടുക.",
+        "ml": "തെറ്റ് ചെയ്തുകൊണ്ടിരിക്കുമ്പോൾത്തന്നെ ഒരാളെ പിടികൂടുക എന്നാണ് 'catch someone red-handed' എന്നതിന്റെ അർത്ഥം. മലയാളത്തിൽ: കയ്യോടെ പിടികൂടുക."
+      },
+      "facts": [
+        {
+          "en": "ഒഴുക്കിനൊപ്പം നീന്തുക = swim with the tide / go with the flow.",
+          "ml": "ഒഴുക്കിനൊപ്പം നീന്തുക = swim with the tide / go with the flow."
+        },
+        {
+          "en": "അപായമണി മുഴക്കുക = sound the alarm.",
+          "ml": "അപായമണി മുഴക്കുക = sound the alarm."
+        }
+      ],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "174-2026-OL-M-A-074",
+      "number": 74,
+      "topic": "Malayalam Vocabulary – വിപരീതപദം",
+      "question_ml": "ശരിയായ ജോഡി ഏത്?",
+      "statements": [
+        "1. ആയം x വ്യയം; ശീതളം x ഉഷ്മളം",
+        "2. വക്രം x ഋജു; സ്ഥൂലം x സൂക്ഷ്മം",
+        "3. അലസം x ഉജ്ജ്വലം; സഹിതം x രഹിതം",
+        "4. അണിയം x അമരം; വൃദ്ധി x സിദ്ധി"
+      ],
+      "options": {
+        "A": "എല്ലാം ശരി",
+        "B": "1, 2, 3 ശരി",
+        "C": "1, 2 ശരി",
+        "D": "3, 4 ശരി"
+      },
+      "answer": "B",
+      "deleted": false,
+      "explanation": {
+        "en": "Set 4 is wrong because the opposite of വൃദ്ധി (growth) is ക്ഷയം (decline), not സിദ്ധി. PSC's key takes sets 1, 2 and 3 as right. Doubt: in set 3, the pair അലസം x ഉജ്ജ്വലം could not be confirmed in a reference; if it is not accepted, the answer would be 1, 2 (option C).",
+        "ml": "വൃദ്ധിയുടെ വിപരീതം ക്ഷയം ആണ്, സിദ്ധിയല്ല; അതിനാൽ 4 തെറ്റ്. PSC ഉത്തരസൂചിക 1, 2, 3 ശരിയായി കണക്കാക്കുന്നു. സംശയം: 3-ലെ 'അലസം x ഉജ്ജ്വലം' എന്ന ജോഡി ഒരു ആധികാരിക ഗ്രന്ഥത്തിൽ ഉറപ്പാക്കാനായില്ല; അത് അംഗീകരിച്ചില്ലെങ്കിൽ ഉത്തരം 1, 2 (ഓപ്ഷൻ C) ആകും."
+      },
+      "facts": [
+        {
+          "en": "ആയം (income) x വ്യയം (expense).",
+          "ml": "ആയം (വരവ്) x വ്യയം (ചെലവ്)."
+        },
+        {
+          "en": "വക്രം (crooked) x ഋജു (straight); സ്ഥൂലം (gross, large) x സൂക്ഷ്മം (fine, minute).",
+          "ml": "വക്രം (വളഞ്ഞത്) x ഋജു (നേരെയുള്ളത്); സ്ഥൂലം (വലുത്) x സൂക്ഷ്മം (വളരെ ചെറുത്)."
+        },
+        {
+          "en": "അണിയം is the front (prow) of a boat and അമരം is the back (stern), so that pair in set 4 is right.",
+          "ml": "അണിയം വള്ളത്തിന്റെ മുൻഭാഗവും അമരം പിൻഭാഗവുമാണ്; 4-ലെ ആ ജോഡി ശരിയാണ്."
+        }
+      ],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "needs_check"
+    },
+    {
+      "id": "174-2026-OL-M-A-075",
+      "number": 75,
+      "topic": "Malayalam Vocabulary – പര്യായപദം",
+      "question_ml": "അസ്ത്രത്തിൻറെ പര്യായമല്ലാത്തത് ഏത്?",
+      "options": {
+        "A": "സായകം",
+        "B": "ശരം",
+        "C": "ധനുസ്സ്",
+        "D": "ബാണം"
+      },
+      "answer": "C",
+      "deleted": false,
+      "explanation": {
+        "en": "ധനുസ്സ് means bow. സായകം, ശരം and ബാണം all mean arrow.",
+        "ml": "ധനുസ്സ് എന്നാൽ വില്ല്. സായകം, ശരം, ബാണം എന്നിവ അസ്ത്രത്തിന്റെ പര്യായങ്ങളാണ്."
+      },
+      "facts": [
+        {
+          "en": "Other words for bow: ചാപം, കോദണ്ഡം, കാർമുകം.",
+          "ml": "വില്ലിന്റെ മറ്റു പര്യായങ്ങൾ: ചാപം, കോദണ്ഡം, കാർമുകം."
+        },
+        {
+          "en": "Other words for arrow: വിശിഖം, ആശുഗം.",
+          "ml": "അസ്ത്രത്തിന്റെ മറ്റു പര്യായങ്ങൾ: വിശിഖം, ആശുഗം."
+        }
+      ],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "174-2026-OL-M-A-076",
+      "number": 76,
+      "topic": "Malayalam Grammar – വചനം",
+      "question_ml": "അലിംഗ ബഹുവചനം അല്ലാത്തത് ഏത്?",
+      "options": {
+        "A": "മനുഷ്യൻ",
+        "B": "കുട്ടികൾ",
+        "C": "സ്ത്രീകൾ",
+        "D": "ബന്ധുക്കൾ"
+      },
+      "answer": "C",
+      "deleted": false,
+      "explanation": {
+        "en": "സ്ത്രീകൾ refers only to females, so it is സലിംഗബഹുവചനം. അലിംഗബഹുവചനം covers both genders, as in കുട്ടികൾ and ബന്ധുക്കൾ. Note: option A is printed as മനുഷ്യൻ, which is singular and so is not an അലിംഗബഹുവചനം either; it is probably a misprint for മനുഷ്യർ.",
+        "ml": "സ്ത്രീകൾ എന്നത് സ്ത്രീകളെ മാത്രം കുറിക്കുന്നതിനാൽ സലിംഗബഹുവചനമാണ്. സ്ത്രീപുരുഷഭേദമില്ലാതെ ബഹുത്വം കാണിക്കുന്നതാണ് അലിംഗബഹുവചനം: കുട്ടികൾ, ബന്ധുക്കൾ. ശ്രദ്ധിക്കുക: ഓപ്ഷൻ A 'മനുഷ്യൻ' എന്ന് ഏകവചനമായാണ് അച്ചടിച്ചിരിക്കുന്നത്; അതും അലിംഗബഹുവചനമല്ല. 'മനുഷ്യർ' എന്നതിന്റെ അച്ചടിപ്പിശകാകാം."
+      },
+      "facts": [
+        {
+          "en": "സലിംഗബഹുവചനം keeps the gender: ബാലികമാർ, നടികൾ.",
+          "ml": "സലിംഗബഹുവചനത്തിൽ ലിംഗഭേദം വ്യക്തമാണ്: ബാലികമാർ, നടികൾ."
+        },
+        {
+          "en": "പൂജകബഹുവചനം uses a plural form to show respect to one person: സ്വാമികൾ.",
+          "ml": "ഒരാളോടുള്ള ആദരം കാണിക്കാൻ ബഹുവചനരൂപം ഉപയോഗിക്കുന്നത് പൂജകബഹുവചനം: സ്വാമികൾ."
+        }
+      ],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "needs_check",
+      "attention": {
+        "en": "PSC's final key is സ്ത്രീകൾ (C). Option A is printed as മനുഷ്യൻ, a singular word, so it is not an അലിംഗ ബഹുവചനം either. It is probably a misprint for മനുഷ്യർ.",
+        "ml": "PSC-യുടെ അന്തിമ ഉത്തരസൂചിക സ്ത്രീകൾ (C) ആണ്. ഓപ്ഷൻ A അച്ചടിച്ചിരിക്കുന്നത് മനുഷ്യൻ എന്ന ഏകവചനമായതിനാൽ അതും അലിംഗ ബഹുവചനമല്ല. മനുഷ്യർ എന്നതിന്റെ അച്ചടിപ്പിശകാകാം."
+      }
+    },
+    {
+      "id": "174-2026-OL-M-A-077",
+      "number": 77,
+      "topic": "Malayalam Grammar – സന്ധി",
+      "question_ml": "ശരിയല്ലാത്തത് ഏത്?",
+      "statements": [
+        "1. അ + കഥ = അക്കഥ; പുഴ + ഓരം = പുഴയോരം",
+        "2. പല + ഇടം = പലയിടം; ചലത് + ചിത്രം = ചലച്ചിത്രം",
+        "3. ഉത് + മുഖം = ഉത്മുഖം; കല + അറ = കലവറ",
+        "4. വാക് + ദാനം = വാഗ്ദാനം; സത് + ആചാരം = സദാചാരം"
+      ],
+      "options": {
+        "A": "1",
+        "B": "2",
+        "C": "3",
+        "D": "4"
+      },
+      "answer": "C",
+      "deleted": false,
+      "explanation": {
+        "en": "In set 3, ഉത് + മുഖം should be ഉന്മുഖം. Before the nasal മ, ത് changes to ന്. The second example there, കലവറ, is right.",
+        "ml": "3-ൽ ഉത് + മുഖം = ഉന്മുഖം എന്നാണ് വരേണ്ടത്. അനുനാസികമായ 'മ' പിന്നിൽ വരുമ്പോൾ 'ത്' 'ന്' ആയി മാറുന്നു. അതിലെ രണ്ടാമത്തെ ഉദാഹരണമായ കലവറ ശരിയാണ്."
+      },
+      "facts": [
+        {
+          "en": "അ + കഥ = അക്കഥ: ദ്വിത്വസന്ധി (ക is doubled).",
+          "ml": "അ + കഥ = അക്കഥ: ദ്വിത്വസന്ധി (ക ഇരട്ടിക്കുന്നു)."
+        },
+        {
+          "en": "പുഴയോരം, പലയിടം and കലവറ are ആഗമസന്ധി (യ or വ is added).",
+          "ml": "പുഴയോരം, പലയിടം, കലവറ: ആഗമസന്ധി (യ അല്ലെങ്കിൽ വ കൂടിച്ചേരുന്നു)."
+        },
+        {
+          "en": "ചലത് + ചിത്രം = ചലച്ചിത്രം; വാക് + ദാനം = വാഗ്ദാനം; സത് + ആചാരം = സദാചാരം.",
+          "ml": "ചലത് + ചിത്രം = ചലച്ചിത്രം; വാക് + ദാനം = വാഗ്ദാനം; സത് + ആചാരം = സദാചാരം."
+        }
+      ],
+      "memory_tip": {
+        "en": "Same pattern: ജഗത് + നാഥൻ = ജഗന്നാഥൻ, സത് + മാർഗം = സന്മാർഗം.",
+        "ml": "ഇതേ മാതൃക: ജഗത് + നാഥൻ = ജഗന്നാഥൻ, സത് + മാർഗം = സന്മാർഗം."
+      },
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "174-2026-OL-M-A-078",
+      "number": 78,
+      "topic": "Malayalam Grammar – വാക്യശുദ്ധി",
+      "question_ml": "താഴെ പറയുന്നവയിൽ ശരി ഏത്?",
+      "statements": [
+        "1. ഇംഗ്ലീഷിലെപ്പോലെ മലയാളത്തിലും തെറ്റുകൾ വരാം",
+        "2. മറ്റു ഗത്യന്തരമില്ലാതെ അയാൾ ആത്മഹത്യ ചെയ്തു",
+        "3. സുഖവും അതിനെക്കാളുപരി ദുഃഖവും ചേർന്നതാണ് ജീവിതം",
+        "4. പെട്ടെന്നുണ്ടായ ഭാര്യയുടെ മരണം അയാളെ തളർത്തി"
+      ],
+      "options": {
+        "A": "1",
+        "B": "2",
+        "C": "3",
+        "D": "4"
+      },
+      "answer": "A",
+      "deleted": false,
+      "explanation": {
+        "en": "Sentence 1 has no error. Sentences 2 and 3 repeat the same idea, and sentence 4 has a word in the wrong place.",
+        "ml": "വാക്യം 1-ൽ തെറ്റില്ല. 2, 3 എന്നിവയിൽ ആവർത്തനദോഷവും 4-ൽ പദം സ്ഥാനംതെറ്റി വന്ന പ്രശ്നവുമുണ്ട്."
+      },
+      "facts": [
+        {
+          "en": "2: ഗത്യന്തരം already means 'another way', so മറ്റു is not needed. Correct: ഗത്യന്തരമില്ലാതെ അയാൾ ആത്മഹത്യ ചെയ്തു.",
+          "ml": "2: ഗത്യന്തരം എന്നാൽത്തന്നെ 'മറ്റൊരു വഴി'; 'മറ്റു' വേണ്ട. ശരി: ഗത്യന്തരമില്ലാതെ അയാൾ ആത്മഹത്യ ചെയ്തു."
+        },
+        {
+          "en": "3: കാൾ and ഉപരി both mean 'more than'. Use അതിനെക്കാൾ or അതിലുപരി, not both.",
+          "ml": "3: 'കാൾ', 'ഉപരി' എന്നിവ ഒരേ ആശയമാണ്. 'അതിനെക്കാൾ' അല്ലെങ്കിൽ 'അതിലുപരി' മതി."
+        },
+        {
+          "en": "4: The death was sudden, not the wife. Correct: ഭാര്യയുടെ പെട്ടെന്നുണ്ടായ മരണം അയാളെ തളർത്തി.",
+          "ml": "4: പെട്ടെന്നുണ്ടായത് മരണമാണ്, ഭാര്യയല്ല. ശരി: ഭാര്യയുടെ പെട്ടെന്നുണ്ടായ മരണം അയാളെ തളർത്തി."
+        }
+      ],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "174-2026-OL-M-A-079",
+      "number": 79,
+      "topic": "Malayalam Vocabulary – പഴഞ്ചൊല്ല്",
+      "question_ml": "മെല്ലെ തിന്നാൽ മുള്ളും തിന്നാം - സമാനമായ ചൊല്ല് ഏത്?",
+      "options": {
+        "A": "നാടോടുമ്പോൾ നടുവേ ഓടണം",
+        "B": "തേടിയ വള്ളി കാലിൽ ചുറ്റി",
+        "C": "എല്ലു മുറിയെപ്പണിതാൽ പല്ലു മുറിയെത്തിന്നാം",
+        "D": "പയ്യെത്തിന്നാൽ പനയും തിന്നാം"
+      },
+      "answer": "D",
+      "deleted": false,
+      "explanation": {
+        "en": "Both proverbs say that even a hard task can be done if it is done slowly and patiently. പയ്യെ and മെല്ലെ both mean slowly.",
+        "ml": "സാവധാനത്തിലും ക്ഷമയോടെയും ചെയ്താൽ പ്രയാസമുള്ള കാര്യവും സാധിക്കാം എന്നാണ് രണ്ടു ചൊല്ലുകളുടെയും ആശയം. പയ്യെ, മെല്ലെ എന്നിവയ്ക്ക് ഒരേ അർത്ഥമാണ്."
+      },
+      "facts": [
+        {
+          "en": "നാടോടുമ്പോൾ നടുവേ ഓടണം: live according to the ways of the society around you.",
+          "ml": "നാടോടുമ്പോൾ നടുവേ ഓടണം: ചുറ്റുമുള്ള സമൂഹത്തിന്റെ രീതിക്കൊത്ത് ജീവിക്കണം."
+        },
+        {
+          "en": "തേടിയ വള്ളി കാലിൽ ചുറ്റി: what one was looking for came by itself.",
+          "ml": "തേടിയ വള്ളി കാലിൽ ചുറ്റി: അന്വേഷിച്ചത് അപ്രതീക്ഷിതമായി മുന്നിലെത്തി."
+        },
+        {
+          "en": "എല്ലു മുറിയെപ്പണിതാൽ പല്ലു മുറിയെത്തിന്നാം: hard work brings plenty.",
+          "ml": "എല്ലു മുറിയെപ്പണിതാൽ പല്ലു മുറിയെത്തിന്നാം: നന്നായി അധ്വാനിച്ചാൽ സമൃദ്ധമായി ജീവിക്കാം."
+        }
+      ],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "174-2026-OL-M-A-080",
+      "number": 80,
+      "topic": "Malayalam Vocabulary – പദാർത്ഥം",
+      "question_ml": "ശരിയല്ലാത്തത് ഏത്?",
+      "statements": [
+        "1. സുകരം = ചെയ്യാനെളുപ്പമുള്ളത്; സൂകരം = പന്നി",
+        "2. അനിലൻ = തീ; അനലൻ = കാറ്റ്",
+        "3. അഴൽ = ദുഃഖം; അടൽ = യുദ്ധം",
+        "4. ചൂത് = ചതുരംഗം; ചൂതം = ദുഃഖം"
+      ],
+      "options": {
+        "A": "1",
+        "B": "2",
+        "C": "3",
+        "D": "4"
+      },
+      "answer": "D",
+      "deleted": false,
+      "explanation": {
+        "en": "PSC's key marks set 4 as wrong: ചൂതം means mango tree, not sorrow. But set 2 is also wrong as printed, because the two meanings are interchanged: അനിലൻ = wind, അനലൻ = fire. So both B and D can be defended.",
+        "ml": "PSC ഉത്തരസൂചിക പ്രകാരം തെറ്റ് 4 ആണ്: ചൂതം എന്നാൽ മാവ്, ദുഃഖമല്ല. എന്നാൽ അച്ചടിച്ചതു പ്രകാരം 2-ഉം തെറ്റാണ്; അർത്ഥങ്ങൾ പരസ്പരം മാറിപ്പോയി: അനിലൻ = കാറ്റ്, അനലൻ = തീ. അതിനാൽ B, D രണ്ടും ന്യായീകരിക്കാം."
+      },
+      "facts": [
+        {
+          "en": "ചൂത് means gambling or a game of dice.",
+          "ml": "ചൂത് എന്നാൽ ചൂതാട്ടം, പകിടകളി."
+        },
+        {
+          "en": "സുകരം = easy to do; സൂകരം = pig.",
+          "ml": "സുകരം = ചെയ്യാൻ എളുപ്പമുള്ളത്; സൂകരം = പന്നി."
+        },
+        {
+          "en": "അഴൽ = sorrow; അടൽ = war.",
+          "ml": "അഴൽ = ദുഃഖം; അടൽ = യുദ്ധം."
+        }
+      ],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "needs_check",
+      "attention": {
+        "en": "PSC's final key is 4 (D): ചൂതം means mango tree, not sorrow. But 2 is also wrong as printed, because the meanings are swapped: അനിലൻ is wind and അനലൻ is fire. So B can be defended too.",
+        "ml": "PSC-യുടെ അന്തിമ ഉത്തരസൂചിക 4 (D) ആണ്: ചൂതം എന്നാൽ മാവ്, ദുഃഖമല്ല. എന്നാൽ 2-ഉം തെറ്റാണ്; അർത്ഥങ്ങൾ പരസ്പരം മാറിയിരിക്കുന്നു: അനിലൻ = കാറ്റ്, അനലൻ = തീ. അതിനാൽ B-യും ന്യായീകരിക്കാം."
+      }
+    },
+    {
+      "id": "174-2026-OL-M-A-081",
+      "number": 81,
+      "topic": "Science & Technology – Telecommunication",
+      "question_ml": "Which component of a PABX system is primarily responsible for establishing and controlling communication paths between internal extensions and external trunk lines?",
+      "question_tr_ml": "ഒരു PABX സംവിധാനത്തിൽ ആന്തരിക എക്സ്റ്റൻഷനുകൾക്കും പുറത്തേക്കുള്ള ട്രങ്ക് ലൈനുകൾക്കും ഇടയിൽ ആശയവിനിമയ പാതകൾ സ്ഥാപിക്കുകയും നിയന്ത്രിക്കുകയും ചെയ്യുന്ന പ്രധാന ഘടകം ഏത്?",
+      "options": {
+        "A": "Router",
+        "B": "Switch Matrix",
+        "C": "Modem",
+        "D": "Repeater"
+      },
+      "answer": "B",
+      "deleted": false,
+      "explanation": {
+        "en": "The switch matrix (switching network) of a PABX connects one line to another: extension to extension, or extension to trunk line.",
+        "ml": "PABX-ലെ സ്വിച്ച് മാട്രിക്സാണ് (switching network) ഒരു ലൈനിനെ മറ്റൊന്നുമായി ബന്ധിപ്പിക്കുന്നത്: എക്സ്റ്റൻഷനുകൾ തമ്മിലോ എക്സ്റ്റൻഷനും ട്രങ്ക് ലൈനും തമ്മിലോ."
+      },
+      "facts": [
+        {
+          "en": "Router: sends data packets between computer networks.",
+          "ml": "റൂട്ടർ: കമ്പ്യൂട്ടർ നെറ്റ്‌വർക്കുകൾക്കിടയിൽ ഡാറ്റാ പാക്കറ്റുകൾ അയയ്ക്കുന്നു."
+        },
+        {
+          "en": "Modem: converts digital signals to analog and back (modulator-demodulator).",
+          "ml": "മോഡം: ഡിജിറ്റൽ സിഗ്നലിനെ അനലോഗായും തിരിച്ചും മാറ്റുന്നു (modulator-demodulator)."
+        },
+        {
+          "en": "Repeater: strengthens a weak signal and sends it on.",
+          "ml": "റിപ്പീറ്റർ: ദുർബലമായ സിഗ്നലിനെ ശക്തിപ്പെടുത്തി മുന്നോട്ടയയ്ക്കുന്നു."
+        },
+        {
+          "en": "PABX stands for Private Automatic Branch Exchange.",
+          "ml": "PABX = Private Automatic Branch Exchange."
+        }
+      ],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "174-2026-OL-M-A-082",
+      "number": 82,
+      "topic": "Science & Technology – Telecommunication",
+      "question_ml": "An organization wants to retain its existing analog phone system while adding IP telephony features. Which PBX solution is most suitable?",
+      "question_tr_ml": "ഒരു സ്ഥാപനം നിലവിലുള്ള അനലോഗ് ഫോൺ സംവിധാനം നിലനിർത്തിക്കൊണ്ട് IP ടെലിഫോണി സൗകര്യങ്ങൾ കൂട്ടിച്ചേർക്കാൻ ആഗ്രഹിക്കുന്നു. ഏറ്റവും അനുയോജ്യമായ PBX സംവിധാനം ഏത്?",
+      "options": {
+        "A": "Traditional PBX",
+        "B": "VoIP PBX",
+        "C": "Hybrid PBX",
+        "D": "Cloud PBX"
+      },
+      "answer": "C",
+      "deleted": false,
+      "explanation": {
+        "en": "A hybrid PBX supports older phones and lines as well as IP telephony, so the existing analog phones can stay in use.",
+        "ml": "ഹൈബ്രിഡ് PBX പഴയ ഫോണുകളെയും ലൈനുകളെയും IP ടെലിഫോണിയെയും ഒരുപോലെ പിന്തുണയ്ക്കുന്നു; അതിനാൽ നിലവിലുള്ള അനലോഗ് ഫോണുകൾ തുടർന്നും ഉപയോഗിക്കാം."
+      },
+      "facts": [
+        {
+          "en": "Traditional PBX: uses ordinary telephone lines and has no IP features.",
+          "ml": "പരമ്പരാഗത PBX: സാധാരണ ടെലിഫോൺ ലൈനുകൾ ഉപയോഗിക്കുന്നു; IP സൗകര്യങ്ങളില്ല."
+        },
+        {
+          "en": "VoIP (IP) PBX: carries calls over a data network.",
+          "ml": "VoIP (IP) PBX: ഡാറ്റാ നെറ്റ്‌വർക്കിലൂടെ കോളുകൾ കൈമാറുന്നു."
+        },
+        {
+          "en": "Cloud PBX: hosted by a service provider and reached over the internet.",
+          "ml": "ക്ലൗഡ് PBX: സേവനദാതാവ് ഹോസ്റ്റ് ചെയ്യുന്നു; ഇന്റർനെറ്റിലൂടെ ഉപയോഗിക്കുന്നു."
+        }
+      ],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "174-2026-OL-M-A-083",
+      "number": 83,
+      "topic": "Science & Technology – Telecommunication",
+      "question_ml": "Which ISDN service is suitable for large organizations requiring multiple simultaneous calls?",
+      "question_tr_ml": "ഒരേ സമയം പല കോളുകൾ ആവശ്യമുള്ള വലിയ സ്ഥാപനങ്ങൾക്ക് അനുയോജ്യമായ ISDN സേവനം ഏത്?",
+      "options": {
+        "A": "BRI",
+        "B": "DSL",
+        "C": "PRI",
+        "D": "PSTN"
+      },
+      "answer": "C",
+      "deleted": false,
+      "explanation": {
+        "en": "PRI (Primary Rate Interface) gives many channels on one connection: 30 B channels + signalling on an E1 line (used in India and Europe), so many calls can run together.",
+        "ml": "PRI (Primary Rate Interface) ഒരു കണക്ഷനിൽ ധാരാളം ചാനലുകൾ നൽകുന്നു: E1 ലൈനിൽ (ഇന്ത്യയിലും യൂറോപ്പിലും) 30 B ചാനലുകളും സിഗ്നലിങ്ങും. അതിനാൽ ഒരേ സമയം പല കോളുകൾ സാധ്യമാണ്."
+      },
+      "facts": [
+        {
+          "en": "BRI (Basic Rate Interface): 2 B channels + 1 D channel; suits homes and small offices.",
+          "ml": "BRI (Basic Rate Interface): 2 B ചാനലുകൾ + 1 D ചാനൽ; വീടുകൾക്കും ചെറിയ ഓഫീസുകൾക്കും യോജിച്ചത്."
+        },
+        {
+          "en": "On a T1 line (North America, Japan), PRI has 23 B channels + 1 D channel.",
+          "ml": "T1 ലൈനിൽ (വടക്കേ അമേരിക്ക, ജപ്പാൻ) PRI-ക്ക് 23 B ചാനലുകളും 1 D ചാനലുമാണ്."
+        },
+        {
+          "en": "DSL = Digital Subscriber Line, a broadband service. PSTN = Public Switched Telephone Network. Neither is an ISDN service.",
+          "ml": "DSL = Digital Subscriber Line (ബ്രോഡ്ബാൻഡ് സേവനം). PSTN = Public Switched Telephone Network. രണ്ടും ISDN സേവനങ്ങളല്ല."
+        }
+      ],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "174-2026-OL-M-A-084",
+      "number": 84,
+      "topic": "Science & Technology – Telecommunication",
+      "question_ml": "For the Assertion (A) and Reason (R) given below, choose the correct alternative from the following:",
+      "question_tr_ml": "താഴെ നൽകിയിരിക്കുന്ന പ്രസ്താവന (A), കാരണം (R) എന്നിവ പരിശോധിച്ച് ശരിയായത് തിരഞ്ഞെടുക്കുക: പ്രസ്താവന (A): ശബ്ദ, ഡാറ്റാ സേവനങ്ങൾക്ക് വെവ്വേറെ നെറ്റ്‌വർക്കുകൾ വേണമെന്ന ആവശ്യം ISDN ഇല്ലാതാക്കുന്നു. കാരണം (R): ISDN പല സേവനങ്ങളെ ഒരു പൊതു ഡിജിറ്റൽ അടിസ്ഥാനസൗകര്യത്തിൽ സംയോജിപ്പിക്കുന്നു.",
+      "statements": [
+        "Assertion (A): ISDN eliminates the need for separate networks for voice and data services.",
+        "Reason (R): ISDN integrates multiple services on a common digital infrastructure."
+      ],
+      "options": {
+        "A": "Both (A) and (R) are true, and (R) is the correct explanation of (A) .",
+        "B": "Both (A) and (R) are true, but (R) is not the correct explanation of (A).",
+        "C": "(A) is true, but (R) is false",
+        "D": "(A) is false, but (R) is true"
+      },
+      "answer": "A",
+      "deleted": false,
+      "explanation": {
+        "en": "ISDN (Integrated Services Digital Network) carries voice, data and other services on one digital network. Because the services share this network, separate voice and data networks are not needed. So R explains A.",
+        "ml": "ISDN (Integrated Services Digital Network) ശബ്ദം, ഡാറ്റ തുടങ്ങിയ സേവനങ്ങൾ ഒരൊറ്റ ഡിജിറ്റൽ നെറ്റ്‌വർക്കിലൂടെ നൽകുന്നു. ഒരേ നെറ്റ്‌വർക്ക് പങ്കിടുന്നതിനാൽ ശബ്ദത്തിനും ഡാറ്റയ്ക്കും വെവ്വേറെ നെറ്റ്‌വർക്കുകൾ വേണ്ട. അതിനാൽ R, A-യുടെ ശരിയായ വിശദീകരണമാണ്."
+      },
+      "facts": [
+        {
+          "en": "ISDN works over the digital circuits of the public telephone network.",
+          "ml": "പൊതു ടെലിഫോൺ നെറ്റ്‌വർക്കിന്റെ ഡിജിറ്റൽ സർക്യൂട്ടുകളിലാണ് ISDN പ്രവർത്തിക്കുന്നത്."
+        }
+      ],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "174-2026-OL-M-A-085",
+      "number": 85,
+      "topic": "Science & Technology – Telecommunication",
+      "question_ml": "The PBX feature that enables a user to transfer an ongoing call from one extension to another is :",
+      "question_tr_ml": "നടന്നുകൊണ്ടിരിക്കുന്ന ഒരു കോൾ ഒരു എക്സ്റ്റൻഷനിൽ നിന്ന് മറ്റൊന്നിലേക്കു മാറ്റാൻ സഹായിക്കുന്ന PBX സൗകര്യം:",
+      "options": {
+        "A": "Call Transfer",
+        "B": "Call Forwarding",
+        "C": "Call Waiting",
+        "D": "Call Logging"
+      },
+      "answer": "A",
+      "deleted": false,
+      "explanation": {
+        "en": "Call transfer moves a call that has already been answered to another extension.",
+        "ml": "എടുത്തു സംസാരിച്ചുകൊണ്ടിരിക്കുന്ന കോൾ മറ്റൊരു എക്സ്റ്റൻഷനിലേക്കു മാറ്റുന്നതാണ് കോൾ ട്രാൻസ്ഫർ."
+      },
+      "facts": [
+        {
+          "en": "Call forwarding: incoming calls are sent automatically to another number before they are answered.",
+          "ml": "കോൾ ഫോർവേഡിങ്: വരുന്ന കോളുകൾ എടുക്കുന്നതിനു മുമ്പുതന്നെ മറ്റൊരു നമ്പറിലേക്ക് സ്വയം തിരിച്ചുവിടുന്നു."
+        },
+        {
+          "en": "Call waiting: a tone tells a user on a call that another call is coming in.",
+          "ml": "കോൾ വെയിറ്റിങ്: സംസാരിക്കുന്നതിനിടെ മറ്റൊരു കോൾ വരുന്നതായി ടോൺ വഴി അറിയിക്കുന്നു."
+        },
+        {
+          "en": "Call logging: keeps a record of calls (number, time, duration).",
+          "ml": "കോൾ ലോഗിങ്: കോളുകളുടെ വിവരങ്ങൾ (നമ്പർ, സമയം, ദൈർഘ്യം) രേഖപ്പെടുത്തുന്നു."
+        }
+      ],
+      "memory_tip": {
+        "en": "Transfer = after answering; forward = before answering.",
+        "ml": "ട്രാൻസ്ഫർ = എടുത്തശേഷം; ഫോർവേഡ് = എടുക്കുന്നതിനു മുമ്പ്."
+      },
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "174-2026-OL-M-A-086",
+      "number": 86,
+      "topic": "Science & Technology – Telecommunication",
+      "question_ml": "Match List I with the most suitable telecommunication system/service given in List II.",
+      "question_tr_ml": "ലിസ്റ്റ് I-നെ ലിസ്റ്റ് II-ൽ നൽകിയിരിക്കുന്ന ഏറ്റവും അനുയോജ്യമായ ടെലികമ്മ്യൂണിക്കേഷൻ സംവിധാനം/സേവനവുമായി ചേരുംപടി ചേർക്കുക.",
+      "statements": [
+        "A. Limited call traffic – 1. Cloud PBX",
+        "B. High call traffic – 2. VoIP PBX",
+        "C. Internet-based voice communication – 3. PRI",
+        "D. Hosted telephony – 4. BRI",
+        "5. EPABX (List II only)"
+      ],
+      "options": {
+        "A": "A-4, B-3, C-2, D-1",
+        "B": "A-4, B-5, C-1, D-2",
+        "C": "A-5, B-3, C-2, D-1",
+        "D": "A-3, B-4, C-5, D-1"
+      },
+      "answer": "A",
+      "deleted": false,
+      "explanation": {
+        "en": "Limited call traffic – BRI (only 2 voice channels); high call traffic – PRI (many channels); internet-based voice communication – VoIP PBX; hosted telephony – Cloud PBX. So A-4, B-3, C-2, D-1. EPABX is left over.",
+        "ml": "കുറഞ്ഞ കോൾ ട്രാഫിക് – BRI (2 ശബ്ദ ചാനലുകൾ മാത്രം); കൂടിയ കോൾ ട്രാഫിക് – PRI (ധാരാളം ചാനലുകൾ); ഇന്റർനെറ്റ് അധിഷ്ഠിത ശബ്ദ ആശയവിനിമയം – VoIP PBX; ഹോസ്റ്റഡ് ടെലിഫോണി – Cloud PBX. അതായത് A-4, B-3, C-2, D-1. EPABX ബാക്കിയാണ്."
+      },
+      "facts": [
+        {
+          "en": "EPABX = Electronic Private Automatic Branch Exchange, an exchange inside an organisation.",
+          "ml": "EPABX = Electronic Private Automatic Branch Exchange; ഒരു സ്ഥാപനത്തിനുള്ളിലെ എക്സ്ചേഞ്ച്."
+        },
+        {
+          "en": "VoIP = Voice over Internet Protocol.",
+          "ml": "VoIP = Voice over Internet Protocol."
+        }
+      ],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "174-2026-OL-M-A-087",
+      "number": 87,
+      "topic": "Science & Technology – Telecommunication",
+      "question_ml": "Which of the following channels in ISDN is primarily responsible for signaling and call control functions?",
+      "question_tr_ml": "ISDN-ൽ സിഗ്നലിങ്, കോൾ നിയന്ത്രണം എന്നിവ പ്രധാനമായും നിർവഹിക്കുന്ന ചാനൽ ഏത്?",
+      "options": {
+        "A": "B-channel",
+        "B": "D-channel",
+        "C": "H-channel",
+        "D": "T-channel"
+      },
+      "answer": "B",
+      "deleted": false,
+      "explanation": {
+        "en": "The D-channel carries the signalling that sets up, controls and ends calls.",
+        "ml": "കോളുകൾ സ്ഥാപിക്കാനും നിയന്ത്രിക്കാനും അവസാനിപ്പിക്കാനുമുള്ള സിഗ്നലുകൾ കൊണ്ടുപോകുന്നത് D-ചാനലാണ്."
+      },
+      "facts": [
+        {
+          "en": "B-channel (bearer): carries the user's voice and data at 64 kbps.",
+          "ml": "B-ചാനൽ (bearer): ഉപയോക്താവിന്റെ ശബ്ദവും ഡാറ്റയും 64 kbps വേഗത്തിൽ കൊണ്ടുപോകുന്നു."
+        },
+        {
+          "en": "H-channel: several B channels combined for higher speed.",
+          "ml": "H-ചാനൽ: കൂടുതൽ വേഗത്തിനായി പല B ചാനലുകൾ ചേർത്തത്."
+        },
+        {
+          "en": "The D-channel runs at 16 kbps in BRI and 64 kbps in PRI.",
+          "ml": "D-ചാനലിന്റെ വേഗം BRI-യിൽ 16 kbps, PRI-യിൽ 64 kbps."
+        }
+      ],
+      "memory_tip": {
+        "en": "B = Bearer (carries voice/data); D = the channel for dialling and control signals.",
+        "ml": "B = Bearer (ശബ്ദം/ഡാറ്റ വഹിക്കുന്നു); D = ഡയലിങ്ങിനും നിയന്ത്രണത്തിനുമുള്ള സിഗ്നലുകൾ."
+      },
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "174-2026-OL-M-A-088",
+      "number": 88,
+      "topic": "Science & Technology – Telecommunication",
+      "question_ml": "In an ISDN BRI connection, the total number of bearer channels available is :",
+      "question_tr_ml": "ഒരു ISDN BRI കണക്ഷനിൽ ലഭ്യമായ ബെയറർ ചാനലുകളുടെ ആകെ എണ്ണം:",
+      "options": {
+        "A": "1",
+        "B": "2",
+        "C": "23",
+        "D": "30"
+      },
+      "answer": "B",
+      "deleted": false,
+      "explanation": {
+        "en": "BRI is 2B + D: two bearer (B) channels of 64 kbps each and one D channel of 16 kbps.",
+        "ml": "BRI = 2B + D: 64 kbps വീതമുള്ള രണ്ട് ബെയറർ (B) ചാനലുകളും 16 kbps-ന്റെ ഒരു D ചാനലും."
+      },
+      "facts": [
+        {
+          "en": "1 is the number of D channels in BRI.",
+          "ml": "BRI-യിലെ D ചാനലുകളുടെ എണ്ണമാണ് 1."
+        },
+        {
+          "en": "23 and 30 are the B channels of PRI: 23 on a T1 line and 30 on an E1 line.",
+          "ml": "23, 30 എന്നിവ PRI-യിലെ B ചാനലുകളാണ്: T1 ലൈനിൽ 23, E1 ലൈനിൽ 30."
+        }
+      ],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "174-2026-OL-M-A-089",
+      "number": 89,
+      "topic": "Science & Technology – Telecommunication",
+      "question_ml": "In a VoIP communication system, voice information is transmitted in the form of :",
+      "question_tr_ml": "VoIP ആശയവിനിമയ സംവിധാനത്തിൽ ശബ്ദവിവരങ്ങൾ കൈമാറുന്നത് ഏത് രൂപത്തിലാണ്?",
+      "options": {
+        "A": "Analog signals",
+        "B": "IP packets",
+        "C": "Optical pulses",
+        "D": "Radio waves"
+      },
+      "answer": "B",
+      "deleted": false,
+      "explanation": {
+        "en": "VoIP (Voice over Internet Protocol) converts voice into digital data, divides it into IP packets and sends them over a data network.",
+        "ml": "VoIP (Voice over Internet Protocol) ശബ്ദത്തെ ഡിജിറ്റൽ ഡാറ്റയാക്കി IP പാക്കറ്റുകളായി വിഭജിച്ച് ഡാറ്റാ നെറ്റ്‌വർക്കിലൂടെ അയയ്ക്കുന്നു."
+      },
+      "facts": [
+        {
+          "en": "Analog signals are used by ordinary landline phones on the local line.",
+          "ml": "സാധാരണ ലാൻഡ്‌ലൈൻ ഫോണുകൾ ലോക്കൽ ലൈനിൽ ഉപയോഗിക്കുന്നത് അനലോഗ് സിഗ്നലുകളാണ്."
+        },
+        {
+          "en": "Optical pulses (fibre) and radio waves (Wi-Fi, mobile) are physical ways of carrying signals; IP packets can travel over either.",
+          "ml": "ഒപ്റ്റിക്കൽ പൾസും (ഫൈബർ) റേഡിയോ തരംഗവും (Wi-Fi, മൊബൈൽ) സിഗ്നൽ കൊണ്ടുപോകുന്ന ഭൗതിക മാർഗങ്ങളാണ്; IP പാക്കറ്റുകൾ ഇവ രണ്ടിലൂടെയും സഞ്ചരിക്കാം."
+        }
+      ],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "174-2026-OL-M-A-090",
+      "number": 90,
+      "topic": "Science & Technology – Telecommunication",
+      "question_ml": "The communication path for an outgoing call in a typical enterprise telephony system is :",
+      "question_tr_ml": "ഒരു സാധാരണ സ്ഥാപന ടെലിഫോൺ സംവിധാനത്തിൽ പുറത്തേക്കു പോകുന്ന കോളിന്റെ പാത:",
+      "options": {
+        "A": "Extension → PBX → Trunk → PSTN",
+        "B": "Trunk → PBX → Extension → PSTN",
+        "C": "PSTN → Extension → PBX → Trunk",
+        "D": "PBX → PSTN → Extension → Trunk"
+      },
+      "answer": "A",
+      "deleted": false,
+      "explanation": {
+        "en": "The caller dials from an extension. The PBX switches the call to a trunk line, which takes it to the public telephone network (PSTN).",
+        "ml": "വിളിക്കുന്നയാൾ എക്സ്റ്റൻഷനിൽ നിന്ന് ഡയൽ ചെയ്യുന്നു. PBX ആ കോൾ ട്രങ്ക് ലൈനിലേക്കു നൽകുന്നു; അത് പൊതു ടെലിഫോൺ നെറ്റ്‌വർക്കിലെത്തുന്നു (PSTN)."
+      },
+      "facts": [
+        {
+          "en": "An incoming call takes the reverse path: PSTN → Trunk → PBX → Extension.",
+          "ml": "വരുന്ന കോളിന്റെ പാത നേരെ തിരിച്ചാണ്: PSTN → Trunk → PBX → Extension."
+        },
+        {
+          "en": "PSTN = Public Switched Telephone Network.",
+          "ml": "PSTN = Public Switched Telephone Network."
+        }
+      ],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "174-2026-OL-M-A-091",
+      "number": 91,
+      "topic": "Science & Technology – Telecommunication",
+      "question_ml": "What is the first step in EPABX installation?",
+      "question_tr_ml": "EPABX സ്ഥാപിക്കുന്നതിന്റെ ആദ്യ ഘട്ടം ഏത്?",
+      "options": {
+        "A": "Connect telephones",
+        "B": "Site survey and planning",
+        "C": "Make initial test calls",
+        "D": "Configure voicemail"
+      },
+      "answer": "B",
+      "deleted": false,
+      "explanation": {
+        "en": "Before any equipment is fitted, the site is surveyed and planned: the number of extensions and trunk lines, cable routes, power supply and the place for the unit.",
+        "ml": "ഉപകരണങ്ങൾ സ്ഥാപിക്കുന്നതിനു മുമ്പ് സ്ഥലപരിശോധനയും ആസൂത്രണവും നടത്തണം: എക്സ്റ്റൻഷനുകളുടെയും ട്രങ്ക് ലൈനുകളുടെയും എണ്ണം, കേബിൾ പോകേണ്ട വഴി, വൈദ്യുതി, യൂണിറ്റ് വയ്ക്കേണ്ട സ്ഥലം."
+      },
+      "facts": [
+        {
+          "en": "Telephones are connected after the unit and cables are in place. Features such as voicemail are then configured, and test calls check the working.",
+          "ml": "യൂണിറ്റും കേബിളുകളും സ്ഥാപിച്ച ശേഷമാണ് ടെലിഫോണുകൾ ബന്ധിപ്പിക്കുന്നത്. പിന്നീട് വോയ്സ്‌മെയിൽ പോലുള്ളവ ക്രമീകരിക്കുകയും ടെസ്റ്റ് കോളുകൾ ചെയ്ത് പ്രവർത്തനം പരിശോധിക്കുകയും ചെയ്യുന്നു."
+        }
+      ],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "174-2026-OL-M-A-092",
+      "number": 92,
+      "topic": "Science & Technology – Telecommunication",
+      "question_ml": "An automated attendant is used to",
+      "question_tr_ml": "ഓട്ടോമേറ്റഡ് അറ്റൻഡന്റ് ഉപയോഗിക്കുന്നത് എന്തിന്?",
+      "options": {
+        "A": "Control the telephone system",
+        "B": "Automatically answer and route calls",
+        "C": "Automate call charges",
+        "D": "Automatically Record office attendance"
+      },
+      "answer": "B",
+      "deleted": false,
+      "explanation": {
+        "en": "An automated attendant answers incoming calls with a recorded message and menu (for example, 'Press 1 for sales') and sends the caller to the right extension without an operator.",
+        "ml": "ഓട്ടോമേറ്റഡ് അറ്റൻഡന്റ് റെക്കോർഡ് ചെയ്ത സന്ദേശവും മെനുവും ഉപയോഗിച്ച് (ഉദാ: 'സെയിൽസിനായി 1 അമർത്തുക') കോളുകൾക്ക് മറുപടി നൽകി, ഓപ്പറേറ്ററില്ലാതെ ശരിയായ എക്സ്റ്റൻഷനിലേക്ക് വിടുന്നു."
+      },
+      "facts": [
+        {
+          "en": "It does not record staff attendance; 'attendant' here means a telephone operator.",
+          "ml": "ഇത് ജീവനക്കാരുടെ ഹാജർ രേഖപ്പെടുത്തുന്നതല്ല; ഇവിടെ 'attendant' എന്നാൽ ടെലിഫോൺ ഓപ്പറേറ്റർ."
+        }
+      ],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "174-2026-OL-M-A-093",
+      "number": 93,
+      "topic": "Science & Technology – Telecommunication",
+      "question_ml": "Which feature allows a user to answer a ringing phone from another extension?",
+      "question_tr_ml": "ഒരു ഫോണിൽ ബെല്ലടിക്കുന്ന കോൾ മറ്റൊരു എക്സ്റ്റൻഷനിൽ നിന്ന് എടുക്കാൻ അനുവദിക്കുന്ന സൗകര്യം ഏത്?",
+      "options": {
+        "A": "Call Pickup",
+        "B": "Call Transfer",
+        "C": "Call Hold",
+        "D": "Call Waiting"
+      },
+      "answer": "A",
+      "deleted": false,
+      "explanation": {
+        "en": "Call pickup lets a user answer, from their own extension, a call that is ringing on another extension, usually by dialling a code.",
+        "ml": "മറ്റൊരു എക്സ്റ്റൻഷനിൽ ബെല്ലടിക്കുന്ന കോൾ സ്വന്തം എക്സ്റ്റൻഷനിൽ നിന്ന് എടുക്കാൻ കോൾ പിക്കപ്പ് സഹായിക്കുന്നു; സാധാരണ ഒരു കോഡ് ഡയൽ ചെയ്താണ് ഇത് ചെയ്യുന്നത്."
+      },
+      "facts": [
+        {
+          "en": "Call transfer: passes an answered call to another extension.",
+          "ml": "കോൾ ട്രാൻസ്ഫർ: എടുത്ത കോൾ മറ്റൊരു എക്സ്റ്റൻഷനിലേക്ക് കൈമാറുന്നു."
+        },
+        {
+          "en": "Call hold: keeps the caller waiting on the line without cutting the call.",
+          "ml": "കോൾ ഹോൾഡ്: കോൾ മുറിക്കാതെ വിളിച്ചയാളെ ലൈനിൽ കാത്തുനിർത്തുന്നു."
+        },
+        {
+          "en": "Call waiting: a tone tells a user on a call that another call is coming in.",
+          "ml": "കോൾ വെയിറ്റിങ്: സംസാരിക്കുന്നതിനിടെ മറ്റൊരു കോൾ വരുന്നതായി ടോൺ വഴി അറിയിക്കുന്നു."
+        }
+      ],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "174-2026-OL-M-A-094",
+      "number": 94,
+      "topic": "Science & Technology – Telecommunication",
+      "question_ml": "The connection between an EPABX and the public telephone network is called:",
+      "question_tr_ml": "EPABX-ഉം പൊതു ടെലിഫോൺ നെറ്റ്‌വർക്കും തമ്മിലുള്ള ബന്ധം അറിയപ്പെടുന്നത്:",
+      "options": {
+        "A": "Extension Line",
+        "B": "Subscriber Loop",
+        "C": "Trunk Line",
+        "D": "Data Bus"
+      },
+      "answer": "C",
+      "deleted": false,
+      "explanation": {
+        "en": "A trunk line joins the EPABX to the public telephone exchange. Outside calls pass through it.",
+        "ml": "EPABX-നെ പൊതു ടെലിഫോൺ എക്സ്ചേഞ്ചുമായി ബന്ധിപ്പിക്കുന്നത് ട്രങ്ക് ലൈനാണ്. പുറത്തേക്കും പുറത്തുനിന്നുമുള്ള കോളുകൾ ഇതിലൂടെയാണ്."
+      },
+      "facts": [
+        {
+          "en": "Extension line: joins the EPABX to a telephone inside the organisation.",
+          "ml": "എക്സ്റ്റൻഷൻ ലൈൻ: EPABX-നെ സ്ഥാപനത്തിനുള്ളിലെ ടെലിഫോണുമായി ബന്ധിപ്പിക്കുന്നു."
+        },
+        {
+          "en": "Subscriber loop: the line between a customer's telephone and the local exchange.",
+          "ml": "സബ്സ്ക്രൈബർ ലൂപ്പ്: ഉപഭോക്താവിന്റെ ടെലിഫോണിനും ലോക്കൽ എക്സ്ചേഞ്ചിനും ഇടയിലുള്ള ലൈൻ."
+        },
+        {
+          "en": "Data bus: carries data between the parts of a computer.",
+          "ml": "ഡാറ്റാ ബസ്: കമ്പ്യൂട്ടറിന്റെ ഭാഗങ്ങൾക്കിടയിൽ ഡാറ്റ കൊണ്ടുപോകുന്നു."
+        }
+      ],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "174-2026-OL-M-A-095",
+      "number": 95,
+      "topic": "Science & Technology – Telecommunication",
+      "question_ml": "Call camp-on is used when:",
+      "question_tr_ml": "കോൾ ക്യാമ്പ്-ഓൺ ഉപയോഗിക്കുന്നത് എപ്പോൾ?",
+      "options": {
+        "A": "The called extension is busy",
+        "B": "The telephone is switched off",
+        "C": "The cable is damaged",
+        "D": "The system is powered down"
+      },
+      "answer": "A",
+      "deleted": false,
+      "explanation": {
+        "en": "With camp-on, a call waits on a busy extension and is connected when that extension becomes free.",
+        "ml": "വിളിച്ച എക്സ്റ്റൻഷൻ തിരക്കിലാണെങ്കിൽ കോൾ കാത്തുനിൽക്കുകയും അത് ഒഴിയുമ്പോൾ ബന്ധിപ്പിക്കപ്പെടുകയും ചെയ്യുന്നതാണ് കോൾ ക്യാമ്പ്-ഓൺ."
+      },
+      "facts": [
+        {
+          "en": "Camp-on cannot help if the phone is off, the cable is damaged or the system has no power.",
+          "ml": "ഫോൺ ഓഫാണെങ്കിലോ കേബിൾ കേടായെങ്കിലോ സംവിധാനത്തിന് വൈദ്യുതിയില്ലെങ്കിലോ ക്യാമ്പ്-ഓൺ പ്രവർത്തിക്കില്ല."
+        }
+      ],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "174-2026-OL-M-A-096",
+      "number": 96,
+      "topic": "Science & Technology – Telecommunication",
+      "question_ml": "The scalability of an EPABX system refers to:",
+      "question_tr_ml": "EPABX സംവിധാനത്തിന്റെ സ്കേലബിലിറ്റി (scalability) എന്നത് സൂചിപ്പിക്കുന്നത്:",
+      "options": {
+        "A": "Ability to change the ringtone",
+        "B": "Ability to add more users and lines in the future",
+        "C": "Weight of the equipment",
+        "D": "Size of the telephone handset"
+      },
+      "answer": "B",
+      "deleted": false,
+      "explanation": {
+        "en": "Scalability means the system can grow with need: more extensions and trunk lines can be added later.",
+        "ml": "ആവശ്യാനുസരണം വികസിപ്പിക്കാനുള്ള കഴിവാണ് സ്കേലബിലിറ്റി: പിന്നീട് കൂടുതൽ എക്സ്റ്റൻഷനുകളും ട്രങ്ക് ലൈനുകളും ചേർക്കാം."
+      },
+      "facts": [],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "174-2026-OL-M-A-097",
+      "number": 97,
+      "topic": "Science & Technology – Telecommunication",
+      "question_ml": "In an EPABX system, an extension number is assigned to:",
+      "question_tr_ml": "ഒരു EPABX സംവിധാനത്തിൽ എക്സ്റ്റൻഷൻ നമ്പർ നൽകുന്നത് എന്തിനാണ്?",
+      "options": {
+        "A": "Each telephone connected to the system",
+        "B": "Each power supply unit connected to the system",
+        "C": "Each cable unit connected to the system",
+        "D": "The modem"
+      },
+      "answer": "A",
+      "deleted": false,
+      "explanation": {
+        "en": "Each telephone in an EPABX system has its own extension number. Users dial this short number to call each other inside the organisation.",
+        "ml": "EPABX-ലെ ഓരോ ടെലിഫോണിനും സ്വന്തം എക്സ്റ്റൻഷൻ നമ്പറുണ്ട്. സ്ഥാപനത്തിനുള്ളിൽ പരസ്പരം വിളിക്കാൻ ഈ ചെറിയ നമ്പർ ഡയൽ ചെയ്താൽ മതി."
+      },
+      "facts": [
+        {
+          "en": "Calls between extensions stay within the EPABX and do not use a trunk line.",
+          "ml": "എക്സ്റ്റൻഷനുകൾ തമ്മിലുള്ള കോളുകൾ EPABX-നുള്ളിൽത്തന്നെ നടക്കുന്നു; ട്രങ്ക് ലൈൻ വേണ്ട."
+        }
+      ],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "174-2026-OL-M-A-098",
+      "number": 98,
+      "topic": "Science & Technology – Telecommunication",
+      "question_ml": "Which signalling method is commonly used for dialling in modern EPABX systems?",
+      "question_tr_ml": "ആധുനിക EPABX സംവിധാനങ്ങളിൽ ഡയലിങ്ങിനായി സാധാരണ ഉപയോഗിക്കുന്ന സിഗ്നലിങ് രീതി ഏത്?",
+      "options": {
+        "A": "Morse Code",
+        "B": "Pulse Dialling Only",
+        "C": "DTMF Signalling",
+        "D": "FM Signalling"
+      },
+      "answer": "C",
+      "deleted": false,
+      "explanation": {
+        "en": "Modern push-button phones use DTMF (Dual-Tone Multi-Frequency) signalling: each key sends two tones together, one from a low-frequency group and one from a high-frequency group.",
+        "ml": "ആധുനിക പുഷ്-ബട്ടൺ ഫോണുകൾ DTMF (Dual-Tone Multi-Frequency) സിഗ്നലിങ് ഉപയോഗിക്കുന്നു: ഓരോ കീയും താഴ്ന്ന ആവൃത്തിയിലുള്ള ഒരു ടോണും ഉയർന്ന ആവൃത്തിയിലുള്ള ഒരു ടോണും ഒരുമിച്ച് അയയ്ക്കുന്നു."
+      },
+      "facts": [
+        {
+          "en": "Pulse dialling: used by old rotary-dial phones; the digit is sent as a number of breaks in the line current.",
+          "ml": "പൾസ് ഡയലിങ്: പഴയ റോട്ടറി ഡയൽ ഫോണുകളിൽ; ലൈനിലെ വൈദ്യുതി അത്രയും തവണ മുറിച്ചാണ് അക്കം അയയ്ക്കുന്നത്."
+        },
+        {
+          "en": "Morse code: dots and dashes, used in telegraphy.",
+          "ml": "മോഴ്സ് കോഡ്: കുത്തുകളും വരകളും; ടെലിഗ്രാഫിയിൽ ഉപയോഗിച്ചിരുന്നു."
+        }
+      ],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "174-2026-OL-M-A-099",
+      "number": 99,
+      "topic": "Science & Technology – Telecommunication",
+      "question_ml": "Which one is a Hybrid PBX system?",
+      "question_tr_ml": "ഹൈബ്രിഡ് PBX സംവിധാനം ഏത്?",
+      "options": {
+        "A": "A combination of analog PBX and Digital PBX systems",
+        "B": "A combination of analog and IP PBX systems",
+        "C": "It is a digital PBX with IP PBX capabilities.",
+        "D": "It is a digital PBX with Analog PBX capabilities."
+      },
+      "answer": "C",
+      "deleted": false,
+      "explanation": {
+        "en": "PSC's key takes a hybrid PBX to be a digital PBX that also has IP PBX capabilities. The main idea is traditional (circuit-switched) telephony plus IP. Doubt: many sources also call a system that joins analog phones with IP a hybrid PBX, so option B can be defended. Question 82 of this paper uses it in that sense.",
+        "ml": "PSC ഉത്തരസൂചിക പ്രകാരം IP PBX സൗകര്യങ്ങൾ കൂടിയുള്ള ഡിജിറ്റൽ PBX ആണ് ഹൈബ്രിഡ് PBX. പരമ്പരാഗത (circuit-switched) ടെലിഫോണിയും IP-യും ചേരുന്നു എന്നതാണ് പ്രധാന ആശയം. സംശയം: അനലോഗ് ഫോണുകളെയും IP-യെയും ചേർക്കുന്ന സംവിധാനത്തെയും പലരും ഹൈബ്രിഡ് PBX എന്നു വിളിക്കുന്നു; അതിനാൽ ഓപ്ഷൻ B-യും ന്യായീകരിക്കാം. ഈ ചോദ്യപേപ്പറിലെ 82-ാം ചോദ്യം ആ അർത്ഥത്തിലാണ് ഉപയോഗിച്ചിരിക്കുന്നത്."
+      },
+      "facts": [
+        {
+          "en": "Options A and D leave out IP, the feature that makes a PBX hybrid in this sense.",
+          "ml": "ഈ അർത്ഥത്തിൽ PBX-നെ ഹൈബ്രിഡ് ആക്കുന്ന IP സൗകര്യം A, D ഓപ്ഷനുകളിൽ ഇല്ല."
+        }
+      ],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "needs_check",
+      "attention": {
+        "en": "PSC's final key is C, a digital PBX with IP features. Many sources also call a system that joins analog phones with IP a hybrid PBX, so B can be defended.",
+        "ml": "PSC-യുടെ അന്തിമ ഉത്തരസൂചിക C ആണ്: IP സൗകര്യമുള്ള ഡിജിറ്റൽ PBX. അനലോഗ് ഫോണുകളെ IP-യുമായി ചേർക്കുന്ന സംവിധാനത്തെയും പലരും ഹൈബ്രിഡ് PBX എന്നു വിളിക്കുന്നു; അതിനാൽ B-യും ന്യായീകരിക്കാം."
+      }
+    },
+    {
+      "id": "174-2026-OL-M-A-100",
+      "number": 100,
+      "topic": "Science & Technology – Telecommunication",
+      "question_ml": "The switching technique predominantly used in EPABX systems is:",
+      "question_tr_ml": "EPABX സംവിധാനങ്ങളിൽ പ്രധാനമായും ഉപയോഗിക്കുന്ന സ്വിച്ചിങ് രീതി:",
+      "options": {
+        "A": "Packet Switching",
+        "B": "Circuit Switching",
+        "C": "Message Switching",
+        "D": "Space Communication"
+      },
+      "answer": "B",
+      "deleted": false,
+      "explanation": {
+        "en": "A conventional EPABX uses circuit switching: a dedicated path is kept between the two phones for the whole call.",
+        "ml": "സാധാരണ EPABX സർക്യൂട്ട് സ്വിച്ചിങ്ങാണ് ഉപയോഗിക്കുന്നത്: കോൾ തീരുന്നതുവരെ രണ്ടു ഫോണുകൾക്കിടയിൽ ഒരു പ്രത്യേക പാത നിലനിർത്തുന്നു."
+      },
+      "facts": [
+        {
+          "en": "Packet switching: data is split into packets sent separately; used by the internet and VoIP (IP PBX).",
+          "ml": "പാക്കറ്റ് സ്വിച്ചിങ്: ഡാറ്റ പാക്കറ്റുകളായി വിഭജിച്ച് വെവ്വേറെ അയയ്ക്കുന്നു; ഇന്റർനെറ്റും VoIP-യും (IP PBX) ഇതാണ് ഉപയോഗിക്കുന്നത്."
+        },
+        {
+          "en": "Message switching: the whole message is stored at each point and then sent on (store and forward), as in telegraph networks.",
+          "ml": "മെസേജ് സ്വിച്ചിങ്: മുഴുവൻ സന്ദേശവും ഓരോ കേന്ദ്രത്തിലും സൂക്ഷിച്ച് പിന്നീട് അയയ്ക്കുന്നു (store and forward); ടെലിഗ്രാഫ് നെറ്റ്‌വർക്കുകളിലെപ്പോലെ."
+        }
+      ],
+      "memory_tip": null,
+      "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
+      "review_status": "unreviewed"
+    }
+  ]
+}
