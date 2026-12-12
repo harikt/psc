@@ -3,41 +3,62 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <meta name="theme-color" content="#0f6b5c" />
+    <meta name="theme-color" content="#1565b0" />
     <meta name="description" content="Kerala PSC Driver previous question papers in Malayalam: Police Constable Driver, Excise, Fire and Rescue, Prison and Forest Driver, with answers and explanations. Practise full papers or take a free mock test." />
     <link rel="icon" type="image/png" sizes="32x32" href="/psc/icons/favicon-32.png" />
     <link rel="apple-touch-icon" href="/psc/icons/apple-touch-icon.png" />
     <meta name="apple-mobile-web-app-title" content="Utharam" />
     <title>Driver Previous Question Papers in Malayalam with Answers | Kerala PSC</title>
     <style>
-/* Colours, shared by the app (styles.css) and the exam landing pages (landing.css). */
+/* Colours and the name at the top (brand.ts), shared by the app (styles.css) and the landing pages (landing.css). */
+
+/*
+ * The colours people can choose (data-color on <html>, see useColor in store.ts), each for the light (l) and dark (d) theme.
+ * Green and red always mean right and wrong, so don't offer a colour close to them.
+ */
 :root {
-  --bg: #f6f4ef;
+  --l-bg: #e9eef4; --l-line: #d3dce8; --l-muted: #56606e; --l-accent: #1565b0; --l-accent-soft: #dbe8f8;
+  --d-bg: #10151c; --d-surface: #1a212b; --d-line: #2c3643; --d-accent: #7db8f5; --d-accent-soft: #1b3450; --d-on-accent: #0e1620;
+}
+:root[data-color="teal"] {
+  --l-bg: #f6f4ef; --l-line: #e4e0d6; --l-muted: #656b77; --l-accent: #0f6b5c; --l-accent-soft: #e2f1ee;
+  --d-bg: #14171c; --d-surface: #1d2128; --d-line: #2e333c; --d-accent: #4cc3a8; --d-accent-soft: #1b3530; --d-on-accent: #0c1512;
+}
+:root[data-color="violet"] {
+  --l-bg: #f1eff6; --l-line: #dcd6ea; --l-muted: #5f5c6b; --l-accent: #6741b8; --l-accent-soft: #ebe4fa;
+  --d-bg: #14121b; --d-surface: #1e1b28; --d-line: #332e42; --d-accent: #b9a2f5; --d-accent-soft: #32294f; --d-on-accent: #14111f;
+}
+
+:root {
+  --bg: var(--l-bg);
   --surface: #ffffff;
   --text: #1d2330;
-  --muted: #6b7280;
-  --line: #e4e0d6;
-  --accent: #0f6b5c;
-  --accent-soft: #e2f1ee;
+  --muted: var(--l-muted);
+  --line: var(--l-line);
+  --accent: var(--l-accent);
+  --accent-soft: var(--l-accent-soft);
+  /* Text on the accent colour. */
+  --on-accent: #ffffff;
   --ok: #157f3b;
   --ok-soft: #e3f5e8;
   --bad: #b42318;
   --bad-soft: #fde8e6;
-  --warn: #9a6700;
+  --warn: #8f6100;
   --warn-soft: #fff4d6;
-  --radius: 12px;
+  --radius: 16px;
   color-scheme: light;
 }
 
-/* Dark theme: chosen explicitly (data-theme="dark"), or by the system when the user picked Auto. */
+/* Dark theme: chosen explicitly (data-theme="dark"), or by the system when the user picked Auto. Keep the two lists the same. */
 :root[data-theme="dark"] {
-  --bg: #14171c;
-  --surface: #1d2128;
+  --bg: var(--d-bg);
+  --surface: var(--d-surface);
   --text: #e8e6e1;
   --muted: #9aa1ad;
-  --line: #2e333c;
-  --accent: #4cc3a8;
-  --accent-soft: #1b3530;
+  --line: var(--d-line);
+  --accent: var(--d-accent);
+  --accent-soft: var(--d-accent-soft);
+  --on-accent: var(--d-on-accent);
   --ok: #5bd17f;
   --ok-soft: #173322;
   --bad: #ff7b6e;
@@ -48,13 +69,14 @@
 }
 @media (prefers-color-scheme: dark) {
   :root:not([data-theme="light"]) {
-    --bg: #14171c;
-    --surface: #1d2128;
+    --bg: var(--d-bg);
+    --surface: var(--d-surface);
     --text: #e8e6e1;
     --muted: #9aa1ad;
-    --line: #2e333c;
-    --accent: #4cc3a8;
-    --accent-soft: #1b3530;
+    --line: var(--d-line);
+    --accent: var(--d-accent);
+    --accent-soft: var(--d-accent-soft);
+    --on-accent: var(--d-on-accent);
     --ok: #5bd17f;
     --ok-soft: #173322;
     --bad: #ff7b6e;
@@ -64,6 +86,15 @@
     color-scheme: dark;
   }
 }
+
+.brand { display: inline-flex; align-items: center; gap: 6px; white-space: nowrap; }
+.brand-mark { width: 30px; height: 30px; flex: none; }
+.brand-word { width: 78px; flex: none; fill: var(--accent); }
+.brand-sub { color: var(--muted); font-size: 0.86rem; font-weight: 600; }
+.b-tile { fill: var(--accent); }
+.b-letter { fill: var(--on-accent); }
+.b-badge { fill: var(--accent-soft); }
+.b-tick { fill: none; stroke: var(--accent); stroke-width: 21; stroke-linecap: round; stroke-linejoin: round; }
 /* Exam landing pages (src/landing.ts). Put inside each page after theme.css, so no extra file has to load. */
 * { box-sizing: border-box; }
 body { margin: 0; background: var(--bg); color: var(--text); font: 16px/1.6 "Inter", "Noto Sans Malayalam", system-ui, sans-serif; }
@@ -80,8 +111,7 @@ p { margin: 8px 0; }
 .seg button.on { background: var(--accent-soft); color: var(--accent); font-weight: 600; }
 /* Phones: the buttons go under the name and the link. */
 @media (max-width: 720px) { .controls { order: 3; flex-basis: 100%; margin: 0; } .seg button { font-size: 0.82rem; padding: 6px 9px; } }
-.brand { color: var(--text); text-decoration: none; font-weight: 700; font-size: 1.15rem; }
-.brand span { color: var(--accent); font-size: 0.8em; font-weight: 600; }
+.brand { color: var(--text); text-decoration: none; }
 
 h1 { font-size: 1.6rem; line-height: 1.3; margin: 12px 0 16px; }
 h1 .t-ml { display: block; font-size: 1.15rem; line-height: 1.5; margin-top: 6px; }
@@ -96,7 +126,7 @@ h2 .t-ml { font-size: 0.95rem; font-weight: 600; color: var(--muted); margin-lef
 .mock h2 { margin: 0; }
 .mock p { margin: 4px 0; }
 .button {
-  background: var(--accent); color: var(--surface); text-decoration: none; font-weight: 600; text-align: center;
+  background: var(--accent); color: var(--on-accent); text-decoration: none; font-weight: 600; text-align: center;
   border-radius: 10px; padding: 12px 20px; flex: 0 1 auto;
 }
 @media (max-width: 560px) { .button { flex: 1 1 100%; } }
@@ -168,10 +198,12 @@ h2[id] { scroll-margin-top: 12px; }
     <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7042158324915190" crossorigin="anonymous"></script>
     <!-- /web-only -->
     <script>
-      // Apply the saved theme before the page paints (avoids a light flash in dark mode).
+      // Apply the saved theme and colour before the page paints (avoids a flash of the wrong ones).
       try {
         const t = JSON.parse(localStorage.getItem("psc.theme") || '"auto"');
         if (t === "light" || t === "dark") document.documentElement.setAttribute("data-theme", t);
+        const c = JSON.parse(localStorage.getItem("psc.color") || '"blue"');
+        if (c === "teal" || c === "violet") document.documentElement.setAttribute("data-color", c);
       } catch {}
     </script>
     <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -184,7 +216,7 @@ h2[id] { scroll-margin-top: 12px; }
   <body>
     <div class="page">
       <header class="top">
-        <a class="brand" href="/psc/">Utharam <span>Kerala PSC</span></a>
+        <a class="brand" href="/psc/" aria-label="Utharam Kerala PSC"><svg class="brand-mark" viewBox="0 0 512 512" aria-hidden="true"><rect class="b-tile" width="512" height="512" rx="112"/><g transform="translate(256 256) scale(1.15) translate(-269 -259)"><path class="b-letter" transform="translate(228 240) scale(.36)" d="M-7 -390C58 -390 114 -382 159 -366C204 -351 241 -329 270 -303C298 -276 318 -246 331 -212C344 -178 350 -143 350 -108C350 -58 342 -15 327 22C311 58 289 87 261 110C239 128 213 144 183 155C154 166 120 174 80 180C41 184 -6 187 -61 187L-79 187C-105 187 -124 188 -135 189C-146 190 -155 193 -162 196C-169 200 -175 204 -178 209C-181 215 -183 221 -183 228C-183 235 -182 241 -179 246C-176 252 -172 256 -167 260C-160 264 -150 268 -138 270C-126 272 -106 273 -79 273L331 273L331 390L-96 390C-137 390 -172 388 -202 383C-232 378 -258 369 -279 357C-301 344 -318 328 -331 307C-343 287 -349 262 -349 234C-349 207 -344 183 -333 162C-322 141 -306 124 -286 110C-265 97 -241 87 -212 81C-184 75 -146 72 -100 72L-90 72C-45 72 -7 70 22 66C52 63 76 57 94 49C112 41 128 30 140 18C155 2 166 -16 172 -37C179 -58 182 -82 182 -108C182 -130 178 -151 171 -171C163 -191 152 -209 136 -225C120 -241 99 -254 74 -263C48 -272 18 -276 -18 -276C-43 -276 -66 -275 -88 -272C-109 -269 -128 -264 -144 -257C-161 -251 -176 -242 -188 -232C-200 -221 -209 -209 -216 -194C-218 -190 -219 -186 -218 -182C-217 -178 -217 -174 -218 -170C-219 -165 -220 -159 -220 -152C-221 -144 -222 -136 -222 -126C-222 -101 -216 -81 -204 -67C-193 -52 -177 -45 -158 -45C-138 -45 -124 -51 -115 -62C-107 -72 -102 -86 -102 -101C-102 -112 -104 -122 -109 -130C-113 -138 -119 -144 -127 -148C-136 -153 -146 -155 -159 -155C-178 -155 -195 -152 -210 -147C-225 -141 -240 -134 -257 -126L-326 -151C-314 -165 -297 -178 -276 -193C-254 -207 -230 -219 -204 -229C-178 -239 -152 -244 -126 -244C-86 -244 -53 -238 -28 -225C-3 -212 16 -194 29 -173C41 -151 48 -127 48 -101C48 -73 41 -47 28 -23C14 0 -7 20 -36 34C-66 48 -106 56 -155 56C-194 56 -228 48 -259 33C-289 17 -313 -5 -330 -34C-347 -63 -355 -98 -355 -139C-355 -172 -348 -203 -334 -233C-319 -263 -298 -290 -269 -314C-240 -337 -203 -356 -160 -370C-116 -383 -65 -390 -7 -390ZM-7 -390"/><circle class="b-tile" cx="370" cy="352" r="82"/><circle class="b-badge" cx="370" cy="352" r="66"/><path class="b-tick" d="M339 355L362 378L402 330"/></g></svg><svg class="brand-word" viewBox="0 0 1000 191" aria-hidden="true"><path d="M85 0C101 0 115 2 126 6C137 10 146 15 153 21C160 28 165 35 168 44C171 52 173 61 173 69C173 81 171 92 167 101C163 110 158 117 151 123C146 127 139 131 132 134C125 136 116 138 107 140C97 141 86 141 72 141L68 141C61 141 57 142 54 142C51 142 49 143 47 144C46 145 44 146 43 147C43 148 42 150 42 152C42 153 43 155 43 156C44 157 45 158 46 159C48 160 50 161 53 162C56 162 61 163 68 163L168 163L168 191L64 191C54 191 45 191 37 189C30 188 24 186 19 183C13 180 9 176 6 171C3 166 1 160 1 153C1 146 3 140 5 135C8 130 12 126 17 123C22 119 28 117 35 116C42 114 51 113 63 113L65 113C76 113 85 113 93 112C100 111 106 110 110 108C115 106 118 103 122 100C125 96 128 92 129 87C131 81 132 76 132 69C132 64 131 59 129 54C127 49 124 44 120 40C116 37 111 33 105 31C99 29 91 28 83 28C77 28 71 28 66 29C60 30 56 31 52 33C48 34 44 36 41 39C38 41 36 44 34 48C34 49 33 50 34 51C34 52 34 53 34 54C33 55 33 57 33 58C33 60 33 62 33 65C33 71 34 76 37 79C40 83 44 85 48 85C53 85 57 83 59 81C61 78 62 75 62 71C62 68 62 66 60 64C59 62 58 60 56 59C54 58 51 58 48 58C44 58 39 58 36 60C32 61 28 63 24 65L7 59C10 55 14 52 20 48C25 45 31 42 37 39C44 37 50 36 56 36C66 36 74 37 80 41C86 44 91 48 94 53C97 59 99 65 99 71C99 78 97 84 94 90C91 96 85 100 78 104C71 107 61 109 49 109C40 109 31 107 24 104C16 100 10 94 6 87C2 80 0 72 0 62C0 54 2 46 5 39C9 31 14 25 21 19C28 13 37 8 48 5C59 2 71 0 85 0ZM85 0M280 0C290 0 299 1 308 3C316 4 324 7 332 11L339 16C353 23 364 33 371 44C379 55 383 69 383 86C383 99 381 110 376 119C372 127 365 134 356 138C347 142 336 144 323 144C310 144 299 142 290 138C281 133 274 126 269 118C264 109 262 98 262 85C262 75 264 66 268 57C271 49 277 41 283 35C290 28 298 22 308 17L315 11C323 8 331 5 340 3C348 1 357 0 367 0C379 0 388 1 396 3C404 6 411 9 417 13C423 17 428 21 433 26L438 36L448 82L448 141L407 141L407 80C407 68 406 58 404 52C402 45 399 40 394 36C391 33 387 31 383 30C378 28 373 27 366 27C362 27 358 28 354 28C351 28 347 29 344 30L338 32C331 35 325 39 319 44C314 49 310 56 307 63C304 69 303 77 303 85C303 93 304 99 306 104C307 108 310 111 313 113C316 115 319 116 323 116C326 116 329 115 332 113C335 112 338 108 340 104C342 99 342 93 342 85C342 77 341 70 338 63C336 56 332 50 327 45C322 39 317 35 310 32L303 30C300 29 297 29 294 28C290 28 287 27 283 27C271 27 261 29 254 33C246 37 240 42 237 49C233 56 231 64 231 73C231 80 232 86 234 92C236 98 239 103 242 109C246 114 250 120 255 125L227 144C220 138 214 132 208 125C203 118 198 110 195 101C192 93 190 83 190 72C190 64 192 55 195 47C198 38 203 30 210 23C217 16 226 11 237 6C249 2 263 0 280 0ZM492 0C501 0 510 1 518 3C526 4 534 7 542 11L549 16C562 23 573 33 581 44C589 55 593 69 593 86C593 99 590 110 586 119C581 127 574 134 565 138C556 142 545 144 532 144C519 144 508 142 499 138C490 133 483 126 479 118C474 109 472 98 472 85C472 75 473 66 477 57C481 49 486 41 493 35C500 28 508 22 517 17L526 11C533 8 542 5 551 3C560 1 570 0 580 0C597 0 610 2 621 6C632 10 641 16 647 23C654 30 659 37 662 46C665 55 666 63 666 72C666 83 664 93 661 102C658 110 654 118 648 125C643 132 636 138 629 144L601 125C606 120 610 115 614 110C617 104 620 99 622 93C624 87 625 80 625 73C625 64 623 55 620 49C616 42 611 37 604 33C597 29 588 27 578 27C573 27 568 28 564 28C561 28 557 29 553 30L548 32C540 35 534 39 529 44C523 50 519 56 516 63C514 70 512 77 512 85C512 93 513 99 515 104C517 108 519 111 522 113C525 115 529 116 532 116C536 116 539 115 542 113C545 112 547 108 549 104C551 99 552 93 552 85C552 77 551 70 548 63C545 56 542 50 537 45C532 39 526 35 519 32L513 30C511 29 508 29 506 29C503 28 500 28 498 28C495 28 493 27 490 27C483 27 477 28 472 30C468 32 464 34 461 36C456 40 453 45 451 52C449 59 448 69 448 81L448 137L411 137L411 78L422 26C426 22 432 17 438 13C444 9 451 6 460 4C469 1 479 0 492 0ZM492 0M774 0C791 0 805 2 818 7C830 11 840 17 848 25C856 32 862 41 866 51C870 62 872 72 872 84C872 97 870 108 865 117C860 126 853 133 844 138C834 142 823 144 810 144C797 144 786 142 778 137C770 132 764 126 760 118C756 110 754 101 754 91C754 76 758 64 767 55C776 46 788 41 804 41C814 41 823 43 830 48C838 53 844 60 848 67C853 75 855 83 856 91L840 91C839 87 838 83 836 80C833 76 830 73 827 71C823 68 819 67 814 67C807 67 802 69 798 74C795 78 793 84 793 92C793 97 794 101 795 105C797 109 799 111 802 113C804 115 808 116 812 116C816 116 820 115 823 113C826 110 828 107 830 102C831 97 832 90 832 83C832 80 832 78 832 75C832 72 831 69 831 66C831 66 831 65 831 64C831 62 831 62 831 61C830 55 827 50 822 45C818 40 812 36 805 33C797 30 788 29 778 29C766 29 756 31 748 34C741 38 735 43 731 49C727 56 725 64 725 73C725 80 726 86 728 92C730 98 733 104 736 109C740 114 744 120 749 125L721 144C713 138 707 132 702 125C696 118 692 110 688 101C685 93 684 83 684 72C684 63 685 54 689 46C692 37 697 29 704 23C711 16 721 10 732 6C744 2 758 0 774 0ZM774 0M944 144C932 144 922 142 913 138C905 134 898 129 894 122C889 114 887 106 887 97C887 87 890 79 894 72C899 65 905 59 914 55C922 51 932 49 943 49C955 49 965 51 973 55C982 59 988 65 993 72C998 79 1000 87 1000 97C1000 106 998 115 993 122C989 129 982 135 974 139C965 142 955 144 944 144ZM943 77C938 77 934 78 930 82C926 85 924 90 924 97C924 103 926 108 930 112C933 115 938 117 944 117C949 117 954 115 957 112C961 109 963 104 963 97C963 90 961 85 957 82C954 78 949 77 943 77ZM943 77"/></svg><span class="brand-sub">Kerala PSC</span></a>
         <div class="controls">
           <div class="seg" role="group" aria-label="Language" data-key="psc.lang"><button type="button" value="both">Both</button><button type="button" value="ml">മലയാളം</button><button type="button" value="en">English</button></div>
           <div class="seg" role="group" aria-label="Theme" data-key="psc.theme"><button type="button" value="auto" title="Follow system setting" aria-label="Follow system setting">Auto</button><button type="button" value="light" title="Light theme" aria-label="Light theme">☀</button><button type="button" value="dark" title="Dark theme" aria-label="Dark theme">☾</button></div>
@@ -215,7 +247,13 @@ h2[id] { scroll-margin-top: 12px; }
             });
           });
           show();
-          addEventListener("pageshow", show); // back from the app, where the choice may have changed
+          // Back from the app, where the choices may have changed. The colour is chosen only there (src/store.ts).
+          addEventListener("pageshow", function () {
+            var c = "blue", root = document.documentElement;
+            show();
+            try { c = JSON.parse(localStorage.getItem("psc.color")) || c; } catch (e) {}
+            if (c === "blue") root.removeAttribute("data-color"); else root.setAttribute("data-color", c);
+          });
         })();
       </script>
       <main>
