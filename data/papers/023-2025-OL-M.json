@@ -1102,7 +1102,7 @@
     {
       "id": "023-2025-OL-M-A-032",
       "number": 32,
-      "topic": "Current Affairs – Awards",
+      "topic": "Current Affairs – Film Awards",
       "question_ml": "2024-ൽ പ്രഖ്യാപിച്ച 54മത് കേരള സംസ്ഥാന ചലച്ചിത്ര അവാർഡുകളിൽ മികച്ച നടനായി തിരഞ്ഞെടുക്കപ്പെട്ടത് ആരാണ്",
       "options": {
         "A": "മമ്മൂട്ടി",
@@ -1181,7 +1181,7 @@
     {
       "id": "023-2025-OL-M-A-034",
       "number": 34,
-      "topic": "Science – Biology",
+      "topic": "Science – Biology (Diseases)",
       "question_ml": "മലമ്പനിയുടെ രോഗകാരിയായ പ്ലാസ്മോഡിയം താഴെ പറയുന്നവയിൽ ഏത് വിഭാഗത്തിൽ പെടുന്നു",
       "options": {
         "A": "അമീബോയിഡ് പ്രോട്ടോസോവ",
@@ -1464,7 +1464,7 @@
     {
       "id": "023-2025-OL-M-A-042",
       "number": 42,
-      "topic": "Science – Physics",
+      "topic": "Science – Physics (Force and Pressure)",
       "question_ml": "ചലിച്ചുകൊണ്ടിരിക്കുന്ന ദ്രാവക പടലങ്ങൾക്കിടയിൽ അവയുടെ ആപേക്ഷിക ചലനത്തെ തടസ്സപ്പെടുത്തുന്ന വിധത്തിൽ പടലങ്ങൾക്ക് സമാന്തരമായി പ്രവർത്തിക്കുന്ന ഘർഷണബലമാണ്",
       "options": {
         "A": "വിസ്കസ് ബലം",
@@ -1499,7 +1499,7 @@
     {
       "id": "023-2025-OL-M-A-043",
       "number": 43,
-      "topic": "Science – Physics",
+      "topic": "Science – Physics (Light)",
       "question_ml": "വാഹനങ്ങളിൽ റിയർവ്യൂ മിറർ ആയി ഉപയോഗിക്കുന്ന ദർപ്പണം ഏതാണ്",
       "options": {
         "A": "സമതല ദർപ്പണം",
@@ -1534,7 +1534,7 @@
     {
       "id": "023-2025-OL-M-A-044",
       "number": 44,
-      "topic": "Science – Physics",
+      "topic": "Science – Physics (Work and Energy)",
       "question_ml": "താഴെ തന്നിട്ടുള്ളവയിൽ സ്ഥിതികോർജവുമായി ബന്ധപ്പെട്ടിട്ടുള്ള സന്ദർഭങ്ങൾ തെരഞ്ഞെടുക്കുക.",
       "statements": [
         "(i) അമർത്തിയ സ്പ്രിങ്",
@@ -1570,7 +1570,7 @@
     {
       "id": "023-2025-OL-M-A-045",
       "number": 45,
-      "topic": "Science & Technology – Space",
+      "topic": "Current Affairs – Space",
       "question_ml": "ISRO നിർമ്മിക്കുന്ന, ബഹിരാകാശത്തേക്ക് പോയി വരാൻ ഉപയോഗിക്കാവുന്ന (RLV-Reusable Launch Vehicle) വാഹനത്തിന് നൽകിയിരിക്കുന്ന പേര്",
       "options": {
         "A": "ചന്ദ്രയാൻ",
@@ -1605,7 +1605,7 @@
     {
       "id": "023-2025-OL-M-A-046",
       "number": 46,
-      "topic": "Science & Technology – Space",
+      "topic": "Current Affairs – Space",
       "question_ml": "ഇതിൽ ഏതാണ് ISRO യുടെ ആദ്യ സൌര്യ ദൌത്യം",
       "options": {
         "A": "ചന്ദ്രയാൻ-1",
@@ -1640,7 +1640,7 @@
     {
       "id": "023-2025-OL-M-A-047",
       "number": 47,
-      "topic": "Science – Chemistry",
+      "topic": "Science – Chemistry (Periodic Table)",
       "question_ml": "ആവർത്തനപ്പട്ടികയിൽ ഗ്രൂപ്പിൽ മുകളിലേക്ക് പോകുംത്തോറും ലോഹഗുണം",
       "options": {
         "A": "കൂടുന്നു",
@@ -1674,7 +1674,7 @@
     {
       "id": "023-2025-OL-M-A-048",
       "number": 48,
-      "topic": "Science – Chemistry",
+      "topic": "Science – Chemistry (Acids and Bases)",
       "question_ml": "അമോണിയം സൾഫേറ്റ്",
       "options": {
         "A": "ബേസിക് ലവണം",
@@ -1713,7 +1713,7 @@
     {
       "id": "023-2025-OL-M-A-049",
       "number": 49,
-      "topic": "Science – Chemistry",
+      "topic": "Science – Chemistry (Carbon Compounds)",
       "question_ml": "നാഡീ വ്യവസ്ഥയ്ക്ക് ഉത്തേജനം നല്കുന്ന ഏത് ആൽക്കലോയ്ഡ് ആണ് ചായയിലും കാപ്പിയിലും അടങ്ങിയിരിക്കുന്നത്",
       "options": {
         "A": "നിക്കോട്ടിൻ",
@@ -1748,7 +1748,7 @@
     {
       "id": "023-2025-OL-M-A-050",
       "number": 50,
-      "topic": "Science – Chemistry",
+      "topic": "Science – Chemistry (Chemical Reactions)",
       "question_ml": "താഴെപറയുന്നവയിൽ ഏതാണ് രാസമാറ്റത്തെ പ്രതിനിധീകരിക്കാത്തത്.",
       "options": {
         "A": "ഇലകൾ കത്തിക്കുന്നത്",
@@ -1783,7 +1783,7 @@
     {
       "id": "023-2025-OL-M-A-051",
       "number": 51,
-      "topic": "Science – Physics",
+      "topic": "Science – Physics (Gas Laws)",
       "question_ml": "വായു കുമിളകൾ താഴെ നിന്ന് ജലത്തിന്റെ ഉപരിതലത്തിലേക്ക് നീങ്ങുമ്പോൾ വികസിക്കുന്നു. ഇത് ഏതിന്റെ ഒരു ഉദാഹരണമാണ്",
       "options": {
         "A": "ബോയിൽ നിയമം",

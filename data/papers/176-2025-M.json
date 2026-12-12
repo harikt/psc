@@ -2926,7 +2926,7 @@
     {
       "id": "176-2025-M-A-071",
       "number": 71,
-      "topic": "Science – Psychology",
+      "topic": "Science – Psychology (Personality)",
       "question_ml": "വ്യക്തിപരമായ വളർച്ചയ്ക്കും സ്വയം യാഥാർത്ഥ്യമാക്കലിനും ഊന്നൽ നൽകുന്ന മനഃശാസ്ത്ര സമീപനം ഏതാണ്?",
       "question_en": "Which psychological approach emphasizes personal growth and self-actualization?",
       "options": {
@@ -2971,7 +2971,7 @@
     {
       "id": "176-2025-M-A-072",
       "number": 72,
-      "topic": "Science – Psychology",
+      "topic": "Science – Psychology (Memory and Perception)",
       "question_ml": "\"ചില ഉത്തേജകങ്ങളിൽ തിരഞ്ഞെടുത്ത് ശ്രദ്ധ കേന്ദ്രീകരിക്കുന്നതിൽ\" ഉൾപ്പെടുന്ന പ്രധാന പ്രക്രിയയെ വിളിക്കുന്നു:",
       "question_en": "The main process involved in “selectively focusing on certain stimuli” is called:",
       "options": {
@@ -3005,7 +3005,7 @@
     {
       "id": "176-2025-M-A-073",
       "number": 73,
-      "topic": "Science – Psychology",
+      "topic": "Science – Psychology (Memory and Perception)",
       "question_ml": "ഗെസ്റ്റാൾട്ട് സൈക്കോളജിയെക്കുറിച്ചുള്ള ഇനിപ്പറയുന്ന പ്രസ്താവനകളിൽ ഏതാണ് ശരി?",
       "question_en": "Which of the following statements about Gestalt psychology is TRUE?",
       "options": {
@@ -3039,7 +3039,7 @@
     {
       "id": "176-2025-M-A-074",
       "number": 74,
-      "topic": "Science – Psychology",
+      "topic": "Science – Psychology (Social Behaviour)",
       "question_ml": "മുൻവിധിയെയും വിവേചനത്തെയും കുറിച്ചുള്ള ഏത് പ്രസ്താവന ശരിയാണ്?",
       "question_en": "Which statement about prejudice and discrimination is CORRECT?",
       "options": {
@@ -3077,7 +3077,7 @@
     {
       "id": "176-2025-M-A-075",
       "number": 75,
-      "topic": "Science – Psychology",
+      "topic": "Science – Psychology (Development)",
       "question_ml": "എറിക്സണിന്റെ അഭിപ്രായത്തിൽ, കൗമാരകാലത്തെ പ്രാഥമിക മാനസിക സാമൂഹിക സംഘർഷം ഇവയാണ്:",
       "question_en": "According to Erikson, the primary psychosocial conflict during adolescence is:",
       "options": {
@@ -3114,7 +3114,7 @@
     {
       "id": "176-2025-M-A-076",
       "number": 76,
-      "topic": "Science – Psychology",
+      "topic": "Science – Psychology (Learning)",
       "question_ml": "മനഃശാസ്ത്രത്തിൽ \"മോഡലിംഗിനെ\" ഏറ്റവും നന്നായി ഉദാഹരണമാക്കുന്നത് ഏതാണ്?",
       "question_en": "Which of the following best exemplifies “modelling in psychology”?",
       "options": {
@@ -3148,7 +3148,7 @@
     {
       "id": "176-2025-M-A-077",
       "number": 77,
-      "topic": "Science – Psychology",
+      "topic": "Science – Psychology (Development)",
       "question_ml": "സാംസ്കാരിക അഭാവം ഏത് മാനസിക മേഖലയെയാണ് ഏറ്റവും ശക്തമായി ബാധിക്കുന്നത്?",
       "question_en": "Cultural deprivation most strongly affects which psychological domain?",
       "options": {
@@ -3182,7 +3182,7 @@
     {
       "id": "176-2025-M-A-078",
       "number": 78,
-      "topic": "Science – Psychology",
+      "topic": "Science – Psychology (Social Behaviour)",
       "question_ml": "ഇന്റർ-ഗ്രൂപ്പ് സംഘർഷത്തെക്കുറിച്ചുള്ള ഏത് പ്രസ്താവനയാണ് ശരി?",
       "question_en": "Which statement regarding inter-group conflict is TRUE?",
       "options": {
@@ -3216,7 +3216,7 @@
     {
       "id": "176-2025-M-A-079",
       "number": 79,
-      "topic": "Science – Psychology",
+      "topic": "Science – Psychology (Memory and Perception)",
       "question_ml": "മനഃശാസ്ത്രപരമായ ആശയത്തെ അതിന്റെ ശരിയായ വിവരണവുമായി പൊരുത്തപ്പെടുത്തുക",
       "question_en": "Match the psychological concept with its correct description:",
       "statements": [
@@ -3262,7 +3262,7 @@
     {
       "id": "176-2025-M-A-080",
       "number": 80,
-      "topic": "Science – Psychology",
+      "topic": "Science – Psychology (Development)",
       "question_ml": "സൈദ്ധാന്തികരെ അവരുടെ സംഭാവനയുമായി പൊരുത്തപ്പെടുത്തുക:",
       "question_en": "Match the theorist to their contribution :",
       "statements": [

@@ -1281,7 +1281,7 @@
     {
       "id": "084-2025-M-A-038",
       "number": 38,
-      "topic": "Science – Physics",
+      "topic": "Science – Physics (Light)",
       "question_ml": "പ്രകാശത്തിന്റെ തരംഗ സിദ്ധാന്തം ആവിഷ്ക്കരിച്ച ശാസ്ത്രജ്ഞൻ ആര് ?",
       "options": {
         "A": "സർ ഐസക് ന്യൂട്ടൺ",
@@ -1320,7 +1320,7 @@
     {
       "id": "084-2025-M-A-039",
       "number": 39,
-      "topic": "Science – Physics",
+      "topic": "Science – Physics (Force and Pressure)",
       "question_ml": "താഴെ തന്നിട്ടുള്ളവയിൽ ഏറ്റവും ശക്തി കുറഞ്ഞ ബലം ഏതാണ് ?",
       "options": {
         "A": "ഗുരുത്വാകർഷണ ബലം",
@@ -1351,7 +1351,7 @@
     {
       "id": "084-2025-M-A-040",
       "number": 40,
-      "topic": "Science – Physics",
+      "topic": "Science – Physics (Units and Measurement)",
       "question_ml": "kWh (കിലോ വാട്ട് ഔവർ) എന്നത് ഏത് ഭൗതിക അളവിന്റെ യൂണിറ്റ് ആണ് ?",
       "options": {
         "A": "സമയം (Time)",
@@ -1378,7 +1378,7 @@
     {
       "id": "084-2025-M-A-041",
       "number": 41,
-      "topic": "Science & Technology – Space",
+      "topic": "Current Affairs – Space",
       "question_ml": "ഭൂമിയുടെ Low-Earth ഭ്രമണ പഥത്തിൽ, രണ്ട് ബഹിരാകാശ വാഹനങ്ങൾക്കിടയിൽ ഡോക്കിംഗും (docking) അൺഡോക്കിംഗും (undocking) പരീക്ഷിക്കുന്നതിനായി വിക്ഷേപിച്ച ISRO ദൗത്യത്തിന്റെ പേര്",
       "options": {
         "A": "ഗഗൻയാൻ",
@@ -1436,7 +1436,7 @@
     {
       "id": "084-2025-M-A-043",
       "number": 43,
-      "topic": "Science – Chemistry",
+      "topic": "Science – Chemistry (Periodic Table)",
       "question_ml": "അറ്റോമിക സംഖ്യ 120 ഉള്ള മൂലകത്തിന്റെ IUPAC നാമം ആണ്",
       "options": {
         "A": "അൺ ബൈനിലിയം",
@@ -1470,7 +1470,7 @@
     {
       "id": "084-2025-M-A-044",
       "number": 44,
-      "topic": "Science – Chemistry",
+      "topic": "Science – Chemistry (Periodic Table)",
       "question_ml": "താഴെ തന്നിരിക്കുന്നവയിൽ അർധലോഹങ്ങൾ (ഉപലോഹം) അല്ലാത്തവയാണ്",
       "options": {
         "A": "സിലിക്കൺ",
@@ -2007,7 +2007,7 @@
     {
       "id": "084-2025-M-A-062",
       "number": 62,
-      "topic": "Science – Chemistry",
+      "topic": "Science – Chemistry (Fuels)",
       "question_ml": "ഗാർഹിക ആവശ്യത്തിന് ഉപയോഗിക്കുന്ന LPG ഇന്ധനത്തിൽ ഗന്ധം ലഭിക്കുന്നതിനായി ചേർക്കുന്ന കെമിക്കൽ ഏതാണ് ?",
       "options": {
         "A": "മീഥൈൽ ഐസോ സയനേറ്റ്",
@@ -2042,7 +2042,7 @@
     {
       "id": "084-2025-M-A-063",
       "number": 63,
-      "topic": "Science – Chemistry",
+      "topic": "Science – Chemistry (Hydrogen, Oxygen and Other Gases)",
       "question_ml": "ഡ്രൈ ഐസ് എന്ന് അറിയപ്പെടുന്നത് എന്താണ് ?",
       "options": {
         "A": "സോളിഡ് ഓക്സിജൻ",
@@ -2165,7 +2165,7 @@
     {
       "id": "084-2025-M-A-067",
       "number": 67,
-      "topic": "Science – Physics",
+      "topic": "Science – Physics (Gas Laws)",
       "question_ml": "ഊഷ്മാവ് സ്ഥിരമായിരിക്കുമ്പോൾ ഒരു വാതകത്തിൽ വ്യാപ്തവും മർദ്ദവും വിപരീതാനുപാതത്തിലായിരിക്കും എന്ന് പ്രതിപാദിക്കുന്ന നിയമം ഏതാണ് ?",
       "options": {
         "A": "ബോയിൽസ് നിയമം",
@@ -2196,7 +2196,7 @@
     {
       "id": "084-2025-M-A-068",
       "number": 68,
-      "topic": "Science – Physics",
+      "topic": "Science – Physics (States of Matter)",
       "question_ml": "ഖര പദാർത്ഥങ്ങൾ ചൂടാക്കുമ്പോൾ ദ്രാവകമാകാതെ നേരിട്ട് വാതകരൂപത്തിലാകുന്ന പ്രക്രിയയെ വിളിക്കുന്ന പേരെന്ത് ?",
       "options": {
         "A": "വികിരണം (Radiation)",

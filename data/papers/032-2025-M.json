@@ -1126,7 +1126,7 @@
     {
       "id": "032-2025-M-A-033",
       "number": 33,
-      "topic": "Current Affairs – Awards",
+      "topic": "Current Affairs – Literary Awards",
       "question_ml": "2024-ലെ എഴുത്തച്ഛൻ പുരസ്ക്കാരം നേടിയത് ആര് ?",
       "options": {
         "A": "എസ്. ഹരീഷ്",
@@ -1470,7 +1470,7 @@
     {
       "id": "032-2025-M-A-042",
       "number": 42,
-      "topic": "Science – Physics",
+      "topic": "Science – Physics (Light)",
       "question_ml": "ഒപ്റ്റിക്കൽ ഫൈബറിലൂടെ പ്രകാശം കടന്നുപോകുന്നത് ഏത് തത്വം അനുസരിച്ചാണ് ?",
       "options": {
         "A": "അപവർത്തനം",
@@ -1536,7 +1536,7 @@
     {
       "id": "032-2025-M-A-044",
       "number": 44,
-      "topic": "Science – Physics",
+      "topic": "Science – Physics (Light)",
       "question_ml": "ഒരു കോൺകേവ് ദർപ്പണത്തിനു മുമ്പിൽ 10 cm അകലെ പ്രകാശിക്കുന്ന വസ്തു വച്ചപ്പോൾ അതിന്റെ യഥാർത്ഥ പ്രതിബിംബം ദർപ്പണത്തിൽ നിന്ന് 40 cm അകലെ രൂപപ്പെടുന്നു. ദർപ്പണത്തിന്റെ ഫോക്കസ് ദൂരം കണക്കാക്കുക.",
       "options": {
         "A": "–8 cm",
@@ -1629,7 +1629,7 @@
     {
       "id": "032-2025-M-A-047",
       "number": 47,
-      "topic": "Science – Chemistry",
+      "topic": "Science – Chemistry (Chemical Reactions)",
       "question_ml": "കുമ്മായം അടിച്ച ചുവരിൽ ഒരു തിളക്കം കാണപ്പെടുന്നത് എന്തു രൂപപ്പെടുന്നതു കൊണ്ടാണ് ?",
       "options": {
         "A": "കാൽസ്യം ഹൈഡ്രോക്സൈഡ്",
@@ -1660,7 +1660,7 @@
     {
       "id": "032-2025-M-A-048",
       "number": 48,
-      "topic": "Science – Chemistry",
+      "topic": "Science – Chemistry (Chemical Reactions)",
       "question_ml": "ഇരുമ്പു ഫയലിംഗുകളിൽ നേർപ്പിച്ച ഹൈഡ്രോക്ലോറിക് ആസിഡ് ചേർക്കുമ്പോൾ എന്തു സംഭവിക്കും ?",
       "options": {
         "A": "FeCl₃, H₂ ഉണ്ടാകുന്നു",
@@ -1695,7 +1695,7 @@
     {
       "id": "032-2025-M-A-049",
       "number": 49,
-      "topic": "Science – Chemistry",
+      "topic": "Science – Chemistry (Atomic Structure)",
       "question_ml": "d സബ്ഷെല്ലിൽ ഉൾക്കൊള്ളാവുന്ന ഇലക്ട്രോണുകളുടെ പരമാവധി എണ്ണം",
       "options": {
         "A": "2",
@@ -1729,7 +1729,7 @@
     {
       "id": "032-2025-M-A-050",
       "number": 50,
-      "topic": "Science – Chemistry",
+      "topic": "Science – Chemistry (Metals and Ores)",
       "question_ml": "_________ ഉൽപ്പാദനത്തിനുള്ള അസംസ്കൃത വസ്തുവാണ് ഇൽമനൈറ്റ്.",
       "options": {
         "A": "MnO₂",
@@ -1829,7 +1829,7 @@
     {
       "id": "032-2025-M-A-053",
       "number": 53,
-      "topic": "Kerala Culture – Cinema",
+      "topic": "Kerala Culture – Film Awards",
       "question_ml": "മികച്ച സിനിമാനടനുള്ള ദേശീയ അവാർഡ് ലഭിച്ച ആദ്യ മലയാള നടൻ ആര് ?",
       "options": {
         "A": "ബാലൻ കെ. നായർ",
@@ -1927,7 +1927,7 @@
     {
       "id": "032-2025-M-A-056",
       "number": 56,
-      "topic": "Kerala Culture – Cinema",
+      "topic": "Kerala Culture – Film Awards",
       "question_ml": "താഴെ കൊടുത്ത പ്രസ്താവനകളിൽ ശരിയായത് ഏതൊക്കെ ?",
       "statements": [
         "i. ഷാജി എൻ. കരുൺ ആദ്യമായി സംവിധാനം ചെയ്ത സിനിമയാണ് പിറവി.",

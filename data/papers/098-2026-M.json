@@ -1319,7 +1319,7 @@
     {
       "id": "098-2026-M-A-034",
       "number": 34,
-      "topic": "Science – Physics",
+      "topic": "Science – Physics (Force and Pressure)",
       "question_ml": "പാസ്കൽ നിയമം ബന്ധപ്പെട്ടത് :",
       "options": {
         "A": "സമ്മർദ്ദം",
@@ -1350,7 +1350,7 @@
     {
       "id": "098-2026-M-A-035",
       "number": 35,
-      "topic": "Science – Physics",
+      "topic": "Science – Physics (Heat)",
       "question_ml": "ഗ്യാസിന്റെ ഊർജ്ജം ആശ്രയിക്കുന്നത് :",
       "options": {
         "A": "താപനില",
@@ -1447,7 +1447,7 @@
     {
       "id": "098-2026-M-A-038",
       "number": 38,
-      "topic": "Science – Physics",
+      "topic": "Science – Physics (Motion)",
       "question_ml": "ഒരു വസ്തു വിശ്രമാവസ്ഥയിൽ തുടരാൻ കാരണം :",
       "options": {
         "A": "ബലം",
@@ -1547,7 +1547,7 @@
     {
       "id": "098-2026-M-A-041",
       "number": 41,
-      "topic": "Science – Chemistry",
+      "topic": "Science – Chemistry (Acids and Bases)",
       "question_ml": "താഴെ പറയുന്നവയിൽ ഏറ്റവും ശക്തി കുറഞ്ഞ ആസിഡ് ഏത്?",
       "options": {
         "A": "പ്രൊപ്പനോയിക് ആസിഡ്",
@@ -1613,7 +1613,7 @@
     {
       "id": "098-2026-M-A-043",
       "number": 43,
-      "topic": "Science – Chemistry",
+      "topic": "Science – Chemistry (Periodic Table)",
       "question_ml": "താഴെ പറയുന്ന ലാന്തനോയിഡുകളിൽ +3 ഓക്സീകരണാവസ്ഥയെ കൂടാതെ +2 ഓക്സീകരണാവസ്ഥ കാണിക്കുന്ന മൂലകം ഏത്?",
       "options": {
         "A": "സീറിയം",
@@ -1648,7 +1648,7 @@
     {
       "id": "098-2026-M-A-044",
       "number": 44,
-      "topic": "Science – Chemistry",
+      "topic": "Science – Chemistry (Periodic Table)",
       "question_ml": "താഴെ പറയുന്ന ജോഡികളിൽ ഒരേ ആറ്റോമിക ആരമുള്ള മൂലകങ്ങൾ ഏത്?",
       "options": {
         "A": "Sc & Ni",

@@ -1498,7 +1498,7 @@
     {
       "id": "122-2024-M-A-042",
       "number": 42,
-      "topic": "Science – Physics",
+      "topic": "Science – Physics (Light)",
       "question_ml": "പ്രകാശരശ്മി ഒരു പ്രിസത്തിൽ കൂടി കടന്നു പോകുമ്പോൾ ഏഴ് വർണ്ണങ്ങളായി മാറുന്ന പ്രതിഭാസമാണ്",
       "options": {
         "A": "അപവർത്തനം",
@@ -1537,7 +1537,7 @@
     {
       "id": "122-2024-M-A-043",
       "number": 43,
-      "topic": "Science – Physics",
+      "topic": "Science – Physics (Motion)",
       "question_ml": "'Law of inertia' എന്നറിയപ്പെടുന്ന ന്യൂട്ടന്റെ ചലന നിയമം ഏത് ?",
       "options": {
         "A": "ന്യൂട്ടന്റെ ഒന്നാം ചലന നിയമം",
@@ -1568,7 +1568,7 @@
     {
       "id": "122-2024-M-A-044",
       "number": 44,
-      "topic": "Science – Physics",
+      "topic": "Science – Physics (Force and Pressure)",
       "question_ml": "ഹൈഡ്രോളിക് ലിഫ്റ്റിന്റെ പ്രവർത്തന തത്വം എന്ത് ?",
       "options": {
         "A": "ആർക്കമെഡിസ് തത്വം",
@@ -1634,7 +1634,7 @@
     {
       "id": "122-2024-M-A-046",
       "number": 46,
-      "topic": "Science & Technology – Space",
+      "topic": "Current Affairs – Space",
       "question_ml": "ചന്ദ്രയാൻ-3-ന്റെ ലാൻഡറിന്റെ പേര് എന്ത് ?",
       "options": {
         "A": "വിക്രം",
@@ -1673,7 +1673,7 @@
     {
       "id": "122-2024-M-A-047",
       "number": 47,
-      "topic": "Science – Chemistry",
+      "topic": "Science – Chemistry (Periodic Table)",
       "question_ml": "ആധുനിക ആവർത്തന പട്ടികയിലെ ആറ്റോമിക നമ്പർ ഏറ്റവും കൂടിയ മൂലകത്തിന്റെ പേര് എന്ത് ?",
       "options": {
         "A": "ഒഗനെസൺ",
@@ -1715,7 +1715,7 @@
     {
       "id": "122-2024-M-A-048",
       "number": 48,
-      "topic": "Science – Chemistry",
+      "topic": "Science – Chemistry (Acids and Bases)",
       "question_ml": "ഏത് നിശ്ചിത അനുപാതത്തിൽ ഏതെല്ലാം ഗാഢ ആസിഡുകൾ ചേർത്താണ് അക്വാറീജിയ ലഭിക്കുന്നത് ?",
       "options": {
         "A": "1 HCl : 3 HNO₃",
@@ -1749,7 +1749,7 @@
     {
       "id": "122-2024-M-A-049",
       "number": 49,
-      "topic": "Science – Chemistry",
+      "topic": "Science – Chemistry (Periodic Table)",
       "question_ml": "ശാസ്ത്രജ്ഞനും അവർ മൂലകങ്ങളെ വർഗ്ഗീകരിച്ചിരിക്കുന്ന ബന്ധവും താഴെ നൽകിയിരിക്കുന്നു. അതിൽ ഏറ്റവും ശരിയായത് തെരഞ്ഞെടുക്കുക.",
       "statements": [
         "1. ഹെൻറി മോസ്‌ലി – a. ആറ്റോമിക മാസ്സ്",
@@ -1793,7 +1793,7 @@
     {
       "id": "122-2024-M-A-050",
       "number": 50,
-      "topic": "Science – Chemistry",
+      "topic": "Science – Chemistry (Metals and Ores)",
       "question_ml": "ഏറ്റവും കാഠിന്യമുള്ള ലോഹം ഏത് ?",
       "options": {
         "A": "ഓസ്മിയം",
@@ -1835,7 +1835,7 @@
     {
       "id": "122-2024-M-A-051",
       "number": 51,
-      "topic": "Science – Physics",
+      "topic": "Science – Physics (Gas Laws)",
       "question_ml": "താഴെ നൽകിയിരിക്കുന്ന ഗ്രാഫുകളിൽ ഏതാണ് ബോയിൽ നിയമം അനുസരിക്കാത്തത് ?",
       "options": {
         "A": "PV – P ഗ്രാഫ് (P-അക്ഷത്തിന് സമാന്തരമായ തിരശ്ചീന രേഖ)",
@@ -2009,7 +2009,7 @@
     {
       "id": "122-2024-M-A-056",
       "number": 56,
-      "topic": "Current Affairs – Awards",
+      "topic": "Current Affairs – Film Awards",
       "question_ml": "അന്താരാഷ്ട്ര ഫീച്ചർ സിനിമ വിഭാഗത്തിൽ 2024-ൽ ഓസ്കാർ പുരസ്കാരം ലഭിച്ച സിനിമ",
       "options": {
         "A": "ഓപ്പൻ ഹൈമർ",

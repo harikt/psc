@@ -1359,7 +1359,7 @@
     {
       "id": "094-2024-M-A-034",
       "number": 34,
-      "topic": "Science – Biology",
+      "topic": "Science – Biology (Human Body)",
       "question_ml": "പേശികളെ അസ്ഥിയുമായി ബന്ധിപ്പിക്കുന്ന യോജകകല ഏത് ?",
       "options": {
         "A": "സ്നായുക്കൾ",
@@ -1432,7 +1432,7 @@
     {
       "id": "094-2024-M-A-036",
       "number": 36,
-      "topic": "Science – Biology",
+      "topic": "Science – Biology (Human Body)",
       "question_ml": "ദ്രാവകാവസ്ഥയിലുള്ള യോജകകലയ്ക്ക് ഉദാഹരണം ഏത് ?",
       "options": {
         "A": "തരുണാസ്ഥി",
@@ -1463,7 +1463,7 @@
     {
       "id": "094-2024-M-A-037",
       "number": 37,
-      "topic": "Science – Biology",
+      "topic": "Science – Biology (Human Body)",
       "question_ml": "മനുഷ്യ ശരീരത്തിൽ ഉപാപചയപ്രവർത്തനങ്ങളുടെ ഫലമായുണ്ടാകുന്ന വിഷവസ്തുവായ അമോണിയയെ വിഷാംശം കുറഞ്ഞ യൂറിയയാക്കി മാറ്റുന്ന അവയവം ഏത് ?",
       "options": {
         "A": "വൃക്കകൾ",
@@ -1501,7 +1501,7 @@
     {
       "id": "094-2024-M-A-038",
       "number": 38,
-      "topic": "Science – Biology",
+      "topic": "Science – Biology (Hormones)",
       "question_ml": "മുതിർന്ന വ്യക്തികളിൽ സൊമാറ്റോട്രോപ്പിന്റെ അമിത ഉൽപാദനം മൂലം ഉണ്ടാകുന്ന അവസ്ഥ ഏത് ?",
       "options": {
         "A": "ക്രെറ്റിനിസം",
@@ -1536,7 +1536,7 @@
     {
       "id": "094-2024-M-A-039",
       "number": 39,
-      "topic": "Science – Biology",
+      "topic": "Science – Biology (Digestion)",
       "question_ml": "ഉമിനീരിൽ അടങ്ങിയിരിക്കുന്ന ഏത് രാസാഗ്നിയാണ് ഭക്ഷണത്തിലുള്ള സൂക്ഷ്മ രോഗാണുക്കളെ നശിപ്പിക്കുന്നത് ?",
       "options": {
         "A": "ലൈസോസൈം",
@@ -1650,7 +1650,7 @@
     {
       "id": "094-2024-M-A-042",
       "number": 42,
-      "topic": "Science – Physics",
+      "topic": "Science – Physics (Work and Energy)",
       "question_ml": "1m ഉയരത്തിലുള്ള മേശപ്പുറത്ത് സ്ഥിതി ചെയ്യുന്ന 0.2 kg മാസ്സുള്ള ഒരു ബോക്സിന്റെ സ്ഥിതികോർജം എത്രയായിരിക്കും ? (g = 10 m/s²)",
       "options": {
         "A": "1 J",
@@ -1681,7 +1681,7 @@
     {
       "id": "094-2024-M-A-043",
       "number": 43,
-      "topic": "Science – Physics",
+      "topic": "Science – Physics (Light)",
       "question_ml": "നക്ഷത്രങ്ങൾ മിന്നിത്തിളങ്ങുന്നതിന് കാരണമായ പ്രകാശ പ്രതിഭാസം ഏതാണ് ?",
       "options": {
         "A": "പ്രകീർണ്ണനം",
@@ -1716,7 +1716,7 @@
     {
       "id": "094-2024-M-A-044",
       "number": 44,
-      "topic": "Science – Physics",
+      "topic": "Science – Physics (Heat)",
       "question_ml": "ഫാറൻഹീറ്റ് സ്കെയിലിൽ 32°F താപനിലക്ക് തുല്യമായ സെൽഷ്യസ് സ്കെയിലിലെ താപനില",
       "options": {
         "A": "0°C",
@@ -1751,7 +1751,7 @@
     {
       "id": "094-2024-M-A-045",
       "number": 45,
-      "topic": "Science & Technology – Space",
+      "topic": "Current Affairs – Space",
       "question_ml": "ഇന്ത്യയിൽ ദേശീയ ബഹിരാകാശ ദിനമായി പ്രഖ്യാപിക്കപ്പെട്ട തീയ്യതി ഏതാണ് ?",
       "options": {
         "A": "സെപ്റ്റംബർ 23",
@@ -1785,7 +1785,7 @@
     {
       "id": "094-2024-M-A-046",
       "number": 46,
-      "topic": "Science & Technology – Space",
+      "topic": "Current Affairs – Space",
       "question_ml": "സൂര്യനെയും ബാഹ്യവലയങ്ങളെയും കുറിച്ച് പഠിക്കാൻ ഐ. എസ്. ആർ. ഒ. തയ്യാറാക്കുന്ന ദൗത്യത്തിന്റെ പേര്",
       "options": {
         "A": "ഗഗൻയാൻ",
@@ -1820,7 +1820,7 @@
     {
       "id": "094-2024-M-A-047",
       "number": 47,
-      "topic": "Science – Chemistry",
+      "topic": "Science – Chemistry (Acids and Bases)",
       "question_ml": "രാജദ്രാവകം [അക്വാറീജിയ] എന്നാൽ",
       "options": {
         "A": "നൈട്രിക്കാസിഡ്, ഹൈഡ്രോക്ലോറിക്കാസിഡ് 1: 3",
@@ -1881,7 +1881,7 @@
     {
       "id": "094-2024-M-A-049",
       "number": 49,
-      "topic": "Science – Chemistry",
+      "topic": "Science – Chemistry (Solutions)",
       "question_ml": "താഴെപ്പറയുന്നവയിൽ യഥാർത്ഥ ലായനി ഏത് ?",
       "options": {
         "A": "പാൽ",
@@ -1919,7 +1919,7 @@
     {
       "id": "094-2024-M-A-050",
       "number": 50,
-      "topic": "Science – Chemistry",
+      "topic": "Science – Chemistry (Metals and Ores)",
       "question_ml": "താഴെപ്പറയുന്നവയിൽ സിങ്ക് ബ്ലെൻഡ് എന്നറിയപ്പെടുന്നത്",
       "options": {
         "A": "സിങ്ക് കാർബണേറ്റ്",
@@ -1953,7 +1953,7 @@
     {
       "id": "094-2024-M-A-051",
       "number": 51,
-      "topic": "Current Affairs – Awards",
+      "topic": "Current Affairs – Nobel Prize (Chemistry)",
       "question_ml": "2023 രസതന്ത്രത്തിനുള്ള നോബൽ സമ്മാനം താഴെപ്പറയുന്നവയിൽ ഏത് വിഷയവുമായി ബന്ധപ്പെട്ടതാണ് ?",
       "options": {
         "A": "ക്ലിക്ക് കെമിസ്ട്രി",

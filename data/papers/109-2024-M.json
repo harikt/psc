@@ -1470,7 +1470,7 @@
     {
       "id": "109-2024-M-A-042",
       "number": 42,
-      "topic": "Science – Physics",
+      "topic": "Science – Physics (Gravitation)",
       "question_ml": "ഗുരുത്വാകർഷണം മൂലമുള്ള ത്വരണം (g) യെ സംബന്ധിച്ച് താഴെപ്പറയുന്ന പ്രസ്താവനകളിൽ ശരിയായവ ഏതെല്ലാം?",
       "statements": [
         "(i) ധ്രുവപ്രദേശങ്ങളിൽ ‘g’ യ്ക്ക് പരമാവധി മൂല്യം ഉണ്ട്",
@@ -1506,7 +1506,7 @@
     {
       "id": "109-2024-M-A-043",
       "number": 43,
-      "topic": "Science – Physics",
+      "topic": "Science – Physics (Work and Energy)",
       "question_ml": "‘h’ ഉയരത്തിൽ നിന്നും താഴേക്ക് പതിക്കുന്ന ഒരു വസ്തു പകുതി ദൂരം (h/2) സഞ്ചരിച്ചു കഴിയുമ്പോൾ അതിന്റെ സ്ഥിതികോർജ്ജവും ഗതികോർജ്ജവും തമ്മിലുള്ള അനുപാതം എത്രയായിരിക്കും?",
       "options": {
         "A": "2 : 1",
@@ -1537,7 +1537,7 @@
     {
       "id": "109-2024-M-A-044",
       "number": 44,
-      "topic": "Science – Physics",
+      "topic": "Science – Physics (Sound)",
       "question_ml": "താഴെപ്പറയുന്ന മാധ്യമങ്ങളെ അവയിലൂടെയുള്ള ശബ്ദതരംഗങ്ങളുടെ പ്രവേഗത്തിന്റെ അടിസ്ഥാനത്തിൽ ആരോഹണക്രമത്തിൽ എഴുതുക :",
       "statements": [
         "(i) ശുദ്ധജലം",
@@ -1647,7 +1647,7 @@
     {
       "id": "109-2024-M-A-047",
       "number": 47,
-      "topic": "Science – Chemistry",
+      "topic": "Science – Chemistry (Chemical Reactions)",
       "question_ml": "താഴെപ്പറയുന്നവയിൽ ഏത് സംയുക്തത്തിന്റെ നിർമ്മാണത്തിനാണ് സ്പോഞ്ചി അയൺ ഉൽപ്രേരകമായി ഉപയോഗിക്കുന്നത്?",
       "options": {
         "A": "യൂറിയ",
@@ -1685,7 +1685,7 @@
     {
       "id": "109-2024-M-A-048",
       "number": 48,
-      "topic": "Science – Chemistry",
+      "topic": "Science – Chemistry (Metals and Ores)",
       "question_ml": "കലാമിൻ എന്നത് ഏത് ലോഹത്തിന്റെ അയിരാണ്?",
       "options": {
         "A": "അലുമിനിയം",
@@ -1724,7 +1724,7 @@
     {
       "id": "109-2024-M-A-049",
       "number": 49,
-      "topic": "Science – Chemistry",
+      "topic": "Science – Chemistry (Atomic Structure)",
       "question_ml": "താഴെപ്പറയുന്നവയിൽ തെറ്റായ പ്രസ്താവന ഏത്?",
       "options": {
         "A": "ന്യൂട്രോൺ ഇല്ലാത്ത മൂലകമാണ് ഹൈഡ്രജൻ",
@@ -1759,7 +1759,7 @@
     {
       "id": "109-2024-M-A-050",
       "number": 50,
-      "topic": "Science & Technology – Health",
+      "topic": "Current Affairs – Science & Technology: Health",
       "question_ml": "ഇന്ത്യയിലെ ആദ്യത്തെ ബ്രെയിൻ ഹെൽത്ത് ക്ലിനിക് ആരംഭിച്ച സ്ഥലം ഏത്?",
       "options": {
         "A": "മുംബൈ",
@@ -1786,7 +1786,7 @@
     {
       "id": "109-2024-M-A-051",
       "number": 51,
-      "topic": "Science & Technology – Space",
+      "topic": "Current Affairs – Space",
       "question_ml": "താഴെപ്പറയുന്നവയിൽ ഏതാണ് ചന്ദ്രയാൻ-3 മിഷൻ റോവർ?",
       "options": {
         "A": "ഭീം",
@@ -2037,7 +2037,7 @@
     {
       "id": "109-2024-M-A-058",
       "number": 58,
-      "topic": "Current Affairs – Awards",
+      "topic": "Current Affairs – Literary Awards",
       "question_ml": "മലയാള വിഭാഗത്തിൽ കേന്ദ്ര സാഹിത്യ അക്കാദമിയുടെ 2023-ലെ ബാലസാഹിത്യ പുരസ്കാരം ലഭിച്ചത് ആർക്ക്?",
       "options": {
         "A": "പി. നരേന്ദ്രനാഥ്",

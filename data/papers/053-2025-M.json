@@ -1302,7 +1302,7 @@
     {
       "id": "053-2025-M-A-038",
       "number": 38,
-      "topic": "Science – Physics",
+      "topic": "Science – Physics (Gravitation)",
       "question_ml": "ഭൂമിയുടെ ഉപരിതലത്തിൽ നിന്നും ഉയരം കൂടുന്നതനുസരിച്ച് ഗുരുത്വാകർഷണം എങ്ങനെ ?",
       "options": {
         "A": "കൂടുന്നു",
@@ -1333,7 +1333,7 @@
     {
       "id": "053-2025-M-A-039",
       "number": 39,
-      "topic": "Science – Physics",
+      "topic": "Science – Physics (Light)",
       "question_ml": "ഒരു ഗോളീയ ദർപ്പണത്തിന്റെ വക്രതാദൂരം 15.0 cm ആണ്. അതിന്റെ ഫോക്കസ് ദൂരം",
       "options": {
         "A": "15 cm",
@@ -1367,7 +1367,7 @@
     {
       "id": "053-2025-M-A-040",
       "number": 40,
-      "topic": "Science – Physics",
+      "topic": "Science – Physics (Force and Pressure)",
       "question_ml": "എയർക്രാഫ്റ്റ് ലാൻഡിംഗ് ഗിയർ പ്രവർത്തനത്തോട് ബന്ധമില്ലാത്തത് ഏത് ?",
       "options": {
         "A": "ഹുക്ക് നിയമം",
@@ -1402,7 +1402,7 @@
     {
       "id": "053-2025-M-A-041",
       "number": 41,
-      "topic": "Science & Technology – Space",
+      "topic": "Current Affairs – Space",
       "question_ml": "താഴെ പറയുന്നവയിൽ ഏതാണ് ഇന്ത്യയുടെ സ്പേസ് ഡോക്കിംഗ് നേട്ടം ?",
       "options": {
         "A": "ഗഗനയാൻ",
@@ -1433,7 +1433,7 @@
     {
       "id": "053-2025-M-A-042",
       "number": 42,
-      "topic": "Science – Physics",
+      "topic": "Science – Physics (Modern Physics)",
       "question_ml": "പദാർത്ഥകണികകളുടെ ദ്വൈതസ്വഭാവം ആദ്യമായി നിർദ്ദേശിച്ച ശാസ്ത്രജ്ഞൻ",
       "options": {
         "A": "ഐൻസ്റ്റീൻ",
@@ -1468,7 +1468,7 @@
     {
       "id": "053-2025-M-A-043",
       "number": 43,
-      "topic": "Science – Chemistry",
+      "topic": "Science – Chemistry (Chemical Bonding)",
       "question_ml": "[Cu (NH₃)₆] Cl₃എന്ന കോർഡിനേഷൻ സംയുക്തത്തിലെ കോപ്പറിന്റെ ഓക്സീകരണാവസ്ഥ എത്ര ?",
       "options": {
         "A": "–3",
@@ -1499,7 +1499,7 @@
     {
       "id": "053-2025-M-A-044",
       "number": 44,
-      "topic": "Science – Chemistry",
+      "topic": "Science – Chemistry (Acids and Bases)",
       "question_ml": "താഴെ കൊടുത്തിരിക്കുന്നവയിൽ ല്യൂവിസ് ബേസ് അല്ലാത്തത് ഏത് ?",
       "options": {
         "A": "H₂O",
@@ -1526,7 +1526,7 @@
     {
       "id": "053-2025-M-A-045",
       "number": 45,
-      "topic": "Science – Nobel Prize",
+      "topic": "Current Affairs – Nobel Prize (Chemistry)",
       "question_ml": "2023-ലെ രസതന്ത്ര നൊബേൽ പ്രൈസ് ഏതിന്റെ കണ്ടുപിടിത്തത്തിനായാണ് നൽകപ്പെട്ടത് ?",
       "options": {
         "A": "ക്വാണ്ടം വെൽസ്",

@@ -1643,7 +1643,7 @@
     {
       "id": "062-2026-M-A-045",
       "number": 45,
-      "topic": "Current Affairs – Awards",
+      "topic": "Current Affairs – Literary Awards",
       "question_ml": "2025-ലെ എഴുത്തച്ഛൻ പുരസ്കാരം നേടിയതാര്?",
       "options": {
         "A": "സേതു",
@@ -1915,7 +1915,7 @@
     {
       "id": "062-2026-M-A-053",
       "number": 53,
-      "topic": "Science – Biology",
+      "topic": "Science – Biology (Circulation)",
       "question_ml": "താഴെ കൊടുത്തവയിൽ ധമനിയുമായി ബന്ധപ്പെട്ട തെറ്റായ പ്രസ്താവനയേത്?",
       "options": {
         "A": "ഹൃദയത്തിൽ നിന്നും രക്തം വഹിക്കുന്നു.",
@@ -2114,7 +2114,7 @@
     {
       "id": "062-2026-M-A-059",
       "number": 59,
-      "topic": "Science & Technology – Medicine",
+      "topic": "Current Affairs – Science & Technology: Health",
       "question_ml": "കൊക്കെയ്ൻ ആസക്തി ചികിത്സിക്കുന്നതിനുള്ള വാക്സിൻ പുറത്തിറക്കിയ രാജ്യം",
       "options": {
         "A": "അമേരിക്ക",
@@ -2136,7 +2136,7 @@
     {
       "id": "062-2026-M-A-060",
       "number": 60,
-      "topic": "Science – Physics",
+      "topic": "Science – Physics (Modern Physics)",
       "question_ml": "ഒരു ആറ്റത്തിന്റെ ന്യൂക്ലിയസ്സിൽ കാണുന്ന കണങ്ങൾ",
       "options": {
         "A": "പ്രോട്ടോണും ഇലക്ട്രോണും",
@@ -2167,7 +2167,7 @@
     {
       "id": "062-2026-M-A-061",
       "number": 61,
-      "topic": "Science – Physics",
+      "topic": "Science – Physics (Light)",
       "question_ml": "പ്രകാശ വേഗത ഏറ്റവും കൂടുതലുള്ള മാധ്യമം",
       "options": {
         "A": "ഗ്ലാസ്സ്",
@@ -2194,7 +2194,7 @@
     {
       "id": "062-2026-M-A-062",
       "number": 62,
-      "topic": "Science – Physics",
+      "topic": "Science – Physics (Motion)",
       "question_ml": "കൂട്ടത്തിൽ പെടാത്തത്",
       "options": {
         "A": "ദൂരം",
@@ -2221,7 +2221,7 @@
     {
       "id": "062-2026-M-A-063",
       "number": 63,
-      "topic": "Science – Chemistry",
+      "topic": "Science – Chemistry (Metals and Ores)",
       "question_ml": "അലുമിനിയത്തിന്റെ അയിര്",
       "options": {
         "A": "ഹേമറ്റൈറ്റ്",
@@ -2256,7 +2256,7 @@
     {
       "id": "062-2026-M-A-064",
       "number": 64,
-      "topic": "Science – Chemistry",
+      "topic": "Science – Chemistry (Fuels)",
       "question_ml": "ഉയർന്ന കലോറിക മൂല്യം ഉള്ള ഇന്ധനം",
       "options": {
         "A": "ഹൈഡ്രജൻ",
@@ -2308,7 +2308,7 @@
     {
       "id": "062-2026-M-A-066",
       "number": 66,
-      "topic": "Science & Technology – Space",
+      "topic": "Current Affairs – Space",
       "question_ml": "ഏതൊക്കെ ആഗോള ബഹിരാകാശ ഏജൻസികളുടെ സംയുക്ത ദൗത്യമാണ് NISAR",
       "options": {
         "A": "NASA – ISRO",

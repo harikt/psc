@@ -1,0 +1,1048 @@
+{
+  "v": 1,
+  "checked": "2026-12-12",
+  "groups": [
+    {
+      "id": "office",
+      "name": {"en": "Who holds which post", "ml": "പദവികളും വ്യക്തികളും"},
+      "asked": "office.?holders|appointments",
+      "note": {"en": "These change often. The right answer in a PSC question is the person who held the post at the time of that exam.", "ml": "ഇവ ഇടയ്ക്കിടെ മാറും. പി.എസ്.സി. ചോദ്യത്തിൽ ശരിയുത്തരം ആ പരീക്ഷാ സമയത്ത് പദവി വഹിച്ചിരുന്ന ആളാണ്."},
+      "awards": [
+        {
+          "id": "india",
+          "name": {"en": "India", "ml": "ഇന്ത്യ"},
+          "quiz": [
+            {"ask": {"en": "Who holds this post now?", "ml": "ഇപ്പോൾ ഈ പദവിയിൽ ആരാണ്?"}}
+          ],
+          "winners": [
+            {"field": {"en": "President", "ml": "രാഷ്ട്രപതി"}, "en": "Droupadi Murmu (since 25 July 2022)", "ml": "ദ്രൗപദി മുർമു (2022 ജൂലൈ 25 മുതൽ)", "watch": [["President of India", "incumbent", "Murmu"]]},
+            {"field": {"en": "Vice President", "ml": "ഉപരാഷ്ട്രപതി"}, "en": "C. P. Radhakrishnan (since 12 September 2025)", "ml": "സി. പി. രാധാകൃഷ്ണൻ (2025 സെപ്റ്റംബർ 12 മുതൽ)", "watch": [["Vice President of India", "incumbent", "Radhakrishnan"]]},
+            {"field": {"en": "Prime Minister", "ml": "പ്രധാനമന്ത്രി"}, "en": "Narendra Modi (since 26 May 2014)", "ml": "നരേന്ദ്ര മോദി (2014 മേയ് 26 മുതൽ)", "watch": [["Prime Minister of India", "incumbent", "Modi"]]},
+            {"field": {"en": "Lok Sabha Speaker", "ml": "ലോക്സഭാ സ്പീക്കർ"}, "en": "Om Birla (since 19 June 2019)", "ml": "ഓം ബിർള (2019 ജൂൺ 19 മുതൽ)", "watch": [["Speaker of the Lok Sabha", "incumbent", "Birla"]]},
+            {"field": {"en": "Rajya Sabha Deputy Chairman", "ml": "രാജ്യസഭാ ഉപാധ്യക്ഷൻ"}, "en": "Harivansh Narayan Singh (since 9 August 2018)", "ml": "ഹരിവംശ് നാരായൺ സിങ് (2018 ഓഗസ്റ്റ് 9 മുതൽ)", "watch": [["Deputy Chairman of the Rajya Sabha", "incumbent", "Harivansh"]]},
+            {"field": {"en": "Leader of the Opposition, Lok Sabha", "ml": "ലോക്സഭാ പ്രതിപക്ഷ നേതാവ്"}, "en": "Rahul Gandhi (since 9 June 2024)", "ml": "രാഹുൽ ഗാന്ധി (2024 ജൂൺ 9 മുതൽ)", "watch": [["Leader of the Opposition in Lok Sabha", "incumbent", "Rahul"]]},
+            {"field": {"en": "Leader of the Opposition, Rajya Sabha", "ml": "രാജ്യസഭാ പ്രതിപക്ഷ നേതാവ്"}, "en": "Mallikarjun Kharge (since 16 February 2021)", "ml": "മല്ലികാർജുൻ ഖാർഗെ (2021 ഫെബ്രുവരി 16 മുതൽ)", "watch": [["Leader of the Opposition in Rajya Sabha", "incumbent", "Kharge"]]},
+            {"field": {"en": "Chief Justice of India", "ml": "സുപ്രീം കോടതി ചീഫ് ജസ്റ്റിസ്"}, "en": "Surya Kant (since 24 November 2025)", "ml": "സൂര്യകാന്ത് (2025 നവംബർ 24 മുതൽ)", "watch": [["Chief Justice of India", "incumbent", "Surya Kant"]]},
+            {"field": {"en": "Attorney General", "ml": "അറ്റോർണി ജനറൽ"}, "en": "R. Venkataramani", "ml": "ആർ. വെങ്കട്ടരമണി", "watch": [["Attorney General of India", "incumbent", "Venkataramani"]]},
+            {"field": {"en": "Solicitor General", "ml": "സോളിസിറ്റർ ജനറൽ"}, "en": "Tushar Mehta (since 11 October 2018)", "ml": "തുഷാർ മേത്ത (2018 ഒക്ടോബർ 11 മുതൽ)", "watch": [["Solicitor General of India", "incumbent", "Tushar"]]},
+            {"field": {"en": "Chief Election Commissioner", "ml": "മുഖ്യ തിരഞ്ഞെടുപ്പ് കമ്മീഷണർ"}, "en": "Gyanesh Kumar. Election Commissioners: Sukhbir Singh Sandhu, Vivek Joshi", "ml": "ഗ്യാനേഷ് കുമാർ. മറ്റ് കമ്മീഷണർമാർ: സുഖ്ബീർ സിങ് സന്ധു, വിവേക് ജോഷി", "answers": {"who": {"en": "Gyanesh Kumar", "ml": "ഗ്യാനേഷ് കുമാർ"}}, "watch": [["Election Commission of India", "chief1_name", "Gyanesh"], ["Election Commission of India", "chief2_name", "Sandhu"], ["Election Commission of India", "chief3_name", "Vivek Joshi"]]},
+            {"field": {"en": "Comptroller and Auditor General", "ml": "കംപ്ട്രോളർ ആൻഡ് ഓഡിറ്റർ ജനറൽ (സി.എ.ജി.)"}, "en": "K. Sanjay Murthy (since 21 November 2024)", "ml": "കെ. സഞ്ജയ് മൂർത്തി (2024 നവംബർ 21 മുതൽ)", "watch": [["Comptroller and Auditor General of India", "incumbent", "Murthy"]]},
+            {"field": {"en": "Reserve Bank Governor", "ml": "റിസർവ് ബാങ്ക് ഗവർണർ"}, "en": "Sanjay Malhotra (since 11 December 2024)", "ml": "സഞ്ജയ് മൽഹോത്ര (2024 ഡിസംബർ 11 മുതൽ)", "watch": [["Governor of the Reserve Bank of India", "incumbent", "Malhotra"]]},
+            {"field": {"en": "National Security Advisor", "ml": "ദേശീയ സുരക്ഷാ ഉപദേഷ്ടാവ്"}, "en": "Ajit Doval (since 30 May 2014)", "ml": "അജിത് ഡോവൽ (2014 മേയ് 30 മുതൽ)", "watch": [["National Security Advisor (India)", "incumbent", "Doval"]]},
+            {"field": {"en": "Cabinet Secretary", "ml": "കാബിനറ്റ് സെക്രട്ടറി"}, "en": "T. V. Somanathan (since 30 August 2024)", "ml": "ടി. വി. സോമനാഥൻ (2024 ഓഗസ്റ്റ് 30 മുതൽ)", "watch": [["Cabinet Secretary (India)", "incumbent", "Somanathan"]]},
+            {"field": {"en": "Foreign Secretary", "ml": "വിദേശകാര്യ സെക്രട്ടറി"}, "en": "Vikram Misri (since 15 July 2024)", "ml": "വിക്രം മിസ്രി (2024 ജൂലൈ 15 മുതൽ)", "watch": [["Foreign Secretary (India)", "incumbent", "Misri"]]},
+            {"field": {"en": "NITI Aayog Vice-Chairperson", "ml": "നീതി ആയോഗ് വൈസ് ചെയർപേഴ്സൺ"}, "en": "Ashok Lahiri", "ml": "അശോക് ലാഹിരി", "watch": [["NITI Aayog", "chief2_name", "Lahiri"]]},
+            {"field": {"en": "NITI Aayog CEO", "ml": "നീതി ആയോഗ് സി.ഇ.ഒ."}, "en": "Anurag Jain", "ml": "അനുരാഗ് ജെയിൻ", "watch": [["NITI Aayog", "chief7_name", "Anurag Jain"]]},
+            {"field": {"en": "UPSC Chairman", "ml": "യു.പി.എസ്.സി. ചെയർമാൻ"}, "en": "Ajay Kumar", "ml": "അജയ് കുമാർ", "watch": [["Union Public Service Commission", "chief1_name", "Ajay Kumar"]]},
+            {"field": {"en": "National Human Rights Commission Chairperson", "ml": "ദേശീയ മനുഷ്യാവകാശ കമ്മീഷൻ ചെയർപേഴ്സൺ"}, "en": "V. Ramasubramanian", "ml": "വി. രാമസുബ്രഹ്മണ്യൻ", "watch": [["National Human Rights Commission of India", "chief1_name", "Ramasubramanian"]]},
+            {"field": {"en": "National Commission for Women Chairperson", "ml": "ദേശീയ വനിതാ കമ്മീഷൻ ചെയർപേഴ്സൺ"}, "en": "Vijaya Rahatkar", "ml": "വിജയ രഹാത്കർ", "watch": [["National Commission for Women", "chief1_name", "Rahatkar"]]},
+            {"field": {"en": "National Commission for Minorities Chairperson", "ml": "ദേശീയ ന്യൂനപക്ഷ കമ്മീഷൻ ചെയർപേഴ്സൺ"}, "en": "Harjit Singh Grewal", "ml": "ഹർജിത് സിങ് ഗ്രേവാൾ", "watch": [["National Commission for Minorities", "chief1_position", "Grewal"]]},
+            {"field": {"en": "National Commission for Scheduled Castes Chairperson", "ml": "ദേശീയ പട്ടികജാതി കമ്മീഷൻ ചെയർപേഴ്സൺ"}, "en": "Kishor Makwana", "ml": "കിഷോർ മക്വാന", "watch": [["National Commission for Scheduled Castes", "chief1_name", "Makwana"]]},
+            {"field": {"en": "ISRO Chairman", "ml": "ഐ.എസ്.ആർ.ഒ. ചെയർമാൻ"}, "en": "V. Narayanan", "ml": "വി. നാരായണൻ", "watch": [["ISRO", "leader_name", "Narayanan"]]},
+            {"field": {"en": "SEBI Chairperson", "ml": "സെബി ചെയർപേഴ്സൺ"}, "en": "Tuhin Kanta Pandey", "ml": "തുഹിൻ കാന്ത പാണ്ഡെ", "watch": [["Securities and Exchange Board of India", "chief1_name", "Pandey"]]},
+            {"field": {"en": "Indian Olympic Association President", "ml": "ഇന്ത്യൻ ഒളിമ്പിക് അസോസിയേഷൻ പ്രസിഡന്റ്"}, "en": "Gagan Narang, elected in December 2026 after P. T. Usha", "ml": "ഗഗൻ നാരംഗ് (പി. ടി. ഉഷയ്ക്കു ശേഷം 2026 ഡിസംബറിൽ തിരഞ്ഞെടുക്കപ്പെട്ടു)", "answers": {"who": {"en": "Gagan Narang", "ml": "ഗഗൻ നാരംഗ്"}}, "watch": [["Indian Olympic Association", "president", "Narang"]]},
+            {"field": {"en": "BCCI President", "ml": "ബി.സി.സി.ഐ. പ്രസിഡന്റ്"}, "en": "Mithun Manhas", "ml": "മിഥുൻ മൻഹാസ്", "watch": [["Board of Control for Cricket in India", "president", "Manhas"]]}
+          ],
+          "facts": [],
+          "source_url": "https://en.wikipedia.org/wiki/Government_of_India"
+        },
+        {
+          "id": "defence",
+          "name": {"en": "Armed forces and security", "ml": "സേനകളും സുരക്ഷാ ഏജൻസികളും"},
+          "about": {"en": "All four service posts changed in 2026.", "ml": "നാല് സേനാ പദവികളിലും 2026-ൽ പുതിയ മേധാവികളായി."},
+          "quiz": [
+            {"ask": {"en": "Who holds this post now?", "ml": "ഇപ്പോൾ ഈ പദവിയിൽ ആരാണ്?"}}
+          ],
+          "winners": [
+            {"field": {"en": "Chief of Defence Staff", "ml": "സംയുക്ത സേനാ മേധാവി (സി.ഡി.എസ്.)"}, "en": "General N. S. Raja Subramani (since 31 May 2026)", "ml": "ജനറൽ എൻ. എസ്. രാജ സുബ്രമണി (2026 മേയ് 31 മുതൽ)", "watch": [["Chief of Defence Staff (India)", "incumbent", "Subramani"]]},
+            {"field": {"en": "Army Chief", "ml": "കരസേനാ മേധാവി"}, "en": "General Dhiraj Seth (since 30 June 2026)", "ml": "ജനറൽ ധീരജ് സേഠ് (2026 ജൂൺ 30 മുതൽ)", "watch": [["Chief of the Army Staff (India)", "incumbent", "Dhiraj Seth"]]},
+            {"field": {"en": "Navy Chief", "ml": "നാവികസേനാ മേധാവി"}, "en": "Admiral Krishna Swaminathan (since 31 May 2026)", "ml": "അഡ്മിറൽ കൃഷ്ണ സ്വാമിനാഥൻ (2026 മേയ് 31 മുതൽ)", "watch": [["Chief of the Naval Staff (India)", "incumbent", "Swaminathan"]]},
+            {"field": {"en": "Air Force Chief", "ml": "വ്യോമസേനാ മേധാവി"}, "en": "Air Chief Marshal Ashutosh Dixit (since 31 October 2026)", "ml": "എയർ ചീഫ് മാർഷൽ അശുതോഷ് ദീക്ഷിത് (2026 ഒക്ടോബർ 31 മുതൽ)", "watch": [["Chief of the Air Staff (India)", "incumbent", "Dixit"]]},
+            {"field": {"en": "DRDO Chairman", "ml": "ഡി.ആർ.ഡി.ഒ. ചെയർമാൻ"}, "en": "Jagannath Nayak (since 2 December 2026)", "ml": "ജഗന്നാഥ് നായക് (2026 ഡിസംബർ 2 മുതൽ)", "watch": [["Defence Research and Development Organisation", "chief1_name", "Nayak"]]},
+            {"field": {"en": "Coast Guard Director General", "ml": "തീരസംരക്ഷണ സേന ഡയറക്ടർ ജനറൽ"}, "en": "Paramesh Sivamani", "ml": "പരമേശ് ശിവമണി", "watch": [["Indian Coast Guard", "chief1_name", "Sivamani"]]},
+            {"field": {"en": "BSF Director General", "ml": "ബി.എസ്.എഫ്. ഡയറക്ടർ ജനറൽ"}, "en": "Praveen Kumar", "ml": "പ്രവീൺ കുമാർ", "watch": [["Border Security Force", "chief1_name", "Praveen Kumar"]]},
+            {"field": {"en": "CRPF Director General", "ml": "സി.ആർ.പി.എഫ്. ഡയറക്ടർ ജനറൽ"}, "en": "G. P. Singh", "ml": "ജി. പി. സിങ്", "watch": [["Central Reserve Police Force", "chief1_name", "Gyanendra"]]},
+            {"field": {"en": "CISF Director General", "ml": "സി.ഐ.എസ്.എഫ്. ഡയറക്ടർ ജനറൽ"}, "en": "Praveer Ranjan", "ml": "പ്രവീർ രഞ്ജൻ", "watch": [["Central Industrial Security Force", "chief1_name", "Ranjan"]]},
+            {"field": {"en": "CBI Director", "ml": "സി.ബി.ഐ. ഡയറക്ടർ"}, "en": "Praveen Sood", "ml": "പ്രവീൺ സൂദ്", "watch": [["Central Bureau of Investigation", "chief1_name", "Sood"]]},
+            {"field": {"en": "Intelligence Bureau Director", "ml": "ഇന്റലിജൻസ് ബ്യൂറോ ഡയറക്ടർ"}, "en": "Mahesh Dixit (since 1 July 2026)", "ml": "മഹേഷ് ദീക്ഷിത് (2026 ജൂലൈ 1 മുതൽ)", "watch": [["Intelligence Bureau (India)", "chief1_name", "Dixit"]]},
+            {"field": {"en": "RAW chief", "ml": "റോ മേധാവി"}, "en": "Parag Jain", "ml": "പരാഗ് ജെയിൻ", "watch": [["Research and Analysis Wing", "chief1_name", "Parag"]]}
+          ],
+          "facts": [],
+          "source_url": "https://en.wikipedia.org/wiki/Indian_Armed_Forces"
+        },
+        {
+          "id": "union-ministers",
+          "name": {"en": "Union ministers", "ml": "കേന്ദ്ര മന്ത്രിമാർ"},
+          "about": {"en": "The main ministries.", "ml": "പ്രധാന വകുപ്പുകൾ."},
+          "quiz": [
+            {"ask": {"en": "Who is the minister for this department?", "ml": "ഈ വകുപ്പിന്റെ മന്ത്രി ആര്?"}}
+          ],
+          "winners": [
+            {"field": {"en": "Home, Co-operation", "ml": "ആഭ്യന്തരം, സഹകരണം"}, "en": "Amit Shah", "ml": "അമിത് ഷാ", "watch": [["Minister of Home Affairs (India)", "incumbent", "Amit Shah"]]},
+            {"field": {"en": "Defence", "ml": "പ്രതിരോധം"}, "en": "Rajnath Singh", "ml": "രാജ്നാഥ് സിങ്", "watch": [["Minister of Defence (India)", "incumbent", "Rajnath"]]},
+            {"field": {"en": "Finance", "ml": "ധനകാര്യം"}, "en": "Nirmala Sitharaman", "ml": "നിർമല സീതാരാമൻ", "watch": [["Minister of Finance (India)", "incumbent", "Nirmala"]]},
+            {"field": {"en": "External Affairs", "ml": "വിദേശകാര്യം"}, "en": "S. Jaishankar", "ml": "എസ്. ജയശങ്കർ", "watch": [["Minister of External Affairs (India)", "incumbent", "Jaishankar"]]},
+            {"field": {"en": "Education", "ml": "വിദ്യാഭ്യാസം"}, "en": "Pralhad Joshi (additional charge since July 2026, after Dharmendra Pradhan resigned)", "ml": "പ്രഹ്ലാദ് ജോഷി (ധർമേന്ദ്ര പ്രധാൻ രാജിവച്ചതിനെ തുടർന്ന് 2026 ജൂലൈ മുതൽ അധികച്ചുമതല)", "answers": {"who": {"en": "Pralhad Joshi", "ml": "പ്രഹ്ലാദ് ജോഷി"}}, "watch": [["Minister of Education (India)", "incumbent", "Joshi"]]},
+            {"field": {"en": "Health", "ml": "ആരോഗ്യം"}, "en": "J. P. Nadda", "ml": "ജെ. പി. നദ്ദ", "watch": [["Ministry of Health and Family Welfare", "minister1_name", "Nadda"]]},
+            {"field": {"en": "Railways", "ml": "റെയിൽവേ"}, "en": "Ashwini Vaishnaw", "ml": "അശ്വിനി വൈഷ്ണവ്", "watch": [["Minister of Railways (India)", "incumbent", "Vaishnaw"]]},
+            {"field": {"en": "Road Transport", "ml": "റോഡ് ഗതാഗതം"}, "en": "Nitin Gadkari", "ml": "നിതിൻ ഗഡ്കരി", "watch": [["Minister of Road Transport and Highways", "incumbent", "Gadkari"]]},
+            {"field": {"en": "Agriculture", "ml": "കൃഷി"}, "en": "Shivraj Singh Chouhan", "ml": "ശിവരാജ് സിങ് ചൗഹാൻ", "watch": [["Ministry of Agriculture and Farmers' Welfare", "minister1_name", "Chouhan"]]},
+            {"field": {"en": "Commerce and Industry", "ml": "വാണിജ്യം, വ്യവസായം"}, "en": "Piyush Goyal", "ml": "പിയൂഷ് ഗോയൽ", "watch": [["Ministry of Commerce and Industry (India)", "chief1_name", "Goyal"]]},
+            {"field": {"en": "Law (independent charge)", "ml": "നിയമം (സ്വതന്ത്ര ചുമതല)"}, "en": "Arjun Ram Meghwal", "ml": "അർജുൻ റാം മേഘ്‌വാൾ", "watch": [["Minister of Law and Justice (India)", "incumbent", "Meghwal"]]},
+            {"field": {"en": "Environment", "ml": "പരിസ്ഥിതി"}, "en": "Bhupender Yadav", "ml": "ഭൂപേന്ദർ യാദവ്", "watch": [["Ministry of Environment, Forest and Climate Change", "minister1_name", "Bhupender"]]},
+            {"field": {"en": "Sports, Labour", "ml": "കായികം, തൊഴിൽ"}, "en": "Mansukh Mandaviya", "ml": "മൻസുഖ് മാണ്ഡവ്യ", "watch": [["Ministry of Youth Affairs and Sports", "minister1_name", "Mandaviya"]]},
+            {"field": {"en": "Petroleum (Minister of State)", "ml": "പെട്രോളിയം (സഹമന്ത്രി)"}, "en": "Suresh Gopi, the only minister from Kerala", "ml": "സുരേഷ് ഗോപി (കേരളത്തിൽനിന്നുള്ള ഏക കേന്ദ്രമന്ത്രി)", "answers": {"who": {"en": "Suresh Gopi", "ml": "സുരേഷ് ഗോപി"}}, "watch": [["Third Modi ministry", "row:| [[Kerala]]", "Suresh Gopi"]]}
+          ],
+          "facts": [],
+          "source_url": "https://en.wikipedia.org/wiki/Third_Modi_ministry"
+        },
+        {
+          "id": "kerala",
+          "name": {"en": "Kerala", "ml": "കേരളം"},
+          "quiz": [
+            {"ask": {"en": "Who holds this post now?", "ml": "ഇപ്പോൾ ഈ പദവിയിൽ ആരാണ്?"}}
+          ],
+          "winners": [
+            {"field": {"en": "Governor", "ml": "ഗവർണർ"}, "en": "Om Prakash Mathur, the 29th (since 23 October 2026)", "ml": "ഓം പ്രകാശ് മാഥൂർ (29-ആമത്) (2026 ഒക്ടോബർ 23 മുതൽ)", "answers": {"who": {"en": "Om Prakash Mathur", "ml": "ഓം പ്രകാശ് മാഥൂർ"}}, "watch": [["List of governors of Kerala", "incumbent", "Mathur"]]},
+            {"field": {"en": "Chief Minister", "ml": "മുഖ്യമന്ത്രി"}, "en": "V. D. Satheesan (since 18 May 2026)", "ml": "വി. ഡി. സതീശൻ (2026 മേയ് 18 മുതൽ)", "watch": [["Chief Minister of Kerala", "incumbent", "Satheesan"]]},
+            {"field": {"en": "Speaker", "ml": "നിയമസഭാ സ്പീക്കർ"}, "en": "Thiruvanchoor Radhakrishnan (since 22 May 2026)", "ml": "തിരുവഞ്ചൂർ രാധാകൃഷ്ണൻ (2026 മേയ് 22 മുതൽ)", "watch": [["Kerala Legislative Assembly", "leader1", "Thiruvanchoor"]]},
+            {"field": {"en": "Deputy Speaker", "ml": "ഡെപ്യൂട്ടി സ്പീക്കർ"}, "en": "Shanimol Osman", "ml": "ഷാനിമോൾ ഉസ്മാൻ", "watch": [["Kerala Legislative Assembly", "leader2", "Shanimol"]]},
+            {"field": {"en": "Leader of the Opposition", "ml": "പ്രതിപക്ഷ നേതാവ്"}, "en": "Pinarayi Vijayan", "ml": "പിണറായി വിജയൻ", "watch": [["Kerala Legislative Assembly", "leader5", "Pinarayi"]]},
+            {"field": {"en": "High Court Chief Justice", "ml": "ഹൈക്കോടതി ചീഫ് ജസ്റ്റിസ്"}, "en": "Soumen Sen", "ml": "സൗമൻ സെൻ", "watch": [["Kerala High Court", "chiefjudgename", "Soumen"]]},
+            {"field": {"en": "Chief Secretary", "ml": "ചീഫ് സെക്രട്ടറി"}, "en": "Bishwanath Sinha (since 1 July 2026)", "ml": "ബിശ്വനാഥ് സിൻഹ (2026 ജൂലൈ 1 മുതൽ)", "watch": [["Government of Kerala", "leader_title4", "Sinha"]]},
+            {"field": {"en": "State Police Chief", "ml": "സംസ്ഥാന പോലീസ് മേധാവി"}, "en": "Ravada A. Chandrasekhar", "ml": "റവാഡ എ. ചന്ദ്രശേഖർ", "watch": [["Kerala Police", "chief1_name", "Ravada"]]},
+            {"field": {"en": "State Election Commissioner", "ml": "സംസ്ഥാന തിരഞ്ഞെടുപ്പ് കമ്മീഷണർ"}, "en": "N. Seshadrinathan (local body elections)", "ml": "എൻ. ശേഷാദ്രിനാഥൻ (തദ്ദേശ തിരഞ്ഞെടുപ്പ്)", "answers": {"who": {"en": "N. Seshadrinathan", "ml": "എൻ. ശേഷാദ്രിനാഥൻ"}}, "watch": [["Kerala State Election Commission", "chief1_name", "Seshadrinathan"]]},
+            {"field": {"en": "Chief Electoral Officer", "ml": "മുഖ്യ തിരഞ്ഞെടുപ്പ് ഓഫീസർ"}, "en": "D. Sajith Babu (Lok Sabha and Assembly elections), since August 2026", "ml": "ഡി. സജിത് ബാബു (ലോക്സഭ, നിയമസഭ തിരഞ്ഞെടുപ്പുകൾ), 2026 ഓഗസ്റ്റ് മുതൽ", "answers": {"who": {"en": "D. Sajith Babu", "ml": "ഡി. സജിത് ബാബു"}}, "watch": [["Kerala State Election Commission", "chief2_name", "Sajith"]]},
+            {"field": {"en": "Kerala PSC Chairman", "ml": "കേരള പി.എസ്.സി. ചെയർമാൻ"}, "en": "M. R. Baiju", "ml": "എം. ആർ. ബൈജു", "watch": [["Kerala Public Service Commission", "leader_name", "Baiju"]]},
+            {"field": {"en": "Planning Board Vice-Chairperson", "ml": "ആസൂത്രണ ബോർഡ് വൈസ് ചെയർപേഴ്സൺ"}, "en": "K. M. Chandrasekhar", "ml": "കെ. എം. ചന്ദ്രശേഖർ", "watch": [["Kerala State Planning Board", "chief1_name", "Chandrasekhar"]]},
+            {"field": {"en": "State Human Rights Commission Chairperson", "ml": "സംസ്ഥാന മനുഷ്യാവകാശ കമ്മീഷൻ ചെയർപേഴ്സൺ"}, "en": "Alexander Thomas", "ml": "അലക്സാണ്ടർ തോമസ്", "watch": [["Kerala State Human Rights Commission", "chief1_name", "Alexander"]]}
+          ],
+          "facts": [
+            {"en": "In August 2026 the President gave assent to the law that changes the state's name from Kerala to Keralam", "ml": "സംസ്ഥാനത്തിന്റെ പേര് കേരള എന്നതിൽനിന്ന് കേരളം എന്നാക്കുന്ന നിയമത്തിന് 2026 ഓഗസ്റ്റിൽ രാഷ്ട്രപതി അംഗീകാരം നൽകി"}
+          ],
+          "source_url": "https://en.wikipedia.org/wiki/Government_of_Kerala"
+        },
+        {
+          "id": "kerala-ministers",
+          "name": {"en": "Kerala ministers", "ml": "കേരളത്തിലെ മന്ത്രിമാർ"},
+          "about": {"en": "Ministry of V. D. Satheesan, sworn in on 18 May 2026.", "ml": "2026 മേയ് 18-ന് അധികാരമേറ്റ വി. ഡി. സതീശൻ മന്ത്രിസഭ."},
+          "quiz": [
+            {"ask": {"en": "Who is the minister for this department?", "ml": "ഈ വകുപ്പിന്റെ മന്ത്രി ആര്?"}}
+          ],
+          "winners": [
+            {"field": {"en": "Finance, Law, Ports", "ml": "ധനകാര്യം, നിയമം, തുറമുഖം"}, "en": "V. D. Satheesan (Chief Minister)", "ml": "വി. ഡി. സതീശൻ (മുഖ്യമന്ത്രി)", "answers": {"who": {"en": "V. D. Satheesan", "ml": "വി. ഡി. സതീശൻ"}}, "watch": [["Satheesan ministry", "row:Finance", "Satheesan"]]},
+            {"field": {"en": "Home, Vigilance, Coir", "ml": "ആഭ്യന്തരം, വിജിലൻസ്, കയർ"}, "en": "Ramesh Chennithala", "ml": "രമേശ് ചെന്നിത്തല", "watch": [["Satheesan ministry", "row:Minister for Home", "Chennithala"]]},
+            {"field": {"en": "Health, Devaswom", "ml": "ആരോഗ്യം, ദേവസ്വം"}, "en": "K. Muraleedharan", "ml": "കെ. മുരളീധരൻ", "watch": [["Satheesan ministry", "row:Minister for Health", "Muraleedharan"]]},
+            {"field": {"en": "Electricity, Environment", "ml": "വൈദ്യുതി, പരിസ്ഥിതി"}, "en": "Sunny Joseph", "ml": "സണ്ണി ജോസഫ്", "watch": [["Satheesan ministry", "row:Minister for Electricity", "Sunny Joseph"]]},
+            {"field": {"en": "Forests, Skill Development", "ml": "വനം, നൈപുണ്യ വികസനം"}, "en": "Shibu Baby John", "ml": "ഷിബു ബേബി ജോൺ", "watch": [["Satheesan ministry", "row:Minister for Forest", "Shibu"]]},
+            {"field": {"en": "Water Resources, Housing", "ml": "ജലവിഭവം, ഭവനനിർമാണം"}, "en": "Mons Joseph", "ml": "മോൻസ് ജോസഫ്", "watch": [["Satheesan ministry", "row:Minister for Water", "Mons"]]},
+            {"field": {"en": "Food, Civil Supplies", "ml": "ഭക്ഷ്യം, സിവിൽ സപ്ലൈസ്"}, "en": "Anoop Jacob", "ml": "അനൂപ് ജേക്കബ്", "watch": [["Satheesan ministry", "row:Minister for Food", "Anoop"]]},
+            {"field": {"en": "Industries, IT", "ml": "വ്യവസായം, ഐ.ടി."}, "en": "P. K. Kunhalikutty", "ml": "പി. കെ. കുഞ്ഞാലിക്കുട്ടി", "watch": [["Satheesan ministry", "row:Minister for Industries", "Kunhalikutty"]]},
+            {"field": {"en": "Transport", "ml": "ഗതാഗതം"}, "en": "C. P. John", "ml": "സി. പി. ജോൺ", "watch": [["Satheesan ministry", "row:Minister for Transport", "C. P. John"]]},
+            {"field": {"en": "Revenue", "ml": "റവന്യൂ"}, "en": "A. P. Anil Kumar", "ml": "എ. പി. അനിൽകുമാർ", "watch": [["Satheesan ministry", "row:Minister for Revenue", "Anil Kumar"]]},
+            {"field": {"en": "General Education, Minority Welfare", "ml": "പൊതുവിദ്യാഭ്യാസം, ന്യൂനപക്ഷക്ഷേമം"}, "en": "N. Samsudheen", "ml": "എൻ. ഷംസുദ്ദീൻ", "watch": [["Satheesan ministry", "row:Minister for General Education", "Samsudheen"]]},
+            {"field": {"en": "Higher Education", "ml": "ഉന്നതവിദ്യാഭ്യാസം"}, "en": "Roji M. John", "ml": "റോജി എം. ജോൺ", "watch": [["Satheesan ministry", "row:Minister for Higher Education", "Roji"]]},
+            {"field": {"en": "Tourism, Culture", "ml": "ടൂറിസം, സാംസ്കാരികം"}, "en": "P. C. Vishnunadh", "ml": "പി. സി. വിഷ്ണുനാഥ്", "watch": [["Satheesan ministry", "row:Minister for Tourism", "Vishnunadh"]]},
+            {"field": {"en": "Labour, Women and Child Development, Animal Husbandry", "ml": "തൊഴിൽ, വനിതാ-ശിശു വികസനം, മൃഗസംരക്ഷണം"}, "en": "Bindhu Krishna", "ml": "ബിന്ദു കൃഷ്ണ", "watch": [["Satheesan ministry", "row:Minister for Labour", "Bindhu"]]},
+            {"field": {"en": "Excise, Co-operation", "ml": "എക്സൈസ്, സഹകരണം"}, "en": "M. Liju", "ml": "എം. ലിജു", "watch": [["Satheesan ministry", "row:Minister for Excise", "Liju"]]},
+            {"field": {"en": "Local Self Government", "ml": "തദ്ദേശ സ്വയംഭരണം"}, "en": "K. M. Shaji", "ml": "കെ. എം. ഷാജി", "watch": [["Satheesan ministry", "row:Minister for Local", "Shaji"]]},
+            {"field": {"en": "Public Works", "ml": "പൊതുമരാമത്ത്"}, "en": "P. K. Basheer", "ml": "പി. കെ. ബഷീർ", "watch": [["Satheesan ministry", "row:Minister for Public Works", "Basheer"]]},
+            {"field": {"en": "Fisheries, Social Justice", "ml": "ഫിഷറീസ്, സാമൂഹികനീതി"}, "en": "V. E. Abdul Gafoor", "ml": "വി. ഇ. അബ്ദുൽ ഗഫൂർ", "watch": [["Satheesan ministry", "row:Minister for Fisheries", "Gafoor"]]},
+            {"field": {"en": "Agriculture", "ml": "കൃഷി"}, "en": "T. Siddique", "ml": "ടി. സിദ്ദിഖ്", "watch": [["Satheesan ministry", "row:Minister for Agriculture", "Siddique"]]},
+            {"field": {"en": "Scheduled Castes, Scheduled Tribes and Backward Classes", "ml": "പട്ടികജാതി, പട്ടികവർഗ, പിന്നാക്കക്ഷേമം"}, "en": "K. A. Thulasi", "ml": "കെ. എ. തുളസി", "watch": [["Satheesan ministry", "row:Minister for Welfare", "Thulasi"]]},
+            {"field": {"en": "Sports, Youth Affairs, Archaeology", "ml": "കായികം, യുവജനകാര്യം, പുരാവസ്തു"}, "en": "O. J. Janeesh", "ml": "ഒ. ജെ. ജനീഷ്", "watch": [["Satheesan ministry", "row:Minister for Sports", "Janeesh"]]}
+          ],
+          "facts": [],
+          "source_url": "https://en.wikipedia.org/wiki/Satheesan_ministry"
+        },
+        {
+          "id": "states",
+          "name": {"en": "Governors and Chief Ministers of other states", "ml": "മറ്റ് സംസ്ഥാനങ്ങളിലെ ഗവർണർമാരും മുഖ്യമന്ത്രിമാരും"},
+          "quiz": [
+            {"key": "governor", "of": {"en": "States and their Governors", "ml": "സംസ്ഥാനങ്ങളും ഗവർണർമാരും"}, "ask": {"en": "Who is the Governor of {field}?", "ml": "{field}: ഗവർണർ ആര്?"}},
+            {"key": "lg", "of": {"en": "Union Territories and their Lieutenant Governors", "ml": "കേന്ദ്രഭരണ പ്രദേശങ്ങളും ലഫ്. ഗവർണർമാരും"}, "ask": {"en": "Who is the Lieutenant Governor of {field}?", "ml": "{field}: ലഫ്. ഗവർണർ ആര്?"}},
+            {"key": "cm", "of": {"en": "States and their Chief Ministers", "ml": "സംസ്ഥാനങ്ങളും മുഖ്യമന്ത്രിമാരും"}, "ask": {"en": "Who is the Chief Minister of {field}?", "ml": "{field}: മുഖ്യമന്ത്രി ആര്?"}}
+          ],
+          "winners": [
+            {"field": {"en": "Andhra Pradesh", "ml": "ആന്ധ്രാപ്രദേശ്"}, "en": "Governor: S. Abdul Nazeer. Chief Minister: N. Chandrababu Naidu", "ml": "ഗവർണർ: എസ്. അബ്ദുൽ നസീർ. മുഖ്യമന്ത്രി: എൻ. ചന്ദ്രബാബു നായിഡു", "answers": {"governor": {"en": "S. Abdul Nazeer", "ml": "എസ്. അബ്ദുൽ നസീർ"}, "cm": {"en": "N. Chandrababu Naidu", "ml": "എൻ. ചന്ദ്രബാബു നായിഡു"}}, "watch": [["Governor (India)", "state:Andhra Pradesh", "Nazeer"], ["Chief minister (India)", "state:Andhra Pradesh", "Naidu"]]},
+            {"field": {"en": "Arunachal Pradesh", "ml": "അരുണാചൽ പ്രദേശ്"}, "en": "Governor: K. T. Parnaik. Chief Minister: Pema Khandu", "ml": "ഗവർണർ: കെ. ടി. പർനായിക്. മുഖ്യമന്ത്രി: പേമ ഖണ്ഡു", "answers": {"governor": {"en": "K. T. Parnaik", "ml": "കെ. ടി. പർനായിക്"}, "cm": {"en": "Pema Khandu", "ml": "പേമ ഖണ്ഡു"}}, "watch": [["Governor (India)", "state:Arunachal Pradesh", "Parnaik"], ["Chief minister (India)", "state:Arunachal Pradesh", "Khandu"]]},
+            {"field": {"en": "Assam", "ml": "അസം"}, "en": "Governor: Lakshman Acharya. Chief Minister: Himanta Biswa Sarma", "ml": "ഗവർണർ: ലക്ഷ്മൺ ആചാര്യ. മുഖ്യമന്ത്രി: ഹിമന്ത ബിശ്വ ശർമ", "answers": {"governor": {"en": "Lakshman Acharya", "ml": "ലക്ഷ്മൺ ആചാര്യ"}, "cm": {"en": "Himanta Biswa Sarma", "ml": "ഹിമന്ത ബിശ്വ ശർമ"}}, "watch": [["Governor (India)", "state:Assam", "Acharya"], ["Chief minister (India)", "state:Assam", "Himanta"]]},
+            {"field": {"en": "Bihar", "ml": "ബിഹാർ"}, "en": "Governor: Syed Ata Hasnain. Chief Minister: Samrat Choudhary", "ml": "ഗവർണർ: സയ്യിദ് അത ഹസ്നൈൻ. മുഖ്യമന്ത്രി: സമ്രാട്ട് ചൗധരി", "answers": {"governor": {"en": "Syed Ata Hasnain", "ml": "സയ്യിദ് അത ഹസ്നൈൻ"}, "cm": {"en": "Samrat Choudhary", "ml": "സമ്രാട്ട് ചൗധരി"}}, "watch": [["Governor (India)", "state:Bihar", "Hasnain"], ["Chief minister (India)", "state:Bihar", "Samrat"]]},
+            {"field": {"en": "Chhattisgarh", "ml": "ഛത്തീസ്ഗഢ്"}, "en": "Governor: Ramen Deka. Chief Minister: Vishnu Deo Sai", "ml": "ഗവർണർ: രമൺ ദേക. മുഖ്യമന്ത്രി: വിഷ്ണു ദേവ് സായ്", "answers": {"governor": {"en": "Ramen Deka", "ml": "രമൺ ദേക"}, "cm": {"en": "Vishnu Deo Sai", "ml": "വിഷ്ണു ദേവ് സായ്"}}, "watch": [["Governor (India)", "state:Chhattisgarh", "Deka"], ["Chief minister (India)", "state:Chhattisgarh", "Vishnu Deo"]]},
+            {"field": {"en": "Goa", "ml": "ഗോവ"}, "en": "Governor: Ashok Gajapathi Raju. Chief Minister: Pramod Sawant", "ml": "ഗവർണർ: അശോക് ഗജപതി രാജു. മുഖ്യമന്ത്രി: പ്രമോദ് സാവന്ത്", "answers": {"governor": {"en": "Ashok Gajapathi Raju", "ml": "അശോക് ഗജപതി രാജു"}, "cm": {"en": "Pramod Sawant", "ml": "പ്രമോദ് സാവന്ത്"}}, "watch": [["Governor (India)", "state:Goa", "Raju"], ["Chief minister (India)", "state:Goa", "Sawant"]]},
+            {"field": {"en": "Gujarat", "ml": "ഗുജറാത്ത്"}, "en": "Governor: Acharya Devvrat. Chief Minister: Bhupendra Patel", "ml": "ഗവർണർ: ആചാര്യ ദേവവ്രത്. മുഖ്യമന്ത്രി: ഭൂപേന്ദ്ര പട്ടേൽ", "answers": {"governor": {"en": "Acharya Devvrat", "ml": "ആചാര്യ ദേവവ്രത്"}, "cm": {"en": "Bhupendra Patel", "ml": "ഭൂപേന്ദ്ര പട്ടേൽ"}}, "watch": [["Governor (India)", "state:Gujarat", "Devvrat"], ["Chief minister (India)", "state:Gujarat", "Bhupendra"]]},
+            {"field": {"en": "Haryana", "ml": "ഹരിയാന"}, "en": "Governor: Ashim Kumar Ghosh. Chief Minister: Nayab Singh Saini", "ml": "ഗവർണർ: അഷിം കുമാർ ഘോഷ്. മുഖ്യമന്ത്രി: നായബ് സിങ് സൈനി", "answers": {"governor": {"en": "Ashim Kumar Ghosh", "ml": "അഷിം കുമാർ ഘോഷ്"}, "cm": {"en": "Nayab Singh Saini", "ml": "നായബ് സിങ് സൈനി"}}, "watch": [["Governor (India)", "state:Haryana", "Ghosh"], ["Chief minister (India)", "state:Haryana", "Saini"]]},
+            {"field": {"en": "Himachal Pradesh", "ml": "ഹിമാചൽ പ്രദേശ്"}, "en": "Governor: Kavinder Gupta. Chief Minister: Sukhvinder Singh Sukhu", "ml": "ഗവർണർ: കവിന്ദർ ഗുപ്ത. മുഖ്യമന്ത്രി: സുഖ്‌വിന്ദർ സിങ് സുഖു", "answers": {"governor": {"en": "Kavinder Gupta", "ml": "കവിന്ദർ ഗുപ്ത"}, "cm": {"en": "Sukhvinder Singh Sukhu", "ml": "സുഖ്‌വിന്ദർ സിങ് സുഖു"}}, "watch": [["Governor (India)", "state:Himachal Pradesh", "Kavinder"], ["Chief minister (India)", "state:Himachal Pradesh", "Sukhu"]]},
+            {"field": {"en": "Jharkhand", "ml": "ഝാർഖണ്ഡ്"}, "en": "Governor: Santosh Gangwar. Chief Minister: Hemant Soren", "ml": "ഗവർണർ: സന്തോഷ് ഗാങ്‌വാർ. മുഖ്യമന്ത്രി: ഹേമന്ത് സോറൻ", "answers": {"governor": {"en": "Santosh Gangwar", "ml": "സന്തോഷ് ഗാങ്‌വാർ"}, "cm": {"en": "Hemant Soren", "ml": "ഹേമന്ത് സോറൻ"}}, "watch": [["Governor (India)", "state:Jharkhand", "Gangwar"], ["Chief minister (India)", "state:Jharkhand", "Soren"]]},
+            {"field": {"en": "Karnataka", "ml": "കർണാടക"}, "en": "Governor: Sudha Yadav. Chief Minister: D. K. Shivakumar", "ml": "ഗവർണർ: സുധ യാദവ്. മുഖ്യമന്ത്രി: ഡി. കെ. ശിവകുമാർ", "answers": {"governor": {"en": "Sudha Yadav", "ml": "സുധ യാദവ്"}, "cm": {"en": "D. K. Shivakumar", "ml": "ഡി. കെ. ശിവകുമാർ"}}, "watch": [["Governor (India)", "state:Karnataka", "Sudha Yadav"], ["Chief minister (India)", "state:Karnataka", "Shivakumar"]]},
+            {"field": {"en": "Madhya Pradesh", "ml": "മധ്യപ്രദേശ്"}, "en": "Governor: Mangubhai Patel. Chief Minister: Mohan Yadav", "ml": "ഗവർണർ: മംഗുഭായ് പട്ടേൽ. മുഖ്യമന്ത്രി: മോഹൻ യാദവ്", "answers": {"governor": {"en": "Mangubhai Patel", "ml": "മംഗുഭായ് പട്ടേൽ"}, "cm": {"en": "Mohan Yadav", "ml": "മോഹൻ യാദവ്"}}, "watch": [["Governor (India)", "state:Madhya Pradesh", "Mangubhai"], ["Chief minister (India)", "state:Madhya Pradesh", "Mohan Yadav"]]},
+            {"field": {"en": "Maharashtra", "ml": "മഹാരാഷ്ട്ര"}, "en": "Governor: Jishnu Dev Varma. Chief Minister: Devendra Fadnavis", "ml": "ഗവർണർ: ജിഷ്ണു ദേവ് വർമ. മുഖ്യമന്ത്രി: ദേവേന്ദ്ര ഫഡ്നാവിസ്", "answers": {"governor": {"en": "Jishnu Dev Varma", "ml": "ജിഷ്ണു ദേവ് വർമ"}, "cm": {"en": "Devendra Fadnavis", "ml": "ദേവേന്ദ്ര ഫഡ്നാവിസ്"}}, "watch": [["Governor (India)", "state:Maharashtra", "Jishnu"], ["Chief minister (India)", "state:Maharashtra", "Fadnavis"]]},
+            {"field": {"en": "Manipur", "ml": "മണിപ്പൂർ"}, "en": "Governor: Ajay Kumar Bhalla. Chief Minister: Yumnam Khemchand Singh", "ml": "ഗവർണർ: അജയ് കുമാർ ഭല്ല. മുഖ്യമന്ത്രി: യുംനാം ഖേംചന്ദ് സിങ്", "answers": {"governor": {"en": "Ajay Kumar Bhalla", "ml": "അജയ് കുമാർ ഭല്ല"}, "cm": {"en": "Yumnam Khemchand Singh", "ml": "യുംനാം ഖേംചന്ദ് സിങ്"}}, "watch": [["Governor (India)", "state:Manipur", "Bhalla"], ["Chief minister (India)", "state:Manipur", "Khemchand"]]},
+            {"field": {"en": "Meghalaya", "ml": "മേഘാലയ"}, "en": "Governor: C. H. Vijayashankar. Chief Minister: Conrad Sangma", "ml": "ഗവർണർ: സി. എച്ച്. വിജയശങ്കർ. മുഖ്യമന്ത്രി: കോൺറാഡ് സാങ്മ", "answers": {"governor": {"en": "C. H. Vijayashankar", "ml": "സി. എച്ച്. വിജയശങ്കർ"}, "cm": {"en": "Conrad Sangma", "ml": "കോൺറാഡ് സാങ്മ"}}, "watch": [["Governor (India)", "state:Meghalaya", "Vijayashankar"], ["Chief minister (India)", "state:Meghalaya", "Conrad"]]},
+            {"field": {"en": "Mizoram", "ml": "മിസോറം"}, "en": "Governor: V. K. Singh. Chief Minister: Lalduhoma", "ml": "ഗവർണർ: വി. കെ. സിങ്. മുഖ്യമന്ത്രി: ലാൽദുഹോമ", "answers": {"governor": {"en": "V. K. Singh", "ml": "വി. കെ. സിങ്"}, "cm": {"en": "Lalduhoma", "ml": "ലാൽദുഹോമ"}}, "watch": [["Governor (India)", "state:Mizoram", "V. K. Singh"], ["Chief minister (India)", "state:Mizoram", "Lalduhoma"]]},
+            {"field": {"en": "Nagaland", "ml": "നാഗാലാൻഡ്"}, "en": "Governor: Nand Kishore Yadav. Chief Minister: Neiphiu Rio", "ml": "ഗവർണർ: നന്ദ് കിഷോർ യാദവ്. മുഖ്യമന്ത്രി: നെയ്ഫു റിയോ", "answers": {"governor": {"en": "Nand Kishore Yadav", "ml": "നന്ദ് കിഷോർ യാദവ്"}, "cm": {"en": "Neiphiu Rio", "ml": "നെയ്ഫു റിയോ"}}, "watch": [["Governor (India)", "state:Nagaland", "Nand Kishore"], ["Chief minister (India)", "state:Nagaland", "Rio"]]},
+            {"field": {"en": "Odisha", "ml": "ഒഡിഷ"}, "en": "Governor: Braj Mohan Ram. Chief Minister: Mohan Charan Majhi", "ml": "ഗവർണർ: ബ്രജ് മോഹൻ റാം. മുഖ്യമന്ത്രി: മോഹൻ ചരൺ മാഝി", "answers": {"governor": {"en": "Braj Mohan Ram", "ml": "ബ്രജ് മോഹൻ റാം"}, "cm": {"en": "Mohan Charan Majhi", "ml": "മോഹൻ ചരൺ മാഝി"}}, "watch": [["Governor (India)", "state:Odisha", "Braj"], ["Chief minister (India)", "state:Odisha", "Majhi"]]},
+            {"field": {"en": "Punjab", "ml": "പഞ്ചാബ്"}, "en": "Governor: Gulab Chand Kataria. Chief Minister: Bhagwant Mann", "ml": "ഗവർണർ: ഗുലാബ് ചന്ദ് കഠാരിയ. മുഖ്യമന്ത്രി: ഭഗവന്ത് മൻ", "answers": {"governor": {"en": "Gulab Chand Kataria", "ml": "ഗുലാബ് ചന്ദ് കഠാരിയ"}, "cm": {"en": "Bhagwant Mann", "ml": "ഭഗവന്ത് മൻ"}}, "watch": [["Governor (India)", "state:Punjab", "Kataria"], ["Chief minister (India)", "state:Punjab", "Bhagwant"]]},
+            {"field": {"en": "Rajasthan", "ml": "രാജസ്ഥാൻ"}, "en": "Governor: Haribhau Bagade. Chief Minister: Bhajan Lal Sharma", "ml": "ഗവർണർ: ഹരിഭാവു ബഗഡെ. മുഖ്യമന്ത്രി: ഭജൻ ലാൽ ശർമ", "answers": {"governor": {"en": "Haribhau Bagade", "ml": "ഹരിഭാവു ബഗഡെ"}, "cm": {"en": "Bhajan Lal Sharma", "ml": "ഭജൻ ലാൽ ശർമ"}}, "watch": [["Governor (India)", "state:Rajasthan", "Bagade"], ["Chief minister (India)", "state:Rajasthan", "Bhajan"]]},
+            {"field": {"en": "Sikkim", "ml": "സിക്കിം"}, "en": "Governor: Dushyant Kumar Gautam. Chief Minister: Prem Singh Tamang", "ml": "ഗവർണർ: ദുഷ്യന്ത് കുമാർ ഗൗതം. മുഖ്യമന്ത്രി: പ്രേം സിങ് തമാങ്", "answers": {"governor": {"en": "Dushyant Kumar Gautam", "ml": "ദുഷ്യന്ത് കുമാർ ഗൗതം"}, "cm": {"en": "Prem Singh Tamang", "ml": "പ്രേം സിങ് തമാങ്"}}, "watch": [["Governor (India)", "state:Sikkim", "Dushyant"], ["Chief minister (India)", "state:Sikkim", "Tamang"]]},
+            {"field": {"en": "Tamil Nadu", "ml": "തമിഴ്നാട്"}, "en": "Governor: Rajendra Arlekar. Chief Minister: C. Joseph Vijay", "ml": "ഗവർണർ: രാജേന്ദ്ര അർലേക്കർ. മുഖ്യമന്ത്രി: സി. ജോസഫ് വിജയ്", "answers": {"governor": {"en": "Rajendra Arlekar", "ml": "രാജേന്ദ്ര അർലേക്കർ"}, "cm": {"en": "C. Joseph Vijay", "ml": "സി. ജോസഫ് വിജയ്"}}, "watch": [["Governor (India)", "state:Tamil Nadu", "Arlekar"], ["Chief minister (India)", "state:Tamil Nadu", "Vijay"]]},
+            {"field": {"en": "Telangana", "ml": "തെലങ്കാന"}, "en": "Governor: Shiv Pratap Shukla. Chief Minister: A. Revanth Reddy", "ml": "ഗവർണർ: ശിവ് പ്രതാപ് ശുക്ല. മുഖ്യമന്ത്രി: എ. രേവന്ത് റെഡ്ഡി", "answers": {"governor": {"en": "Shiv Pratap Shukla", "ml": "ശിവ് പ്രതാപ് ശുക്ല"}, "cm": {"en": "A. Revanth Reddy", "ml": "എ. രേവന്ത് റെഡ്ഡി"}}, "watch": [["Governor (India)", "state:Telangana", "Shukla"], ["Chief minister (India)", "state:Telangana", "Revanth"]]},
+            {"field": {"en": "Tripura", "ml": "ത്രിപുര"}, "en": "Governor: N. Indrasena Reddy. Chief Minister: Manik Saha", "ml": "ഗവർണർ: എൻ. ഇന്ദ്രസേന റെഡ്ഡി. മുഖ്യമന്ത്രി: മണിക് സാഹ", "answers": {"governor": {"en": "N. Indrasena Reddy", "ml": "എൻ. ഇന്ദ്രസേന റെഡ്ഡി"}, "cm": {"en": "Manik Saha", "ml": "മണിക് സാഹ"}}, "watch": [["Governor (India)", "state:Tripura", "Indrasena"], ["Chief minister (India)", "state:Tripura", "Manik"]]},
+            {"field": {"en": "Uttar Pradesh", "ml": "ഉത്തർപ്രദേശ്"}, "en": "Governor: Anandiben Patel. Chief Minister: Yogi Adityanath", "ml": "ഗവർണർ: ആനന്ദിബെൻ പട്ടേൽ. മുഖ്യമന്ത്രി: യോഗി ആദിത്യനാഥ്", "answers": {"governor": {"en": "Anandiben Patel", "ml": "ആനന്ദിബെൻ പട്ടേൽ"}, "cm": {"en": "Yogi Adityanath", "ml": "യോഗി ആദിത്യനാഥ്"}}, "watch": [["Governor (India)", "state:Uttar Pradesh", "Anandiben"], ["Chief minister (India)", "state:Uttar Pradesh", "Yogi"]]},
+            {"field": {"en": "Uttarakhand", "ml": "ഉത്തരാഖണ്ഡ്"}, "en": "Governor: Dhal Singh Bisen. Chief Minister: Pushkar Singh Dhami", "ml": "ഗവർണർ: ധാൽ സിങ് ബിസെൻ. മുഖ്യമന്ത്രി: പുഷ്കർ സിങ് ധാമി", "answers": {"governor": {"en": "Dhal Singh Bisen", "ml": "ധാൽ സിങ് ബിസെൻ"}, "cm": {"en": "Pushkar Singh Dhami", "ml": "പുഷ്കർ സിങ് ധാമി"}}, "watch": [["Governor (India)", "state:Uttarakhand", "Bisen"], ["Chief minister (India)", "state:Uttarakhand", "Dhami"]]},
+            {"field": {"en": "West Bengal", "ml": "പശ്ചിമ ബംഗാൾ"}, "en": "Governor: R. N. Ravi. Chief Minister: Suvendu Adhikari", "ml": "ഗവർണർ: ആർ. എൻ. രവി. മുഖ്യമന്ത്രി: സുവേന്ദു അധികാരി", "answers": {"governor": {"en": "R. N. Ravi", "ml": "ആർ. എൻ. രവി"}, "cm": {"en": "Suvendu Adhikari", "ml": "സുവേന്ദു അധികാരി"}}, "watch": [["Governor (India)", "state:West Bengal", "Ravi"], ["Chief minister (India)", "state:West Bengal", "Suvendu"]]},
+            {"field": {"en": "Delhi", "ml": "ഡൽഹി"}, "en": "Lt Governor: Taranjit Singh Sandhu. Chief Minister: Rekha Gupta", "ml": "ലഫ്. ഗവർണർ: തരൺജിത് സിങ് സന്ധു. മുഖ്യമന്ത്രി: രേഖ ഗുപ്ത", "answers": {"lg": {"en": "Taranjit Singh Sandhu", "ml": "തരൺജിത് സിങ് സന്ധു"}, "cm": {"en": "Rekha Gupta", "ml": "രേഖ ഗുപ്ത"}}, "watch": [["Governor (India)", "state:Delhi", "Sandhu"], ["Chief minister (India)", "state:Delhi", "Rekha"]]},
+            {"field": {"en": "Jammu and Kashmir", "ml": "ജമ്മു കശ്മീർ"}, "en": "Lt Governor: Manoj Sinha. Chief Minister: Omar Abdullah", "ml": "ലഫ്. ഗവർണർ: മനോജ് സിൻഹ. മുഖ്യമന്ത്രി: ഒമർ അബ്ദുള്ള", "answers": {"lg": {"en": "Manoj Sinha", "ml": "മനോജ് സിൻഹ"}, "cm": {"en": "Omar Abdullah", "ml": "ഒമർ അബ്ദുള്ള"}}, "watch": [["Governor (India)", "state:Jammu and Kashmir", "Manoj Sinha"], ["Chief minister (India)", "state:Jammu and Kashmir", "Omar"]]},
+            {"field": {"en": "Puducherry", "ml": "പുതുച്ചേരി"}, "en": "Lt Governor: K. Kailashnathan. Chief Minister: N. Rangaswamy", "ml": "ലഫ്. ഗവർണർ: കെ. കൈലാഷ്നാഥൻ. മുഖ്യമന്ത്രി: എൻ. രംഗസ്വാമി", "answers": {"lg": {"en": "K. Kailashnathan", "ml": "കെ. കൈലാഷ്നാഥൻ"}, "cm": {"en": "N. Rangaswamy", "ml": "എൻ. രംഗസ്വാമി"}}, "watch": [["Governor (India)", "state:Puducherry", "Kailashnathan"], ["Chief minister (India)", "state:Puducherry", "Rangaswamy"]]},
+            {"field": {"en": "Ladakh", "ml": "ലഡാക്ക്"}, "en": "Lt Governor: Vinai Kumar Saxena", "ml": "ലഫ്. ഗവർണർ: വിനയ് കുമാർ സക്സേന", "answers": {"lg": {"en": "Vinai Kumar Saxena", "ml": "വിനയ് കുമാർ സക്സേന"}}, "watch": [["Governor (India)", "state:Ladakh", "Saxena"]]}
+          ],
+          "facts": [],
+          "source_url": "https://en.wikipedia.org/wiki/Governor_(India)"
+        },
+        {
+          "id": "world",
+          "name": {"en": "World organisations", "ml": "ലോക സംഘടനകൾ"},
+          "next": "2026-12",
+          "quiz": [
+            {"ask": {"en": "Who heads this organisation now?", "ml": "ഇപ്പോൾ ഈ സംഘടനയുടെ തലപ്പത്ത് ആരാണ്?"}}
+          ],
+          "winners": [
+            {"field": {"en": "United Nations", "ml": "ഐക്യരാഷ്ട്രസഭ"}, "en": "Secretary-General António Guterres. The term ends on 31 December 2026; a successor is still to be named", "ml": "സെക്രട്ടറി ജനറൽ അന്റോണിയോ ഗുട്ടെറസ്. കാലാവധി 2026 ഡിസംബർ 31 വരെ; പിൻഗാമിയെ തീരുമാനിച്ചിട്ടില്ല", "answers": {"who": {"en": "António Guterres", "ml": "അന്റോണിയോ ഗുട്ടെറസ്"}}, "watch": [["Secretary-General of the United Nations", "incumbent", "Guterres"]]},
+            {"field": {"en": "World Health Organization", "ml": "ലോകാരോഗ്യ സംഘടന"}, "en": "Tedros Adhanom Ghebreyesus", "ml": "ടെഡ്രോസ് അഥാനം ഗബ്രിയേസസ്", "watch": [["World Health Organization", "leader_name", "Tedros"]]},
+            {"field": {"en": "UNESCO", "ml": "യുനെസ്കോ"}, "en": "Khaled El-Enany", "ml": "ഖാലിദ് അൽ അനാനി", "watch": [["UNESCO", "leader_name", "Enany"]]},
+            {"field": {"en": "International Monetary Fund", "ml": "അന്താരാഷ്ട്ര നാണയനിധി (ഐ.എം.എഫ്.)"}, "en": "Kristalina Georgieva", "ml": "ക്രിസ്റ്റലീന ജോർജിയേവ", "watch": [["International Monetary Fund", "leader_name", "Georgieva"]]},
+            {"field": {"en": "World Bank", "ml": "ലോകബാങ്ക്"}, "en": "Ajay Banga", "ml": "അജയ് ബംഗ", "watch": [["World Bank Group", "leader_name", "Banga"]]},
+            {"field": {"en": "World Trade Organization", "ml": "ലോക വ്യാപാര സംഘടന"}, "en": "Ngozi Okonjo-Iweala", "ml": "എൻഗോസി ഒകോൻജോ ഇവേല", "watch": [["World Trade Organization", "leader_name", "Okonjo"]]},
+            {"field": {"en": "International Court of Justice", "ml": "അന്താരാഷ്ട്ര നീതിന്യായ കോടതി"}, "en": "Yuji Iwasawa", "ml": "യുജി ഇവാസാവ", "watch": [["International Court of Justice", "chiefjudgename", "Iwasawa"]]},
+            {"field": {"en": "International Olympic Committee", "ml": "അന്താരാഷ്ട്ര ഒളിമ്പിക് കമ്മിറ്റി"}, "en": "Kirsty Coventry", "ml": "കിർസ്റ്റി കോവെൻട്രി", "watch": [["International Olympic Committee", "leader_name2", "Coventry"]]},
+            {"field": {"en": "FIFA", "ml": "ഫിഫ"}, "en": "Gianni Infantino", "ml": "ജിയാനി ഇൻഫന്റിനോ", "watch": [["FIFA", "leader_name", "Infantino"]]},
+            {"field": {"en": "International Cricket Council", "ml": "ഐ.സി.സി."}, "en": "Jay Shah", "ml": "ജയ് ഷാ", "watch": [["International Cricket Council", "leader_name", "Jay Shah"]]}
+          ],
+          "facts": [],
+          "source_url": "https://en.wikipedia.org/wiki/Secretary-General_of_the_United_Nations"
+        }
+      ]
+    },
+    {
+      "id": "film",
+      "name": {"en": "Film awards", "ml": "ചലച്ചിത്ര അവാർഡുകൾ"},
+      "asked": "(film|cinema) awards$",
+      "note": {"en": "Film awards are announced a year or two after the films. PSC often uses the year of the announcement: in 170/2024 the \"2024\" State award for best actor was Prithviraj, the 54th award, for films of 2023. So learn the number of the award with the winner.", "ml": "സിനിമകൾ ഇറങ്ങി ഒന്നോ രണ്ടോ വർഷം കഴിഞ്ഞാണ് ചലച്ചിത്ര അവാർഡ് പ്രഖ്യാപിക്കുന്നത്. പി.എസ്.സി. പലപ്പോഴും പ്രഖ്യാപിച്ച വർഷമാണ് ചോദ്യത്തിൽ പറയുന്നത്: 170/2024-ൽ \"2024-ലെ\" മികച്ച നടനുള്ള സംസ്ഥാന അവാർഡ് പൃഥ്വിരാജിനാണ്; അത് 2023-ലെ സിനിമകൾക്കുള്ള 54-ആമത് അവാർഡാണ്. അതിനാൽ എത്രാമത്തെ അവാർഡ് എന്നതും ജേതാവിനൊപ്പം ഓർക്കുക."},
+      "awards": [
+        {
+          "id": "state-actor",
+          "next": "2026-11",
+          "name": {"en": "Kerala State Film Award: Best Actor", "ml": "കേരള സംസ്ഥാന ചലച്ചിത്ര അവാർഡ്: മികച്ച നടൻ"},
+          "about": {"en": "Given since 1969.", "ml": "1969 മുതൽ നൽകുന്നു."},
+          "quiz": [
+            {"ask": {"en": "Who won?", "ml": "ആർക്കാണ് ലഭിച്ചത്?"}}
+          ],
+          "winners": [
+            {"year": "2024", "edition": 55, "announced": "2025", "en": "Mammootty (Bramayugam)", "ml": "മമ്മൂട്ടി (ഭ്രമയുഗം)"},
+            {"year": "2023", "edition": 54, "announced": "2024", "en": "Prithviraj Sukumaran (Aadujeevitham)", "ml": "പൃഥ്വിരാജ് സുകുമാരൻ (ആടുജീവിതം)"},
+            {"year": "2022", "edition": 53, "announced": "2023", "en": "Mammootty (Nanpakal Nerathu Mayakkam)", "ml": "മമ്മൂട്ടി (നൻപകൽ നേരത്ത് മയക്കം)"},
+            {"year": "2021", "edition": 52, "announced": "2022", "en": "Biju Menon (Aarkkariyam), Joju George (Nayattu and others)", "ml": "ബിജു മേനോൻ (ആർക്കറിയാം), ജോജു ജോർജ് (നായാട്ട് തുടങ്ങിയവ)"}
+          ],
+          "facts": [
+            {"en": "First winner: Sathyan, for Kadalpalam (1969)", "ml": "ആദ്യ ജേതാവ്: സത്യൻ, കടൽപ്പാലം (1969)"}
+          ],
+          "source_url": "https://en.wikipedia.org/wiki/Kerala_State_Film_Award_for_Best_Actor"
+        },
+        {
+          "id": "state-actress",
+          "next": "2026-11",
+          "name": {"en": "Kerala State Film Award: Best Actress", "ml": "കേരള സംസ്ഥാന ചലച്ചിത്ര അവാർഡ്: മികച്ച നടി"},
+          "about": {"en": "Urvashi has won it the most times (six).", "ml": "ഏറ്റവും കൂടുതൽ തവണ നേടിയത് ഉർവശി (ആറ്)."},
+          "quiz": [
+            {"ask": {"en": "Who won?", "ml": "ആർക്കാണ് ലഭിച്ചത്?"}}
+          ],
+          "winners": [
+            {"year": "2024", "edition": 55, "announced": "2025", "en": "Shamla Hamza (Feminichi Fathima)", "ml": "ഷംല ഹംസ (ഫെമിനിച്ചി ഫാത്തിമ)"},
+            {"year": "2023", "edition": 54, "announced": "2024", "en": "Urvashi (Ullozhukku), Beena R. Chandran (Thadavu)", "ml": "ഉർവശി (ഉള്ളൊഴുക്ക്), ബീന ആർ. ചന്ദ്രൻ (തടവ്)"},
+            {"year": "2022", "edition": 53, "announced": "2023", "en": "Vincy Aloshious (Rekha)", "ml": "വിൻസി അലോഷ്യസ് (രേഖ)"},
+            {"year": "2021", "edition": 52, "announced": "2022", "en": "Revathi (Bhoothakalam)", "ml": "രേവതി (ഭൂതകാലം)"}
+          ],
+          "facts": [
+            {"en": "First winner: Sheela, for Kallichellamma (1969)", "ml": "ആദ്യ ജേതാവ്: ഷീല, കള്ളിച്ചെല്ലമ്മ (1969)"}
+          ],
+          "source_url": "https://en.wikipedia.org/wiki/Kerala_State_Film_Award_for_Best_Actress"
+        },
+        {
+          "id": "state-film",
+          "next": "2026-11",
+          "name": {"en": "Kerala State Film Award: Best Film", "ml": "കേരള സംസ്ഥാന ചലച്ചിത്ര അവാർഡ്: മികച്ച ചിത്രം"},
+          "about": {"en": "Presented by the Kerala State Chalachitra Academy.", "ml": "കേരള സംസ്ഥാന ചലച്ചിത്ര അക്കാദമിയാണ് നൽകുന്നത്."},
+          "quiz": [
+            {"ask": {"en": "Which film won?", "ml": "ഏത് ചിത്രത്തിനാണ് ലഭിച്ചത്?"}}
+          ],
+          "winners": [
+            {"year": "2024", "edition": 55, "announced": "2025", "en": "Manjummel Boys (Chidambaram)", "ml": "മഞ്ഞുമ്മൽ ബോയ്സ് (ചിദംബരം)"},
+            {"year": "2023", "edition": 54, "announced": "2024", "en": "Kaathal – The Core (Jeo Baby)", "ml": "കാതൽ – ദി കോർ (ജിയോ ബേബി)"},
+            {"year": "2022", "edition": 53, "announced": "2023", "en": "Nanpakal Nerathu Mayakkam (Lijo Jose Pellissery)", "ml": "നൻപകൽ നേരത്ത് മയക്കം (ലിജോ ജോസ് പെല്ലിശ്ശേരി)"},
+            {"year": "2021", "edition": 52, "announced": "2022", "en": "Aavasavyuham (Krishand R. K.)", "ml": "ആവാസവ്യൂഹം (കൃഷാന്ദ് ആർ. കെ.)"}
+          ],
+          "facts": [
+            {"en": "First winner: Kumara Sambhavam (1969)", "ml": "ആദ്യ ജേതാവ്: കുമാരസംഭവം (1969)"}
+          ],
+          "source_url": "https://en.wikipedia.org/wiki/Kerala_State_Film_Award_for_Best_Film"
+        },
+        {
+          "id": "jc-daniel",
+          "next": "2027-01",
+          "name": {"en": "J.C. Daniel Award", "ml": "ജെ.സി. ഡാനിയേൽ പുരസ്കാരം"},
+          "about": {"en": "The Kerala government's highest film award, for lifetime contribution to Malayalam cinema.", "ml": "മലയാള സിനിമയിലെ സമഗ്ര സംഭാവനയ്ക്ക് കേരള സർക്കാർ നൽകുന്ന പരമോന്നത പുരസ്കാരം."},
+          "quiz": [
+            {"ask": {"en": "Who won?", "ml": "ആർക്കാണ് ലഭിച്ചത്?"}}
+          ],
+          "winners": [
+            {"year": "2024", "announced": "2026", "en": "Sarada", "ml": "ശാരദ"},
+            {"year": "2023", "announced": "2024", "en": "Shaji N. Karun", "ml": "ഷാജി എൻ. കരുൺ"},
+            {"year": "2022", "announced": "2023", "en": "T. V. Chandran", "ml": "ടി. വി. ചന്ദ്രൻ"},
+            {"year": "2021", "announced": "2022", "en": "K. P. Kumaran", "ml": "കെ. പി. കുമാരൻ"},
+            {"year": "2020", "announced": "2021", "en": "P. Jayachandran", "ml": "പി. ജയചന്ദ്രൻ"}
+          ],
+          "facts": [
+            {"en": "First winner: T. E. Vasudevan (1992)", "ml": "ആദ്യ ജേതാവ്: ടി. ഇ. വാസുദേവൻ (1992)"},
+            {"en": "J. C. Daniel is called the father of Malayalam cinema", "ml": "മലയാള സിനിമയുടെ പിതാവ് എന്നറിയപ്പെടുന്നത് ജെ. സി. ഡാനിയേൽ"}
+          ],
+          "source_url": "https://en.wikipedia.org/wiki/J._C._Daniel_Award"
+        },
+        {
+          "id": "phalke",
+          "next": "2027-09",
+          "name": {"en": "Dadasaheb Phalke Award", "ml": "ദാദാസാഹേബ് ഫാൽക്കെ പുരസ്കാരം"},
+          "about": {"en": "India's highest film award.", "ml": "ഇന്ത്യൻ സിനിമയിലെ പരമോന്നത പുരസ്കാരം."},
+          "quiz": [
+            {"ask": {"en": "Who won?", "ml": "ആർക്കാണ് ലഭിച്ചത്?"}}
+          ],
+          "winners": [
+            {"year": "2024", "announced": "2026", "en": "Anant Nag", "ml": "അനന്ത് നാഗ്"},
+            {"year": "2023", "announced": "2025", "en": "Mohanlal", "ml": "മോഹൻലാൽ"},
+            {"year": "2022", "announced": "2024", "en": "Mithun Chakraborty", "ml": "മിഥുൻ ചക്രവർത്തി"},
+            {"year": "2021", "announced": "2023", "en": "Waheeda Rehman", "ml": "വഹീദ റഹ്മാൻ"},
+            {"year": "2020", "announced": "2022", "en": "Asha Parekh", "ml": "ആശാ പരേഖ്"}
+          ],
+          "facts": [
+            {"en": "First winner: Devika Rani (1969)", "ml": "ആദ്യ ജേതാവ്: ദേവികാ റാണി (1969)"},
+            {"en": "Malayalis who won it: Adoor Gopalakrishnan (2004), Mohanlal (2023)", "ml": "നേടിയ മലയാളികൾ: അടൂർ ഗോപാലകൃഷ്ണൻ (2004), മോഹൻലാൽ (2023)"}
+          ],
+          "source_url": "https://en.wikipedia.org/wiki/Dadasaheb_Phalke_Award"
+        },
+        {
+          "id": "national-film",
+          "next": "2027-08",
+          "name": {"en": "National Film Award: Best Feature Film", "ml": "ദേശീയ ചലച്ചിത്ര അവാർഡ്: മികച്ച ചിത്രം"},
+          "quiz": [
+            {"ask": {"en": "Which film won?", "ml": "ഏത് ചിത്രത്തിനാണ് ലഭിച്ചത്?"}}
+          ],
+          "winners": [
+            {"year": "2024", "edition": 72, "announced": "2026", "en": "Article 370 (Hindi)", "ml": "ആർട്ടിക്കിൾ 370 (ഹിന്ദി)"},
+            {"year": "2023", "edition": 71, "announced": "2025", "en": "12th Fail (Hindi)", "ml": "ട്വൽത്ത് ഫെയിൽ (ഹിന്ദി)"},
+            {"year": "2022", "edition": 70, "announced": "2024", "en": "Aattam (Malayalam; Anand Ekarshi)", "ml": "ആട്ടം (മലയാളം; ആനന്ദ് ഏകർഷി)"},
+            {"year": "2021", "edition": 69, "announced": "2023", "en": "Rocketry: The Nambi Effect (Hindi)", "ml": "റോക്കട്രി: ദ നമ്പി ഇഫക്ട് (ഹിന്ദി)"}
+          ],
+          "facts": [
+            {"en": "First Malayalam film to win: Chemmeen (1965), directed by Ramu Kariat", "ml": "ആദ്യമായി നേടിയ മലയാള ചിത്രം: ചെമ്മീൻ (1965), സംവിധാനം രാമു കാര്യാട്ട്"}
+          ],
+          "source_url": "https://en.wikipedia.org/wiki/National_Film_Award_for_Best_Feature_Film"
+        },
+        {
+          "id": "national-malayalam",
+          "next": "2027-08",
+          "name": {"en": "National Film Award: Best Malayalam Film", "ml": "ദേശീയ ചലച്ചിത്ര അവാർഡ്: മികച്ച മലയാള ചിത്രം"},
+          "about": {"en": "Best film in Malayalam.", "ml": "മലയാളത്തിലെ മികച്ച ചിത്രം."},
+          "quiz": [
+            {"ask": {"en": "Which film won?", "ml": "ഏത് ചിത്രത്തിനാണ് ലഭിച്ചത്?"}}
+          ],
+          "winners": [
+            {"year": "2024", "edition": 72, "announced": "2026", "en": "Feminichi Fathima (Fasil Muhammed)", "ml": "ഫെമിനിച്ചി ഫാത്തിമ (ഫാസിൽ മുഹമ്മദ്)"},
+            {"year": "2023", "edition": 71, "announced": "2025", "en": "Ullozhukku (Christo Tomy)", "ml": "ഉള്ളൊഴുക്ക് (ക്രിസ്റ്റോ ടോമി)"},
+            {"year": "2022", "edition": 70, "announced": "2024", "en": "Saudi Vellakka (Tharun Moorthy)", "ml": "സൗദി വെള്ളക്ക (തരുൺ മൂർത്തി)"},
+            {"year": "2021", "edition": 69, "announced": "2023", "en": "Home (Rojin Thomas)", "ml": "ഹോം (റോജിൻ തോമസ്)"}
+          ],
+          "facts": [
+            {"en": "First winner: Neelakkuyil (1954)", "ml": "ആദ്യ ജേതാവ്: നീലക്കുയിൽ (1954)"}
+          ],
+          "source_url": "https://en.wikipedia.org/wiki/National_Film_Award_for_Best_Malayalam_Feature_Film"
+        },
+        {
+          "id": "national-actor",
+          "next": "2027-08",
+          "name": {"en": "National Film Award: Best Actor", "ml": "ദേശീയ ചലച്ചിത്ര അവാർഡ്: മികച്ച നടൻ"},
+          "about": {"en": "Mammootty and Amitabh Bachchan have won it the most times (four each).", "ml": "ഏറ്റവും കൂടുതൽ തവണ നേടിയവർ മമ്മൂട്ടിയും അമിതാഭ് ബച്ചനും (നാല് വീതം)."},
+          "quiz": [
+            {"ask": {"en": "Who won?", "ml": "ആർക്കാണ് ലഭിച്ചത്?"}}
+          ],
+          "winners": [
+            {"year": "2024", "edition": 72, "announced": "2026", "en": "Mammootty (Bramayugam), Kartik Aaryan (Chandu Champion)", "ml": "മമ്മൂട്ടി (ഭ്രമയുഗം), കാർത്തിക് ആര്യൻ (ചന്തു ചാമ്പ്യൻ)"},
+            {"year": "2023", "edition": 71, "announced": "2025", "en": "Shah Rukh Khan (Jawan), Vikrant Massey (12th Fail)", "ml": "ഷാരൂഖ് ഖാൻ (ജവാൻ), വിക്രാന്ത് മാസി (ട്വൽത്ത് ഫെയിൽ)"},
+            {"year": "2022", "edition": 70, "announced": "2024", "en": "Rishab Shetty (Kantara)", "ml": "ഋഷഭ് ഷെട്ടി (കാന്താര)"},
+            {"year": "2021", "edition": 69, "announced": "2023", "en": "Allu Arjun (Pushpa: The Rise)", "ml": "അല്ലു അർജുൻ (പുഷ്പ: ദ റൈസ്)"}
+          ],
+          "facts": [
+            {"en": "First Malayalam film actor to win: P. J. Antony, for Nirmalyam (1973)", "ml": "ആദ്യമായി നേടിയ മലയാള നടൻ: പി. ജെ. ആന്റണി, നിർമ്മാല്യം (1973)"}
+          ],
+          "source_url": "https://en.wikipedia.org/wiki/National_Film_Award_for_Best_Actor_in_a_Leading_Role"
+        },
+        {
+          "id": "national-actress",
+          "next": "2027-08",
+          "name": {"en": "National Film Award: Best Actress", "ml": "ദേശീയ ചലച്ചിത്ര അവാർഡ്: മികച്ച നടി"},
+          "about": {"en": "Shabana Azmi has won it the most times (five).", "ml": "ഏറ്റവും കൂടുതൽ തവണ നേടിയത് ശബാന ആസ്മി (അഞ്ച്)."},
+          "quiz": [
+            {"ask": {"en": "Who won?", "ml": "ആർക്കാണ് ലഭിച്ചത്?"}}
+          ],
+          "winners": [
+            {"year": "2024", "edition": 72, "announced": "2026", "en": "Yami Gautam (Article 370)", "ml": "യാമി ഗൗതം (ആർട്ടിക്കിൾ 370)"},
+            {"year": "2023", "edition": 71, "announced": "2025", "en": "Rani Mukerji (Mrs. Chatterjee vs Norway)", "ml": "റാണി മുഖർജി (മിസിസ് ചാറ്റർജി വേഴ്സസ് നോർവേ)"},
+            {"year": "2022", "edition": 70, "announced": "2024", "en": "Nithya Menen (Thiruchitrambalam), Manasi Parekh (Kutch Express)", "ml": "നിത്യ മേനോൻ (തിരുച്ചിറ്റമ്പലം), മാനസി പരേഖ് (കച്ച് എക്സ്പ്രസ്)"},
+            {"year": "2021", "edition": 69, "announced": "2023", "en": "Alia Bhatt (Gangubai Kathiawadi), Kriti Sanon (Mimi)", "ml": "ആലിയ ഭട്ട് (ഗംഗുഭായ് കത്തിയവാഡി), കൃതി സനോൺ (മിമി)"}
+          ],
+          "facts": [
+            {"en": "First win for a Malayalam film: Sarada, for Thulabharam (1968)", "ml": "മലയാള ചിത്രത്തിന് ആദ്യമായി: ശാരദ, തുലാഭാരം (1968)"}
+          ],
+          "source_url": "https://en.wikipedia.org/wiki/National_Film_Award_for_Best_Actress_in_a_Leading_Role"
+        },
+        {
+          "id": "oscars",
+          "next": "2027-03",
+          "name": {"en": "Oscars (Academy Awards)", "ml": "ഓസ്കാർ (അക്കാദമി അവാർഡ്)"},
+          "quiz": [
+            {"key": "film", "of": {"en": "Best Picture", "ml": "മികച്ച ചിത്രം"}, "ask": {"en": "Which film won Best Picture?", "ml": "മികച്ച ചിത്രം ഏത്?"}},
+            {"key": "actor", "of": {"en": "Best Actor", "ml": "മികച്ച നടൻ"}, "ask": {"en": "Who won Best Actor?", "ml": "മികച്ച നടൻ ആര്?"}},
+            {"key": "actress", "of": {"en": "Best Actress", "ml": "മികച്ച നടി"}, "ask": {"en": "Who won Best Actress?", "ml": "മികച്ച നടി ആര്?"}},
+            {"key": "intl", "of": {"en": "Best International Film", "ml": "മികച്ച അന്താരാഷ്ട്ര ചിത്രം"}, "ask": {"en": "Which film won Best International Film?", "ml": "മികച്ച അന്താരാഷ്ട്ര ചിത്രം ഏത്?"}}
+          ],
+          "winners": [
+            {"year": "2025", "edition": 98, "announced": "2026", "en": "Film and director: One Battle After Another (Paul Thomas Anderson). Actor: Michael B. Jordan (Sinners). Actress: Jessie Buckley (Hamnet). International film: Sentimental Value (Norway)", "ml": "ചിത്രം, സംവിധാനം: വൺ ബാറ്റിൽ ആഫ്റ്റർ അനദർ (പോൾ തോമസ് ആൻഡേഴ്സൺ). നടൻ: മൈക്കൽ ബി. ജോർഡൻ (സിന്നേഴ്സ്). നടി: ജെസ്സി ബക്ലി (ഹാംനെറ്റ്). അന്താരാഷ്ട്ര ചിത്രം: സെന്റിമെന്റൽ വാല്യു (നോർവേ)", "answers": {"film": {"en": "One Battle After Another (Paul Thomas Anderson)", "ml": "വൺ ബാറ്റിൽ ആഫ്റ്റർ അനദർ (പോൾ തോമസ് ആൻഡേഴ്സൺ)"}, "actor": {"en": "Michael B. Jordan (Sinners)", "ml": "മൈക്കൽ ബി. ജോർഡൻ (സിന്നേഴ്സ്)"}, "actress": {"en": "Jessie Buckley (Hamnet)", "ml": "ജെസ്സി ബക്ലി (ഹാംനെറ്റ്)"}, "intl": {"en": "Sentimental Value (Norway)", "ml": "സെന്റിമെന്റൽ വാല്യു (നോർവേ)"}}},
+            {"year": "2024", "edition": 97, "announced": "2025", "en": "Film and director: Anora (Sean Baker). Actor: Adrien Brody (The Brutalist). Actress: Mikey Madison (Anora). International film: I'm Still Here (Brazil)", "ml": "ചിത്രം, സംവിധാനം: അനോറ (ഷോൺ ബേക്കർ). നടൻ: എയ്ഡ്രിയൻ ബ്രോഡി (ദ ബ്രൂട്ടലിസ്റ്റ്). നടി: മൈക്കി മാഡിസൺ (അനോറ). അന്താരാഷ്ട്ര ചിത്രം: ഐ ആം സ്റ്റിൽ ഹിയർ (ബ്രസീൽ)", "answers": {"film": {"en": "Anora (Sean Baker)", "ml": "അനോറ (ഷോൺ ബേക്കർ)"}, "actor": {"en": "Adrien Brody (The Brutalist)", "ml": "എയ്ഡ്രിയൻ ബ്രോഡി (ദ ബ്രൂട്ടലിസ്റ്റ്)"}, "actress": {"en": "Mikey Madison (Anora)", "ml": "മൈക്കി മാഡിസൺ (അനോറ)"}, "intl": {"en": "I'm Still Here (Brazil)", "ml": "ഐ ആം സ്റ്റിൽ ഹിയർ (ബ്രസീൽ)"}}},
+            {"year": "2023", "edition": 96, "announced": "2024", "en": "Film and director: Oppenheimer (Christopher Nolan). Actor: Cillian Murphy (Oppenheimer). Actress: Emma Stone (Poor Things). International film: The Zone of Interest (UK)", "ml": "ചിത്രം, സംവിധാനം: ഓപ്പൺഹൈമർ (ക്രിസ്റ്റഫർ നോളൻ). നടൻ: കില്യൻ മർഫി (ഓപ്പൺഹൈമർ). നടി: എമ്മ സ്റ്റോൺ (പുവർ തിങ്സ്). അന്താരാഷ്ട്ര ചിത്രം: ദ സോൺ ഓഫ് ഇന്ററസ്റ്റ് (യു.കെ.)", "answers": {"film": {"en": "Oppenheimer (Christopher Nolan)", "ml": "ഓപ്പൺഹൈമർ (ക്രിസ്റ്റഫർ നോളൻ)"}, "actor": {"en": "Cillian Murphy (Oppenheimer)", "ml": "കില്യൻ മർഫി (ഓപ്പൺഹൈമർ)"}, "actress": {"en": "Emma Stone (Poor Things)", "ml": "എമ്മ സ്റ്റോൺ (പുവർ തിങ്സ്)"}, "intl": {"en": "The Zone of Interest (UK)", "ml": "ദ സോൺ ഓഫ് ഇന്ററസ്റ്റ് (യു.കെ.)"}}},
+            {"year": "2022", "edition": 95, "announced": "2023", "en": "Film and director: Everything Everywhere All at Once (Daniel Kwan, Daniel Scheinert). Actor: Brendan Fraser (The Whale). Actress: Michelle Yeoh (Everything Everywhere All at Once). International film: All Quiet on the Western Front (Germany)", "ml": "ചിത്രം, സംവിധാനം: എവരിതിങ് എവരിവെയർ ഓൾ അറ്റ് വൺസ് (ഡാനിയൽ ക്വാൻ, ഡാനിയൽ ഷൈനർട്ട്). നടൻ: ബ്രെൻഡൻ ഫ്രേസർ (ദ വെയ്ൽ). നടി: മിഷേൽ യോ (എവരിതിങ് എവരിവെയർ ഓൾ അറ്റ് വൺസ്). അന്താരാഷ്ട്ര ചിത്രം: ഓൾ ക്വയറ്റ് ഓൺ ദ വെസ്റ്റേൺ ഫ്രണ്ട് (ജർമനി)", "answers": {"film": {"en": "Everything Everywhere All at Once (Daniel Kwan, Daniel Scheinert)", "ml": "എവരിതിങ് എവരിവെയർ ഓൾ അറ്റ് വൺസ് (ഡാനിയൽ ക്വാൻ, ഡാനിയൽ ഷൈനർട്ട്)"}, "actor": {"en": "Brendan Fraser (The Whale)", "ml": "ബ്രെൻഡൻ ഫ്രേസർ (ദ വെയ്ൽ)"}, "actress": {"en": "Michelle Yeoh (Everything Everywhere All at Once)", "ml": "മിഷേൽ യോ (എവരിതിങ് എവരിവെയർ ഓൾ അറ്റ് വൺസ്)"}, "intl": {"en": "All Quiet on the Western Front (Germany)", "ml": "ഓൾ ക്വയറ്റ് ഓൺ ദ വെസ്റ്റേൺ ഫ്രണ്ട് (ജർമനി)"}}}
+          ],
+          "facts": [],
+          "source_url": "https://en.wikipedia.org/wiki/Academy_Award_for_Best_Picture"
+        },
+        {
+          "id": "palme",
+          "next": "2027-05",
+          "name": {"en": "Palme d'Or (Cannes Film Festival)", "ml": "പാം ദോർ (കാൻ ചലച്ചിത്രമേള)"},
+          "about": {"en": "The highest prize of the Cannes Film Festival.", "ml": "കാൻ ചലച്ചിത്രമേളയിലെ പരമോന്നത പുരസ്കാരം."},
+          "quiz": [
+            {"ask": {"en": "Which film won?", "ml": "ഏത് ചിത്രത്തിനാണ് ലഭിച്ചത്?"}}
+          ],
+          "winners": [
+            {"year": "2026", "en": "Fjord (Cristian Mungiu)", "ml": "ഫ്യോർഡ് (ക്രിസ്റ്റ്യൻ മുൻജിയു)"},
+            {"year": "2025", "en": "It Was Just an Accident (Jafar Panahi)", "ml": "ഇറ്റ് വാസ് ജസ്റ്റ് ആൻ ആക്സിഡന്റ് (ജാഫർ പനാഹി)"},
+            {"year": "2024", "en": "Anora (Sean Baker)", "ml": "അനോറ (ഷോൺ ബേക്കർ)"},
+            {"year": "2023", "en": "Anatomy of a Fall (Justine Triet)", "ml": "അനാട്ടമി ഓഫ് എ ഫാൾ (ജസ്റ്റിൻ ട്രിയറ്റ്)"}
+          ],
+          "facts": [
+            {"en": "Payal Kapadia's All We Imagine as Light won the Grand Prix, the second prize, in 2024", "ml": "പായൽ കപാഡിയയുടെ ഓൾ വി ഇമാജിൻ ആസ് ലൈറ്റ് 2024-ൽ രണ്ടാമത്തെ പുരസ്കാരമായ ഗ്രാൻഡ് പ്രി നേടി"}
+          ],
+          "source_url": "https://en.wikipedia.org/wiki/Palme_d%27Or"
+        }
+      ]
+    },
+    {
+      "id": "literary",
+      "name": {"en": "Literary awards", "ml": "സാഹിത്യ അവാർഡുകൾ"},
+      "asked": "^Current Affairs – literary awards|^Malayalam Literature – (awards|jnanpith)",
+      "awards": [
+        {
+          "id": "ezhuthachan",
+          "next": "2027-11",
+          "name": {"en": "Ezhuthachan Puraskaram", "ml": "എഴുത്തച്ഛൻ പുരസ്കാരം"},
+          "about": {"en": "The Kerala government's highest literary award (₹5 lakh).", "ml": "കേരള സർക്കാർ നൽകുന്ന പരമോന്നത സാഹിത്യ പുരസ്കാരം (5 ലക്ഷം രൂപ)."},
+          "quiz": [
+            {"ask": {"en": "Who won?", "ml": "ആർക്കാണ് ലഭിച്ചത്?"}}
+          ],
+          "winners": [
+            {"year": "2026", "en": "Methil (Maythil) Radhakrishnan", "ml": "മേതിൽ രാധാകൃഷ്ണൻ"},
+            {"year": "2025", "en": "K. G. Sankara Pillai", "ml": "കെ. ജി. ശങ്കരപ്പിള്ള"},
+            {"year": "2024", "en": "N. S. Madhavan", "ml": "എൻ. എസ്. മാധവൻ"},
+            {"year": "2023", "en": "S. K. Vasanthan", "ml": "എസ്. കെ. വസന്തൻ"},
+            {"year": "2022", "en": "Sethu", "ml": "സേതു"},
+            {"year": "2021", "en": "P. Valsala", "ml": "പി. വത്സല"}
+          ],
+          "facts": [
+            {"en": "First winner: Sooranad Kunjan Pillai (1993)", "ml": "ആദ്യ ജേതാവ്: ശൂരനാട് കുഞ്ഞൻ പിള്ള (1993)"}
+          ],
+          "source_url": "https://en.wikipedia.org/wiki/Ezhuthachan_Puraskaram"
+        },
+        {
+          "id": "vayalar",
+          "next": "2027-10",
+          "name": {"en": "Vayalar Award", "ml": "വയലാർ അവാർഡ്"},
+          "about": {"en": "Given by the Vayalar Ramavarma Memorial Trust.", "ml": "വയലാർ രാമവർമ്മ മെമ്മോറിയൽ ട്രസ്റ്റാണ് നൽകുന്നത്."},
+          "quiz": [
+            {"ask": {"en": "Who won?", "ml": "ആർക്കാണ് ലഭിച്ചത്?"}}
+          ],
+          "winners": [
+            {"year": "2026", "en": "R. Rajasree (Aathreyakam)", "ml": "ആർ. രാജശ്രീ (ആത്രേയകം)"},
+            {"year": "2025", "en": "E. Santhosh Kumar (Thapomayiyude Achan)", "ml": "ഇ. സന്തോഷ് കുമാർ (തപോമയിയുടെ അച്ഛൻ)"},
+            {"year": "2024", "en": "Ashokan Charuvil (Kattoor Kadavu)", "ml": "അശോകൻ ചരുവിൽ (കാട്ടൂർ കടവ്)"},
+            {"year": "2023", "en": "Sreekumaran Thampi (Jeevitham Oru Pendulum)", "ml": "ശ്രീകുമാരൻ തമ്പി (ജീവിതം ഒരു പെൻഡുലം)"},
+            {"year": "2022", "en": "S. Hareesh (Meesha)", "ml": "എസ്. ഹരീഷ് (മീശ)"},
+            {"year": "2021", "en": "Benyamin (Manthalirile 20 Communist Varshangal)", "ml": "ബെന്യാമിൻ (മാന്തളിരിലെ 20 കമ്മ്യൂണിസ്റ്റ് വർഷങ്ങൾ)"}
+          ],
+          "facts": [
+            {"en": "First winner: Lalithambika Antharjanam, for Agnisakshi (1977)", "ml": "ആദ്യ ജേതാവ്: ലളിതാംബിക അന്തർജനം, അഗ്നിസാക്ഷി (1977)"}
+          ],
+          "source_url": "https://en.wikipedia.org/wiki/Vayalar_Award"
+        },
+        {
+          "id": "odakkuzhal",
+          "next": "2027-01",
+          "name": {"en": "Odakkuzhal Award", "ml": "ഓടക്കുഴൽ അവാർഡ്"},
+          "about": {"en": "Instituted by the poet G. Sankara Kurup.", "ml": "മഹാകവി ജി. ശങ്കരക്കുറുപ്പ് ഏർപ്പെടുത്തിയ പുരസ്കാരം."},
+          "quiz": [
+            {"ask": {"en": "Who won?", "ml": "ആർക്കാണ് ലഭിച്ചത്?"}}
+          ],
+          "winners": [
+            {"year": "2025", "en": "E. P. Rajagopalan (Ulkatha)", "ml": "ഇ. പി. രാജഗോപാലൻ (ഉൾക്കഥ)"},
+            {"year": "2024", "en": "K. Aravindakshan (Gopa)", "ml": "കെ. അരവിന്ദാക്ഷൻ (ഗോപ)"},
+            {"year": "2023", "en": "P. N. Gopikrishnan (Kavitha Mamsabhojiyanu)", "ml": "പി. എൻ. ഗോപീകൃഷ്ണൻ (കവിത മാംസഭോജിയാണ്)"},
+            {"year": "2022", "en": "Ambikasuthan Mangad (Pranavayu)", "ml": "അംബികാസുതൻ മാങ്ങാട് (പ്രാണവായു)"},
+            {"year": "2021", "en": "Sarah Joseph (Budhini)", "ml": "സാറാ ജോസഫ് (ബുധിനി)"}
+          ],
+          "facts": [
+            {"en": "First winner: Vennikkulam Gopala Kurup (1969)", "ml": "ആദ്യ ജേതാവ്: വെണ്ണിക്കുളം ഗോപാലക്കുറുപ്പ് (1969)"}
+          ],
+          "source_url": "https://en.wikipedia.org/wiki/Odakkuzhal_Award"
+        },
+        {
+          "id": "jnanpith",
+          "next": "2027-03",
+          "name": {"en": "Jnanpith Award", "ml": "ജ്ഞാനപീഠ പുരസ്കാരം"},
+          "about": {"en": "Given by Bharatiya Jnanpith since 1965.", "ml": "ഭാരതീയ ജ്ഞാനപീഠം 1965 മുതൽ നൽകുന്നു."},
+          "quiz": [
+            {"ask": {"en": "Who won?", "ml": "ആർക്കാണ് ലഭിച്ചത്?"}, "others": [{"en": "Damodar Mauzo (Konkani)", "ml": "ദാമോദർ മൗസോ (കൊങ്കണി)"}, {"en": "Nilmani Phukan (Assamese)", "ml": "നീൽമണി ഫൂക്കൻ (അസമീസ്)"}]}
+          ],
+          "winners": [
+            {"year": "2025", "edition": 60, "en": "Vairamuthu (Tamil)", "ml": "വൈരമുത്തു (തമിഴ്)"},
+            {"year": "2024", "edition": 59, "en": "Vinod Kumar Shukla (Hindi)", "ml": "വിനോദ് കുമാർ ശുക്ല (ഹിന്ദി)"},
+            {"year": "2023", "edition": 58, "en": "Rambhadracharya (Sanskrit), Gulzar (Urdu)", "ml": "രാമഭദ്രാചാര്യ (സംസ്കൃതം), ഗുൽസാർ (ഉറുദു)"}
+          ],
+          "facts": [
+            {"en": "First winner: G. Sankara Kurup, for Odakkuzhal (1965)", "ml": "ആദ്യ ജേതാവ്: ജി. ശങ്കരക്കുറുപ്പ്, ഓടക്കുഴൽ (1965)"},
+            {"en": "Malayalam winners: G. Sankara Kurup (1965), S. K. Pottekkatt (1980), Thakazhi (1984), M. T. Vasudevan Nair (1995), O. N. V. Kurup (2007), Akkitham (2019)", "ml": "മലയാളത്തിലെ ജേതാക്കൾ: ജി. ശങ്കരക്കുറുപ്പ് (1965), എസ്. കെ. പൊറ്റെക്കാട്ട് (1980), തകഴി (1984), എം. ടി. വാസുദേവൻ നായർ (1995), ഒ. എൻ. വി. കുറുപ്പ് (2007), അക്കിത്തം (2019)"}
+          ],
+          "source_url": "https://en.wikipedia.org/wiki/Jnanpith_Award"
+        },
+        {
+          "id": "kendra",
+          "next": "2027-03",
+          "name": {"en": "Kendra Sahitya Akademi Award (Malayalam)", "ml": "കേന്ദ്ര സാഹിത്യ അക്കാദമി അവാർഡ് (മലയാളം)"},
+          "about": {"en": "Given by the Sahitya Akademi, Delhi.", "ml": "ഡൽഹിയിലെ സാഹിത്യ അക്കാദമിയാണ് നൽകുന്നത്."},
+          "quiz": [
+            {"ask": {"en": "Who won?", "ml": "ആർക്കാണ് ലഭിച്ചത്?"}}
+          ],
+          "winners": [
+            {"year": "2025", "en": "N. Prabhakaran (Mayamanushyar, novel)", "ml": "എൻ. പ്രഭാകരൻ (മായാമനുഷ്യർ, നോവൽ)"},
+            {"year": "2024", "en": "K. Jayakumar (Pingalakeshini, poetry)", "ml": "കെ. ജയകുമാർ (പിംഗളകേശിനി, കവിത)"},
+            {"year": "2023", "en": "E. V. Ramakrishnan (Malayala Novelinte Deshakalangal, study)", "ml": "ഇ. വി. രാമകൃഷ്ണൻ (മലയാള നോവലിന്റെ ദേശകാലങ്ങൾ, പഠനം)"},
+            {"year": "2022", "en": "M. Thomas Mathew (Asante Seethayanam, criticism)", "ml": "എം. തോമസ് മാത്യു (ആശാന്റെ സീതായനം, നിരൂപണം)"},
+            {"year": "2021", "en": "George Onakkoor (Hrudayaragangal, memoir)", "ml": "ജോർജ് ഓണക്കൂർ (ഹൃദയരാഗങ്ങൾ, ആത്മകഥ)"}
+          ],
+          "facts": [],
+          "source_url": "https://en.wikipedia.org/wiki/List_of_Sahitya_Akademi_Award_winners_for_Malayalam"
+        },
+        {
+          "id": "ksa-novel",
+          "next": "2026-12",
+          "name": {"en": "Kerala Sahitya Akademi Award: Novel", "ml": "കേരള സാഹിത്യ അക്കാദമി അവാർഡ്: നോവൽ"},
+          "about": {"en": "The Akademi gives awards in several categories; this is the one for novels.", "ml": "പല വിഭാഗങ്ങളിൽ അവാർഡുണ്ട്; ഇത് നോവലിനുള്ളതാണ്."},
+          "quiz": [
+            {"ask": {"en": "Who won?", "ml": "ആർക്കാണ് ലഭിച്ചത്?"}}
+          ],
+          "winners": [
+            {"year": "2024", "en": "G. R. Indugopan (Aano)", "ml": "ജി. ആർ. ഇന്ദുഗോപൻ (ആനോ)"},
+            {"year": "2023", "en": "Haritha Savithri (Zin)", "ml": "ഹരിത സാവിത്രി (സിൻ)"},
+            {"year": "2022", "en": "V. Shinilal (Sambarkkakranthi)", "ml": "വി. ഷിനിലാൽ (സമ്പർക്കക്രാന്തി)"}
+          ],
+          "facts": [],
+          "source_url": "https://en.wikipedia.org/wiki/Kerala_Sahitya_Akademi_Award_for_Novel"
+        },
+        {
+          "id": "onv",
+          "next": "2027-05",
+          "name": {"en": "O.N.V. Literary Award", "ml": "ഒ.എൻ.വി. സാഹിത്യ പുരസ്കാരം"},
+          "about": {"en": "Given by the O.N.V. Cultural Academy since 2017 (₹3 lakh).", "ml": "ഒ.എൻ.വി. കൾച്ചറൽ അക്കാദമി 2017 മുതൽ നൽകുന്നു (3 ലക്ഷം രൂപ)."},
+          "quiz": [
+            {"ask": {"en": "Who won?", "ml": "ആർക്കാണ് ലഭിച്ചത്?"}}
+          ],
+          "winners": [
+            {"year": "2026", "en": "M. Mukundan", "ml": "എം. മുകുന്ദൻ"},
+            {"year": "2025", "en": "Prabha Varma", "ml": "പ്രഭാവർമ്മ"},
+            {"year": "2024", "en": "Pratibha Ray", "ml": "പ്രതിഭ റായ്"},
+            {"year": "2023", "en": "C. Radhakrishnan", "ml": "സി. രാധാകൃഷ്ണൻ"},
+            {"year": "2022", "en": "T. Padmanabhan", "ml": "ടി. പത്മനാഭൻ"}
+          ],
+          "facts": [
+            {"en": "First winner: Sugathakumari (2017)", "ml": "ആദ്യ ജേതാവ്: സുഗതകുമാരി (2017)"}
+          ],
+          "source_url": "https://en.wikipedia.org/wiki/O._N._V._Literary_Award"
+        },
+        {
+          "id": "mathrubhumi",
+          "next": "2026-12",
+          "name": {"en": "Mathrubhumi Literary Award", "ml": "മാതൃഭൂമി സാഹിത്യ പുരസ്കാരം"},
+          "about": {"en": "For overall contribution to Malayalam literature (₹3 lakh).", "ml": "മലയാള സാഹിത്യത്തിലെ സമഗ്ര സംഭാവനയ്ക്ക് (3 ലക്ഷം രൂപ)."},
+          "quiz": [
+            {"ask": {"en": "Who won?", "ml": "ആർക്കാണ് ലഭിച്ചത്?"}}
+          ],
+          "winners": [
+            {"year": "2025", "en": "Methil (Maythil) Radhakrishnan", "ml": "മേതിൽ രാധാകൃഷ്ണൻ"},
+            {"year": "2024", "en": "Sarah Joseph", "ml": "സാറാ ജോസഫ്"},
+            {"year": "2023", "en": "Zacharia", "ml": "സക്കറിയ"},
+            {"year": "2022", "en": "Sethu", "ml": "സേതു"}
+          ],
+          "facts": [],
+          "source_url": "https://en.wikipedia.org/wiki/Mathrubhumi_Literary_Award"
+        },
+        {
+          "id": "saraswati",
+          "next": "2027-03",
+          "name": {"en": "Saraswati Samman", "ml": "സരസ്വതി സമ്മാൻ"},
+          "about": {"en": "Given by the K. K. Birla Foundation since 1991 (₹15 lakh).", "ml": "കെ. കെ. ബിർള ഫൗണ്ടേഷൻ 1991 മുതൽ നൽകുന്നു (15 ലക്ഷം രൂപ)."},
+          "quiz": [
+            {"ask": {"en": "Who won?", "ml": "ആർക്കാണ് ലഭിച്ചത്?"}}
+          ],
+          "winners": [
+            {"year": "2025", "en": "Ramkumar Mukhopadhyay (Hara Parbati Katha, Bengali)", "ml": "രാംകുമാർ മുഖോപാധ്യായ (ഹര പാർബതി കഥ, ബംഗാളി)"},
+            {"year": "2024", "en": "Bhadreshdas Swami (Swaminarayana Siddhanta Sudha, Sanskrit)", "ml": "ഭദ്രേഷ്‌ദാസ് സ്വാമി (സ്വാമിനാരായണ സിദ്ധാന്ത സുധ, സംസ്കൃതം)"},
+            {"year": "2023", "en": "Prabha Varma (Roudra Sathwikam, Malayalam)", "ml": "പ്രഭാവർമ്മ (രൗദ്രസാത്വികം, മലയാളം)"},
+            {"year": "2022", "en": "Sivasankari (Surya Vamsam, Tamil)", "ml": "ശിവശങ്കരി (സൂര്യവംശം, തമിഴ്)"}
+          ],
+          "facts": [
+            {"en": "Malayalam winners: Balamani Amma (1995), K. Ayyappa Paniker (2005), Sugathakumari (2012), Prabha Varma (2023)", "ml": "മലയാളത്തിലെ ജേതാക്കൾ: ബാലാമണിയമ്മ (1995), കെ. അയ്യപ്പപ്പണിക്കർ (2005), സുഗതകുമാരി (2012), പ്രഭാവർമ്മ (2023)"}
+          ],
+          "source_url": "https://en.wikipedia.org/wiki/Saraswati_Samman"
+        },
+        {
+          "id": "booker",
+          "next": "2027-11",
+          "name": {"en": "Booker Prize", "ml": "ബുക്കർ പ്രൈസ്"},
+          "about": {"en": "For a novel written in English and published in the UK or Ireland.", "ml": "ഇംഗ്ലീഷിൽ എഴുതി യു.കെ.യിലോ അയർലൻഡിലോ പ്രസിദ്ധീകരിച്ച നോവലിന്."},
+          "quiz": [
+            {"ask": {"en": "Who won?", "ml": "ആർക്കാണ് ലഭിച്ചത്?"}}
+          ],
+          "winners": [
+            {"year": "2026", "en": "M. John Harrison (The End of Everything)", "ml": "എം. ജോൺ ഹാരിസൺ (ദി എൻഡ് ഓഫ് എവരിതിങ്)"},
+            {"year": "2025", "en": "David Szalay (Flesh)", "ml": "ഡേവിഡ് സൊലോയ് (ഫ്ലെഷ്)"},
+            {"year": "2024", "en": "Samantha Harvey (Orbital)", "ml": "സാമന്ത ഹാർവി (ഓർബിറ്റൽ)"},
+            {"year": "2023", "en": "Paul Lynch (Prophet Song)", "ml": "പോൾ ലിഞ്ച് (പ്രോഫറ്റ് സോങ്)"},
+            {"year": "2022", "en": "Shehan Karunatilaka (The Seven Moons of Maali Almeida)", "ml": "ഷെഹാൻ കരുണതിലക (ദ സെവൻ മൂൺസ് ഓഫ് മാലി അൽമെയ്ഡ)"}
+          ],
+          "facts": [
+            {"en": "Arundhati Roy won it in 1997 for The God of Small Things", "ml": "1997-ൽ അരുന്ധതി റോയ് 'ദ ഗോഡ് ഓഫ് സ്മോൾ തിങ്സ്' എന്ന നോവലിന് നേടി"}
+          ],
+          "source_url": "https://en.wikipedia.org/wiki/Booker_Prize"
+        },
+        {
+          "id": "international-booker",
+          "next": "2027-05",
+          "name": {"en": "International Booker Prize", "ml": "ഇന്റർനാഷണൽ ബുക്കർ പ്രൈസ്"},
+          "about": {"en": "For a book translated into English; the author and the translator share it.", "ml": "ഇംഗ്ലീഷിലേക്ക് വിവർത്തനം ചെയ്ത കൃതിക്ക്; എഴുത്തുകാരും വിവർത്തകരും പങ്കിടുന്നു."},
+          "quiz": [
+            {"ask": {"en": "Who won?", "ml": "ആർക്കാണ് ലഭിച്ചത്?"}}
+          ],
+          "winners": [
+            {"year": "2026", "en": "Yang Shuang-zi (Taiwan Travelogue, Mandarin)", "ml": "യാങ് ഷുവാങ്-സി (തായ്‌വാൻ ട്രാവലോഗ്, മാൻഡറിൻ)"},
+            {"year": "2025", "en": "Banu Mushtaq (Heart Lamp, Kannada; translator Deepa Bhasthi)", "ml": "ബാനു മുഷ്താഖ് (ഹാർട്ട് ലാംപ്, കന്നഡ; വിവർത്തനം ദീപ ഭാസ്തി)"},
+            {"year": "2024", "en": "Jenny Erpenbeck (Kairos, German)", "ml": "ജെന്നി എർപെൻബെക്ക് (കെയ്റോസ്, ജർമൻ)"},
+            {"year": "2023", "en": "Georgi Gospodinov (Time Shelter, Bulgarian)", "ml": "ഗ്യോർഗി ഗോസ്പോഡിനോവ് (ടൈം ഷെൽട്ടർ, ബൾഗേറിയൻ)"},
+            {"year": "2022", "en": "Geetanjali Shree (Tomb of Sand, Hindi; translator Daisy Rockwell)", "ml": "ഗീതാഞ്ജലി ശ്രീ (ടൂം ഓഫ് സാൻഡ്, ഹിന്ദി; വിവർത്തനം ഡെയ്സി റോക്ക്‌വെൽ)"}
+          ],
+          "facts": [
+            {"en": "First book in an Indian language to win: Tomb of Sand (Hindi), 2022", "ml": "നേടിയ ആദ്യ ഇന്ത്യൻ ഭാഷാ കൃതി: ടൂം ഓഫ് സാൻഡ് (ഹിന്ദി), 2022"}
+          ],
+          "source_url": "https://en.wikipedia.org/wiki/International_Booker_Prize"
+        }
+      ]
+    },
+    {
+      "id": "state",
+      "name": {"en": "Kerala and national honours", "ml": "കേരള, ദേശീയ ബഹുമതികൾ"},
+      "asked": "^Current Affairs – (kerala )?awards$|^Kerala – (gallantry )?awards$|^Sports – awards$",
+      "awards": [
+        {
+          "id": "kerala-jyothi",
+          "next": "2026-11",
+          "name": {"en": "Kerala Jyothi", "ml": "കേരള ജ്യോതി"},
+          "about": {"en": "The state's highest civilian award, given since 2022. The others are Kerala Prabha and Kerala Sree.", "ml": "സംസ്ഥാനത്തെ പരമോന്നത സിവിലിയൻ പുരസ്കാരം; 2022 മുതൽ നൽകുന്നു. മറ്റുള്ളവ കേരള പ്രഭ, കേരള ശ്രീ."},
+          "quiz": [
+            {"ask": {"en": "Who won?", "ml": "ആർക്കാണ് ലഭിച്ചത്?"}}
+          ],
+          "winners": [
+            {"year": "2025", "en": "M. R. Raghava Varier", "ml": "എം. ആർ. രാഘവ വാരിയർ"},
+            {"year": "2024", "en": "M. K. Sanu", "ml": "എം. കെ. സാനു"},
+            {"year": "2023", "en": "T. Padmanabhan", "ml": "ടി. പത്മനാഭൻ"},
+            {"year": "2022", "en": "M. T. Vasudevan Nair", "ml": "എം. ടി. വാസുദേവൻ നായർ"}
+          ],
+          "facts": [
+            {"en": "Kerala Prabha 2025: Rajashree Warrier, P. B. Aneesh", "ml": "കേരള പ്രഭ 2025: രാജശ്രീ വാരിയർ, പി. ബി. അനീഷ്"}
+          ],
+          "source_url": "https://en.wikipedia.org/wiki/Kerala_awards"
+        },
+        {
+          "id": "bharat-ratna",
+          "next": "2027-01",
+          "name": {"en": "Bharat Ratna", "ml": "ഭാരതരത്നം"},
+          "about": {"en": "India's highest civilian award, since 1954.", "ml": "ഇന്ത്യയിലെ പരമോന്നത സിവിലിയൻ ബഹുമതി; 1954 മുതൽ."},
+          "winners": [
+            {"year": "2024", "en": "Karpoori Thakur, L. K. Advani, Charan Singh, P. V. Narasimha Rao, M. S. Swaminathan", "ml": "കർപ്പൂരി ഠാക്കൂർ, എൽ. കെ. അദ്വാനി, ചരൺ സിങ്, പി. വി. നരസിംഹ റാവു, എം. എസ്. സ്വാമിനാഥൻ"},
+            {"year": "2019", "en": "Pranab Mukherjee, Bhupen Hazarika, Nanaji Deshmukh", "ml": "പ്രണബ് മുഖർജി, ഭൂപെൻ ഹസാരിക, നാനാജി ദേശ്മുഖ്"}
+          ],
+          "facts": [
+            {"en": "First winners (1954): C. Rajagopalachari, S. Radhakrishnan, C. V. Raman", "ml": "ആദ്യ ജേതാക്കൾ (1954): സി. രാജഗോപാലാചാരി, എസ്. രാധാകൃഷ്ണൻ, സി. വി. രാമൻ"}
+          ],
+          "source_url": "https://en.wikipedia.org/wiki/Bharat_Ratna"
+        },
+        {
+          "id": "padma",
+          "next": "2027-01",
+          "name": {"en": "Padma awards: Malayalis", "ml": "പത്മ പുരസ്കാരങ്ങൾ: മലയാളികൾ"},
+          "about": {"en": "The main names, not the full list. Order: Padma Vibhushan, Padma Bhushan, Padma Shri.", "ml": "പ്രധാന പേരുകൾ മാത്രം, മുഴുവൻ പട്ടികയല്ല. ക്രമം: പത്മവിഭൂഷൺ, പത്മഭൂഷൺ, പത്മശ്രീ."},
+          "winners": [
+            {"year": "2026", "en": "Padma Vibhushan: V. S. Achuthanandan (posthumous), Justice K. T. Thomas, P. Narayanan. Padma Bhushan: Mammootty, Vellappally Natesan", "ml": "പത്മവിഭൂഷൺ: വി. എസ്. അച്യുതാനന്ദൻ (മരണാനന്തരം), ജസ്റ്റിസ് കെ. ടി. തോമസ്, പി. നാരായണൻ. പത്മഭൂഷൺ: മമ്മൂട്ടി, വെള്ളാപ്പള്ളി നടേശൻ"},
+            {"year": "2025", "en": "Padma Vibhushan: M. T. Vasudevan Nair (posthumous). Padma Bhushan: P. R. Sreejesh, Shobana", "ml": "പത്മവിഭൂഷൺ: എം. ടി. വാസുദേവൻ നായർ (മരണാനന്തരം). പത്മഭൂഷൺ: പി. ആർ. ശ്രീജേഷ്, ശോഭന"}
+          ],
+          "facts": [],
+          "source_url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2218547"
+        },
+        {
+          "id": "khel-ratna",
+          "next": "2027-01",
+          "name": {"en": "Major Dhyan Chand Khel Ratna", "ml": "മേജർ ധ്യാൻചന്ദ് ഖേൽരത്ന"},
+          "about": {"en": "India's highest sports award. It was named after Rajiv Gandhi until 2021.", "ml": "ഇന്ത്യയിലെ പരമോന്നത കായിക ബഹുമതി. 2021 വരെ രാജീവ് ഗാന്ധിയുടെ പേരിലായിരുന്നു."},
+          "quiz": [
+            {"ask": {"en": "Who won?", "ml": "ആർക്കാണ് ലഭിച്ചത്?"}}
+          ],
+          "winners": [
+            {"year": "2025", "en": "No Khel Ratna was given", "ml": "ഖേൽരത്ന ആർക്കും നൽകിയില്ല"},
+            {"year": "2024", "en": "D. Gukesh (chess), Harmanpreet Singh (hockey), Praveen Kumar (para-athletics), Manu Bhaker (shooting)", "ml": "ഡി. ഗുകേഷ് (ചെസ്), ഹർമൻപ്രീത് സിങ് (ഹോക്കി), പ്രവീൺ കുമാർ (പാരാ അത്‌ലറ്റിക്സ്), മനു ഭാകർ (ഷൂട്ടിങ്)"},
+            {"year": "2023", "en": "Chirag Shetty, Satwiksairaj Rankireddy (badminton)", "ml": "ചിരാഗ് ഷെട്ടി, സാത്വിക്സായ്‌രാജ് രങ്കിറെഡ്ഡി (ബാഡ്മിന്റൺ)"},
+            {"year": "2022", "en": "Sharath Kamal (table tennis)", "ml": "ശരത് കമൽ (ടേബിൾ ടെന്നീസ്)"}
+          ],
+          "facts": [
+            {"en": "First winner: Viswanathan Anand (1991–92)", "ml": "ആദ്യ ജേതാവ്: വിശ്വനാഥൻ ആനന്ദ് (1991–92)"},
+            {"en": "Malayalis who won it include K. M. Beenamol (2002), Anju Bobby George (2003) and P. R. Sreejesh (2021)", "ml": "നേടിയ മലയാളികളിൽ കെ. എം. ബീനാമോൾ (2002), അഞ്ജു ബോബി ജോർജ് (2003), പി. ആർ. ശ്രീജേഷ് (2021) എന്നിവർ ഉൾപ്പെടുന്നു"}
+          ],
+          "source_url": "https://en.wikipedia.org/wiki/Khel_Ratna_Award"
+        }
+      ]
+    },
+    {
+      "id": "nobel",
+      "name": {"en": "Nobel Prizes", "ml": "നൊബേൽ സമ്മാനങ്ങൾ"},
+      "asked": "nobel",
+      "awards": [
+        {
+          "id": "nobel-2026",
+          "next": "2027-10",
+          "name": {"en": "Nobel Prizes 2026", "ml": "നൊബേൽ സമ്മാനം 2026"},
+          "quiz": [
+            {"ask": {"en": "Who won?", "ml": "ആർക്കാണ് ലഭിച്ചത്?"}}
+          ],
+          "winners": [
+            {"en": "Francis Halzen (IceCube Neutrino Observatory; high-energy neutrinos from space)", "ml": "ഫ്രാൻസിസ് ഹാൽസൻ (ഐസ്ക്യൂബ് ന്യൂട്രിനോ ഒബ്സർവേറ്ററി; ബഹിരാകാശത്തുനിന്നുള്ള ഉന്നതോർജ ന്യൂട്രിനോകൾ)", "field": {"en": "Physics", "ml": "ഭൗതികശാസ്ത്രം"}},
+            {"en": "Henri B. Kagan, Kenso Soai (non-linear effects and autocatalysis in asymmetric organic synthesis)", "ml": "ഹെൻറി ബി. കഗാൻ, കെൻസോ സോയി (അസിമെട്രിക് ഓർഗാനിക് സിന്തസിസിലെ നോൺ-ലീനിയർ പ്രഭാവവും ഓട്ടോകറ്റാലിസിസും)", "field": {"en": "Chemistry", "ml": "രസതന്ത്രം"}},
+            {"en": "Karl Deisseroth, Peter Hegemann, Georg Nagel (light-gated ion channels and optogenetics)", "ml": "കാൾ ഡീസറോത്ത്, പീറ്റർ ഹേഗമാൻ, ഗേയോർഗ് നാഗൽ (പ്രകാശത്താൽ തുറക്കുന്ന അയോൺ ചാനലുകൾ, ഓപ്റ്റോജെനറ്റിക്സ്)", "field": {"en": "Medicine", "ml": "വൈദ്യശാസ്ത്രം"}},
+            {"en": "Anne Carson (Canada)", "ml": "ആൻ കാർസൺ (കാനഡ)", "field": {"en": "Literature", "ml": "സാഹിത്യം"}},
+            {"en": "Navi Pillay (South Africa)", "ml": "നവി പിള്ള (ദക്ഷിണാഫ്രിക്ക)", "field": {"en": "Peace", "ml": "സമാധാനം"}},
+            {"en": "Robert E. Hall, Michael Woodford (microeconomic foundations of macroeconomic stabilisation)", "ml": "റോബർട്ട് ഇ. ഹാൾ, മൈക്കൽ വുഡ്ഫോർഡ് (സാമ്പത്തിക സ്ഥിരതയുടെ മൈക്രോ ഇക്കണോമിക് അടിത്തറ)", "field": {"en": "Economics", "ml": "സാമ്പത്തികശാസ്ത്രം"}}
+          ],
+          "facts": [],
+          "source_url": "https://www.nobelprize.org/all-nobel-prizes-2026/"
+        },
+        {
+          "id": "nobel-2025",
+          "name": {"en": "Nobel Prizes 2025", "ml": "നൊബേൽ സമ്മാനം 2025"},
+          "quiz": [
+            {"ask": {"en": "Who won?", "ml": "ആർക്കാണ് ലഭിച്ചത്?"}}
+          ],
+          "winners": [
+            {"en": "John Clarke, Michel H. Devoret, John M. Martinis (quantum tunnelling in an electric circuit)", "ml": "ജോൺ ക്ലാർക്ക്, മൈക്കൽ എച്ച്. ഡെവോറെ, ജോൺ എം. മാർട്ടിനിസ് (വൈദ്യുത സർക്യൂട്ടിലെ ക്വാണ്ടം ടണലിങ്)", "field": {"en": "Physics", "ml": "ഭൗതികശാസ്ത്രം"}},
+            {"en": "Susumu Kitagawa, Richard Robson, Omar M. Yaghi (metal–organic frameworks)", "ml": "സുസുമു കിതഗാവ, റിച്ചാർഡ് റോബ്സൺ, ഒമർ എം. യാഗി (മെറ്റൽ-ഓർഗാനിക് ഫ്രെയിംവർക്ക്)", "field": {"en": "Chemistry", "ml": "രസതന്ത്രം"}},
+            {"en": "Mary E. Brunkow, Fred Ramsdell, Shimon Sakaguchi (peripheral immune tolerance)", "ml": "മേരി ഇ. ബ്രങ്കോ, ഫ്രെഡ് റാംസ്ഡെൽ, ഷിമോൺ സകാഗുച്ചി (പെരിഫെറൽ ഇമ്യൂൺ ടോളറൻസ്)", "field": {"en": "Medicine", "ml": "വൈദ്യശാസ്ത്രം"}},
+            {"en": "László Krasznahorkai (Hungary)", "ml": "ലാസ്ലോ ക്രാസ്നഹോർക്കൈ (ഹംഗറി)", "field": {"en": "Literature", "ml": "സാഹിത്യം"}},
+            {"en": "María Corina Machado (Venezuela)", "ml": "മരിയ കൊറീന മച്ചാഡോ (വെനസ്വേല)", "field": {"en": "Peace", "ml": "സമാധാനം"}},
+            {"en": "Joel Mokyr, Philippe Aghion, Peter Howitt (growth driven by innovation)", "ml": "ജോയൽ മോക്കിർ, ഫിലിപ്പ് അഗിയോൺ, പീറ്റർ ഹോവിറ്റ് (നൂതനാശയങ്ങൾ വഴിയുള്ള വളർച്ച)", "field": {"en": "Economics", "ml": "സാമ്പത്തികശാസ്ത്രം"}}
+          ],
+          "facts": [],
+          "source_url": "https://www.nobelprize.org/all-nobel-prizes-2025/"
+        },
+        {
+          "id": "nobel-2024",
+          "name": {"en": "Nobel Prizes 2024", "ml": "നൊബേൽ സമ്മാനം 2024"},
+          "quiz": [
+            {"ask": {"en": "Who won?", "ml": "ആർക്കാണ് ലഭിച്ചത്?"}}
+          ],
+          "winners": [
+            {"en": "John Hopfield, Geoffrey Hinton (machine learning with artificial neural networks)", "ml": "ജോൺ ഹോപ്ഫീൽഡ്, ജെഫ്രി ഹിന്റൺ (കൃത്രിമ ന്യൂറൽ നെറ്റ്‌വർക്ക് വഴിയുള്ള മെഷീൻ ലേണിങ്)", "field": {"en": "Physics", "ml": "ഭൗതികശാസ്ത്രം"}},
+            {"en": "David Baker, Demis Hassabis, John Jumper (protein design and structure prediction)", "ml": "ഡേവിഡ് ബേക്കർ, ഡെമിസ് ഹസ്സാബിസ്, ജോൺ ജംപർ (പ്രോട്ടീൻ രൂപകൽപ്പനയും ഘടനാ പ്രവചനവും)", "field": {"en": "Chemistry", "ml": "രസതന്ത്രം"}},
+            {"en": "Victor Ambros, Gary Ruvkun (microRNA)", "ml": "വിക്ടർ ആംബ്രോസ്, ഗാരി റുവ്കൻ (മൈക്രോ ആർ.എൻ.എ.)", "field": {"en": "Medicine", "ml": "വൈദ്യശാസ്ത്രം"}},
+            {"en": "Han Kang (South Korea)", "ml": "ഹാൻ കാങ് (ദക്ഷിണ കൊറിയ)", "field": {"en": "Literature", "ml": "സാഹിത്യം"}},
+            {"en": "Nihon Hidankyo (Japan)", "ml": "നിഹോൺ ഹിഡാൻക്യോ (ജപ്പാൻ)", "field": {"en": "Peace", "ml": "സമാധാനം"}},
+            {"en": "Daron Acemoglu, Simon Johnson, James A. Robinson (how institutions shape prosperity)", "ml": "ഡാരൺ അസെമോഗ്ലു, സൈമൺ ജോൺസൺ, ജെയിംസ് എ. റോബിൻസൺ (സ്ഥാപനങ്ങളും രാജ്യങ്ങളുടെ സമൃദ്ധിയും)", "field": {"en": "Economics", "ml": "സാമ്പത്തികശാസ്ത്രം"}}
+          ],
+          "facts": [],
+          "source_url": "https://www.nobelprize.org/all-nobel-prizes-2024/"
+        },
+        {
+          "id": "nobel-2023",
+          "name": {"en": "Nobel Prizes 2023", "ml": "നൊബേൽ സമ്മാനം 2023"},
+          "quiz": [
+            {"ask": {"en": "Who won?", "ml": "ആർക്കാണ് ലഭിച്ചത്?"}}
+          ],
+          "winners": [
+            {"en": "Pierre Agostini, Ferenc Krausz, Anne L'Huillier (attosecond pulses of light, to study electrons)", "ml": "പിയറി അഗോസ്റ്റിനി, ഫെറൻസ് ക്രൗസ്, ആൻ ലൂലിയെ (ഇലക്ട്രോണുകളെ പഠിക്കാൻ അറ്റോസെക്കൻഡ് പ്രകാശ സ്പന്ദനങ്ങൾ)", "field": {"en": "Physics", "ml": "ഭൗതികശാസ്ത്രം"}},
+            {"en": "Moungi Bawendi, Louis Brus, Alexei Ekimov (quantum dots)", "ml": "മൗംഗി ബാവെൻഡി, ലൂയിസ് ബ്രസ്, അലക്സി എക്കിമോവ് (ക്വാണ്ടം ഡോട്ടുകൾ)", "field": {"en": "Chemistry", "ml": "രസതന്ത്രം"}},
+            {"en": "Katalin Karikó, Drew Weissman (mRNA vaccines against COVID-19)", "ml": "കാറ്റലിൻ കാരിക്കോ, ഡ്രൂ വെയ്സ്മാൻ (കോവിഡിനെതിരായ എം.ആർ.എൻ.എ. വാക്സിൻ)", "field": {"en": "Medicine", "ml": "വൈദ്യശാസ്ത്രം"}},
+            {"en": "Jon Fosse (Norway)", "ml": "യോൻ ഫോസെ (നോർവേ)", "field": {"en": "Literature", "ml": "സാഹിത്യം"}},
+            {"en": "Narges Mohammadi (Iran)", "ml": "നർഗീസ് മൊഹമ്മദി (ഇറാൻ)", "field": {"en": "Peace", "ml": "സമാധാനം"}},
+            {"en": "Claudia Goldin (women in the labour market)", "ml": "ക്ലോഡിയ ഗോൾഡിൻ (തൊഴിൽ രംഗത്തെ സ്ത്രീകൾ)", "field": {"en": "Economics", "ml": "സാമ്പത്തികശാസ്ത്രം"}}
+          ],
+          "facts": [],
+          "source_url": "https://www.nobelprize.org/all-nobel-prizes-2023/"
+        }
+      ]
+    },
+    {
+      "id": "sports",
+      "name": {"en": "Sports", "ml": "കായികം"},
+      "asked": "^Sports(?!.*\\bawards)|^Current Affairs – (kerala )?sports$",
+      "awards": [
+        {
+          "id": "next-hosts",
+          "next": "2027-03",
+          "name": {"en": "Coming up: where the next Games are", "ml": "അടുത്ത വേദികൾ"},
+          "quiz": [
+            {"key": "next", "of": {"en": "Games and their hosts", "ml": "ഗെയിംസും വേദിയും"}, "ask": {"en": "Where will it be held?", "ml": "എവിടെയാണ് നടക്കുക?"}}
+          ],
+          "winners": [
+            {"field": {"en": "2027 National Games (39th)", "ml": "2027 ദേശീയ ഗെയിംസ് (39-ആമത്)"}, "en": "Meghalaya", "ml": "മേഘാലയ", "answers": {"next": {"en": "Meghalaya", "ml": "മേഘാലയ"}}},
+            {"field": {"en": "2027 Cricket World Cup (men, one-day)", "ml": "2027 പുരുഷ ഏകദിന ക്രിക്കറ്റ് ലോകകപ്പ്"}, "en": "South Africa, Zimbabwe and Namibia", "ml": "ദക്ഷിണാഫ്രിക്ക, സിംബാബ്‌വെ, നമീബിയ", "answers": {"next": {"en": "South Africa, Zimbabwe and Namibia", "ml": "ദക്ഷിണാഫ്രിക്ക, സിംബാബ്‌വെ, നമീബിയ"}}},
+            {"field": {"en": "2028 Olympics and Paralympics", "ml": "2028 ഒളിമ്പിക്സ്, പാരാലിമ്പിക്സ്"}, "en": "Los Angeles, USA. Cricket returns to the Olympics for the first time since 1900", "ml": "ലോസ് ഏഞ്ചൽസ്, യു.എസ്.എ. 1900-നു ശേഷം ആദ്യമായി ക്രിക്കറ്റ് ഒളിമ്പിക്സിൽ തിരിച്ചെത്തുന്നു", "answers": {"next": {"en": "Los Angeles, USA", "ml": "ലോസ് ഏഞ്ചൽസ്, യു.എസ്.എ."}}},
+            {"field": {"en": "2030 Winter Olympics", "ml": "2030 ശീതകാല ഒളിമ്പിക്സ്"}, "en": "French Alps, France", "ml": "ഫ്രഞ്ച് ആൽപ്സ്, ഫ്രാൻസ്", "answers": {"next": {"en": "French Alps, France", "ml": "ഫ്രഞ്ച് ആൽപ്സ്, ഫ്രാൻസ്"}}},
+            {"field": {"en": "2030 Commonwealth Games", "ml": "2030 കോമൺവെൽത്ത് ഗെയിംസ്"}, "en": "Ahmedabad, India (100 years after the first Games)", "ml": "അഹമ്മദാബാദ്, ഇന്ത്യ (ആദ്യ ഗെയിംസിന്റെ 100-ആം വർഷം)", "answers": {"next": {"en": "Ahmedabad, India", "ml": "അഹമ്മദാബാദ്, ഇന്ത്യ"}}},
+            {"field": {"en": "2030 Asian Games", "ml": "2030 ഏഷ്യൻ ഗെയിംസ്"}, "en": "Doha, Qatar", "ml": "ദോഹ, ഖത്തർ", "answers": {"next": {"en": "Doha, Qatar", "ml": "ദോഹ, ഖത്തർ"}}},
+            {"field": {"en": "2030 Football World Cup", "ml": "2030 ഫുട്ബോൾ ലോകകപ്പ്"}, "en": "Morocco, Portugal and Spain", "ml": "മൊറോക്കോ, പോർച്ചുഗൽ, സ്പെയിൻ", "answers": {"next": {"en": "Morocco, Portugal and Spain", "ml": "മൊറോക്കോ, പോർച്ചുഗൽ, സ്പെയിൻ"}}},
+            {"field": {"en": "2032 Olympics", "ml": "2032 ഒളിമ്പിക്സ്"}, "en": "Brisbane, Australia", "ml": "ബ്രിസ്ബേൻ, ഓസ്ട്രേലിയ", "answers": {"next": {"en": "Brisbane, Australia", "ml": "ബ്രിസ്ബേൻ, ഓസ്ട്രേലിയ"}}}
+          ],
+          "facts": [],
+          "source_url": "https://en.wikipedia.org/wiki/List_of_Olympic_Games_host_cities"
+        },
+        {
+          "id": "olympics",
+          "next": "2028-08",
+          "name": {"en": "Olympic Games", "ml": "ഒളിമ്പിക്സ്"},
+          "quiz": [
+            {"key": "host", "of": {"en": "Games and their hosts", "ml": "ഗെയിംസും വേദിയും"}, "ask": {"en": "Where was it held?", "ml": "വേദി എവിടെയായിരുന്നു?"}},
+            {"key": "medals", "of": {"en": "India's medals", "ml": "ഇന്ത്യയുടെ മെഡലുകൾ"}, "ask": {"en": "How many medals did India win?", "ml": "ഇന്ത്യ എത്ര മെഡൽ നേടി?"}},
+            {"key": "mascot", "of": {"en": "Games and their mascots", "ml": "ഗെയിംസും ഭാഗ്യചിഹ്നവും"}, "ask": {"en": "What was the mascot?", "ml": "ഭാഗ്യചിഹ്നം എന്തായിരുന്നു?"}}
+          ],
+          "winners": [
+            {"year": "2024", "en": "Paris, France. India: 6 medals (0 gold, 1 silver, 5 bronze), rank 71. The USA came first (40 gold, the same as China). Mascot: the Phryges.", "ml": "പാരീസ്, ഫ്രാൻസ്. ഇന്ത്യ: 6 മെഡൽ (0 സ്വർണം, 1 വെള്ളി, 5 വെങ്കലം), 71-ആം സ്ഥാനം. ഒന്നാമത് യു.എസ്.എ. (40 സ്വർണം; ചൈനയ്ക്കും 40). ഭാഗ്യചിഹ്നം: ഫ്രീജ്.", "answers": {"host": {"en": "Paris, France", "ml": "പാരീസ്, ഫ്രാൻസ്"}, "medals": {"en": "6 medals (0 gold, 1 silver, 5 bronze)", "ml": "6 മെഡൽ (0 സ്വർണം, 1 വെള്ളി, 5 വെങ്കലം)"}, "mascot": {"en": "the Phryges", "ml": "ഫ്രീജ്"}}},
+            {"year": "2020", "en": "Tokyo, Japan (held in 2021). India: 7 medals (1 gold, 2 silver, 4 bronze), rank 48. India's best so far.", "ml": "ടോക്കിയോ, ജപ്പാൻ (നടന്നത് 2021-ൽ). ഇന്ത്യ: 7 മെഡൽ (1 സ്വർണം, 2 വെള്ളി, 4 വെങ്കലം), 48-ആം സ്ഥാനം. ഇന്ത്യയുടെ ഏറ്റവും മികച്ച പ്രകടനം.", "answers": {"host": {"en": "Tokyo, Japan", "ml": "ടോക്കിയോ, ജപ്പാൻ"}, "medals": {"en": "7 medals (1 gold, 2 silver, 4 bronze)", "ml": "7 മെഡൽ (1 സ്വർണം, 2 വെള്ളി, 4 വെങ്കലം)"}}}
+          ],
+          "facts": [
+            {"en": "India's medals in Paris: Neeraj Chopra (silver, javelin, 89.45 m); bronze for Manu Bhaker (10 m air pistol), Manu Bhaker and Sarabjot Singh (mixed 10 m air pistol), Swapnil Kusale (50 m rifle), Aman Sehrawat (wrestling) and the men's hockey team", "ml": "പാരീസിലെ ഇന്ത്യൻ മെഡലുകൾ: നീരജ് ചോപ്ര (വെള്ളി, ജാവലിൻ, 89.45 മീറ്റർ); വെങ്കലം: മനു ഭാക്കർ (10 മീറ്റർ എയർ പിസ്റ്റൾ), മനു ഭാക്കർ - സരബ്ജോത് സിങ് (മിക്സഡ് 10 മീറ്റർ എയർ പിസ്റ്റൾ), സ്വപ്നിൽ കുസാലെ (50 മീറ്റർ റൈഫിൾ), അമൻ സെഹ്റാവത്ത് (ഗുസ്തി), പുരുഷ ഹോക്കി ടീം"},
+            {"en": "Paris flag-bearers: P. V. Sindhu and Sharath Kamal (opening); Manu Bhaker and P. R. Sreejesh (closing)", "ml": "പാരീസിൽ ഇന്ത്യൻ പതാകയേന്തിയവർ: പി. വി. സിന്ധു, ശരത് കമൽ (ഉദ്ഘാടനം); മനു ഭാക്കർ, പി. ആർ. ശ്രീജേഷ് (സമാപനം)"},
+            {"en": "Manu Bhaker: first Indian since independence to win two medals at one Olympics. Aman Sehrawat: India's youngest medallist", "ml": "മനു ഭാക്കർ: സ്വാതന്ത്ര്യാനന്തരം ഒരു ഒളിമ്പിക്സിൽ രണ്ട് മെഡൽ നേടുന്ന ആദ്യ ഇന്ത്യൻ താരം. അമൻ സെഹ്റാവത്ത്: ഏറ്റവും പ്രായം കുറഞ്ഞ ഇന്ത്യൻ മെഡൽ ജേതാവ്"},
+            {"en": "Tokyo: Neeraj Chopra won gold (javelin, 87.58 m), India's first in athletics. Silver: Mirabai Chanu, Ravi Kumar Dahiya", "ml": "ടോക്കിയോ: നീരജ് ചോപ്രയ്ക്ക് സ്വർണം (ജാവലിൻ, 87.58 മീറ്റർ); അത്‌ലറ്റിക്സിൽ ഇന്ത്യയുടെ ആദ്യ സ്വർണം. വെള്ളി: മീരാബായ് ചാനു, രവികുമാർ ദഹിയ"},
+            {"en": "Firsts for India: hockey gold (1928, Amsterdam), K. D. Jadhav (first individual medal of independent India, 1952), Karnam Malleswari (first woman to win a medal, 2000), Abhinav Bindra (first individual gold, 2008)", "ml": "ഇന്ത്യയുടെ ആദ്യങ്ങൾ: ഹോക്കി സ്വർണം (1928, ആംസ്റ്റർഡാം), കെ. ഡി. ജാദവ് (സ്വതന്ത്ര ഇന്ത്യയുടെ ആദ്യ വ്യക്തിഗത മെഡൽ, 1952), കർണം മല്ലേശ്വരി (മെഡൽ നേടിയ ആദ്യ വനിത, 2000), അഭിനവ് ബിന്ദ്ര (ആദ്യ വ്യക്തിഗത സ്വർണം, 2008)"},
+            {"en": "Malayalis: C. K. Lakshmanan (first to take part), P. T. Usha (first woman from Kerala to take part), Manuel Frederick (first to win a medal: hockey bronze, 1972), P. R. Sreejesh (hockey bronze, 2020 and 2024)", "ml": "മലയാളികൾ: സി. കെ. ലക്ഷ്മണൻ (പങ്കെടുത്ത ആദ്യ മലയാളി), പി. ടി. ഉഷ (കേരളത്തിൽനിന്ന് പങ്കെടുത്ത ആദ്യ വനിത), മാനുവൽ ഫ്രെഡറിക് (മെഡൽ നേടിയ ആദ്യ മലയാളി: ഹോക്കി വെങ്കലം, 1972), പി. ആർ. ശ്രീജേഷ് (ഹോക്കി വെങ്കലം, 2020, 2024)"}
+          ],
+          "source_url": "https://en.wikipedia.org/wiki/India_at_the_Olympics"
+        },
+        {
+          "id": "paralympics",
+          "next": "2028-09",
+          "name": {"en": "Paralympic Games", "ml": "പാരാലിമ്പിക്സ്"},
+          "quiz": [
+            {"key": "host", "of": {"en": "Games and their hosts", "ml": "ഗെയിംസും വേദിയും"}, "ask": {"en": "Where was it held?", "ml": "വേദി എവിടെയായിരുന്നു?"}},
+            {"key": "medals", "of": {"en": "India's medals", "ml": "ഇന്ത്യയുടെ മെഡലുകൾ"}, "ask": {"en": "How many medals did India win?", "ml": "ഇന്ത്യ എത്ര മെഡൽ നേടി?"}}
+          ],
+          "winners": [
+            {"year": "2024", "en": "Paris, France. India: 29 medals (7 gold, 9 silver, 13 bronze), rank 18. India's best so far. China came first.", "ml": "പാരീസ്, ഫ്രാൻസ്. ഇന്ത്യ: 29 മെഡൽ (7 സ്വർണം, 9 വെള്ളി, 13 വെങ്കലം), 18-ആം സ്ഥാനം. ഇന്ത്യയുടെ ഏറ്റവും മികച്ച പ്രകടനം. ഒന്നാമത് ചൈന.", "answers": {"host": {"en": "Paris, France", "ml": "പാരീസ്, ഫ്രാൻസ്"}, "medals": {"en": "29 medals (7 gold, 9 silver, 13 bronze)", "ml": "29 മെഡൽ (7 സ്വർണം, 9 വെള്ളി, 13 വെങ്കലം)"}}},
+            {"year": "2020", "en": "Tokyo, Japan (held in 2021). India: 19 medals (5 gold, 8 silver, 6 bronze), rank 24.", "ml": "ടോക്കിയോ, ജപ്പാൻ (നടന്നത് 2021-ൽ). ഇന്ത്യ: 19 മെഡൽ (5 സ്വർണം, 8 വെള്ളി, 6 വെങ്കലം), 24-ആം സ്ഥാനം.", "answers": {"host": {"en": "Tokyo, Japan", "ml": "ടോക്കിയോ, ജപ്പാൻ"}, "medals": {"en": "19 medals (5 gold, 8 silver, 6 bronze)", "ml": "19 മെഡൽ (5 സ്വർണം, 8 വെള്ളി, 6 വെങ്കലം)"}}}
+          ],
+          "facts": [
+            {"en": "Gold in Paris: Avani Lekhara (shooting), Nitesh Kumar (badminton), Sumit Antil (javelin), Harvinder Singh (archery), Dharambir (club throw), Praveen Kumar (high jump), Navdeep Singh (javelin)", "ml": "പാരീസിലെ സ്വർണം: അവനി ലേഖര (ഷൂട്ടിങ്), നിതേഷ് കുമാർ (ബാഡ്മിന്റൺ), സുമിത് ആന്റിൽ (ജാവലിൻ), ഹർവിന്ദർ സിങ് (അമ്പെയ്ത്ത്), ധരംബീർ (ക്ലബ് ത്രോ), പ്രവീൺ കുമാർ (ഹൈജമ്പ്), നവ്ദീപ് സിങ് (ജാവലിൻ)"}
+          ],
+          "source_url": "https://en.wikipedia.org/wiki/India_at_the_Paralympics"
+        },
+        {
+          "id": "winter-olympics",
+          "next": "2030-02",
+          "name": {"en": "Winter Olympics", "ml": "ശീതകാല ഒളിമ്പിക്സ്"},
+          "about": {"en": "India has never won a medal at the Winter Olympics.", "ml": "ശീതകാല ഒളിമ്പിക്സിൽ ഇന്ത്യ ഇതുവരെ മെഡൽ നേടിയിട്ടില്ല."},
+          "quiz": [
+            {"key": "host", "of": {"en": "Games and their hosts", "ml": "ഗെയിംസും വേദിയും"}, "ask": {"en": "Where was it held?", "ml": "വേദി എവിടെയായിരുന്നു?"}},
+            {"key": "mascot", "of": {"en": "Games and their mascots", "ml": "ഗെയിംസും ഭാഗ്യചിഹ്നവും"}, "ask": {"en": "What were the mascots?", "ml": "ഭാഗ്യചിഹ്നങ്ങൾ എന്തായിരുന്നു?"}}
+          ],
+          "winners": [
+            {"year": "2026", "en": "Milan and Cortina d'Ampezzo, Italy. Norway came first (18 gold). Mascots: Tina and Milo.", "ml": "മിലാൻ, കോർട്ടിന ഡി ആംപെസോ (ഇറ്റലി). ഒന്നാമത് നോർവേ (18 സ്വർണം). ഭാഗ്യചിഹ്നങ്ങൾ: ടീന, മീലോ.", "answers": {"host": {"en": "Milan and Cortina d'Ampezzo, Italy", "ml": "മിലാൻ, കോർട്ടിന ഡി ആംപെസോ (ഇറ്റലി)"}, "mascot": {"en": "Tina and Milo", "ml": "ടീന, മീലോ"}}},
+            {"year": "2022", "en": "Beijing, China. Norway came first.", "ml": "ബെയ്ജിങ്, ചൈന. ഒന്നാമത് നോർവേ.", "answers": {"host": {"en": "Beijing, China", "ml": "ബെയ്ജിങ്, ചൈന"}}}
+          ],
+          "facts": [
+            {"en": "India sent two athletes in 2026: Arif Khan (alpine skiing) and Stanzin Lundup", "ml": "2026-ൽ ഇന്ത്യയിൽനിന്ന് രണ്ട് പേർ: ആരിഫ് ഖാൻ (ആൽപൈൻ സ്കീയിങ്), സ്റ്റാൻസിൻ ലുൻഡുപ്"},
+            {"en": "The 2026 Games were the first under Kirsty Coventry, president of the International Olympic Committee", "ml": "അന്താരാഷ്ട്ര ഒളിമ്പിക് കമ്മിറ്റി പ്രസിഡന്റ് കിർസ്റ്റി കോവെൻട്രിയുടെ കീഴിലെ ആദ്യ ഒളിമ്പിക്സ് ആയിരുന്നു 2026-ലേത്"}
+          ],
+          "source_url": "https://en.wikipedia.org/wiki/2026_Winter_Olympics"
+        },
+        {
+          "id": "asian-games",
+          "next": "2030-11",
+          "name": {"en": "Asian Games", "ml": "ഏഷ്യൻ ഗെയിംസ്"},
+          "about": {"en": "First held in New Delhi in 1951.", "ml": "ആദ്യം നടന്നത് 1951-ൽ ന്യൂഡൽഹിയിൽ."},
+          "quiz": [
+            {"key": "host", "of": {"en": "Games and their hosts", "ml": "ഗെയിംസും വേദിയും"}, "ask": {"en": "Where was it held?", "ml": "വേദി എവിടെയായിരുന്നു?"}},
+            {"key": "medals", "of": {"en": "India's medals", "ml": "ഇന്ത്യയുടെ മെഡലുകൾ"}, "ask": {"en": "How many medals did India win?", "ml": "ഇന്ത്യ എത്ര മെഡൽ നേടി?"}},
+            {"key": "mascot", "of": {"en": "Games and their mascots", "ml": "ഗെയിംസും ഭാഗ്യചിഹ്നവും"}, "ask": {"en": "What was the mascot?", "ml": "ഭാഗ്യചിഹ്നം എന്തായിരുന്നു?"}}
+          ],
+          "winners": [
+            {"year": "2026", "edition": 20, "en": "Aichi and Nagoya, Japan. India: 85 medals (21 gold, 27 silver, 37 bronze), rank 4. China came first. Mascot: Honohon.", "ml": "ഐച്ചി - നഗോയ, ജപ്പാൻ. ഇന്ത്യ: 85 മെഡൽ (21 സ്വർണം, 27 വെള്ളി, 37 വെങ്കലം), 4-ആം സ്ഥാനം. ഒന്നാമത് ചൈന. ഭാഗ്യചിഹ്നം: ഹോനോഹോൻ.", "answers": {"host": {"en": "Aichi and Nagoya, Japan", "ml": "ഐച്ചി - നഗോയ, ജപ്പാൻ"}, "medals": {"en": "85 medals (21 gold, 27 silver, 37 bronze)", "ml": "85 മെഡൽ (21 സ്വർണം, 27 വെള്ളി, 37 വെങ്കലം)"}, "mascot": {"en": "Honohon", "ml": "ഹോനോഹോൻ"}}},
+            {"year": "2022", "edition": 19, "en": "Hangzhou, China (held in 2023). India: 106 medals (28 gold, 38 silver, 40 bronze), rank 4. India's best so far.", "ml": "ഹാങ്ചൗ, ചൈന (നടന്നത് 2023-ൽ). ഇന്ത്യ: 106 മെഡൽ (28 സ്വർണം, 38 വെള്ളി, 40 വെങ്കലം), 4-ആം സ്ഥാനം. ഇന്ത്യയുടെ ഏറ്റവും മികച്ച പ്രകടനം.", "answers": {"host": {"en": "Hangzhou, China", "ml": "ഹാങ്ചൗ, ചൈന"}, "medals": {"en": "106 medals (28 gold, 38 silver, 40 bronze)", "ml": "106 മെഡൽ (28 സ്വർണം, 38 വെള്ളി, 40 വെങ്കലം)"}}}
+          ],
+          "facts": [
+            {"en": "2026 team golds: cricket, hockey and kabaddi, men and women in all three", "ml": "2026-ൽ ടീം സ്വർണം: ക്രിക്കറ്റ്, ഹോക്കി, കബഡി (മൂന്നിലും പുരുഷ, വനിതാ ടീമുകൾ)"},
+            {"en": "Other 2026 golds: Lovlina Borgohain, Parveen Hooda, Ankush Panghal (boxing), Aman Sehrawat, Sujeet Kalkal (wrestling), Neeru Dhanda (shooting), Kumkum Mohod (archery), Pranavi Urs (golf)", "ml": "2026-ലെ മറ്റ് സ്വർണം: ലവ്‌ലിന ബോർഗോഹെയ്ൻ, പർവീൺ ഹൂഡ, അങ്കുഷ് പംഗൽ (ബോക്സിങ്), അമൻ സെഹ്റാവത്ത്, സുജീത് കൽകൽ (ഗുസ്തി), നീരു ധൻഡ (ഷൂട്ടിങ്), കുംകും മോഹോദ് (അമ്പെയ്ത്ത്), പ്രണവി ഉർസ് (ഗോൾഫ്)"},
+            {"en": "Silver in 2026: Mirabai Chanu (weightlifting, 49 kg) and the Malayalis Murali Sreeshankar (long jump) and Vidarsa Vinod (rifle team events)", "ml": "2026-ലെ വെള്ളി: മീരാബായ് ചാനു (ഭാരോദ്വഹനം, 49 കി.ഗ്രാം); മലയാളികളായ എം. ശ്രീശങ്കർ (ലോങ് ജമ്പ്), വിദർശ വിനോദ് (റൈഫിൾ ടീം ഇനങ്ങൾ)"},
+            {"en": "Flag-bearers in 2026: Manu Bhaker and Pawan Sehrawat (opening), Neeru Dhanda (closing)", "ml": "2026-ൽ പതാകയേന്തിയവർ: മനു ഭാക്കർ, പവൻ സെഹ്റാവത്ത് (ഉദ്ഘാടനം), നീരു ധൻഡ (സമാപനം)"},
+            {"en": "Asian Para Games 2026, also in Aichi and Nagoya: India won 114 medals (30 gold), its best, and came 4th", "ml": "2026 ഏഷ്യൻ പാരാ ഗെയിംസ് (ഐച്ചി - നഗോയ): ഇന്ത്യ 114 മെഡൽ (30 സ്വർണം) നേടി നാലാമതെത്തി; ഏറ്റവും മികച്ച പ്രകടനം"}
+          ],
+          "source_url": "https://en.wikipedia.org/wiki/India_at_the_2026_Asian_Games"
+        },
+        {
+          "id": "commonwealth-games",
+          "next": "2030-10",
+          "name": {"en": "Commonwealth Games", "ml": "കോമൺവെൽത്ത് ഗെയിംസ്"},
+          "about": {"en": "First held in 1930, as the British Empire Games. India hosted them in 2010 (Delhi).", "ml": "1930-ൽ ബ്രിട്ടീഷ് എംപയർ ഗെയിംസ് എന്ന പേരിൽ തുടങ്ങി. 2010-ൽ ഡൽഹിയിൽ നടന്നു."},
+          "quiz": [
+            {"key": "host", "of": {"en": "Games and their hosts", "ml": "ഗെയിംസും വേദിയും"}, "ask": {"en": "Where was it held?", "ml": "വേദി എവിടെയായിരുന്നു?"}},
+            {"key": "medals", "of": {"en": "India's medals", "ml": "ഇന്ത്യയുടെ മെഡലുകൾ"}, "ask": {"en": "How many medals did India win?", "ml": "ഇന്ത്യ എത്ര മെഡൽ നേടി?"}},
+            {"key": "mascot", "of": {"en": "Games and their mascots", "ml": "ഗെയിംസും ഭാഗ്യചിഹ്നവും"}, "ask": {"en": "What was the mascot?", "ml": "ഭാഗ്യചിഹ്നം എന്തായിരുന്നു?"}}
+          ],
+          "winners": [
+            {"year": "2026", "edition": 23, "en": "Glasgow, Scotland. India: 39 medals (13 gold, 17 silver, 9 bronze), rank 4. Mascot: Finnie.", "ml": "ഗ്ലാസ്ഗോ, സ്കോട്ട്ലൻഡ്. ഇന്ത്യ: 39 മെഡൽ (13 സ്വർണം, 17 വെള്ളി, 9 വെങ്കലം), 4-ആം സ്ഥാനം. ഭാഗ്യചിഹ്നം: ഫിന്നി.", "answers": {"host": {"en": "Glasgow, Scotland", "ml": "ഗ്ലാസ്ഗോ, സ്കോട്ട്ലൻഡ്"}, "medals": {"en": "39 medals (13 gold, 17 silver, 9 bronze)", "ml": "39 മെഡൽ (13 സ്വർണം, 17 വെള്ളി, 9 വെങ്കലം)"}, "mascot": {"en": "Finnie", "ml": "ഫിന്നി"}}},
+            {"year": "2022", "edition": 22, "en": "Birmingham, England. India: 60 medals (21 gold, 16 silver, 23 bronze), rank 4.", "ml": "ബർമിങ്ങാം, ഇംഗ്ലണ്ട്. ഇന്ത്യ: 60 മെഡൽ (21 സ്വർണം, 16 വെള്ളി, 23 വെങ്കലം), 4-ആം സ്ഥാനം.", "answers": {"host": {"en": "Birmingham, England", "ml": "ബർമിങ്ങാം, ഇംഗ്ലണ്ട്"}, "medals": {"en": "60 medals (21 gold, 16 silver, 23 bronze)", "ml": "60 മെഡൽ (21 സ്വർണം, 16 വെള്ളി, 23 വെങ്കലം)"}}}
+          ],
+          "facts": [
+            {"en": "Seven of India's 13 golds in 2026 were in boxing, among them Jaismine Lamboria (57 kg)", "ml": "2026-ലെ 13 സ്വർണത്തിൽ ഏഴും ബോക്സിങ്ങിൽ; അതിലൊരാൾ ജെയ്സ്മിൻ ലംബോറിയ (57 കി.ഗ്രാം)"},
+            {"en": "Mirabai Chanu won a third straight gold (weightlifting). Asmita Dey and Harsh Singh won India's first golds in judo", "ml": "മീരാബായ് ചാനുവിന് തുടർച്ചയായ മൂന്നാം സ്വർണം (ഭാരോദ്വഹനം). ജൂഡോയിൽ ഇന്ത്യയുടെ ആദ്യ സ്വർണം: അസ്മിത ഡേ, ഹർഷ് സിങ്"}
+          ],
+          "source_url": "https://en.wikipedia.org/wiki/India_at_the_2026_Commonwealth_Games"
+        },
+        {
+          "id": "national-games",
+          "next": "2027-03",
+          "name": {"en": "National Games", "ml": "ദേശീയ ഗെയിംസ്"},
+          "about": {"en": "The overall champion gets the Raja Bhalindra Singh Trophy.", "ml": "ഓവറോൾ ചാമ്പ്യന് രാജാ ഭലീന്ദ്ര സിങ് ട്രോഫി."},
+          "quiz": [
+            {"key": "state", "of": {"en": "Games and their hosts", "ml": "ഗെയിംസും വേദിയും"}, "ask": {"en": "Where was it held?", "ml": "വേദി എവിടെയായിരുന്നു?"}, "others": [{"en": "Kerala", "ml": "കേരളം"}, {"en": "Haryana", "ml": "ഹരിയാന"}]},
+            {"key": "team", "of": {"en": "Champions", "ml": "ജേതാക്കൾ"}, "ask": {"en": "Who were the champions?", "ml": "ജേതാക്കൾ ആര്?"}, "others": [{"en": "Kerala", "ml": "കേരളം"}, {"en": "Haryana", "ml": "ഹരിയാന"}]},
+            {"key": "mascot", "of": {"en": "Games and their mascots", "ml": "ഗെയിംസും ഭാഗ്യചിഹ്നവും"}, "ask": {"en": "What was the mascot?", "ml": "ഭാഗ്യചിഹ്നം എന്തായിരുന്നു?"}}
+          ],
+          "winners": [
+            {"year": "2025", "edition": 38, "en": "Uttarakhand. Champion: Services (68 gold). Kerala was 14th (13 gold). Mascot: Mauli, a Himalayan monal.", "ml": "ഉത്തരാഖണ്ഡ്. ചാമ്പ്യൻ: സർവീസസ് (68 സ്വർണം). കേരളം 14-ആമത് (13 സ്വർണം). ഭാഗ്യചിഹ്നം: മൗലി (ഹിമാലയൻ മോണൽ).", "answers": {"state": {"en": "Uttarakhand", "ml": "ഉത്തരാഖണ്ഡ്"}, "team": {"en": "Services", "ml": "സർവീസസ്"}, "mascot": {"en": "Mauli, a Himalayan monal", "ml": "മൗലി (ഹിമാലയൻ മോണൽ)"}}},
+            {"year": "2023", "edition": 37, "en": "Goa. Champion: Maharashtra (80 gold). Mascot: Moga, a bison.", "ml": "ഗോവ. ചാമ്പ്യൻ: മഹാരാഷ്ട്ര (80 സ്വർണം). ഭാഗ്യചിഹ്നം: മോഗ (കാട്ടുപോത്ത്).", "answers": {"state": {"en": "Goa", "ml": "ഗോവ"}, "team": {"en": "Maharashtra", "ml": "മഹാരാഷ്ട്ര"}, "mascot": {"en": "Moga, a bison", "ml": "മോഗ (കാട്ടുപോത്ത്)"}}},
+            {"year": "2022", "edition": 36, "en": "Gujarat. Champion: Services.", "ml": "ഗുജറാത്ത്. ചാമ്പ്യൻ: സർവീസസ്.", "answers": {"state": {"en": "Gujarat", "ml": "ഗുജറാത്ത്"}, "team": {"en": "Services", "ml": "സർവീസസ്"}}}
+          ],
+          "facts": [
+            {"en": "Kerala hosted the Games in 1987 and 2015", "ml": "കേരളം ആതിഥേയത്വം വഹിച്ചത് 1987-ലും 2015-ലും"}
+          ],
+          "source_url": "https://en.wikipedia.org/wiki/National_Games_of_India"
+        },
+        {
+          "id": "football-world-cup",
+          "next": "2030-07",
+          "name": {"en": "Football World Cup", "ml": "ഫുട്ബോൾ ലോകകപ്പ്"},
+          "quiz": [
+            {"key": "team", "of": {"en": "Champions", "ml": "ജേതാക്കൾ"}, "ask": {"en": "Who were the champions?", "ml": "ജേതാക്കൾ ആര്?"}, "others": [{"en": "France", "ml": "ഫ്രാൻസ്"}, {"en": "Germany", "ml": "ജർമനി"}, {"en": "Brazil", "ml": "ബ്രസീൽ"}]},
+            {"key": "ball", "of": {"en": "Golden Ball", "ml": "ഗോൾഡൻ ബോൾ"}, "ask": {"en": "Who won the Golden Ball?", "ml": "ഗോൾഡൻ ബോൾ നേടിയത് ആര്?"}, "others": [{"en": "Kylian Mbappé", "ml": "കിലിയൻ എംബാപ്പെ"}, {"en": "Luka Modrić", "ml": "ലൂക്ക മോഡ്രിച്ച്"}]},
+            {"key": "boot", "of": {"en": "Golden Boot", "ml": "ഗോൾഡൻ ബൂട്ട്"}, "ask": {"en": "Who won the Golden Boot?", "ml": "ഗോൾഡൻ ബൂട്ട് നേടിയത് ആര്?"}, "others": [{"en": "Lionel Messi", "ml": "ലയണൽ മെസ്സി"}, {"en": "Harry Kane", "ml": "ഹാരി കെയ്ൻ"}, {"en": "Erling Haaland", "ml": "എർലിങ് ഹാളണ്ട്"}]}
+          ],
+          "winners": [
+            {"year": "2026", "edition": 23, "en": "USA, Mexico and Canada. Spain beat Argentina 1-0. Golden Ball: Rodri. Golden Boot: Kylian Mbappé (10 goals). Golden Glove: Unai Simón. Young player: Pau Cubarsí.", "ml": "യു.എസ്.എ., മെക്സിക്കോ, കാനഡ. സ്പെയിൻ അർജന്റീനയെ 1-0 ന് തോൽപ്പിച്ചു. ഗോൾഡൻ ബോൾ: റോഡ്രി. ഗോൾഡൻ ബൂട്ട്: കിലിയൻ എംബാപ്പെ (10 ഗോൾ). ഗോൾഡൻ ഗ്ലൗ: ഉനായ് സിമോൺ. യുവതാരം: പൗ കുബാർസി.", "answers": {"team": {"en": "Spain", "ml": "സ്പെയിൻ"}, "ball": {"en": "Rodri", "ml": "റോഡ്രി"}, "boot": {"en": "Kylian Mbappé", "ml": "കിലിയൻ എംബാപ്പെ"}}},
+            {"year": "2022", "edition": 22, "en": "Qatar. Argentina beat France. Golden Ball: Lionel Messi. Golden Boot: Kylian Mbappé (8 goals). Golden Glove: Emiliano Martínez.", "ml": "ഖത്തർ. അർജന്റീന ഫ്രാൻസിനെ തോൽപ്പിച്ചു. ഗോൾഡൻ ബോൾ: ലയണൽ മെസ്സി. ഗോൾഡൻ ബൂട്ട്: കിലിയൻ എംബാപ്പെ (8 ഗോൾ). ഗോൾഡൻ ഗ്ലൗ: എമിലിയാനോ മാർട്ടിനെസ്.", "answers": {"team": {"en": "Argentina", "ml": "അർജന്റീന"}, "ball": {"en": "Lionel Messi", "ml": "ലയണൽ മെസ്സി"}, "boot": {"en": "Kylian Mbappé", "ml": "കിലിയൻ എംബാപ്പെ"}}}
+          ],
+          "facts": [
+            {"en": "First winner: Uruguay (1930). Most wins: Brazil (five)", "ml": "ആദ്യ ജേതാവ്: ഉറുഗ്വേ (1930). ഏറ്റവും കൂടുതൽ തവണ: ബ്രസീൽ (അഞ്ച്)"},
+            {"en": "2026 was the first World Cup with 48 teams and with three host countries", "ml": "48 ടീമുകളും മൂന്ന് ആതിഥേയ രാജ്യങ്ങളുമുള്ള ആദ്യ ലോകകപ്പായിരുന്നു 2026-ലേത്"}
+          ],
+          "source_url": "https://en.wikipedia.org/wiki/2026_FIFA_World_Cup"
+        },
+        {
+          "id": "santosh-trophy",
+          "next": "2027-02",
+          "name": {"en": "Santosh Trophy (football)", "ml": "സന്തോഷ് ട്രോഫി (ഫുട്ബോൾ)"},
+          "about": {"en": "National football championship for states, since 1941. West Bengal has won the most (33).", "ml": "സംസ്ഥാനങ്ങളുടെ ദേശീയ ഫുട്ബോൾ ചാമ്പ്യൻഷിപ്പ്, 1941 മുതൽ. കൂടുതൽ തവണ ജേതാക്കൾ: പശ്ചിമ ബംഗാൾ (33)."},
+          "quiz": [
+            {"key": "team", "of": {"en": "Champions", "ml": "ജേതാക്കൾ"}, "ask": {"en": "Who were the champions?", "ml": "ജേതാക്കൾ ആര്?"}, "others": [{"en": "Kerala", "ml": "കേരളം"}, {"en": "Goa", "ml": "ഗോവ"}, {"en": "Punjab", "ml": "പഞ്ചാബ്"}]}
+          ],
+          "winners": [
+            {"year": "2025–26", "edition": 79, "en": "Services beat Kerala (final in Assam)", "ml": "സർവീസസ് കേരളത്തെ തോൽപ്പിച്ചു (ഫൈനൽ അസമിൽ)", "answers": {"team": {"en": "Services", "ml": "സർവീസസ്"}}},
+            {"year": "2024–25", "edition": 78, "en": "West Bengal beat Kerala (final in Hyderabad)", "ml": "പശ്ചിമ ബംഗാൾ കേരളത്തെ തോൽപ്പിച്ചു (ഫൈനൽ ഹൈദരാബാദിൽ)", "answers": {"team": {"en": "West Bengal", "ml": "പശ്ചിമ ബംഗാൾ"}}},
+            {"year": "2023–24", "edition": 77, "en": "Services beat Goa (final in Arunachal Pradesh)", "ml": "സർവീസസ് ഗോവയെ തോൽപ്പിച്ചു (ഫൈനൽ അരുണാചൽ പ്രദേശിൽ)", "answers": {"team": {"en": "Services", "ml": "സർവീസസ്"}}}
+          ],
+          "facts": [],
+          "source_url": "https://en.wikipedia.org/wiki/Santosh_Trophy"
+        },
+        {
+          "id": "cricket",
+          "next": "2027-11",
+          "name": {"en": "Cricket: ICC tournaments", "ml": "ക്രിക്കറ്റ്: ഐ.സി.സി. ടൂർണമെന്റുകൾ"},
+          "quiz": [
+            {"key": "team", "of": {"en": "Champions", "ml": "ജേതാക്കൾ"}, "ask": {"en": "Who were the champions?", "ml": "ജേതാക്കൾ ആര്?"}, "others": [{"en": "New Zealand", "ml": "ന്യൂസിലാൻഡ്"}, {"en": "England", "ml": "ഇംഗ്ലണ്ട്"}, {"en": "South Africa", "ml": "ദക്ഷിണാഫ്രിക്ക"}]},
+            {"key": "player", "of": {"en": "Player of the series", "ml": "പരമ്പരയുടെ താരം"}, "ask": {"en": "Who was the player of the series?", "ml": "പരമ്പരയുടെ താരം ആര്?"}}
+          ],
+          "winners": [
+            {"field": {"en": "2026 T20 World Cup (women)", "ml": "2026 വനിതാ ട്വന്റി-20 ലോകകപ്പ്"}, "en": "Australia beat England, the hosts", "ml": "ആതിഥേയരായ ഇംഗ്ലണ്ടിനെ ഓസ്ട്രേലിയ തോൽപ്പിച്ചു", "answers": {"team": {"en": "Australia", "ml": "ഓസ്ട്രേലിയ"}}},
+            {"field": {"en": "2026 T20 World Cup (men)", "ml": "2026 പുരുഷ ട്വന്റി-20 ലോകകപ്പ്"}, "en": "India beat New Zealand. Hosts: India and Sri Lanka. Player of the series: Sanju Samson (321 runs)", "ml": "ഇന്ത്യ ന്യൂസിലാൻഡിനെ തോൽപ്പിച്ചു. വേദി: ഇന്ത്യ, ശ്രീലങ്ക. പരമ്പരയുടെ താരം: സഞ്ജു സാംസൺ (321 റൺസ്)", "answers": {"team": {"en": "India", "ml": "ഇന്ത്യ"}, "player": {"en": "Sanju Samson", "ml": "സഞ്ജു സാംസൺ"}}},
+            {"field": {"en": "2025 World Cup (women, one-day)", "ml": "2025 വനിതാ ഏകദിന ലോകകപ്പ്"}, "en": "India beat South Africa, India's first title. Captain: Harmanpreet Kaur. Player of the series: Deepti Sharma", "ml": "ഇന്ത്യ ദക്ഷിണാഫ്രിക്കയെ തോൽപ്പിച്ചു; ഇന്ത്യയുടെ ആദ്യ കിരീടം. ക്യാപ്റ്റൻ: ഹർമൻപ്രീത് കൗർ. പരമ്പരയുടെ താരം: ദീപ്തി ശർമ", "answers": {"team": {"en": "India", "ml": "ഇന്ത്യ"}, "player": {"en": "Deepti Sharma", "ml": "ദീപ്തി ശർമ"}}},
+            {"field": {"en": "2025 Champions Trophy", "ml": "2025 ചാമ്പ്യൻസ് ട്രോഫി"}, "en": "India beat New Zealand. Player of the series: Rachin Ravindra", "ml": "ഇന്ത്യ ന്യൂസിലാൻഡിനെ തോൽപ്പിച്ചു. പരമ്പരയുടെ താരം: രചിൻ രവീന്ദ്ര", "answers": {"team": {"en": "India", "ml": "ഇന്ത്യ"}, "player": {"en": "Rachin Ravindra", "ml": "രചിൻ രവീന്ദ്ര"}}},
+            {"field": {"en": "2024 T20 World Cup (men)", "ml": "2024 പുരുഷ ട്വന്റി-20 ലോകകപ്പ്"}, "en": "India beat South Africa. Hosts: West Indies and USA. Player of the series: Jasprit Bumrah", "ml": "ഇന്ത്യ ദക്ഷിണാഫ്രിക്കയെ തോൽപ്പിച്ചു. വേദി: വെസ്റ്റ് ഇൻഡീസ്, യു.എസ്.എ. പരമ്പരയുടെ താരം: ജസ്പ്രീത് ബുംറ", "answers": {"team": {"en": "India", "ml": "ഇന്ത്യ"}, "player": {"en": "Jasprit Bumrah", "ml": "ജസ്പ്രീത് ബുംറ"}}},
+            {"field": {"en": "2023 World Cup (men, one-day)", "ml": "2023 പുരുഷ ഏകദിന ലോകകപ്പ്"}, "en": "Australia beat India, the hosts. Player of the series: Virat Kohli (765 runs)", "ml": "ആതിഥേയരായ ഇന്ത്യയെ ഓസ്ട്രേലിയ തോൽപ്പിച്ചു. പരമ്പരയുടെ താരം: വിരാട് കോലി (765 റൺസ്)", "answers": {"team": {"en": "Australia", "ml": "ഓസ്ട്രേലിയ"}, "player": {"en": "Virat Kohli", "ml": "വിരാട് കോലി"}}}
+          ],
+          "facts": [
+            {"en": "The first men's World Cup was in England in 1975", "ml": "ആദ്യ പുരുഷ ലോകകപ്പ് 1975-ൽ ഇംഗ്ലണ്ടിൽ"}
+          ],
+          "source_url": "https://en.wikipedia.org/wiki/2026_Men%27s_T20_World_Cup"
+        },
+        {
+          "id": "hockey-world-cup",
+          "name": {"en": "Hockey World Cup 2026", "ml": "ഹോക്കി ലോകകപ്പ് 2026"},
+          "about": {"en": "Held in Belgium and the Netherlands, men and women together for the first time.", "ml": "ബെൽജിയത്തിലും നെതർലാൻഡ്സിലും; പുരുഷ, വനിതാ ലോകകപ്പുകൾ ആദ്യമായി ഒരുമിച്ച്."},
+          "quiz": [
+            {"key": "team", "of": {"en": "Champions", "ml": "ജേതാക്കൾ"}, "ask": {"en": "Who were the champions?", "ml": "ജേതാക്കൾ ആര്?"}, "others": [{"en": "Belgium", "ml": "ബെൽജിയം"}, {"en": "India", "ml": "ഇന്ത്യ"}, {"en": "Australia", "ml": "ഓസ്ട്രേലിയ"}]}
+          ],
+          "winners": [
+            {"field": {"en": "Men", "ml": "പുരുഷന്മാർ"}, "en": "Germany beat Spain. India was 8th", "ml": "ജർമനി സ്പെയിനിനെ തോൽപ്പിച്ചു. ഇന്ത്യ 8-ആമത്", "answers": {"team": {"en": "Germany", "ml": "ജർമനി"}}},
+            {"field": {"en": "Women", "ml": "വനിതകൾ"}, "en": "Argentina beat the Netherlands. India was 5th", "ml": "അർജന്റീന നെതർലാൻഡ്സിനെ തോൽപ്പിച്ചു. ഇന്ത്യ 5-ആമത്", "answers": {"team": {"en": "Argentina", "ml": "അർജന്റീന"}}}
+          ],
+          "facts": [],
+          "source_url": "https://en.wikipedia.org/wiki/2026_Men%27s_FIH_Hockey_World_Cup"
+        },
+        {
+          "id": "chess",
+          "next": "2028-12",
+          "name": {"en": "World Chess Championship", "ml": "ലോക ചെസ്സ് ചാമ്പ്യൻഷിപ്പ്"},
+          "quiz": [
+            {"key": "who", "ask": {"en": "Who won?", "ml": "ജേതാവ് ആര്?"}, "others": [{"en": "Ding Liren", "ml": "ഡിങ് ലിറൻ"}, {"en": "Magnus Carlsen", "ml": "മാഗ്നസ് കാൾസൻ"}, {"en": "R. Praggnanandhaa", "ml": "ആർ. പ്രഗ്നാനന്ദ"}]}
+          ],
+          "winners": [
+            {"year": "2026", "en": "Javokhir Sindarov (Uzbekistan) beat D. Gukesh 7.5-5.5 in Geneva, on 10 December", "ml": "ജാവോഖിർ സിന്ദാറോവ് (ഉസ്ബെക്കിസ്ഥാൻ) ഡി. ഗുകേഷിനെ 7.5-5.5 ന് തോൽപ്പിച്ചു (ജനീവ, ഡിസംബർ 10)", "answers": {"who": {"en": "Javokhir Sindarov", "ml": "ജാവോഖിർ സിന്ദാറോവ്"}}},
+            {"year": "2024", "en": "D. Gukesh (India) beat Ding Liren (China) 7.5-6.5 in Singapore", "ml": "ഡി. ഗുകേഷ് (ഇന്ത്യ) ഡിങ് ലിറനെ (ചൈന) 7.5-6.5 ന് തോൽപ്പിച്ചു (സിംഗപ്പൂർ)", "answers": {"who": {"en": "D. Gukesh", "ml": "ഡി. ഗുകേഷ്"}}}
+          ],
+          "facts": [
+            {"en": "Gukesh became the youngest world champion, at 18", "ml": "18-ആം വയസ്സിൽ ഗുകേഷ് ഏറ്റവും പ്രായം കുറഞ്ഞ ലോക ചാമ്പ്യനായി"}
+          ],
+          "source_url": "https://en.wikipedia.org/wiki/World_Chess_Championship_2026"
+        }
+      ]
+    }
+  ]
+}

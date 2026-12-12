@@ -1478,7 +1478,7 @@
     {
       "id": "114-2024-M-A-038",
       "number": 38,
-      "topic": "Science – Physics",
+      "topic": "Science – Physics (Light)",
       "question_ml": "What is the speed of light in air?",
       "question_tr_ml": "വായുവിൽ പ്രകാശത്തിന്റെ വേഗത എത്ര?",
       "options": {
@@ -1514,7 +1514,7 @@
     {
       "id": "114-2024-M-A-039",
       "number": 39,
-      "topic": "Science – Physics",
+      "topic": "Science – Physics (Units and Measurement)",
       "question_ml": "What is the SI unit of Power?",
       "question_tr_ml": "പവറിന്റെ SI യൂണിറ്റ് ഏത്?",
       "options": {
@@ -1554,7 +1554,7 @@
     {
       "id": "114-2024-M-A-040",
       "number": 40,
-      "topic": "Science – Physics",
+      "topic": "Science – Physics (Gravitation)",
       "question_ml": "What is the escape velocity on earth?",
       "question_tr_ml": "ഭൂമിയിലെ പലായന പ്രവേഗം എത്ര?",
       "options": {
@@ -1629,7 +1629,7 @@
     {
       "id": "114-2024-M-A-042",
       "number": 42,
-      "topic": "Science – Chemistry",
+      "topic": "Science – Chemistry (Metals and Ores)",
       "question_ml": "Brass is an alloy of _________ and _________.",
       "question_tr_ml": "പിച്ചള (Brass) _________, _________ എന്നിവയുടെ ലോഹസങ്കരമാണ്.",
       "options": {
@@ -1668,7 +1668,7 @@
     {
       "id": "114-2024-M-A-043",
       "number": 43,
-      "topic": "Science – Chemistry",
+      "topic": "Science – Chemistry (Periodic Table)",
       "question_ml": "Identify the uncorrelated :",
       "question_tr_ml": "ബന്ധമില്ലാത്ത ജോഡി കണ്ടെത്തുക :",
       "options": {
@@ -1704,7 +1704,7 @@
     {
       "id": "114-2024-M-A-044",
       "number": 44,
-      "topic": "Science – Chemistry",
+      "topic": "Science – Chemistry (States of Matter)",
       "question_ml": "Choose the method to separate NaCl and NH₄Cl from its mixture :",
       "question_tr_ml": "NaCl, NH₄Cl എന്നിവയുടെ മിശ്രിതത്തിൽ നിന്ന് അവയെ വേർതിരിക്കാനുള്ള രീതി തിരഞ്ഞെടുക്കുക :",
       "options": {
@@ -1744,7 +1744,7 @@
     {
       "id": "114-2024-M-A-045",
       "number": 45,
-      "topic": "Science & Technology – Nobel Prizes",
+      "topic": "Current Affairs – Nobel Prize (Chemistry)",
       "question_ml": "The 2023 Nobel prize in Chemistry has been awarded to Moungi Bawendi, Louis Brus and Aleksey Yekimov for the discovery and synthesis of :",
       "question_tr_ml": "മൗംഗി ബവേണ്ടി, ലൂയിസ് ബ്രസ്, അലക്സി യെക്കിമോവ് എന്നിവർക്ക് 2023-ലെ രസതന്ത്ര നൊബേൽ സമ്മാനം ലഭിച്ചത് എന്തിന്റെ കണ്ടുപിടിത്തത്തിനും നിർമ്മാണത്തിനുമാണ്?",
       "options": {

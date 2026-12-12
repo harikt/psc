@@ -533,7 +533,7 @@
     {
       "id": "161-2025-M-A-016",
       "number": 16,
-      "topic": "Current Affairs – Awards",
+      "topic": "Current Affairs – Film Awards",
       "question_ml": "71-ാമത് ദേശീയ ചലച്ചിത്രപുരസ്കാരത്തിനായി മികച്ച മലയാളസിനിമയായി തെരഞ്ഞെടുത്തത്?",
       "options": {
         "A": "ആടുജീവിതം",
@@ -1583,7 +1583,7 @@
     {
       "id": "161-2025-M-A-049",
       "number": 49,
-      "topic": "Current Affairs – Awards",
+      "topic": "Current Affairs – Nobel Prize",
       "question_ml": "ആർക്കാണ് 2025 ലെ സമാധാനത്തിനുള്ള നോബൽ സമ്മാനപുരസ്കാരം ലഭിച്ചത്?",
       "options": {
         "A": "ഡൊണാൾഡ് ട്രംപ്",
@@ -1649,7 +1649,7 @@
     {
       "id": "161-2025-M-A-051",
       "number": 51,
-      "topic": "Current Affairs – Awards",
+      "topic": "Current Affairs – Film Awards",
       "question_ml": "ദാദാ സാഹിബ് ഫാൽക്കേ അവാർഡ് ലഭിച്ച മലയാളികൾ :",
       "options": {
         "A": "മോഹൻലാൽ & റ്റി.വി. ചന്ദ്രൻ",
@@ -1978,7 +1978,7 @@
     {
       "id": "161-2025-M-A-061",
       "number": 61,
-      "topic": "Science – Physics",
+      "topic": "Science – Physics (Light)",
       "question_ml": "ആവർത്തന പ്രതിപതനം ഉപയോഗപ്പെടുത്തുന്ന ഉപകരണം :",
       "options": {
         "A": "കാലിഡോസ്കോപ്പ്",
@@ -2009,7 +2009,7 @@
     {
       "id": "161-2025-M-A-062",
       "number": 62,
-      "topic": "Science – Chemistry",
+      "topic": "Science – Chemistry (Metals and Ores)",
       "question_ml": "'കലാമിൻ' എന്നത് ഏത് ലോഹത്തിന്റെ അയിര് ആണ്?",
       "options": {
         "A": "ഇരുമ്പ്",
@@ -2044,7 +2044,7 @@
     {
       "id": "161-2025-M-A-063",
       "number": 63,
-      "topic": "Science – Physics",
+      "topic": "Science – Physics (Sound)",
       "question_ml": "ശബ്ദത്തെക്കുറിച്ചുള്ള പഠനം :",
       "options": {
         "A": "അകൗസ്റ്റിക്സ്",
@@ -2079,7 +2079,7 @@
     {
       "id": "161-2025-M-A-064",
       "number": 64,
-      "topic": "Science – Chemistry",
+      "topic": "Science – Chemistry (Hydrogen, Oxygen and Other Gases)",
       "question_ml": "ഹൈഡ്രജൻ എന്ന വാക്കിന്റെ അർത്ഥം :",
       "options": {
         "A": "ആസിഡ് ഉൽപാദിപ്പിക്കുന്നത്",
@@ -2520,7 +2520,7 @@
     {
       "id": "161-2025-M-A-077",
       "number": 77,
-      "topic": "Current Affairs – Nobel Prize",
+      "topic": "Current Affairs – Nobel Prize (Medicine)",
       "question_ml": "2025 ലെ വൈദ്യശാസ്ത്രത്തിനുള്ള നോബൽ പുരസ്കാരത്തിന് അർഹരായവരെ കണ്ടെത്തുക.",
       "statements": [
         "(i) ജോൺ ക്ലാർക്ക്",

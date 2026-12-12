@@ -1986,7 +1986,7 @@
     {
       "id": "003-2026-M-A-045",
       "number": 45,
-      "topic": "Science – Physics",
+      "topic": "Science – Physics (Gravitation)",
       "question_ml": "30 kg പിണ്ഡമുള്ള ഒരു വസ്തുവിന്മേൽ 60 kg പിണ്ഡമുള്ള മറ്റൊരു വസ്തു പ്രയോഗിച്ച ആർഷണബലം 'F' ആണെങ്കിൽ 30 kg പിണ്ഡമുള്ള വസ്തു 60 kg പിണ്ഡമുള്ള വസ്തുവിന്മേൽ പ്രയോഗിക്കുന്ന ആകർഷണബലം എത്രയായിരിക്കും?",
       "question_en": "If 'F' is the force of attraction with which an object with a mass of 30 kg is attracted by an object with a mass of 60 kg, then the force of attraction with which an object with a mass of 30 kg attracts a body of mass 60 kg is :",
       "options": {
@@ -2020,7 +2020,7 @@
     {
       "id": "003-2026-M-A-046",
       "number": 46,
-      "topic": "Science – Physics",
+      "topic": "Science – Physics (Sound)",
       "question_ml": "ചുവടെ കൊടുത്തിട്ടുള്ളവയിൽ ഒരേ താപനിലയിൽ സഞ്ചരിക്കുന്ന ശബ്ദത്തിന്റെ വേഗതയെക്കുറിച്ചുള്ള ശരിയായ പ്രസ്താവന ഏത്?",
       "question_en": "Which of the following statements is accurate regarding the speed of sound at same temperature?",
       "options": {
@@ -2058,7 +2058,7 @@
     {
       "id": "003-2026-M-A-047",
       "number": 47,
-      "topic": "Science – Physics",
+      "topic": "Science – Physics (Force and Pressure)",
       "question_ml": "ഒരു സ്പ്രിംഗ് ബാലൻസിൽ നിന്ന് തൂക്കിയിട്ടിരിക്കുന്ന 10 N ഭാരം പൂർണ്ണമായും വെള്ളത്തിൽ മുങ്ങിയിരിക്കുന്നു. ഇപ്പോൾ സ്പ്രിംഗ് ബാലൻസ് കാണിക്കുന്ന അളവ് __________ ആയിരിക്കും.",
       "question_en": "A 10 N weight is suspended from a spring balance and is fully immersed in water. The reading shown by the balance now will be :",
       "options": {
@@ -2092,7 +2092,7 @@
     {
       "id": "003-2026-M-A-048",
       "number": 48,
-      "topic": "Science & Technology – Space",
+      "topic": "Current Affairs – Space",
       "question_ml": "ശ്രീഹരിക്കോട്ടയിൽ നിന്നും വിക്ഷേപിച്ച ഏത് ഉപഗ്രഹമാണ് ISROയുടെ ചരിത്ര പ്രാധാന്യമുള്ള 100ആം വിക്ഷേപണമായി അടയാളപ്പെടുത്തിയത്?",
       "question_en": "Which satellite marked the historic 100th launch of ISRO from Sriharikota?",
       "options": {
@@ -2134,7 +2134,7 @@
     {
       "id": "003-2026-M-A-049",
       "number": 49,
-      "topic": "Science – Chemistry",
+      "topic": "Science – Chemistry (Metals and Ores)",
       "question_ml": "ഭൂമിയുടെ പുറംതോടിൽ ഏറ്റവും സമൃദ്ധമായ ലോഹം",
       "question_en": "The most abundant metal in the Earth's crust is :",
       "options": {
@@ -2172,7 +2172,7 @@
     {
       "id": "003-2026-M-A-050",
       "number": 50,
-      "topic": "Science – Chemistry",
+      "topic": "Science – Chemistry (Atomic Structure)",
       "question_ml": "താഴെപ്പറയുന്നവയിൽ ഏതാണ് ₃₂Ge⁷⁶ന്റെ ഐസോടോൺ?",
       "question_en": "Which of the following is an isotone of ₃₂Ge⁷⁶?",
       "options": {
@@ -2213,7 +2213,7 @@
     {
       "id": "003-2026-M-A-051",
       "number": 51,
-      "topic": "Science – Chemistry",
+      "topic": "Science – Chemistry (Carbon Compounds)",
       "question_ml": "താഴെപ്പറയുന്ന ആൽക്കലോയിഡുകളെക്കുറിച്ച് ഇനിപ്പറയുന്ന പ്രസ്താവനകളിൽ ഏതാണ് ശരിയല്ല?",
       "question_en": "Which of the following statements are NOT true about the following alkaloids?",
       "statements": [
@@ -2263,7 +2263,7 @@
     {
       "id": "003-2026-M-A-052",
       "number": 52,
-      "topic": "Science & Technology – Nobel Prize",
+      "topic": "Current Affairs – Nobel Prize (Chemistry)",
       "question_ml": "2024ലെ രസതന്ത്രത്തിനുള്ള നോബൽ സമ്മാനം ലഭിച്ചത്",
       "question_en": "The Nobel Prize in Chemistry 2024 was awarded for the",
       "options": {
@@ -2431,7 +2431,7 @@
     {
       "id": "003-2026-M-A-056",
       "number": 56,
-      "topic": "Kerala Culture – Cinema",
+      "topic": "Kerala Culture – Film Awards",
       "question_ml": "കേരള സംസ്ഥാന ചലച്ചിത്ര അവാർഡുകൾ ആരംഭിച്ച വർഷം?",
       "question_en": "What is the year in which the Kerala State Film Awards were instituted?",
       "options": {

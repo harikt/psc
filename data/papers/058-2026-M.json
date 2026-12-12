@@ -1062,7 +1062,7 @@
     {
       "id": "058-2026-M-A-033",
       "number": 33,
-      "topic": "Science – Biology",
+      "topic": "Science – Biology (Nervous System)",
       "question_ml": "ഒരു നാഡീ കോശത്തിലൂടെ ആവേഗങ്ങൾ കടന്നു പോകാൻ സഹായിക്കുന്ന പ്രധാന മൂലകങ്ങൾ",
       "statements": [
         "(i) സോഡിയം",
@@ -1246,7 +1246,7 @@
     {
       "id": "058-2026-M-A-038",
       "number": 38,
-      "topic": "Science & Technology – Space",
+      "topic": "Current Affairs – Space",
       "question_ml": "2025 ഫെബ്രുവരി 17-ന് വിക്ഷേപിച്ച INSAT-3DS ഉപഗ്രഹത്തിന്റെ പ്രധാന ഉപയോഗം എന്താണ് ?",
       "options": {
         "A": "സൈനിക കമ്മ്യൂണിക്കേഷൻ",
@@ -1281,7 +1281,7 @@
     {
       "id": "058-2026-M-A-039",
       "number": 39,
-      "topic": "Science – Physics",
+      "topic": "Science – Physics (Motion)",
       "question_ml": "ലോറിയും ബൈക്കും കൂട്ടിയിടിച്ചാൽ ഏതിനാണ് കൂടുതൽ ത്വരണം ഉണ്ടാകുന്നത് ?",
       "options": {
         "A": "ലോറി",
@@ -1308,7 +1308,7 @@
     {
       "id": "058-2026-M-A-040",
       "number": 40,
-      "topic": "Science – Physics",
+      "topic": "Science – Physics (Light)",
       "question_ml": "മഴവില്ല് കാണുവാനായി സൂര്യന്റെ സ്ഥാനം എങ്ങനെ ആയിരിക്കണം ?",
       "options": {
         "A": "നിരീക്ഷകന്റെ മുൻപിൽ",
@@ -1335,7 +1335,7 @@
     {
       "id": "058-2026-M-A-041",
       "number": 41,
-      "topic": "Science – Physics",
+      "topic": "Science – Physics (Force and Pressure)",
       "question_ml": "വെള്ളം നിറച്ച ഒരു പാത്രത്തിൽ ഒരു കാപ്പിലറി ട്യൂബ് വയ്ക്കുമ്പോൾ ട്യൂബിലെ ജലനിരപ്പ് 4 cm വരെ ഉയരും, പകുതി വ്യാസമുള്ള ട്യൂബ് ആണ് ഉപയോഗിക്കുന്നതെങ്കിൽ വെള്ളം എത്ര cm ഉയരും ?",
       "options": {
         "A": "8 cm",
@@ -1365,7 +1365,7 @@
     {
       "id": "058-2026-M-A-042",
       "number": 42,
-      "topic": "Science – Chemistry",
+      "topic": "Science – Chemistry (Carbon Compounds)",
       "question_ml": "ഡയമണ്ട്, ഗ്രാഫൈറ്റ് എന്നിവ കാർബൺ എന്ന മൂലകത്തിന്റെ",
       "options": {
         "A": "ഐസോമറുകളാണ്",
@@ -1400,7 +1400,7 @@
     {
       "id": "058-2026-M-A-043",
       "number": 43,
-      "topic": "Science – Chemistry",
+      "topic": "Science – Chemistry (Mole Concept)",
       "question_ml": "സ്റ്റാൻഡേർഡ് ഊഷ്മാവിലും മർദ്ദത്തിലും 67.2 ലിറ്റർ അമോണിയ വാതകത്തിൽ അടങ്ങിയിരിക്കുന്ന അമോണിയ തന്മാത്രകളുടെ എണ്ണം",
       "options": {
         "A": "17",
@@ -1431,7 +1431,7 @@
     {
       "id": "058-2026-M-A-044",
       "number": 44,
-      "topic": "Science – Chemistry",
+      "topic": "Science – Chemistry (Gas Laws)",
       "question_ml": "സ്ഥിരോഷ്മാവിൽ ഒരു നിശ്ചിത മാസ്സ് വാതകത്തിന്റെ മർദ്ദവും വ്യാപ്തവും സൂചിപ്പിക്കുന്ന ഒരു പട്ടികയാണ് താഴെ കൊടുത്തിരിക്കുന്നത്. ഈ പട്ടിക ഏതു വാതക നിയമത്തെ സൂചിപ്പിക്കുന്നു ?",
       "statements": [
         "മർദ്ദം – വ്യാപ്തം",
@@ -1472,7 +1472,7 @@
     {
       "id": "058-2026-M-A-045",
       "number": 45,
-      "topic": "Science – Chemistry",
+      "topic": "Science – Chemistry (Acids and Bases)",
       "question_ml": "അമ്ല മഴയുടെ pH",
       "options": {
         "A": "6.5 നും 8.5 നും ഇടയിൽ",
@@ -1579,7 +1579,7 @@
     {
       "id": "058-2026-M-A-048",
       "number": 48,
-      "topic": "Kerala Culture – Cinema Awards",
+      "topic": "Kerala Culture – Film Awards",
       "question_ml": "താഴെക്കൊടുത്തിരിക്കുന്ന ചലച്ചിത്ര നടന്മാരിൽ ദാദാസാഹേബ് ഫാൽക്കേ അവാർഡ് ലഭിച്ചവർ ആരെല്ലാം ?",
       "statements": [
         "(1) മോഹൻലാൽ",

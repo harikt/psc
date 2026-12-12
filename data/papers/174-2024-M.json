@@ -860,7 +860,7 @@
     {
       "id": "174-2024-M-A-024",
       "number": 24,
-      "topic": "Current Affairs – Awards",
+      "topic": "Current Affairs – Literary Awards",
       "question_ml": "2024 ലെ ഒ. എൻ. വി. സാഹിത്യ പുരസ്കാര ജേതാവ്",
       "options": {
         "A": "പ്രതിഭ റായ്",
@@ -1887,7 +1887,7 @@
     {
       "id": "174-2024-M-A-053",
       "number": 53,
-      "topic": "Science – Biology",
+      "topic": "Science – Biology (Circulation)",
       "question_ml": "പ്രസ്താവനകൾ വിലയിരുത്തി താഴെ പറയുന്നവയിൽ നിന്നും ശരിയായ ഉത്തരം കണ്ടെത്തുക.",
       "statements": [
         "a. ശുദ്ധരക്തം വഹിക്കുന്ന രക്തക്കുഴലാണ് ശ്വാസകോശ ധമനി.",
@@ -2001,7 +2001,7 @@
     {
       "id": "174-2024-M-A-056",
       "number": 56,
-      "topic": "Science – Biology",
+      "topic": "Science – Biology (Animals)",
       "question_ml": "താഴെ പറയുന്നവയിൽ ‘ഫിറമോണി’ന് ഉദാഹരണമായത് ഏത് ?",
       "options": {
         "A": "സൈറ്റോ കൈനിൻ",
@@ -2070,7 +2070,7 @@
     {
       "id": "174-2024-M-A-058",
       "number": 58,
-      "topic": "Science – Nobel Prize",
+      "topic": "Current Affairs – Nobel Prize (Medicine)",
       "question_ml": "2023-ലെ വൈദ്യശാസ്ത്ര നോബൽ സമ്മാനം ലഭിച്ചത് ഏത് രോഗത്തിനെതിരെയുള്ള വാക്സിൻ കണ്ടെത്തിയതിനാണ് ?",
       "options": {
         "A": "AIDS",
@@ -2136,7 +2136,7 @@
     {
       "id": "174-2024-M-A-060",
       "number": 60,
-      "topic": "Science – Physics",
+      "topic": "Science – Physics (Light)",
       "question_ml": "ധവള പ്രകാശം അതിന്റെ ഘടക വർണ്ണങ്ങളായി മാറുന്ന പ്രവർത്തനം ഏത് ?",
       "options": {
         "A": "അപവർത്തനം",
@@ -2171,7 +2171,7 @@
     {
       "id": "174-2024-M-A-061",
       "number": 61,
-      "topic": "Science – Chemistry",
+      "topic": "Science – Chemistry (Acids and Bases)",
       "question_ml": "ഉറുമ്പ് കടിക്കുമ്പോൾ വേദന തോന്നുന്നത് അവ നമ്മുടെ ശരീരത്തിൽ കുത്തി വയ്ക്കുന്ന ഒരാസിഡ് മൂലമാണ് ഏതാണീ ആസിഡ് ?",
       "options": {
         "A": "ഫോർമിക് ആസിഡ്",
@@ -2206,7 +2206,7 @@
     {
       "id": "174-2024-M-A-062",
       "number": 62,
-      "topic": "Science – Physics",
+      "topic": "Science – Physics (Heat)",
       "question_ml": "താപം പ്രേഷണം ചെയ്യപ്പെടുന്ന രീതികളിൽ പ്പെടാത്തത് ഏത് ?",
       "options": {
         "A": "ചാലനം",
@@ -2241,7 +2241,7 @@
     {
       "id": "174-2024-M-A-063",
       "number": 63,
-      "topic": "Science – Chemistry",
+      "topic": "Science – Chemistry (Metals and Ores)",
       "question_ml": "താഴെ തന്നിരിക്കുന്നവയിൽ പിച്ചളയുടെ ഘടകമായി വരുന്ന ലോഹം ഏത് ?",
       "options": {
         "A": "സ്വർണ്ണം",
@@ -2310,7 +2310,7 @@
     {
       "id": "174-2024-M-A-065",
       "number": 65,
-      "topic": "Science – Chemistry",
+      "topic": "Science – Chemistry (Periodic Table)",
       "question_ml": "മൂലകങ്ങളെ ആദ്യമായി വർഗീകരിച്ച ശാസ്ത്രജ്ഞനാര് ?",
       "options": {
         "A": "മെൻഡലിയേഫ്",
@@ -2345,7 +2345,7 @@
     {
       "id": "174-2024-M-A-066",
       "number": 66,
-      "topic": "Science & Technology – Space",
+      "topic": "Current Affairs – Space",
       "question_ml": "ചന്ദ്രന്റെ ദക്ഷിണ ധ്രുവത്തിൽ ഇറങ്ങിയ ഇന്ത്യയുടെ ചാന്ദ്രവാഹനം ഏത് ?",
       "options": {
         "A": "ചന്ദ്രയാൻ – 1",
@@ -2757,7 +2757,7 @@
     {
       "id": "174-2024-M-A-078",
       "number": 78,
-      "topic": "Current Affairs – Awards",
+      "topic": "Current Affairs – Film Awards",
       "question_ml": "70-ാം ദേശീയ ചലച്ചിത്ര അവാർഡിന് അർഹമായ മികച്ച ചിത്രം",
       "options": {
         "A": "ആട് ജീവിതം",

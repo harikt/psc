@@ -940,7 +940,7 @@
     {
       "id": "057-2024-M-A-026",
       "number": 26,
-      "topic": "Science & Technology – Space Research",
+      "topic": "Current Affairs – Space",
       "question_ml": "ചാന്ദ്രയാൻ I ന്റെ പ്രോജക്ട് ഡയറക്ടർ ആണ് അണ്ണാദുരെ, എന്നാൽ ചാന്ദ്രയാൻ III ന്റെ പ്രോജക്ട് ഡയറക്ടർ :",
       "options": {
         "A": "ഡോ. പി. വീരമുത്തുവേൽ",
@@ -1216,7 +1216,7 @@
     {
       "id": "057-2024-M-A-034",
       "number": 34,
-      "topic": "Current Affairs – Awards",
+      "topic": "Current Affairs – Literary Awards",
       "question_ml": "2023 ലെ വയലാർ അവാർഡ് ശ്രീകുമാരൻതമ്പിക്ക് നേടിക്കൊടുത്ത കൃതി?",
       "options": {
         "A": "മാന്തളിരിലെ കമ്മ്യൂണിസ്റ്റ് വർഷങ്ങൾ",
@@ -1360,7 +1360,7 @@
     {
       "id": "057-2024-M-A-038",
       "number": 38,
-      "topic": "Current Affairs – Nobel Prize",
+      "topic": "Current Affairs – Nobel Prize (Medicine)",
       "question_ml": "2023 ലെ വൈദ്യശാസ്ത്ര നോബൽ സമ്മാന ജേതാക്കളായ ഡോ. കാറ്റലിൻ കാരിക്കോ, ഡോ. ഡ്രു വൈസ്മാൻ എന്നിവർക്ക് എന്തിനുള്ള കണ്ടുപിടിത്തത്തിനാണ് സമ്മാനം ലഭിച്ചത്?",
       "options": {
         "A": "ആറ്റോ സെക്കന്റഡ് പൾസസ് സൃഷ്ടിച്ചതിന്",
@@ -1743,7 +1743,7 @@
     {
       "id": "057-2024-M-A-049",
       "number": 49,
-      "topic": "Science – Physics",
+      "topic": "Science – Physics (Units and Measurement)",
       "question_ml": "ലാക്ടോ മീറ്റർ താഴെ പറയുന്നവയിൽ ഏതുമായി ബന്ധപ്പെട്ടിരിക്കുന്നു?",
       "options": {
         "A": "ആസിഡ്",
@@ -2153,7 +2153,7 @@
     {
       "id": "057-2024-M-A-060",
       "number": 60,
-      "topic": "Science – Physics",
+      "topic": "Science – Physics (Light)",
       "question_ml": "ദൃശ്യപ്രകാശം അതിന്റെ ഘടകവർണങ്ങളായി വേർതിരിയുന്ന പ്രതിഭാസം ഏത്?",
       "options": {
         "A": "അപവർത്തനം",
@@ -2192,7 +2192,7 @@
     {
       "id": "057-2024-M-A-061",
       "number": 61,
-      "topic": "Science – Chemistry",
+      "topic": "Science – Chemistry (Atomic Structure)",
       "question_ml": "ആറ്റത്തെ സംബന്ധിച്ച് താഴെ കൊടുത്തിരിക്കുന്ന പ്രസ്താവനകൾ പരിശോധിച്ച് ശരിയായത്/ശരിയായവ കണ്ടെത്തുക :",
       "statements": [
         "(i) ആറ്റത്തിന്റെ കേന്ദ്രഭാഗം നൂക്ലിയസ് എന്നറിയപ്പെടുന്നു",
@@ -2236,7 +2236,7 @@
     {
       "id": "057-2024-M-A-062",
       "number": 62,
-      "topic": "Science – Chemistry",
+      "topic": "Science – Chemistry (Hydrogen, Oxygen and Other Gases)",
       "question_ml": "താഴെ കൊടുത്തിരിക്കുന്നവയിൽ ഹൈഡ്രജൻ വാതകം ഉണ്ടാകുന്നത് ഏത് സന്ദർഭത്തിലാണ്?",
       "options": {
         "A": "ഹൈഡ്രോക്ലോറിക് ആസിഡ് സിങ്ക് ലോഹവുമായി പ്രവർത്തിക്കുമ്പോൾ",
@@ -2275,7 +2275,7 @@
     {
       "id": "057-2024-M-A-063",
       "number": 63,
-      "topic": "Science – Chemistry",
+      "topic": "Science – Chemistry (Metals and Ores)",
       "question_ml": "ഇരുമ്പിന്റെ അയിര് ഏത്?",
       "options": {
         "A": "ബോക്സൈറ്റ്",
@@ -2314,7 +2314,7 @@
     {
       "id": "057-2024-M-A-064",
       "number": 64,
-      "topic": "Science – Physics",
+      "topic": "Science – Physics (Work and Energy)",
       "question_ml": "പാരപ്പെറ്റിൽ വച്ചിരിക്കുന്ന ഒരു ചെടിച്ചട്ടി താഴേക്ക് പതിക്കുമ്പോൾ അതിനുണ്ടാകുന്ന ഊർജമാറ്റം എന്ത്?",
       "options": {
         "A": "ഗതികോർജവും സ്ഥിതികോർജവും ഒരു പോലെ വർധിക്കുന്നു",

@@ -638,7 +638,7 @@
     {
       "id": "122-2021-M-A-019",
       "number": 19,
-      "topic": "Science – Chemistry",
+      "topic": "Science – Chemistry (Metals and Ores)",
       "question_ml": "ചുവടെ സൂചിപ്പിക്കുന്നവയിൽ അലൂമിനിയത്തിന്റെ അയിര് ഏതാണ് ?",
       "options": {
         "A": "ഇൽമനൈറ്റ്",
@@ -1619,7 +1619,7 @@
     {
       "id": "122-2021-M-A-047",
       "number": 47,
-      "topic": "Science – Chemistry",
+      "topic": "Science – Chemistry (Acids and Bases)",
       "question_ml": "താഴെ നൽകിയിരിക്കുന്ന പട്ടിക നിരീക്ഷിക്കുക. ശരിയായ പ്രസ്താവന ഏത് ?",
       "statements": [
         "വസ്തു – pH മൂല്യം",
@@ -2068,7 +2068,7 @@
     {
       "id": "122-2021-M-A-060",
       "number": 60,
-      "topic": "Science – Chemistry",
+      "topic": "Science – Chemistry (Daily Life)",
       "question_ml": "ലെൻസുകളുടെ നിർമ്മാണത്തിനുപയോഗിക്കുന്നത് ഏത് തരം ഗ്ലാസ്സാണ് ?",
       "options": {
         "A": "ഫ്ലിന്റ് ഗ്ലാസ്സ്",
@@ -2103,7 +2103,7 @@
     {
       "id": "122-2021-M-A-061",
       "number": 61,
-      "topic": "Science – Physics",
+      "topic": "Science – Physics (Heat)",
       "question_ml": "100°C എന്നത് എത്ര ഫാരൻഹീറ്റ് ആണ് ?",
       "options": {
         "A": "373°F",
@@ -2134,7 +2134,7 @@
     {
       "id": "122-2021-M-A-062",
       "number": 62,
-      "topic": "Science – Physics",
+      "topic": "Science – Physics (Force and Pressure)",
       "question_ml": "പരസ്പരം സ്പർശിച്ചു നിൽക്കുന്ന രണ്ട് വസ്തുക്കൾ തമ്മിലുള്ള ആപേക്ഷിക ചലനത്തെ പ്രതിരോധിക്കുന്ന ബലം.",
       "options": {
         "A": "ഘർഷണബലം",
@@ -2169,7 +2169,7 @@
     {
       "id": "122-2021-M-A-063",
       "number": 63,
-      "topic": "Science – Chemistry",
+      "topic": "Science – Chemistry (Fuels)",
       "question_ml": "ദ്രവീകൃത പെട്രോളിയം വാതകത്തിലെ പ്രധാന ഘടകം.",
       "options": {
         "A": "പ്രൊപെയ്ൻ",
@@ -2207,7 +2207,7 @@
     {
       "id": "122-2021-M-A-064",
       "number": 64,
-      "topic": "Science – Chemistry",
+      "topic": "Science – Chemistry (Hydrogen, Oxygen and Other Gases)",
       "question_ml": "ഏത് പദാർത്ഥം ഉപയോഗിച്ചാണ് ജോസഫ് പ്രീസ്റ്റലി ആദ്യമായി ഓക്സിജൻ നിർമ്മിച്ചത് ?",
       "options": {
         "A": "ജലം",
@@ -2242,7 +2242,7 @@
     {
       "id": "122-2021-M-A-065",
       "number": 65,
-      "topic": "Science & Technology – Space",
+      "topic": "Current Affairs – Space",
       "question_ml": "യൂറോപ്യൻ ബഹിരാകാശ ഏജൻസി ശുക്രനെക്കുറിച്ച് പഠിക്കാനായി ആരംഭിക്കുന്ന മിഷൻ.",
       "options": {
         "A": "എൻ-വിഷൻ",
@@ -2449,7 +2449,7 @@
     {
       "id": "122-2021-M-A-071",
       "number": 71,
-      "topic": "Science – Chemistry",
+      "topic": "Science – Chemistry (Acids and Bases)",
       "question_ml": "ശുദ്ധജലത്തിൽ pH മൂല്യത്തിന്റെ അളവ്.",
       "options": {
         "A": "pH 5",
@@ -2480,7 +2480,7 @@
     {
       "id": "122-2021-M-A-072",
       "number": 72,
-      "topic": "Science – Biology",
+      "topic": "Science – Biology (Animals)",
       "question_ml": "മനുഷ്യ ശരീരത്തിലെ ബാഹ്യപരാദം.",
       "options": {
         "A": "ബാക്ടീരിയ",
@@ -2681,7 +2681,7 @@
     {
       "id": "122-2021-M-A-078",
       "number": 78,
-      "topic": "Science & Technology – Vaccines",
+      "topic": "Current Affairs – Science & Technology: Health",
       "question_ml": "ഇന്ത്യയിൽ വികസിപ്പിച്ചെടുത്ത കോവിഡ് 19 വാക്സിൻ ഏതാണ് ?",
       "statements": [
         "(i) കോവാക്സിൻ.",
@@ -2753,7 +2753,7 @@
     {
       "id": "122-2021-M-A-080",
       "number": 80,
-      "topic": "Current Affairs – Awards",
+      "topic": "Current Affairs – Kerala Awards",
       "question_ml": "താഴെ പറയുന്നവയിൽ ഏത് അവാർഡ് ആണ് 2020 ൽ ഐക്യരാഷ്ട്രസഭയിൽ നിന്ന് കേരളം നേടിയത് ?",
       "options": {
         "A": "ജീവിത ശൈലി രോഗ നിയന്ത്രണം",

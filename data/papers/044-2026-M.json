@@ -408,7 +408,7 @@
     {
       "id": "044-2026-M-A-012",
       "number": 12,
-      "topic": "Current Affairs – Awards",
+      "topic": "Current Affairs – Film Awards",
       "question_ml": "2023-ലെ 55-ാം ദാദാസാഹേബ് ഫാൽക്കെ പുരസ്കാരത്തിന് അർഹനായത് ആര് ?",
       "options": {
         "A": "മോഹൻലാൽ",
@@ -1275,7 +1275,7 @@
     {
       "id": "044-2026-M-A-038",
       "number": 38,
-      "topic": "Science – Physics",
+      "topic": "Science – Physics (Electromagnetic Waves)",
       "question_ml": "ഇലക്ട്രോമാഗ്നറ്റിക് തരംഗങ്ങളുടെ ഗുണങ്ങൾ അല്ലാത്തത് തിരഞ്ഞെടുക്കുക.",
       "options": {
         "A": "ഇവയ്ക്ക് സഞ്ചരിക്കാൻ മാധ്യമം ആവശ്യമില്ല",
@@ -1306,7 +1306,7 @@
     {
       "id": "044-2026-M-A-039",
       "number": 39,
-      "topic": "Science – Physics",
+      "topic": "Science – Physics (Light)",
       "question_ml": "മരുഭൂമിയിലെ മരീചിക (മിറാഷ്) രൂപപ്പെടുന്നത്",
       "options": {
         "A": "മണലിൽ നിന്നുള്ള പ്രകാശപ്രതിഫലനത്തിലൂടെ",
@@ -1341,7 +1341,7 @@
     {
       "id": "044-2026-M-A-040",
       "number": 40,
-      "topic": "Science – Physics",
+      "topic": "Science – Physics (Gravitation)",
       "question_ml": "താഴെക്കൊടുത്തിരിക്കുന്നവയിൽ നിന്നും 'ഗ്രാവിറ്റിമൂലം ഉണ്ടാകുന്ന ത്വരണം (g)' ത്തെ സംബന്ധിക്കുന്ന ശരിയായ പ്രസ്താവനകൾ കണ്ടെത്തി രേഖപ്പെടുത്തുക.",
       "statements": [
         "(i) ഭൂമിയിലെ എല്ലാ സ്ഥലങ്ങളിലും 'g' യുടെ മൂല്യം ഒരുപോലെയായിരിക്കും.",
@@ -1378,7 +1378,7 @@
     {
       "id": "044-2026-M-A-041",
       "number": 41,
-      "topic": "Science & Technology – Space",
+      "topic": "Current Affairs – Space",
       "question_ml": "താഴെക്കൊടുത്തിരിക്കുന്ന എർത്ത് ഒബ്സർവേഷൻ സാറ്റലൈറ്റുകളിൽ (EOS) ഏതാണ് ISRO 2025-മെയ്-ൽ വിക്ഷേപിച്ചത് ?",
       "options": {
         "A": "EOS-03",
@@ -1409,7 +1409,7 @@
     {
       "id": "044-2026-M-A-042",
       "number": 42,
-      "topic": "Science – Chemistry",
+      "topic": "Science – Chemistry (Carbon Compounds)",
       "question_ml": "കാർബണിന്റെ ക്രിസ്റ്റലീയ രൂപാന്തരങ്ങൾ ഏതെല്ലാമാണ് ?",
       "statements": [
         "(i) ഗ്രാഫൈറ്റ്",
@@ -1446,7 +1446,7 @@
     {
       "id": "044-2026-M-A-043",
       "number": 43,
-      "topic": "Science – Chemistry",
+      "topic": "Science – Chemistry (Hydrogen, Oxygen and Other Gases)",
       "question_ml": "ഒരു ആസിഡ് ലോഹവുമായി രാസപ്രവർത്തനത്തിൽ ഏർപ്പെടുമ്പോൾ ഉൽപ്പാദിപ്പിക്കപ്പെടുന്ന വാതകമേത് ?",
       "options": {
         "A": "ഹൈഡ്രജൻ",
@@ -1548,7 +1548,7 @@
     {
       "id": "044-2026-M-A-046",
       "number": 46,
-      "topic": "Kerala Culture – Cinema",
+      "topic": "Kerala Culture – Film Awards",
       "question_ml": "മലയാളത്തിൽ ആദ്യമായി ദാദാസാഹിബ് ഫാൽക്കേ പുരസ്കാരം ലഭിച്ചത് ?",
       "options": {
         "A": "എം. ടി. വാസുദേവൻനായർ",

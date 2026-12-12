@@ -121,6 +121,18 @@ summary { cursor: pointer; color: var(--accent); font-weight: 600; padding: 8px 
 
 .exams { display: flex; flex-wrap: wrap; gap: 8px 20px; }
 footer { margin-top: 40px; padding-top: 12px; border-top: 1px solid var(--line); }
+
+/* General knowledge page */
+.award { border-top: 1px solid var(--line); }
+.award[open] { padding-bottom: 16px; }
+.award summary { padding: 12px 0; }
+.award h3 { display: inline-block; vertical-align: top; width: calc(100% - 1.5em); color: var(--text); font-size: 1.05rem; margin: 0; }
+.award h3 .ml { display: block; font-size: 0.95rem; font-weight: 600; color: var(--muted); }
+.award table { table-layout: fixed; }
+.award th { width: 34%; font-weight: 600; }
+.award th .muted { font-weight: 400; }
+.award th, .award td { overflow-wrap: anywhere; }
+h2[id] { scroll-margin-top: 12px; }
 </style>
     <!-- Google Tag Manager (GTM-NH3LJZW7). Google Analytics is set up inside the GTM container. -->
     <script>
@@ -227,17 +239,25 @@ footer { margin-top: 40px; padding-top: 12px; border-top: 1px solid var(--line);
         <table>
           <thead><tr><th scope="col">Subject</th><th scope="col">Marks</th><th scope="col">Common topics</th></tr></thead>
           <tbody>
-            <tr><th scope="row"><a href="/psc/#topic/driver/Constitution%20%26%20Law">Constitution &amp; Law</a></th><td>50</td><td><a href="/psc/#topic/driver/Constitution%20%26%20Law/Motor%20Vehicles%20Act">Motor Vehicles Act</a>, <a href="/psc/#topic/driver/Constitution%20%26%20Law/Motor%20Vehicles">Motor Vehicles</a>, <a href="/psc/#topic/driver/Constitution%20%26%20Law/Traffic%20Rules">Traffic Rules</a></td></tr>
-            <tr><th scope="row"><a href="/psc/#topic/driver/Maths%20%26%20Reasoning">Maths &amp; Reasoning</a></th><td>11</td><td><a href="/psc/#topic/driver/Maths%20%26%20Reasoning/Number%20Series">Number Series</a>, <a href="/psc/#topic/driver/Maths%20%26%20Reasoning/Percentage">Percentage</a>, <a href="/psc/#topic/driver/Maths%20%26%20Reasoning/Clock">Clock</a></td></tr>
-            <tr><th scope="row"><a href="/psc/#topic/driver/Kerala">Kerala</a></th><td>7</td><td><a href="/psc/#topic/driver/Kerala/Welfare%20Schemes">Welfare Schemes</a>, <a href="/psc/#topic/driver/Kerala/Prisons">Prisons</a>, <a href="/psc/#topic/driver/Kerala/Institutions">Institutions</a></td></tr>
-            <tr><th scope="row"><a href="/psc/#topic/driver/Current%20Affairs">Current Affairs</a></th><td>6</td><td><a href="/psc/#topic/driver/Current%20Affairs/Awards">Awards</a>, <a href="/psc/#topic/driver/Current%20Affairs/Olympics">Olympics</a></td></tr>
-            <tr><th scope="row"><a href="/psc/#topic/driver/Economy">Economy</a></th><td>5</td><td><a href="/psc/#topic/driver/Economy/Five%20Year%20Plans">Five Year Plans</a>, <a href="/psc/#topic/driver/Economy/Green%20Revolution">Green Revolution</a>, <a href="/psc/#topic/driver/Economy/Agriculture">Agriculture</a></td></tr>
-            <tr><th scope="row"><a href="/psc/#topic/driver/Geography">Geography</a></th><td>5</td><td><a href="/psc/#topic/driver/Geography/India">India</a></td></tr>
-            <tr><th scope="row"><a href="/psc/#topic/driver/Science%20%26%20Technology">Science &amp; Technology</a></th><td>5</td><td><a href="/psc/#topic/driver/Science%20%26%20Technology/Automobile">Automobile</a>, <a href="/psc/#topic/driver/Science%20%26%20Technology/Fire%20Science">Fire Science</a>, <a href="/psc/#topic/driver/Science%20%26%20Technology/Fire%20Safety">Fire Safety</a></td></tr>
-            <tr><th scope="row"><a href="/psc/#topic/driver/History">History</a></th><td>4</td><td><a href="/psc/#topic/driver/History/Travancore">Travancore</a>, <a href="/psc/#topic/driver/History/Revolt%20of%201857">Revolt of 1857</a></td></tr>
-            <tr><th scope="row"><a href="/psc/#topic/driver/Biology%20%26%20Health">Biology &amp; Health</a></th><td>3</td><td><a href="/psc/#topic/driver/Biology%20%26%20Health/First%20Aid">First Aid</a>, <a href="/psc/#topic/driver/Biology%20%26%20Health/Biology">Biology</a>, <a href="/psc/#topic/driver/Biology%20%26%20Health/Diseases">Diseases</a></td></tr>
-            <tr><th scope="row"><a href="/psc/#topic/driver/Physics">Physics</a></th><td>2</td><td>Mixed</td></tr>
-            <tr><th scope="row"><a href="/psc/#topic/driver/Chemistry">Chemistry</a></th><td>2</td><td>Mixed</td></tr>
+            <tr><th scope="row"><a href="/psc/#topic/driver/Motor%20Vehicles%20%26%20Road%20Safety">Motor Vehicles &amp; Road Safety</a></th><td>34</td><td><a href="/psc/#topic/driver/Motor%20Vehicles%20%26%20Road%20Safety/Motor%20Vehicles%20Act%20%26%20Rules">Motor Vehicles Act &amp; Rules</a>, <a href="/psc/#topic/driver/Motor%20Vehicles%20%26%20Road%20Safety/Road%20Rules%2C%20Signs%20%26%20Safety">Road Rules, Signs &amp; Safety</a>, <a href="/psc/#topic/driver/Motor%20Vehicles%20%26%20Road%20Safety/Vehicle%20Parts%20%26%20Maintenance">Vehicle Parts &amp; Maintenance</a></td></tr>
+            <tr><th scope="row"><a href="/psc/#topic/driver/Indian%20Constitution">Indian Constitution</a></th><td>7</td><td><a href="/psc/#topic/driver/Indian%20Constitution/Amendments">Amendments</a>, <a href="/psc/#topic/driver/Indian%20Constitution/Elections%20%26%20Constitutional%20Bodies">Elections &amp; Constitutional Bodies</a>, <a href="/psc/#topic/driver/Indian%20Constitution/Making%20of%20the%20Constitution">Making of the Constitution</a></td></tr>
+            <tr><th scope="row"><a href="/psc/#topic/driver/History">History</a></th><td>5</td><td><a href="/psc/#topic/driver/History/Gandhian%20Era">Gandhian Era</a>, <a href="/psc/#topic/driver/History/Kerala%3A%20Travancore%2C%20Cochin%20%26%20Malabar">Kerala: Travancore, Cochin &amp; Malabar</a>, <a href="/psc/#topic/driver/History/Revolt%20of%201857">Revolt of 1857</a></td></tr>
+            <tr><th scope="row"><a href="/psc/#topic/driver/Economy">Economy</a></th><td>5</td><td><a href="/psc/#topic/driver/Economy/Agriculture%20%26%20Green%20Revolution">Agriculture &amp; Green Revolution</a>, <a href="/psc/#topic/driver/Economy/Planning%20%26%20Five%20Year%20Plans">Planning &amp; Five Year Plans</a>, <a href="/psc/#topic/driver/Economy/Economic%20Reforms">Economic Reforms</a></td></tr>
+            <tr><th scope="row"><a href="/psc/#topic/driver/Geography">Geography</a></th><td>5</td><td><a href="/psc/#topic/driver/Geography/Atmosphere%2C%20Winds%20%26%20Climate">Atmosphere, Winds &amp; Climate</a>, <a href="/psc/#topic/driver/Geography/Mountains%2C%20Plains%20%26%20Borders">Mountains, Plains &amp; Borders</a>, <a href="/psc/#topic/driver/Geography/Kerala%3A%20Farming%2C%20Industry%2C%20Energy%20%26%20Transport">Kerala: Farming, Industry, Energy &amp; Transport</a></td></tr>
+            <tr><th scope="row"><a href="/psc/#topic/driver/Arithmetic">Arithmetic</a></th><td>5</td><td><a href="/psc/#topic/driver/Arithmetic/Percentage">Percentage</a>, <a href="/psc/#topic/driver/Arithmetic/Numbers%20%26%20Basic%20Operations">Numbers &amp; Basic Operations</a>, <a href="/psc/#topic/driver/Arithmetic/Mensuration%20%26%20Geometry">Mensuration &amp; Geometry</a></td></tr>
+            <tr><th scope="row"><a href="/psc/#topic/driver/Mental%20Ability">Mental Ability</a></th><td>5</td><td><a href="/psc/#topic/driver/Mental%20Ability/Series">Series</a>, <a href="/psc/#topic/driver/Mental%20Ability/Clock">Clock</a>, <a href="/psc/#topic/driver/Mental%20Ability/Calendar">Calendar</a></td></tr>
+            <tr><th scope="row"><a href="/psc/#topic/driver/Current%20Affairs">Current Affairs</a></th><td>4</td><td><a href="/psc/#topic/driver/Current%20Affairs/Nobel%20Prize">Nobel Prize</a>, <a href="/psc/#topic/driver/Current%20Affairs/Science%2C%20Space%20%26%20Defence">Science, Space &amp; Defence</a></td></tr>
+            <tr><th scope="row"><a href="/psc/#topic/driver/Arts%2C%20Sports%2C%20Literature%20%26%20Culture">Arts, Sports, Literature &amp; Culture</a></th><td>4</td><td><a href="/psc/#topic/driver/Arts%2C%20Sports%2C%20Literature%20%26%20Culture/Authors%2C%20Works%20%26%20Pen%20Names">Authors, Works &amp; Pen Names</a>, <a href="/psc/#topic/driver/Arts%2C%20Sports%2C%20Literature%20%26%20Culture/Art%20Forms">Art Forms</a>, <a href="/psc/#topic/driver/Arts%2C%20Sports%2C%20Literature%20%26%20Culture/Institutions%2C%20Places%20%26%20People">Institutions, Places &amp; People</a></td></tr>
+            <tr><th scope="row"><a href="/psc/#topic/driver/Police%20%26%20Criminal%20Law">Police &amp; Criminal Law</a></th><td>4</td><td><a href="/psc/#topic/driver/Police%20%26%20Criminal%20Law/Bharatiya%20Nyaya%20Sanhita">Bharatiya Nyaya Sanhita</a>, <a href="/psc/#topic/driver/Police%20%26%20Criminal%20Law/Bharatiya%20Nagarik%20Suraksha%20Sanhita">Bharatiya Nagarik Suraksha Sanhita</a>, <a href="/psc/#topic/driver/Police%20%26%20Criminal%20Law/Kerala%20Police%20Act">Kerala Police Act</a></td></tr>
+            <tr><th scope="row"><a href="/psc/#topic/driver/Fire%20%26%20First%20Aid">Fire &amp; First Aid</a></th><td>4</td><td><a href="/psc/#topic/driver/Fire%20%26%20First%20Aid/First%20Aid">First Aid</a>, <a href="/psc/#topic/driver/Fire%20%26%20First%20Aid/Fire%20Safety">Fire Safety</a></td></tr>
+            <tr><th scope="row"><a href="/psc/#topic/driver/Kerala%3A%20Governance%20%26%20Welfare">Kerala: Governance &amp; Welfare</a></th><td>3</td><td><a href="/psc/#topic/driver/Kerala%3A%20Governance%20%26%20Welfare/Civil%20Service%20%26%20Government">Civil Service &amp; Government</a>, <a href="/psc/#topic/driver/Kerala%3A%20Governance%20%26%20Welfare/Welfare%20Schemes%20%26%20Social%20Security">Welfare Schemes &amp; Social Security</a>, <a href="/psc/#topic/driver/Kerala%3A%20Governance%20%26%20Welfare/Commissions%20%26%20Statutory%20Bodies">Commissions &amp; Statutory Bodies</a></td></tr>
+            <tr><th scope="row"><a href="/psc/#topic/driver/Physics">Physics</a></th><td>3</td><td><a href="/psc/#topic/driver/Physics/Heat">Heat</a>, <a href="/psc/#topic/driver/Physics/Light">Light</a></td></tr>
+            <tr><th scope="row"><a href="/psc/#topic/driver/Biology%20%26%20Public%20Health">Biology &amp; Public Health</a></th><td>3</td><td><a href="/psc/#topic/driver/Biology%20%26%20Public%20Health/Human%20Body">Human Body</a>, <a href="/psc/#topic/driver/Biology%20%26%20Public%20Health/Environment">Environment</a>, <a href="/psc/#topic/driver/Biology%20%26%20Public%20Health/Vitamins%2C%20Minerals%20%26%20Nutrition">Vitamins, Minerals &amp; Nutrition</a></td></tr>
+            <tr><th scope="row"><a href="/psc/#topic/driver/Excise%20Laws">Excise Laws</a></th><td>3</td><td><a href="/psc/#topic/driver/Excise%20Laws/Abkari%20Act%20%26%20Liquor%20Rules">Abkari Act &amp; Liquor Rules</a>, <a href="/psc/#topic/driver/Excise%20Laws/NDPS%20Act">NDPS Act</a>, <a href="/psc/#topic/driver/Excise%20Laws/Vimukthi%20%26%20Excise%20Department">Vimukthi &amp; Excise Department</a></td></tr>
+            <tr><th scope="row"><a href="/psc/#topic/driver/Chemistry">Chemistry</a></th><td>2</td><td><a href="/psc/#topic/driver/Chemistry/Atoms%20%26%20Molecules">Atoms &amp; Molecules</a>, <a href="/psc/#topic/driver/Chemistry/States%20of%20Matter%20%26%20Gas%20Laws">States of Matter &amp; Gas Laws</a>, <a href="/psc/#topic/driver/Chemistry/Acids%2C%20Bases%20%26%20pH">Acids, Bases &amp; pH</a></td></tr>
+            <tr><th scope="row"><a href="/psc/#topic/driver/Important%20Laws">Important Laws</a></th><td>2</td><td><a href="/psc/#topic/driver/Important%20Laws/Right%20to%20Information">Right to Information</a>, <a href="/psc/#topic/driver/Important%20Laws/IT%20Act%20%26%20Cyber%20Laws">IT Act &amp; Cyber Laws</a>, <a href="/psc/#topic/driver/Important%20Laws/Children%20%26%20POCSO">Children &amp; POCSO</a></td></tr>
+            <tr><th scope="row"><a href="/psc/#topic/driver/Prison%20Rules">Prison Rules</a></th><td>1</td><td>Mixed</td></tr>
+            <tr><th scope="row"><a href="/psc/#topic/driver/Psychology">Psychology</a></th><td>1</td><td>Mixed</td></tr>
           </tbody>
         </table>
 
@@ -364,6 +384,7 @@ footer { margin-top: 40px; padding-top: 12px; border-top: 1px solid var(--line);
           <li><a href="/psc/degree-prelims/">Degree Prelims</a></li>
           <li><a href="/psc/degree-mains/">Degree Mains</a></li>
           <li><a href="/psc/10th-level/">Other 10th-level posts</a></li>
+          <li><a href="/psc/general-knowledge/">General knowledge: office-holders, awards and sports</a></li>
         </ul>
       </main>
       <footer class="muted">

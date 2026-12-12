@@ -1798,7 +1798,7 @@
     {
       "id": "103-2025-OL-M-A-038",
       "number": 38,
-      "topic": "Science – Biology",
+      "topic": "Science – Biology (Nervous System)",
       "question_ml": "താഴെ പറയുന്നവയിൽ ഏതാണ് ഹൈപ്പോതലാമസിൻറെ പ്രവർത്തനമല്ലാത്തത്?",
       "question_en": "Which of the following is not a function of the hypothalamus?",
       "options": {
@@ -2030,7 +2030,7 @@
     {
       "id": "103-2025-OL-M-A-043",
       "number": 43,
-      "topic": "Science – Physics",
+      "topic": "Science – Physics (Modern Physics)",
       "question_ml": "ഫോട്ടോഇലക്ട്രിക് ഇഫക്റ്റിനെക്കുറിച്ച് താഴെ പറയുന്നവയിൽ ഏതാണ് ശരിയല്ലാത്തത്?",
       "question_en": "Which of the following statement is not correct about photoelectric effect?",
       "options": {
@@ -2071,7 +2071,7 @@
     {
       "id": "103-2025-OL-M-A-044",
       "number": 44,
-      "topic": "Science – Physics",
+      "topic": "Science – Physics (Gravitation)",
       "question_ml": "ഭൂമിയുടെ ഉപരിതലത്തിൽ നിന്ന് 100 കിലോഗ്രാം ഭാരമുള്ള ഒരു ബഹിരാകാശ പേടകം പുറന്തള്ളാൻ ആവശ്യമായ ഊർജ്ജം",
       "question_en": "Energy required to eject a 100 kg space craft from the earth surface is",
       "options": {
@@ -2109,7 +2109,7 @@
     {
       "id": "103-2025-OL-M-A-045",
       "number": 45,
-      "topic": "Science – Physics",
+      "topic": "Science – Physics (Force and Pressure)",
       "question_ml": "ഒരു ദ്രാവകത്തിൻറെ ഉപരിതല പിരിമുറുക്കം താപനിലയനുസരിച്ച് വ്യത്യാസപ്പെടുന്നു",
       "question_en": "The surface tension of a liquid varies with temperature as",
       "options": {
@@ -2197,7 +2197,7 @@
     {
       "id": "103-2025-OL-M-A-047",
       "number": 47,
-      "topic": "Science – Chemistry",
+      "topic": "Science – Chemistry (States of Matter)",
       "question_ml": "ഒരു ഖര വസ്തുവിനെ നേരിട്ട് അതിൻറെ വാതകാവസ്ഥയിലേക്ക് പരിവർത്തനം ചെയ്യുന്ന പ്രക്രിയയെ __________ എന്ന് അറിയപ്പെടുന്നു",
       "question_en": "The process of conversion of a solid directly to its gaseous state is known as",
       "options": {
@@ -2243,7 +2243,7 @@
     {
       "id": "103-2025-OL-M-A-048",
       "number": 48,
-      "topic": "Science – Chemistry",
+      "topic": "Science – Chemistry (Metals and Ores)",
       "question_ml": "പ്യൂട്ടർ എന്ന ലോഹസങ്കരത്തിൻറെ പ്രധാന ലോഹ ഘടകം",
       "question_en": "The major metal component of the alloy Pewter is",
       "options": {
@@ -2285,7 +2285,7 @@
     {
       "id": "103-2025-OL-M-A-049",
       "number": 49,
-      "topic": "Science – Chemistry",
+      "topic": "Science – Chemistry (Acids and Bases)",
       "question_ml": "താഴെപ്പറയുന്നവയിൽ ഏതാണ് ലൂയിസ് ആസിഡിന് ഉദാഹരണം?",
       "question_en": "Which among the following is an example for Lewis acid?",
       "options": {
@@ -2323,7 +2323,7 @@
     {
       "id": "103-2025-OL-M-A-050",
       "number": 50,
-      "topic": "Science – Chemistry",
+      "topic": "Science – Chemistry (Periodic Table)",
       "question_ml": "ആധുനിക ആവർത്തനപ്പട്ടികയിൽ അടുത്തിടെ ചേർത്ത നാല് മൂലകങ്ങളിൽ, ആറ്റോമിക് നമ്പർ 118 ഉള്ള അവസാന മൂലകം :",
       "question_en": "Among the four recently added elements to Modern Periodic table of elements, the last element with atomic number 118 is",
       "options": {

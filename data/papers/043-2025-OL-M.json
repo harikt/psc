@@ -1948,7 +1948,7 @@
     {
       "id": "043-2025-OL-M-A-045",
       "number": 45,
-      "topic": "Science – Physics",
+      "topic": "Science – Physics (Electromagnetic Waves)",
       "question_ml": "വൈദ്യുതകാന്തിക തരംഗ സ്പെക്ട്രത്തിലെ തന്നിരിക്കുന്ന അംഗങ്ങളെ അവയുടെ ഊർജ്ജത്തിൻറെ ആരോഹണക്രമത്തിലുള്ള ശരിയായ വിന്യാസം\nമൈക്രോവേവ് - 1, റേഡിയോ തരംഗങ്ങൾ - 2, ദൃശ്യതരംഗങ്ങൾ - 3, യുവി - 4, ഗാമ റേകൾ - 5, എക്സ്-റെകൾ - 6, ഐ ആർ - 7",
       "question_en": "The correct arrangement of the following members of electromagnetic spectrum in the ascending order of energy.\nMicrowave - 1, Radio wave - 2, Visible - 3, UV - 4, γ rays - 5, X-rays - 6, IR - 7",
       "options": {
@@ -2032,7 +2032,7 @@
     {
       "id": "043-2025-OL-M-A-047",
       "number": 47,
-      "topic": "Science – Physics",
+      "topic": "Science – Physics (Gravitation)",
       "question_ml": "താഴെ കൊടുത്തിരിക്കുന്ന ഇന്ത്യയിലെ ഏത് സ്ഥലത്തിലാണ് ഗുരുത്വാകർഷണം മൂലമുള്ള ത്വരണം ഏറ്റവും കൂടുതൽ ഉള്ളത്?",
       "question_en": "Which among the following places in India where the value of acceleration due to gravity is highest?",
       "options": {
@@ -2070,7 +2070,7 @@
     {
       "id": "043-2025-OL-M-A-048",
       "number": 48,
-      "topic": "Science – Chemistry",
+      "topic": "Science – Chemistry (Acids and Bases)",
       "question_ml": "ജലത്തിൽ നേർപ്പിച്ച 1×10^−7.2 മോളാർ ഹൈഡ്രോക്ലോറിക് ആസിഡിൻറെ pH എത്രയാണ്?",
       "question_en": "What is the pH of a 1×10^−7.2 Molar aqueous Hydrochloric Acid Solution?",
       "options": {
@@ -2116,7 +2116,7 @@
     {
       "id": "043-2025-OL-M-A-049",
       "number": 49,
-      "topic": "Science – Chemistry",
+      "topic": "Science – Chemistry (Atomic Structure)",
       "question_ml": "ഒരു മൂലകത്തിൻറെ ബാഹ്യ ഇലക്ട്രോണിൻറെ ക്വാണ്ടം നമ്പറുകൾ ചുവടെ തന്നിരിക്കുന്നു : n = 2, l = 0, m = 0, S=+1/2. ഈ മൂലകം ________ ആണ്.",
       "question_en": "The quantum numbers for the valence electron of an element are given below : n = 2, l = 0, m = 0, s = +1/2. The atom is _______",
       "options": {
@@ -2162,7 +2162,7 @@
     {
       "id": "043-2025-OL-M-A-050",
       "number": 50,
-      "topic": "Science – Chemistry",
+      "topic": "Science – Chemistry (Gas Laws)",
       "question_ml": "താഴെ തന്നിരിക്കുന്നവയിൽ ഏത് വാതകമാണ് ഉയർന്ന മർദ്ദത്തിലും 40°C താപനിലയിലും ദ്രവീകരിക്കാൻ പറ്റുന്നത്?",
       "question_en": "Which of the following gas can be liquified under high pressure and at 40°C?",
       "options": {
@@ -2200,7 +2200,7 @@
     {
       "id": "043-2025-OL-M-A-051",
       "number": 51,
-      "topic": "Science – Chemistry",
+      "topic": "Science – Chemistry (Metals and Ores)",
       "question_ml": "ഏത് ലോഹത്തിൻറെ ഓക്സിജൻ അടങ്ങിയ അയിര് ആണ് പൈറോളുസൈറ്റ്?",
       "question_en": "Pyrolusite is the oxide ore of _________ metal.",
       "options": {
@@ -2767,7 +2767,7 @@
     {
       "id": "043-2025-OL-M-A-063",
       "number": 63,
-      "topic": "Science & Technology – Artificial Intelligence",
+      "topic": "Current Affairs – Science & Technology: Artificial Intelligence",
       "question_ml": "ഏതാണ് OpenAI യുടെ ChatGPT-4 നെതിരെ മത്സരിക്കാനുള്ള ഏറ്റവും പുതിയ AI മോഡൽ Gemini 1.5 അടുത്തിടെ പ്രഖ്യാപിച്ച കമ്പനി",
       "question_en": "Which company recently announced its latest AI model, Gemini 1.5, aimed at competing with OpenAI's ChatGPT-4?",
       "options": {

@@ -121,6 +121,18 @@ summary { cursor: pointer; color: var(--accent); font-weight: 600; padding: 8px 
 
 .exams { display: flex; flex-wrap: wrap; gap: 8px 20px; }
 footer { margin-top: 40px; padding-top: 12px; border-top: 1px solid var(--line); }
+
+/* General knowledge page */
+.award { border-top: 1px solid var(--line); }
+.award[open] { padding-bottom: 16px; }
+.award summary { padding: 12px 0; }
+.award h3 { display: inline-block; vertical-align: top; width: calc(100% - 1.5em); color: var(--text); font-size: 1.05rem; margin: 0; }
+.award h3 .ml { display: block; font-size: 0.95rem; font-weight: 600; color: var(--muted); }
+.award table { table-layout: fixed; }
+.award th { width: 34%; font-weight: 600; }
+.award th .muted { font-weight: 400; }
+.award th, .award td { overflow-wrap: anywhere; }
+h2[id] { scroll-margin-top: 12px; }
 </style>
     <!-- Google Tag Manager (GTM-NH3LJZW7). Google Analytics is set up inside the GTM container. -->
     <script>
@@ -306,17 +318,18 @@ footer { margin-top: 40px; padding-top: 12px; border-top: 1px solid var(--line);
         <table>
           <thead><tr><th scope="col">Subject</th><th scope="col">Marks</th><th scope="col">Common topics</th></tr></thead>
           <tbody>
-            <tr><th scope="row"><a href="/psc/#topic/lgs/Maths%20%26%20Reasoning">Maths &amp; Reasoning</a></th><td>20</td><td><a href="/psc/#topic/lgs/Maths%20%26%20Reasoning/Fractions">Fractions</a>, <a href="/psc/#topic/lgs/Maths%20%26%20Reasoning/Number%20Series">Number Series</a>, <a href="/psc/#topic/lgs/Maths%20%26%20Reasoning/Odd%20One%20Out">Odd One Out</a></td></tr>
-            <tr><th scope="row"><a href="/psc/#topic/lgs/History">History</a></th><td>14</td><td><a href="/psc/#topic/lgs/History/Social%20Reformers">Social Reformers</a>, <a href="/psc/#topic/lgs/History/Social%20Reform">Social Reform</a>, <a href="/psc/#topic/lgs/History/Post-Independence">Post-Independence</a></td></tr>
-            <tr><th scope="row"><a href="/psc/#topic/lgs/Current%20Affairs">Current Affairs</a></th><td>14</td><td><a href="/psc/#topic/lgs/Current%20Affairs/Awards">Awards</a>, <a href="/psc/#topic/lgs/Current%20Affairs/Office%20Holders">Office Holders</a>, <a href="/psc/#topic/lgs/Current%20Affairs/Kerala">Kerala</a></td></tr>
-            <tr><th scope="row"><a href="/psc/#topic/lgs/Biology%20%26%20Health">Biology &amp; Health</a></th><td>14</td><td><a href="/psc/#topic/lgs/Biology%20%26%20Health/Diseases">Diseases</a>, <a href="/psc/#topic/lgs/Biology%20%26%20Health/Human%20Body">Human Body</a>, <a href="/psc/#topic/lgs/Biology%20%26%20Health/Health">Health</a></td></tr>
-            <tr><th scope="row"><a href="/psc/#topic/lgs/Kerala">Kerala</a></th><td>12</td><td><a href="/psc/#topic/lgs/Kerala/Government%20Schemes">Government Schemes</a>, <a href="/psc/#topic/lgs/Kerala/Health%20Schemes">Health Schemes</a>, <a href="/psc/#topic/lgs/Kerala/Welfare%20Schemes">Welfare Schemes</a></td></tr>
-            <tr><th scope="row"><a href="/psc/#topic/lgs/Geography">Geography</a></th><td>9</td><td><a href="/psc/#topic/lgs/Geography/Rivers">Rivers</a>, <a href="/psc/#topic/lgs/Geography/Agriculture">Agriculture</a>, <a href="/psc/#topic/lgs/Geography/Rivers%20of%20Kerala">Rivers of Kerala</a></td></tr>
-            <tr><th scope="row"><a href="/psc/#topic/lgs/Constitution%20%26%20Law">Constitution &amp; Law</a></th><td>6</td><td><a href="/psc/#topic/lgs/Constitution%20%26%20Law/Fundamental%20Rights">Fundamental Rights</a>, <a href="/psc/#topic/lgs/Constitution%20%26%20Law/Fundamental%20Duties">Fundamental Duties</a>, <a href="/psc/#topic/lgs/Constitution%20%26%20Law/Amendments">Amendments</a></td></tr>
-            <tr><th scope="row"><a href="/psc/#topic/lgs/Economy">Economy</a></th><td>3</td><td><a href="/psc/#topic/lgs/Economy/Five%20Year%20Plans">Five Year Plans</a>, <a href="/psc/#topic/lgs/Economy/Planning">Planning</a>, <a href="/psc/#topic/lgs/Economy/Banking">Banking</a></td></tr>
-            <tr><th scope="row"><a href="/psc/#topic/lgs/Chemistry">Chemistry</a></th><td>3</td><td>Mixed</td></tr>
-            <tr><th scope="row"><a href="/psc/#topic/lgs/Physics">Physics</a></th><td>3</td><td>Mixed</td></tr>
-            <tr><th scope="row"><a href="/psc/#topic/lgs/Science%20%26%20Technology">Science &amp; Technology</a></th><td>2</td><td><a href="/psc/#topic/lgs/Science%20%26%20Technology/Space">Space</a>, <a href="/psc/#topic/lgs/Science%20%26%20Technology/Scientists">Scientists</a></td></tr>
+            <tr><th scope="row"><a href="/psc/#topic/lgs/Biology%20%26%20Public%20Health">Biology &amp; Public Health</a></th><td>15</td><td><a href="/psc/#topic/lgs/Biology%20%26%20Public%20Health/Diseases">Diseases</a>, <a href="/psc/#topic/lgs/Biology%20%26%20Public%20Health/Human%20Body">Human Body</a>, <a href="/psc/#topic/lgs/Biology%20%26%20Public%20Health/Vitamins%2C%20Minerals%20%26%20Nutrition">Vitamins, Minerals &amp; Nutrition</a></td></tr>
+            <tr><th scope="row"><a href="/psc/#topic/lgs/History">History</a></th><td>14</td><td><a href="/psc/#topic/lgs/History/Kerala%3A%20Social%20Reform%20%26%20Renaissance">Kerala: Social Reform &amp; Renaissance</a>, <a href="/psc/#topic/lgs/History/Gandhian%20Era">Gandhian Era</a>, <a href="/psc/#topic/lgs/History/National%20Movement">National Movement</a></td></tr>
+            <tr><th scope="row"><a href="/psc/#topic/lgs/Geography">Geography</a></th><td>14</td><td><a href="/psc/#topic/lgs/Geography/Mountains%2C%20Plains%20%26%20Borders">Mountains, Plains &amp; Borders</a>, <a href="/psc/#topic/lgs/Geography/Kerala%3A%20Rivers%2C%20Lakes%20%26%20Dams">Kerala: Rivers, Lakes &amp; Dams</a>, <a href="/psc/#topic/lgs/Geography/Kerala%3A%20Land%2C%20Climate%20%26%20Districts">Kerala: Land, Climate &amp; Districts</a></td></tr>
+            <tr><th scope="row"><a href="/psc/#topic/lgs/Arithmetic">Arithmetic</a></th><td>14</td><td><a href="/psc/#topic/lgs/Arithmetic/Fractions%20%26%20Decimals">Fractions &amp; Decimals</a>, <a href="/psc/#topic/lgs/Arithmetic/Numbers%20%26%20Basic%20Operations">Numbers &amp; Basic Operations</a>, <a href="/psc/#topic/lgs/Arithmetic/Average">Average</a></td></tr>
+            <tr><th scope="row"><a href="/psc/#topic/lgs/Current%20Affairs">Current Affairs</a></th><td>12</td><td><a href="/psc/#topic/lgs/Current%20Affairs/Science%2C%20Space%20%26%20Defence">Science, Space &amp; Defence</a>, <a href="/psc/#topic/lgs/Current%20Affairs/People%20%26%20Office%20Holders">People &amp; Office Holders</a>, <a href="/psc/#topic/lgs/Current%20Affairs/Kerala">Kerala</a></td></tr>
+            <tr><th scope="row"><a href="/psc/#topic/lgs/Indian%20Constitution">Indian Constitution</a></th><td>6</td><td><a href="/psc/#topic/lgs/Indian%20Constitution/Fundamental%20Rights%20%26%20Writs">Fundamental Rights &amp; Writs</a>, <a href="/psc/#topic/lgs/Indian%20Constitution/Making%20of%20the%20Constitution">Making of the Constitution</a>, <a href="/psc/#topic/lgs/Indian%20Constitution/Amendments">Amendments</a></td></tr>
+            <tr><th scope="row"><a href="/psc/#topic/lgs/Mental%20Ability">Mental Ability</a></th><td>6</td><td><a href="/psc/#topic/lgs/Mental%20Ability/Series">Series</a>, <a href="/psc/#topic/lgs/Mental%20Ability/Odd%20One%20Out">Odd One Out</a>, <a href="/psc/#topic/lgs/Mental%20Ability/Ranking%20%26%20Position">Ranking &amp; Position</a></td></tr>
+            <tr><th scope="row"><a href="/psc/#topic/lgs/Arts%2C%20Sports%2C%20Literature%20%26%20Culture">Arts, Sports, Literature &amp; Culture</a></th><td>5</td><td><a href="/psc/#topic/lgs/Arts%2C%20Sports%2C%20Literature%20%26%20Culture/Olympics">Olympics</a>, <a href="/psc/#topic/lgs/Arts%2C%20Sports%2C%20Literature%20%26%20Culture/Sports%20Awards%2C%20Players%20%26%20Terms">Sports Awards, Players &amp; Terms</a>, <a href="/psc/#topic/lgs/Arts%2C%20Sports%2C%20Literature%20%26%20Culture/Football">Football</a></td></tr>
+            <tr><th scope="row"><a href="/psc/#topic/lgs/Kerala%3A%20Governance%20%26%20Welfare">Kerala: Governance &amp; Welfare</a></th><td>4</td><td><a href="/psc/#topic/lgs/Kerala%3A%20Governance%20%26%20Welfare/Welfare%20Schemes%20%26%20Social%20Security">Welfare Schemes &amp; Social Security</a>, <a href="/psc/#topic/lgs/Kerala%3A%20Governance%20%26%20Welfare/Local%20Self-Government%20%26%20Kudumbashree">Local Self-Government &amp; Kudumbashree</a>, <a href="/psc/#topic/lgs/Kerala%3A%20Governance%20%26%20Welfare/Kerala%20Basics%20%26%20Firsts">Kerala Basics &amp; Firsts</a></td></tr>
+            <tr><th scope="row"><a href="/psc/#topic/lgs/Physics">Physics</a></th><td>4</td><td><a href="/psc/#topic/lgs/Physics/Light">Light</a>, <a href="/psc/#topic/lgs/Physics/Space%20%26%20ISRO">Space &amp; ISRO</a>, <a href="/psc/#topic/lgs/Physics/Units%20%26%20Measurement">Units &amp; Measurement</a></td></tr>
+            <tr><th scope="row"><a href="/psc/#topic/lgs/Economy">Economy</a></th><td>3</td><td><a href="/psc/#topic/lgs/Economy/Planning%20%26%20Five%20Year%20Plans">Planning &amp; Five Year Plans</a>, <a href="/psc/#topic/lgs/Economy/Industry%2C%20Minerals%20%26%20Trade">Industry, Minerals &amp; Trade</a>, <a href="/psc/#topic/lgs/Economy/National%20Income%20%26%20Basic%20Ideas">National Income &amp; Basic Ideas</a></td></tr>
+            <tr><th scope="row"><a href="/psc/#topic/lgs/Chemistry">Chemistry</a></th><td>3</td><td><a href="/psc/#topic/lgs/Chemistry/Metals%2C%20Ores%20%26%20Alloys">Metals, Ores &amp; Alloys</a>, <a href="/psc/#topic/lgs/Chemistry/Hydrogen%2C%20Oxygen%20%26%20Other%20Gases">Hydrogen, Oxygen &amp; Other Gases</a>, <a href="/psc/#topic/lgs/Chemistry/Everyday%20%26%20Carbon%20Chemistry">Everyday &amp; Carbon Chemistry</a></td></tr>
           </tbody>
         </table>
 
@@ -446,6 +459,7 @@ footer { margin-top: 40px; padding-top: 12px; border-top: 1px solid var(--line);
           <li><a href="/psc/degree-prelims/">Degree Prelims</a></li>
           <li><a href="/psc/degree-mains/">Degree Mains</a></li>
           <li><a href="/psc/10th-level/">Other 10th-level posts</a></li>
+          <li><a href="/psc/general-knowledge/">General knowledge: office-holders, awards and sports</a></li>
         </ul>
       </main>
       <footer class="muted">

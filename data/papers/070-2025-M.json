@@ -1702,7 +1702,7 @@
     {
       "id": "070-2025-M-A-050",
       "number": 50,
-      "topic": "Current Affairs – Awards",
+      "topic": "Current Affairs – Literary Awards",
       "question_ml": "2024 ലെ മാതൃഭൂമി സാഹിത്യ പുരസ്കാരം ലഭിച്ചത്",
       "options": {
         "A": "അശോകൻ ചരുവിൽ",
@@ -1798,7 +1798,7 @@
     {
       "id": "070-2025-M-A-053",
       "number": 53,
-      "topic": "Science – Biology",
+      "topic": "Science – Biology (Diseases)",
       "question_ml": "കരിമ്പൻ എന്നത് ഏത് വിഭാഗത്തിൽപ്പെടുന്നു?",
       "options": {
         "A": "ബാക്ടീരിയ",
@@ -2018,7 +2018,7 @@
     {
       "id": "070-2025-M-A-060",
       "number": 60,
-      "topic": "Science – Physics",
+      "topic": "Science – Physics (Light)",
       "question_ml": "കോൺവെക്സ് ദർപ്പണവുമായി ബന്ധപ്പെട്ട് താഴെ തന്നിരിക്കുന്ന പ്രസ്താവനകളിൽ ശരിയായത് തിരഞ്ഞെടുക്കുക.",
       "statements": [
         "i) പ്രതിപതനതലം അകത്തോട്ട് കുഴിഞ്ഞ ഗോളീയദർപ്പണങ്ങളാണ് ഇവ.",
@@ -2083,7 +2083,7 @@
     {
       "id": "070-2025-M-A-062",
       "number": 62,
-      "topic": "Science – Chemistry",
+      "topic": "Science – Chemistry (Metals and Ores)",
       "question_ml": "താഴെപ്പറയുന്ന പദാർത്ഥങ്ങളിൽ ഏതിൽനിന്നാണ് വളരെ എളുപ്പത്തിലും വേഗത്തിലും ചെലവ് കുറഞ്ഞ രീതിയിലും സിങ്ക് വേർതിരിച്ചെടുക്കാൻ കഴിയുന്നത്",
       "options": {
         "A": "ബോക്സൈറ്റ്",
@@ -2114,7 +2114,7 @@
     {
       "id": "070-2025-M-A-063",
       "number": 63,
-      "topic": "Science – Chemistry",
+      "topic": "Science – Chemistry (Hydrogen, Oxygen and Other Gases)",
       "question_ml": "താഴെ തന്നിരിക്കുന്ന പ്രസ്താവനകൾ ഏത് മൂലകത്തെ സൂചിപ്പിക്കുന്നു",
       "statements": [
         "i) ന്യൂട്രോൺ കാണപ്പെടുന്നില്ല",
@@ -2150,7 +2150,7 @@
     {
       "id": "070-2025-M-A-064",
       "number": 64,
-      "topic": "Science – Physics",
+      "topic": "Science – Physics (Heat)",
       "question_ml": "താപപ്രേഷണവുമായി ബന്ധപ്പെട്ട് താഴെ തന്നിരിക്കുന്ന പ്രസ്താവനകളിൽ ശരിയായത് തിരഞ്ഞെടുക്കുക.",
       "statements": [
         "i) തന്മാത്രകളുടെ യഥാർത്ഥ സ്ഥാനമാറ്റം മുഖേന താപം പ്രേഷണം ചെയ്യപ്പെടുന്നു",
@@ -2182,7 +2182,7 @@
     {
       "id": "070-2025-M-A-065",
       "number": 65,
-      "topic": "Current Affairs – Nobel Prize",
+      "topic": "Current Affairs – Nobel Prize (Chemistry)",
       "question_ml": "2023 ലെ രസതന്ത്ര നൊബേൽ സമ്മാനം ലഭിച്ചത് എന്തിന്റെ കണ്ടുപിടുത്തത്തിനാണ്?",
       "options": {
         "A": "കോവിഡ് വാക്സിൻ",
@@ -2663,7 +2663,7 @@
     {
       "id": "070-2025-M-A-080",
       "number": 80,
-      "topic": "Current Affairs – Awards",
+      "topic": "Current Affairs – Kerala Awards",
       "question_ml": "2023 ൽ കേരളത്തിലെ ആരോഗ്യ മേഖലയിലെ നൂതന സാങ്കേതിക വിദ്യകൾക്കുള്ള ഡിജിറ്റൽ ട്രാൻസ്ഫോർമേഷൻ അവാർഡ് ലഭിച്ചത് ഏത് ആരോഗ്യ പദ്ധതിക്കാണ്?",
       "options": {
         "A": "ആശാധാര",

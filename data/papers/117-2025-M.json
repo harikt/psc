@@ -1592,7 +1592,7 @@
     {
       "id": "117-2025-M-A-050",
       "number": 50,
-      "topic": "Current Affairs – Awards",
+      "topic": "Current Affairs – Film Awards",
       "question_ml": "ചലച്ചിത്ര രംഗത്തെ സമഗ്ര സംഭാവനയ്ക്കുള്ള പരമോന്നത പുരസ്കാരം ജെ.സി. ഡാനിയേൽ അവാർഡിന്റെ 2025 ലെ ജേതാവാര്?",
       "options": {
         "A": "ശ്യാമപ്രസാദ്",
@@ -1924,7 +1924,7 @@
     {
       "id": "117-2025-M-A-060",
       "number": 60,
-      "topic": "Science – Chemistry",
+      "topic": "Science – Chemistry (Atomic Structure)",
       "question_ml": "ഏതൊരു ആറ്റത്തിന്റെയും ബാഹ്യ ഓർബിറ്റിൽ ഉൾക്കൊള്ളാവുന്ന പരമാവധി ഇലക്ട്രോണുകളുടെ എണ്ണം എത്ര?",
       "options": {
         "A": "2",
@@ -1955,7 +1955,7 @@
     {
       "id": "117-2025-M-A-061",
       "number": 61,
-      "topic": "Science – Chemistry",
+      "topic": "Science – Chemistry (Metals and Ores)",
       "question_ml": "തന്നിരിക്കുന്ന സംയുക്തങ്ങളിൽ അലുമിനിയത്തിന്റെ ധാതു ഏത്?",
       "options": {
         "A": "കലാമിൻ",
@@ -1990,7 +1990,7 @@
     {
       "id": "117-2025-M-A-062",
       "number": 62,
-      "topic": "Science – Physics",
+      "topic": "Science – Physics (Units and Measurement)",
       "question_ml": "1 കലോറി = ______ J",
       "options": {
         "A": "42",
@@ -2017,7 +2017,7 @@
     {
       "id": "117-2025-M-A-063",
       "number": 63,
-      "topic": "Science – Physics",
+      "topic": "Science – Physics (Sound)",
       "question_ml": "പാമ്പ് ഇരപിടിക്കാൻ ______ ലൂടെയുള്ള ശബ്ദപ്രേഷണം പ്രയോജനപ്പെടുത്തുന്നു.",
       "options": {
         "A": "തറയിലൂടെ",
@@ -2048,7 +2048,7 @@
     {
       "id": "117-2025-M-A-064",
       "number": 64,
-      "topic": "Science – Physics",
+      "topic": "Science – Physics (Units and Measurement)",
       "question_ml": "മാസിന്റെ അടിസ്ഥാന യൂണിറ്റ് ഏതാണ്?",
       "options": {
         "A": "mm",
@@ -2079,7 +2079,7 @@
     {
       "id": "117-2025-M-A-065",
       "number": 65,
-      "topic": "Science & Technology – Space",
+      "topic": "Current Affairs – Space",
       "question_ml": "ശുക്രനിൽ പര്യവേഷണങ്ങൾ നടത്തുന്നതിനായി ISRO തയ്യാറാക്കുന്ന ദൗത്യത്തിന്റെ പേര് എന്ത്?",
       "options": {
         "A": "വെനീറ 1",
@@ -2110,7 +2110,7 @@
     {
       "id": "117-2025-M-A-066",
       "number": 66,
-      "topic": "Current Affairs – Nobel Prize",
+      "topic": "Current Affairs – Nobel Prize (Chemistry)",
       "question_ml": "താഴെ തന്നിട്ടുള്ളവയിൽ 2024 ൽ രസതന്ത്രം വിഭാഗം നോബൽ അവാർഡുമായി ബന്ധമില്ലാത്ത വ്യക്തി ആര്?",
       "options": {
         "A": "ജോൺ ജംപർ",

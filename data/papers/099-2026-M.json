@@ -947,7 +947,7 @@
     {
       "id": "099-2026-M-A-028",
       "number": 28,
-      "topic": "Science – Chemistry",
+      "topic": "Science – Chemistry (Electrochemistry)",
       "question_ml": "കൃത്രിമ പേസ്മേക്കറുകളിൽ സാധാരണയായി ഊർജ്ജ സ്രോതസായി ഉപയോഗിക്കുന്ന ബാറ്ററി ഏതാണ്?",
       "options": {
         "A": "സിങ്ക് - കാർബൺ ബാറ്ററി",
@@ -982,7 +982,7 @@
     {
       "id": "099-2026-M-A-029",
       "number": 29,
-      "topic": "Science – Biology",
+      "topic": "Science – Biology (Biochemistry)",
       "question_ml": "ജന്തുലോകത്തിൽ ഏറ്റവും കൂടുതൽ കാണപ്പെടുന്ന പ്രോട്ടീൻ ഏത്?",
       "options": {
         "A": "കൊളാജൻ",
@@ -1020,7 +1020,7 @@
     {
       "id": "099-2026-M-A-030",
       "number": 30,
-      "topic": "Science – Biology",
+      "topic": "Science – Biology (Immunity)",
       "question_ml": "അമ്മയുടെ മുലപ്പാലിലൂടെ പ്രത്യേകിച്ച് കൊളസ്ട്രത്തിലൂടെ കുഞ്ഞിന് ലഭിക്കുന്ന ആന്റിബോഡി ഏതാണ്?",
       "options": {
         "A": "Ig A ആന്റിബോഡി",
@@ -1058,7 +1058,7 @@
     {
       "id": "099-2026-M-A-031",
       "number": 31,
-      "topic": "Science – Physics",
+      "topic": "Science – Physics (Light)",
       "question_ml": "ശൂന്യതയിൽ (Vacuum) ഒരു കോൺകേവ് ദർപ്പണത്തിന്റെ ഫോക്കസ് ദൂരം 2m ആണ്.അപവർത്തനാങ്കം (Refractive index) 2.759 ഉള്ള ഒരു മാധ്യമത്തിൽ ഉപയോഗിക്കുമ്പോൾ ഇതിന്റെ ഫോക്കസ് ദൂരം എത്രയാണ്?",
       "options": {
         "A": "2m",
@@ -1088,7 +1088,7 @@
     {
       "id": "099-2026-M-A-032",
       "number": 32,
-      "topic": "Science – Physics",
+      "topic": "Science – Physics (Motion)",
       "question_ml": "രണ്ട് വസ്തുക്കൾ ഒരേ പ്രാരംഭപ്രവേഗത്തിൽ( (Initial velocity) പ്രൊജക്ട് ചെയ്യുമ്പോൾ അവയ്ക്ക് ഒരേ ഹൊറിസോണ്ടൽ റേഞ്ച് (Horizontal range) ലഭിക്കുന്നു.എങ്കിൽ അവ പ്രൊജക്ട് ചെയ്ത കോണുകൾ ഏതെല്ലാം?",
       "options": {
         "A": "20˚ & 60˚",
@@ -1153,7 +1153,7 @@
     {
       "id": "099-2026-M-A-034",
       "number": 34,
-      "topic": "Science – Chemistry",
+      "topic": "Science – Chemistry (Periodic Table)",
       "question_ml": "ആവർത്തന പട്ടികയിലെ ഒരു ഗ്രൂപ്പിൽ മുകളിൽ നിന്നും താഴേക്കു വരുന്തോറും അയോണീകരണ എൻഥാൽപി കുറയുവാൻ കാരണം എന്താണ്?",
       "statements": [
         "(i) ന്യൂക്ലിയർ ചാർജ് കുറയുന്നു",
@@ -1224,7 +1224,7 @@
     {
       "id": "099-2026-M-A-036",
       "number": 36,
-      "topic": "Science & Technology – Nobel Prize",
+      "topic": "Current Affairs – Nobel Prize (Chemistry)",
       "question_ml": "2025 - ലെ രസതന്ത്രത്തിനുള്ള നോബൽ സമ്മാനം ഏത് ഗവേഷണ വിഷയവുമായി ബന്ധപെട്ടിരിക്കുന്നു?",
       "options": {
         "A": "പ്രോട്ടീൻ ഘടന",
@@ -1363,7 +1363,7 @@
     {
       "id": "099-2026-M-A-040",
       "number": 40,
-      "topic": "Current Affairs – Awards",
+      "topic": "Current Affairs – Literary Awards",
       "question_ml": "2026 ലെ 50-ാമത് ‘വയലാർ’ സാഹിത്യ അവാർഡ് നേടിയതാര്?",
       "options": {
         "A": "അശോകൻ ചരുവിൽ",

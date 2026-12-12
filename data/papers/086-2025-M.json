@@ -1079,7 +1079,7 @@
     {
       "id": "086-2025-M-A-031",
       "number": 31,
-      "topic": "Science & Technology – Space",
+      "topic": "Current Affairs – Space",
       "question_ml": "ISRO യുടെ പ്രഥമ സൗരദൗത്യമായ ആദിത്യ എൽ 1 നെ കുറിച്ച് താഴെ കൊടുത്ത പ്രസ്താവനകളിൽ ശരിയല്ലാത്തവ ഏതാണ്?",
       "statements": [
         "(1) ആദിത്യ എൽ 1 ദൗത്യത്തിന്റെ പ്രൊജക്ട് ഡയറക്ടർ നിഗർ ഷാജിയാണ്.",
@@ -1214,7 +1214,7 @@
     {
       "id": "086-2025-M-A-035",
       "number": 35,
-      "topic": "Current Affairs – Nobel Prize",
+      "topic": "Current Affairs – Nobel Prize (Chemistry)",
       "question_ml": "2024-ലെ രസതന്ത്രത്തിനുള്ള നോബൽ സമ്മാനം ലഭിച്ചത് താഴെ പറയുന്നവരിൽ ആർക്കാണ്?",
       "options": {
         "A": "ഡേവിഡ് ബേക്കർ",

@@ -906,7 +906,7 @@
     {
       "id": "109-2025-M-A-020",
       "number": 20,
-      "topic": "Science – Biology",
+      "topic": "Science – Biology (Human Body)",
       "question_ml": "താഴെ ഹൃദയപേശി കോശങ്ങളുടെ ഗുണവിശേഷതകൾ നൽകിയിരിക്കുന്നു :",
       "question_en": "Properties of cardiac muscle cells given below:",
       "statements": [
@@ -2949,7 +2949,7 @@
     {
       "id": "109-2025-M-A-071",
       "number": 71,
-      "topic": "Science – Psychology",
+      "topic": "Science – Psychology (Personality)",
       "question_ml": "ഏത് നവ-ഫ്രോയിഡിയനാണ് സാമൂഹിക ഘടകങ്ങൾക്ക് പ്രാധാന്യം നൽകുകയും ലൈംഗിക പ്രേരണകളിലുള്ള ഫ്രോയിഡിന്റെ ശ്രദ്ധ കുറയ്ക്കുകയും ചെയ്തത്?",
       "question_en": "Which Neo-Freudian emphasized social factors and minimized Freud's focus on sexual drives?",
       "options": {
@@ -2994,7 +2994,7 @@
     {
       "id": "109-2025-M-A-072",
       "number": 72,
-      "topic": "Science – Psychology",
+      "topic": "Science – Psychology (Memory and Perception)",
       "question_ml": "ഗസ്റ്റാൾട്ട് മനഃശാസ്ത്രജ്ഞർ പൈ പ്രതിഭാസത്തെ പഠിച്ചുകൊണ്ട് ഇത് വിശദീകരിക്കുന്നു :",
       "question_en": "Gestalt psychologists studied the phi phenomenon to illustrate that :",
       "options": {
@@ -3032,7 +3032,7 @@
     {
       "id": "109-2025-M-A-073",
       "number": 73,
-      "topic": "Science – Psychology",
+      "topic": "Science – Psychology (Memory and Perception)",
       "question_ml": "പ്രകടനം കുറയുമ്പോൾ ടാസ്ക്-സ്വിച്ചിംഗ് ചെലവുകൾ സംഭവിക്കുന്നു കാരണം :",
       "question_en": "Task-switching costs occur when performance declines due to :",
       "options": {
@@ -3070,7 +3070,7 @@
     {
       "id": "109-2025-M-A-074",
       "number": 74,
-      "topic": "Science – Psychology",
+      "topic": "Science – Psychology (Memory and Perception)",
       "question_ml": "പ്രോസസ്സിംഗ് സിദ്ധാന്തത്തിന്റെ തലങ്ങൾ വാദിക്കുന്നത് മെമ്മറി നിലനിർത്തൽ ഇവയെ ആശ്രയിച്ചിരിക്കുന്നു :",
       "question_en": "The levels of processing theory argues that memory retention depends on :",
       "options": {
@@ -3104,7 +3104,7 @@
     {
       "id": "109-2025-M-A-075",
       "number": 75,
-      "topic": "Science – Psychology",
+      "topic": "Science – Psychology (Intelligence)",
       "question_ml": "ഫ്ലിൻ പ്രഭാവം എന്താണ്?",
       "question_en": "What is the Flynn effect?",
       "options": {
@@ -3142,7 +3142,7 @@
     {
       "id": "109-2025-M-A-076",
       "number": 76,
-      "topic": "Science – Psychology",
+      "topic": "Science – Psychology (Social Behaviour)",
       "question_ml": "ഒരു സാമൂഹിക പരിപാടിയിൽ, ഒരു വ്യക്തി അറിയാതെ തന്നെ മറ്റുള്ളവരുടെ പുഞ്ചിരിയും ചിരിയും പ്രതിഫലിപ്പിക്കുന്നു, ഇത് പങ്കിട്ട പോസിറ്റീവ് വികാരങ്ങളിലേക്ക് നയിക്കുന്നു. ഇതിന് ഒരു ഉദാഹരണമാണ് :",
       "question_en": "During a social event, a person unconsciously mirrors the smiles and laughter of others, leading to shared positive emotions. This is an example of :",
       "options": {
@@ -3188,7 +3188,7 @@
     {
       "id": "109-2025-M-A-077",
       "number": 77,
-      "topic": "Science – Psychology",
+      "topic": "Science – Psychology (Stress and Mental Health)",
       "question_ml": "ഒരു വ്യക്തിക്ക് തീവ്രമായ ഭയവും പറക്കൽ ഒഴിവാക്കലും അനുഭവപ്പെടുന്നു, ഇത് അവരുടെ യാത്ര ആവശ്യമായ ജോലിയെ തടസ്സപ്പെടുത്തുന്നു. അവരുടെ തെറാപ്പിസ്റ്റ് അവരെ സഹായിക്കാൻ സിസ്റ്റമാറ്റിക് ഡിസെൻസിറ്റൈസേഷൻ ഉപയോഗിക്കുന്നു. ഈ ചികിത്സ എങ്ങനെയാണ് പ്രവർത്തിക്കുന്നത്?",
       "question_en": "A person experiences intense fear and avoidance of flying, which disrupts their job requiring travel. Their therapist uses systematic desensitization to help them. How does this treatment work?",
       "options": {
@@ -3226,7 +3226,7 @@
     {
       "id": "109-2025-M-A-078",
       "number": 78,
-      "topic": "Science – Psychology",
+      "topic": "Science – Psychology (Social Behaviour)",
       "question_ml": "ഒരു പ്രത്യേക പശ്ചാത്തലത്തിലുള്ള വിദ്യാർത്ഥികൾ മോശം പ്രകടനം കാഴ്ചവയ്ക്കുമെന്ന് ഒരു അധ്യാപകൻ അനുമാനിക്കുകയും തൽഫലമായി അവർക്ക് കുറഞ്ഞ ശ്രദ്ധ നൽകുകയും ചെയ്യുന്നു, ഇത് മോശം പ്രകടനത്തിലേക്ക് നയിക്കുന്നു, ഇതിന് ഒരു ഉദാഹരണം :",
       "question_en": "A teacher assumes students from a certain background will perform poorly and consequently gives them less attention, which leads to poorer performance this an example of",
       "options": {
@@ -3272,7 +3272,7 @@
     {
       "id": "109-2025-M-A-079",
       "number": 79,
-      "topic": "Science – Psychology",
+      "topic": "Science – Psychology (Development)",
       "question_ml": "മധ്യവയസ്സിൽ, മറ്റുള്ളവർക്ക് സംഭാവന നൽകാതെ വ്യക്തിപരമായ വിജയത്തിൽ മാത്രം ശ്രദ്ധ കേന്ദ്രീകരിക്കുന്ന ഒരു വ്യക്തിക്ക് ഇവ അനുഭവപ്പെടാൻ സാധ്യതയുണ്ട് :",
       "question_en": "During middle adulthood, a person who focuses only on personal success without Contributing to others is likely to experience :",
       "options": {
@@ -3317,7 +3317,7 @@
     {
       "id": "109-2025-M-A-080",
       "number": 80,
-      "topic": "Science – Psychology",
+      "topic": "Science – Psychology (Development)",
       "question_ml": "പാരമ്പര്യാനന്തര തലത്തിൽ, ധാർമ്മിക ന്യായവാദം പ്രചോദിപ്പിക്കുന്നത് ഇവയാണ് :",
       "question_en": "In the postconventional level, moral reasoning is motivated by :",
       "options": {

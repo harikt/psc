@@ -1608,7 +1608,7 @@
     {
       "id": "125-2025-M-A-046",
       "number": 46,
-      "topic": "Science – Physics",
+      "topic": "Science – Physics (Work and Energy)",
       "question_ml": "ഒരു വസ്തുവിൽ 10 N ബലം അഞ്ചു സെക്കന്റു നേരത്തേക്ക് അനുഭവപ്പെടുന്നു. വസ്തു സഞ്ചരിച്ച ദൂരം 4 മീറ്റർ ആണെങ്കിൽ ചിലവഴിക്കപ്പെട്ട പവർ എത്ര ?",
       "options": {
         "A": "8 W",
@@ -1700,7 +1700,7 @@
     {
       "id": "125-2025-M-A-049",
       "number": 49,
-      "topic": "Science – Physics",
+      "topic": "Science – Physics (Heat)",
       "question_ml": "സർജിക്കൽ ഉപകരണങ്ങൾ ഓട്ടോക്ലേവ് ഉപയോഗിച്ച് അണു നശീകരണം നടത്തുമ്പോൾ സംഭവിക്കുന്നത്",
       "statements": [
         "1. ജലത്തിന്റെ തിളനില കൂടുന്നു.",
@@ -1798,7 +1798,7 @@
     {
       "id": "125-2025-M-A-052",
       "number": 52,
-      "topic": "Current Affairs – Awards",
+      "topic": "Current Affairs – Literary Awards",
       "question_ml": "2024-ലെ കേരള സാഹിത്യ അക്കാദമി പുരസ്കാരം ലഭിച്ച കൃതികൾ ഏതെല്ലാം ?",
       "statements": [
         "1. ആനോ",
@@ -2179,7 +2179,7 @@
     {
       "id": "125-2025-M-A-063",
       "number": 63,
-      "topic": "Current Affairs – Awards",
+      "topic": "Current Affairs – Film Awards",
       "question_ml": "71-ാമത് ദേശീയ ചലച്ചിത്ര അവാർഡുകളിൽ മികച്ച മലയാള ചിത്രത്തിനുള്ള അവാർഡ് ലഭിച്ചത്",
       "options": {
         "A": "നൻപകൽ നേരത്ത് മയക്കം",

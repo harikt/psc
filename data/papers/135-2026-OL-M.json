@@ -885,7 +885,7 @@
     {
       "id": "135-2026-OL-M-A-024",
       "number": 24,
-      "topic": "Science – Biology",
+      "topic": "Science – Biology (Nutrition)",
       "question_ml": "താരതമ്യേന വലിയ അളവിൽ മനുഷ്യശരീരത്തിന് ആവശ്യമായ ധാതുക്കളാണ് മാക്രോമിനറലുകൾ. താഴെ തന്നിരിക്കുന്നവയിൽ മാക്രോമിനറലുകൾ ഏതൊക്കെ?",
       "statements": [
         "(i) സോഡിയം",
@@ -926,7 +926,7 @@
     {
       "id": "135-2026-OL-M-A-025",
       "number": 25,
-      "topic": "Science – Biology",
+      "topic": "Science – Biology (Hormones)",
       "question_ml": "പാൻക്രിയാസ് ഗ്രന്ഥി ഉത്പാദിപ്പിക്കുന്ന ഒരു ഹോർമോണായ ഗ്ലൂക്കഗോണിൻറെ ധർമ്മങ്ങളാണ് ചുവടെ തന്നിരിക്കുന്നത്. ഇതിൽ തെറ്റായ പ്രസ്താവന ഏത്?",
       "options": {
         "A": "രക്തത്തിൽ ഗ്ലൂക്കോസിൻറെ അളവ് കൂട്ടുന്നു",
@@ -1075,7 +1075,7 @@
     {
       "id": "135-2026-OL-M-A-029",
       "number": 29,
-      "topic": "Science – Physics",
+      "topic": "Science – Physics (Motion)",
       "question_ml": "പ്രൊജക്ടൈൽ ചലനത്തിൽ വസ്തു പരമാവധി ഉയരത്തിൽ എത്തുമ്പോൾ പ്രവേഗത്തിനും ത്വരണത്തിനും ഇടയിലുള്ള കോൺ എത്ര ഡിഗ്രി ആയിരിക്കും?",
       "options": {
         "A": "0°",
@@ -1106,7 +1106,7 @@
     {
       "id": "135-2026-OL-M-A-030",
       "number": 30,
-      "topic": "Science – Physics",
+      "topic": "Science – Physics (Force and Pressure)",
       "question_ml": "ഹൈഡ്രോളിക് ലിഫ്റ്റിൻറെ പ്രവർത്തനം ഏത് നിയമം അനുസരിച്ചാണ്?",
       "options": {
         "A": "പാസ്കൽ നിയമം",
@@ -1145,7 +1145,7 @@
     {
       "id": "135-2026-OL-M-A-031",
       "number": 31,
-      "topic": "Science – Physics",
+      "topic": "Science – Physics (Units and Measurement)",
       "question_ml": "പ്രകാശ തീവ്രതയുടെ യൂണിറ്റ് എന്താണ്?",
       "options": {
         "A": "വാട്ട്",
@@ -1219,7 +1219,7 @@
     {
       "id": "135-2026-OL-M-A-033",
       "number": 33,
-      "topic": "Science – Chemistry",
+      "topic": "Science – Chemistry (Gas Laws)",
       "question_ml": "വെയിലത്തിരിക്കുന്ന ബലൂൺ വികസിച്ച് പൊട്ടിപ്പോകുന്നു. ഇതുമായി ബന്ധപ്പെട്ട വാതക നിയമം ഏതാണ്?",
       "options": {
         "A": "ചാൾസ് നിയമം",
@@ -1254,7 +1254,7 @@
     {
       "id": "135-2026-OL-M-A-034",
       "number": 34,
-      "topic": "Science – Chemistry",
+      "topic": "Science – Chemistry (Acids and Bases)",
       "question_ml": "അക്വാറീജിയയെ കുറിച്ച് താഴെ പറയുന്ന പ്രസ്താവനകളിൽ ശരിയായവ ഏതെല്ലാം?",
       "statements": [
         "(i) അക്വാറീജിയ ഗാഢഹൈഡ്രോക്ലോറിക് ആസിഡിൻറെയും ഗാഢനൈട്രിക് ആസിഡിൻറെയും മിശ്രിതമാണ്",
@@ -1291,7 +1291,7 @@
     {
       "id": "135-2026-OL-M-A-035",
       "number": 35,
-      "topic": "Science – Chemistry",
+      "topic": "Science – Chemistry (Atomic Structure)",
       "question_ml": "ഒരേ എണ്ണം പ്രോട്ടോണുകളും ഇലക്ട്രോണുകളും ഉള്ളതും എന്നാൽ വ്യത്യസ്തമായ ന്യൂട്രോണുകൾ ഉള്ളതുമായ മൂലകങ്ങളെ എന്ത് വിളിക്കുന്നു?",
       "options": {
         "A": "ഐസോമെറുകൾ",

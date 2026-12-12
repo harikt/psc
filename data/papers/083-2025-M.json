@@ -1730,7 +1730,7 @@
     {
       "id": "083-2025-M-A-038",
       "number": 38,
-      "topic": "Science – Physics",
+      "topic": "Science – Physics (Units and Measurement)",
       "question_ml": "ഒരു ചതുരത്തിന്റെ ഓരോ വശവും 1.1 മീറ്ററായി അളക്കുന്നു. ഉചിതമായ പ്രധാന കണക്കുകളിൽ ചതുരത്തിന്റെ വിസ്തീർണ്ണം എന്താണ് ?",
       "question_en": "Each side of a square is measured to be 1.1 m. What is the area of the square in appropriate significant figures ?",
       "options": {
@@ -1772,7 +1772,7 @@
     {
       "id": "083-2025-M-A-039",
       "number": 39,
-      "topic": "Science – Physics",
+      "topic": "Science – Physics (Motion)",
       "question_ml": "ശരിയായ പ്രസ്താവന(കൾ) തിരഞ്ഞെടുക്കുക.",
       "question_en": "Choose the correct statement(s) :",
       "statements": [
@@ -1822,7 +1822,7 @@
     {
       "id": "083-2025-M-A-040",
       "number": 40,
-      "topic": "Science – Physics",
+      "topic": "Science – Physics (Heat)",
       "question_ml": "തെർമോഡൈനാമിക്സിന്റെ പൂജ്യം നിയമം __________ നെ സൂചിപ്പിക്കുന്നു.",
       "question_en": "Zeroth law of thermodynamics refers to",
       "options": {
@@ -1910,7 +1910,7 @@
     {
       "id": "083-2025-M-A-042",
       "number": 42,
-      "topic": "Science – Chemistry",
+      "topic": "Science – Chemistry (Carbon Compounds)",
       "question_ml": "കാർബണിന്റെ ഒരു അലോട്രോപ്പായ ഗ്രാഫീൻ ഒരു __________ ആണ്.",
       "question_en": "Graphene, an allotrope of carbon is a",
       "options": {
@@ -1948,7 +1948,7 @@
     {
       "id": "083-2025-M-A-043",
       "number": 43,
-      "topic": "Science – Chemistry",
+      "topic": "Science – Chemistry (Periodic Table)",
       "question_ml": "വലുപ്പം വർദ്ധിക്കുന്നതിനനുസരിച്ച് താഴെ പറയുന്ന അയോണുകൾ ക്രമീകരിക്കുക. Al³⁺, Mg²⁺, F⁻, N³⁻",
       "question_en": "Arrange the following ions in the order of increasing size. Al³⁺, Mg²⁺, F⁻, N³⁻",
       "options": {
@@ -2031,7 +2031,7 @@
     {
       "id": "083-2025-M-A-045",
       "number": 45,
-      "topic": "Current Affairs – Nobel Prize",
+      "topic": "Current Affairs – Nobel Prize (Chemistry)",
       "question_ml": "2023-ലെ രസതന്ത്രത്തിനുള്ള നോബൽ സമ്മാനം ലഭിച്ചത്",
       "question_en": "2023 Nobel Prize in Chemistry was awarded for",
       "options": {
@@ -2195,7 +2195,7 @@
     {
       "id": "083-2025-M-A-049",
       "number": 49,
-      "topic": "Kerala Culture – Cinema",
+      "topic": "Kerala Culture – Film Awards",
       "question_ml": "2010-ൽ സലിം കുമാറിന് ''മികച്ച നടനുള്ള ദേശീയ അവാർഡ് '' നേടിക്കൊടുത്ത സിനിമയുടെ പേരെന്താണ് ?",
       "question_en": "What is the name of the movie that won Salim Kumar the \"National Award for the Best Actor\" in the year 2010 ?",
       "options": {

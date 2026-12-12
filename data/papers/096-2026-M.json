@@ -1680,7 +1680,7 @@
     {
       "id": "096-2026-M-A-038",
       "number": 38,
-      "topic": "Science – Physics",
+      "topic": "Science – Physics (Units and Measurement)",
       "question_ml": "ഒരു നാനോമീറ്റർ എന്നത് ഇതിന് തുല്യമാണ്:",
       "question_en": "One nanometre is equal to",
       "options": {
@@ -1725,7 +1725,7 @@
     {
       "id": "096-2026-M-A-039",
       "number": 39,
-      "topic": "Science – Physics",
+      "topic": "Science – Physics (Motion)",
       "question_ml": "പ്രൊജക്റ്റൈൽ മോഷനിൽ (വായുവിന്റെ പ്രതിരോധം അവഗണിച്ചുകൊണ്ട്), സഞ്ചാരപാതയിലുടനീളം സ്ഥിരമായി നിലനിൽക്കുന്ന അളവ് ഏതാണ്?",
       "question_en": "In projectile motion (neglecting air resistance), which quantity remains constant throughout the flight?",
       "options": {
@@ -1763,7 +1763,7 @@
     {
       "id": "096-2026-M-A-040",
       "number": 40,
-      "topic": "Science – Physics",
+      "topic": "Science – Physics (Force and Pressure)",
       "question_ml": "ഒരു ഇടുങ്ങിയ കുഴലിൽ ദ്രാവകം ഉയരുന്നതിന് (കാപ്പിലറി റൈസ്) കാരണമാകുന്നത്:",
       "question_en": "The rise of a liquid in a narrow tube (capillary rise) is due to :",
       "options": {
@@ -1801,7 +1801,7 @@
     {
       "id": "096-2026-M-A-041",
       "number": 41,
-      "topic": "Science & Technology – Nobel Prize",
+      "topic": "Current Affairs – Nobel Prize (Physics)",
       "question_ml": "2025-ലെ ഭൗതികശാസ്ത്രത്തിനുള്ള നോബൽ സമ്മാനം ജോൺ ക്ലാർക്ക്, മിഷേൽ എച്ച്. ഡെവോറെറ്റ്, ജോൺ എം. മാർട്ടിനിസ് എന്നിവർക്ക് നൽകിയത് എന്തിനാണ്?",
       "question_en": "The Nobel Prize in Physics 2025 was awarded to John Clarke, Michel H. Devoret and John M. Martinis for :",
       "options": {
@@ -1843,7 +1843,7 @@
     {
       "id": "096-2026-M-A-042",
       "number": 42,
-      "topic": "Science – Chemistry",
+      "topic": "Science – Chemistry (Periodic Table)",
       "question_ml": "ആവർത്തനപ്പട്ടികയിൽ നാലാമത്തെ പിരീഡിലും രണ്ടാമത്തെ ഗ്രൂപ്പിലും ഉൾപ്പെടുന്ന മൂലകം ഏതാണ്?",
       "question_en": "An element belongs to 4th period and 2nd group in the periodic table. Which is the element?",
       "options": {
@@ -1885,7 +1885,7 @@
     {
       "id": "096-2026-M-A-043",
       "number": 43,
-      "topic": "Science – Chemistry",
+      "topic": "Science – Chemistry (Acids and Bases)",
       "question_ml": "പൊട്ടാസ്യം അസറ്റേറ്റിന്റെ ജലലായനി ഏതു സ്വഭാവമുള്ളതായിരിക്കും?",
       "question_en": "The solution of Potassium acetate in water will be",
       "options": {
@@ -1926,7 +1926,7 @@
     {
       "id": "096-2026-M-A-044",
       "number": 44,
-      "topic": "Science – Chemistry",
+      "topic": "Science – Chemistry (Periodic Table)",
       "question_ml": "ഒരു മൂലകത്തിന്റെ അലോട്രോപ്പുകൾക്ക് (രൂപഭേദങ്ങൾക്ക്) സാധാരണയായി ഉണ്ടായിരിക്കുന്നത്:",
       "question_en": "Allotropes of an element generally have",
       "options": {
@@ -2174,7 +2174,7 @@
     {
       "id": "096-2026-M-A-050",
       "number": 50,
-      "topic": "Current Affairs – Awards",
+      "topic": "Current Affairs – Literary Awards",
       "question_ml": "2025-ലെ കേന്ദ്ര സാഹിത്യ അക്കാദമി അവാർഡ് നേടിയ മലയാളം നോവലേത്?",
       "question_en": "Which Malayalam Novel won the Kendra Sahitya Academy Award in 2025?",
       "options": {

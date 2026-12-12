@@ -1763,7 +1763,7 @@
     {
       "id": "060-2023-M-A-037",
       "number": 37,
-      "topic": "Science – Biology",
+      "topic": "Science – Biology (Hormones)",
       "question_ml": "ഏത് ഹോർമോണിന്റെ അഭാവം മൂലമാണ് ഡയബറ്റിസ് ഇൻസിപിഡസ് ഉണ്ടാകുന്നത് ?",
       "question_en": "Diabetes insipidus is due to the lack of hormone",
       "options": {
@@ -2125,7 +2125,7 @@
     {
       "id": "060-2023-M-A-045",
       "number": 45,
-      "topic": "Science – Physics",
+      "topic": "Science – Physics (Modern Physics)",
       "question_ml": "40 kV ത്വരിതപ്പെടുത്തുന്ന സാധ്യതയുള്ള ഒരു എക്സ്-റേ മെഷീനിൽ നിന്നുള്ള വികിരണത്തിൽ ഏറ്റവും കുറഞ്ഞ തരംഗദൈർഘ്യം കണ്ടെത്തുക.\n[പ്രവർത്തന-പ്രവർത്തനം ത്വരിതപ്പെടുത്തുന്ന സാധ്യതയേക്കാൾ വളരെ കുറവാണെന്ന് കരുതുക.]",
       "question_en": "Find the shortest wavelength present in the radiation from an x-ray machine whose accelerating potential is 40 kV.\n[Assume that the work-function is much less than the accelerating potential.]",
       "options": {
@@ -2170,7 +2170,7 @@
     {
       "id": "060-2023-M-A-046",
       "number": 46,
-      "topic": "Science – Physics",
+      "topic": "Science – Physics (Units and Measurement)",
       "question_ml": "കാന്തികക്ഷേത്ര ശക്തിയുടെ യൂണിറ്റ് (H) ആണ്",
       "question_en": "The unit of magnetic field strength (H) is",
       "options": {
@@ -2220,7 +2220,7 @@
     {
       "id": "060-2023-M-A-047",
       "number": 47,
-      "topic": "Science – Physics",
+      "topic": "Science – Physics (Modern Physics)",
       "question_ml": "ഫോട്ടോഇലക്ട്രോൺ സ്പെക്ട്രോസ്കോപ്പിയിൽ, ഫോട്ടോഇലക്ട്രോണുകളുടെ ഗതികോർജ്ജം (K.E.) താഴെപ്പറയുന്ന ഏത് പദപ്രയോഗത്തിലൂടെയാണ് പ്രതിനിധീകരിക്കുന്നത് ?\n[ഇവിടെ B.E. എന്നത് കോർ ഇലക്ട്രോണുകളുടെ ബൈൻഡിംഗ് എനർജിയാണ്, വർക്ക് φ ഫംഗ്ഷനാണ്, hν എന്നത് സംഭവ എക്സ്-റേ ഫോട്ടോണുകളുടെ ഊർജ്ജമാണ്].",
       "question_en": "In photoelectron spectroscopy, the kinetic energy (K.E.) of photoelectrons is best represented by which of the following expression ?\n[Here B.E. is the binding energy of the core electrons, φ is the work function, and hν is the energy of the incident x-ray photons.]",
       "options": {
@@ -2258,7 +2258,7 @@
     {
       "id": "060-2023-M-A-048",
       "number": 48,
-      "topic": "Current Affairs – Nobel Prize",
+      "topic": "Current Affairs – Nobel Prize (Physics)",
       "question_ml": "റോയൽ സ്വീഡിഷ് അക്കാദമി ഓഫ് സയൻസസ് 2022-ലെ ഭൗതികശാസ്ത്രത്തിനുള്ള നൊബേൽ സമ്മാനം നൽകിയത്",
       "question_en": "The Royal Swedish Academy of Sciences awarded the Nobel Prize in Physics 2022 for",
       "options": {
@@ -2304,7 +2304,7 @@
     {
       "id": "060-2023-M-A-049",
       "number": 49,
-      "topic": "Science – Chemistry",
+      "topic": "Science – Chemistry (Carbon Compounds)",
       "question_ml": "താഴെ പറയുന്നവയിൽ ഏതാണ് ആൽക്കലോയിഡുകൾക്കുള്ള പരിശോധന അല്ലാത്തത് ?",
       "question_en": "Which of the following is not a test for alkaloids ?",
       "options": {
@@ -2350,7 +2350,7 @@
     {
       "id": "060-2023-M-A-050",
       "number": 50,
-      "topic": "Science – Chemistry",
+      "topic": "Science – Chemistry (Gas Laws)",
       "question_ml": "ഒരു വാൻ ഡെർ വാലിന്റെ വാതകത്തിന്റെ നിർണായക ഊഷ്മാവ് 300 K ആണെങ്കിൽ, നിർണ്ണായക മർദ്ദം\n(വാൻ ഡെർ വാലിന്റെ സ്ഥിരാങ്കം, b = 0.02 dm³/mol, ഗ്യാസ് കോൺസ്റ്റന്റ്, R = 0.08206 dm³ atm K⁻¹mol⁻¹)",
       "question_en": "If the critical temperature of a van der Waal’s gas is 300 K, the critical pressure is\n(Given that van der Waal’s constant, b = 0.02 dm³/mol and Gas constant, R = 0.08206 dm³ atm K⁻¹mol⁻¹)",
       "options": {
@@ -2440,7 +2440,7 @@
     {
       "id": "060-2023-M-A-052",
       "number": 52,
-      "topic": "Current Affairs – Nobel Prize",
+      "topic": "Current Affairs – Nobel Prize (Chemistry)",
       "question_ml": "2022-ലെ രസതന്ത്ര നൊബെൽ ജേതാക്കളിൽ രണ്ടാം തവണയും നൊബെൽ സമ്മാനം ലഭിക്കുന്ന വ്യക്തിയാണ്",
       "question_en": "Among the Nobel Prize winners of Chemistry in 2022, the person who receives the Nobel prize for second time is",
       "options": {

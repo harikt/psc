@@ -1235,7 +1235,7 @@
     {
       "id": "044-2025-OL-M-A-032",
       "number": 32,
-      "topic": "Science – Biology",
+      "topic": "Science – Biology (Blood)",
       "question_ml": "രക്തം കട്ടപിടിക്കാൻ സഹായിക്കുന്ന ഘടകങ്ങൾ ഒഴിവാക്കിയുള്ള പ്ലാസ്മയെ വിളിക്കുന്ന പേര്",
       "options": {
         "A": "ലസികാദ്രവം",
@@ -1273,7 +1273,7 @@
     {
       "id": "044-2025-OL-M-A-033",
       "number": 33,
-      "topic": "Science – Biology",
+      "topic": "Science – Biology (Digestion)",
       "question_ml": "മനുഷ്യരിൽ മാംസ്യത്തിൻറെ ദഹനത്തിന് സഹായിക്കുന്ന രാസാഗ്നി ഏത്?",
       "options": {
         "A": "അമിലേസ്",
@@ -1460,7 +1460,7 @@
     {
       "id": "044-2025-OL-M-A-038",
       "number": 38,
-      "topic": "Science – Physics",
+      "topic": "Science – Physics (Gravitation)",
       "question_ml": "ഒരു വസ്തുവിൻറെ ഒരു ഗ്രഹത്തിൽ നിന്നുള്ള പാലായനപ്രവേഗം വസ്തുവിൻറെ ദ്രവ്യവുമായി എങ്ങനെ ബന്ധപ്പെട്ടിരിക്കുന്നു?",
       "options": {
         "A": "നേർ അനുപാതം",
@@ -1491,7 +1491,7 @@
     {
       "id": "044-2025-OL-M-A-039",
       "number": 39,
-      "topic": "Science – Physics",
+      "topic": "Science – Physics (Work and Energy)",
       "question_ml": "60° കോണിൽ പ്രൊജക്റ്റ് ചെയ്യപ്പെടുന്ന ഒരു വസ്തുവിൻറെ ഗതികോർജ്ജം E ആണ്. ഏറ്റവും ഉയർന്ന പോയിൻറിൽ അതിൻറെ ഗതികോർജ്ജം എന്തായിരിക്കും?",
       "options": {
         "A": "E/2",
@@ -1522,7 +1522,7 @@
     {
       "id": "044-2025-OL-M-A-040",
       "number": 40,
-      "topic": "Science – Physics",
+      "topic": "Science – Physics (Force and Pressure)",
       "question_ml": "ഒരു ഹൈഡ്രോളിക് ലിഫ്റ്റിൽ വലുതും ചെറുതുമായ പിസ്റ്റണുകളുടെ ആരം 10 :1 എന്ന അനുപാതത്തിൽ ആണ്. ചെറിയ പിസ്റ്റണിൽ എത്ര ഭാരം വെച്ചാലാണ് 1000 kg ഭാരമുള്ള ഒരു കാർ ഉയർത്താൻ പര്യാപ്തമാവുന്നത്?",
       "options": {
         "A": "10 kg",
@@ -1592,7 +1592,7 @@
     {
       "id": "044-2025-OL-M-A-042",
       "number": 42,
-      "topic": "Science – Chemistry",
+      "topic": "Science – Chemistry (Atomic Structure)",
       "question_ml": "താഴെ തന്നിരിക്കുന്നതിലെ ശരിയായ പ്രസ്താവന/പ്രസ്താവനകൾ ഏത്?",
       "statements": [
         "(i) ഡാൽട്ടൻറെ അറ്റോമിക സിദ്ധാന്തത്തിന് രാസസംയോജക നിയമങ്ങൾ വിശദീകരിക്കാൻ സാധിച്ചു.",
@@ -1636,7 +1636,7 @@
     {
       "id": "044-2025-OL-M-A-043",
       "number": 43,
-      "topic": "Science – Chemistry",
+      "topic": "Science – Chemistry (Metals and Ores)",
       "question_ml": "ചേരുംപടി ചേർക്കുക.",
       "statements": [
         "(a) ജർമ്മൻ സിൽവർ – (i) ഗ്രൂപ്പ് 16 മൂലകങ്ങൾ",
@@ -1677,7 +1677,7 @@
     {
       "id": "044-2025-OL-M-A-044",
       "number": 44,
-      "topic": "Science – Chemistry",
+      "topic": "Science – Chemistry (Acids and Bases)",
       "question_ml": "താഴെ തന്നിരിക്കുന്ന പ്രസ്താവനകളിൽ ശരിയായ പ്രസ്താവന/പ്രസ്താവനകൾ ഏത്?",
       "statements": [
         "(i) ഒരു ലായനിയുടെ ഹൈഡ്രജൻ അയോൺ ഗാഢത 100 മടങ്ങ് വർദ്ധിക്കുമ്പോൾ pH മൂല്യം '1' യൂണിറ്റ് വർദ്ധിക്കുന്നു",
@@ -1721,7 +1721,7 @@
     {
       "id": "044-2025-OL-M-A-045",
       "number": 45,
-      "topic": "Science – Chemistry",
+      "topic": "Science – Chemistry (Periodic Table)",
       "question_ml": "താഴെ തന്നിരിക്കുന്ന പ്രസ്താവനകളിൽ ശരിയായ പ്രസ്താവന/പ്രസ്താവനകൾ ഏത്?",
       "statements": [
         "(i) മൂലകങ്ങളുടെ ആധുനിക ആവർത്തനപ്പട്ടികയിൽ ഇപ്പോൾ 118 മൂലകങ്ങൾ ഉണ്ട്",

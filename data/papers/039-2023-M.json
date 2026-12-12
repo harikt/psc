@@ -1729,7 +1729,7 @@
     {
       "id": "039-2023-M-A-049",
       "number": 49,
-      "topic": "Current Affairs – Awards",
+      "topic": "Current Affairs – Film Awards",
       "question_ml": "2019 ലെ ജെ.സി. ഡാനിയൽ പുരസ്കാരം നേടിയ വ്യക്തി ആര്?",
       "options": {
         "A": "മധു",
@@ -1799,7 +1799,7 @@
     {
       "id": "039-2023-M-A-051",
       "number": 51,
-      "topic": "Current Affairs – Awards",
+      "topic": "Current Affairs – Literary Awards",
       "question_ml": "2021- ലെ ബുക്കർ പ്രൈസ് ലഭിച്ചത് ആർക്കാണ്?",
       "options": {
         "A": "മെഗാൻ മക്ഡവൽ",
@@ -1873,7 +1873,7 @@
     {
       "id": "039-2023-M-A-053",
       "number": 53,
-      "topic": "Science – Biology",
+      "topic": "Science – Biology (Digestion)",
       "question_ml": "ദഹിച്ച ആഹാരപദാർത്ഥങ്ങളിൽ നിന്നുള്ള പോഷകഘടകങ്ങൾ രക്തത്തിലേയ്ക്ക് ആഗിരണം ചെയ്യുന്ന ദഹനവ്യവസ്ഥയുടെ ഭാഗം",
       "options": {
         "A": "ആമാശയം",
@@ -2017,7 +2017,7 @@
     {
       "id": "039-2023-M-A-057",
       "number": 57,
-      "topic": "Science – Biology",
+      "topic": "Science – Biology (Plants)",
       "question_ml": "പ്രകാശസംശ്ലേഷണത്തിനായി സസ്യങ്ങൾ പ്രയോജനപ്പെടുത്തുന്ന വാതകം",
       "options": {
         "A": "നൈട്രജൻ",
@@ -2130,7 +2130,7 @@
     {
       "id": "039-2023-M-A-060",
       "number": 60,
-      "topic": "Science – Physics",
+      "topic": "Science – Physics (Heat)",
       "question_ml": "മാധ്യമത്തിന്റെ സഹായമില്ലാതെ താപം പ്രേഷണം ചെയ്യുന്ന രീതിയാണ്.",
       "options": {
         "A": "ചാലനം",
@@ -2161,7 +2161,7 @@
     {
       "id": "039-2023-M-A-061",
       "number": 61,
-      "topic": "Science – Physics",
+      "topic": "Science – Physics (Light)",
       "question_ml": "രണ്ട് സമതല ദർപ്പണങ്ങളുടെ ഒരു ജോഡി അരികുകൾ ചുവടെ കൊടുത്തിരിക്കുന്ന ഏത് കോണളവിൽ ക്രമീകരിക്കുമ്പോളാണ് ഏറ്റവും കൂടുതൽ പ്രതിബിംബം ലഭിക്കുക.",
       "options": {
         "A": "90 ഡിഗ്രി",
@@ -2200,7 +2200,7 @@
     {
       "id": "039-2023-M-A-062",
       "number": 62,
-      "topic": "Science – Chemistry",
+      "topic": "Science – Chemistry (Hydrogen, Oxygen and Other Gases)",
       "question_ml": "നേർപ്പിച്ച ഹൈഡ്രോ ക്ലോറിക്കാസിഡ് സിങ്കുമായി പ്രവർത്തിക്കുമ്പോൾ ലഭിക്കുന്ന വാതകമാണ്?",
       "options": {
         "A": "ഹൈഡ്രജൻ",
@@ -2235,7 +2235,7 @@
     {
       "id": "039-2023-M-A-063",
       "number": 63,
-      "topic": "Science – Physics",
+      "topic": "Science – Physics (Force and Pressure)",
       "question_ml": "‘‘ദ്രാവകത്തിൽ ഒരു വസ്തുവിന്റെ ഭാരനഷ്ടവും അത് ആദേശം ചെയ്യുന്ന ദ്രാവകത്തിന്റെ ഭാരവും തുല്യമാണ്.’’ പ്രശസ്തമായ ഈ തത്ത്വം ആരുടേതാണ്?",
       "options": {
         "A": "ആർക്കിമിഡീസ്",
@@ -2270,7 +2270,7 @@
     {
       "id": "039-2023-M-A-064",
       "number": 64,
-      "topic": "Science – Physics",
+      "topic": "Science – Physics (Heat)",
       "question_ml": "ഐസ് ഉരുകി ജലമാകുമ്പോൾ അതിന്റെ വ്യാപ്തത്തിന് എന്ത് സംഭവിക്കുന്നു?",
       "options": {
         "A": "കൂടുന്നു",
@@ -2305,7 +2305,7 @@
     {
       "id": "039-2023-M-A-065",
       "number": 65,
-      "topic": "Science & Technology – Space",
+      "topic": "Current Affairs – Space",
       "question_ml": "ബഹിരാകാശ ടൂറിസം ലക്ഷ്യമിട്ട് ജെഫ് ബെസോസ് ആരംഭിച്ച ‘ബ്ലൂ ഒറിജിന്റെ’ ആദ്യ ബഹിരാകാശയാത്രയിലെ യാത്രികനാണ്",
       "options": {
         "A": "രാകേഷ് ശർമ്മ",
@@ -2340,7 +2340,7 @@
     {
       "id": "039-2023-M-A-066",
       "number": 66,
-      "topic": "Science & Technology – Space",
+      "topic": "Current Affairs – Space",
       "question_ml": "അപ്പോളോ 11 ചാന്ദ്ര ദൗത്യത്തിലെ കമാൻഡ് മോഡ്യൂളിന്റെ പൈലറ്റ് ആയിരുന്ന വ്യക്തി 2021 ഏപ്രിൽ 21ന് അന്തരിച്ചു. അദ്ദേഹത്തിന്റെ പേരെന്ത്?",
       "options": {
         "A": "നീൽ ആംസ്ട്രോങ്",

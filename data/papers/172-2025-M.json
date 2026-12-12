@@ -404,7 +404,7 @@
     {
       "id": "172-2025-M-A-012",
       "number": 12,
-      "topic": "Current Affairs – Awards",
+      "topic": "Current Affairs – Literary Awards",
       "question_ml": "2025-ലെ വയലാർ സാഹിത്യ പുരസ്കാരത്തിന് അർഹനായത് ആര് ?",
       "options": {
         "A": "ഇ. സന്തോഷ് കുമാർ",
@@ -1096,7 +1096,7 @@
     {
       "id": "172-2025-M-A-034",
       "number": 34,
-      "topic": "Science – Biology",
+      "topic": "Science – Biology (Digestion)",
       "question_ml": "മനുഷ്യശരീരത്തിൽ 'പിത്തരസം' ഉല്പാദിപ്പിക്കുന്ന അവയവം",
       "options": {
         "A": "കരൾ",
@@ -1215,7 +1215,7 @@
     {
       "id": "172-2025-M-A-038",
       "number": 38,
-      "topic": "Science – Physics",
+      "topic": "Science – Physics (Force and Pressure)",
       "question_ml": "പാസ്കൽ നിയമം പ്രയോജനപ്പെടുത്തുന്നത്",
       "options": {
         "A": "സിറിഞ്ചിന്റെ പ്രവർത്തനം",
@@ -1242,7 +1242,7 @@
     {
       "id": "172-2025-M-A-039",
       "number": 39,
-      "topic": "Science – Physics",
+      "topic": "Science – Physics (Electromagnetic Waves)",
       "question_ml": "ഇലക്ട്രോ മാഗ്നറ്റിക് തരംഗങ്ങളെ സംബന്ധിച്ച് താഴെപ്പറയുന്നവയിൽ ശരിയല്ലാത്തത് ഏത് ?",
       "statements": [
         "(i) എല്ലാം വ്യത്യസ്ത വേഗത ഉള്ളവയാണ്.",
@@ -1278,7 +1278,7 @@
     {
       "id": "172-2025-M-A-040",
       "number": 40,
-      "topic": "Science – Physics",
+      "topic": "Science – Physics (Work and Energy)",
       "question_ml": "20 kg ഭാരമുള്ള ഒരു വസ്തു നിശ്ചലാവസ്ഥയിൽ നിന്നും 20m/s പ്രവേഗം ആർജിക്കുന്നു. ഈ വസ്തുവിൽ ചെയ്ത പ്രവർത്തി",
       "options": {
         "A": "4000 J",
@@ -1305,7 +1305,7 @@
     {
       "id": "172-2025-M-A-041",
       "number": 41,
-      "topic": "Science & Technology – Space",
+      "topic": "Current Affairs – Space",
       "question_ml": "2025 നവംബർ 2-ാം തീയതി ISRO ഭ്രമണപഥത്തിൽ എത്തിച്ച സ്പേസ് ക്രാഫ്റ്റ് CMS – 03-യുമായി ബന്ധപ്പെട്ട് ശരിയായത് തെരഞ്ഞെടുക്കുക.",
       "statements": [
         "(i) LVM 3 എന്ന വിക്ഷേപണ റോക്കറ്റാണ് ഇതിനായി ഉപയോഗിച്ചത്.",
@@ -1342,7 +1342,7 @@
     {
       "id": "172-2025-M-A-042",
       "number": 42,
-      "topic": "Science – Chemistry",
+      "topic": "Science – Chemistry (Atomic Structure)",
       "question_ml": "താഴെ പറയുന്ന മൂന്ന് ക്വാണ്ടം സംഖ്യകളാൽ രേഖപ്പെടുത്തിയിരിക്കുന്ന ഓർബിറ്റലുകളിൽ ഏതിനാണ് കാന്തിക ക്ഷേത്രത്തിന്റെ അഭാവത്തിൽ ഒരേ ഊർജ്ജം ഉണ്ടായിരിക്കുക ?",
       "statements": [
         "(i) n = 1  l = 0  m = 0",
@@ -1380,7 +1380,7 @@
     {
       "id": "172-2025-M-A-043",
       "number": 43,
-      "topic": "Science – Chemistry",
+      "topic": "Science – Chemistry (Periodic Table)",
       "question_ml": "താഴെ പറയുന്നവയിൽ ഏത് ക്രമീകരണമാണ് അതിനു നേരെ പരാമർശിച്ചിരിക്കുന്ന സ്വഭാവത്തിന് അനുസൃതമല്ലാത്തത് ?",
       "options": {
         "A": "Li < Na < K < Rb ലോഹ ആരത്തിന്റെ ആരോഹണ ക്രമം",
@@ -1411,7 +1411,7 @@
     {
       "id": "172-2025-M-A-044",
       "number": 44,
-      "topic": "Science – Chemistry",
+      "topic": "Science – Chemistry (Chemical Reactions)",
       "question_ml": "ലോഹ സ്ഥാന ചലന പ്രതിപ്രവർത്തനങ്ങളെ കുറിച്ചുള്ള ശരിയായ പ്രസ്താവന ഏത് ?",
       "options": {
         "A": "ഇരുമ്പ് കോപ്പർ സൾഫേറ്റിൽ നിന്ന് കോപ്പറിനെ നീക്കം ചെയ്യുന്നു.",
@@ -1438,7 +1438,7 @@
     {
       "id": "172-2025-M-A-045",
       "number": 45,
-      "topic": "Current Affairs – Awards",
+      "topic": "Current Affairs – Nobel Prize (Chemistry)",
       "question_ml": "2025-ലെ രസതന്ത്ര നോബൽ സമ്മാനം ലഭിച്ചവരുടെ പട്ടികയിൽ ഉൾപ്പെടാത്തത് ആര് ?",
       "options": {
         "A": "സുസുമുകിറ്റഗാവ",

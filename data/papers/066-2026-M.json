@@ -84,7 +84,7 @@
     {
       "id": "066-2026-M-A-003",
       "number": 3,
-      "topic": "Science – Chemistry",
+      "topic": "Science – Chemistry (Metals and Ores)",
       "question_ml": "ലോഹങ്ങളുടെ രാജാവ്",
       "options": {
         "A": "സ്വർണ്ണം",
@@ -146,7 +146,7 @@
     {
       "id": "066-2026-M-A-005",
       "number": 5,
-      "topic": "Current Affairs – Awards",
+      "topic": "Current Affairs – Literary Awards",
       "question_ml": "2025-ലെ ഓടക്കുഴൽ പുരസ്കാരത്തിന് അർഹനായത് ആര് ?",
       "options": {
         "A": "കെ. ആർ. മീര",
@@ -2131,7 +2131,7 @@
     {
       "id": "066-2026-M-A-062",
       "number": 62,
-      "topic": "Science – Biology",
+      "topic": "Science – Biology (Hormones)",
       "question_ml": "മനുഷ്യ ശരീരത്തിൽ ഏതു ഹോർമോണിന്റെ ഏറ്റക്കുറച്ചിലുകളാണ് ദൈനംദിന ഉറക്കത്തെയും ഉണരലിനെയും സ്വാധീനിക്കുന്നത് ?",
       "options": {
         "A": "കോർട്ടിസോൾ",
@@ -2338,7 +2338,7 @@
     {
       "id": "066-2026-M-A-068",
       "number": 68,
-      "topic": "Science – Biology",
+      "topic": "Science – Biology (Plants)",
       "question_ml": "താഴെ നൽകിയിരിക്കുന്ന പ്രസ്താവനയും അതിനുള്ള കാരണവും ശ്രദ്ധാപൂർവ്വം വായിച്ച് ശരിയായ ഉത്തരം തിരഞ്ഞെടുക്കുക.",
       "statements": [
         "A) പ്രസ്താവന : മികച്ചയിനം വിത്തുകൾ ഉല്പാദിപ്പിക്കുന്നതിനായി ശാസ്ത്രജ്ഞരും കർഷകരും കൃത്രിമ പരാഗണം നടത്താറുണ്ട്.",
@@ -2444,7 +2444,7 @@
     {
       "id": "066-2026-M-A-071",
       "number": 71,
-      "topic": "Science – Physics",
+      "topic": "Science – Physics (Units and Measurement)",
       "question_ml": "പവറിന്റെ SI യൂണിറ്റ് വാട്ട് (Watt) ആണ്. വാഹനങ്ങളുടെയും മോട്ടോറുകളുടെയും പവർ കുതിരശക്തി (HP)യിൽ സൂചിപ്പിക്കാറുണ്ട്. എന്നാൽ ഒരു കുതിരശക്തി = ________ വാട്ട് ആണ്.",
       "options": {
         "A": "546",
@@ -2474,7 +2474,7 @@
     {
       "id": "066-2026-M-A-072",
       "number": 72,
-      "topic": "Science – Chemistry",
+      "topic": "Science – Chemistry (Periodic Table)",
       "question_ml": "ആൽക്കലൈൻ എർത്ത് ലോഹങ്ങളിൽ അറ്റോമിക മാസ് ഏറ്റവും കൂടുതലുള്ള മൂലകം",
       "options": {
         "A": "ബേരിയം (Ba)",
@@ -2508,7 +2508,7 @@
     {
       "id": "066-2026-M-A-073",
       "number": 73,
-      "topic": "Science – Chemistry",
+      "topic": "Science – Chemistry (Periodic Table)",
       "question_ml": "ഉൽക്കൃഷ്ട വാതകങ്ങൾ അല്ലാത്ത മൂലകം",
       "options": {
         "A": "ക്രിപ്റ്റോൺ",
@@ -2543,7 +2543,7 @@
     {
       "id": "066-2026-M-A-074",
       "number": 74,
-      "topic": "Science – Chemistry",
+      "topic": "Science – Chemistry (Metals and Ores)",
       "question_ml": "കലാമിൻ ഏതു ലോഹത്തിന്റെ അയിര് ആണ് ?",
       "options": {
         "A": "അലുമിനിയം",
@@ -2581,7 +2581,7 @@
     {
       "id": "066-2026-M-A-075",
       "number": 75,
-      "topic": "Science – Physics",
+      "topic": "Science – Physics (Sound)",
       "question_ml": "താഴെ കൊടുത്തിരിക്കുന്നവയിൽ ഏത് ആവൃത്തിയിലുള്ള ശബ്ദമാണ് മനുഷ്യന് കേൾക്കാൻ സാധിക്കുന്നത് ?",
       "options": {
         "A": "5 Hz",
@@ -2615,7 +2615,7 @@
     {
       "id": "066-2026-M-A-076",
       "number": 76,
-      "topic": "Science – Chemistry",
+      "topic": "Science – Chemistry (Atomic Structure)",
       "question_ml": "¹²C, ¹³C, ¹⁴C എന്നിവ കാർബണിന്റെ പ്രകൃതിദത്ത ഐസോടോപ്പുകളാണ്. ഇതിൽ സ്ഥിരതയുള്ളതും, ലഭ്യത കൂടിയതുമായ കാർബൺ ഐസോടോപ്പ് ഏതാണ് ?",
       "options": {
         "A": "¹²C",
@@ -2646,7 +2646,7 @@
     {
       "id": "066-2026-M-A-077",
       "number": 77,
-      "topic": "Science – Physics",
+      "topic": "Science – Physics (Work and Energy)",
       "question_ml": "വസ്തുക്കൾക്ക് സ്ഥാനം മൂലമോ കോൺഫിഗറേഷൻ മൂലമോ ലഭിക്കുന്ന ഊർജ്ജമാണ്",
       "options": {
         "A": "സ്ഥിതികോർജ്ജം",
@@ -2673,7 +2673,7 @@
     {
       "id": "066-2026-M-A-078",
       "number": 78,
-      "topic": "Science – Physics",
+      "topic": "Science – Physics (Heat)",
       "question_ml": "ജലത്തിന്റെ സാന്ദ്രത ഏറ്റവും അധികം ആകുന്ന താപനില",
       "options": {
         "A": "100°C",
@@ -2700,7 +2700,7 @@
     {
       "id": "066-2026-M-A-079",
       "number": 79,
-      "topic": "Science – Chemistry",
+      "topic": "Science – Chemistry (Carbon Compounds)",
       "question_ml": "ഇവയിൽ ഏതാണ് പ്രകൃതിദത്ത പോളിമെർ ?",
       "options": {
         "A": "പോളിഥീൻ",
@@ -2735,7 +2735,7 @@
     {
       "id": "066-2026-M-A-080",
       "number": 80,
-      "topic": "Science – Chemistry",
+      "topic": "Science – Chemistry (States of Matter)",
       "question_ml": "ഖര വസ്തുക്കൾ ചൂടാക്കുമ്പോൾ അവ നേരിട്ട് വാതകമായി മാറുന്ന പ്രക്രിയയാണ്",
       "options": {
         "A": "ഉത്പതനം",

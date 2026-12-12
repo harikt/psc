@@ -294,7 +294,7 @@
     {
       "id": "128-2025-M-A-009",
       "number": 9,
-      "topic": "Science & Technology – Space",
+      "topic": "Current Affairs – Space",
       "question_ml": "ഇന്ത്യൻ ഉപഗ്രഹങ്ങൾ തമ്മിൽ ഓർബിറ്റിലുള്ള ഡോക്കിംഗ് വിജയകരമായി നടത്തിയ ദൗത്യം ഏത് പേരിൽ അറിയപ്പെടുന്നു ?",
       "options": {
         "A": "ആദിത്യ – L1",
@@ -1387,7 +1387,7 @@
     {
       "id": "128-2025-M-A-043",
       "number": 43,
-      "topic": "Science – Physics",
+      "topic": "Science – Physics (Gravitation)",
       "question_ml": "25 kg മാസുള്ള ഒരു വസ്തു ഭൂഗുരുത്വാകർഷണബലത്താൽ നിർബാധം താഴേയ്ക്ക് പതിക്കുമ്പോൾ അതിന്റെ ഭാരം എത്രയായിരിക്കും ?",
       "options": {
         "A": "25 N",
@@ -1518,7 +1518,7 @@
     {
       "id": "128-2025-M-A-047",
       "number": 47,
-      "topic": "Science – Chemistry",
+      "topic": "Science – Chemistry (Acids and Bases)",
       "question_ml": "താഴെ പറയുന്നവയിൽ ജലത്തിൽ പി എച്ച് മൂല്യം ഏറ്റവും കൂടുതൽ കാണിക്കുന്ന ലവണമേത് ?",
       "options": {
         "A": "പൊട്ടാസ്യം ക്ലോറൈഡ്",
@@ -1549,7 +1549,7 @@
     {
       "id": "128-2025-M-A-048",
       "number": 48,
-      "topic": "Science – Chemistry",
+      "topic": "Science – Chemistry (Chemical Reactions)",
       "question_ml": "ചൂടാക്കുമ്പോൾ നൈട്രജൻ വാതകം പുറത്തുവിടുന്ന സംയുക്തമേത് ?",
       "options": {
         "A": "സോഡിയം നൈട്രേറ്റ്",
@@ -1584,7 +1584,7 @@
     {
       "id": "128-2025-M-A-049",
       "number": 49,
-      "topic": "Science – Chemistry",
+      "topic": "Science – Chemistry (Periodic Table)",
       "question_ml": "താഴെ പറയുന്നവയിൽ രൂപാന്തരത്വം കാണിക്കാത്ത മൂലകമേത് ?",
       "options": {
         "A": "നൈട്രജൻ",

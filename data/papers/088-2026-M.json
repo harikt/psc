@@ -1545,7 +1545,7 @@
     {
       "id": "088-2026-M-A-046",
       "number": 46,
-      "topic": "Current Affairs – Nobel Prize",
+      "topic": "Current Affairs – Nobel Prize (Physics)",
       "question_ml": "2025 ലെ ഭൗതികശാസ്ത്ര നോബൽ സമ്മാനം ലഭിച്ചത് ഏത് കണ്ടെത്തലിനാണ്?",
       "options": {
         "A": "ദ്രവ്യത്തിലെ ഇലക്ട്രോൺ ചലനാത്മകതയെക്കുറിച്ചുള്ള പഠനത്തിനായി പ്രകാശത്തിന്റെ അറ്റോസെക്കന്റ് പൾസുകൾ സൃഷ്ടിക്കുന്ന പരീക്ഷണ രീതികൾക്ക്",
@@ -1590,7 +1590,7 @@
     {
       "id": "088-2026-M-A-047",
       "number": 47,
-      "topic": "Science – Chemistry",
+      "topic": "Science – Chemistry (Periodic Table)",
       "question_ml": "സെമി കണ്ടക്ടർ ചിപ്പ് നിർമ്മിക്കാൻ ഉപയോഗിക്കുന്ന ഉപലോഹം ഏത്?",
       "options": {
         "A": "ചെമ്പ്",
@@ -1621,7 +1621,7 @@
     {
       "id": "088-2026-M-A-048",
       "number": 48,
-      "topic": "Science – Chemistry",
+      "topic": "Science – Chemistry (Atomic Structure)",
       "question_ml": "താഴെ പറയുന്നവയിൽ ശരിയായ ഉത്തരം ഏത്?",
       "statements": [
         "Assertion (A) : ആർഗോണിന്റെ ആറ്റോമിസിറ്റി ഒന്നും, ഓസോണിന്റേത് മൂന്നും ആണ്",
@@ -1652,7 +1652,7 @@
     {
       "id": "088-2026-M-A-049",
       "number": 49,
-      "topic": "Science – Chemistry",
+      "topic": "Science – Chemistry (Solutions)",
       "question_ml": "താഴെ പറയുന്നവയിൽ ഏതാണ് അസമതാന (Heterogeneous) മിശ്രിതം?",
       "options": {
         "A": "മണലും വെള്ളവും",
@@ -1721,7 +1721,7 @@
     {
       "id": "088-2026-M-A-051",
       "number": 51,
-      "topic": "Science – Chemistry",
+      "topic": "Science – Chemistry (Solutions)",
       "question_ml": "താഴെപ്പറയുന്നവയിൽ ഏതാണ് യഥാർത്ഥ ലായനിയുടെ ഒരു ഗുണം അല്ലാത്തത്?",
       "options": {
         "A": "കണങ്ങളുടെ വലുപ്പം 1 nm ൽ കുറവാണ്",
@@ -1790,7 +1790,7 @@
     {
       "id": "088-2026-M-A-053",
       "number": 53,
-      "topic": "Current Affairs – Awards",
+      "topic": "Current Affairs – Film Awards",
       "question_ml": "മമ്മൂട്ടിക്ക് നല്ല നടനുള്ള ദേശീയ അവാർഡ് നേടിക്കൊടുത്ത 'ഭ്രമയുഗം' എന്ന സിനിമയുടെ സംവിധായകൻ ആരാണ്?",
       "options": {
         "A": "ഡൊമനിക് അരുൺ",

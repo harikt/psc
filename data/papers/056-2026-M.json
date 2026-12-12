@@ -1045,7 +1045,7 @@
     {
       "id": "056-2026-M-A-031",
       "number": 31,
-      "topic": "Science – Physics",
+      "topic": "Science – Physics (Gravitation)",
       "question_ml": "ഭൂമിയുടെ കേന്ദ്രത്തിൽ ഗുരുത്വാകർഷണം മൂലമുള്ള ത്വരണം എത്രയാണ്?",
       "options": {
         "A": "9.8 ms^-2",
@@ -1111,7 +1111,7 @@
     {
       "id": "056-2026-M-A-033",
       "number": 33,
-      "topic": "Science – Chemistry",
+      "topic": "Science – Chemistry (Atomic Structure)",
       "question_ml": "താഴെ പറയുന്ന ന്യൂക്ലിയസ്സിൽ അടങ്ങിയിരിക്കുന്ന ന്യൂട്രോണുകളുടെ എണ്ണം എത്ര? ⁵⁶₂₆Fe",
       "options": {
         "A": "26",
@@ -1142,7 +1142,7 @@
     {
       "id": "056-2026-M-A-034",
       "number": 34,
-      "topic": "Science – Physics",
+      "topic": "Science – Physics (Heat)",
       "question_ml": "298 K താപനിലയിൽ ഹീലിയം ആറ്റം ഹൈഡ്രജൻ തന്മാത്രയേക്കാൾ രണ്ടു മടങ്ങ് ഭാരമുള്ളതാണ്. ഹീലിയത്തിന്റെ ശരാശരി ഗതികോർജ്ജം എന്താണ്?",
       "options": {
         "A": "ഹൈഡ്രജൻ തന്മാത്രയുടെ നാലിരട്ടിയാണ്",
@@ -1335,7 +1335,7 @@
     {
       "id": "056-2026-M-A-040",
       "number": 40,
-      "topic": "Current Affairs – Awards",
+      "topic": "Current Affairs – Film Awards",
       "question_ml": "2026-ലെ ഓസ്കാർ അവാർഡിന് അർഹമായ ഏറ്റവും നല്ല ചലച്ചിത്രത്തിനുള്ള അവാർഡ് കിട്ടിയത് :",
       "options": {
         "A": "സിന്നേഴ്സ്",
@@ -1726,7 +1726,7 @@
     {
       "id": "056-2026-M-A-054",
       "number": 54,
-      "topic": "Science – Chemistry",
+      "topic": "Science – Chemistry (States of Matter)",
       "question_ml": "ഉത്പതനം (Sublimation) എന്ന പ്രക്രിയ ചുവടെ ചേർക്കുന്ന ഏത് ഖര പദാർത്ഥത്തിൽ ആണ് സംഭവിക്കാത്തത്?",
       "options": {
         "A": "ഡ്രൈ ഐസ്",
@@ -1757,7 +1757,7 @@
     {
       "id": "056-2026-M-A-055",
       "number": 55,
-      "topic": "Science – Physics",
+      "topic": "Science – Physics (Heat)",
       "question_ml": "താഴെ പറയുന്നവയിൽ ഏത് അവസ്ഥയിലാണ് സംവഹനം (Convection) പ്രധാനമായും നടക്കുന്നത്?",
       "options": {
         "A": "ഖരരൂപത്തിലും ദ്രാവകത്തിലും മാത്രം",
@@ -1893,7 +1893,7 @@
     {
       "id": "056-2026-M-A-059",
       "number": 59,
-      "topic": "Science – Physics",
+      "topic": "Science – Physics (Heat)",
       "question_ml": "യൂണിറ്റ് മാസ്സുള്ള ഒരു വസ്തുവിന്റെ ഊഷ്മാവ് 1°C ഉയർത്തുന്നതിനാവശ്യമായ താപമാണ് :",
       "options": {
         "A": "ബാഷ്പീകരണ ലീനതാപം",
@@ -2569,7 +2569,7 @@
     {
       "id": "056-2026-M-A-081",
       "number": 81,
-      "topic": "Science – Physics",
+      "topic": "Science – Physics (Work and Energy)",
       "question_ml": "ഓടിക്കൊണ്ടിരിക്കുന്ന ഒരു വാഹനം ബ്രേക്ക് ചെയ്യുമ്പോൾ ഉണ്ടാകുന്ന ഊർജ്ജ മാറ്റം :",
       "options": {
         "A": "ഗതികോർജ്ജം സ്ഥിതികോർജ്ജമായി മാറുന്നു",

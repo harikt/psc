@@ -1243,7 +1243,7 @@
     {
       "id": "128-2024-M-A-034",
       "number": 34,
-      "topic": "Current Affairs – Awards",
+      "topic": "Current Affairs – Nobel Prize (Medicine)",
       "question_ml": "കോവിഡിനെതിരായി എം.ആർ.എൻ.എ. വാക്സിൻ വികസിപ്പിച്ചതിന് 2023-ൽ വൈദ്യശാസ്ത്ര നോബൽ നേടിയ വ്യക്തി ആര്?",
       "options": {
         "A": "സ്വാന്റേ പാബോ",
@@ -1344,7 +1344,7 @@
     {
       "id": "128-2024-M-A-037",
       "number": 37,
-      "topic": "Science – Biology",
+      "topic": "Science – Biology (Hormones)",
       "question_ml": "താഴെ തന്നിരിക്കുന്നവയിൽ നിന്നും പരസ്പരവിരുദ്ധമായി പ്രവർത്തിക്കാത്ത ജോഡി കണ്ടെത്തുക :",
       "options": {
         "A": "ഇൻസുലിൻ - ഗ്ലൂക്കഗോൺ",
@@ -1379,7 +1379,7 @@
     {
       "id": "128-2024-M-A-038",
       "number": 38,
-      "topic": "Science – Biology",
+      "topic": "Science – Biology (Diseases)",
       "question_ml": "കൊറോണറി ധമനികളിൽ കൊഴുപ്പടിഞ്ഞ് രക്തപ്രവാഹം തടസ്സപ്പെടുന്നതുമൂലം ഉണ്ടാകുന്ന രോഗം :",
       "options": {
         "A": "പക്ഷാഘാതം",
@@ -1518,7 +1518,7 @@
     {
       "id": "128-2024-M-A-042",
       "number": 42,
-      "topic": "Science – Physics",
+      "topic": "Science – Physics (Units and Measurement)",
       "question_ml": "താഴെ തന്നിരിക്കുന്നവയിൽ ദൂരത്തിന്റെ യൂണിറ്റ് ഏത്?",
       "statements": [
         "(i) മീറ്റർ",
@@ -1588,7 +1588,7 @@
     {
       "id": "128-2024-M-A-044",
       "number": 44,
-      "topic": "Science – Physics",
+      "topic": "Science – Physics (Force and Pressure)",
       "question_ml": "മണ്ണെണ്ണയുടെ സാന്ദ്രത 810 kg/m³ ആണെങ്കിൽ മണ്ണെണ്ണയുടെ ആപേക്ഷികസാന്ദ്രത എത്ര?",
       "options": {
         "A": "0.810",
@@ -1619,7 +1619,7 @@
     {
       "id": "128-2024-M-A-045",
       "number": 45,
-      "topic": "Science & Technology – Space",
+      "topic": "Current Affairs – Space",
       "question_ml": "ആദിത്യ-L1 വിക്ഷേപിക്കാൻ ഉപയോഗിച്ച വിക്ഷേപണവാഹനം ഏത്?",
       "options": {
         "A": "LVM 3",
@@ -1650,7 +1650,7 @@
     {
       "id": "128-2024-M-A-046",
       "number": 46,
-      "topic": "Science & Technology – Space",
+      "topic": "Current Affairs – Space",
       "question_ml": "ചന്ദ്രയാൻ-3 ദൗത്യത്തിലെ ലൂണാർ റോവറിന്റെ പേര് എന്ത്?",
       "options": {
         "A": "വിക്രം",
@@ -1688,7 +1688,7 @@
     {
       "id": "128-2024-M-A-047",
       "number": 47,
-      "topic": "Science – Physics",
+      "topic": "Science – Physics (Heat)",
       "question_ml": "എന്താണ് കേവലപൂജ്യം ഊഷ്മാവ്?",
       "options": {
         "A": "273°C",
@@ -1723,7 +1723,7 @@
     {
       "id": "128-2024-M-A-048",
       "number": 48,
-      "topic": "Science – Chemistry",
+      "topic": "Science – Chemistry (Periodic Table)",
       "question_ml": "S ബ്ലോക്ക് P ബ്ലോക്ക് മൂലകങ്ങളെ ചേർത്തു പറയുന്ന പേര് :",
       "options": {
         "A": "ലോഹങ്ങൾ",
@@ -1754,7 +1754,7 @@
     {
       "id": "128-2024-M-A-049",
       "number": 49,
-      "topic": "Science – Chemistry",
+      "topic": "Science – Chemistry (Hydrogen, Oxygen and Other Gases)",
       "question_ml": "ലോഹങ്ങൾ നേർപ്പിച്ച ആസിഡുമായി പ്രവർത്തിക്കുമ്പോൾ ഉണ്ടാകുന്ന വാതകം :",
       "options": {
         "A": "ഓക്സിജൻ",
@@ -1785,7 +1785,7 @@
     {
       "id": "128-2024-M-A-050",
       "number": 50,
-      "topic": "Science – Chemistry",
+      "topic": "Science – Chemistry (Carbon Compounds)",
       "question_ml": "പുതുതായി കണ്ടുപിടിച്ച കാർബണിന്റെ രൂപാന്തരത്വം :",
       "options": {
         "A": "ഗ്രാഫൈറ്റ്",
@@ -1824,7 +1824,7 @@
     {
       "id": "128-2024-M-A-051",
       "number": 51,
-      "topic": "Current Affairs – Awards",
+      "topic": "Current Affairs – Nobel Prize (Chemistry)",
       "question_ml": "ഇവരിൽ ആർക്കാണ് 2023-ൽ രസതന്ത്രത്തിനുള്ള നോബൽ സമ്മാനം ലഭിച്ചത്?",
       "options": {
         "A": "മൌംഗി.ജി.ബവെണ്ടി, ലൂയിസ് ബ്രസ്, അലക്സേയേക്കിമോവ്",
@@ -2070,7 +2070,7 @@
     {
       "id": "128-2024-M-A-058",
       "number": 58,
-      "topic": "Current Affairs – Awards",
+      "topic": "Current Affairs – Kerala Awards",
       "question_ml": "ചേരുംപടി ചേർക്കുക :",
       "statements": [
         "(i) കേരളശ്രീ – (1) ഓംചേരി എൻ.എൻ. പിള്ള",
@@ -2232,7 +2232,7 @@
     {
       "id": "128-2024-M-A-063",
       "number": 63,
-      "topic": "Science & Technology – Artificial Intelligence",
+      "topic": "Current Affairs – Science & Technology: Artificial Intelligence",
       "question_ml": "ഗൂഗിളിന്റെ പുതിയ എ ഐ സംവിധാനം :",
       "options": {
         "A": "ചാറ്റ് ജി പി റ്റി",

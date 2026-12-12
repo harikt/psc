@@ -917,7 +917,7 @@
     {
       "id": "011-2025-M-A-027",
       "number": 27,
-      "topic": "Current Affairs – Awards",
+      "topic": "Current Affairs – Literary Awards",
       "question_ml": "2024 -ലെ എഴുത്തച്ഛൻ പുരസ്കാരം നേടിയതാര്?",
       "options": {
         "A": "N.S. മാധവൻ",
@@ -1021,7 +1021,7 @@
     {
       "id": "011-2025-M-A-030",
       "number": 30,
-      "topic": "Current Affairs – Awards",
+      "topic": "Current Affairs – Nobel Prize",
       "question_ml": "2024-ലെ സാഹിത്യത്തിനുള്ള നോബൽ സമ്മാനം ലഭിച്ചതാർക്കാണ്?",
       "options": {
         "A": "ഡേവിഡ് ബക്കർ",
@@ -2660,7 +2660,7 @@
     {
       "id": "011-2025-M-A-078",
       "number": 78,
-      "topic": "Science – Chemistry",
+      "topic": "Science – Chemistry (Hydrogen, Oxygen and Other Gases)",
       "question_ml": "ഹൈഡ്രജന്റെ ഗുണങ്ങളുമായി ബന്ധപ്പെട്ട് ചില പ്രസ്താവനകൾ തന്നിരിക്കുന്നു. ഈ പ്രസ്താവനകൾ പരിശോധിച്ച് ശരിയായ ഉത്തരം കണ്ടെത്തുക",
       "statements": [
         "(i) ഹൈഡ്രജൻ നിറമോ മണമോ ഇല്ല",
@@ -2730,7 +2730,7 @@
     {
       "id": "011-2025-M-A-080",
       "number": 80,
-      "topic": "Science – Chemistry",
+      "topic": "Science – Chemistry (Periodic Table)",
       "question_ml": "അറ്റോമിക സംഖ്യ 8 ആയ മൂലകമാണ്________.",
       "options": {
         "A": "H",

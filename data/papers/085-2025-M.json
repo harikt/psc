@@ -332,7 +332,7 @@
     {
       "id": "085-2025-M-A-010",
       "number": 10,
-      "topic": "Science & Technology – Space",
+      "topic": "Current Affairs – Space",
       "question_ml": "ചന്ദ്രന്റെ ദക്ഷിണ ധ്രുവത്തിൽ പേടകമിറക്കിയ ഇന്ത്യയുടെ ചാന്ദ്രദൗത്യം",
       "options": {
         "A": "ചന്ദ്രയാൻ I",
@@ -1013,7 +1013,7 @@
     {
       "id": "085-2025-M-A-029",
       "number": 29,
-      "topic": "Current Affairs – Awards",
+      "topic": "Current Affairs – Nobel Prize (Medicine)",
       "question_ml": "2024-ലെ വൈദ്യശാസ്ത്രത്തിനുള്ള നോബൽ സമ്മാനം വിക്ടർ ആംബ്രോസിനും ഗാരി റുവ്കനും ലഭിച്ചത് ഏത് കണ്ടുപിടുത്തത്തിനാണ് ?",
       "options": {
         "A": "മൈക്രോ പ്രോട്ടീൻ",
@@ -1044,7 +1044,7 @@
     {
       "id": "085-2025-M-A-030",
       "number": 30,
-      "topic": "Science – Physics",
+      "topic": "Science – Physics (Units and Measurement)",
       "question_ml": "താഴെ കൊടുത്തിരിക്കുന്നവയിൽ അടിസ്ഥാന അളവ് ഏതാണ് ?",
       "options": {
         "A": "വ്യാപ്തം",
@@ -1075,7 +1075,7 @@
     {
       "id": "085-2025-M-A-031",
       "number": 31,
-      "topic": "Science – Physics",
+      "topic": "Science – Physics (Force and Pressure)",
       "question_ml": "ഒരു വസ്തു അതിന്റെ തുലനാവസ്ഥയിൽ ആകെ ബലം",
       "options": {
         "A": "പൂജ്യം",
@@ -1102,7 +1102,7 @@
     {
       "id": "085-2025-M-A-032",
       "number": 32,
-      "topic": "Science & Technology – Space",
+      "topic": "Current Affairs – Space",
       "question_ml": "ചന്ദ്രനിൽ ഇറങ്ങുന്ന ആദ്യ സ്വകാര്യ പേടകം",
       "options": {
         "A": "ലൂണ 2",
@@ -1137,7 +1137,7 @@
     {
       "id": "085-2025-M-A-033",
       "number": 33,
-      "topic": "Science – Chemistry",
+      "topic": "Science – Chemistry (Carbon Compounds)",
       "question_ml": "താഴെപ്പറയുന്നവയിൽ കാർബണിന്റെ രൂപാന്തരമല്ലാത്തത് ഏത് ?",
       "options": {
         "A": "ഗ്രാഫൈറ്റ്",
@@ -1168,7 +1168,7 @@
     {
       "id": "085-2025-M-A-034",
       "number": 34,
-      "topic": "Science – Chemistry",
+      "topic": "Science – Chemistry (Acids and Bases)",
       "question_ml": "അക്വാറീജിയ ഏതൊക്കെ ആസിഡുകളുടെ മിശ്രിതമാണ് ?",
       "options": {
         "A": "സൾഫ്യൂരിക്ക് ആസിഡിന്റേയും ഹൈഡ്രോക്ലോറിക്ക് ആസിഡിന്റേയും",
@@ -1202,7 +1202,7 @@
     {
       "id": "085-2025-M-A-035",
       "number": 35,
-      "topic": "Science – Chemistry",
+      "topic": "Science – Chemistry (Acids and Bases)",
       "question_ml": "ഒരു ന്യൂട്രൽ ലായനിയുടെ PHമൂല്യം എത്ര ?",
       "options": {
         "A": "പൂജ്യം",
@@ -1737,7 +1737,7 @@
     {
       "id": "085-2025-M-A-054",
       "number": 54,
-      "topic": "Science – Chemistry",
+      "topic": "Science – Chemistry (States of Matter)",
       "question_ml": "താഴെപ്പറയുന്നവയിൽ ഉത്പതനത്തിന് (സബ്ലിമേഷൻ) ഉദാഹരണമായിപ്പറയാവുന്ന വസ്തു",
       "statements": [
         "i. ഗ്രാമ്പൂ",
@@ -1840,7 +1840,7 @@
     {
       "id": "085-2025-M-A-057",
       "number": 57,
-      "topic": "Science – Physics",
+      "topic": "Science – Physics (Electricity and Magnetism)",
       "question_ml": "ഓം നിയമം (Ohm's Law) പ്രകാരം താഴെപ്പറയുന്നവയിൽ ഏതാണ് ശരി ?",
       "options": {
         "A": "V = IR",
@@ -1907,7 +1907,7 @@
     {
       "id": "085-2025-M-A-059",
       "number": 59,
-      "topic": "Science – Chemistry",
+      "topic": "Science – Chemistry (Hydrogen, Oxygen and Other Gases)",
       "question_ml": "താഴെപ്പറയുന്നവയിൽ ശ്വാസകോശത്തിലെത്തിയാൽ ഏറ്റവും അപകടകരമായ വാതകമേത് ?",
       "options": {
         "A": "കാർബൺ ഡൈ ഓക്സൈഡ്",
@@ -2056,7 +2056,7 @@
     {
       "id": "085-2025-M-A-063",
       "number": 63,
-      "topic": "Science – Chemistry",
+      "topic": "Science – Chemistry (Fuels)",
       "question_ml": "CNG യുടെ പ്രധാന ഘടകമാണ്",
       "options": {
         "A": "മീതേൻ",
@@ -2114,7 +2114,7 @@
     {
       "id": "085-2025-M-A-065",
       "number": 65,
-      "topic": "Science – Biology",
+      "topic": "Science – Biology (Hormones)",
       "question_ml": "എമർജൻസി ഹോർമോണായി അറിയപ്പെടുന്നത് ഏത് ?",
       "options": {
         "A": "ഇൻസുലിൻ",
@@ -2149,7 +2149,7 @@
     {
       "id": "085-2025-M-A-066",
       "number": 66,
-      "topic": "Science – Chemistry",
+      "topic": "Science – Chemistry (Hydrogen, Oxygen and Other Gases)",
       "question_ml": "അന്തരീക്ഷ വായുവിൽ ഓക്സിജന്റെ അളവ് ഏകദേശം എത്ര ശതമാനമാണ് ?",
       "options": {
         "A": "41%",
@@ -2176,7 +2176,7 @@
     {
       "id": "085-2025-M-A-067",
       "number": 67,
-      "topic": "Science – Biology",
+      "topic": "Science – Biology (Respiration)",
       "question_ml": "സാധാരണ നിലയിൽ ശ്വസിക്കുമ്പോൾ ഓരോ തവണയും അകത്തേക്കെടുക്കുകയോ പുറത്തേക്കു വിടുകയോ ചെയ്യുന്ന വായുവിന്റെ അളവാണ്",
       "options": {
         "A": "ടൈഡൽ വോളിയം",
@@ -2207,7 +2207,7 @@
     {
       "id": "085-2025-M-A-068",
       "number": 68,
-      "topic": "Science – Biology",
+      "topic": "Science – Biology (Vitamins)",
       "question_ml": "രക്തം കട്ടപിടിക്കുന്നതിനു സഹായിക്കുന്ന വിറ്റാമിൻ ആണ്",
       "options": {
         "A": "വിറ്റാമിൻ A",

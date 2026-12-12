@@ -1357,7 +1357,7 @@
     {
       "id": "097-2025-M-A-041",
       "number": 41,
-      "topic": "Science – Chemistry",
+      "topic": "Science – Chemistry (Acids and Bases)",
       "question_ml": "അമ്ലമഴയുടെ pH മൂല്യം ഏകദേശം :",
       "options": {
         "A": "5.6ൽ താഴെ",
@@ -1388,7 +1388,7 @@
     {
       "id": "097-2025-M-A-042",
       "number": 42,
-      "topic": "Science – Physics",
+      "topic": "Science – Physics (Motion)",
       "question_ml": "ഏതൊരു പ്രവർത്തനത്തിനും തുല്യവും വിപരീതവുമായ ഒരു പ്രതിപ്രവർത്തനം ഉണ്ടായിരിക്കും. ഇത് ന്യൂട്ടന്റെ എത്രാമത്തെ ചലന നിയമമാണ്?",
       "options": {
         "A": "ഒന്നാം ചലനനിയമം",
@@ -1423,7 +1423,7 @@
     {
       "id": "097-2025-M-A-043",
       "number": 43,
-      "topic": "Science – Physics",
+      "topic": "Science – Physics (Electromagnetic Waves)",
       "question_ml": "വൈദ്യുതകാന്തിക തരംഗങ്ങളിൽ ആവൃത്തി ഏറ്റവും കൂടിയ തരംഗം ഏതാണ്?",
       "options": {
         "A": "ഗാമാകിരണം",
@@ -1454,7 +1454,7 @@
     {
       "id": "097-2025-M-A-044",
       "number": 44,
-      "topic": "Science – Physics",
+      "topic": "Science – Physics (Gravitation)",
       "question_ml": "ഭൂമിയുടെ കേന്ദ്രത്തിൽ ഗ്രാവിറ്റി മൂലമുള്ള ത്വരണം ‘g’ യുടെ മൂല്യം :",
       "options": {
         "A": "9.8 m/s²",
@@ -1554,7 +1554,7 @@
     {
       "id": "097-2025-M-A-047",
       "number": 47,
-      "topic": "Science – Chemistry",
+      "topic": "Science – Chemistry (Mole Concept)",
       "question_ml": "132 g കാർബൺ ഡൈ ഓക്സൈഡിൽ എത്ര മോൾ CO₂ അടങ്ങിയിരിക്കുന്നു എന്ന് കണ്ടെത്തുക :",
       "options": {
         "A": "1 മോൾ",
@@ -1585,7 +1585,7 @@
     {
       "id": "097-2025-M-A-048",
       "number": 48,
-      "topic": "Science – Chemistry",
+      "topic": "Science – Chemistry (Solutions)",
       "question_ml": "ഒരു നിശ്ചിത താപനിലയിൽ പൂരിതമാകാൻ ആവശ്യമായതിൽ കൂടുതൽ ലീനം ലയിച്ചു ചേർന്ന ലായനിയെ പറയുന്ന പേര് എന്ത്?",
       "options": {
         "A": "അതിപൂരിത ലായനി",
@@ -1620,7 +1620,7 @@
     {
       "id": "097-2025-M-A-049",
       "number": 49,
-      "topic": "Science – Chemistry",
+      "topic": "Science – Chemistry (Metals and Ores)",
       "question_ml": "സ്ഥിരകാന്തങ്ങൾ നിർമ്മിക്കാൻ ഉപയോഗിക്കുന്നത് ഏത് ലോഹസങ്കരമാണ്?",
       "options": {
         "A": "അൽനിക്കോ",
@@ -1658,7 +1658,7 @@
     {
       "id": "097-2025-M-A-050",
       "number": 50,
-      "topic": "Science – Chemistry",
+      "topic": "Science – Chemistry (Chemical Reactions)",
       "question_ml": "ഒരു ചരക്ക് കപ്പൽ അപകടത്തിൽ പെട്ടാൽ അതിലെ കണ്ടെയ്നറുകളിൽ കാത്സ്യം കാർബൈഡ് ഉണ്ടെങ്കിൽ അതിന് ജലവുമായി സമ്പർക്കമുണ്ടാകുമ്പോൾ പുറത്തു വരുന്ന വാതകം ഏത്?",
       "options": {
         "A": "ഹൈഡ്രജൻ",
@@ -2077,7 +2077,7 @@
     {
       "id": "097-2025-M-A-062",
       "number": 62,
-      "topic": "Science & Technology – Artificial Intelligence",
+      "topic": "Current Affairs – Science & Technology: Artificial Intelligence",
       "question_ml": "2025 ജനുവരിയിൽ ചൈനീസ് കമ്പനി അവതരിപ്പിച്ച ആർട്ടിഫിഷ്യൽ ഇന്റലിജൻസ് അടിസ്ഥാനമാക്കി പ്രവർത്തിക്കുന്ന ചാറ്റ്ബോട്ട് ആണ് :",
       "options": {
         "A": "ChatGPT",
@@ -2112,7 +2112,7 @@
     {
       "id": "097-2025-M-A-063",
       "number": 63,
-      "topic": "Science & Technology – Quantum Technology",
+      "topic": "Current Affairs – Science & Technology",
       "question_ml": "ഇന്ത്യയിലെ ക്വാണ്ടം ഇൻഡസ്ട്രി വികസിപ്പിക്കുന്നതിനായി ആദ്യത്തെ ക്വാണ്ടം വാലി ടെക് പാർക്ക് ആരംഭിച്ചത് ഏത് നഗരത്തിലാണ്?",
       "options": {
         "A": "ബെംഗളൂരു",

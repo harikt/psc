@@ -548,7 +548,7 @@
     {
       "id": "041-2024-M-A-012",
       "number": 12,
-      "topic": "Science & Technology – Space",
+      "topic": "Current Affairs – Space",
       "question_ml": "ഖഗോള സ്രോതസ്സുകളിൽ നിന്നുള്ള എക്സ്-റേ ഉദ്വമനത്തിന്റെ ബഹിരാകാശത്തെ അടിസ്ഥാനമാക്കിയുള്ള ധ്രുവീകരണ അളവുകളിൽ ഗവേഷണം നടത്താൻ 2024 ജനുവരി 1-ന് ISRO വിക്ഷേപിച്ച ശാസ്ത്രീയ ഉപഗ്രഹം തിരിച്ചറിയുക.",
       "question_en": "Identify the scientific satellite launched by ISRO on January 1, 2024 to carry out the research in space based polarization measurements of x-ray emission from celestial sources.",
       "options": {
@@ -2087,7 +2087,7 @@
     {
       "id": "041-2024-M-A-045",
       "number": 45,
-      "topic": "Science – Physics",
+      "topic": "Science – Physics (Modern Physics)",
       "question_ml": "ആവശ്യത്തിന് ഉയർന്ന ആവൃത്തിയിലുള്ള പ്രകാശത്തിന് വിധേയമാകുമ്പോൾ മെറ്റീരിയലിൽ നിന്ന് ഇലക്ട്രോണുകൾ പുറപ്പെടുവിക്കുന്ന പ്രതിഭാസത്തിന് പേര് നൽകുക.",
       "question_en": "Name the phenomenon where electrons are emitted from a material when it is exposed to light of sufficiently high frequency.",
       "options": {
@@ -2133,7 +2133,7 @@
     {
       "id": "041-2024-M-A-046",
       "number": 46,
-      "topic": "Science – Physics",
+      "topic": "Science – Physics (Light)",
       "question_ml": "ഒരു പ്രിസത്തിലൂടെ കടന്നുപോകുമ്പോൾ പ്രകാശത്തെ അതിന്റെ ഘടക നിറങ്ങളിലേക്ക് വേർതിരിക്കുന്നത് വിശദീകരിക്കുന്ന പ്രതിഭാസം _______ ആണ്.",
       "question_en": "The phenomenon that explains the separation of light into its constituent colors when passing through a prism is",
       "options": {
@@ -2183,7 +2183,7 @@
     {
       "id": "041-2024-M-A-047",
       "number": 47,
-      "topic": "Science – Physics",
+      "topic": "Science – Physics (Electromagnetic Waves)",
       "question_ml": "താഴെപ്പറയുന്നവയിൽ ഏതാണ് ഏറ്റവും ദൈർഘ്യമേറിയ തരംഗദൈർഘ്യമുള്ള വൈദ്യുതകാന്തിക വികിരണങ്ങൾ ?",
       "question_en": "Which of the following electromagnetic radiation has the longest wavelength ?",
       "options": {
@@ -2225,7 +2225,7 @@
     {
       "id": "041-2024-M-A-048",
       "number": 48,
-      "topic": "Science & Technology – Space",
+      "topic": "Current Affairs – Space",
       "question_ml": "ആദിത്യ-L1ൽ ഉപയോഗിക്കുന്ന റോക്കറ്റ് ഏതാണ് ?",
       "question_en": "Which rocket is used in Aditya-L1 ?",
       "options": {
@@ -2267,7 +2267,7 @@
     {
       "id": "041-2024-M-A-049",
       "number": 49,
-      "topic": "Science – Chemistry",
+      "topic": "Science – Chemistry (Chemical Bonding)",
       "question_ml": "കെമിക്കൽ ബോണ്ടിംഗ് സംബന്ധിച്ച് ഏത് പ്രസ്താവന(കൾ)യാണ് ശരി ?",
       "question_en": "Which statement(s) is/are correct regarding chemical bonding ?",
       "statements": [
@@ -2321,7 +2321,7 @@
     {
       "id": "041-2024-M-A-050",
       "number": 50,
-      "topic": "Science – Chemistry",
+      "topic": "Science – Chemistry (Hydrogen, Oxygen and Other Gases)",
       "question_ml": "ഹീലിയത്തെ സംബന്ധിച്ച് താഴെ പറയുന്നവയിൽ ഏതാണ് ശരിയല്ലാത്തത് ?",
       "question_en": "Which one of the statement is not correct about Helium ?",
       "options": {
@@ -2363,7 +2363,7 @@
     {
       "id": "041-2024-M-A-051",
       "number": 51,
-      "topic": "Science – Chemistry",
+      "topic": "Science – Chemistry (Solutions)",
       "question_ml": "ലായകത സംബന്ധിച്ച് താഴെപ്പറയുന്ന പ്രസ്താവനകളിൽ ഏതാണ് ശരി?",
       "question_en": "Which of the statements are correct regarding solubility?",
       "statements": [
@@ -2726,7 +2726,7 @@
     {
       "id": "041-2024-M-A-058",
       "number": 58,
-      "topic": "Current Affairs – Awards",
+      "topic": "Current Affairs – Nobel Prize",
       "question_ml": "2023-ലെ നൊബേൽ സമ്മാന ജേതാക്കളുടെ ശരിയായ ജോഡി കണ്ടെത്തുക.",
       "question_en": "Find the correct pair of Nobel Laureates of 2023.",
       "statements": [

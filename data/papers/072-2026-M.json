@@ -211,7 +211,7 @@
     {
       "id": "072-2026-M-A-006",
       "number": 6,
-      "topic": "Current Affairs – Awards",
+      "topic": "Current Affairs – Literary Awards",
       "question_ml": "2025-ലെ ഓടക്കുഴൽ പുരസ്കാരം നേടിയ വ്യക്തി :",
       "options": {
         "A": "ഇ.വി. രാമകൃഷ്ണൻ",
@@ -2086,7 +2086,7 @@
     {
       "id": "072-2026-M-A-061",
       "number": 61,
-      "topic": "Science – Biology",
+      "topic": "Science – Biology (Circulation)",
       "question_ml": "താഴെ കൊടുത്തിരിക്കുന്ന പ്രസ്താവനകളിൽ ലിംഫ് വ്യവസ്ഥയെക്കുറിച്ച് ശരിയല്ലാത്തത് ഏത്?",
       "options": {
         "A": "സ്പ്ലീൻ, തൈമസ് ഗ്രന്ഥി എന്നിവ ഉൾപ്പെടുന്നു",
@@ -2113,7 +2113,7 @@
     {
       "id": "072-2026-M-A-062",
       "number": 62,
-      "topic": "Science – Biology",
+      "topic": "Science – Biology (Genetics)",
       "question_ml": "DNA-യിൽ ഉള്ളതും RNA-യിൽ ഇല്ലാത്തതുമായ നൈട്രജൻ ബേസ് ഏതാണ്?",
       "options": {
         "A": "അഡിനിൻ",
@@ -2391,7 +2391,7 @@
     {
       "id": "072-2026-M-A-071",
       "number": 71,
-      "topic": "Science – Chemistry",
+      "topic": "Science – Chemistry (Metals and Ores)",
       "question_ml": "ധാതുക്കളെയും അയിരുകളെയും സംബന്ധിച്ച് താഴെ കൊടുത്ത പ്രസ്താവനകളിൽ ശരിയായത് ഏത്?",
       "options": {
         "A": "എല്ലാ ധാതുക്കളും അയിരുകളാണ് എന്നാൽ എല്ലാ അയിരുകളും ധാതുക്കളല്ല",
@@ -2418,7 +2418,7 @@
     {
       "id": "072-2026-M-A-072",
       "number": 72,
-      "topic": "Science – Chemistry",
+      "topic": "Science – Chemistry (Hydrogen, Oxygen and Other Gases)",
       "question_ml": "സിങ്ക് ലോഹവും നേർപ്പിച്ച ഹൈഡ്രോക്ലോറിക് ആസിഡും തമ്മിൽ പ്രവർത്തിപ്പിച്ചാൽ പുറത്തേക്കു വരുന്ന വാതകം ഏത്?",
       "options": {
         "A": "ഓക്സിജൻ",
@@ -2449,7 +2449,7 @@
     {
       "id": "072-2026-M-A-073",
       "number": 73,
-      "topic": "Science – Physics",
+      "topic": "Science – Physics (Heat)",
       "question_ml": "ശുദ്ധജലത്തിന് പരമാവധി സാന്ദ്രത ലഭിക്കുന്നത് ഏത് ഊഷ്മാവിൽ ആണ്?",
       "options": {
         "A": "0 °C",
@@ -2476,7 +2476,7 @@
     {
       "id": "072-2026-M-A-074",
       "number": 74,
-      "topic": "Science – Chemistry",
+      "topic": "Science – Chemistry (Atomic Structure)",
       "question_ml": "ഒരാറ്റത്തിന്റെ മൂന്നാമത്തെ ഓർബിറ്റിൽ ഉൾക്കൊള്ളാവുന്ന പരമാവധി ഇലക്ട്രോൺ എത്ര?",
       "options": {
         "A": "10",
@@ -2503,7 +2503,7 @@
     {
       "id": "072-2026-M-A-075",
       "number": 75,
-      "topic": "Science – Physics",
+      "topic": "Science – Physics (Sound)",
       "question_ml": "ഒരു വസ്തുവിന്റെ സ്വാഭാവിക ആവൃത്തിയെ സ്വാധീനിക്കാത്ത ഘടകമേത്?",
       "options": {
         "A": "വസ്തുവിന്റെ നീളം",
@@ -2530,7 +2530,7 @@
     {
       "id": "072-2026-M-A-076",
       "number": 76,
-      "topic": "Science – Physics",
+      "topic": "Science – Physics (Light)",
       "question_ml": "പ്രകാശം ഒരു പ്രതലത്തിൽ പതിക്കുമ്പോൾ പതനകോണും പ്രതിഫലനകോണും തുല്യമാകുന്നത് എപ്പോൾ?",
       "options": {
         "A": "എപ്പോഴും തുല്യമാണ്",
@@ -2557,7 +2557,7 @@
     {
       "id": "072-2026-M-A-077",
       "number": 77,
-      "topic": "Science – Physics",
+      "topic": "Science – Physics (Units and Measurement)",
       "question_ml": "ഒരു കലോറി എത്ര ജൂൾ ആണ്?",
       "options": {
         "A": "100 ജൂൾ",
@@ -2584,7 +2584,7 @@
     {
       "id": "072-2026-M-A-078",
       "number": 78,
-      "topic": "Science – Physics",
+      "topic": "Science – Physics (Units and Measurement)",
       "question_ml": "പ്രവർത്തിയുടെ അതേ യൂണിറ്റ് ഉള്ള അളവ് ഏത്?",
       "options": {
         "A": "പവർ",
@@ -2611,7 +2611,7 @@
     {
       "id": "072-2026-M-A-079",
       "number": 79,
-      "topic": "Science – Chemistry",
+      "topic": "Science – Chemistry (Atomic Structure)",
       "question_ml": "ക്യാൻസർ ചികിത്സയ്ക്ക് ഉപയോഗിക്കുന്ന ഐസോടോപ്പ് ഏത്?",
       "options": {
         "A": "കോബാൾട്ട്-60",
@@ -2650,7 +2650,7 @@
     {
       "id": "072-2026-M-A-080",
       "number": 80,
-      "topic": "Science – Physics",
+      "topic": "Science – Physics (Units and Measurement)",
       "question_ml": "അടിസ്ഥാന യൂണിറ്റുകളായ മീറ്റർ, കിലോഗ്രാം, സെക്കന്റ് എന്നിവ ഉപയോഗിച്ച് പവറിന്റെ യൂണിറ്റ് എഴുതിയാൽ ശരിയായത് ഏത്?",
       "options": {
         "A": "kg m²/s³",

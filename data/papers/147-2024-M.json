@@ -1170,7 +1170,7 @@
     {
       "id": "147-2024-M-A-033",
       "number": 33,
-      "topic": "Current Affairs – Awards",
+      "topic": "Current Affairs – Film Awards",
       "question_ml": "ആനന്ദ് എകർഷി ഈ സമീപകാലത്ത് വാർത്തയിൽ ഇടം നേടിയ വ്യക്തിയാണ്. എന്തുമായി ബന്ധപ്പെട്ടാണ് അദ്ദേഹം ശ്രദ്ധേയനായത്?",
       "options": {
         "A": "മികച്ച നോവലിസ്റ്റിനുള്ള സാഹിത്യ അക്കാദമി പുരസ്കാരം",
@@ -1647,7 +1647,7 @@
     {
       "id": "147-2024-M-A-046",
       "number": 46,
-      "topic": "Science & Technology – Artificial Intelligence",
+      "topic": "Current Affairs – Science & Technology: Artificial Intelligence",
       "question_ml": "കേരളത്തിൽ ആദ്യമായി ഡിജിറ്റൽ സർവ്വകലാശാല വികസിപ്പിച്ചെടുത്ത AI പ്രാസസർ എന്തു പേരിൽ അറിയപ്പെടുന്നു?",
       "options": {
         "A": "കോർ",
@@ -2148,7 +2148,7 @@
     {
       "id": "147-2024-M-A-060",
       "number": 60,
-      "topic": "Science – Chemistry",
+      "topic": "Science – Chemistry (Periodic Table)",
       "question_ml": "തന്നിരിക്കുന്ന മൂലകങ്ങളിൽ ഒന്നിന്റെ നാമകരണം നിറത്തിന്റെ അടിസ്ഥാനത്തിലാണ്. ഏതാണ് ആ മൂലകം?",
       "options": {
         "A": "പ്ലൂട്ടോണിയം",
@@ -2183,7 +2183,7 @@
     {
       "id": "147-2024-M-A-061",
       "number": 61,
-      "topic": "Science – Chemistry",
+      "topic": "Science – Chemistry (Metals and Ores)",
       "question_ml": "സിങ്കിന്റെ അയിരേത്?",
       "options": {
         "A": "ഹേമറ്റൈറ്റ്",
@@ -2218,7 +2218,7 @@
     {
       "id": "147-2024-M-A-062",
       "number": 62,
-      "topic": "Science – Chemistry",
+      "topic": "Science – Chemistry (Metals and Ores)",
       "question_ml": "മാർബിളിൽ അടങ്ങിയിരിക്കുന്ന ലോഹം :",
       "options": {
         "A": "മഗ്നീഷ്യം",
@@ -2257,7 +2257,7 @@
     {
       "id": "147-2024-M-A-063",
       "number": 63,
-      "topic": "Science – Chemistry",
+      "topic": "Science – Chemistry (Periodic Table)",
       "question_ml": "ചില ശുദ്ധ പദാർത്ഥങ്ങൾ ചുവടെ നൽകിയിരിക്കുന്നു.\nകാർബൺ ഡൈ ഓക്സൈഡ്, നൈട്രജൻ, ജലം, പഞ്ചസാര\nഇതിൽ കൂട്ടത്തിൽ പെടാത്തത് ഏത്?",
       "options": {
         "A": "കാർബൺ ഡൈ ഓക്സൈഡ്",
@@ -2296,7 +2296,7 @@
     {
       "id": "147-2024-M-A-064",
       "number": 64,
-      "topic": "Science – Physics",
+      "topic": "Science – Physics (Light)",
       "question_ml": "ജലം നിറച്ച ഒരു ബീക്കറിലേക്ക് ഒരു പെൻസിൽ ചരിച്ച് ഇറക്കി വച്ച് നിരീക്ഷിച്ചപ്പോൾ അത് വളഞ്ഞിരിക്കുന്നതായി തോന്നുന്നു. കാരണം എന്ത്?",
       "options": {
         "A": "അപവർത്തനം",
@@ -2816,7 +2816,7 @@
     {
       "id": "147-2024-M-A-079",
       "number": 79,
-      "topic": "Current Affairs – Nobel Prize",
+      "topic": "Current Affairs – Nobel Prize (Medicine)",
       "question_ml": "2023 ലെ വൈദ്യശാസ്ത്ര നോബൽ സമ്മാനം നേടിയതാര്?",
       "options": {
         "A": "കാറ്റലിൻ കാരിക്കോ, ഡ്രൂ വേയ്സ്മാൻ",

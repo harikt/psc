@@ -456,7 +456,7 @@
     {
       "id": "005-2025-M-A-014",
       "number": 14,
-      "topic": "Science – Chemistry",
+      "topic": "Science – Chemistry (Daily Life)",
       "question_ml": "ടൂത്ത് പേസ്റ്റിലെ പ്രധാന ഘടകമാണ്",
       "options": {
         "A": "ഹേമറ്റൈറ്റ്",
@@ -1625,7 +1625,7 @@
     {
       "id": "005-2025-M-A-052",
       "number": 52,
-      "topic": "Current Affairs – Awards",
+      "topic": "Current Affairs – Nobel Prize",
       "question_ml": "2024-ലെ സമാധാനത്തിനുള്ള നൊബേൽ പുരസ്കാരം നേടിയ സംഘടന",
       "options": {
         "A": "നിഹോൺ ഹിഡാൻക്യോ",
@@ -1906,7 +1906,7 @@
     {
       "id": "005-2025-M-A-061",
       "number": 61,
-      "topic": "Science – Biology",
+      "topic": "Science – Biology (Plants)",
       "question_ml": "സസ്യങ്ങളിൽ ബീജ സംയോഗത്തിന് ശേഷം നടക്കുന്ന പ്രവർത്തനം ഏതാണ് ?",
       "options": {
         "A": "ഓവ്യൂൾ വിത്താകുന്നു",
@@ -1966,7 +1966,7 @@
     {
       "id": "005-2025-M-A-063",
       "number": 63,
-      "topic": "Science – Biology",
+      "topic": "Science – Biology (Cell)",
       "question_ml": "ഗ്രന്ഥീകോശങ്ങളിൽ കൂടുതലായി കാണപ്പെടുന്ന കോശാംഗം തിരഞ്ഞെടുക്കുക.",
       "options": {
         "A": "ഫേനം",
@@ -2001,7 +2001,7 @@
     {
       "id": "005-2025-M-A-064",
       "number": 64,
-      "topic": "Science – Biology",
+      "topic": "Science – Biology (Blood)",
       "question_ml": "താഴെ തന്നിരിക്കുന്നവയിൽ രക്തത്തിൽ കാണുന്ന പ്രോട്ടീൻ കണ്ടെത്തുക.",
       "options": {
         "A": "ക്രിയാറ്റിനിൻ",
@@ -2032,7 +2032,7 @@
     {
       "id": "005-2025-M-A-065",
       "number": 65,
-      "topic": "Science – Biology",
+      "topic": "Science – Biology (Digestion)",
       "question_ml": "തന്നിരിക്കുന്നവയിൽ മാംസ്യത്തിന്റെ ദഹനവുമായി ബന്ധമില്ലാത്തത് തിരഞ്ഞെടുക്കുക.",
       "options": {
         "A": "പ്രോട്ടിയേസ്",
@@ -2059,7 +2059,7 @@
     {
       "id": "005-2025-M-A-066",
       "number": 66,
-      "topic": "Science – Biology",
+      "topic": "Science – Biology (Hormones)",
       "question_ml": "തന്നിരിക്കുന്നവയിൽ നിന്ന് തെറ്റായ പ്രസ്താവന കണ്ടെത്തുക.",
       "options": {
         "A": "വൃക്കയിൽ ജലത്തിന്റെ പുനരാഗിരണത്തിലൂടെ വാസോപ്രസിൻ ശരീരത്തിലെ ജലത്തിന്റെ അളവ് ക്രമീകരിക്കുന്നു.",
@@ -2154,7 +2154,7 @@
     {
       "id": "005-2025-M-A-069",
       "number": 69,
-      "topic": "Science – Biology",
+      "topic": "Science – Biology (Human Skeleton)",
       "question_ml": "കൈക്കുഴ, കാൽക്കുഴ എന്നിവിടങ്ങളിൽ കാണപ്പെടുന്ന അസ്ഥിസന്ധി ഏത് ?",
       "options": {
         "A": "ഗോളരസന്ധി",
@@ -2189,7 +2189,7 @@
     {
       "id": "005-2025-M-A-070",
       "number": 70,
-      "topic": "Science – Biology",
+      "topic": "Science – Biology (Nervous System)",
       "question_ml": "സിനാപ്സ് – ഇതുമായി ബന്ധപ്പെട്ട ശരിയായ പ്രസ്താവനകൾ തിരഞ്ഞെടുക്കുക.",
       "statements": [
         "i. രണ്ട് നെഫ്രോണുകൾക്കിടയിൽ കാണുന്നു.",
@@ -2226,7 +2226,7 @@
     {
       "id": "005-2025-M-A-071",
       "number": 71,
-      "topic": "Science – Chemistry",
+      "topic": "Science – Chemistry (Periodic Table)",
       "question_ml": "ഇലക്ട്രോ നെഗറ്റിവിറ്റി ഏറ്റവും കൂടിയ മൂലകം ഏത് ?",
       "options": {
         "A": "ക്ലോറിൻ",
@@ -2257,7 +2257,7 @@
     {
       "id": "005-2025-M-A-072",
       "number": 72,
-      "topic": "Science – Chemistry",
+      "topic": "Science – Chemistry (Metals and Ores)",
       "question_ml": "സ്ഥിരകാന്തങ്ങൾ നിർമിക്കാൻ ഉപയോഗിക്കുന്ന അലോയ് സ്റ്റീൽ",
       "options": {
         "A": "നിക്രോം",
@@ -2292,7 +2292,7 @@
     {
       "id": "005-2025-M-A-073",
       "number": 73,
-      "topic": "Science – Chemistry",
+      "topic": "Science – Chemistry (Carbon Compounds)",
       "question_ml": "താഴെ തന്നിരിക്കുന്നവയിൽ തെർമോപ്ലാസ്റ്റിക് അല്ലാത്തത് ഏത് ?",
       "options": {
         "A": "പോളിത്തീൻ",
@@ -2319,7 +2319,7 @@
     {
       "id": "005-2025-M-A-074",
       "number": 74,
-      "topic": "Science – Physics",
+      "topic": "Science – Physics (Modern Physics)",
       "question_ml": "പ്രോട്ടോണിന് ആ പേര് നൽകിയ ശാസ്ത്രജ്ഞൻ",
       "options": {
         "A": "ഏണസ്റ്റ് റൂഥർഫോർഡ്",
@@ -2354,7 +2354,7 @@
     {
       "id": "005-2025-M-A-075",
       "number": 75,
-      "topic": "Science – Chemistry",
+      "topic": "Science – Chemistry (Fuels)",
       "question_ml": "എൽ. പി. ജി. യിലെ മുഖ്യ ഘടകം",
       "options": {
         "A": "മീഥെയ്ൻ",
@@ -2385,7 +2385,7 @@
     {
       "id": "005-2025-M-A-076",
       "number": 76,
-      "topic": "Science – Physics",
+      "topic": "Science – Physics (Motion)",
       "question_ml": "പ്രവേഗമാറ്റത്തിന്റെ നിരക്ക്",
       "options": {
         "A": "വേഗത",
@@ -2412,7 +2412,7 @@
     {
       "id": "005-2025-M-A-077",
       "number": 77,
-      "topic": "Science – Physics",
+      "topic": "Science – Physics (Units and Measurement)",
       "question_ml": "ബലത്തിന്റെ യൂണിറ്റ് ഏത് ?",
       "options": {
         "A": "പാസ്കൽ",
@@ -2443,7 +2443,7 @@
     {
       "id": "005-2025-M-A-078",
       "number": 78,
-      "topic": "Science – Physics",
+      "topic": "Science – Physics (Work and Energy)",
       "question_ml": "ഒരു വസ്തുവിന് അതിന്റെ ചലനം കൊണ്ട് ലഭ്യമാകുന്ന ഊർജ്ജമാണ്",
       "options": {
         "A": "സ്ഥിതികോർജ്ജം",
@@ -2496,7 +2496,7 @@
     {
       "id": "005-2025-M-A-080",
       "number": 80,
-      "topic": "Science – Physics",
+      "topic": "Science – Physics (Sound)",
       "question_ml": "കടലിന്റെ ആഴം അളക്കുന്നതിനുള്ള ഉപകരണം ആണ് സോണാർ. ഇതിൽ ഉപയോഗിച്ചിരിക്കുന്ന തരംഗം",
       "options": {
         "A": "അൽട്രാസോണിക്",

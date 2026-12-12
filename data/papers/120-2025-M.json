@@ -681,7 +681,7 @@
     {
       "id": "120-2025-M-A-021",
       "number": 21,
-      "topic": "Science – Physics",
+      "topic": "Science – Physics (Force and Pressure)",
       "question_ml": "A wire of length 3 m and cross-sectional area 2 mm² is stretched by a force of 200 N. If Young's modulus of the material is 1.5 × 10¹¹ Pa, what is the extension produced :",
       "question_tr_ml": "3 m നീളവും 2 mm² ഛേദതല വിസ്തീർണ്ണവുമുള്ള ഒരു കമ്പി 200 N ബലം ഉപയോഗിച്ച് വലിച്ചുനീട്ടുന്നു. പദാർത്ഥത്തിന്റെ യങ്സ് മോഡുലസ് 1.5 × 10¹¹ Pa ആണെങ്കിൽ ഉണ്ടാകുന്ന നീളവർദ്ധനവ് എത്ര?",
       "options": {
@@ -713,7 +713,7 @@
     {
       "id": "120-2025-M-A-022",
       "number": 22,
-      "topic": "Science – Physics",
+      "topic": "Science – Physics (Force and Pressure)",
       "question_ml": "Estimate the work done against the surface tension in blowing a soap bubble of diameter 2 cm. The surface tension of soap solution is 2.5×10⁻² N/m :",
       "question_tr_ml": "2 cm വ്യാസമുള്ള ഒരു സോപ്പുകുമിള ഊതിവീർപ്പിക്കുമ്പോൾ പ്രതലബലത്തിനെതിരെ ചെയ്യുന്ന പ്രവൃത്തി കണക്കാക്കുക. സോപ്പുലായനിയുടെ പ്രതലബലം 2.5×10⁻² N/m ആണ്.",
       "options": {
@@ -748,7 +748,7 @@
     {
       "id": "120-2025-M-A-023",
       "number": 23,
-      "topic": "Science – Physics",
+      "topic": "Science – Physics (Force and Pressure)",
       "question_ml": "When two pipes having diameter (d), converge to form a pipe of diameter (D). What should be the relation between d and D, such that the velocity in the third pipe becomes one by fourth of that in each of the two pipes?",
       "question_tr_ml": "(d) വ്യാസമുള്ള രണ്ട് കുഴലുകൾ ചേർന്ന് (D) വ്യാസമുള്ള ഒരു കുഴൽ രൂപപ്പെടുന്നു. മൂന്നാമത്തെ കുഴലിലെ പ്രവേഗം ആദ്യ രണ്ട് കുഴലുകളിലെ ഓരോന്നിലെയും പ്രവേഗത്തിന്റെ നാലിലൊന്ന് ആകണമെങ്കിൽ d-യും D-യും തമ്മിലുള്ള ബന്ധം എന്തായിരിക്കണം?",
       "options": {
@@ -776,7 +776,7 @@
     {
       "id": "120-2025-M-A-024",
       "number": 24,
-      "topic": "Science – Physics",
+      "topic": "Science – Physics (Force and Pressure)",
       "question_ml": "Water from a tap emerges vertically downwards with an initial speed of √2.0 m/s. The cross-sectional area of the tap is 10⁻⁴ m². Assume that the pressure is constant throughout the stream of water and that the flow is steady, the cross-sectional area of stream 0.10 m below the tap is (Given g = 10 m/s²) :",
       "question_tr_ml": "ഒരു ടാപ്പിൽ നിന്ന് വെള്ളം √2.0 m/s പ്രാരംഭവേഗത്തിൽ ലംബമായി താഴേക്ക് ഒഴുകുന്നു. ടാപ്പിന്റെ ഛേദതല വിസ്തീർണ്ണം 10⁻⁴ m² ആണ്. ജലധാരയിലുടനീളം മർദ്ദം സ്ഥിരമാണെന്നും പ്രവാഹം സ്ഥിരമാണെന്നും കരുതുക. ടാപ്പിന് 0.10 m താഴെ ജലധാരയുടെ ഛേദതല വിസ്തീർണ്ണം എത്ര? (g = 10 m/s²)",
       "options": {
@@ -804,7 +804,7 @@
     {
       "id": "120-2025-M-A-025",
       "number": 25,
-      "topic": "Science – Physics",
+      "topic": "Science – Physics (Heat)",
       "question_ml": "A Carnot's engine whose temperature of the source is 500 K takes 2000 J of heat at this temperature and rejects 1500 J of heat to the sink. Calculate the efficiency of the engine :",
       "question_tr_ml": "സ്രോതസ്സിന്റെ താപനില 500 K ആയ ഒരു കാർണോ എഞ്ചിൻ ഈ താപനിലയിൽ 2000 J താപം സ്വീകരിക്കുകയും 1500 J താപം സിങ്കിലേക്ക് പുറന്തള്ളുകയും ചെയ്യുന്നു. എഞ്ചിന്റെ ക്ഷമത കണക്കാക്കുക.",
       "options": {
@@ -832,7 +832,7 @@
     {
       "id": "120-2025-M-A-026",
       "number": 26,
-      "topic": "Science – Physics",
+      "topic": "Science – Physics (Heat)",
       "question_ml": "10 g at 0°C is mixed with 10 g of steam at 100°C. What is the final temperature of the mixture?",
       "question_tr_ml": "0°C-ലുള്ള 10 g, 100°C-ലുള്ള 10 g നീരാവിയുമായി കലർത്തുന്നു. മിശ്രിതത്തിന്റെ അന്തിമ താപനില എത്ര?",
       "options": {
@@ -864,7 +864,7 @@
     {
       "id": "120-2025-M-A-027",
       "number": 27,
-      "topic": "Science – Physics",
+      "topic": "Science – Physics (Heat)",
       "question_ml": "An ice cube at 0°C is dropped on the ground melts to water at 0°C. If all the kinetic energy of the ice went into melting it, from what height did it fall. (Latent heat of fusion of ice = 3.35×10⁵ J/Kg); g = 10 m/s²?",
       "question_tr_ml": "0°C-ലുള്ള ഒരു ഐസ് കട്ട നിലത്തുവീണ് 0°C-ലുള്ള വെള്ളമായി ഉരുകുന്നു. ഐസിന്റെ മുഴുവൻ ഗതികോർജ്ജവും അതിനെ ഉരുക്കാൻ ഉപയോഗിക്കപ്പെട്ടുവെങ്കിൽ എത്ര ഉയരത്തിൽ നിന്നാണ് അത് വീണത്? (ഐസിന്റെ ദ്രവീകരണ ലീനതാപം = 3.35×10⁵ J/kg; g = 10 m/s²)",
       "options": {
@@ -892,7 +892,7 @@
     {
       "id": "120-2025-M-A-028",
       "number": 28,
-      "topic": "Science – Physics",
+      "topic": "Science – Physics (Light)",
       "question_ml": "In Newton's rings experiment, diameter of the 5th and 25th rings were 0.562 cm and 0.762 cm. Find the radius of curvature of the plano convex lens if the wavelength of the light used was 662 nm. :",
       "question_tr_ml": "ന്യൂട്ടന്റെ വലയ പരീക്ഷണത്തിൽ 5-ആമത്തെയും 25-ആമത്തെയും വലയങ്ങളുടെ വ്യാസം 0.562 cm, 0.762 cm ആണ്. ഉപയോഗിച്ച പ്രകാശത്തിന്റെ തരംഗദൈർഘ്യം 662 nm ആണെങ്കിൽ സമതല-ഉത്തല ലെൻസിന്റെ വക്രതാ ആരം കണ്ടെത്തുക.",
       "options": {
@@ -920,7 +920,7 @@
     {
       "id": "120-2025-M-A-029",
       "number": 29,
-      "topic": "Science – Physics",
+      "topic": "Science – Physics (Light)",
       "question_ml": "The core and cladding of a silica optical fiber have refractive index n₁ = 1.55 and n₂ = 1.44. Calculate the acceptance angle of the optical fiber :",
       "question_tr_ml": "ഒരു സിലിക്ക ഓപ്റ്റിക്കൽ ഫൈബറിന്റെ കോറിന്റെയും ക്ലാഡിംഗിന്റെയും അപവർത്തനാങ്കം n₁ = 1.55, n₂ = 1.44 ആണ്. ഓപ്റ്റിക്കൽ ഫൈബറിന്റെ സ്വീകരണ കോൺ (acceptance angle) കണക്കാക്കുക.",
       "options": {
@@ -948,7 +948,7 @@
     {
       "id": "120-2025-M-A-030",
       "number": 30,
-      "topic": "Science – Physics",
+      "topic": "Science – Physics (Light)",
       "question_ml": "How many half period elements are there in a circular portion of 2×10⁻² m radius of a plane wavefront given that the wavelength is 500×10⁻⁷ m and the distance of the point of observation of the wavefront is 2 meter?",
       "question_tr_ml": "തരംഗദൈർഘ്യം 500×10⁻⁷ m-ഉം നിരീക്ഷണ ബിന്ദുവിലേക്കുള്ള ദൂരം 2 മീറ്ററും ആണെങ്കിൽ, ഒരു സമതല തരംഗമുഖത്തിലെ 2×10⁻² m ആരമുള്ള വൃത്താകാര ഭാഗത്ത് എത്ര അർദ്ധ-ആവർത്തന മേഖലകൾ (half period zones) ഉണ്ട്?",
       "options": {
@@ -976,7 +976,7 @@
     {
       "id": "120-2025-M-A-031",
       "number": 31,
-      "topic": "Science – Physics",
+      "topic": "Science – Physics (Modern Physics)",
       "question_ml": "Which of the following is not a possible value for the magnitude of the orbital angular momentum in hydrogen atom?",
       "question_tr_ml": "ഹൈഡ്രജൻ ആറ്റത്തിലെ ഓർബിറ്റൽ കോണീയ ആക്കത്തിന്റെ (orbital angular momentum) അളവിന് സാധ്യമല്ലാത്ത മൂല്യം ഏത്?",
       "options": {
@@ -1008,7 +1008,7 @@
     {
       "id": "120-2025-M-A-032",
       "number": 32,
-      "topic": "Science – Physics",
+      "topic": "Science – Physics (Modern Physics)",
       "question_ml": "Obtain the Miller Indices of a plane parallel to y and z axis :",
       "question_tr_ml": "y, z അക്ഷങ്ങൾക്ക് സമാന്തരമായ ഒരു തലത്തിന്റെ മില്ലർ സൂചകങ്ങൾ (Miller Indices) കണ്ടെത്തുക.",
       "options": {
@@ -1036,7 +1036,7 @@
     {
       "id": "120-2025-M-A-033",
       "number": 33,
-      "topic": "Science – Physics",
+      "topic": "Science – Physics (Modern Physics)",
       "question_ml": "The photoelectric threshold wavelength of silver is 275 nm. Find the maximum kinetic energy of the ejected electron when the surface of the silver is illuminated with ultra violet light of wavelength 200 nm. (where h = 6.63×10⁻³⁴ J/s) :",
       "question_tr_ml": "വെള്ളിയുടെ പ്രകാശവൈദ്യുത ത്രെഷോൾഡ് തരംഗദൈർഘ്യം 275 nm ആണ്. 200 nm തരംഗദൈർഘ്യമുള്ള അൾട്രാവയലറ്റ് പ്രകാശം വെള്ളിയുടെ പ്രതലത്തിൽ പതിക്കുമ്പോൾ പുറത്തുവരുന്ന ഇലക്ട്രോണിന്റെ പരമാവധി ഗതികോർജ്ജം കണ്ടെത്തുക. (h = 6.63×10⁻³⁴ J/s)",
       "options": {
@@ -1068,7 +1068,7 @@
     {
       "id": "120-2025-M-A-034",
       "number": 34,
-      "topic": "Science – Physics",
+      "topic": "Science – Physics (Modern Physics)",
       "question_ml": "Archeologists unearth charcoal from an ancient campfire and find its carbon-14 activity per unit mass to be 7.4% activity measured in living wood. Find the half-life period of the charcoal :",
       "question_tr_ml": "ഒരു പുരാതന തീക്കുണ്ഡത്തിൽ നിന്ന് പുരാവസ്തു ഗവേഷകർ കരി കണ്ടെടുക്കുന്നു; അതിന്റെ യൂണിറ്റ് പിണ്ഡത്തിലുള്ള കാർബൺ-14 ആക്ടിവിറ്റി ജീവനുള്ള മരത്തിലേതിന്റെ 7.4% ആണ്. കരിയുടെ അർദ്ധായുസ്സ് കണ്ടെത്തുക.",
       "options": {
@@ -1100,7 +1100,7 @@
     {
       "id": "120-2025-M-A-035",
       "number": 35,
-      "topic": "Science – Physics",
+      "topic": "Science – Physics (Modern Physics)",
       "question_ml": "If the position of a particle is known with high accuracy, then according to Heisenberg's principle :",
       "question_tr_ml": "ഒരു കണത്തിന്റെ സ്ഥാനം ഉയർന്ന കൃത്യതയോടെ അറിയാമെങ്കിൽ, ഹൈസൻബർഗിന്റെ തത്ത്വമനുസരിച്ച്:",
       "options": {
@@ -1128,7 +1128,7 @@
     {
       "id": "120-2025-M-A-036",
       "number": 36,
-      "topic": "Science – Chemistry",
+      "topic": "Science – Chemistry (Hydrogen, Oxygen and Other Gases)",
       "question_ml": "Which of the following statements about para-hydrogen is correct?",
       "question_tr_ml": "പാരാ-ഹൈഡ്രജനെക്കുറിച്ചുള്ള താഴെ പറയുന്ന പ്രസ്താവനകളിൽ ശരിയായത് ഏത്?",
       "options": {
@@ -1163,7 +1163,7 @@
     {
       "id": "120-2025-M-A-037",
       "number": 37,
-      "topic": "Science – Chemistry",
+      "topic": "Science – Chemistry (Chemical Bonding)",
       "question_ml": "Which of the following is an example of intermolecular hydrogen bonding?",
       "question_tr_ml": "താഴെ പറയുന്നവയിൽ അന്തർതന്മാത്രാ ഹൈഡ്രജൻ ബന്ധനത്തിന് (intermolecular hydrogen bonding) ഉദാഹരണം ഏത്?",
       "options": {
@@ -1191,7 +1191,7 @@
     {
       "id": "120-2025-M-A-038",
       "number": 38,
-      "topic": "Science – Chemistry",
+      "topic": "Science – Chemistry (Environmental Chemistry)",
       "question_ml": "Peroxyacetyl nitrate (PAN), a constituent of photochemical smog, is formed from the reaction of nitrogen dioxide with :",
       "question_tr_ml": "പ്രകാശരാസ പുകമഞ്ഞിന്റെ (photochemical smog) ഘടകമായ പെറോക്സിഅസറ്റൈൽ നൈട്രേറ്റ് (PAN) നൈട്രജൻ ഡൈഓക്സൈഡ് ഏതുമായി പ്രവർത്തിച്ചാണ് ഉണ്ടാകുന്നത്?",
       "options": {
@@ -1223,7 +1223,7 @@
     {
       "id": "120-2025-M-A-039",
       "number": 39,
-      "topic": "Science – Chemistry",
+      "topic": "Science – Chemistry (Chemical Bonding)",
       "question_ml": "Which of the following contains a coordinate covalent bond?",
       "question_tr_ml": "താഴെ പറയുന്നവയിൽ ഉപസംയോജക സഹസംയോജക ബന്ധനം (coordinate covalent bond) അടങ്ങിയിരിക്കുന്നത് ഏതിൽ?",
       "options": {
@@ -1255,7 +1255,7 @@
     {
       "id": "120-2025-M-A-040",
       "number": 40,
-      "topic": "Science – Chemistry",
+      "topic": "Science – Chemistry (Carbon Compounds)",
       "question_ml": "Markovnikov's rule specifically applies to :",
       "question_tr_ml": "മാർക്കോവ്നിക്കോവ് നിയമം പ്രത്യേകിച്ച് ബാധകമാകുന്നത് ഏതിനാണ്?",
       "options": {
@@ -1287,7 +1287,7 @@
     {
       "id": "120-2025-M-A-041",
       "number": 41,
-      "topic": "Science – Chemistry",
+      "topic": "Science – Chemistry (Carbon Compounds)",
       "question_ml": "The Lucas test is most useful for alcohols containing :",
       "question_tr_ml": "ലൂക്കാസ് ടെസ്റ്റ് ഏറ്റവും പ്രയോജനകരമാകുന്നത് ഏത് തരം ആൽക്കഹോളുകൾക്കാണ്?",
       "options": {
@@ -1322,7 +1322,7 @@
     {
       "id": "120-2025-M-A-042",
       "number": 42,
-      "topic": "Science – Chemistry",
+      "topic": "Science – Chemistry (Carbon Compounds)",
       "question_ml": "The configuration of natural rubber is predominantly :",
       "question_tr_ml": "പ്രകൃതിദത്ത റബ്ബറിന്റെ ഘടന (configuration) പ്രധാനമായും:",
       "options": {
@@ -1354,7 +1354,7 @@
     {
       "id": "120-2025-M-A-043",
       "number": 43,
-      "topic": "Science – Chemistry",
+      "topic": "Science – Chemistry (Fuels)",
       "question_ml": "Which of the following is currently used as an octane booster instead of TEL?",
       "question_tr_ml": "ടി.ഇ.എൽ.-ന് (TEL) പകരം ഇപ്പോൾ ഒക്ടേൻ ബൂസ്റ്ററായി ഉപയോഗിക്കുന്നത് ഏത്?",
       "options": {
@@ -1386,7 +1386,7 @@
     {
       "id": "120-2025-M-A-044",
       "number": 44,
-      "topic": "Science – Chemistry",
+      "topic": "Science – Chemistry (Gas Laws)",
       "question_ml": "The expression PV = (1/3) mNc² represents :",
       "question_tr_ml": "PV = (1/3) mNc² എന്ന സമവാക്യം എന്തിനെ പ്രതിനിധീകരിക്കുന്നു?",
       "options": {
@@ -1418,7 +1418,7 @@
     {
       "id": "120-2025-M-A-045",
       "number": 45,
-      "topic": "Science – Chemistry",
+      "topic": "Science – Chemistry (Chemical Reactions)",
       "question_ml": "If the internal energy of a system increases by 40 J and at the same time the system does 10 J of work, the heat absorbed is :",
       "question_tr_ml": "ഒരു വ്യവസ്ഥയുടെ ആന്തരിക ഊർജ്ജം 40 J വർദ്ധിക്കുകയും അതേസമയം വ്യവസ്ഥ 10 J പ്രവൃത്തി ചെയ്യുകയും ചെയ്താൽ, ആഗിരണം ചെയ്ത താപം എത്ര?",
       "options": {
@@ -1446,7 +1446,7 @@
     {
       "id": "120-2025-M-A-046",
       "number": 46,
-      "topic": "Science – Chemistry",
+      "topic": "Science – Chemistry (Chemical Reactions)",
       "question_ml": "Which of the following terms correctly describes the turnover frequency (TOF) of a catalyst?",
       "question_tr_ml": "ഒരു ഉൽപ്രേരകത്തിന്റെ ടേൺഓവർ ഫ്രീക്വൻസി (TOF) ശരിയായി വിവരിക്കുന്നത് ഏത്?",
       "options": {
@@ -1474,7 +1474,7 @@
     {
       "id": "120-2025-M-A-047",
       "number": 47,
-      "topic": "Science – Chemistry",
+      "topic": "Science – Chemistry (Electrochemistry)",
       "question_ml": "The Hittorf method for determining transport numbers is based on :",
       "question_tr_ml": "ട്രാൻസ്പോർട്ട് നമ്പറുകൾ കണ്ടെത്തുന്നതിനുള്ള ഹിറ്റോർഫ് രീതി എന്തിനെ അടിസ്ഥാനമാക്കിയുള്ളതാണ്?",
       "options": {
@@ -1506,7 +1506,7 @@
     {
       "id": "120-2025-M-A-048",
       "number": 48,
-      "topic": "Science – Chemistry",
+      "topic": "Science – Chemistry (Carbon Compounds)",
       "question_ml": "In aliphatic ketones, the carbonyl stretching frequency is usually observed in the range :",
       "question_tr_ml": "ആലിഫാറ്റിക് കീറ്റോണുകളിൽ കാർബണൈൽ സ്ട്രെച്ചിംഗ് ആവൃത്തി സാധാരണയായി കാണപ്പെടുന്ന പരിധി:",
       "options": {

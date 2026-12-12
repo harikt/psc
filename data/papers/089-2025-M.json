@@ -335,7 +335,7 @@
     {
       "id": "089-2025-M-A-010",
       "number": 10,
-      "topic": "Science & Technology – Space",
+      "topic": "Current Affairs – Space",
       "question_ml": "സ്ലിം മിഷൻ ഏതു രാജ്യത്തിന്റെ ചാന്ദ്രദൗത്യമാണ് ?",
       "options": {
         "A": "ചൈന",
@@ -1052,7 +1052,7 @@
     {
       "id": "089-2025-M-A-032",
       "number": 32,
-      "topic": "Science – Physics",
+      "topic": "Science – Physics (Motion)",
       "question_ml": "ഭ്രമണ ചലനത്തിൽ ബലത്തിനോട് തുല്യമായത്",
       "options": {
         "A": "ഊർജ്ജം",
@@ -2053,7 +2053,7 @@
     {
       "id": "089-2025-M-A-066",
       "number": 66,
-      "topic": "Science – Psychology",
+      "topic": "Science – Psychology (Personality)",
       "question_ml": "മനോവിശ്ലേഷണം (psychoanalysis) എന്ന മന:ശ്ശാസ്ത്ര സിദ്ധാന്തം ആരുമായി ബന്ധപ്പെട്ടിരിക്കുന്നു ?",
       "options": {
         "A": "പാവ്ലോവ്",
@@ -2088,7 +2088,7 @@
     {
       "id": "089-2025-M-A-067",
       "number": 67,
-      "topic": "Science – Psychology",
+      "topic": "Science – Psychology (Stress and Mental Health)",
       "question_ml": "ദൈനംദിന സാഹചര്യങ്ങളെക്കുറിച്ചുള്ള തീവ്രവും അമിതവുമായ ആശങ്കയും ഭയവും താഴെ കൊടുത്തിരിക്കുന്നവയിൽ ഏതു അവസ്ഥയുടെ ലക്ഷണമാണ് ?",
       "options": {
         "A": "ആസക്തി (addition)",
@@ -2119,7 +2119,7 @@
     {
       "id": "089-2025-M-A-068",
       "number": 68,
-      "topic": "Science – Psychology",
+      "topic": "Science – Psychology (Intelligence)",
       "question_ml": "ബുദ്ധി – ബഹുമുഖ സിദ്ധാന്തം (multiple intelligence theory) ആരാണ് അവതരിപ്പിച്ചത് ?",
       "options": {
         "A": "ഗാർഡനർ",
@@ -2154,7 +2154,7 @@
     {
       "id": "089-2025-M-A-069",
       "number": 69,
-      "topic": "Science – Psychology",
+      "topic": "Science – Psychology (Learning)",
       "question_ml": "ആക്രമണോത്സുകത നിരീക്ഷണം വഴി പഠിക്കുന്നു എന്നു പരീക്ഷണത്തിലൂടെ സ്ഥാപിച്ച മന:ശ്ശാസ്ത്രസൈദ്ധാന്തികൻ ആര് ?",
       "options": {
         "A": "ബന്ദുര (Bandura)",
@@ -2189,7 +2189,7 @@
     {
       "id": "089-2025-M-A-070",
       "number": 70,
-      "topic": "Science – Psychology",
+      "topic": "Science – Psychology (Motivation)",
       "question_ml": "താഴെക്കൊടുത്തിരിക്കുന്നവയിൽ ആന്തരിക അഭിപ്രേരണ (Intrinsic motivation) യിൽപ്പെട്ടത് ഏത് ?",
       "options": {
         "A": "സ്ഥാനക്കയറ്റം ലഭിക്കുന്നത്",

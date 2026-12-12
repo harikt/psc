@@ -1194,7 +1194,7 @@
     {
       "id": "135-2024-M-A-034",
       "number": 34,
-      "topic": "Science – Biology",
+      "topic": "Science – Biology (Hormones)",
       "question_ml": "വൃക്കയിൽ പ്രവർത്തിച്ച് ശരീരത്തിന്റെ ജല ലവണ സംതുലിതാവസ്ഥ നിലനിർത്താനും രക്തസമ്മർദ്ദം ക്രമീകരിക്കാനും സഹായിക്കുന്ന ഹോർമോൺ ഏത് ?",
       "options": {
         "A": "കോർട്ടിസോൾ",
@@ -1233,7 +1233,7 @@
     {
       "id": "135-2024-M-A-035",
       "number": 35,
-      "topic": "Science – Biology",
+      "topic": "Science – Biology (Blood)",
       "question_ml": "വീങ്ങൽ പ്രതികരണത്തിനാവശ്യമായ രാസവസ്തുക്കൾ ഉല്പാദിപ്പിക്കുന്ന ശ്വേതരക്താണു ഏത് ?",
       "options": {
         "A": "ബേസോഫിൽ",
@@ -1307,7 +1307,7 @@
     {
       "id": "135-2024-M-A-037",
       "number": 37,
-      "topic": "Science – Biology",
+      "topic": "Science – Biology (Medical Instruments)",
       "question_ml": "ആദ്യത്തെ കൃത്രിമ വൃക്ക രൂപകൽപന ചെയ്തത് ആര് ?",
       "options": {
         "A": "ഡോ. ക്രിസ്റ്റ്യൻ ബർണാഡ്",
@@ -1338,7 +1338,7 @@
     {
       "id": "135-2024-M-A-038",
       "number": 38,
-      "topic": "Science – Biology",
+      "topic": "Science – Biology (Nervous System)",
       "question_ml": "ഇന്ദ്രിയാനുഭവങ്ങൾ ഉളവാക്കുകയും ചിന്ത, ബുദ്ധി, ഭാവന, ഓർമ്മ എന്നിവയുടെ കേന്ദ്രവുമായ മസ്തിഷ്ക ഭാഗം ഏത് ?",
       "options": {
         "A": "സെറിബല്ലം",
@@ -1477,7 +1477,7 @@
     {
       "id": "135-2024-M-A-042",
       "number": 42,
-      "topic": "Science – Physics",
+      "topic": "Science – Physics (Gravitation)",
       "question_ml": "ഒരു വസ്തുവിനെ ഭൂമദ്ധ്യരേഖാ പ്രദേശത്തു നിന്നും ധ്രുവ പ്രദേശത്തേക്ക് കൊണ്ടുപോയാൽ അതിന്റെ ഭാരത്തിന് എന്തു സംഭവിക്കുന്നു ?",
       "options": {
         "A": "കൂടുന്നു",
@@ -1508,7 +1508,7 @@
     {
       "id": "135-2024-M-A-043",
       "number": 43,
-      "topic": "Science – Physics",
+      "topic": "Science – Physics (Electricity and Magnetism)",
       "question_ml": "ഒരു ചാലകത്തിലൂടെ വൈദ്യുതി പ്രവഹിക്കുമ്പോൾ ഉല്പാദിപ്പിക്കപ്പെടുന്ന താപത്തിന്റെ അളവിനെ സംബന്ധിച്ച് താഴെ കൊടുത്തിരിക്കുന്നവയിൽ ശരിയായ പ്രസ്താവന/പ്രസ്താവനകൾ ഏത് ?",
       "statements": [
         "i. വൈദ്യുത പ്രവാഹത്തിന്റെ അളവ് കൂടുമ്പോൾ താപം കൂടുന്നു.",
@@ -1545,7 +1545,7 @@
     {
       "id": "135-2024-M-A-044",
       "number": 44,
-      "topic": "Science – Physics",
+      "topic": "Science – Physics (Light)",
       "question_ml": "ചികിത്സാരംഗത്ത് ഉപയോഗിക്കുന്ന 'എൻഡോസ്കോപ്പ്' എന്ന ഉപകരണം പ്രകാശത്തിന്റെ ഏത് പ്രതിഭാസം ആണ് ഉപയോഗപ്പെടുത്തുന്നത് ?",
       "options": {
         "A": "അപവർത്തനം",
@@ -1615,7 +1615,7 @@
     {
       "id": "135-2024-M-A-046",
       "number": 46,
-      "topic": "Science & Technology – Space",
+      "topic": "Current Affairs – Space",
       "question_ml": "എക്സ്റേ ഉദ്യമനത്തെയും തമോഗർത്തങ്ങളെയും കുറിച്ച് പഠിക്കാൻ 2024 ജനുവരി ഒന്നിന് ഐ. എസ്. ആർ. ഒ. വിക്ഷേപിച്ച ശാസ്ത്രീയ ഉപഗ്രഹം",
       "options": {
         "A": "റിസാറ്റ്",
@@ -1650,7 +1650,7 @@
     {
       "id": "135-2024-M-A-047",
       "number": 47,
-      "topic": "Science – Chemistry",
+      "topic": "Science – Chemistry (Gas Laws)",
       "question_ml": "താഴെ തന്നിരിക്കുന്ന സമവാക്യം ഏത് വാതക നിയമത്തെ സൂചിപ്പിക്കുന്നു ?\nV_Total = V1 + V2 + V3 + ... + Vn = Σ(i=1 to n) Vi",
       "options": {
         "A": "അവഗാഡ്രോ നിയമം",
@@ -1692,7 +1692,7 @@
     {
       "id": "135-2024-M-A-048",
       "number": 48,
-      "topic": "Science – Physics",
+      "topic": "Science – Physics (States of Matter)",
       "question_ml": "''മിന്നൽ'' ദ്രവ്യത്തിന്റെ ഏത് അവസ്ഥയിലാണ് ?",
       "options": {
         "A": "ഡ്രോപ്‌ലെറ്റോൺ",
@@ -1727,7 +1727,7 @@
     {
       "id": "135-2024-M-A-049",
       "number": 49,
-      "topic": "Science – Physics",
+      "topic": "Science – Physics (Modern Physics)",
       "question_ml": "തുല്യ എണ്ണം ക്വാർക്കുകളും ആന്റിക്വാർക്കുകളും ചേർന്ന് നിർമ്മിതമായ ഹാഡ്രോണിക് സബ് അറ്റോമിക് കണിക ഏതാണ് ?",
       "options": {
         "A": "പ്രോട്ടോൺ",
@@ -1761,7 +1761,7 @@
     {
       "id": "135-2024-M-A-050",
       "number": 50,
-      "topic": "Current Affairs – Nobel Prize",
+      "topic": "Current Affairs – Nobel Prize (Chemistry)",
       "question_ml": "ഏതു കണങ്ങളെ കുറിച്ചുള്ള പഠനത്തിനാണ് 2023-ൽ രസതന്ത്ര ശാഖയിൽ നോബൽ പ്രൈസ് ലഭിച്ചത് ?",
       "options": {
         "A": "ഫെർമിയോണുകൾ",
@@ -2205,7 +2205,7 @@
     {
       "id": "135-2024-M-A-063",
       "number": 63,
-      "topic": "Science & Technology – Artificial Intelligence",
+      "topic": "Current Affairs – Science & Technology: Artificial Intelligence",
       "question_ml": "ഏത് കമ്പനിയാണ് Watsonx AI ആരംഭിച്ചത് ?",
       "options": {
         "A": "Google",

@@ -1767,7 +1767,7 @@
     {
       "id": "174-2026-OL-M-A-038",
       "number": 38,
-      "topic": "Science – Physics",
+      "topic": "Science – Physics (Light)",
       "question_ml": "ഒരു ഗ്ലാസ് പ്രിസത്തിന് 10° അഗ്രകോണും 1.5 റിഫ്രാക്റ്റീവ് സൂചികയും ഉണ്ട്. ഏറ്റവും കുറഞ്ഞ വ്യതിയാന കോൺ ഏകദേശം:",
       "question_en": "A glass prism has an apex angle of 10° and refractive index 1.5. The angle of minimum deviation is approximately:",
       "options": {
@@ -1801,7 +1801,7 @@
     {
       "id": "174-2026-OL-M-A-039",
       "number": 39,
-      "topic": "Science – Physics",
+      "topic": "Science – Physics (Force and Pressure)",
       "question_ml": "ഒരു വസ്തു അതിൻറെ വ്യാപ്തത്തിൻറെ 57% വെള്ളത്തിൽ മുങ്ങിക്കിടക്കുമ്പോൾ, അതിൻറെ ആപേക്ഷിക സാന്ദ്രത ഏകദേശം",
       "question_en": "If an object floats in water with 57% of its volume submerged, its relative density is approximately:",
       "options": {
@@ -1877,7 +1877,7 @@
     {
       "id": "174-2026-OL-M-A-041",
       "number": 41,
-      "topic": "Science – Physics",
+      "topic": "Science – Physics (Heat)",
       "question_ml": "ഫാരൻഹീറ്റ് സ്കെയിലിൽ കേവല പൂജ്യം ഏകദേശം:",
       "question_en": "Absolute zero on the Fahrenheit scale is approximately:",
       "options": {

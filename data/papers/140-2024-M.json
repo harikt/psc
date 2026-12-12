@@ -1523,7 +1523,7 @@
     {
       "id": "140-2024-M-A-042",
       "number": 42,
-      "topic": "Science – Physics",
+      "topic": "Science – Physics (Light)",
       "question_ml": "സൗരചൂളയിൽ ഉപയോഗിക്കുന്ന ദർപ്പണം ഏതാണ് ?",
       "options": {
         "A": "കോൺവെക്സ് ദർപ്പണം",
@@ -1554,7 +1554,7 @@
     {
       "id": "140-2024-M-A-043",
       "number": 43,
-      "topic": "Science – Physics",
+      "topic": "Science – Physics (Motion)",
       "question_ml": "ഭൂമിക്ക് ചുറ്റുമുള്ള ചന്ദ്രന്റെ ചലനത്തിന് കാരണം _______ ആണ്.",
       "options": {
         "A": "അഭികേന്ദ്ര ബലം",
@@ -1584,7 +1584,7 @@
     {
       "id": "140-2024-M-A-044",
       "number": 44,
-      "topic": "Science – Physics",
+      "topic": "Science – Physics (Sound)",
       "question_ml": "ശബ്ദ തീവ്രത അളക്കാനുള്ള യൂണിറ്റ്",
       "options": {
         "A": "ആമ്പിയർ",
@@ -1619,7 +1619,7 @@
     {
       "id": "140-2024-M-A-045",
       "number": 45,
-      "topic": "Science & Technology – Space",
+      "topic": "Current Affairs – Space",
       "question_ml": "ചന്ദ്രന്റെ ദക്ഷിണധ്രുവത്തിൽ ആദ്യമായി ഇറങ്ങിയ രാജ്യം",
       "options": {
         "A": "ചൈന",
@@ -1654,7 +1654,7 @@
     {
       "id": "140-2024-M-A-046",
       "number": 46,
-      "topic": "Current Affairs – Nobel Prize",
+      "topic": "Current Affairs – Nobel Prize (Physics)",
       "question_ml": "2023-ലെ ഭൗതിക ശാസ്ത്ര നോബേൽ പുരസ്കാരം ലഭിക്കാത്ത വ്യക്തി ആര് ?",
       "options": {
         "A": "പിയറി അഗോസ്റ്റിനി",
@@ -1692,7 +1692,7 @@
     {
       "id": "140-2024-M-A-047",
       "number": 47,
-      "topic": "Science – Chemistry",
+      "topic": "Science – Chemistry (Acids and Bases)",
       "question_ml": "അക്വ റീജിയയെ രാജകീയ വെള്ളം എന്ന് വിളിക്കുന്നതിന് പിന്നിലുള്ള കാരണം",
       "options": {
         "A": "സ്വർണ്ണം ലയിപ്പിക്കാനുള്ള കഴിവ്",
@@ -1723,7 +1723,7 @@
     {
       "id": "140-2024-M-A-048",
       "number": 48,
-      "topic": "Science – Chemistry",
+      "topic": "Science – Chemistry (Periodic Table)",
       "question_ml": "താഴെ തന്നിരിക്കുന്ന മൂലകങ്ങളിൽ അലോഹങ്ങളെ തിരിച്ചറിയുക.",
       "options": {
         "A": "Na, Mg",
@@ -1754,7 +1754,7 @@
     {
       "id": "140-2024-M-A-049",
       "number": 49,
-      "topic": "Science – Chemistry",
+      "topic": "Science – Chemistry (Acids and Bases)",
       "question_ml": "തൈരിൽ അടങ്ങിയിരിക്കുന്ന ആസിഡ് ഏത് ?",
       "options": {
         "A": "മാലിക് ആസിഡ്",
@@ -1789,7 +1789,7 @@
     {
       "id": "140-2024-M-A-050",
       "number": 50,
-      "topic": "Science – Chemistry",
+      "topic": "Science – Chemistry (Carbon Compounds)",
       "question_ml": "ഏറ്റവും ശക്തമായ ഇലക്ട്രോണിക് ഘടകം",
       "options": {
         "A": "വജ്രം",
@@ -1981,7 +1981,7 @@
     {
       "id": "140-2024-M-A-056",
       "number": 56,
-      "topic": "Current Affairs – Awards",
+      "topic": "Current Affairs – Literary Awards",
       "question_ml": "2022-ലെ കേരള സാഹിത്യ അക്കാദമി പുരസ്കാരം ലഭിച്ച കൃതികൾ ഏതെല്ലാം?",
       "statements": [
         "1. സമ്പർക്കക്രാന്തി",

@@ -214,7 +214,7 @@
     {
       "id": "133-2024-M-A-006",
       "number": 6,
-      "topic": "Science & Technology – Space",
+      "topic": "Current Affairs – Space",
       "question_ml": "ഇന്ത്യയുടെ കാലാവസ്ഥാ നിരീക്ഷണ ഉപഗ്രഹം അടുത്തിടെ വിക്ഷേപിച്ചു. ഏതാണ് ഉപഗ്രഹം?",
       "options": {
         "A": "ഇൻസാറ്റ് - 3 ഡി.എസ്",
@@ -1204,7 +1204,7 @@
     {
       "id": "133-2024-M-A-034",
       "number": 34,
-      "topic": "Science – Biology",
+      "topic": "Science – Biology (Nervous System)",
       "question_ml": "മനുഷ്യമസ്തിഷ്കത്തിന്റെ വിവിധ ഭാഗങ്ങളും അവയുടെ ധർമ്മവും തന്നിരിക്കുന്നു. ഇവയിൽ ശരിയല്ലാത്ത പ്രസ്താവനകൾ ഏവ?",
       "statements": [
         "(i) സെറിബെല്ലം – ശരീരത്തിന്റെ തുലനനില പരിപാലിക്കുന്നു",
@@ -1245,7 +1245,7 @@
     {
       "id": "133-2024-M-A-035",
       "number": 35,
-      "topic": "Science – Biology",
+      "topic": "Science – Biology (Vitamins)",
       "question_ml": "ജീവകങ്ങളും അവയുടെ അപര്യാപ്തതാ രോഗങ്ങളും തന്നിരിക്കുന്നു. ഇവയിൽ ശരിയായ ജോഡികൾ ഏവ?",
       "statements": [
         "(i) A – നിശാന്ധത",
@@ -1282,7 +1282,7 @@
     {
       "id": "133-2024-M-A-036",
       "number": 36,
-      "topic": "Science – Biology",
+      "topic": "Science – Biology (Diseases)",
       "question_ml": "'ഹാൻഡ് ഫൂട്ട് മൌത്ത് ഡിസീസി'ന് കാരണമായ രോഗാണു ഏതാണ്?",
       "statements": [
         "(i) ബാക്ടീരിയ",
@@ -1315,7 +1315,7 @@
     {
       "id": "133-2024-M-A-037",
       "number": 37,
-      "topic": "Science – Biology",
+      "topic": "Science – Biology (Diseases)",
       "question_ml": "പുകവലിമൂലം ശ്വാസകോശത്തിനെ ബാധിക്കുന്ന ആരോഗ്യപ്രശ്നങ്ങളിൽ ഉൾപ്പെടാത്തതേത്?",
       "statements": [
         "(i) ശ്വാസകോശ ക്യാൻസർ",
@@ -1352,7 +1352,7 @@
     {
       "id": "133-2024-M-A-038",
       "number": 38,
-      "topic": "Science – Biology",
+      "topic": "Science – Biology (Diseases)",
       "question_ml": "ചുവടെ കൊടുത്തിരിക്കുന്നവയിൽ ബാക്ടീരിയ രോഗങ്ങൾ വരുന്ന ജോഡി ഏത്?",
       "statements": [
         "(i) എലിപ്പനി, ഡിഫ്ത്തീരിയ",
@@ -1462,7 +1462,7 @@
     {
       "id": "133-2024-M-A-041",
       "number": 41,
-      "topic": "Science & Technology – Medicine",
+      "topic": "Current Affairs – Science & Technology: Health",
       "question_ml": "ക്യാൻസറിനുള്ള ഇന്ത്യയിലെ ആദ്യത്തെ ഹോം ഗ്രൌണ്ട് ജീൻതെറാപ്പി ആരംഭിച്ചത് ഏത് സ്ഥലത്താണ്?",
       "statements": [
         "(i) IIT മദ്രാസ്",
@@ -1495,7 +1495,7 @@
     {
       "id": "133-2024-M-A-042",
       "number": 42,
-      "topic": "Science – Physics",
+      "topic": "Science – Physics (Force and Pressure)",
       "question_ml": "താഴെ പറയുന്ന പ്രസ്താവനകൾ ശ്രദ്ധാപൂർവ്വം വായിക്കുക : 900 ഗ്രാം പിണ്ഡം (മാസ്സ്) വരുന്ന സീൽ ചെയ്ത വാട്ടർപ്രൂഫ് പാക്കറ്റ് P യ്ക്കു 450 cm³ വ്യാപ്തം ഉണ്ട്. 150 ഗ്രാം പിണ്ഡം (മാസ്സ്) വരുന്ന 'സീൽ ചെയ്ത വാട്ടർ' പ്രൂഫ് പാക്കറ്റ് Q ന് 300 cm³ വ്യാപ്തം ഉണ്ട്. ജലത്തിന്റെ സാന്ദ്രത 1000 കി.ഗ്രാം/m³ ആണ്. ഈ രണ്ട് പാക്കറ്റുകളും ജലത്തിൽ ഇട്ടാൽ",
       "options": {
         "A": "P യും Q വും ജലത്തിൽ പൊങ്ങി കിടക്കും",
@@ -1522,7 +1522,7 @@
     {
       "id": "133-2024-M-A-043",
       "number": 43,
-      "topic": "Science – Physics",
+      "topic": "Science – Physics (Sound)",
       "question_ml": "താഴെ പറയുന്ന പ്രസ്താവനകൾ പരിശോധിക്കുക : മുകളിലെ പ്രസ്താവനകൾ പരിശോധിക്കുമ്പോൾ",
       "statements": [
         "(i) ശബ്ദത്തിന്റെ ഘോഷം (Loudness) മനുഷ്യന്റെ കാതുകളുടെ സംവേദന ക്ഷമതയെ (Sensitivity) ആശ്രയിച്ചിരിക്കുന്നു",
@@ -1558,7 +1558,7 @@
     {
       "id": "133-2024-M-A-044",
       "number": 44,
-      "topic": "Science – Physics",
+      "topic": "Science – Physics (Sound)",
       "question_ml": "ഭൂകമ്പ തരംഗങ്ങൾ ഭൂമിയുടെ ഉപരിതലത്തിൽ എത്തുന്നതിന് മുൻപ് പ്രഭവ കേന്ദ്രത്തിൽ നിന്നു പുറപ്പെടുന്ന ശബ്ദ തരംഗം താഴെ പറയുന്നതിൽ ഏതാണ്?",
       "options": {
         "A": "അൾട്രാ സൌണ്ട്",
@@ -1619,7 +1619,7 @@
     {
       "id": "133-2024-M-A-046",
       "number": 46,
-      "topic": "Current Affairs – Awards",
+      "topic": "Current Affairs – Nobel Prize (Physics)",
       "question_ml": "2023 ലെ ഭൌതികശാസ്ത്ര നോബൽ സമ്മാന ജേതാക്കൾ :",
       "options": {
         "A": "അലെയ്ൻ ആസ്പെക്ട്, ജോൺ ക്ലോസെർ, ആന്റൺ സെലിംഗർ",
@@ -1685,7 +1685,7 @@
     {
       "id": "133-2024-M-A-048",
       "number": 48,
-      "topic": "Science – Chemistry",
+      "topic": "Science – Chemistry (Hydrogen, Oxygen and Other Gases)",
       "question_ml": "കാർബൺ ഡൈ ഓക്സൈഡ് ഏതു രാസവസ്തുവിൽ നിന്നാണ് പരിണമിക്കുന്നത്?",
       "options": {
         "A": "നൈട്രിക് ആസിഡ്",
@@ -1716,7 +1716,7 @@
     {
       "id": "133-2024-M-A-049",
       "number": 49,
-      "topic": "Science – Biology",
+      "topic": "Science – Biology (Blood)",
       "question_ml": "രക്തത്തിന്റെ pH അല്പം ക്ഷാര സ്വഭാവമുള്ളതാണ്. അതിന്റെ pH തിരിച്ചറിയുക :",
       "options": {
         "A": "5.6",
@@ -1747,7 +1747,7 @@
     {
       "id": "133-2024-M-A-050",
       "number": 50,
-      "topic": "Science – Chemistry",
+      "topic": "Science – Chemistry (Chemical Reactions)",
       "question_ml": "താഴെ തന്നിരിക്കുന്നതിൽ രാസമാറ്റം ഏതിൽ സംഭവിക്കുന്നു?",
       "statements": [
         "(i) ഐസ് ഉരുകുന്നത്",
@@ -1780,7 +1780,7 @@
     {
       "id": "133-2024-M-A-051",
       "number": 51,
-      "topic": "Science – Chemistry",
+      "topic": "Science – Chemistry (Daily Life)",
       "question_ml": "ഹരിത രീതിയിൽ വസ്ത്രങ്ങൾ അലക്കുന്നതിന് ———— പദാർത്ഥം ഉപയോഗിക്കുന്നു.",
       "options": {
         "A": "ഹൈഡ്രജൻ പെറോക്സൈഡ്",

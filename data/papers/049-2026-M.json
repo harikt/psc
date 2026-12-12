@@ -1339,7 +1339,7 @@
     {
       "id": "049-2026-M-A-036",
       "number": 36,
-      "topic": "Science – Biology",
+      "topic": "Science – Biology (Animals)",
       "question_ml": "പഴയീച്ച എന്ന് അറിയപ്പെടുന്നത്",
       "options": {
         "A": "മസ്ക്ക",
@@ -1748,7 +1748,7 @@
     {
       "id": "049-2026-M-A-047",
       "number": 47,
-      "topic": "Science – Chemistry",
+      "topic": "Science – Chemistry (Mole Concept)",
       "question_ml": "STP-ൽ ഒരു മോൾ ഹൈഡ്രജന്റെ വ്യാപ്തം",
       "options": {
         "A": "11.2 ലിറ്റർ",
@@ -1783,7 +1783,7 @@
     {
       "id": "049-2026-M-A-048",
       "number": 48,
-      "topic": "Science – Chemistry",
+      "topic": "Science – Chemistry (Periodic Table)",
       "question_ml": "കപടസംക്രമണ മൂലകം",
       "options": {
         "A": "കോപ്പർ",
@@ -2320,7 +2320,7 @@
     {
       "id": "049-2026-M-A-064",
       "number": 64,
-      "topic": "Current Affairs – Awards",
+      "topic": "Current Affairs – Literary Awards",
       "question_ml": "2025-ലെ കേന്ദ്ര സാഹിത്യ അക്കാദമി യുവ പുരസ്കാരം (മലയാളം) നേടിയത് ആര്?",
       "options": {
         "A": "അനിൽ പി ധർമ്മജൻ",

@@ -1191,7 +1191,7 @@
     {
       "id": "092-2025-M-A-038",
       "number": 38,
-      "topic": "Science – Physics",
+      "topic": "Science – Physics (Light)",
       "question_ml": "ഒരു ലെൻസിന്റെ പവർ +2.5D ആണ്. ഇത് ഏതു ലെൻസ് ആണ്? ഇതിന്റെ ഫോക്കസ് ദൂരം എത്ര?",
       "options": {
         "A": "കോൺവെക്സ് ലെൻസ്, 25 cm",
@@ -1218,7 +1218,7 @@
     {
       "id": "092-2025-M-A-039",
       "number": 39,
-      "topic": "Science – Physics",
+      "topic": "Science – Physics (Sound)",
       "question_ml": "താഴെപ്പറയുന്നവയിൽ ഏതിലാണ് ശബ്ദത്തിന്റെ വേഗത ഏറ്റവും കൂടുതൽ",
       "options": {
         "A": "വായു",
@@ -1245,7 +1245,7 @@
     {
       "id": "092-2025-M-A-040",
       "number": 40,
-      "topic": "Science – Physics",
+      "topic": "Science – Physics (Force and Pressure)",
       "question_ml": "പ്രതലബലം 'S' ഉം, ആരം 'R' ഉം ഉള്ള ഒരു സോപ്പുകുമിളയുടെ ഉള്ളിലുള്ള അതിമർദ്ദം",
       "options": {
         "A": "4S/R",
@@ -1275,7 +1275,7 @@
     {
       "id": "092-2025-M-A-041",
       "number": 41,
-      "topic": "Science & Technology – Space",
+      "topic": "Current Affairs – Space",
       "question_ml": "ISRO യുടെ മൂന്നാമത്തെ ചാന്ദ്രദൗത്യമായ ചന്ദ്രയാൻ-3 ചന്ദ്രനിൽ ഇറങ്ങിയത്",
       "options": {
         "A": "2023 ജൂലൈ 14",
@@ -1306,7 +1306,7 @@
     {
       "id": "092-2025-M-A-042",
       "number": 42,
-      "topic": "Science – Chemistry",
+      "topic": "Science – Chemistry (Acids and Bases)",
       "question_ml": "ലവണങ്ങളുടെ ജലീയ ലായനിയുടെ P^H മൂല്യം താഴെ കൊടുത്തിട്ടുണ്ട്. ശരിയായ പ്രസ്താവനകൾ ഏതെല്ലാം?",
       "statements": [
         "(i) NH₄Cl ജലീയ ലായനിയുടെ P^H മൂല്യം7ൽ കുറവാണ്",
@@ -1338,7 +1338,7 @@
     {
       "id": "092-2025-M-A-043",
       "number": 43,
-      "topic": "Science – Chemistry",
+      "topic": "Science – Chemistry (Chemical Reactions)",
       "question_ml": "താഴെ കൊടുത്ത രാസപ്രവർത്തനങ്ങളിൽ റിഡോക്സ് പ്രവർത്തനം അല്ലാത്തത് ഏത്?",
       "options": {
         "A": "CH₄ + 2O₂ —Δ→ CO₂ + 2H₂O",
@@ -1373,7 +1373,7 @@
     {
       "id": "092-2025-M-A-044",
       "number": 44,
-      "topic": "Science – Chemistry",
+      "topic": "Science – Chemistry (Periodic Table)",
       "question_ml": "കോളം I ലെ മൂലകങ്ങളെ കോളം II ലെ അവയുടെ പോളിങ്ങ് സ്കെയിലിലെ ഇലക്ട്രോ നെഗറ്റിവിറ്റിയുമായി ചേരും പടി ചേർത്ത് എഴുതിയാൽ ശരിയായത് ഏത്?",
       "statements": [
         "a. ബോറോൺ – 1. 3",
@@ -1406,7 +1406,7 @@
     {
       "id": "092-2025-M-A-045",
       "number": 45,
-      "topic": "Current Affairs – Nobel Prize",
+      "topic": "Current Affairs – Nobel Prize (Chemistry)",
       "question_ml": "2023ൽ രസതന്ത്രത്തിന് നോബൽ പ്രൈസ് ലഭിച്ച കണ്ടുപിടുത്തം ഏത്?",
       "options": {
         "A": "മോളിക്യൂൾ ബിൽഡിങ്ങ്",

@@ -242,7 +242,7 @@
     {
       "id": "126-2026-OL-M-A-005",
       "number": 5,
-      "topic": "Current Affairs – Awards",
+      "topic": "Current Affairs – Literary Awards",
       "question_ml": "2026-ൽ ഇന്റർനാഷണൽ ബുക്കർ സമ്മാനം നേടിയ നോവൽ ഏതാണ് ?",
       "question_en": "Which novel won the International Booker Prize in 2026 ?",
       "options": {
@@ -1976,7 +1976,7 @@
     {
       "id": "126-2026-OL-M-A-042",
       "number": 42,
-      "topic": "Science – Chemistry",
+      "topic": "Science – Chemistry (Chemical Reactions)",
       "question_ml": "താഴെ നൽകിയിരിക്കുന്ന പ്രസ്താവനകളിൽ ശരിയായവ തിരഞ്ഞെടുക്കുക.",
       "question_en": "Pick the correct statements from the following :",
       "statements": [

@@ -1295,7 +1295,7 @@
     {
       "id": "088-2025-M-A-038",
       "number": 38,
-      "topic": "Science – Physics",
+      "topic": "Science – Physics (Work and Energy)",
       "question_ml": "ഒരു വലിയ വെള്ളച്ചാട്ടത്തിന്റെ അടിയിലുള്ള വെള്ളത്തിന്റെ താപനില മുകളിലുള്ള വെള്ളത്തിന്റെ താപനിലയേക്കാൾ കൂടുതലാണ് – കാരണം.",
       "options": {
         "A": "വീഴുന്ന വെള്ളം സൂര്യനിൽ നിന്നുള്ള ചൂട് ആഗിരണം ചെയ്യുന്നു.",
@@ -1322,7 +1322,7 @@
     {
       "id": "088-2025-M-A-039",
       "number": 39,
-      "topic": "Science – Physics",
+      "topic": "Science – Physics (Heat)",
       "question_ml": "അന്തരീക്ഷ മർദ്ദത്തിൽ വെള്ളം 100°C ൽ തിളയ്ക്കുന്നു. മർദ്ദം കുറഞ്ഞാൽ അത് ?",
       "options": {
         "A": "അതേ താപനിലയിൽ തിളയ്ക്കുന്നു",
@@ -1349,7 +1349,7 @@
     {
       "id": "088-2025-M-A-040",
       "number": 40,
-      "topic": "Science – Physics",
+      "topic": "Science – Physics (Light)",
       "question_ml": "താഴെ പറയുന്നവയിൽ പ്രകാശത്തിന്റെ സ്വഭാവം അല്ലാത്തത് ഏത്?",
       "options": {
         "A": "ശൂന്യതയിലൂടെ സഞ്ചരിക്കാനുള്ള കഴിവുണ്ട്",
@@ -1411,7 +1411,7 @@
     {
       "id": "088-2025-M-A-042",
       "number": 42,
-      "topic": "Science – Chemistry",
+      "topic": "Science – Chemistry (Acids and Bases)",
       "question_ml": "സോഡിയം കാർബണേറ്റ് ലായനിയുടെ P^H മൂല്യം എത്ര?",
       "options": {
         "A": "0",
@@ -1442,7 +1442,7 @@
     {
       "id": "088-2025-M-A-043",
       "number": 43,
-      "topic": "Science – Chemistry",
+      "topic": "Science – Chemistry (Periodic Table)",
       "question_ml": "അറ്റോമികസംഖ്യ 23 ഉള്ള മൂലകം ആവർത്തന പട്ടികയിൽ ഏത് ബ്ലോക്കിൽ പെടും?",
       "options": {
         "A": "S ബ്ലോക്ക്",
@@ -1473,7 +1473,7 @@
     {
       "id": "088-2025-M-A-044",
       "number": 44,
-      "topic": "Science – Chemistry",
+      "topic": "Science – Chemistry (Mole Concept)",
       "question_ml": "90 ഗ്രാം ജലത്തിൽ എത്ര മോൾ അടങ്ങിയിട്ടുണ്ട്?",
       "options": {
         "A": "5",
@@ -1669,7 +1669,7 @@
     {
       "id": "088-2025-M-A-050",
       "number": 50,
-      "topic": "Science & Technology – Space",
+      "topic": "Current Affairs – Space",
       "question_ml": "ശരിയായ പ്രസ്താവന കണ്ടെത്തുക.",
       "statements": [
         "i) ആൻ മക് ക്ലെയിനിനും നിക്കോൾ അയേഴ്സിനുമൊപ്പമാണ് സുനിതാ വില്ല്യംസും ബുച്ച്വിൽമോറും ബഹിരാകാശത്തുനിന്നും ഫ്ലോറിഡയുടെ തീരക്കടലിൽ ഇറങ്ങിയത്",

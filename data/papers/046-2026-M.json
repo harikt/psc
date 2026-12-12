@@ -777,7 +777,7 @@
     {
       "id": "046-2026-M-A-024",
       "number": 24,
-      "topic": "Current Affairs – Awards",
+      "topic": "Current Affairs – Film Awards",
       "question_ml": "മലയാള സിനിമയിലെ സമഗ്ര സംഭാവനയ്ക്ക് 2023-ൽ ജെ.സി. ഡാനിയേൽ പുരസ്കാരത്തിന് അർഹനായ വ്യക്തി ആരാണ്?",
       "options": {
         "A": "ശ്രീകുമാരൻ തമ്പി",
@@ -1022,7 +1022,7 @@
     {
       "id": "046-2026-M-A-031",
       "number": 31,
-      "topic": "Current Affairs – Awards",
+      "topic": "Current Affairs – Film Awards",
       "question_ml": "ഇന്ത്യൻ സിനിമയ്ക്ക് നൽകിയ സംഭാവനകൾക്ക് 2023-ൽ ദാദാ സാഹിബ് ഫാൽകെ പുരസ്കാരം ലഭിച്ചതാർക്ക്?",
       "options": {
         "A": "അമിതാഭ് ബച്ചൻ",
@@ -1098,7 +1098,7 @@
     {
       "id": "046-2026-M-A-033",
       "number": 33,
-      "topic": "Science & Technology – Space",
+      "topic": "Current Affairs – Space",
       "question_ml": "അന്താരാഷ്ട്ര ബഹിരാകാശ നിലയം സന്ദർശിക്കുന്ന ആദ്യത്തെ ISRO ബഹിരാകാശയാത്രികൻ ആര്?",
       "options": {
         "A": "ശുഭാംശു ശുക്ല",
@@ -1803,7 +1803,7 @@
     {
       "id": "046-2026-M-A-053",
       "number": 53,
-      "topic": "Science – Biology",
+      "topic": "Science – Biology (Plants)",
       "question_ml": "ചുവടെ പറയുന്നവയിൽ കായികപ്രജനനം, ലൈംഗിക പ്രത്യുൽപാദനം എന്നീ രണ്ട് രീതിയിലും പുതിയ തൈകൾ ഉൽപാദിപ്പിക്കുന്ന സസ്യം ഏത്?",
       "options": {
         "A": "ഇലമുളച്ചി",
@@ -2126,7 +2126,7 @@
     {
       "id": "046-2026-M-A-062",
       "number": 62,
-      "topic": "Science – Chemistry",
+      "topic": "Science – Chemistry (Metals and Ores)",
       "question_ml": "അലൂമിനിയത്തിന്റെ അയിരേത്?",
       "options": {
         "A": "ബോക്സൈറ്റ്",
@@ -2161,7 +2161,7 @@
     {
       "id": "046-2026-M-A-063",
       "number": 63,
-      "topic": "Science – Physics",
+      "topic": "Science – Physics (Light)",
       "question_ml": "പ്രകാശം കൂടുതൽ വേഗത്തിൽ സഞ്ചരിക്കുന്ന മാധ്യമം ഏത്?",
       "options": {
         "A": "ഗ്ലാസ്സ്",
@@ -2199,7 +2199,7 @@
     {
       "id": "046-2026-M-A-064",
       "number": 64,
-      "topic": "Science – Chemistry",
+      "topic": "Science – Chemistry (Hydrogen, Oxygen and Other Gases)",
       "question_ml": "അഗ്നിശമനികളിൽ ഉപയോഗിക്കുന്ന വാതകം ഏത്?",
       "options": {
         "A": "ഹൈഡ്രജൻ",
@@ -2234,7 +2234,7 @@
     {
       "id": "046-2026-M-A-065",
       "number": 65,
-      "topic": "Science – Physics",
+      "topic": "Science – Physics (Sound)",
       "question_ml": "ശബ്ദ തീവ്രത അളക്കുന്നത് ഏത് യൂണിറ്റിലാണ്?",
       "options": {
         "A": "ഹെർട്സ്",
@@ -2269,7 +2269,7 @@
     {
       "id": "046-2026-M-A-066",
       "number": 66,
-      "topic": "Science – Physics",
+      "topic": "Science – Physics (Work and Energy)",
       "question_ml": "വൈദ്യുതി ഉത്പാദിപ്പിക്കാനായി നിർമ്മിച്ച ഡാമുകളിലെ റിസർവോയറുകളിൽ ജലം സംഭരിച്ചു നിർത്തിയിരിക്കുന്നു. ഈ സംഭരണിയിലെ ജലത്തിലെ ഊർജ്ജം ഏത്?",
       "options": {
         "A": "ഗതികോർജ്ജം",

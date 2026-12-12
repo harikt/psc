@@ -1320,7 +1320,7 @@
     {
       "id": "117-2024-M-A-040",
       "number": 40,
-      "topic": "Science & Technology – Vaccines",
+      "topic": "Current Affairs – Science & Technology: Health",
       "question_ml": "''കോവിഷീൽഡ് '' എന്ന കോവിഡ് –19 വാക്സിൻ വിപണിയിൽ നിന്നും പിൻവലിച്ചു. ഈ വാക്സിൻ നിർമ്മിച്ച കമ്പനി ഏത് ?",
       "options": {
         "A": "ജോൺസൺ ആൻഡ് ജോൺസൺ",
@@ -1469,7 +1469,7 @@
     {
       "id": "117-2024-M-A-045",
       "number": 45,
-      "topic": "Science & Technology – Space",
+      "topic": "Current Affairs – Space",
       "question_ml": "ചന്ദ്രയാൻ 3 ദൗത്യത്തിന്റെ റോവർ അറിയപ്പെടുന്നത്",
       "options": {
         "A": "വിക്രം",
@@ -1638,7 +1638,7 @@
     {
       "id": "117-2024-M-A-050",
       "number": 50,
-      "topic": "Science & Technology – Physics",
+      "topic": "Current Affairs – Science & Technology: Physics",
       "question_ml": "ദ്രവ്യത്തിന്റെ ഏത് അവസ്ഥയാണ് 2023-ൽ കണ്ടെത്തിയത് ?",
       "options": {
         "A": "ബോസ്-ഐൻസ്റ്റീൻ കണ്ടൻസേറ്റ്",
@@ -1673,7 +1673,7 @@
     {
       "id": "117-2024-M-A-051",
       "number": 51,
-      "topic": "Science – Chemistry",
+      "topic": "Science – Chemistry (Electrochemistry)",
       "question_ml": "ഇലക്ട്രിക് കാറുകളിൽ ഉപയോഗിക്കുന്ന ബാറ്ററികളിൽ അടങ്ങിയ പ്രധാന മൂലകം",
       "options": {
         "A": "മഗ്നീഷ്യം",

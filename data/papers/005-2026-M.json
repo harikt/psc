@@ -1261,7 +1261,7 @@
     {
       "id": "005-2026-M-A-038",
       "number": 38,
-      "topic": "Science – Physics",
+      "topic": "Science – Physics (Motion)",
       "question_ml": "പ്രവർത്തനവും പ്രതിപ്രവർത്തനവും തമ്മിലുള്ള ബന്ധം :",
       "options": {
         "A": "രണ്ടും ഒരേ ദിശയിൽ",
@@ -1288,7 +1288,7 @@
     {
       "id": "005-2026-M-A-039",
       "number": 39,
-      "topic": "Science – Physics",
+      "topic": "Science – Physics (Modern Physics)",
       "question_ml": "ഫോട്ടോ ഇലക്ട്രിക് ഇഫക്റ്റിൽ പ്രകാശത്തിന്റെ തീവ്രത വർദ്ധിക്കുമ്പോൾ :",
       "options": {
         "A": "ഉത്സർജ്ജിക്കപ്പെടുന്ന ഇലക്ട്രോണുകളുടെ ഗതികോർജ്ജം കൂടും",
@@ -1322,7 +1322,7 @@
     {
       "id": "005-2026-M-A-040",
       "number": 40,
-      "topic": "Science – Physics",
+      "topic": "Science – Physics (Gravitation)",
       "question_ml": "ഭൂമിയുടെ ഉപരിതലത്തിൽ നിശ്ചലാവസ്തയിൽ ഇരിക്കുന്ന 10 Kg പിണ്ഡം ഉള്ള ഒരു വസ്തുവിന്റെ ഭാരം എത്രയാണ്? (g = 10 m/s²)",
       "options": {
         "A": "10 N",
@@ -1349,7 +1349,7 @@
     {
       "id": "005-2026-M-A-041",
       "number": 41,
-      "topic": "Current Affairs – Nobel Prize",
+      "topic": "Current Affairs – Nobel Prize (Physics)",
       "question_ml": "2025ൽ ജോൺ ക്ലാർക്ക്, മൈക്കൽ ഡെവോറെട്ട്, ജോൺ മാർട്ടിനിസ് എന്നിവർ നേടിയത് ഏതു പുരസ്കാരം?",
       "options": {
         "A": "ഫീൽഡ്സ് മെഡൽ",
@@ -1380,7 +1380,7 @@
     {
       "id": "005-2026-M-A-042",
       "number": 42,
-      "topic": "Science – Chemistry",
+      "topic": "Science – Chemistry (Atomic Structure)",
       "question_ml": "ഹൈഡ്രജൻ ആറ്റത്തിന്റെ ഐസോടോപ്പുകളിൽ ഭൂമിയിൽ വളരെ കുറഞ്ഞ അളവിൽ കാണപ്പെടുന്നത് :",
       "options": {
         "A": "പ്രോട്ടിയം",
@@ -1411,7 +1411,7 @@
     {
       "id": "005-2026-M-A-043",
       "number": 43,
-      "topic": "Science – Chemistry",
+      "topic": "Science – Chemistry (Gas Laws)",
       "question_ml": "'താപനില സ്ഥിരമായിരിക്കുമ്പോൾ ഒരു നിശ്ചിത അളവ് വാതകത്തിന്റെ മർദ്ദം വ്യാപ്തത്തിന് വിപരീതാനുപാതത്തിലായിരിക്കും'. ഈ പ്രസ്താവന ഏത് വാതക നിയമവുമായി ബന്ധപ്പെട്ടതാണ്?",
       "options": {
         "A": "ബോയിൽ നിയമം",
@@ -1446,7 +1446,7 @@
     {
       "id": "005-2026-M-A-044",
       "number": 44,
-      "topic": "Science – Chemistry",
+      "topic": "Science – Chemistry (Acids and Bases)",
       "question_ml": "ചുവടെ കൊടുത്തിരിക്കുന്ന ലവണങ്ങളിൽ ഏതിന്റെ ലവണ ലായനിയുടെ pH മൂല്യമാണ് 7-നെക്കാൾ കുറവ്?",
       "options": {
         "A": "CH₃COONa",
@@ -1484,7 +1484,7 @@
     {
       "id": "005-2026-M-A-045",
       "number": 45,
-      "topic": "Current Affairs – Nobel Prize",
+      "topic": "Current Affairs – Nobel Prize (Chemistry)",
       "question_ml": "2025-ലെ രസതന്ത്ര നോബൽ സമ്മാനം ഏതിന്റെ കണ്ടുപിടിത്തത്തിനാണ് നൽകപ്പെട്ടത്?",
       "options": {
         "A": "നോൺ മെറ്റൽ - ഓർഗാനിക് ഫ്രെയിംവർക്ക്",
@@ -2974,7 +2974,7 @@
     {
       "id": "005-2026-M-A-096",
       "number": 96,
-      "topic": "Science – Psychology",
+      "topic": "Science – Psychology (Stress and Mental Health)",
       "question_ml": "“ഫൈറ്റ് ഓർ ഫ്ലൈറ്റ് റെസ്പോൺസ്” എന്നത് ഏതുമായി കൂടുതൽ ബന്ധപ്പെട്ടിരിക്കുന്നു?",
       "options": {
         "A": "അക്രമണോത്സുകത",
@@ -3004,7 +3004,7 @@
     {
       "id": "005-2026-M-A-097",
       "number": 97,
-      "topic": "Science – Psychology",
+      "topic": "Science – Psychology (Personality)",
       "question_ml": "ഫ്രോയിഡിന്റെ സിദ്ധാന്തം അനുസരിച്ചു “റിയാലിറ്റി പ്രിൻസിപ്പ്ൾ” പ്രകാരം പ്രവർത്തിക്കുന്നത് ഏതു ഘടകം ആണ്?",
       "options": {
         "A": "ഇഡ്",
@@ -3042,7 +3042,7 @@
     {
       "id": "005-2026-M-A-098",
       "number": 98,
-      "topic": "Science – Psychology",
+      "topic": "Science – Psychology (Intelligence)",
       "question_ml": "ബുദ്ധി-ബഹുമുഖ സിദ്ധാന്തത്തിൽ “കൈനെസ്തറ്റിക്” എന്നത് എന്താണ്?",
       "options": {
         "A": "കണക്കുകൂട്ടാനുള്ള കഴിവ്",
@@ -3077,7 +3077,7 @@
     {
       "id": "005-2026-M-A-099",
       "number": 99,
-      "topic": "Science – Psychology",
+      "topic": "Science – Psychology (Stress and Mental Health)",
       "question_ml": "ഉത്കണ്ഠയെ ഏറ്റവും ശരിയായി വിവരിക്കുന്നത് ഇതിൽ ഏതാണ്?",
       "options": {
         "A": "അമിത ആനന്ദം",
@@ -3099,7 +3099,7 @@
     {
       "id": "005-2026-M-A-100",
       "number": 100,
-      "topic": "Science – Psychology",
+      "topic": "Science – Psychology (Motivation)",
       "question_ml": "അഭിപ്രേരണ എന്നത് എന്തിനെക്കുറിച്ചാണ്?",
       "options": {
         "A": "ഉറക്കം വർധിപ്പിക്കാൻ",

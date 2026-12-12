@@ -1313,7 +1313,7 @@
     {
       "id": "115-2025-M-A-040",
       "number": 40,
-      "topic": "Science & Technology – Space",
+      "topic": "Current Affairs – Space",
       "question_ml": "\"ജെനസീസ് ആന്റ് എവല്യൂഷൻ ഓഫ് ഓർഗാനിക്സ് ഇൻ സ്പെയ്സ്\" എന്ന രണ്ടാം സിംപോസിയം ഏത് നഗരത്തിലാണ് സംഘടിപ്പിച്ചത്?",
       "options": {
         "A": "ബെംഗളൂരു",
@@ -1406,7 +1406,7 @@
     {
       "id": "115-2025-M-A-043",
       "number": 43,
-      "topic": "Science – Physics",
+      "topic": "Science – Physics (Heat)",
       "question_ml": "പർവ്വത പ്രദേശങ്ങളിൽ വെള്ളത്തിന്റെ തിളനില (Boiling point) :",
       "options": {
         "A": "കൂടുന്നു",
@@ -1525,7 +1525,7 @@
     {
       "id": "115-2025-M-A-047",
       "number": 47,
-      "topic": "Science – Chemistry",
+      "topic": "Science – Chemistry (Carbon Compounds)",
       "question_ml": "ഒരേ തന്മാത്രാ സൂത്രവും വ്യത്യസ്ത രാസഭൗതിക സ്വഭാവവുമുള്ള സംയുക്തങ്ങളെ വിളിക്കുന്ന പേര് :",
       "options": {
         "A": "ഐസോമറുകൾ",
@@ -1629,7 +1629,7 @@
     {
       "id": "115-2025-M-A-050",
       "number": 50,
-      "topic": "Science & Technology – Artificial Intelligence",
+      "topic": "Current Affairs – Science & Technology: Artificial Intelligence",
       "question_ml": "ഇന്ത്യയിലെ ആദ്യത്തെ ആർട്ടിഫിഷ്യൽ ഇന്റലിജൻസ് ഡാറ്റാസെന്റർ പാർക്ക് സ്ഥിതി ചെയ്യുന്ന സംസ്ഥാനം :",
       "options": {
         "A": "ഛത്തീസ്ഗഢ്",
@@ -1656,7 +1656,7 @@
     {
       "id": "115-2025-M-A-051",
       "number": 51,
-      "topic": "Current Affairs – Nobel Prize",
+      "topic": "Current Affairs – Nobel Prize (Chemistry)",
       "question_ml": "രസതന്ത്രത്തിനുള്ള നോബൽ സമ്മാനം ലഭിച്ച ഇന്ത്യക്കാരൻ :",
       "options": {
         "A": "സി.വി. രാമൻ",

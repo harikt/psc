@@ -437,7 +437,7 @@
     {
       "id": "149-2025-M-A-012",
       "number": 12,
-      "topic": "Science & Technology – Space",
+      "topic": "Current Affairs – Space",
       "question_ml": "താഴെക്കൊടുത്തിരിക്കുന്നവയിൽ, ഐ.എസ്.ആർ.ഒ.(ISRO)യുടെ “നൈസർ” (NISAR) ദൗത്യത്തെക്കുറിച്ച് ശരിയായ പ്രസ്താവനകൾ ഏതൊക്കെയാണ്?",
       "statements": [
         "(i) ഇത് നാസയും (NASA) ഐ.എസ്.ആർ.ഒ.(ISRO)യും സംയുക്തമായി നടത്തുന്ന ഒരു ബഹിരാകാശ ദൗത്യമാണ്.",
@@ -1186,7 +1186,7 @@
     {
       "id": "149-2025-M-A-034",
       "number": 34,
-      "topic": "Current Affairs – Nobel Prize",
+      "topic": "Current Affairs – Nobel Prize (Chemistry)",
       "question_ml": "ഏത് സാങ്കേതിക വിദ്യക്കാണ് 2020-ൽ കാർപെന്റിയർ, ജെന്നിഫർ എഡൗഡ്ന എന്നി ശാസ്ത്രജ്ഞർക്ക് രസതന്ത്ര നോബൽ പുരസ്കാരം ലഭിച്ചത്?",
       "options": {
         "A": "ക്രിസ്പർ കാസ്-9",
@@ -1248,7 +1248,7 @@
     {
       "id": "149-2025-M-A-036",
       "number": 36,
-      "topic": "Science – Biology",
+      "topic": "Science – Biology (Human Eye)",
       "question_ml": "കണ്ണുകളെ അണുബാധകളിൽ നിന്ന് സംരക്ഷിക്കുന്ന എൻസൈമിന്റെ പേര് :",
       "options": {
         "A": "ലിപേസ്",
@@ -1283,7 +1283,7 @@
     {
       "id": "149-2025-M-A-037",
       "number": 37,
-      "topic": "Science – Biology",
+      "topic": "Science – Biology (Nervous System)",
       "question_ml": "നോസിസെപ്ഷൻ എന്ന പ്രവർത്തനം ഏത് സംവേദനവുമായി ബന്ധപ്പെട്ടതാണ്?",
       "options": {
         "A": "വേദന",
@@ -1310,7 +1310,7 @@
     {
       "id": "149-2025-M-A-038",
       "number": 38,
-      "topic": "Science – Biology",
+      "topic": "Science – Biology (Genetics)",
       "question_ml": "താഴെ തന്നിരിക്കുന്നവയിൽ DNA-യിൽ ഇല്ലാത്ത നൈട്രജൻ ബേസ് ഏത്?",
       "options": {
         "A": "യുറാസിൽ",
@@ -1376,7 +1376,7 @@
     {
       "id": "149-2025-M-A-040",
       "number": 40,
-      "topic": "Science – Biology",
+      "topic": "Science – Biology (Cell)",
       "question_ml": "അനെയ്റോബിക് ശ്വസനം നടക്കുന്നത് എതിൽ?",
       "options": {
         "A": "മനുഷ്യൻ",
@@ -1407,7 +1407,7 @@
     {
       "id": "149-2025-M-A-041",
       "number": 41,
-      "topic": "Science – Biology",
+      "topic": "Science – Biology (Blood)",
       "question_ml": "RBC-യിലെ വർണ്ണകം :",
       "options": {
         "A": "ഹീമോഗ്ലോബിൻ",
@@ -1442,7 +1442,7 @@
     {
       "id": "149-2025-M-A-042",
       "number": 42,
-      "topic": "Science – Physics",
+      "topic": "Science – Physics (Light)",
       "question_ml": "ഒരു ഗോളീയ ദർപ്പണത്തിന്റെ വക്രത ആരം Rഉം ഫോക്കസ് ദൂരം fഉം ആണെങ്കിൽ രണ്ടുംതമ്മിലുള്ള ബന്ധത്തെ സൂചിപ്പിക്കുന്ന സമവാക്യമാണ്?",
       "options": {
         "A": "f = R/4",
@@ -1473,7 +1473,7 @@
     {
       "id": "149-2025-M-A-043",
       "number": 43,
-      "topic": "Science – Physics",
+      "topic": "Science – Physics (Motion)",
       "question_ml": "കുത്തനെ മുകളിലേക്ക് എറിഞ്ഞ പന്ത് 100 മീറ്റർ മുകളിലേക്ക് സഞ്ചരിച്ച ശേഷം തിരിച്ചു അതേ സ്ഥാനത്തു തന്നെ എത്തുകയാണെങ്കിൽ പന്തിന്റെ സ്ഥാനാന്തരം എത്രയായിരിക്കും?",
       "options": {
         "A": "പൂജ്യം",
@@ -1503,7 +1503,7 @@
     {
       "id": "149-2025-M-A-044",
       "number": 44,
-      "topic": "Science – Physics",
+      "topic": "Science – Physics (Sound)",
       "question_ml": "മനുഷ്യന് ശ്രവണസാധ്യമായ ശബ്ദപരിധി താഴെകൊടുക്കുന്നവയിൽ എത്രയാണ്?",
       "options": {
         "A": "20 Hzൽ താഴെ",
@@ -1600,7 +1600,7 @@
     {
       "id": "149-2025-M-A-047",
       "number": 47,
-      "topic": "Science – Chemistry",
+      "topic": "Science – Chemistry (Carbon Compounds)",
       "question_ml": "താഴെ കൊടുത്തിരിക്കുന്ന പ്രസ്താവനകളിൽ തെറ്റായ പ്രസ്താവന ഏത്?",
       "options": {
         "A": "ഗ്രാഫൈറ്റ്, വജ്രം എന്നിവ കാർബണിന്റെ ക്രിസ്റ്റലീയ രൂപാന്തരങ്ങളാണ്",
@@ -1631,7 +1631,7 @@
     {
       "id": "149-2025-M-A-048",
       "number": 48,
-      "topic": "Science – Chemistry",
+      "topic": "Science – Chemistry (Hydrogen, Oxygen and Other Gases)",
       "question_ml": "താഴെ കൊടുത്തിരിക്കുന്നവയിൽ ഏതാണ്/ഏതെല്ലാമാണ് ഉൽകൃഷ്ട വാതകം/വാതകങ്ങൾ?",
       "statements": [
         "(i) ഓക്സിജൻ",
@@ -1668,7 +1668,7 @@
     {
       "id": "149-2025-M-A-049",
       "number": 49,
-      "topic": "Science – Chemistry",
+      "topic": "Science – Chemistry (Hydrogen, Oxygen and Other Gases)",
       "question_ml": "കാർബൺ ഡൈഓക്സൈഡുമായി ബന്ധപ്പെട്ട പ്രസ്താവനകളിൽ തെറ്റായിട്ടുള്ളത് ഏത്?",
       "options": {
         "A": "കാർബൺ ഡൈഓക്സൈഡ് ഇന്ധനമായി ഉപയോഗിക്കാൻ കഴിയാത്ത ഒരു വാതകമാണ്.",
@@ -1699,7 +1699,7 @@
     {
       "id": "149-2025-M-A-050",
       "number": 50,
-      "topic": "Science – Chemistry",
+      "topic": "Science – Chemistry (Environmental Chemistry)",
       "question_ml": "താഴെ കൊടുത്തിരിക്കുന്നവയിൽ അല്ല മഴയ്ക്ക് കാരണമാകുന്ന വാതകം/വാതകങ്ങൾ ഏത്?",
       "statements": [
         "(i) അമോണിയ",
@@ -1810,7 +1810,7 @@
     {
       "id": "149-2025-M-A-053",
       "number": 53,
-      "topic": "Kerala Culture – Cinema",
+      "topic": "Kerala Culture – Film Awards",
       "question_ml": "ആദ്യമായി ദേശീയ പുരസ്കാരം നേടിയ മലയാള ചലച്ചിത്രം ഏതാണ്?",
       "options": {
         "A": "ചെമ്മീൻ",

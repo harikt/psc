@@ -1472,7 +1472,7 @@
     {
       "id": "170-2024-M-A-043",
       "number": 43,
-      "topic": "Current Affairs – Awards",
+      "topic": "Current Affairs – Film Awards",
       "question_ml": "2024-ലെ മികച്ച നടനുള്ള കേരള സംസ്ഥാന ചലച്ചിത്ര അവാർഡ് നേടിയ നടൻ :",
       "options": {
         "A": "ദിലീപ്",
@@ -1612,7 +1612,7 @@
     {
       "id": "170-2024-M-A-047",
       "number": 47,
-      "topic": "Current Affairs – Awards",
+      "topic": "Current Affairs – Film Awards",
       "question_ml": "2024 ൽ മികച്ച സിനിമയ്ക്കുള്ള 96-ാം ഓസ്കാർ അവാർഡ് ക്രിസ്റ്റഫർ നോളൻ സംവിധാനം ചെയ്ത ഓപൺഹെയ്മറിനാണ്. മികച്ച നടനുള്ള ഓസ്കാർ പുരസ്കാരം നേടിയതാര്?",
       "options": {
         "A": "റോബർട്ട് ഡൌണി ജൂനിയർ",
@@ -1682,7 +1682,7 @@
     {
       "id": "170-2024-M-A-049",
       "number": 49,
-      "topic": "Current Affairs – Awards",
+      "topic": "Current Affairs – Literary Awards",
       "question_ml": "2024 കേന്ദ്രസാഹിത്യ അക്കാദമിയുടെ ബാലസാഹിത്യ പുരസ്കാരത്തിന് അർഹനായ ഉണ്ണി അമ്മയമ്പലത്തിന്റെ കൃതി :",
       "options": {
         "A": "അൽഗോരിതങ്ങളുടെ നാട്",
@@ -1748,7 +1748,7 @@
     {
       "id": "170-2024-M-A-051",
       "number": 51,
-      "topic": "Science & Technology – Brain-Computer Interface",
+      "topic": "Current Affairs – Science & Technology",
       "question_ml": "മനുഷ്യ മസ്തിഷ്കത്തിൽ ആദ്യമായി വയർലെസ് ചിപ്പ് (ഇംപ്ലാന്റ്) വിജയകരമായി സ്ഥാപിച്ച ഇലോൺ മാസ്കിന്റെ കമ്പനി :",
       "options": {
         "A": "ന്യൂറ ലിങ്ക്",
@@ -1825,7 +1825,7 @@
     {
       "id": "170-2024-M-A-053",
       "number": 53,
-      "topic": "Science – Biology",
+      "topic": "Science – Biology (Digestion)",
       "question_ml": "ചുവടെ നൽകിയിരിക്കുന്നവയിൽ നിന്നും ആഹാരം ചവച്ചരയ്ക്കാൻ സഹായിക്കുന്ന പല്ലുകൾ തെരഞ്ഞെടുത്തെഴുതുക :",
       "statements": [
         "(i) ഉളിപ്പല്ല്",
@@ -2053,7 +2053,7 @@
     {
       "id": "170-2024-M-A-059",
       "number": 59,
-      "topic": "Science & Technology – Inventions",
+      "topic": "Current Affairs – Science & Technology",
       "question_ml": "ഇലക്ട്രിക് മണ്ണ് വികസിപ്പിച്ചെടുത്ത ലോകത്തിലെ ആദ്യ രാജ്യം ഏത്?",
       "options": {
         "A": "ജപ്പാൻ",
@@ -2084,7 +2084,7 @@
     {
       "id": "170-2024-M-A-060",
       "number": 60,
-      "topic": "Science – Physics",
+      "topic": "Science – Physics (Electricity and Magnetism)",
       "question_ml": "വൈദ്യുത സർക്കീട്ടുകളെ സംബന്ധിച്ച് താഴെ കൊടുത്തിരിക്കുന്നവയിൽ ശരിയായവ ഏത്?",
       "statements": [
         "(i) ഒരു സർക്കീട്ട് പൂർത്തിയായിട്ടുണ്ടെങ്കിൽ അത് അടഞ്ഞ സർക്കീട്ട് ആണ്",
@@ -2121,7 +2121,7 @@
     {
       "id": "170-2024-M-A-061",
       "number": 61,
-      "topic": "Science – Physics",
+      "topic": "Science – Physics (Light)",
       "question_ml": "തുല്യ വലിപ്പമുള്ള രണ്ട് സമതലദർപ്പണങ്ങൾക്കിടയിൽ വച്ചിരിക്കുന്ന ഒരു വസ്തുവിന്റെ പ്രതിബിംബങ്ങളുടെ എണ്ണം 3 ആകണമെങ്കിൽ ദർപ്പണങ്ങൾ തമ്മിലുള്ള കോണളവ് എത്ര ഡിഗ്രി ആയിരിക്കണം?",
       "options": {
         "A": "60°",
@@ -2160,7 +2160,7 @@
     {
       "id": "170-2024-M-A-062",
       "number": 62,
-      "topic": "Science – Physics",
+      "topic": "Science – Physics (Electricity and Magnetism)",
       "question_ml": "കാന്തങ്ങളെപ്പറ്റിയുള്ള ചില വിവരങ്ങൾ നൽകിയിരിക്കുന്നു. ശരിയായവ ഏതെല്ലാം?",
       "statements": [
         "(i) കാന്തത്തിന്റെ ശക്തി ഏറ്റവും കൂടുതൽ അനുഭവപ്പെടുന്നത് അതിന്റെ മധ്യഭാഗത്താണ്",
@@ -2196,7 +2196,7 @@
     {
       "id": "170-2024-M-A-063",
       "number": 63,
-      "topic": "Science – Chemistry",
+      "topic": "Science – Chemistry (Metals and Ores)",
       "question_ml": "ധാതുക്കൾ, അയിരുകൾ എന്നിവയെ സംബന്ധിച്ച ഇനിപ്പറയുന്ന പ്രസ്താവനകളിൽ ഏതാണ് ശരി?",
       "options": {
         "A": "എല്ലാ ധാതുക്കളും അയിരുകളാണ് എന്നാൽ എല്ലാ അയിരുകളും ധാതുക്കളല്ല",
@@ -2231,7 +2231,7 @@
     {
       "id": "170-2024-M-A-064",
       "number": 64,
-      "topic": "Science – Chemistry",
+      "topic": "Science – Chemistry (Hydrogen, Oxygen and Other Gases)",
       "question_ml": "വിനാഗിരി, ബേക്കിംഗ് സോഡയുമായി പ്രവൃത്തിക്കുമ്പോൾ ഉണ്ടാകുന്ന വാതകത്തിന്റെ സവിശേഷത ആയി വരാവുന്നത് താഴെ കൊടുത്തിരിക്കുന്നവയിൽ ഏതാണ്?",
       "options": {
         "A": "ഇത് തീപിടിക്കുന്ന വാതകമാണ്",
@@ -2293,7 +2293,7 @@
     {
       "id": "170-2024-M-A-066",
       "number": 66,
-      "topic": "Science & Technology – Artificial Intelligence",
+      "topic": "Current Affairs – Science & Technology: Artificial Intelligence",
       "question_ml": "കേരള ഡിജിറ്റൽ സർവകലാശാല വികസിപ്പിച്ച എ ഐ ചിപ്പിന്റെ പേര്?",
       "options": {
         "A": "ജമൈനി",
@@ -2770,7 +2770,7 @@
     {
       "id": "170-2024-M-A-079",
       "number": 79,
-      "topic": "Science & Technology – Medical Discoveries",
+      "topic": "Current Affairs – Science & Technology: Health",
       "question_ml": "ബ്രിട്ടനിൽ കണ്ടെത്തിയ പുതിയ രക്തഗ്രൂപ്പിന് നൽകിയിരിക്കുന്ന പേരെന്താണ്?",
       "options": {
         "A": "എൻ.എച്ച്.എസ്.",

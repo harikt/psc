@@ -859,7 +859,7 @@
     {
       "id": "094-2026-M-A-025",
       "number": 25,
-      "topic": "Current Affairs – Awards",
+      "topic": "Current Affairs – Literary Awards",
       "question_ml": "60-ാമത് ജ്ഞാനപീഠ പുരസ്കാര ജേതാവ്",
       "options": {
         "A": "ഗുൽസാർ",
@@ -1168,7 +1168,7 @@
     {
       "id": "094-2026-M-A-034",
       "number": 34,
-      "topic": "Science – Biology",
+      "topic": "Science – Biology (Nervous System)",
       "question_ml": "മനുഷ്യമസ്തിഷ്ക്കത്തിലെ ന്യൂറോഗ്ലിയൽ കോശങ്ങളെ സംബന്ധിക്കുന്ന താഴെ നൽകിയിട്ടുള്ള പ്രസ്താവനകളിൽ ശരിയായവ തെരഞ്ഞെടുക്കുക.",
       "statements": [
         "i. വിഭജനശേഷിയില്ലാത്ത കോശങ്ങളാണിവ.",
@@ -1459,7 +1459,7 @@
     {
       "id": "094-2026-M-A-042",
       "number": 42,
-      "topic": "Science – Physics",
+      "topic": "Science – Physics (Heat)",
       "question_ml": "താഴെ പറയുന്നവയിൽ ഏതാണ് ഏറ്റവും മികച്ച താപചാലകം ?",
       "options": {
         "A": "ഇരുമ്പ്",
@@ -1555,7 +1555,7 @@
     {
       "id": "094-2026-M-A-045",
       "number": 45,
-      "topic": "Science – Physics",
+      "topic": "Science – Physics (Force and Pressure)",
       "question_ml": "ഒരു ഹൈഡ്രോളിക് ലിഫ്റ്റിന്റെ പ്രവർത്തന തത്വം എന്താണ് ?",
       "options": {
         "A": "ന്യൂട്ടന്റെ മൂന്നാം ചലന നിയമം",
@@ -1625,7 +1625,7 @@
     {
       "id": "094-2026-M-A-047",
       "number": 47,
-      "topic": "Science – Physics",
+      "topic": "Science – Physics (Heat)",
       "question_ml": "കേവല പൂജ്യം എന്നറിയപ്പെടുന്ന താപനിലയുടെ മൂല്യം ഡിഗ്രി സെൽഷ്യസിൽ എത്രയാണ് ?",
       "options": {
         "A": "0°C",
@@ -1660,7 +1660,7 @@
     {
       "id": "094-2026-M-A-048",
       "number": 48,
-      "topic": "Science – Chemistry",
+      "topic": "Science – Chemistry (Metals and Ores)",
       "question_ml": "പിച്ചളയിൽ അടങ്ങിയിരിക്കുന്ന ലോഹങ്ങൾ",
       "options": {
         "A": "കോപ്പർ, സിങ്ക്",
@@ -1694,7 +1694,7 @@
     {
       "id": "094-2026-M-A-049",
       "number": 49,
-      "topic": "Science – Chemistry",
+      "topic": "Science – Chemistry (Solutions)",
       "question_ml": "10 g ഗ്ലൂക്കോസ് 90 g ജലത്തിൽ ലയിപ്പിച്ചാൽ ലഭിക്കുന്ന ലായനിയുടെ മാസ് പെർസന്റേജ് എത്ര ?",
       "options": {
         "A": "90%",
@@ -1724,7 +1724,7 @@
     {
       "id": "094-2026-M-A-050",
       "number": 50,
-      "topic": "Science – Chemistry",
+      "topic": "Science – Chemistry (Periodic Table)",
       "question_ml": "ആവർത്തന പട്ടികയിലെ 118-ാമത്തെ മൂലകത്തിന്റെ പേര്",
       "options": {
         "A": "ഓസ്മിയം",
@@ -1759,7 +1759,7 @@
     {
       "id": "094-2026-M-A-051",
       "number": 51,
-      "topic": "Current Affairs – Awards",
+      "topic": "Current Affairs – Nobel Prize (Chemistry)",
       "question_ml": "2025-ലെ രസതന്ത്ര നോബൽ പുരസ്കാരം ലഭിച്ചത് ഏത് കണ്ടുപിടുത്തത്തിനാണ് ?",
       "options": {
         "A": "പ്രോട്ടീൻഘടന",

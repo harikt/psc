@@ -1407,7 +1407,7 @@
     {
       "id": "079-2025-M-A-040",
       "number": 40,
-      "topic": "Current Affairs – Nobel Prize",
+      "topic": "Current Affairs – Nobel Prize (Medicine)",
       "question_ml": "2024-ലെ വൈദ്യശാസ്ത്രത്തിനുള്ള നോബൽ സമ്മാനം താഴെ പറയുന്നവയിൽ ഏതുമായി ബന്ധപ്പെട്ടിരിക്കുന്നു?",
       "statements": [
         "(i) മൈക്രോ ആർ.എൻ.എ. (Micro RNA) യുടെ കണ്ടുപിടുത്തം",
@@ -1524,7 +1524,7 @@
     {
       "id": "079-2025-M-A-043",
       "number": 43,
-      "topic": "Science – Physics",
+      "topic": "Science – Physics (Force and Pressure)",
       "question_ml": "ഒരു വസ്തുവിനെ തിരശ്ചീന ദിശയിൽ തറയിലൂടെ ചലിപ്പിക്കുമ്പോൾ ചെയ്യുന്ന പ്രവൃത്തി ഏത് ബലത്തിനെതിരെയാണ്?",
       "options": {
         "A": "ഭൂഗുരുത്വബലം",
@@ -1624,7 +1624,7 @@
     {
       "id": "079-2025-M-A-046",
       "number": 46,
-      "topic": "Science & Technology – Defence",
+      "topic": "Current Affairs – Science & Technology",
       "question_ml": "ഓപ്പറേഷൻ സിന്ദൂറിൽ പാകിസ്ഥാനിൽ നിന്നുള്ള ഡ്രോൺ മിസൈൽ ആക്രമണങ്ങളിൽ നിന്ന് പ്രതിരോധത്തിനായി ഇന്ത്യ ഉപയോഗിച്ച ‘സുദർശൻ ചക്ര’ എന്നറിയപ്പെടുന്ന വ്യോമയാന പ്രതിരോധ സംവിധാനത്തിന്റെ പേരെന്ത്?",
       "options": {
         "A": "HQ-9",
@@ -1663,7 +1663,7 @@
     {
       "id": "079-2025-M-A-047",
       "number": 47,
-      "topic": "Science – Chemistry",
+      "topic": "Science – Chemistry (Acids and Bases)",
       "question_ml": "ശുദ്ധജലത്തിലേക്ക് ഏതാനും തുള്ളി വിനാഗിരി ഒഴിച്ചാൽ ആ ലായനിയുടെ pH മൂല്യം :",
       "options": {
         "A": "കൂടുന്നു",
@@ -1748,7 +1748,7 @@
     {
       "id": "079-2025-M-A-050",
       "number": 50,
-      "topic": "Science – Chemistry",
+      "topic": "Science – Chemistry (Acids and Bases)",
       "question_ml": "താഴെ പറയുന്നവയിൽ ഏത് ആസിഡാണ് സ്വർണ്ണാഭരണങ്ങൾ ശുദ്ധീകരിക്കാൻ ഉപയോഗിക്കുന്നത്?",
       "options": {
         "A": "ബോറിക് ആസിഡ്",
@@ -1787,7 +1787,7 @@
     {
       "id": "079-2025-M-A-051",
       "number": 51,
-      "topic": "Current Affairs – Awards",
+      "topic": "Current Affairs – Nobel Prize (Chemistry)",
       "question_ml": "2024-ലെ രസതന്ത്രത്തിനുള്ള നോബൽ സമ്മാനം ഡേവിഡ് ബേക്കറിന് ലഭിച്ചത് എന്തിനാണ്?",
       "options": {
         "A": "ക്വാണ്ടം ഡോട്ടുകളുടെ കണ്ടെത്തലിന്",
@@ -2010,7 +2010,7 @@
     {
       "id": "079-2025-M-A-057",
       "number": 57,
-      "topic": "Current Affairs – Awards",
+      "topic": "Current Affairs – Film Awards",
       "question_ml": "77-ാമത് കാൻ ചലച്ചിത്രമേളയിൽ ‘ഗ്രാൻഡ് പ്രി’ (Grand Prix) അവാർഡ് നേടിയ ‘ഓൾ വി ഇമാജിൻ ആസ് ലൈറ്റ്’ എന്ന ചലച്ചിത്രത്തിന്റെ സംവിധായകൻ :",
       "options": {
         "A": "പായൽ കപാഡിയ",
@@ -2052,7 +2052,7 @@
     {
       "id": "079-2025-M-A-058",
       "number": 58,
-      "topic": "Current Affairs – Awards",
+      "topic": "Current Affairs – Literary Awards",
       "question_ml": "2023-ലെ ‘സരസ്വതി സമ്മാൻ’ പുരസ്കാരത്തിന് അർഹമായ ‘രൗദ്രസാത്വിക’ത്തിന്റെ കർത്താവാര്?",
       "options": {
         "A": "പ്രഭാവർമ്മ",
@@ -2414,7 +2414,7 @@
     {
       "id": "079-2025-M-A-069",
       "number": 69,
-      "topic": "Current Affairs – Awards",
+      "topic": "Current Affairs – Film Awards",
       "question_ml": "2024-ലെ ദാദാസാഹേബ് ഫാൽക്കെ പുരസ്കാര ജേതാവ് :",
       "options": {
         "A": "സൽമാൻ ഖാൻ",

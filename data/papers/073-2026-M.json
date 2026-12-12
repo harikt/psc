@@ -153,7 +153,7 @@
     {
       "id": "073-2026-M-A-005",
       "number": 5,
-      "topic": "Current Affairs – Awards",
+      "topic": "Current Affairs – Film Awards",
       "question_ml": "താഴെ പറയുന്നവരിൽ ദാദാ സാഹേബ് ഫാൽക്കേ പുരസ്കാരം നേടിയിട്ടുള്ള മലയാളികൾ ആരെല്ലാം ?",
       "statements": [
         "i. പ്രേം നസീർ",
@@ -311,7 +311,7 @@
     {
       "id": "073-2026-M-A-009",
       "number": 9,
-      "topic": "Current Affairs – Awards",
+      "topic": "Current Affairs – Literary Awards",
       "question_ml": "2025-ലെ ജ്ഞാനപീഠ പുരസ്കാര ജേതാവ്",
       "options": {
         "A": "വിനോദ് കുമാർ ശുക്ല",
@@ -2012,7 +2012,7 @@
     {
       "id": "073-2026-M-A-061",
       "number": 61,
-      "topic": "Science – Biology",
+      "topic": "Science – Biology (Nervous System)",
       "question_ml": "മനുഷ്യമസ്തിഷ്കം, നാഡീവ്യൂഹത്തിന്റെ പ്രധാന അവയവമാണ്. ഇത് ശരീരത്തിന്റെ മുഴുവൻ നിയന്ത്രണ കേന്ദ്രമായി പ്രവർത്തിക്കുന്നു. മസ്തിഷ്കത്തെയും, സുഷുമ്നാ നാഡിയേയും പൊതിഞ്ഞു സംരക്ഷിക്കുന്ന പാളി ഏതാണ് ?",
       "options": {
         "A": "മെനിഞ്ചസ്",
@@ -2047,7 +2047,7 @@
     {
       "id": "073-2026-M-A-062",
       "number": 62,
-      "topic": "Science – Biology",
+      "topic": "Science – Biology (Circulation)",
       "question_ml": "ഹൃദയം ഒരു പമ്പ് പോലെ പ്രവർത്തിച്ച് ശരീരത്തിന്റെ വിവിധ ഭാഗങ്ങളിലേക്ക് ഓക്സിജൻ അടങ്ങിയ ശുദ്ധരക്തം എത്തിക്കുകയും തിരിച്ച് കാർബൺ ഡൈ ഓക്സയിഡ് അടങ്ങിയ അശുദ്ധരക്തം ശ്വാസകോശത്തിൽ എത്തിച്ച് ശുദ്ധീകരിക്കുകയും ചെയ്യുന്നു. ഹൃദയത്തിൽനിന്നും ശരീരത്തിന്റെ വിവിധ ഭാഗങ്ങളിലേക്ക് രക്തം വഹിച്ചു കൊണ്ടുപോകുന്ന രക്തക്കുഴൽ ഏതാണ് ?",
       "options": {
         "A": "സിരകൾ",
@@ -2085,7 +2085,7 @@
     {
       "id": "073-2026-M-A-063",
       "number": 63,
-      "topic": "Science – Biology",
+      "topic": "Science – Biology (Vitamins)",
       "question_ml": "കുട്ടികളിൽ റിക്കറ്റ്സ് (Rickets) ഉണ്ടാകുന്നത് ഏത് വിറ്റാമിന്റെ കുറവ് മൂലമാണ് ?",
       "options": {
         "A": "വിറ്റാമിൻ A",
@@ -2120,7 +2120,7 @@
     {
       "id": "073-2026-M-A-064",
       "number": 64,
-      "topic": "Science – Biology",
+      "topic": "Science – Biology (Diseases)",
       "question_ml": "കാൻസറിന് കാരണമാകുന്ന വസ്തുക്കളെ അല്ലെങ്കിൽ ഘടകങ്ങളെ പൊതുവായി വിളിക്കുന്ന പേര് എന്താണ് ?",
       "options": {
         "A": "ആന്റിബോഡികൾ",
@@ -2340,7 +2340,7 @@
     {
       "id": "073-2026-M-A-071",
       "number": 71,
-      "topic": "Science – Physics",
+      "topic": "Science – Physics (Gravitation)",
       "question_ml": "താഴെ തന്നിരിക്കുന്ന പ്രസ്താവനകൾ പരിശോധിക്കുക.",
       "statements": [
         "i. ദ്രവ്യമാനം എല്ലായിടത്തും സ്ഥിരമാണ്.",
@@ -2373,7 +2373,7 @@
     {
       "id": "073-2026-M-A-072",
       "number": 72,
-      "topic": "Science – Chemistry",
+      "topic": "Science – Chemistry (Atomic Structure)",
       "question_ml": "താഴെ തന്നിരിക്കുന്ന ജോടികളിൽ ഏതാണ് ഐസോടോപ്പുകൾ ?",
       "options": {
         "A": "¹⁴C, ¹²C",
@@ -2411,7 +2411,7 @@
     {
       "id": "073-2026-M-A-073",
       "number": 73,
-      "topic": "Science – Physics",
+      "topic": "Science – Physics (Electricity and Magnetism)",
       "question_ml": "ഒരു ഫ്യൂസ് വയറിന് ഉണ്ടായിരിക്കേണ്ട ഗുണം",
       "options": {
         "A": "ഉയർന്ന ദ്രവണാങ്കം",
@@ -2442,7 +2442,7 @@
     {
       "id": "073-2026-M-A-074",
       "number": 74,
-      "topic": "Science – Chemistry",
+      "topic": "Science – Chemistry (Chemical Reactions)",
       "question_ml": "തുരുമ്പ് പ്രധാനമായും",
       "options": {
         "A": "അയൺ സൾഫൈഡ്",
@@ -2469,7 +2469,7 @@
     {
       "id": "073-2026-M-A-075",
       "number": 75,
-      "topic": "Science – Chemistry",
+      "topic": "Science – Chemistry (Chemical Reactions)",
       "question_ml": "താഴെ തന്നിരിക്കുന്നവയിൽ താപശോഷക പ്രവർത്തനം ഏതാണ് ?",
       "options": {
         "A": "പ്രകാശ സംശ്ലേഷണം",
@@ -2496,7 +2496,7 @@
     {
       "id": "073-2026-M-A-076",
       "number": 76,
-      "topic": "Science – Physics",
+      "topic": "Science – Physics (Gravitation)",
       "question_ml": "ഭൂമിയെ ചുറ്റി ഭ്രമണം ചെയ്യുന്ന ബഹിരാകാശ നൗകയിലെ യാത്രികർക്ക് ഭാരമില്ലാത്ത അവസ്ഥ അനുഭവപ്പെടുന്നു ? കാരണം",
       "options": {
         "A": "ബഹിരാകാശത്ത് ഗുരുത്വാകർഷണമില്ല",
@@ -2523,7 +2523,7 @@
     {
       "id": "073-2026-M-A-077",
       "number": 77,
-      "topic": "Science – Physics",
+      "topic": "Science – Physics (Light)",
       "question_ml": "ഭൂമിയിൽ അന്തരീക്ഷം ഇല്ലായിരുന്നുവെങ്കിൽ പകൽ സമയത്ത് ആകാശം",
       "options": {
         "A": "നീല",
@@ -2550,7 +2550,7 @@
     {
       "id": "073-2026-M-A-078",
       "number": 78,
-      "topic": "Science – Physics",
+      "topic": "Science – Physics (Light)",
       "question_ml": "ജലത്തിൽ മുങ്ങിയ നാണയം ഉയരത്തിൽ കാണപ്പെടുന്നത്",
       "options": {
         "A": "പ്രതിഫലനം",
@@ -2581,7 +2581,7 @@
     {
       "id": "073-2026-M-A-079",
       "number": 79,
-      "topic": "Science – Physics",
+      "topic": "Science – Physics (Sound)",
       "question_ml": "ഇടിമിന്നലുള്ള സമയത്ത് മിന്നൽ ആദ്യം കാണുകയും ഇടിയുടെ ശബ്ദം പിന്നീട് കേൾക്കുകയും ചെയ്യുന്നു. കാരണം",
       "options": {
         "A": "പ്രകാശം കൂടുതൽ തിളക്കമുള്ളതാണ്",
@@ -2608,7 +2608,7 @@
     {
       "id": "073-2026-M-A-080",
       "number": 80,
-      "topic": "Science – Chemistry",
+      "topic": "Science – Chemistry (Acids and Bases)",
       "question_ml": "താഴെ പറയുന്നവയിൽ ചുവന്ന ലിറ്റ്മസിനെ നീലയാക്കുന്നത്",
       "options": {
         "A": "വിനാഗിരി",

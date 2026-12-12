@@ -218,7 +218,7 @@
     {
       "id": "025-2025-M-A-007",
       "number": 7,
-      "topic": "Current Affairs – Awards",
+      "topic": "Current Affairs – Literary Awards",
       "question_ml": "2024-ലെ ഓടക്കുഴൽ അവാർഡ് ലഭിച്ചത് ആർക്ക്?",
       "options": {
         "A": "പി.എൻ. ഗോപീകൃഷ്ണൻ",
@@ -1424,7 +1424,7 @@
     {
       "id": "025-2025-M-A-044",
       "number": 44,
-      "topic": "Science – Psychology",
+      "topic": "Science – Psychology (Learning)",
       "question_ml": "പഠനം നടക്കുന്നത് ഉൾക്കാഴ്ച (Insight) കൊണ്ടാണെന്ന് സിദ്ധാന്തിച്ചത് :",
       "options": {
         "A": "സാമൂഹ്യ ജ്ഞാനനിർമ്മിതിവാദം",
@@ -1462,7 +1462,7 @@
     {
       "id": "025-2025-M-A-045",
       "number": 45,
-      "topic": "Science – Psychology",
+      "topic": "Science – Psychology (Development)",
       "question_ml": "ബാല്യകാല വികാരങ്ങളുടെ സവിശേഷതയല്ലാത്തത് :",
       "options": {
         "A": "സ്ഥിരത",
@@ -1511,7 +1511,7 @@
     {
       "id": "025-2025-M-A-047",
       "number": 47,
-      "topic": "Science – Psychology",
+      "topic": "Science – Psychology (Personality)",
       "question_ml": "പക്വ വ്യക്തിത്വം (Matured Personality) എന്ന ആശയം മുന്നോട്ട് വച്ചത് :",
       "options": {
         "A": "കാൾ റോജേഴ്സ്",
@@ -1546,7 +1546,7 @@
     {
       "id": "025-2025-M-A-048",
       "number": 48,
-      "topic": "Science – Psychology",
+      "topic": "Science – Psychology (Social Behaviour)",
       "question_ml": "ഗ്രൂപ്പുകളിൽ ഒരു വ്യക്തിയുടെ സാമൂഹ്യ ബന്ധത്തിന്റെ അളവ് നിശ്ചയിക്കാനും അയാളുടെ സ്വീകാര്യതയും അയാളോടുള്ള വിമുഖതയും എത്ര മാത്രമെന്ന് പരിശോധിക്കാനുമുള്ള മാർഗ്ഗം :",
       "options": {
         "A": "പ്രക്ഷേപണ രീതി (Projective Technique)",
@@ -1577,7 +1577,7 @@
     {
       "id": "025-2025-M-A-049",
       "number": 49,
-      "topic": "Science – Psychology",
+      "topic": "Science – Psychology (Learning)",
       "question_ml": "വിദ്യാഭ്യാസ മനഃശാസ്ത്രത്തിലെ ഒരു സജീവ പഠന രീതിയായ ക്രിയാ ഗവേഷണ (Action research) ത്തിന്റെ ആവിഷ്ക്കർത്താവ് :",
       "options": {
         "A": "എലിസബത്ത് ബി ഹർലോക്ക്",
@@ -1612,7 +1612,7 @@
     {
       "id": "025-2025-M-A-050",
       "number": 50,
-      "topic": "Science – Psychology",
+      "topic": "Science – Psychology (Development)",
       "question_ml": "പിയാഷെയുടെ ഇന്ദ്രിയ ചാലക ഘട്ടത്തിന്റെ സവിശേഷതകളിൽപ്പെടാത്തത് ഏത്?",
       "options": {
         "A": "മറ്റുള്ളവരെ അനുകരിക്കാൻ തുടങ്ങുന്നു",
@@ -1709,7 +1709,7 @@
     {
       "id": "025-2025-M-A-053",
       "number": 53,
-      "topic": "Science – Psychology",
+      "topic": "Science – Psychology (Personality)",
       "question_ml": "“പുളിക്കുന്ന മുന്തിരി ശൈലി” താഴെ പറയുന്നവയിൽ ഏത് സമായോജന ക്രിയാ തന്ത്രങ്ങൾക്ക് ഉദാഹരണമാണ് :",
       "options": {
         "A": "ഉദാത്തീകരണം (Sublimation)",
@@ -1747,7 +1747,7 @@
     {
       "id": "025-2025-M-A-054",
       "number": 54,
-      "topic": "Science – Psychology",
+      "topic": "Science – Psychology (Stress and Mental Health)",
       "question_ml": "WHO നിർദ്ദേശിക്കുന്ന ജീവിത നൈപുണികളിൽ പെടാത്തത് ഏത്?",
       "options": {
         "A": "സ്വയം അറിയുക",
@@ -1800,7 +1800,7 @@
     {
       "id": "025-2025-M-A-056",
       "number": 56,
-      "topic": "Science – Psychology",
+      "topic": "Science – Psychology (Learning)",
       "question_ml": "കുട്ടിയുടെ വ്യക്തിഗത കുടുംബ സാമൂഹ്യ സാഹചര്യങ്ങളും ആരോഗ്യ വിദ്യാഭ്യാസ അവസ്ഥയും വിശകലനം ചെയ്ത് കുട്ടികൾക്ക് അനുയോജ്യമായി തയ്യാറാക്കുന്ന വ്യക്തിഗത വിദ്യാഭ്യാസ പരിപാടി :",
       "options": {
         "A": "Cumulative Record",
@@ -1985,7 +1985,7 @@
     {
       "id": "025-2025-M-A-062",
       "number": 62,
-      "topic": "Science – Psychology",
+      "topic": "Science – Psychology (Intelligence)",
       "question_ml": "ഹൊവാർഡ് ഗാർഡനർ അവതരിപ്പിച്ച ബഹുമുഖ ബുദ്ധിയിൽ (Multiple Intelligence) ഉൾപ്പെടാത്തത് ഏത്?",
       "options": {
         "A": "ഭാഷാപരമായ ബുദ്ധി",
@@ -2189,7 +2189,7 @@
     {
       "id": "025-2025-M-A-069",
       "number": 69,
-      "topic": "Science – Psychology",
+      "topic": "Science – Psychology (Stress and Mental Health)",
       "question_ml": "ADHD പൂർണ്ണരൂപം :",
       "options": {
         "A": "Attention Deficit Hormone Disorder",
@@ -2211,7 +2211,7 @@
     {
       "id": "025-2025-M-A-070",
       "number": 70,
-      "topic": "Science – Psychology",
+      "topic": "Science – Psychology (Learning)",
       "question_ml": "താഴെ കൊടുത്തിരിക്കുന്നവയിൽ കുട്ടിയുടെ ദീർഘകാലത്തെ പഠന തെളിവുകളുടെ ശേഖരം :",
       "options": {
         "A": "Cumulative Record",
@@ -2308,7 +2308,7 @@
     {
       "id": "025-2025-M-A-073",
       "number": 73,
-      "topic": "Science – Psychology",
+      "topic": "Science – Psychology (Learning)",
       "question_ml": "വിദ്യാഭ്യാസത്തിന്റെ ലക്ഷ്യമായി പരിഗണിക്കാൻ കഴിയാത്തത് :",
       "options": {
         "A": "അറിവ് നേടുക",
@@ -3104,7 +3104,7 @@
     {
       "id": "025-2025-M-A-099",
       "number": 99,
-      "topic": "Current Affairs – Awards",
+      "topic": "Current Affairs – Kerala Awards",
       "question_ml": "സംസ്ഥാന തലത്തിൽ 2021-ലെ മികച്ച ഗ്രാമ പഞ്ചായത്തുകൾക്കുള്ള സ്വരാജ് ട്രോഫി അവാർഡിൽ ഒന്നാം സ്ഥാനം നേടിയ ഗ്രാമ പഞ്ചായത്ത് ഏത്?",
       "options": {
         "A": "ചേമഞ്ചേരി ഗ്രാമ പഞ്ചായത്ത്",

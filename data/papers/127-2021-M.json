@@ -1298,7 +1298,7 @@
     {
       "id": "127-2021-M-A-034",
       "number": 34,
-      "topic": "Science – Biology",
+      "topic": "Science – Biology (Animals)",
       "question_ml": "പ്രൈമേറ്റ് വിഭാഗത്തിൽപ്പെടുന്ന ജീവികളെ പ്രൊസീമിയൻസ് എന്നും ആന്ത്രോപോയിഡ് എന്നും തരംതിരിച്ചിട്ടുണ്ട്. ഇതിൽ പ്രൊസീമിയൻസ് വിഭാഗത്തിൽപ്പെടുന്ന ഒരു ജീവിക്ക് ഉദാഹരണമാണ്",
       "options": {
         "A": "ചിമ്പാൻസി",
@@ -1337,7 +1337,7 @@
     {
       "id": "127-2021-M-A-035",
       "number": 35,
-      "topic": "Science – Biology",
+      "topic": "Science – Biology (Plants)",
       "question_ml": "തിരുവനന്തപുരം, ഇടുക്കി ജില്ലകളിൽ നിന്ന് പുതുതായി കണ്ടെത്തിയ ഏതിനം സസ്യവിഭാഗത്തിനാണ് മുൻ കേരളസംസ്ഥാന ആരോഗ്യവകുപ്പ് മന്ത്രി കെ. കെ. ശൈലജയോടുള്ള ബഹുമാനാർത്ഥം ഇൻപേഷ്യൻസ് ശൈലജേ എന്ന പേര് നൽകിയത് ?",
       "options": {
         "A": "ആര്യവേപ്പ്",
@@ -1376,7 +1376,7 @@
     {
       "id": "127-2021-M-A-036",
       "number": 36,
-      "topic": "Science – Biology",
+      "topic": "Science – Biology (Digestion)",
       "question_ml": "മനുഷ്യന്റെ ദഹനപ്രക്രിയയിൽ രാസാഗ്നികൾക്ക് പ്രധാന പങ്കുണ്ട്. മാംസ്യത്തിന്റെ ദഹനത്തെ സഹായിക്കുന്ന ആഗ്നേയരസത്തിലെ രാസാഗ്നിയാണ്",
       "options": {
         "A": "പെപ്സിൻ",
@@ -1603,7 +1603,7 @@
     {
       "id": "127-2021-M-A-042",
       "number": 42,
-      "topic": "Science – Physics",
+      "topic": "Science – Physics (Gravitation)",
       "question_ml": "ഒരു ഉപഗ്രഹത്തിന്റെ ഗതികോർജം 2 MJ ആണ്. എങ്കിൽ ആ ഉപഗ്രഹത്തിന്റെ ആകെ ഊർജം എത്രയായിരിക്കും ?",
       "options": {
         "A": "4 MJ",
@@ -1637,7 +1637,7 @@
     {
       "id": "127-2021-M-A-043",
       "number": 43,
-      "topic": "Science – Physics",
+      "topic": "Science – Physics (Light)",
       "question_ml": "ഒരു ദ്വിതീയ മഴവില്ലിൽ വയലറ്റ് നിറത്തിന്റെ വ്യതിയാന കോൺ എത്ര ?",
       "options": {
         "A": "42°",
@@ -1672,7 +1672,7 @@
     {
       "id": "127-2021-M-A-044",
       "number": 44,
-      "topic": "Science – Physics",
+      "topic": "Science – Physics (Force and Pressure)",
       "question_ml": "വായുമൂലമുണ്ടാകുന്ന ഘർഷണം എങ്ങനെ കുറയ്ക്കാം ?",
       "options": {
         "A": "സ്ട്രീംലൈനിംഗ്",
@@ -1738,7 +1738,7 @@
     {
       "id": "127-2021-M-A-046",
       "number": 46,
-      "topic": "Science & Technology – Space",
+      "topic": "Current Affairs – Space",
       "question_ml": "സൂര്യന്റെ അന്തരീക്ഷമായ കൊറോണയിൽ അനുഭവപ്പെടുന്ന കഠിനമായ ചൂടിനെക്കുറിച്ചും മറ്റ് സൗരപ്രതിഭാസങ്ങളെക്കുറിച്ച് പഠിക്കാനും ഇന്ത്യ വിക്ഷേപിക്കാനൊരുങ്ങുന്ന പേടകം.",
       "options": {
         "A": "ആദിത്യ LI",
@@ -1777,7 +1777,7 @@
     {
       "id": "127-2021-M-A-047",
       "number": 47,
-      "topic": "Science – Physics",
+      "topic": "Science – Physics (States of Matter)",
       "question_ml": "ഒരേസമയം വൈദ്യുത ചാലകമായും വൈദ്യുതരോധിയായും അവതരിക്കാൻ കഴിയുന്ന ദ്രവ്യരൂപം.",
       "options": {
         "A": "ബോസ്-ഐൻസ്റ്റൈൻ കണ്ടൻസേറ്റ്",
@@ -1812,7 +1812,7 @@
     {
       "id": "127-2021-M-A-048",
       "number": 48,
-      "topic": "Science – Chemistry",
+      "topic": "Science – Chemistry (Periodic Table)",
       "question_ml": "താഴെ കൊടുത്തിരിക്കുന്നവയിൽ ആദ്യത്തെ കൃത്രിമമൂലകം ഏത് ?",
       "options": {
         "A": "ടെക്നീഷ്യം",
@@ -1850,7 +1850,7 @@
     {
       "id": "127-2021-M-A-049",
       "number": 49,
-      "topic": "Science – Chemistry",
+      "topic": "Science – Chemistry (Gas Laws)",
       "question_ml": "നൈട്രജൻ വാതകത്തിന്റെ ക്രിട്ടിക്കൽ താപനില.",
       "options": {
         "A": "33.2 K",
@@ -1885,7 +1885,7 @@
     {
       "id": "127-2021-M-A-050",
       "number": 50,
-      "topic": "Science – Chemistry",
+      "topic": "Science – Chemistry (Acids and Bases)",
       "question_ml": "അംഫോറ്റെറിക് ഓക്സൈഡിന് ഉദാഹരണമാണ്",
       "options": {
         "A": "Mg(OH)2",
@@ -1924,7 +1924,7 @@
     {
       "id": "127-2021-M-A-051",
       "number": 51,
-      "topic": "Science & Technology – COVID-19",
+      "topic": "Current Affairs – Science & Technology: Health",
       "question_ml": "കോവിഡുമായി ബന്ധപ്പെട്ട് 'Swab Seq' എന്താണ് ?",
       "options": {
         "A": "വാക്സിൻ കാൻഡിഡേറ്റ്",

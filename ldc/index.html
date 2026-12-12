@@ -121,6 +121,18 @@ summary { cursor: pointer; color: var(--accent); font-weight: 600; padding: 8px 
 
 .exams { display: flex; flex-wrap: wrap; gap: 8px 20px; }
 footer { margin-top: 40px; padding-top: 12px; border-top: 1px solid var(--line); }
+
+/* General knowledge page */
+.award { border-top: 1px solid var(--line); }
+.award[open] { padding-bottom: 16px; }
+.award summary { padding: 12px 0; }
+.award h3 { display: inline-block; vertical-align: top; width: calc(100% - 1.5em); color: var(--text); font-size: 1.05rem; margin: 0; }
+.award h3 .ml { display: block; font-size: 0.95rem; font-weight: 600; color: var(--muted); }
+.award table { table-layout: fixed; }
+.award th { width: 34%; font-weight: 600; }
+.award th .muted { font-weight: 400; }
+.award th, .award td { overflow-wrap: anywhere; }
+h2[id] { scroll-margin-top: 12px; }
 </style>
     <!-- Google Tag Manager (GTM-NH3LJZW7). Google Analytics is set up inside the GTM container. -->
     <script>
@@ -291,20 +303,22 @@ footer { margin-top: 40px; padding-top: 12px; border-top: 1px solid var(--line);
         <table>
           <thead><tr><th scope="col">Subject</th><th scope="col">Marks</th><th scope="col">Common topics</th></tr></thead>
           <tbody>
-            <tr><th scope="row"><a href="/psc/#topic/ldc/Constitution%20%26%20Law">Constitution &amp; Law</a></th><td>14</td><td><a href="/psc/#topic/ldc/Constitution%20%26%20Law/Right%20to%20Information">Right to Information</a>, <a href="/psc/#topic/ldc/Constitution%20%26%20Law/Consumer%20Protection">Consumer Protection</a>, <a href="/psc/#topic/ldc/Constitution%20%26%20Law/Constituent%20Assembly">Constituent Assembly</a></td></tr>
-            <tr><th scope="row"><a href="/psc/#topic/ldc/Kerala">Kerala</a></th><td>10</td><td><a href="/psc/#topic/ldc/Kerala/Welfare%20Schemes">Welfare Schemes</a>, <a href="/psc/#topic/ldc/Kerala/Statutory%20Bodies">Statutory Bodies</a>, <a href="/psc/#topic/ldc/Kerala/Poetry">Poetry</a></td></tr>
-            <tr><th scope="row"><a href="/psc/#topic/ldc/Maths%20%26%20Reasoning">Maths &amp; Reasoning</a></th><td>10</td><td><a href="/psc/#topic/ldc/Maths%20%26%20Reasoning/Mensuration">Mensuration</a>, <a href="/psc/#topic/ldc/Maths%20%26%20Reasoning/Time%20and%20Work">Time and Work</a>, <a href="/psc/#topic/ldc/Maths%20%26%20Reasoning/Arithmetic%20Progression">Arithmetic Progression</a></td></tr>
             <tr><th scope="row"><a href="/psc/#topic/ldc/English">English</a></th><td>10</td><td><a href="/psc/#topic/ldc/English/Synonyms">Synonyms</a>, <a href="/psc/#topic/ldc/English/Idioms">Idioms</a>, <a href="/psc/#topic/ldc/English/Question%20Tags">Question Tags</a></td></tr>
-            <tr><th scope="row"><a href="/psc/#topic/ldc/Malayalam">Malayalam</a></th><td>10</td><td><a href="/psc/#topic/ldc/Malayalam/Sandhi">Sandhi</a>, <a href="/psc/#topic/ldc/Malayalam/Synonyms">Synonyms</a>, <a href="/psc/#topic/ldc/Malayalam/Idioms">Idioms</a></td></tr>
-            <tr><th scope="row"><a href="/psc/#topic/ldc/Current%20Affairs">Current Affairs</a></th><td>8</td><td><a href="/psc/#topic/ldc/Current%20Affairs/Awards">Awards</a>, <a href="/psc/#topic/ldc/Current%20Affairs/Kerala">Kerala</a>, <a href="/psc/#topic/ldc/Current%20Affairs/Office%20Holders">Office Holders</a></td></tr>
-            <tr><th scope="row"><a href="/psc/#topic/ldc/Economy">Economy</a></th><td>7</td><td><a href="/psc/#topic/ldc/Economy/Agriculture">Agriculture</a>, <a href="/psc/#topic/ldc/Economy/Banking">Banking</a>, <a href="/psc/#topic/ldc/Economy/Planning">Planning</a></td></tr>
-            <tr><th scope="row"><a href="/psc/#topic/ldc/History">History</a></th><td>6</td><td><a href="/psc/#topic/ldc/History/French%20Revolution">French Revolution</a>, <a href="/psc/#topic/ldc/History/Renaissance">Renaissance</a>, <a href="/psc/#topic/ldc/History/American%20Revolution">American Revolution</a></td></tr>
-            <tr><th scope="row"><a href="/psc/#topic/ldc/Geography">Geography</a></th><td>6</td><td><a href="/psc/#topic/ldc/Geography/Rivers">Rivers</a>, <a href="/psc/#topic/ldc/Geography/Climate">Climate</a>, <a href="/psc/#topic/ldc/Geography/Local%20Winds">Local Winds</a></td></tr>
-            <tr><th scope="row"><a href="/psc/#topic/ldc/Biology%20%26%20Health">Biology &amp; Health</a></th><td>6</td><td><a href="/psc/#topic/ldc/Biology%20%26%20Health/Biology">Biology</a>, <a href="/psc/#topic/ldc/Biology%20%26%20Health/Diseases">Diseases</a>, <a href="/psc/#topic/ldc/Biology%20%26%20Health/Vitamins">Vitamins</a></td></tr>
-            <tr><th scope="row"><a href="/psc/#topic/ldc/Physics">Physics</a></th><td>4</td><td>Mixed</td></tr>
-            <tr><th scope="row"><a href="/psc/#topic/ldc/Computer">Computer</a></th><td>4</td><td><a href="/psc/#topic/ldc/Computer/Networking">Networking</a>, <a href="/psc/#topic/ldc/Computer/Internet">Internet</a>, <a href="/psc/#topic/ldc/Computer/Cyber%20Security">Cyber Security</a></td></tr>
-            <tr><th scope="row"><a href="/psc/#topic/ldc/Chemistry">Chemistry</a></th><td>3</td><td>Mixed</td></tr>
-            <tr><th scope="row"><a href="/psc/#topic/ldc/Science%20%26%20Technology">Science &amp; Technology</a></th><td>2</td><td><a href="/psc/#topic/ldc/Science%20%26%20Technology/Space">Space</a>, <a href="/psc/#topic/ldc/Science%20%26%20Technology/Nobel%20Prize">Nobel Prize</a>, <a href="/psc/#topic/ldc/Science%20%26%20Technology/Artificial%20Intelligence">Artificial Intelligence</a></td></tr>
+            <tr><th scope="row"><a href="/psc/#topic/ldc/Malayalam">Malayalam</a></th><td>10</td><td><a href="/psc/#topic/ldc/Malayalam/Synonyms%20%26%20Meanings">Synonyms &amp; Meanings</a>, <a href="/psc/#topic/ldc/Malayalam/Sandhi%20%26%20Splitting%20Words">Sandhi &amp; Splitting Words</a>, <a href="/psc/#topic/ldc/Malayalam/Idioms%20%26%20Proverbs">Idioms &amp; Proverbs</a></td></tr>
+            <tr><th scope="row"><a href="/psc/#topic/ldc/Indian%20Constitution">Indian Constitution</a></th><td>8</td><td><a href="/psc/#topic/ldc/Indian%20Constitution/Elections%20%26%20Constitutional%20Bodies">Elections &amp; Constitutional Bodies</a>, <a href="/psc/#topic/ldc/Indian%20Constitution/Fundamental%20Rights%20%26%20Writs">Fundamental Rights &amp; Writs</a>, <a href="/psc/#topic/ldc/Indian%20Constitution/Making%20of%20the%20Constitution">Making of the Constitution</a></td></tr>
+            <tr><th scope="row"><a href="/psc/#topic/ldc/Current%20Affairs">Current Affairs</a></th><td>8</td><td><a href="/psc/#topic/ldc/Current%20Affairs/Science%2C%20Space%20%26%20Defence">Science, Space &amp; Defence</a>, <a href="/psc/#topic/ldc/Current%20Affairs/People%20%26%20Office%20Holders">People &amp; Office Holders</a>, <a href="/psc/#topic/ldc/Current%20Affairs/Nobel%20Prize">Nobel Prize</a></td></tr>
+            <tr><th scope="row"><a href="/psc/#topic/ldc/History">History</a></th><td>7</td><td><a href="/psc/#topic/ldc/History/UN%20%26%20International%20Organisations">UN &amp; International Organisations</a>, <a href="/psc/#topic/ldc/History/Revolutions%20of%20the%20World">Revolutions of the World</a>, <a href="/psc/#topic/ldc/History/Kerala%3A%20Social%20Reform%20%26%20Renaissance">Kerala: Social Reform &amp; Renaissance</a></td></tr>
+            <tr><th scope="row"><a href="/psc/#topic/ldc/Economy">Economy</a></th><td>7</td><td><a href="/psc/#topic/ldc/Economy/Agriculture%20%26%20Green%20Revolution">Agriculture &amp; Green Revolution</a>, <a href="/psc/#topic/ldc/Economy/Planning%20%26%20Five%20Year%20Plans">Planning &amp; Five Year Plans</a>, <a href="/psc/#topic/ldc/Economy/Banking%20%26%20Financial%20Institutions">Banking &amp; Financial Institutions</a></td></tr>
+            <tr><th scope="row"><a href="/psc/#topic/ldc/Biology%20%26%20Public%20Health">Biology &amp; Public Health</a></th><td>7</td><td><a href="/psc/#topic/ldc/Biology%20%26%20Public%20Health/Human%20Body">Human Body</a>, <a href="/psc/#topic/ldc/Biology%20%26%20Public%20Health/Diseases">Diseases</a>, <a href="/psc/#topic/ldc/Biology%20%26%20Public%20Health/Environment">Environment</a></td></tr>
+            <tr><th scope="row"><a href="/psc/#topic/ldc/Important%20Laws">Important Laws</a></th><td>7</td><td><a href="/psc/#topic/ldc/Important%20Laws/Right%20to%20Information">Right to Information</a>, <a href="/psc/#topic/ldc/Important%20Laws/Women's%20Protection">Women's Protection</a>, <a href="/psc/#topic/ldc/Important%20Laws/Consumer%20Protection">Consumer Protection</a></td></tr>
+            <tr><th scope="row"><a href="/psc/#topic/ldc/Geography">Geography</a></th><td>6</td><td><a href="/psc/#topic/ldc/Geography/Atmosphere%2C%20Winds%20%26%20Climate">Atmosphere, Winds &amp; Climate</a>, <a href="/psc/#topic/ldc/Geography/Mountains%2C%20Plains%20%26%20Borders">Mountains, Plains &amp; Borders</a>, <a href="/psc/#topic/ldc/Geography/Earth%20%26%20its%20Structure">Earth &amp; its Structure</a></td></tr>
+            <tr><th scope="row"><a href="/psc/#topic/ldc/Arithmetic">Arithmetic</a></th><td>6</td><td><a href="/psc/#topic/ldc/Arithmetic/Mensuration%20%26%20Geometry">Mensuration &amp; Geometry</a>, <a href="/psc/#topic/ldc/Arithmetic/Numbers%20%26%20Basic%20Operations">Numbers &amp; Basic Operations</a>, <a href="/psc/#topic/ldc/Arithmetic/Simple%20%26%20Compound%20Interest">Simple &amp; Compound Interest</a></td></tr>
+            <tr><th scope="row"><a href="/psc/#topic/ldc/Arts%2C%20Sports%2C%20Literature%20%26%20Culture">Arts, Sports, Literature &amp; Culture</a></th><td>5</td><td><a href="/psc/#topic/ldc/Arts%2C%20Sports%2C%20Literature%20%26%20Culture/Authors%2C%20Works%20%26%20Pen%20Names">Authors, Works &amp; Pen Names</a>, <a href="/psc/#topic/ldc/Arts%2C%20Sports%2C%20Literature%20%26%20Culture/Art%20Forms">Art Forms</a>, <a href="/psc/#topic/ldc/Arts%2C%20Sports%2C%20Literature%20%26%20Culture/Sports%20Awards%2C%20Players%20%26%20Terms">Sports Awards, Players &amp; Terms</a></td></tr>
+            <tr><th scope="row"><a href="/psc/#topic/ldc/Kerala%3A%20Governance%20%26%20Welfare">Kerala: Governance &amp; Welfare</a></th><td>4</td><td><a href="/psc/#topic/ldc/Kerala%3A%20Governance%20%26%20Welfare/Welfare%20Schemes%20%26%20Social%20Security">Welfare Schemes &amp; Social Security</a>, <a href="/psc/#topic/ldc/Kerala%3A%20Governance%20%26%20Welfare/Commissions%20%26%20Statutory%20Bodies">Commissions &amp; Statutory Bodies</a>, <a href="/psc/#topic/ldc/Kerala%3A%20Governance%20%26%20Welfare/Civil%20Service%20%26%20Government">Civil Service &amp; Government</a></td></tr>
+            <tr><th scope="row"><a href="/psc/#topic/ldc/Physics">Physics</a></th><td>4</td><td><a href="/psc/#topic/ldc/Physics/Light">Light</a>, <a href="/psc/#topic/ldc/Physics/Heat">Heat</a>, <a href="/psc/#topic/ldc/Physics/Sound%20%26%20Waves">Sound &amp; Waves</a></td></tr>
+            <tr><th scope="row"><a href="/psc/#topic/ldc/Computer">Computer</a></th><td>4</td><td><a href="/psc/#topic/ldc/Computer/Networks">Networks</a>, <a href="/psc/#topic/ldc/Computer/Internet%20%26%20Web">Internet &amp; Web</a>, <a href="/psc/#topic/ldc/Computer/Software%20%26%20Operating%20Systems">Software &amp; Operating Systems</a></td></tr>
+            <tr><th scope="row"><a href="/psc/#topic/ldc/Mental%20Ability">Mental Ability</a></th><td>4</td><td><a href="/psc/#topic/ldc/Mental%20Ability/Coding%20%26%20Decoding">Coding &amp; Decoding</a>, <a href="/psc/#topic/ldc/Mental%20Ability/Clock">Clock</a>, <a href="/psc/#topic/ldc/Mental%20Ability/Series">Series</a></td></tr>
+            <tr><th scope="row"><a href="/psc/#topic/ldc/Chemistry">Chemistry</a></th><td>3</td><td><a href="/psc/#topic/ldc/Chemistry/Reactions%20%26%20Solutions">Reactions &amp; Solutions</a>, <a href="/psc/#topic/ldc/Chemistry/Acids%2C%20Bases%20%26%20pH">Acids, Bases &amp; pH</a>, <a href="/psc/#topic/ldc/Chemistry/Elements%20%26%20Periodic%20Table">Elements &amp; Periodic Table</a></td></tr>
           </tbody>
         </table>
 
@@ -436,6 +450,7 @@ footer { margin-top: 40px; padding-top: 12px; border-top: 1px solid var(--line);
           <li><a href="/psc/degree-prelims/">Degree Prelims</a></li>
           <li><a href="/psc/degree-mains/">Degree Mains</a></li>
           <li><a href="/psc/10th-level/">Other 10th-level posts</a></li>
+          <li><a href="/psc/general-knowledge/">General knowledge: office-holders, awards and sports</a></li>
         </ul>
       </main>
       <footer class="muted">

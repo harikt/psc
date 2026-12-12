@@ -121,6 +121,18 @@ summary { cursor: pointer; color: var(--accent); font-weight: 600; padding: 8px 
 
 .exams { display: flex; flex-wrap: wrap; gap: 8px 20px; }
 footer { margin-top: 40px; padding-top: 12px; border-top: 1px solid var(--line); }
+
+/* General knowledge page */
+.award { border-top: 1px solid var(--line); }
+.award[open] { padding-bottom: 16px; }
+.award summary { padding: 12px 0; }
+.award h3 { display: inline-block; vertical-align: top; width: calc(100% - 1.5em); color: var(--text); font-size: 1.05rem; margin: 0; }
+.award h3 .ml { display: block; font-size: 0.95rem; font-weight: 600; color: var(--muted); }
+.award table { table-layout: fixed; }
+.award th { width: 34%; font-weight: 600; }
+.award th .muted { font-weight: 400; }
+.award th, .award td { overflow-wrap: anywhere; }
+h2[id] { scroll-margin-top: 12px; }
 </style>
     <!-- Google Tag Manager (GTM-NH3LJZW7). Google Analytics is set up inside the GTM container. -->
     <script>
@@ -199,14 +211,15 @@ footer { margin-top: 40px; padding-top: 12px; border-top: 1px solid var(--line);
         <table>
           <thead><tr><th scope="col">Subject</th><th scope="col">Marks</th><th scope="col">Common topics</th></tr></thead>
           <tbody>
-            <tr><th scope="row"><a href="/psc/#topic/typist/Computer">Computer</a></th><td>40</td><td><a href="/psc/#topic/typist/Computer/MS%20Word">MS Word</a>, <a href="/psc/#topic/typist/Computer/MS%20Excel">MS Excel</a>, <a href="/psc/#topic/typist/Computer/MS%20PowerPoint">MS PowerPoint</a></td></tr>
-            <tr><th scope="row"><a href="/psc/#topic/typist/English">English</a></th><td>20</td><td><a href="/psc/#topic/typist/English/Subject-Verb%20Agreement">Subject-Verb Agreement</a></td></tr>
-            <tr><th scope="row"><a href="/psc/#topic/typist/Malayalam">Malayalam</a></th><td>20</td><td><a href="/psc/#topic/typist/Malayalam/Sandhi">Sandhi</a>, <a href="/psc/#topic/typist/Malayalam/Idioms">Idioms</a>, <a href="/psc/#topic/typist/Malayalam/Number">Number</a></td></tr>
-            <tr><th scope="row"><a href="/psc/#topic/typist/Office%20Procedure">Office Procedure</a></th><td>10</td><td><a href="/psc/#topic/typist/Office%20Procedure/Typewriter">Typewriter</a></td></tr>
-            <tr><th scope="row"><a href="/psc/#topic/typist/History">History</a></th><td>6</td><td>Mixed</td></tr>
+            <tr><th scope="row"><a href="/psc/#topic/typist/Computer">Computer</a></th><td>40</td><td><a href="/psc/#topic/typist/Computer/Word%20Processing">Word Processing</a>, <a href="/psc/#topic/typist/Computer/Spreadsheets">Spreadsheets</a>, <a href="/psc/#topic/typist/Computer/Presentations">Presentations</a></td></tr>
+            <tr><th scope="row"><a href="/psc/#topic/typist/English">English</a></th><td>20</td><td><a href="/psc/#topic/typist/English/Parts%20of%20Speech">Parts of Speech</a>, <a href="/psc/#topic/typist/English/Subject%E2%80%93Verb%20Agreement">Subject–Verb Agreement</a>, <a href="/psc/#topic/typist/English/Sentences%20%26%20Corrections">Sentences &amp; Corrections</a></td></tr>
+            <tr><th scope="row"><a href="/psc/#topic/typist/Malayalam">Malayalam</a></th><td>20</td><td><a href="/psc/#topic/typist/Malayalam/Idioms%20%26%20Proverbs">Idioms &amp; Proverbs</a>, <a href="/psc/#topic/typist/Malayalam/Sandhi%20%26%20Splitting%20Words">Sandhi &amp; Splitting Words</a>, <a href="/psc/#topic/typist/Malayalam/Correct%20Words">Correct Words</a></td></tr>
+            <tr><th scope="row"><a href="/psc/#topic/typist/Office%20Procedure">Office Procedure</a></th><td>9</td><td><a href="/psc/#topic/typist/Office%20Procedure/Typewriter">Typewriter</a></td></tr>
+            <tr><th scope="row"><a href="/psc/#topic/typist/History">History</a></th><td>6</td><td><a href="/psc/#topic/typist/History/National%20Movement">National Movement</a>, <a href="/psc/#topic/typist/History/Kerala%3A%20Social%20Reform%20%26%20Renaissance">Kerala: Social Reform &amp; Renaissance</a></td></tr>
             <tr><th scope="row"><a href="/psc/#topic/typist/Geography">Geography</a></th><td>2</td><td>Mixed</td></tr>
             <tr><th scope="row"><a href="/psc/#topic/typist/Economy">Economy</a></th><td>1</td><td>Mixed</td></tr>
             <tr><th scope="row"><a href="/psc/#topic/typist/Current%20Affairs">Current Affairs</a></th><td>1</td><td>Mixed</td></tr>
+            <tr><th scope="row"><a href="/psc/#topic/typist/Arts%2C%20Sports%2C%20Literature%20%26%20Culture">Arts, Sports, Literature &amp; Culture</a></th><td>1</td><td>Mixed</td></tr>
           </tbody>
         </table>
 
@@ -338,6 +351,7 @@ footer { margin-top: 40px; padding-top: 12px; border-top: 1px solid var(--line);
           <li><a href="/psc/degree-prelims/">Degree Prelims</a></li>
           <li><a href="/psc/degree-mains/">Degree Mains</a></li>
           <li><a href="/psc/10th-level/">Other 10th-level posts</a></li>
+          <li><a href="/psc/general-knowledge/">General knowledge: office-holders, awards and sports</a></li>
         </ul>
       </main>
       <footer class="muted">

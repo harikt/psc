@@ -1258,7 +1258,7 @@
     {
       "id": "038-2026-M-A-038",
       "number": 38,
-      "topic": "Science – Physics",
+      "topic": "Science – Physics (Force and Pressure)",
       "question_ml": "താഴെപ്പറയുന്നതിൽ ശരിയായ പ്രസ്താവനകൾ ഏതെല്ലാം?",
       "statements": [
         "(i) ഊഷ്മാവ് കൂടിയാൽ ദ്രാവകങ്ങളുടെ പ്രതലബലം കുറയുന്നു",
@@ -1328,7 +1328,7 @@
     {
       "id": "038-2026-M-A-040",
       "number": 40,
-      "topic": "Science – Physics",
+      "topic": "Science – Physics (Gravitation)",
       "question_ml": "താഴെ ഒരു പ്രസ്താവനയും ഒരു കാരണവും നൽകിയിരിക്കുന്നു. (A), (B), (C), (D) ഇവയിൽ നിന്നും ശരിയായത് തെരഞ്ഞെടുക്കുക :",
       "statements": [
         "പ്രസ്താവന : ഗുരുത്വാകർഷണം മൂലമുള്ള ത്വരണത്തിന്റെ മൂല്യം ഭൂമധ്യരേഖയിൽ കുറവും ധ്രുവങ്ങളിൽ കൂടുതലും ആയിരിക്കും",
@@ -1363,7 +1363,7 @@
     {
       "id": "038-2026-M-A-041",
       "number": 41,
-      "topic": "Science & Technology – Space",
+      "topic": "Current Affairs – Space",
       "question_ml": "കേബിളുകളോ ടെലികോം ടവറുകളോ ഇല്ലാതെ മൊബൈൽ ഫോണുകളിലേക്ക് നേരിട്ട് ബ്രോഡ്ബാന്റ് ഇന്റർനെറ്റ് സേവനം നൽകാൻ ഐ.എസ്.ആർ.ഒ. രൂപകൽപ്പന ചെയ്ത ഉപഗ്രഹം ഏതാണ്?",
       "options": {
         "A": "ബ്ലൂ ബേർഡ് - 6",
@@ -1398,7 +1398,7 @@
     {
       "id": "038-2026-M-A-042",
       "number": 42,
-      "topic": "Science – Chemistry",
+      "topic": "Science – Chemistry (Chemical Reactions)",
       "question_ml": "N2(g) + 3H2(g) ⇌ 2NH3(g); ΔH = – 92.38 kJ/mol എന്ന സന്തുലിത രാസപ്രവർത്തനത്തെക്കുറിച്ചുള്ള പ്രസ്താവനകളിൽ ഏതാണ് ശരി?",
       "statements": [
         "(i) ഇത് ഒരു താപമോചക രാസപ്രവർത്തനമാണ്",
@@ -1430,7 +1430,7 @@
     {
       "id": "038-2026-M-A-043",
       "number": 43,
-      "topic": "Science – Chemistry",
+      "topic": "Science – Chemistry (Acids and Bases)",
       "question_ml": "താഴെപ്പറയുന്ന മെറ്റൽ ഓക്സൈഡ് - സ്വഭാവ ജോഡിയിൽ തെറ്റായത് ഏത്?",
       "options": {
         "A": "MgO - ബേസിക്",
@@ -1461,7 +1461,7 @@
     {
       "id": "038-2026-M-A-044",
       "number": 44,
-      "topic": "Science – Chemistry",
+      "topic": "Science – Chemistry (Atomic Structure)",
       "question_ml": "ഒരു മൂലകത്തിന്റെ ആറ്റോമിക ഭാരം പൂർണ്ണ സംഖ്യ ആകണമെന്നില്ല കാരണം :",
       "options": {
         "A": "മൂലകങ്ങൾക്ക് ഐസോട്ടോപ്പുകൾ ഉണ്ട്",
@@ -1492,7 +1492,7 @@
     {
       "id": "038-2026-M-A-045",
       "number": 45,
-      "topic": "Science – Chemistry",
+      "topic": "Science – Chemistry (Daily Life)",
       "question_ml": "വേൾഡ് ഹെൽത്ത് ഓർഗനൈസേഷൻ റിപ്പോർട്ട് പ്രകാരം ഗുണനിലവാരമില്ലാത്ത ഓറൽ കഫ് സിറപ്പിൽ അടങ്ങിയിട്ടുള്ള വിഷകരമായ സംയുക്തം :",
       "options": {
         "A": "എഥനോൾ",
@@ -1647,7 +1647,7 @@
     {
       "id": "038-2026-M-A-050",
       "number": 50,
-      "topic": "Current Affairs – Awards",
+      "topic": "Current Affairs – Literary Awards",
       "question_ml": "താഴെപ്പറയുന്നവയിൽ ശരിയേത്?",
       "statements": [
         "(i) ബാനുമുഷ്താഖിന്റെ ചെറുകഥാ സമാഹാരമായ 'ഹാർട്ട് ലാംപ്' 2025-ലെ ഇന്റർനാഷണൽ ബുക്കർ സമ്മാനം നേടി",
@@ -2939,7 +2939,7 @@
     {
       "id": "038-2026-M-A-096",
       "number": 96,
-      "topic": "Science – Psychology",
+      "topic": "Science – Psychology (Stress and Mental Health)",
       "question_ml": "മാനസിക സമ്മർദ്ദവുമായി ബന്ധപ്പെട്ട് താഴെ കൊടുത്തിരിക്കുന്ന വാചകങ്ങളിൽ ശരിയായത് തെരഞ്ഞെടുക്കുക :",
       "statements": [
         "(i) മാനസിക സമ്മർദ്ദം പ്രതിരോധ ശേഷിക്കുറവുണ്ടാക്കും",
@@ -2972,7 +2972,7 @@
     {
       "id": "038-2026-M-A-097",
       "number": 97,
-      "topic": "Science – Psychology",
+      "topic": "Science – Psychology (Intelligence)",
       "question_ml": "അസ്തിത്വ ബോധ ബുദ്ധിയെ വിശദീകരിക്കുന്ന വാചകം തെരഞ്ഞെടുക്കുക :",
       "options": {
         "A": "വ്യക്തിയെ കുറിച്ചുള്ള സ്വാവബോധം",
@@ -3007,7 +3007,7 @@
     {
       "id": "038-2026-M-A-098",
       "number": 98,
-      "topic": "Science – Psychology",
+      "topic": "Science – Psychology (Personality)",
       "question_ml": "ഫ്രോയിഡിന്റെ സൈക്കോ-ലൈംഗിക വികസനഘട്ടത്തിൽ ധാർമ്മിക വികസനം ഏതു ഘട്ടത്തിലാണ് ആരംഭിക്കുന്നത്?",
       "options": {
         "A": "ഓറൽ ഘട്ടം",
@@ -3037,7 +3037,7 @@
     {
       "id": "038-2026-M-A-099",
       "number": 99,
-      "topic": "Science – Psychology",
+      "topic": "Science – Psychology (Motivation)",
       "question_ml": "ജൈവിക അഭിപ്രേരണയെ പ്രാധാനമായും നിയന്ത്രിക്കുന്ന മസ്തിഷ്ക ഭാഗം ഏതാണ്?",
       "options": {
         "A": "ഹൈപ്പോതലാമസ്",
@@ -3072,7 +3072,7 @@
     {
       "id": "038-2026-M-A-100",
       "number": 100,
-      "topic": "Science – Psychology",
+      "topic": "Science – Psychology (Stress and Mental Health)",
       "question_ml": "സാമൂഹിക ഇടപെടലുകൾ ആവശ്യമായ സാഹചര്യങ്ങളിൽ ചുറ്റിലുമുള്ളവർ മോശമായി വിലയിരുത്തുമെന്ന ഭയം അനുഭവിക്കുകയും പൊതുവേദിയിൽ സംസാരിക്കുന്ന സാഹചര്യങ്ങൾ ഒഴിവാക്കുകയും ചെയ്യുന്നത് ഏത് ഉത്കണ്ഠാ രോഗത്തിന്റെ ലക്ഷണമാണ്?",
       "options": {
         "A": "ജനറലൈസ്ഡ് ആങ്സൈറ്റി ഡിസോർഡർ",

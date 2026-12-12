@@ -121,6 +121,18 @@ summary { cursor: pointer; color: var(--accent); font-weight: 600; padding: 8px 
 
 .exams { display: flex; flex-wrap: wrap; gap: 8px 20px; }
 footer { margin-top: 40px; padding-top: 12px; border-top: 1px solid var(--line); }
+
+/* General knowledge page */
+.award { border-top: 1px solid var(--line); }
+.award[open] { padding-bottom: 16px; }
+.award summary { padding: 12px 0; }
+.award h3 { display: inline-block; vertical-align: top; width: calc(100% - 1.5em); color: var(--text); font-size: 1.05rem; margin: 0; }
+.award h3 .ml { display: block; font-size: 0.95rem; font-weight: 600; color: var(--muted); }
+.award table { table-layout: fixed; }
+.award th { width: 34%; font-weight: 600; }
+.award th .muted { font-weight: 400; }
+.award th, .award td { overflow-wrap: anywhere; }
+h2[id] { scroll-margin-top: 12px; }
 </style>
     <!-- Google Tag Manager (GTM-NH3LJZW7). Google Analytics is set up inside the GTM container. -->
     <script>
@@ -227,17 +239,19 @@ footer { margin-top: 40px; padding-top: 12px; border-top: 1px solid var(--line);
         <table>
           <thead><tr><th scope="col">Subject</th><th scope="col">Marks</th><th scope="col">Common topics</th></tr></thead>
           <tbody>
-            <tr><th scope="row"><a href="/psc/#topic/prelims-10th/History">History</a></th><td>24</td><td><a href="/psc/#topic/prelims-10th/History/Social%20Reformers">Social Reformers</a>, <a href="/psc/#topic/prelims-10th/History/Social%20Reform">Social Reform</a>, <a href="/psc/#topic/prelims-10th/History/Post-Independence">Post-Independence</a></td></tr>
-            <tr><th scope="row"><a href="/psc/#topic/prelims-10th/Maths%20%26%20Reasoning">Maths &amp; Reasoning</a></th><td>20</td><td><a href="/psc/#topic/prelims-10th/Maths%20%26%20Reasoning/Fractions">Fractions</a>, <a href="/psc/#topic/prelims-10th/Maths%20%26%20Reasoning/Number%20Series">Number Series</a>, <a href="/psc/#topic/prelims-10th/Maths%20%26%20Reasoning/Profit%20and%20Loss">Profit and Loss</a></td></tr>
-            <tr><th scope="row"><a href="/psc/#topic/prelims-10th/Geography">Geography</a></th><td>12</td><td><a href="/psc/#topic/prelims-10th/Geography/Transport">Transport</a>, <a href="/psc/#topic/prelims-10th/Geography/Coastal%20Plains">Coastal Plains</a>, <a href="/psc/#topic/prelims-10th/Geography/Rivers">Rivers</a></td></tr>
-            <tr><th scope="row"><a href="/psc/#topic/prelims-10th/Current%20Affairs">Current Affairs</a></th><td>8</td><td><a href="/psc/#topic/prelims-10th/Current%20Affairs/Awards">Awards</a>, <a href="/psc/#topic/prelims-10th/Current%20Affairs/Kerala">Kerala</a>, <a href="/psc/#topic/prelims-10th/Current%20Affairs/Schemes">Schemes</a></td></tr>
-            <tr><th scope="row"><a href="/psc/#topic/prelims-10th/Constitution%20%26%20Law">Constitution &amp; Law</a></th><td>8</td><td><a href="/psc/#topic/prelims-10th/Constitution%20%26%20Law/National%20Symbols">National Symbols</a>, <a href="/psc/#topic/prelims-10th/Constitution%20%26%20Law/Right%20to%20Information">Right to Information</a>, <a href="/psc/#topic/prelims-10th/Constitution%20%26%20Law/Fundamental%20Rights">Fundamental Rights</a></td></tr>
-            <tr><th scope="row"><a href="/psc/#topic/prelims-10th/Kerala">Kerala</a></th><td>8</td><td><a href="/psc/#topic/prelims-10th/Kerala/Welfare%20Schemes">Welfare Schemes</a>, <a href="/psc/#topic/prelims-10th/Kerala/Rivers">Rivers</a>, <a href="/psc/#topic/prelims-10th/Kerala/Power%20Projects">Power Projects</a></td></tr>
-            <tr><th scope="row"><a href="/psc/#topic/prelims-10th/Biology%20%26%20Health">Biology &amp; Health</a></th><td>7</td><td><a href="/psc/#topic/prelims-10th/Biology%20%26%20Health/Biology">Biology</a>, <a href="/psc/#topic/prelims-10th/Biology%20%26%20Health/Human%20Body">Human Body</a>, <a href="/psc/#topic/prelims-10th/Biology%20%26%20Health/Diseases">Diseases</a></td></tr>
-            <tr><th scope="row"><a href="/psc/#topic/prelims-10th/Physics">Physics</a></th><td>6</td><td>Mixed</td></tr>
-            <tr><th scope="row"><a href="/psc/#topic/prelims-10th/Chemistry">Chemistry</a></th><td>4</td><td>Mixed</td></tr>
-            <tr><th scope="row"><a href="/psc/#topic/prelims-10th/Economy">Economy</a></th><td>2</td><td><a href="/psc/#topic/prelims-10th/Economy/Planning">Planning</a>, <a href="/psc/#topic/prelims-10th/Economy/Industries">Industries</a></td></tr>
-            <tr><th scope="row"><a href="/psc/#topic/prelims-10th/Science%20%26%20Technology">Science &amp; Technology</a></th><td>1</td><td>Mixed</td></tr>
+            <tr><th scope="row"><a href="/psc/#topic/prelims-10th/History">History</a></th><td>25</td><td><a href="/psc/#topic/prelims-10th/History/Kerala%3A%20Social%20Reform%20%26%20Renaissance">Kerala: Social Reform &amp; Renaissance</a>, <a href="/psc/#topic/prelims-10th/History/Kerala%3A%20National%20Movement%20%26%20Revolts">Kerala: National Movement &amp; Revolts</a>, <a href="/psc/#topic/prelims-10th/History/India%20after%20Independence">India after Independence</a></td></tr>
+            <tr><th scope="row"><a href="/psc/#topic/prelims-10th/Geography">Geography</a></th><td>15</td><td><a href="/psc/#topic/prelims-10th/Geography/Mountains%2C%20Plains%20%26%20Borders">Mountains, Plains &amp; Borders</a>, <a href="/psc/#topic/prelims-10th/Geography/Kerala%3A%20Rivers%2C%20Lakes%20%26%20Dams">Kerala: Rivers, Lakes &amp; Dams</a>, <a href="/psc/#topic/prelims-10th/Geography/Kerala%3A%20Farming%2C%20Industry%2C%20Energy%20%26%20Transport">Kerala: Farming, Industry, Energy &amp; Transport</a></td></tr>
+            <tr><th scope="row"><a href="/psc/#topic/prelims-10th/Arithmetic">Arithmetic</a></th><td>13</td><td><a href="/psc/#topic/prelims-10th/Arithmetic/Fractions%20%26%20Decimals">Fractions &amp; Decimals</a>, <a href="/psc/#topic/prelims-10th/Arithmetic/Numbers%20%26%20Basic%20Operations">Numbers &amp; Basic Operations</a>, <a href="/psc/#topic/prelims-10th/Arithmetic/Squares%20%26%20Square%20Roots">Squares &amp; Square Roots</a></td></tr>
+            <tr><th scope="row"><a href="/psc/#topic/prelims-10th/Biology%20%26%20Public%20Health">Biology &amp; Public Health</a></th><td>8</td><td><a href="/psc/#topic/prelims-10th/Biology%20%26%20Public%20Health/Human%20Body">Human Body</a>, <a href="/psc/#topic/prelims-10th/Biology%20%26%20Public%20Health/Environment">Environment</a>, <a href="/psc/#topic/prelims-10th/Biology%20%26%20Public%20Health/Diseases">Diseases</a></td></tr>
+            <tr><th scope="row"><a href="/psc/#topic/prelims-10th/Mental%20Ability">Mental Ability</a></th><td>7</td><td><a href="/psc/#topic/prelims-10th/Mental%20Ability/Series">Series</a>, <a href="/psc/#topic/prelims-10th/Mental%20Ability/Ranking%20%26%20Position">Ranking &amp; Position</a>, <a href="/psc/#topic/prelims-10th/Mental%20Ability/Analogy">Analogy</a></td></tr>
+            <tr><th scope="row"><a href="/psc/#topic/prelims-10th/Indian%20Constitution">Indian Constitution</a></th><td>6</td><td><a href="/psc/#topic/prelims-10th/Indian%20Constitution/National%20Symbols">National Symbols</a>, <a href="/psc/#topic/prelims-10th/Indian%20Constitution/Fundamental%20Rights%20%26%20Writs">Fundamental Rights &amp; Writs</a>, <a href="/psc/#topic/prelims-10th/Indian%20Constitution/Sources%2C%20Parts%20%26%20Schedules">Sources, Parts &amp; Schedules</a></td></tr>
+            <tr><th scope="row"><a href="/psc/#topic/prelims-10th/Physics">Physics</a></th><td>6</td><td><a href="/psc/#topic/prelims-10th/Physics/Work%2C%20Energy%20%26%20Power">Work, Energy &amp; Power</a>, <a href="/psc/#topic/prelims-10th/Physics/Sound%20%26%20Waves">Sound &amp; Waves</a>, <a href="/psc/#topic/prelims-10th/Physics/Units%20%26%20Measurement">Units &amp; Measurement</a></td></tr>
+            <tr><th scope="row"><a href="/psc/#topic/prelims-10th/Current%20Affairs">Current Affairs</a></th><td>5</td><td><a href="/psc/#topic/prelims-10th/Current%20Affairs/Kerala">Kerala</a>, <a href="/psc/#topic/prelims-10th/Current%20Affairs/Economy%2C%20Schemes%20%26%20Reports">Economy, Schemes &amp; Reports</a>, <a href="/psc/#topic/prelims-10th/Current%20Affairs/World%20%26%20Summits">World &amp; Summits</a></td></tr>
+            <tr><th scope="row"><a href="/psc/#topic/prelims-10th/Kerala%3A%20Governance%20%26%20Welfare">Kerala: Governance &amp; Welfare</a></th><td>4</td><td><a href="/psc/#topic/prelims-10th/Kerala%3A%20Governance%20%26%20Welfare/Welfare%20Schemes%20%26%20Social%20Security">Welfare Schemes &amp; Social Security</a>, <a href="/psc/#topic/prelims-10th/Kerala%3A%20Governance%20%26%20Welfare/Civil%20Service%20%26%20Government">Civil Service &amp; Government</a>, <a href="/psc/#topic/prelims-10th/Kerala%3A%20Governance%20%26%20Welfare/Kerala%20Basics%20%26%20Firsts">Kerala Basics &amp; Firsts</a></td></tr>
+            <tr><th scope="row"><a href="/psc/#topic/prelims-10th/Chemistry">Chemistry</a></th><td>4</td><td><a href="/psc/#topic/prelims-10th/Chemistry/Atoms%20%26%20Molecules">Atoms &amp; Molecules</a>, <a href="/psc/#topic/prelims-10th/Chemistry/Metals%2C%20Ores%20%26%20Alloys">Metals, Ores &amp; Alloys</a>, <a href="/psc/#topic/prelims-10th/Chemistry/Elements%20%26%20Periodic%20Table">Elements &amp; Periodic Table</a></td></tr>
+            <tr><th scope="row"><a href="/psc/#topic/prelims-10th/Arts%2C%20Sports%2C%20Literature%20%26%20Culture">Arts, Sports, Literature &amp; Culture</a></th><td>3</td><td><a href="/psc/#topic/prelims-10th/Arts%2C%20Sports%2C%20Literature%20%26%20Culture/Sports%20Awards%2C%20Players%20%26%20Terms">Sports Awards, Players &amp; Terms</a>, <a href="/psc/#topic/prelims-10th/Arts%2C%20Sports%2C%20Literature%20%26%20Culture/Other%20Games%20%26%20Events">Other Games &amp; Events</a></td></tr>
+            <tr><th scope="row"><a href="/psc/#topic/prelims-10th/Economy">Economy</a></th><td>2</td><td><a href="/psc/#topic/prelims-10th/Economy/Planning%20%26%20Five%20Year%20Plans">Planning &amp; Five Year Plans</a>, <a href="/psc/#topic/prelims-10th/Economy/Industry%2C%20Minerals%20%26%20Trade">Industry, Minerals &amp; Trade</a></td></tr>
+            <tr><th scope="row"><a href="/psc/#topic/prelims-10th/Important%20Laws">Important Laws</a></th><td>2</td><td><a href="/psc/#topic/prelims-10th/Important%20Laws/Right%20to%20Information">Right to Information</a>, <a href="/psc/#topic/prelims-10th/Important%20Laws/Human%20Rights">Human Rights</a></td></tr>
           </tbody>
         </table>
 
@@ -366,6 +380,7 @@ footer { margin-top: 40px; padding-top: 12px; border-top: 1px solid var(--line);
           <li><a href="/psc/degree-prelims/">Degree Prelims</a></li>
           <li><a href="/psc/degree-mains/">Degree Mains</a></li>
           <li><a href="/psc/10th-level/">Other 10th-level posts</a></li>
+          <li><a href="/psc/general-knowledge/">General knowledge: office-holders, awards and sports</a></li>
         </ul>
       </main>
       <footer class="muted">

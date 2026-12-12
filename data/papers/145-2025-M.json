@@ -283,7 +283,7 @@
     {
       "id": "145-2025-M-A-009",
       "number": 9,
-      "topic": "Current Affairs – Awards",
+      "topic": "Current Affairs – Film Awards",
       "question_ml": "2023-ലെ 'ദാദാ സാഹിബ് ഫാൽക്കെ അവാർഡ്' നേടിയ മലയാള സിനിമ നടൻ ആര്?",
       "options": {
         "A": "മമ്മൂട്ടി",
@@ -2071,7 +2071,7 @@
     {
       "id": "145-2025-M-A-062",
       "number": 62,
-      "topic": "Science – Biology",
+      "topic": "Science – Biology (Vitamins)",
       "question_ml": "പഴങ്ങളും പച്ചക്കറികളും പാകം ചെയ്യുമ്പോൾ അടച്ചു വേവിക്കണം എന്നു പറയുന്നത് ഏത് വിറ്റാമിൻ നഷ്ടപ്പെടാതിരിക്കാനാണ്?",
       "options": {
         "A": "വിറ്റാമിൻ D",
@@ -2142,7 +2142,7 @@
     {
       "id": "145-2025-M-A-064",
       "number": 64,
-      "topic": "Science – Biology",
+      "topic": "Science – Biology (Human Skeleton)",
       "question_ml": "കാൽമുട്ടുകളിൽ കാണപ്പെടുന്ന അസ്ഥിസന്ധി ഇവയിൽ ഏതാണ്?",
       "options": {
         "A": "വിജാഗിരി സന്ധി",
@@ -2273,7 +2273,7 @@
     {
       "id": "145-2025-M-A-068",
       "number": 68,
-      "topic": "Science – Biology",
+      "topic": "Science – Biology (Circulation)",
       "question_ml": "മനുഷ്യന്റെ ലിംഫ് വ്യവസ്ഥയെ സംബന്ധിച്ച് താഴെ കൊടുത്തിരിക്കുന്ന പ്രസ്താവനകളിൽ തെറ്റായത് കണ്ടുപിടിച്ച് എഴുതുക.",
       "options": {
         "A": "ലിംഫിൽ എല്ലാ രക്തകോശങ്ങളും വലിയ പ്രോട്ടീനുകളും കാണപ്പെടുന്നു",
@@ -2358,7 +2358,7 @@
     {
       "id": "145-2025-M-A-071",
       "number": 71,
-      "topic": "Science – Physics",
+      "topic": "Science – Physics (Modern Physics)",
       "question_ml": "താഴെ തന്നിരിക്കുന്ന പ്രസ്താവനകൾ ഏത് ശാസ്ത്രജ്ഞനുമായി ബന്ധപ്പെട്ടിരിക്കുന്നു?",
       "statements": [
         "(i) ഗോൾഡ് ഫോയിൽ പരീക്ഷണം നടത്തി.",
@@ -2399,7 +2399,7 @@
     {
       "id": "145-2025-M-A-072",
       "number": 72,
-      "topic": "Science – Chemistry",
+      "topic": "Science – Chemistry (Periodic Table)",
       "question_ml": "താഴെ തന്നിരിക്കുന്ന പ്രസ്താവനകളിൽ ശരിയായവ ഏതൊക്കെയാണ്?",
       "statements": [
         "(i) പതിനേഴാം ഗ്രൂപ്പ് മൂലകങ്ങളാണ് ഹാലൊജനുകൾ.",
@@ -2436,7 +2436,7 @@
     {
       "id": "145-2025-M-A-073",
       "number": 73,
-      "topic": "Science – Physics",
+      "topic": "Science – Physics (Light)",
       "question_ml": "ഒരു സമതലദർപ്പണത്തിൽ വസ്തുവിന്റെ വലതുഭാഗം പ്രതിബിംബത്തിന്റെ ഇടതുഭാഗമായും വസ്തുവിന്റെ ഇടതുഭാഗം പ്രതിബിംബത്തിന്റെ വലതുഭാഗമായും കാണുന്നു. ഈ പ്രതിഭാസം ഏത് പേരിൽ അറിയപ്പെടുന്നു?",
       "options": {
         "A": "സമഞ്ജനക്ഷമത",
@@ -2471,7 +2471,7 @@
     {
       "id": "145-2025-M-A-074",
       "number": 74,
-      "topic": "Science – Physics",
+      "topic": "Science – Physics (Units and Measurement)",
       "question_ml": "പ്രവൃത്തിയുടെ SI യൂണിറ്റ് ഏതാണ്?",
       "options": {
         "A": "ന്യൂട്ടൺ",
@@ -2506,7 +2506,7 @@
     {
       "id": "145-2025-M-A-075",
       "number": 75,
-      "topic": "Science – Physics",
+      "topic": "Science – Physics (Work and Energy)",
       "question_ml": "വൈദ്യുതമോട്ടാറിലെ ഊർജ്ജമാറ്റം ________ ആണ്.",
       "options": {
         "A": "യന്ത്രികോർജ്ജം → വൈദ്യുതോർജ്ജം",
@@ -2544,7 +2544,7 @@
     {
       "id": "145-2025-M-A-076",
       "number": 76,
-      "topic": "Science – Chemistry",
+      "topic": "Science – Chemistry (Metals and Ores)",
       "question_ml": "താഴെ തന്നിരിക്കുന്നവയിൽ അയിരിന്റെ സാന്ദ്രണവുമായി ബന്ധമില്ലാത്തത് ഏതാണ്?",
       "options": {
         "A": "ലിച്ചിങ്",
@@ -2579,7 +2579,7 @@
     {
       "id": "145-2025-M-A-077",
       "number": 77,
-      "topic": "Science – Chemistry",
+      "topic": "Science – Chemistry (Hydrogen, Oxygen and Other Gases)",
       "question_ml": "താഴെപ്പറയുന്നവയിൽ കത്തുന്ന വാതകം ഏതാണ്?",
       "options": {
         "A": "ഓക്സിജൻ",
@@ -2617,7 +2617,7 @@
     {
       "id": "145-2025-M-A-078",
       "number": 78,
-      "topic": "Science – Chemistry",
+      "topic": "Science – Chemistry (Carbon Compounds)",
       "question_ml": "പ്രകൃതിദത്ത പോളിമെറായ റബ്ബറിന്റെ മോണോമെർ ഏതാണ്?",
       "options": {
         "A": "ഐസോപ്രീൻ",
@@ -2656,7 +2656,7 @@
     {
       "id": "145-2025-M-A-079",
       "number": 79,
-      "topic": "Science – Physics",
+      "topic": "Science – Physics (Gravitation)",
       "question_ml": "താഴെ തന്നിരിക്കുന്നതിൽ മാസിനെ സംബന്ധിച്ച് തെറ്റായ പ്രസ്താവനകൾ ഏതെല്ലാമാണ്?",
       "statements": [
         "(i) ഒരു വസ്തുവിൽ അടങ്ങിയിരിക്കുന്ന ദ്രവ്യത്തിന്റെ അളവ്.",
@@ -2689,7 +2689,7 @@
     {
       "id": "145-2025-M-A-080",
       "number": 80,
-      "topic": "Science – Biology",
+      "topic": "Science – Biology (Human Body)",
       "question_ml": "സാധാരണ അവസ്ഥയിൽ മനുഷ്യന്റെ ശരീരതാപനില എന്താണ്?",
       "options": {
         "A": "95.6°F",

@@ -571,7 +571,7 @@
     {
       "id": "093-2026-M-A-012",
       "number": 12,
-      "topic": "Science & Technology – Space",
+      "topic": "Current Affairs – Space",
       "question_ml": "അടുത്തിടെ ISRO വിക്ഷേപിച്ച EOS-05 ഉപഗ്രഹത്തിന്റെ പ്രധാന ഭ്രമണപഥത്തിന്റെ പ്രാധാന്യം താഴെപ്പറയുന്നവയിൽ ഏതാണ് വ്യക്തമാക്കുന്നത് ?",
       "question_en": "Which of the following highlights the primary orbital significance of ISRO's EOS-05 satellite launched recently ?",
       "options": {
@@ -1958,7 +1958,7 @@
     {
       "id": "093-2026-M-A-045",
       "number": 45,
-      "topic": "Science – Physics",
+      "topic": "Science – Physics (Units and Measurement)",
       "question_ml": "ഒരു സ്ക്രൂ ഗേജിന്റെ പിച്ച് 1 mm ആണ്. സ്ക്രൂ 6 പൂർണ്ണ ഭ്രമണങ്ങൾ നടത്തിയപ്പോൾ, സ്പിൻഡിൽ 6 mm മുന്നോട്ട് നീങ്ങുന്നു. സർക്കുലർ സ്കെയിലിൽ 100 തുല്യ ഡിവിഷനുകൾ ഉണ്ടെങ്കിൽ, സ്ക്രൂ ഗേജിന്റെ ഏറ്റവും കുറഞ്ഞ അളവ് എത്രയാണ് ?",
       "question_en": "A screw gauge has a pitch of 1 mm. When the screw is rotated through 6 complete rotations, the spindle moves forward by 6 mm. If the circular scale has 100 equal divisions, what is the least count of the screw gauge ?",
       "options": {
@@ -1992,7 +1992,7 @@
     {
       "id": "093-2026-M-A-046",
       "number": 46,
-      "topic": "Science – Physics",
+      "topic": "Science – Physics (Light)",
       "question_ml": "5 × 10¹⁴ Hz ആവൃത്തിയുള്ള ഒരു ഏകവർണ്ണ പ്രകാശ തരംഗം ശൂന്യതയിൽ നിന്ന് (vacuum) അപവർത്തനാങ്കം 1.5 ആയ സുതാര്യ മാധ്യമത്തിലേക്ക് പ്രവേശിക്കുന്നു. താഴെപ്പറയുന്ന പ്രസ്താവനകളിൽ ഏതാണ് ശരി ?",
       "question_en": "A monochromatic light wave of frequency 5 × 10¹⁴ Hz enters a transparent medium of refractive index 1.5 from vacuum. Which of the following statements is correct ?",
       "options": {
@@ -2029,7 +2029,7 @@
     {
       "id": "093-2026-M-A-047",
       "number": 47,
-      "topic": "Science – Physics",
+      "topic": "Science – Physics (Work and Energy)",
       "question_ml": "ഒരു വസ്തുവിന്റെ വേഗത ഇരട്ടിയാക്കിയാൽ, അതിന്റെ ഗതികോർജ്ജം എത്ര മടങ്ങാകും ?",
       "question_en": "If the speed of a body is doubled, its kinetic energy becomes",
       "options": {
@@ -2104,7 +2104,7 @@
     {
       "id": "093-2026-M-A-049",
       "number": 49,
-      "topic": "Science – Chemistry",
+      "topic": "Science – Chemistry (Acids and Bases)",
       "question_ml": "അക്വാ റീജിയയ്ക്ക് സ്വർണം ലയിപ്പിക്കാനുള്ള കഴിവിന് പ്രധാന കാരണം എന്താണ് ?",
       "question_en": "The ability of aqua regia to dissolve gold is mainly due to",
       "options": {
@@ -2138,7 +2138,7 @@
     {
       "id": "093-2026-M-A-050",
       "number": 50,
-      "topic": "Science – Chemistry",
+      "topic": "Science – Chemistry (Acids and Bases)",
       "question_ml": "നൈട്രിക് ആസിഡിന്റെ pH 5-ൽ നിന്ന് 3 ആയി മാറിയാൽ, അതിലെ H⁺ അയോണിന്റെ സാന്ദ്രത",
       "question_en": "If the pH of nitric acid changes from 5 to 3, then its H⁺ concentration",
       "options": {
@@ -2172,7 +2172,7 @@
     {
       "id": "093-2026-M-A-051",
       "number": 51,
-      "topic": "Science – Chemistry",
+      "topic": "Science – Chemistry (States of Matter)",
       "question_ml": "ഇരുമ്പ് പൊടിയും സൾഫർ പൊടിയും അടങ്ങിയ ഒരു മിശ്രിതം വേർതിരിക്കാൻ താഴെപ്പറയുന്ന ഏത് ക്രമമാണ് ഉപയോഗിക്കാവുന്നത് ?",
       "question_en": "A mixture contains iron filings and sulphur powder. Which sequence can be used to separate the components ?",
       "options": {
@@ -2218,7 +2218,7 @@
     {
       "id": "093-2026-M-A-052",
       "number": 52,
-      "topic": "Science – Chemistry",
+      "topic": "Science – Chemistry (Hydrogen, Oxygen and Other Gases)",
       "question_ml": "മീഥേൻ പൈറോളിസിസിനോടുള്ള താൽപര്യം വർധിച്ചുവരുന്നതിന്റെ കാരണം, ഇത് താഴെപ്പറയുന്നവയിൽ ഏത് ഉൽപ്പന്നങ്ങൾ ഉണ്ടാക്കാൻ കഴിയുന്നതിനാലാണ് ?",
       "question_en": "Interest in methane pyrolysis is growing since it can result in",
       "options": {

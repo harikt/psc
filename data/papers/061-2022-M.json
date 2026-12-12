@@ -287,7 +287,7 @@
     {
       "id": "061-2022-M-A-008",
       "number": 8,
-      "topic": "Kerala Culture – Cinema",
+      "topic": "Kerala Culture – Film Awards",
       "question_ml": "Find out the correct statement/statements in respect of Malayalam movies 'Nirmalyam', 'Bandhanam' and 'Kadavu'?",
       "question_tr_ml": "'നിർമ്മാല്യം', 'ബന്ധനം', 'കടവ്' എന്നീ മലയാള സിനിമകളെ സംബന്ധിച്ച ശരിയായ പ്രസ്താവന/പ്രസ്താവനകൾ കണ്ടെത്തുക.",
       "statements": [
@@ -1419,7 +1419,7 @@
     {
       "id": "061-2022-M-A-038",
       "number": 38,
-      "topic": "Science – Biology",
+      "topic": "Science – Biology (Human Skeleton)",
       "question_ml": "Read the following statements regarding the human skeletal system.\nOf these statements which are incorrect?",
       "question_tr_ml": "മനുഷ്യന്റെ അസ്ഥിവ്യൂഹത്തെ സംബന്ധിച്ച താഴെപ്പറയുന്ന പ്രസ്താവനകൾ വായിക്കുക.\nഇവയിൽ തെറ്റായവ ഏത്?",
       "statements": [
@@ -1618,7 +1618,7 @@
     {
       "id": "061-2022-M-A-043",
       "number": 43,
-      "topic": "Science – Physics",
+      "topic": "Science – Physics (Units and Measurement)",
       "question_ml": "Parsec is a unit of ....................",
       "question_tr_ml": "പാർസെക് ....................-ന്റെ യൂണിറ്റാണ്.",
       "options": {
@@ -1654,7 +1654,7 @@
     {
       "id": "061-2022-M-A-044",
       "number": 44,
-      "topic": "Science – Physics",
+      "topic": "Science – Physics (Work and Energy)",
       "question_ml": "All moving bodies possess momentum and kinetic energy.\nKinetic Energy of a Body of mass 4 Kg is 200 Joules. Calculate its momentum.",
       "question_tr_ml": "ചലിക്കുന്ന എല്ലാ വസ്തുക്കൾക്കും ആക്കവും ഗതികോർജവുമുണ്ട്.\n4 Kg മാസുള്ള ഒരു വസ്തുവിന്റെ ഗതികോർജം 200 ജൂൾ ആണ്. അതിന്റെ ആക്കം കണക്കാക്കുക.",
       "options": {
@@ -1682,7 +1682,7 @@
     {
       "id": "061-2022-M-A-045",
       "number": 45,
-      "topic": "Science – Physics",
+      "topic": "Science – Physics (Heat)",
       "question_ml": "Degree Celsius and Fahrenheit are 2 different units to measure temperature.\nAt what temperature in the Celsius scale, the Fahrenheit scale will read the same?",
       "question_tr_ml": "താപനില അളക്കാനുള്ള രണ്ട് വ്യത്യസ്ത യൂണിറ്റുകളാണ് ഡിഗ്രി സെൽഷ്യസും ഫാരൻഹീറ്റും.\nസെൽഷ്യസ് സ്കെയിലിലെ ഏത് താപനിലയിലാണ് ഫാരൻഹീറ്റ് സ്കെയിലും അതേ അളവ് കാണിക്കുന്നത്?",
       "options": {
@@ -1714,7 +1714,7 @@
     {
       "id": "061-2022-M-A-046",
       "number": 46,
-      "topic": "Science & Technology – Nobel Prize",
+      "topic": "Current Affairs – Nobel Prize (Physics)",
       "question_ml": "The Nobel Prize in Physics 2021 has been awarded to Syukuro Manabe, Klaus Hasselmann and Giorgio Parisi. Manabe and Hasselmann were jointly honored for \"the physical modelling of Earth's climate, quantifying variability and reliably predicting global warming.\"\nGiorgio Parisi was honored for .............",
       "question_tr_ml": "2021-ലെ ഭൗതികശാസ്ത്ര നോബൽ സമ്മാനം സ്യുകുറോ മനാബെ, ക്ലോസ് ഹാസൽമാൻ, ജോർജിയോ പാരിസി എന്നിവർക്ക് ലഭിച്ചു. \"ഭൂമിയുടെ കാലാവസ്ഥയുടെ ഭൗതിക മാതൃക തയ്യാറാക്കൽ, വ്യതിയാനം കണക്കാക്കൽ, ആഗോളതാപനം വിശ്വസനീയമായി പ്രവചിക്കൽ\" എന്നിവയ്ക്കാണ് മനാബെയും ഹാസൽമാനും സംയുക്തമായി ആദരിക്കപ്പെട്ടത്.\nജോർജിയോ പാരിസിക്ക് സമ്മാനം ലഭിച്ചത് ............. ന്",
       "options": {
@@ -1750,7 +1750,7 @@
     {
       "id": "061-2022-M-A-047",
       "number": 47,
-      "topic": "Science – Chemistry",
+      "topic": "Science – Chemistry (Solutions)",
       "question_ml": "The value of enthalpy of mixing of benzene and toluene is",
       "question_tr_ml": "ബെൻസീനും ടൊളുവീനും കലർത്തുമ്പോഴുള്ള മിശ്രണ എൻഥാൽപിയുടെ മൂല്യം",
       "options": {
@@ -1786,7 +1786,7 @@
     {
       "id": "061-2022-M-A-048",
       "number": 48,
-      "topic": "Science – Chemistry",
+      "topic": "Science – Chemistry (Carbon Compounds)",
       "question_ml": "The hybridisation of C₁–C₂–C₃ carbon atoms in propene molecule is",
       "question_tr_ml": "പ്രൊപീൻ തന്മാത്രയിലെ C₁–C₂–C₃ കാർബൺ ആറ്റങ്ങളുടെ ഹൈബ്രിഡൈസേഷൻ",
       "options": {
@@ -1814,7 +1814,7 @@
     {
       "id": "061-2022-M-A-049",
       "number": 49,
-      "topic": "Science – Chemistry",
+      "topic": "Science – Chemistry (Gas Laws)",
       "question_ml": "The temperature at which a real gas obeys ideal gas laws over an appreciable range of pressure is called",
       "question_tr_ml": "ഗണ്യമായ ഒരു മർദ്ദപരിധിയിൽ ഒരു യഥാർത്ഥ വാതകം ആദർശ വാതക നിയമങ്ങൾ അനുസരിക്കുന്ന താപനില അറിയപ്പെടുന്നത്",
       "options": {

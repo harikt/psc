@@ -129,7 +129,7 @@
     {
       "id": "017-2025-M-A-004",
       "number": 4,
-      "topic": "Science & Technology – Space",
+      "topic": "Current Affairs – Space",
       "question_ml": "ലിഗ്നോസാറ്റുമായി ബന്ധപ്പെട്ട ശരിയായ പ്രസ്താവന ഏത്?",
       "options": {
         "A": "സങ്കീർണ്ണമായ ഓർഗാനിക് പോളിമറുകളുടെ ഒരു വിഭാഗമാണിത്",
@@ -2060,7 +2060,7 @@
     {
       "id": "017-2025-M-A-062",
       "number": 62,
-      "topic": "Science – Biology",
+      "topic": "Science – Biology (Biodiversity)",
       "question_ml": "ശരിയായ ജോഡി കണ്ടെത്തുക :",
       "options": {
         "A": "ജൈവവൈവിധ്യം എന്ന പദം ആദ്യമായി ഉപയോഗിച്ചു - വാൾട്ടർ ജി റോസൺ",
@@ -2367,7 +2367,7 @@
     {
       "id": "017-2025-M-A-071",
       "number": 71,
-      "topic": "Science – Physics",
+      "topic": "Science – Physics (Sound)",
       "question_ml": "ഏതു തരം മാധ്യമത്തിലൂടെയാണ് ശബ്ദം കൂടുതൽ വേഗത്തിൽ സഞ്ചരിക്കുന്നത്?",
       "options": {
         "A": "ഖരം",
@@ -2394,7 +2394,7 @@
     {
       "id": "017-2025-M-A-072",
       "number": 72,
-      "topic": "Science – Physics",
+      "topic": "Science – Physics (Units and Measurement)",
       "question_ml": "പ്രവൃത്തിയുടെ അതേ യൂണിറ്റ് ഉപയോഗിക്കുന്ന അളവ് ചുവടെ നൽകിയിരിക്കുന്നവയിൽ നിന്ന് കണ്ടെത്തുക :",
       "options": {
         "A": "പവർ",
@@ -2429,7 +2429,7 @@
     {
       "id": "017-2025-M-A-073",
       "number": 73,
-      "topic": "Science – Physics",
+      "topic": "Science – Physics (Electricity and Magnetism)",
       "question_ml": "ഒരു സ്റ്റോറേജ് ബാറ്ററി ചാർജ്ജ് ചെയ്യുന്ന അവസരത്തിൽ വൈദ്യുതിയുടെ ഏത് ഫലമാണ് പ്രയോജനപ്പെടുത്തിയിരിക്കുന്നത്?",
       "options": {
         "A": "താപഫലം",
@@ -2468,7 +2468,7 @@
     {
       "id": "017-2025-M-A-074",
       "number": 74,
-      "topic": "Science – Physics",
+      "topic": "Science – Physics (Gravitation)",
       "question_ml": "ചന്ദ്രനിലെ ഗുരുത്വാകർഷണത്വരണം എത്രയായിരിക്കും?",
       "options": {
         "A": "9.8 m/s²",
@@ -2502,7 +2502,7 @@
     {
       "id": "017-2025-M-A-075",
       "number": 75,
-      "topic": "Science – Chemistry",
+      "topic": "Science – Chemistry (Atomic Structure)",
       "question_ml": "ആറ്റത്തിന്റെ പ്ലം പുഡിങ് മാതൃക അവതരിപ്പിച്ചതാര്?",
       "options": {
         "A": "ജെ.ജെ. തോംസൺ",
@@ -2537,7 +2537,7 @@
     {
       "id": "017-2025-M-A-076",
       "number": 76,
-      "topic": "Science – Physics",
+      "topic": "Science – Physics (Work and Energy)",
       "question_ml": "ചലിക്കും ചുരുൾ മൈക്രോഫോണിൽ നടക്കുന്ന ഊർജ്ജമാറ്റം ഏത്?",
       "options": {
         "A": "വൈദ്യുതോർജ്ജം ശബ്ദോർജ്ജമായി മാറുന്നു",
@@ -2568,7 +2568,7 @@
     {
       "id": "017-2025-M-A-077",
       "number": 77,
-      "topic": "Science – Physics",
+      "topic": "Science – Physics (Motion)",
       "question_ml": "ചുവടെ കൊടുത്തവയിൽ നിന്ന് സദിശ അളവ് കണ്ടെത്തുക :",
       "options": {
         "A": "ദൂരം",
@@ -2599,7 +2599,7 @@
     {
       "id": "017-2025-M-A-078",
       "number": 78,
-      "topic": "Science – Chemistry",
+      "topic": "Science – Chemistry (Daily Life)",
       "question_ml": "ഭക്ഷ്യപദാർത്ഥങ്ങൾക്ക് മഞ്ഞനിറം നൽകാൻ ഉപയോഗിക്കുന്ന രാസവസ്തു ഏത്?",
       "options": {
         "A": "ടാർട്രസിൻ",
@@ -2634,7 +2634,7 @@
     {
       "id": "017-2025-M-A-079",
       "number": 79,
-      "topic": "Science – Chemistry",
+      "topic": "Science – Chemistry (Metals and Ores)",
       "question_ml": "ഏത് ലോഹത്തിന്റെ അയിരാണ് കലാമിൻ?",
       "options": {
         "A": "അലുമിനിയം",
@@ -2669,7 +2669,7 @@
     {
       "id": "017-2025-M-A-080",
       "number": 80,
-      "topic": "Science – Chemistry",
+      "topic": "Science – Chemistry (Periodic Table)",
       "question_ml": "ഏത് മൂലകത്തിന്റെ പ്രതീകമാണ് K എന്ന അക്ഷരം കൊണ്ട് സൂചിപ്പിക്കുന്നത്?",
       "options": {
         "A": "കാൽസ്യം",

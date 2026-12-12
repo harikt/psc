@@ -1470,7 +1470,7 @@
     {
       "id": "101-2026-M-A-033",
       "number": 33,
-      "topic": "Science – Biology",
+      "topic": "Science – Biology (Vitamins)",
       "question_ml": "വിറ്റാമിനുകളെക്കുറിച്ചുള്ള താഴെ പറയുന്ന പ്രസ്താവനകളിൽ ഏതാണ് ശരി?",
       "question_en": "Which of the following statement is/are correct about vitamins?",
       "statements": [
@@ -1742,7 +1742,7 @@
     {
       "id": "101-2026-M-A-039",
       "number": 39,
-      "topic": "Science – Physics",
+      "topic": "Science – Physics (Force and Pressure)",
       "question_ml": "ഒരു വസ്തുവിന്റെ ആപേക്ഷിക ഭാരത്തെ സൂചിപ്പിക്കുന്ന അളവ് താഴെ പറയുന്നവയിൽ ഏതാണ്?",
       "question_en": "Which of the following quantities indicates the relative weightiness of a substance?",
       "options": {
@@ -1784,7 +1784,7 @@
     {
       "id": "101-2026-M-A-040",
       "number": 40,
-      "topic": "Science – Physics",
+      "topic": "Science – Physics (Sound)",
       "question_ml": "താഴെ പറയുന്നവയിൽ ഏതാണ് ഒരു സംഗീതോപകരണത്തിലെ സഹാനുഭൂതി തന്ത്രികളുടെ (Sympathetic strings) പ്രവർത്തനത്തെ ഏറ്റവും നന്നായി വിവരിക്കുന്നത്?",
       "question_en": "Which of the following best describes the function of sympathetic strings in a musical instrument?",
       "options": {
@@ -1826,7 +1826,7 @@
     {
       "id": "101-2026-M-A-041",
       "number": 41,
-      "topic": "Science – Physics",
+      "topic": "Science – Physics (Heat)",
       "question_ml": "താപം, പ്രവൃത്തി, ആന്തരിക ഊർജ്ജം എന്നിവയെക്കുറിച്ചുള്ള ഇനിപ്പറയുന്ന പ്രസ്താവനകളിൽ ഏതാണ് ശരി?",
       "question_en": "Which of the following statements about heat, work and internal energy is correct?",
       "options": {
@@ -1864,7 +1864,7 @@
     {
       "id": "101-2026-M-A-042",
       "number": 42,
-      "topic": "Science – Chemistry",
+      "topic": "Science – Chemistry (Periodic Table)",
       "question_ml": "ഇലക്ട്രോൺ അഫിനിറ്റിയെക്കുറിച്ചുള്ള ഇനിപ്പറയുന്ന പ്രസ്താവനകളിൽ ഏതാണ് ശരി?",
       "question_en": "Which of the following statements are correct about electron affinity?",
       "statements": [
@@ -1912,7 +1912,7 @@
     {
       "id": "101-2026-M-A-043",
       "number": 43,
-      "topic": "Science – Chemistry",
+      "topic": "Science – Chemistry (Chemical Reactions)",
       "question_ml": "സ്വർണ്ണം അക്വാ റീജിയയിൽ ലയിക്കുമ്പോൾ ഉണ്ടാകുന്ന ഉൽപ്പന്നം.",
       "question_en": "The product formed when gold is dissolved in aqua regia",
       "options": {
@@ -1953,7 +1953,7 @@
     {
       "id": "101-2026-M-A-044",
       "number": 44,
-      "topic": "Science – Chemistry",
+      "topic": "Science – Chemistry (Gas Laws)",
       "question_ml": "യഥാർത്ഥ വാതകങ്ങളെ (Real gases) കുറിച്ച് താഴെ പറയുന്ന പ്രസ്താവനകളിൽ ഏതാണ് ശരി?",
       "question_en": "Which of the following statements are correct about the real gases?",
       "statements": [

@@ -1178,7 +1178,7 @@
     {
       "id": "102-2025-M-A-035",
       "number": 35,
-      "topic": "Science – Biology",
+      "topic": "Science – Biology (Animals)",
       "question_ml": "ജന്തുക്കളിൽ ഏറ്റവുമധികം വൈവിധ്യമുള്ള ജീവിവർഗ്ഗമാണ്",
       "options": {
         "A": "മത്സ്യങ്ങൾ",
@@ -1415,7 +1415,7 @@
     {
       "id": "102-2025-M-A-042",
       "number": 42,
-      "topic": "Science – Physics",
+      "topic": "Science – Physics (Motion)",
       "question_ml": "പരിണതബലം [Net force] പൂജ്യം ആയ ഗ്രാഫ് ഏതാണ്?",
       "options": {
         "A": "[ഗ്രാഫ്: y-അക്ഷം ദൂരം, x-അക്ഷം സമയം; ആദിബിന്ദുവിൽ നിന്ന് തുടങ്ങുന്ന നേർരേഖ]",
@@ -1446,7 +1446,7 @@
     {
       "id": "102-2025-M-A-043",
       "number": 43,
-      "topic": "Science – Physics",
+      "topic": "Science – Physics (Sound)",
       "question_ml": "പ്രേഷണത്തിന് മാധ്യമം ആവശ്യമുള്ള തരംഗം ഏതാണ്?",
       "options": {
         "A": "പ്രകാശ തരംഗം",
@@ -1477,7 +1477,7 @@
     {
       "id": "102-2025-M-A-044",
       "number": 44,
-      "topic": "Science – Physics",
+      "topic": "Science – Physics (Motion)",
       "question_ml": "ഘർഷണം ഇല്ലാത്ത ഒരു പ്രതലത്തിൽ നിശ്ചലാവസ്ഥയിൽ ഇരിക്കുന്ന ഒരു വസ്തുവിൽ ബലം പ്രയോഗിക്കുന്നത് ചിത്രീകരിച്ചിരിക്കുന്നു. ഈ വസ്തുവിന് ലഭിക്കുന്ന ത്വരണം എത്രയാണ്? 8N ← [10kg] → 20N",
       "options": {
         "A": "2m/s²",
@@ -1507,7 +1507,7 @@
     {
       "id": "102-2025-M-A-045",
       "number": 45,
-      "topic": "Science & Technology – Space",
+      "topic": "Current Affairs – Space",
       "question_ml": "സൂര്യനെക്കുറിച്ച് പഠിക്കുവാൻ ISRO വിക്ഷേപിച്ച ബഹിരാകാശ പേടകം ഏതാണ്?",
       "options": {
         "A": "ചന്ദ്രയാൻ-III",
@@ -1569,7 +1569,7 @@
     {
       "id": "102-2025-M-A-047",
       "number": 47,
-      "topic": "Science – Chemistry",
+      "topic": "Science – Chemistry (Atomic Structure)",
       "question_ml": "ഒരു ആറ്റത്തിന്റെ M ഷെല്ലിൽ 6 ഇലക്ട്രോണുകൾ ഉണ്ടെങ്കിൽ ആ ആറ്റത്തിന്റെ അറ്റോമിക് നമ്പർ ഏതാണ്?",
       "options": {
         "A": "6",
@@ -1600,7 +1600,7 @@
     {
       "id": "102-2025-M-A-048",
       "number": 48,
-      "topic": "Science – Chemistry",
+      "topic": "Science – Chemistry (Gas Laws)",
       "question_ml": "ഒരു നിശ്ചിത മാസ് വാതകത്തിന്റെ 300°C ൽ ഉള്ള മർദ്ദം 1.3 atm ആണ്. ഇപ്പോഴത്തെ വ്യാപ്തം 10L ആണ്. താപത്തിൽ വ്യത്യാസം ഇല്ലാതെ ഈ വാതകത്തിന്റെ വ്യാപ്തം 2.6L ആയി കുറഞ്ഞാൽ ഇപ്പോഴത്തെ മർദ്ദം എത്ര ആണ്?",
       "options": {
         "A": "10 atm",
@@ -1631,7 +1631,7 @@
     {
       "id": "102-2025-M-A-049",
       "number": 49,
-      "topic": "Science – Chemistry",
+      "topic": "Science – Chemistry (Metals and Ores)",
       "question_ml": "മാഗ്നറ്റൈറ്റ് എന്ന ഇരുമ്പിന്റെ അയിരിന് അതിന്റെ അപദ്രവ്യമായ SₙO₂ വിൽ നിന്നും വേർ തിരിക്കാൻ ഏതു മാർഗ്ഗം ഉപയോഗിക്കാം?",
       "options": {
         "A": "കാന്തിക വിഭജനം",
@@ -1666,7 +1666,7 @@
     {
       "id": "102-2025-M-A-050",
       "number": 50,
-      "topic": "Science – Chemistry",
+      "topic": "Science – Chemistry (Metals and Ores)",
       "question_ml": "കേരളത്തിലെ തീരദേശത്തെ കരി മണലിൽ അടങ്ങിയിരിക്കുന്ന വ്യാവസായികമായി ഉപയോഗിക്കുന്ന ധാതു.",
       "options": {
         "A": "ഇൽമിനേറ്റ്",
@@ -1697,7 +1697,7 @@
     {
       "id": "102-2025-M-A-051",
       "number": 51,
-      "topic": "Science – Chemistry",
+      "topic": "Science – Chemistry (Chemical Reactions)",
       "question_ml": "താഴെ പറയുന്ന സംയുക്തങ്ങളിൽ ഏതാണ് ജലവുമായി ചേർന്ന് പ്രവർത്തിച്ചാൽ കത്തുന്ന വാതകത്തെ ഉണ്ടാക്കുന്നത്.",
       "options": {
         "A": "കാൽസ്യം ഹൈഡ്രോക്സൈഡ് (Ca(OH)₂)",
@@ -2095,7 +2095,7 @@
     {
       "id": "102-2025-M-A-062",
       "number": 62,
-      "topic": "Current Affairs – Awards",
+      "topic": "Current Affairs – Nobel Prize (Physics)",
       "question_ml": "കൃത്രിമ ന്യൂറൽ നെറ്റ്വർക്കുകൾ ഉപയോഗിച്ച് മെഷീൻ ലേണിംഗ് പ്രാപ്തമാക്കുന്ന അടിസ്ഥാനപരമായ കണ്ടെത്തലുകളും കണ്ടുപിടുത്തങ്ങളും പരിഗണിച്ച് 2024 ലെ ഭൗതിക ശാസ്ത്രത്തിനുള്ള നോബേൽ സമ്മാനം ലഭിച്ച ശാസ്ത്രജ്ഞർ ആരൊക്കെയാണ്?",
       "options": {
         "A": "ഡേവിഡ് ബേക്കർ, ഡെമിസ് ഹസാബിസ്, ജോൺ ജമ്പർ",
@@ -2130,7 +2130,7 @@
     {
       "id": "102-2025-M-A-063",
       "number": 63,
-      "topic": "Science & Technology – Quantum Computing",
+      "topic": "Current Affairs – Science & Technology",
       "question_ml": "ക്വാണ്ടം കമ്പ്യൂട്ടിംഗിനെ അടിസ്ഥാനമാക്കി ഗൂഗിൾ നിർമ്മിച്ച പ്രോസസർ ചിപ്പ് താഴെ തന്നിരിക്കുന്നവയിൽ ഏതാണ്?",
       "options": {
         "A": "വില്ലോ",
@@ -2324,7 +2324,7 @@
     {
       "id": "102-2025-M-A-069",
       "number": 69,
-      "topic": "Current Affairs – Awards",
+      "topic": "Current Affairs – Literary Awards",
       "question_ml": "2025ലെ ഇന്റർനാഷണൽ ബുക്കർ പ്രൈസ് നേടിയ കന്നഡ എഴുത്തുകാരി?",
       "options": {
         "A": "ഷാജഹാൻ കരുണ തിലക്",

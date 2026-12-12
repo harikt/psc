@@ -1590,7 +1590,7 @@
     {
       "id": "069-2026-M-A-037",
       "number": 37,
-      "topic": "Science – Biology",
+      "topic": "Science – Biology (Nervous System)",
       "question_ml": "ന്യൂറോണുകളിലെ ആക്ഷൻ പൊട്ടൻഷ്യലിന്റെ (action potential) ‘ഡീപോലറൈസേഷൻ’ (depolarization) ഘട്ടത്തിന് ഏറ്റവും നിർണ്ണായകമായ അയോൺ ഏതാണ്?",
       "options": {
         "A": "സോഡിയം (Na⁺)",
@@ -1639,7 +1639,7 @@
     {
       "id": "069-2026-M-A-038",
       "number": 38,
-      "topic": "Science – Biology",
+      "topic": "Science – Biology (Respiration)",
       "question_ml": "വിശ്രമാവസ്ഥയിലുള്ള ഒരു ആരോഗ്യമുള്ള മുതിർന്ന വ്യക്തിയുടെ ‘ടൈഡൽ വോളിയത്തിന്റെ’ (tidal volume) സാധാരണ അളവ് എത്രയാണ്?",
       "options": {
         "A": "200–300 mL",
@@ -1887,7 +1887,7 @@
     {
       "id": "069-2026-M-A-044",
       "number": 44,
-      "topic": "Science – Nobel Prize",
+      "topic": "Current Affairs – Nobel Prize (Medicine)",
       "question_ml": "വിക്ടർ ആംബ്രോസിനെയും ഗാരി റുവ്കുനിനെയും 2024-ലെ ഫിസിയോളജി അല്ലെങ്കിൽ മെഡിസിൻ നോബൽ സമ്മാനത്തിന് അർഹരാക്കിയ കണ്ടെത്തൽ ഏതാണ്?",
       "options": {
         "A": "cDNA-യുടെ ഘടന",
@@ -1925,7 +1925,7 @@
     {
       "id": "069-2026-M-A-045",
       "number": 45,
-      "topic": "Science – Physics",
+      "topic": "Science – Physics (Units and Measurement)",
       "question_ml": "ഒരു പ്രകാശവർഷത്തെക്കുറിച്ച് (light year) താഴെ പറയുന്നവയിൽ ശരിയല്ലാത്ത പ്രസ്താവന ഏതാണ്?",
       "options": {
         "A": "ശൂന്യതയിലൂടെ ഒരു വർഷം കൊണ്ട് പ്രകാശം സഞ്ചരിക്കുന്ന ദൂരത്തിന് തുല്യമാണിത്",
@@ -1971,7 +1971,7 @@
     {
       "id": "069-2026-M-A-046",
       "number": 46,
-      "topic": "Science – Physics",
+      "topic": "Science – Physics (Gravitation)",
       "question_ml": "ഭൂമിയിൽ ഒരാളുടെ ഭാരം 60 N ആണെങ്കിൽ, ചന്ദ്രനിൽ അവരുടെ ഏകദേശ ഭാരം എത്രയായിരിക്കും?",
       "options": {
         "A": "360 N",
@@ -2005,7 +2005,7 @@
     {
       "id": "069-2026-M-A-047",
       "number": 47,
-      "topic": "Science – Physics",
+      "topic": "Science – Physics (Force and Pressure)",
       "question_ml": "ക്രമരഹിതമായ ആകൃതിയുള്ള ഒരു ഖര ലോഹവസ്തുവിന്റെ ഭാരം വായുവിൽ 1.5 N-ഉം, വെള്ളത്തിൽ പൂർണ്ണമായി മുങ്ങിക്കിടക്കുമ്പോൾ അനുഭവപ്പെടുന്ന ഭാരം (apparent weight) 1 N-ഉം ആണ്. എങ്കിൽ ആ ലോഹത്തിന്റെ സാന്ദ്രത എത്രയാണ്?",
       "options": {
         "A": "3000 Kg/m³",
@@ -2081,7 +2081,7 @@
     {
       "id": "069-2026-M-A-049",
       "number": 49,
-      "topic": "Science – Physics",
+      "topic": "Science – Physics (Gas Laws)",
       "question_ml": "ഒരു വാതകത്തിന്റെ മർദ്ദം (P), വ്യാപ്തം (V), താപനില (T) എന്നിവയെ സൂചിപ്പിക്കുകയാണെങ്കിൽ, ബോയിൽ നിയമത്തിന്റെ ശരിയായ പ്രാതിനിധ്യം ഏതാണ്?",
       "options": {
         "A": "V ∝ T (സ്ഥിരമായ മർദ്ദത്തിൽ)",
@@ -2119,7 +2119,7 @@
     {
       "id": "069-2026-M-A-050",
       "number": 50,
-      "topic": "Science – Chemistry",
+      "topic": "Science – Chemistry (Periodic Table)",
       "question_ml": "ആധുനിക ആവർത്തനപ്പട്ടികയെ (modern periodic table) സംബന്ധിച്ച് താഴെ പറയുന്നവയിൽ ഏത് പ്രസ്താവനയാണ് ശരി?",
       "options": {
         "A": "സംക്രമണ ലോഹങ്ങൾ (transition metals) ആവർത്തനപ്പട്ടികയിലെ s-ബ്ലോക്കിലാണ് സ്ഥിതി ചെയ്യുന്നത്",
@@ -2161,7 +2161,7 @@
     {
       "id": "069-2026-M-A-051",
       "number": 51,
-      "topic": "Science – Chemistry",
+      "topic": "Science – Chemistry (Acids and Bases)",
       "question_ml": "0.0001 M NaOH ലായനിയുടെ pH മൂല്യം എത്രയാണ്?",
       "options": {
         "A": "4",

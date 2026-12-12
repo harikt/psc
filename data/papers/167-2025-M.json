@@ -136,7 +136,7 @@
     {
       "id": "167-2025-M-A-004",
       "number": 4,
-      "topic": "Current Affairs – Awards",
+      "topic": "Current Affairs – Kerala Awards",
       "question_ml": "വിദ്യാഭ്യാസ മേഖലയിലെ പ്രവർത്തനങ്ങൾ കണക്കാക്കി 2025-ലെ കേരള ജ്യോതി പുരസ്കാരത്തിനർഹനായ ചരിത്രകാരൻ കൂടിയായ വ്യക്തി",
       "options": {
         "A": "കേശവൻ വെളുത്താട്ട്",
@@ -610,7 +610,7 @@
     {
       "id": "167-2025-M-A-018",
       "number": 18,
-      "topic": "Science & Technology – Electric Vehicles",
+      "topic": "Current Affairs – Science & Technology",
       "question_ml": "അടുത്ത കാലത്ത് വാർത്തകളിൽ ഇടംപിടിച്ച ‘ടെസ്‌ല’ താഴെ പറയുന്നതിൽ ഏതുമായി ബന്ധപ്പെട്ടിരിക്കുന്നു ?",
       "options": {
         "A": "വിമാന എൻജിൻ നിർമ്മാണം",
@@ -1298,7 +1298,7 @@
     {
       "id": "167-2025-M-A-038",
       "number": 38,
-      "topic": "Science – Physics",
+      "topic": "Science – Physics (Units and Measurement)",
       "question_ml": "താഴെ പറയുന്നവയിൽ മർദ്ദത്തിന്റെ യൂണിറ്റ് അല്ലാത്തത്",
       "options": {
         "A": "N/m²",
@@ -1329,7 +1329,7 @@
     {
       "id": "167-2025-M-A-039",
       "number": 39,
-      "topic": "Science – Physics",
+      "topic": "Science – Physics (Electromagnetic Waves)",
       "question_ml": "i. അൾട്രാവയലറ്റ് രശ്മികൾക്ക് ഇൻഫ്രാറെഡ് വികിരണങ്ങളേക്കാൾ കൂടുതൽ ഊർജ്ജം ഉണ്ട്.\nii. x-ray-യ്ക്ക് ഗാമാ വികിരണങ്ങളെക്കാൾ തരംഗദൈർഘ്യം കൂടുതൽ ആണ്.\nമുകളിൽ കൊടുത്തിരിക്കുന്ന പ്രസ്താവനകൾക്ക് യോജിച്ചത് കണ്ടെത്തുക.",
       "options": {
         "A": "i ഉം ii ഉം തെറ്റ്",
@@ -1359,7 +1359,7 @@
     {
       "id": "167-2025-M-A-040",
       "number": 40,
-      "topic": "Science – Physics",
+      "topic": "Science – Physics (Units and Measurement)",
       "question_ml": "ഒരു വീട്ടിൽ ഉപയോഗിക്കുന്ന ഊർജ്ജം 200 kWh ആണെങ്കിൽ ആകെ ഊർജ്ജത്തിന്റെ അളവ് ജൂളിൽ (Joules) എത്ര ?",
       "options": {
         "A": "72 × 10^7 J",
@@ -1424,7 +1424,7 @@
     {
       "id": "167-2025-M-A-042",
       "number": 42,
-      "topic": "Science – Chemistry",
+      "topic": "Science – Chemistry (Solutions)",
       "question_ml": "ഒരു ലിറ്റർ ലായനിയിൽ അടങ്ങിയിരിക്കുന്ന ലീനത്തിന്റെ മോളുകളുടെ എണ്ണം",
       "options": {
         "A": "മോൾഫ്രാക്ഷൻ",
@@ -1497,7 +1497,7 @@
     {
       "id": "167-2025-M-A-044",
       "number": 44,
-      "topic": "Science – Chemistry",
+      "topic": "Science – Chemistry (Acids and Bases)",
       "question_ml": "പാലിനാണോ തൈരിനാണോ pH മൂല്യം കൂടുതൽ ?",
       "options": {
         "A": "പാലിനാണ് pH മൂല്യം കൂടുതലുള്ളത്",
@@ -1527,7 +1527,7 @@
     {
       "id": "167-2025-M-A-045",
       "number": 45,
-      "topic": "Science – Chemistry",
+      "topic": "Science – Chemistry (Carbon Compounds)",
       "question_ml": "ഗ്രാഫീൻ എന്താണ് ?",
       "options": {
         "A": "അമിനോ ആസിഡ്",
@@ -1690,7 +1690,7 @@
     {
       "id": "167-2025-M-A-050",
       "number": 50,
-      "topic": "Current Affairs – Awards",
+      "topic": "Current Affairs – Kerala Awards",
       "question_ml": "കാർബൺ ന്യൂട്രൽ വിശേഷ് ദേശീയ പുരസ്കാരം ആദ്യമായി നേടിയ പഞ്ചായത്ത് ഏത് ?",
       "options": {
         "A": "വയനാട് ജില്ലയിലെ മീനങ്ങാടി ഗ്രാമപഞ്ചായത്ത്",
@@ -2122,7 +2122,7 @@
     {
       "id": "167-2025-M-A-065",
       "number": 65,
-      "topic": "Science – Physics",
+      "topic": "Science – Physics (Heat)",
       "question_ml": "യൂണിറ്റ് മാസുള്ള ഒരു വസ്തു സ്ഥിരമായ ഊഷ്മാവിൽ ഖരാവസ്ഥയിൽ നിന്നും ദ്രാവകാവസ്ഥയിലേക്ക് മാറുന്നതിനാവശ്യമായ താപമാണ്",
       "options": {
         "A": "ബാഷ്പീകരണ ലീനതാപം",
@@ -2153,7 +2153,7 @@
     {
       "id": "167-2025-M-A-066",
       "number": 66,
-      "topic": "Science – Chemistry",
+      "topic": "Science – Chemistry (States of Matter)",
       "question_ml": "ഉത്പതനം (Sublimation) എന്ന പ്രക്രിയ താഴെ പറയുന്ന ഏത് ഖരപദാർത്ഥത്തിൽ ആണ് സംഭവിക്കാത്തത് ?",
       "options": {
         "A": "കർപ്പൂരം",
@@ -2184,7 +2184,7 @@
     {
       "id": "167-2025-M-A-067",
       "number": 67,
-      "topic": "Science – Chemistry",
+      "topic": "Science – Chemistry (Metals and Ores)",
       "question_ml": "ചുവടെ ചേർക്കുന്നവയിൽ ദ്രവണാങ്കം (Melting Point) ഏറ്റവും കൂടിയ ലോഹം ഏതാണ് ?",
       "options": {
         "A": "ടങ്സ്റ്റൺ",

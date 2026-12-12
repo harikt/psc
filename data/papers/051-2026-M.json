@@ -216,7 +216,7 @@
     {
       "id": "051-2026-M-A-006",
       "number": 6,
-      "topic": "Current Affairs – Nobel Prize 2025",
+      "topic": "Current Affairs – Nobel Prize (Physics)",
       "question_ml": "താഴെ തന്ന പേരുകളിൽനിന്നും 2025-ൽ ഊർജ്ജതന്ത്രത്തിനു നൊബേൽ പുരസ്കാരം നേടിയ വ്യക്തിയെ കണ്ടെത്തുക",
       "options": {
         "A": "ജോയൽ മോക്കിർ",
@@ -1291,7 +1291,7 @@
     {
       "id": "051-2026-M-A-038",
       "number": 38,
-      "topic": "Science – Physics",
+      "topic": "Science – Physics (Units and Measurement)",
       "question_ml": "സൂര്യനിലെ ഊഷ്മാവ് അളക്കാൻ ഉപയോഗിക്കുന്ന ഉപകരണം",
       "options": {
         "A": "പ്ലാറ്റിനം തെർമോമീറ്റർ",
@@ -1325,7 +1325,7 @@
     {
       "id": "051-2026-M-A-039",
       "number": 39,
-      "topic": "Science – Physics",
+      "topic": "Science – Physics (Motion)",
       "question_ml": "ഒരു യന്ത്രത്തോക്കിൽ നിന്നും ഒരു സെക്കന്റിൽ 'm' പിണ്ഡവും (mass), 'v' പ്രവേഗവും ഉള്ള 'n' ബുള്ളറ്റുകൾ പുറപ്പെട്ടാൽ, യന്ത്രത്തോക്കിൽ അനുഭവപ്പെടുന്ന ബലം ______",
       "options": {
         "A": "nmv",
@@ -1356,7 +1356,7 @@
     {
       "id": "051-2026-M-A-040",
       "number": 40,
-      "topic": "Science – Physics",
+      "topic": "Science – Physics (Gravitation)",
       "question_ml": "ഭൂമിയുടെ ഉപരിതലത്തിൽ നിന്നും ഒരു വസ്തുവിന്റെ പാലായന പ്രവേഗം 11.2 km/s ആണ്. ഭൂമിയുടെ അതേ പിണ്ഡവും (mass), ആരം (radius) ഭൂമിയുടെ നാലിലൊരു ഭാഗം ഉള്ള മറ്റൊരു ഗ്രഹത്തിന്റെ ഉപരിതലത്തിൽ നിന്നുള്ള പാലായന പ്രവേഗം എത്ര?",
       "options": {
         "A": "44.8 km/s",
@@ -1387,7 +1387,7 @@
     {
       "id": "051-2026-M-A-041",
       "number": 41,
-      "topic": "Science – Physics",
+      "topic": "Science – Physics (Gravitational Waves)",
       "question_ml": "താഴെ പറയുന്നതിൽ ഭൗതിക ശാസ്ത്രത്തിലെ ഏത് കണ്ടുപിടിത്തമാണ് സമീപകാലത്ത് വലിയ ശ്രദ്ധ നേടിയത്",
       "options": {
         "A": "സൂപ്പർ കണ്ടക്റ്റിവിറ്റി",
@@ -1418,7 +1418,7 @@
     {
       "id": "051-2026-M-A-042",
       "number": 42,
-      "topic": "Science – Chemistry",
+      "topic": "Science – Chemistry (Chemical Reactions)",
       "question_ml": "താഴെ കൊടുത്തിരിക്കുന്നവയിൽ രാസപ്രവർത്തനത്തിന് ഉദാഹരണം",
       "options": {
         "A": "മെഴുക് കത്തുന്നത്",
@@ -1449,7 +1449,7 @@
     {
       "id": "051-2026-M-A-043",
       "number": 43,
-      "topic": "Science – Chemistry",
+      "topic": "Science – Chemistry (Hydrogen, Oxygen and Other Gases)",
       "question_ml": "നേർപ്പിച്ച ഹൈഡ്രോക്ലോറിക് ആസിഡുമായി സിങ്ക് രാസപ്രവർത്തനത്തിൽ ഏർപ്പെട്ടാൽ ഉണ്ടാവുന്ന വാതകം ഏത്?",
       "options": {
         "A": "ഓക്സിജൻ",
@@ -1480,7 +1480,7 @@
     {
       "id": "051-2026-M-A-044",
       "number": 44,
-      "topic": "Science – Chemistry",
+      "topic": "Science – Chemistry (Metals and Ores)",
       "question_ml": "വൈദ്യുതി ഏറ്റവും നന്നായി പ്രവഹിക്കുന്ന ലോഹം ഏത്?",
       "options": {
         "A": "വെള്ളി",
@@ -1511,7 +1511,7 @@
     {
       "id": "051-2026-M-A-045",
       "number": 45,
-      "topic": "Science – Chemistry",
+      "topic": "Science – Chemistry (Acids and Bases)",
       "question_ml": "ഏതാനും ലായനികളുടെ pH മൂല്യം (25°C ൽ ഉള്ളത്) താഴെക്കൊടുത്തിരിക്കുന്നു. ഇവയിൽ ആസിഡ് ലായനി അല്ലാത്തവയുടെ pH മൂല്യങ്ങൾ ഏതൊക്കെയായിരിക്കും?",
       "statements": [
         "(i) pH = 5",
@@ -2610,7 +2610,7 @@
     {
       "id": "051-2026-M-A-084",
       "number": 84,
-      "topic": "Science – Chemistry",
+      "topic": "Science – Chemistry (Carbon Compounds)",
       "question_ml": "പാന യോഗ്യമായ മദ്യത്തിന്റെ രാസനാമം",
       "options": {
         "A": "CH₃OH",

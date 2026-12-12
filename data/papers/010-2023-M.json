@@ -1769,7 +1769,7 @@
     {
       "id": "010-2023-M-A-048",
       "number": 48,
-      "topic": "Science – Physics",
+      "topic": "Science – Physics (Units and Measurement)",
       "question_ml": "എനർജി അളക്കാൻ ഉപയോഗിക്കുന്ന യൂണിറ്റ് ഏതാണ്?",
       "options": {
         "A": "ജൂൾ",
@@ -2126,7 +2126,7 @@
     {
       "id": "010-2023-M-A-058",
       "number": 58,
-      "topic": "Current Affairs – Awards",
+      "topic": "Current Affairs – Nobel Prize (Medicine)",
       "question_ml": "2022-ൽ വൈദ്യശാസ്ത്രത്തിനുള്ള നോബൽ സമ്മാനം ലഭിച്ചത് ആർക്കാണ്?",
       "options": {
         "A": "ബാരി ഷാർപ്ലെസ്",
@@ -2196,7 +2196,7 @@
     {
       "id": "010-2023-M-A-060",
       "number": 60,
-      "topic": "Science – Chemistry",
+      "topic": "Science – Chemistry (Chemical Reactions)",
       "question_ml": "രാസസമവാക്യങ്ങൾ സമീകരിക്കപ്പെടുമ്പോൾ താഴെപ്പറയുന്നവയിലേതു ഗുണമാണ് സമീകരിക്കപ്പെട്ടിരിക്കുന്നത്?",
       "options": {
         "A": "പിണ്ഡം",
@@ -2231,7 +2231,7 @@
     {
       "id": "010-2023-M-A-061",
       "number": 61,
-      "topic": "Science – Chemistry",
+      "topic": "Science – Chemistry (Periodic Table)",
       "question_ml": "ആധുനിക ആവർത്തനപട്ടികയിൽ മൂലകങ്ങളെ ക്രമീകരിച്ചിരിക്കുന്നത് താഴെപ്പറയുന്നതിലേതു ഗുണത്തിന്റെ അടിസ്ഥാനത്തിലാണ്?",
       "options": {
         "A": "ആറ്റോമിക പിണ്ഡം",
@@ -2269,7 +2269,7 @@
     {
       "id": "010-2023-M-A-062",
       "number": 62,
-      "topic": "Science – Chemistry",
+      "topic": "Science – Chemistry (Metals and Ores)",
       "question_ml": "ദ്രാവകാവസ്ഥയിലുള്ള ലോഹമായ മെർക്കുറിയുടെ അയിര് താഴെപ്പറയുന്നതിലേതാണ്?",
       "options": {
         "A": "ബോക്സൈറ്റ്",
@@ -2304,7 +2304,7 @@
     {
       "id": "010-2023-M-A-063",
       "number": 63,
-      "topic": "Science – Physics",
+      "topic": "Science – Physics (Heat)",
       "question_ml": "പ്രഷർ കുക്കറിൽ ആഹാരസാധനങ്ങൾ വേഗത്തിൽ പാചകം ചെയ്യുവാൻ കഴിയുന്നത് താഴെപ്പറയുന്നതിലേതു കാരണം കൊണ്ടാണ്?",
       "options": {
         "A": "താപപ്രസരണം വേഗത്തിൽ നടക്കുന്നതുകൊണ്ട്",
@@ -2335,7 +2335,7 @@
     {
       "id": "010-2023-M-A-064",
       "number": 64,
-      "topic": "Science – Physics",
+      "topic": "Science – Physics (Motion)",
       "question_ml": "ഏതൊരു പദാർത്ഥത്തിനും അതിന്റെതന്നെ അവസ്ഥ തുടരുവാനുള്ള പ്രവണതയിൽ നിന്നാണ് ചലനനിയമങ്ങൾ ന്യൂട്ടൺ പ്രസ്താവിച്ചത്. താഴെപ്പറയുന്നവയിലേതു ഗുണമാണ്?",
       "options": {
         "A": "പിണ്ഡം",
@@ -2405,7 +2405,7 @@
     {
       "id": "010-2023-M-A-066",
       "number": 66,
-      "topic": "Science & Technology – Space",
+      "topic": "Current Affairs – Space",
       "question_ml": "സൂര്യന്റെ അന്തരീക്ഷത്തെകുറിച്ച് പഠിക്കുവാൻ ISRO വിക്ഷേപിക്കുവാൻ തയ്യാറെടുക്കുന്ന സ്പേസ്ക്രാഫ്റ്റിന്റെ പേര് താഴെ പറയുന്നതിലേതാണ്?",
       "options": {
         "A": "ആദിത്യാ L₁",
@@ -2654,7 +2654,7 @@
     {
       "id": "010-2023-M-A-073",
       "number": 73,
-      "topic": "Science – Biology",
+      "topic": "Science – Biology (Animals)",
       "question_ml": "ഹൃദയത്തിൽ നാലു അറകളുള്ള ജീവിയേത്?",
       "options": {
         "A": "പാറ്റ",

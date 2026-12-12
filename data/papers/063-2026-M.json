@@ -1363,7 +1363,7 @@
     {
       "id": "063-2026-M-A-038",
       "number": 38,
-      "topic": "Science – Physics",
+      "topic": "Science – Physics (Light)",
       "question_ml": "ഫോക്കൽ ദൂരം 5 cm ആയ ഒരു ലഘുസൂക്ഷ്മ ദർശിനി (Simple microscope) യുടെ കോണീയ ആവർധനം (Angular magnification) എത്രയാണ്?",
       "options": {
         "A": "5",
@@ -1397,7 +1397,7 @@
     {
       "id": "063-2026-M-A-039",
       "number": 39,
-      "topic": "Science – Physics",
+      "topic": "Science – Physics (Electromagnetic Waves)",
       "question_ml": "മൈക്രോവേവ് ഓവനിൽ ഭക്ഷണം ചൂടാകുന്നതിന്റെ പ്രധാന കാരണം ഏതാണ്?",
       "options": {
         "A": "ഭക്ഷണത്തിലെ ഇലക്ട്രോണുകളുടെ ഉത്തേജനം",
@@ -1428,7 +1428,7 @@
     {
       "id": "063-2026-M-A-040",
       "number": 40,
-      "topic": "Science – Physics",
+      "topic": "Science – Physics (Force and Pressure)",
       "question_ml": "താഴെ പറയുന്നവയിൽ ഘർഷണബലം ഏതിനെയാണ് പ്രധാനമായും ആശ്രയിക്കുന്നത്?",
       "options": {
         "A": "ഉപരിതലങ്ങളുടെ വിസ്തീർണം",
@@ -1459,7 +1459,7 @@
     {
       "id": "063-2026-M-A-041",
       "number": 41,
-      "topic": "Science & Technology – Gravitational Waves",
+      "topic": "Current Affairs – Science & Technology: Physics",
       "question_ml": "2025-ൽ റിപ്പോർട്ട് ചെയ്യപ്പെട്ട ഗുരുത്വ തരംഗങ്ങൾ (Gravitational Waves) സാധാരണമായി ഉണ്ടാകുന്നത് താഴെപ്പറയുന്ന ഏത് പ്രതിഭാസത്തിലൂടെയാണ്?",
       "options": {
         "A": "സൂര്യകളങ്കങ്ങളുടെ രൂപീകരണം",
@@ -1494,7 +1494,7 @@
     {
       "id": "063-2026-M-A-042",
       "number": 42,
-      "topic": "Science – Chemistry",
+      "topic": "Science – Chemistry (Periodic Table)",
       "question_ml": "രൂപാന്തരത്വം എന്ന സ്വഭാവവിശേഷം കാണിക്കാത്ത മൂലകം ഏത്?",
       "options": {
         "A": "കാർബൺ",
@@ -1533,7 +1533,7 @@
     {
       "id": "063-2026-M-A-043",
       "number": 43,
-      "topic": "Science – Chemistry",
+      "topic": "Science – Chemistry (Acids and Bases)",
       "question_ml": "താഴെ തന്നിരിക്കുന്നവയിൽ ത്രിബേസിക അമ്ലം അല്ലാത്തത് ഏതെല്ലാം?",
       "statements": [
         "(i) ഓക്സാലിക് ആസിഡ്",
@@ -1570,7 +1570,7 @@
     {
       "id": "063-2026-M-A-044",
       "number": 44,
-      "topic": "Science – Chemistry",
+      "topic": "Science – Chemistry (Periodic Table)",
       "question_ml": "ആവർത്തനപട്ടികയിലെ ഒന്നാമത്തെ ഗ്രൂപ്പിലെ ആദ്യത്തെ അംഗമാണ് ലിഥിയം. താഴെ തന്നിരിക്കുന്നവയിൽ ശരിയായ ഉത്തരം തിരഞ്ഞെടുക്കുക.",
       "statements": [
         "(i) ലിഥിയം എന്ന മൂലകം മഗ്നീഷ്യം എന്ന മൂലകവുമായി വികർണ്ണ ബന്ധം കാണിക്കുന്നു.",
@@ -1611,7 +1611,7 @@
     {
       "id": "063-2026-M-A-045",
       "number": 45,
-      "topic": "Science – Chemistry",
+      "topic": "Current Affairs – Nobel Prize (Chemistry)",
       "question_ml": "“തന്മാത്രകളുടെ വാസ്തുവിദ്യക്ക്” എന്ന വിഷയം 2025-ലെ രസതന്ത്ര നൊബേൽ സമ്മാനത്തിന് അർഹമായി.\nതാഴെ തന്നിരിക്കുന്നവയിൽ തെറ്റായ പ്രസ്താവന ഏതാണെന്ന് കണ്ടുപിടിക്കുക.",
       "options": {
         "A": "അന്തരീക്ഷവായുവിൽ നിന്ന് ഈർപ്പം വലിച്ചെടുത്ത് ജലമായി സംഭരിക്കാൻ സാധിക്കുന്നു.",
@@ -2710,7 +2710,7 @@
     {
       "id": "063-2026-M-A-081",
       "number": 81,
-      "topic": "Science – Chemistry",
+      "topic": "Science – Chemistry (States of Matter)",
       "question_ml": "ഒരു ഖരപദാർത്ഥം ചൂടാകുമ്പോൾ ദ്രാവകമാകാതെ നേരിട്ട് വാതകമായി മാറുന്ന പ്രക്രിയയ്ക്ക് _____ എന്നു പറയുന്നു.",
       "options": {
         "A": "ഉത്പതനം",
@@ -2745,7 +2745,7 @@
     {
       "id": "063-2026-M-A-082",
       "number": 82,
-      "topic": "Science – Physics",
+      "topic": "Science – Physics (Heat)",
       "question_ml": "ജലത്തിന്റെ തിളനില _____ ആണ്.",
       "options": {
         "A": "0°C",
@@ -2776,7 +2776,7 @@
     {
       "id": "063-2026-M-A-083",
       "number": 83,
-      "topic": "Science – Chemistry",
+      "topic": "Science – Chemistry (Periodic Table)",
       "question_ml": "ക്ലോറിന്റെ അറ്റോമിക നമ്പർ എത്ര?",
       "options": {
         "A": "17",
@@ -2803,7 +2803,7 @@
     {
       "id": "063-2026-M-A-084",
       "number": 84,
-      "topic": "Science – Chemistry",
+      "topic": "Science – Chemistry (Hydrogen, Oxygen and Other Gases)",
       "question_ml": "സസ്യങ്ങളുടെ വളർച്ചക്കാവശ്യമായ നൈട്രജൻ വളങ്ങളുടെ നിർമ്മാണത്തിനുവേണ്ട ഒരു പ്രധാന അസംസ്കൃത രാസവസ്തുവാണ്?",
       "options": {
         "A": "ക്ലോറിൻ",
@@ -2865,7 +2865,7 @@
     {
       "id": "063-2026-M-A-086",
       "number": 86,
-      "topic": "Science – Physics",
+      "topic": "Science – Physics (Units and Measurement)",
       "question_ml": "താപനിലയുടെ അടിസ്ഥാന യൂണിറ്റ്?",
       "options": {
         "A": "കെൽവിൻ",
@@ -2931,7 +2931,7 @@
     {
       "id": "063-2026-M-A-088",
       "number": 88,
-      "topic": "Science – Physics",
+      "topic": "Science – Physics (Heat)",
       "question_ml": "സംവഹനം നടക്കുന്നത് ഏത് അവസ്ഥയിലാണ്?",
       "options": {
         "A": "ഖരം",

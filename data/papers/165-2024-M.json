@@ -1138,7 +1138,7 @@
     {
       "id": "165-2024-M-A-031",
       "number": 31,
-      "topic": "Current Affairs – Awards",
+      "topic": "Current Affairs – Film Awards",
       "question_ml": "53-ാം കേരള സംസ്ഥാന ചലച്ചിത്ര പുരസ്കാരം പ്രഖ്യാപിച്ചപ്പോൾ മികച്ച നടനായി തിരഞ്ഞെടുക്കപ്പെട്ടത്?",
       "options": {
         "A": "ഫഹദ് ഫാസിൽ",
@@ -1744,7 +1744,7 @@
     {
       "id": "165-2024-M-A-047",
       "number": 47,
-      "topic": "Science & Technology – Space",
+      "topic": "Current Affairs – Space",
       "question_ml": "കൃതിമോപഗ്രഹം ആദിത്യ-L1 [Aditya-L1] വിക്ഷേപിച്ച വാഹനം",
       "options": {
         "A": "PSLV-C57",
@@ -1954,7 +1954,7 @@
     {
       "id": "165-2024-M-A-053",
       "number": 53,
-      "topic": "Science – Biology",
+      "topic": "Science – Biology (Digestion)",
       "question_ml": "ചുവടെ നൽകിയിരിക്കുന്നതിൽ ചെറുകുടലുമായി യോജിച്ച പ്രസ്താവന/പ്രസ്താവനകൾ തെരഞ്ഞെടുത്തെഴുതുക.",
       "statements": [
         "(i) ആഹാരത്തിലെ പോഷകഘടകങ്ങൾ രക്തത്തിലേക്ക് ആഗിരണം ചെയ്യപ്പെടുന്ന ഭാഗം.",
@@ -2199,7 +2199,7 @@
     {
       "id": "165-2024-M-A-060",
       "number": 60,
-      "topic": "Science – Chemistry",
+      "topic": "Science – Chemistry (Daily Life)",
       "question_ml": "നിത്യ ജീവിതത്തിൽ ഒഴിച്ചു കൂടാനാകാത്ത ഭക്ഷ്യവസ്തു ആണല്ലോ കറിയുപ്പ്. താഴെ കൊടുക്കുന്നവയിൽ നിന്ന് കറിയുപ്പിന്റെ രാസനാമം തിരഞ്ഞെടുക്കുക.",
       "options": {
         "A": "സോഡിയം ഫ്ലൂറൈഡ്",
@@ -2234,7 +2234,7 @@
     {
       "id": "165-2024-M-A-061",
       "number": 61,
-      "topic": "Science – Physics",
+      "topic": "Science – Physics (Work and Energy)",
       "question_ml": "പദാർത്ഥങ്ങളിൽ അടങ്ങിയിട്ടുള്ള ഊർജ്ജ രൂപമാണ്",
       "options": {
         "A": "രാസോർജ്ജം",
@@ -2265,7 +2265,7 @@
     {
       "id": "165-2024-M-A-062",
       "number": 62,
-      "topic": "Science – Physics",
+      "topic": "Science – Physics (Sound)",
       "question_ml": "മനുഷ്യന് കേൾക്കാൻ കഴിയുന്ന ശബ്ദത്തിന്റെ പരിധി",
       "options": {
         "A": "20Hz ന് താഴെയാണ്",
@@ -2296,7 +2296,7 @@
     {
       "id": "165-2024-M-A-063",
       "number": 63,
-      "topic": "Science – Chemistry",
+      "topic": "Science – Chemistry (Atomic Structure)",
       "question_ml": "ആറ്റത്തെക്കുറിച്ചുള്ള പ്രസ്താവനകളിൽ,",
       "statements": [
         "(1) എല്ലാ ദ്രവ്യവും നിർമ്മിച്ചിട്ടുള്ളത് ആറ്റം എന്ന ചെറുകണങ്ങൾ കൊണ്ടാണ്.",
@@ -2333,7 +2333,7 @@
     {
       "id": "165-2024-M-A-064",
       "number": 64,
-      "topic": "Science – Chemistry",
+      "topic": "Science – Chemistry (Metals and Ores)",
       "question_ml": "മുകളിലെ പ്രസ്താവനകളിൽ,",
       "statements": [
         "(1) എല്ലാ ധാതുക്കളും അയിരാണ്.",
@@ -2404,7 +2404,7 @@
     {
       "id": "165-2024-M-A-066",
       "number": 66,
-      "topic": "Current Affairs – Nobel Prize",
+      "topic": "Current Affairs – Nobel Prize (Chemistry)",
       "question_ml": "2023-ലെ രസതന്ത്ര നൊബേൽ സമ്മാനം",
       "options": {
         "A": "4 പേർക്ക് ലഭിച്ചു",
@@ -2435,7 +2435,7 @@
     {
       "id": "165-2024-M-A-067",
       "number": 67,
-      "topic": "Science – Biology",
+      "topic": "Science – Biology (Human Body)",
       "question_ml": "മനുഷ്യശരീരത്തിലെ ഏറ്റവും വലിയ ഗ്രന്ഥി ഏത്?",
       "options": {
         "A": "പാൻക്രിയാസ്",
@@ -2509,7 +2509,7 @@
     {
       "id": "165-2024-M-A-069",
       "number": 69,
-      "topic": "Science – Biology",
+      "topic": "Science – Biology (Blood)",
       "question_ml": "രക്തം കട്ടപിടിക്കാൻ സഹായിക്കുന്ന പ്ലാസ്മ പ്രോട്ടീൻ",
       "options": {
         "A": "കെരാറ്റിൻ",
@@ -2544,7 +2544,7 @@
     {
       "id": "165-2024-M-A-070",
       "number": 70,
-      "topic": "Science – Biology",
+      "topic": "Science – Biology (Medical Instruments)",
       "question_ml": "മസ്തിഷ്കത്തിലെ വൈദ്യുത തരംഗങ്ങളെ രേഖപ്പെടുത്താൻ ഉപയോഗിക്കുന്ന ഉപകരണം",
       "options": {
         "A": "ബി സി ജി",
@@ -2613,7 +2613,7 @@
     {
       "id": "165-2024-M-A-072",
       "number": 72,
-      "topic": "Science – Biology",
+      "topic": "Science – Biology (Cell)",
       "question_ml": "സസ്യകോശങ്ങളിൽ തൊട്ടടുത്ത കോശങ്ങളെ ബന്ധിപ്പിക്കുന്ന കോശദ്രവ്യപാത ഏത്?",
       "options": {
         "A": "കോശദ്രവ്യം",
@@ -2714,7 +2714,7 @@
     {
       "id": "165-2024-M-A-075",
       "number": 75,
-      "topic": "Science – Biology",
+      "topic": "Science – Biology (Respiration)",
       "question_ml": "ശ്വാസകോശത്തെ ആവരണം ചെയ്തു കാണുന്ന ഇരട്ടസ്തരം",
       "options": {
         "A": "പെരികാർഡിയം",
@@ -2753,7 +2753,7 @@
     {
       "id": "165-2024-M-A-076",
       "number": 76,
-      "topic": "Science – Biology",
+      "topic": "Science – Biology (Circulation)",
       "question_ml": "താഴെ പറയുന്നവയിൽ പോർട്ടൽ സിരയുമായി ബന്ധമുള്ള പ്രസ്താവനകൾ ഏതെല്ലാം?",
       "statements": [
         "(i) ഹൃദയത്തിലേക്ക് ഓക്സിജൻ അടങ്ങിയ രക്തം വഹിക്കുന്നു.",

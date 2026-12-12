@@ -1061,7 +1061,7 @@
     {
       "id": "080-2026-M-A-031",
       "number": 31,
-      "topic": "Current Affairs – Awards",
+      "topic": "Current Affairs – Kerala Awards",
       "question_ml": "2025-ലെ ഇന്ത്യയിലെ മികച്ച ബ്ലോക്ക് പഞ്ചായത്തിനുള്ള നാനാജി ദേശ്മുഖ് സർവോത്തം പഞ്ചായത്ത് സതത് വികാസ് പുരസ്കാരം നേടിയ ബ്ലോക്ക് പഞ്ചായത്ത് :",
       "options": {
         "A": "പാമ്പാടി",
@@ -2385,7 +2385,7 @@
     {
       "id": "080-2026-M-A-071",
       "number": 71,
-      "topic": "Science – Chemistry",
+      "topic": "Science – Chemistry (Metals and Ores)",
       "question_ml": "സിങ്കിന്റെ അയിര് അല്ലാത്തത് ഏത്?",
       "options": {
         "A": "സിങ്കൈറ്റ്",
@@ -2427,7 +2427,7 @@
     {
       "id": "080-2026-M-A-072",
       "number": 72,
-      "topic": "Science – Chemistry",
+      "topic": "Science – Chemistry (Atomic Structure)",
       "question_ml": "ഹൈഡ്രജന്റെ ഐസോടോപ്പുകളിൽ റേഡിയോആക്ടീവ് ആയത് ഏത്?",
       "options": {
         "A": "പ്രോട്ടിയം",
@@ -2458,7 +2458,7 @@
     {
       "id": "080-2026-M-A-073",
       "number": 73,
-      "topic": "Science – Chemistry",
+      "topic": "Science – Chemistry (Hydrogen, Oxygen and Other Gases)",
       "question_ml": "‘വാട്ടർ ഗ്യാസ്’ എന്തിന്റെയൊക്കെ മിശ്രിതമാണ്?",
       "options": {
         "A": "CO ന്റെയും H₂ ന്റെയും മിശ്രിതം",
@@ -2489,7 +2489,7 @@
     {
       "id": "080-2026-M-A-074",
       "number": 74,
-      "topic": "Science – Chemistry",
+      "topic": "Science – Chemistry (Daily Life)",
       "question_ml": "പ്രമേഹ രോഗികൾക്കു വേണ്ടിയുള്ള പലഹാരങ്ങളിൽ മധുരം ഉണ്ടാകുന്നതിനു വേണ്ടി ഉപയോഗിക്കുന്ന രാസവസ്തുവിന്റെ പേരെന്ത്?",
       "options": {
         "A": "സുക്രാലോസ്",
@@ -2524,7 +2524,7 @@
     {
       "id": "080-2026-M-A-075",
       "number": 75,
-      "topic": "Science – Physics",
+      "topic": "Science – Physics (Sound)",
       "question_ml": "രാത്രിയിൽ പടക്കം പൊട്ടുമ്പോൾ ഉണ്ടായ വെളിച്ചം കണ്ട് 2 സെക്കന്റിന് ശേഷം അതിന്റെ ശബ്ദം കേട്ടു എങ്കിൽ സ്ഫോടനം നടന്നത് എത്ര അകലത്തിലായിരിക്കും? (ശബ്ദവേഗം - 350 m/s)",
       "options": {
         "A": "800 m",
@@ -2546,7 +2546,7 @@
     {
       "id": "080-2026-M-A-076",
       "number": 76,
-      "topic": "Science – Physics",
+      "topic": "Science – Physics (Heat)",
       "question_ml": "ഫാരൻഹീറ്റ് താപനിലയും സെൽഷ്യസ് താപനിലയും ഒരേ അളവ് കാണിക്കുന്നത് ഏത് ഊഷ്മാവിലാണ്?",
       "options": {
         "A": "40°",
@@ -2573,7 +2573,7 @@
     {
       "id": "080-2026-M-A-077",
       "number": 77,
-      "topic": "Science – Physics",
+      "topic": "Science – Physics (Force and Pressure)",
       "question_ml": "താഴെ തന്നിരിക്കുന്നവയിൽ സംരക്ഷിത ബലങ്ങൾ ഏവ?",
       "statements": [
         "(i) ഗുരുത്വാകർഷണ ബലം",
@@ -2601,7 +2601,7 @@
     {
       "id": "080-2026-M-A-078",
       "number": 78,
-      "topic": "Science – Physics",
+      "topic": "Science – Physics (Modern Physics)",
       "question_ml": "ഹൈഡ്രജൻ ആറ്റത്തിന്റെ ഇലക്ട്രോണിന്റെ ഒന്നാമത്തെ ഉത്തേജകാവസ്ഥയിലെ ഊർജ്ജവും രണ്ടാമത്തെ ഉത്തേജകാവസ്ഥയിലെ ഊർജ്ജവും തമ്മിലുള്ള അനുപാതം എത്ര?",
       "options": {
         "A": "1/4",
@@ -2628,7 +2628,7 @@
     {
       "id": "080-2026-M-A-079",
       "number": 79,
-      "topic": "Science – Physics",
+      "topic": "Science – Physics (Work and Energy)",
       "question_ml": "ഭൂമിക്കു ചുറ്റുമുള്ള ചന്ദ്രന്റെ ഭ്രമണപഥം കൃത്യമായ വൃത്താകാരമാണെങ്കിൽ ഭൂമിയുടെ ഗുരുത്വാകർഷണബലം ചന്ദ്രനിൽ ചെയ്യുന്ന പ്രവൃത്തി :",
       "options": {
         "A": "പോസിറ്റീവ് പ്രവൃത്തി",
@@ -2655,7 +2655,7 @@
     {
       "id": "080-2026-M-A-080",
       "number": 80,
-      "topic": "Science – Physics",
+      "topic": "Science – Physics (Work and Energy)",
       "question_ml": "താഴെ തന്നിരിക്കുന്നവയിൽ തെറ്റായ പ്രസ്താവന തിരഞ്ഞെടുക്കുക :",
       "options": {
         "A": "ഒരു വസ്തുവിൽ ഘർഷണബലം പ്രയോഗിച്ചാൽ അതിന്റെ ഗതികോർജ്ജം കുറയാൻ സാധ്യത ഉണ്ട്",

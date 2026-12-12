@@ -121,6 +121,18 @@ summary { cursor: pointer; color: var(--accent); font-weight: 600; padding: 8px 
 
 .exams { display: flex; flex-wrap: wrap; gap: 8px 20px; }
 footer { margin-top: 40px; padding-top: 12px; border-top: 1px solid var(--line); }
+
+/* General knowledge page */
+.award { border-top: 1px solid var(--line); }
+.award[open] { padding-bottom: 16px; }
+.award summary { padding: 12px 0; }
+.award h3 { display: inline-block; vertical-align: top; width: calc(100% - 1.5em); color: var(--text); font-size: 1.05rem; margin: 0; }
+.award h3 .ml { display: block; font-size: 0.95rem; font-weight: 600; color: var(--muted); }
+.award table { table-layout: fixed; }
+.award th { width: 34%; font-weight: 600; }
+.award th .muted { font-weight: 400; }
+.award th, .award td { overflow-wrap: anywhere; }
+h2[id] { scroll-margin-top: 12px; }
 </style>
     <!-- Google Tag Manager (GTM-NH3LJZW7). Google Analytics is set up inside the GTM container. -->
     <script>
@@ -232,17 +244,20 @@ footer { margin-top: 40px; padding-top: 12px; border-top: 1px solid var(--line);
         <table>
           <thead><tr><th scope="col">Subject</th><th scope="col">Marks</th><th scope="col">Common topics</th></tr></thead>
           <tbody>
-            <tr><th scope="row"><a href="/psc/#topic/degree-prelims/Maths%20%26%20Reasoning">Maths &amp; Reasoning</a></th><td>21</td><td><a href="/psc/#topic/degree-prelims/Maths%20%26%20Reasoning/Mensuration">Mensuration</a>, <a href="/psc/#topic/degree-prelims/Maths%20%26%20Reasoning/Number%20System">Number System</a>, <a href="/psc/#topic/degree-prelims/Maths%20%26%20Reasoning/Profit%20and%20Loss">Profit and Loss</a></td></tr>
-            <tr><th scope="row"><a href="/psc/#topic/degree-prelims/English">English</a></th><td>21</td><td><a href="/psc/#topic/degree-prelims/English/Tenses">Tenses</a>, <a href="/psc/#topic/degree-prelims/English/Prepositions">Prepositions</a>, <a href="/psc/#topic/degree-prelims/English/Question%20Tags">Question Tags</a></td></tr>
-            <tr><th scope="row"><a href="/psc/#topic/degree-prelims/History">History</a></th><td>12</td><td><a href="/psc/#topic/degree-prelims/History/Social%20Reform">Social Reform</a>, <a href="/psc/#topic/degree-prelims/History/Travancore">Travancore</a>, <a href="/psc/#topic/degree-prelims/History/Chronology">Chronology</a></td></tr>
-            <tr><th scope="row"><a href="/psc/#topic/degree-prelims/Malayalam">Malayalam</a></th><td>10</td><td><a href="/psc/#topic/degree-prelims/Malayalam/Sandhi">Sandhi</a>, <a href="/psc/#topic/degree-prelims/Malayalam/Synonyms">Synonyms</a>, <a href="/psc/#topic/degree-prelims/Malayalam/Proverbs">Proverbs</a></td></tr>
-            <tr><th scope="row"><a href="/psc/#topic/degree-prelims/Economy">Economy</a></th><td>6</td><td><a href="/psc/#topic/degree-prelims/Economy/National%20Income">National Income</a>, <a href="/psc/#topic/degree-prelims/Economy/Five%20Year%20Plans">Five Year Plans</a>, <a href="/psc/#topic/degree-prelims/Economy/Fiscal%20Policy">Fiscal Policy</a></td></tr>
-            <tr><th scope="row"><a href="/psc/#topic/degree-prelims/Kerala">Kerala</a></th><td>6</td><td><a href="/psc/#topic/degree-prelims/Kerala/Temples">Temples</a>, <a href="/psc/#topic/degree-prelims/Kerala/Novels">Novels</a></td></tr>
-            <tr><th scope="row"><a href="/psc/#topic/degree-prelims/Current%20Affairs">Current Affairs</a></th><td>6</td><td><a href="/psc/#topic/degree-prelims/Current%20Affairs/Olympics">Olympics</a></td></tr>
-            <tr><th scope="row"><a href="/psc/#topic/degree-prelims/Constitution%20%26%20Law">Constitution &amp; Law</a></th><td>6</td><td><a href="/psc/#topic/degree-prelims/Constitution%20%26%20Law/Panchayati%20Raj">Panchayati Raj</a>, <a href="/psc/#topic/degree-prelims/Constitution%20%26%20Law/Emergency%20Provisions">Emergency Provisions</a>, <a href="/psc/#topic/degree-prelims/Constitution%20%26%20Law/Negotiable%20Instruments%20Act">Negotiable Instruments Act</a></td></tr>
-            <tr><th scope="row"><a href="/psc/#topic/degree-prelims/Computer">Computer</a></th><td>5</td><td><a href="/psc/#topic/degree-prelims/Computer/Internet">Internet</a>, <a href="/psc/#topic/degree-prelims/Computer/Networking">Networking</a>, <a href="/psc/#topic/degree-prelims/Computer/Software">Software</a></td></tr>
-            <tr><th scope="row"><a href="/psc/#topic/degree-prelims/Geography">Geography</a></th><td>5</td><td><a href="/psc/#topic/degree-prelims/Geography/Environment">Environment</a>, <a href="/psc/#topic/degree-prelims/Geography/Maps">Maps</a>, <a href="/psc/#topic/degree-prelims/Geography/Atmosphere">Atmosphere</a></td></tr>
-            <tr><th scope="row"><a href="/psc/#topic/degree-prelims/Science%20%26%20Technology">Science &amp; Technology</a></th><td>2</td><td><a href="/psc/#topic/degree-prelims/Science%20%26%20Technology/Energy">Energy</a>, <a href="/psc/#topic/degree-prelims/Science%20%26%20Technology/Space">Space</a>, <a href="/psc/#topic/degree-prelims/Science%20%26%20Technology/Policy">Policy</a></td></tr>
+            <tr><th scope="row"><a href="/psc/#topic/degree-prelims/English">English</a></th><td>21</td><td><a href="/psc/#topic/degree-prelims/English/Parts%20of%20Speech">Parts of Speech</a>, <a href="/psc/#topic/degree-prelims/English/Tenses">Tenses</a>, <a href="/psc/#topic/degree-prelims/English/Prepositions">Prepositions</a></td></tr>
+            <tr><th scope="row"><a href="/psc/#topic/degree-prelims/History">History</a></th><td>13</td><td><a href="/psc/#topic/degree-prelims/History/World%20History">World History</a>, <a href="/psc/#topic/degree-prelims/History/Kerala%3A%20Social%20Reform%20%26%20Renaissance">Kerala: Social Reform &amp; Renaissance</a>, <a href="/psc/#topic/degree-prelims/History/Ancient%20%26%20Medieval%20India">Ancient &amp; Medieval India</a></td></tr>
+            <tr><th scope="row"><a href="/psc/#topic/degree-prelims/Arithmetic">Arithmetic</a></th><td>13</td><td><a href="/psc/#topic/degree-prelims/Arithmetic/Mensuration%20%26%20Geometry">Mensuration &amp; Geometry</a>, <a href="/psc/#topic/degree-prelims/Arithmetic/Numbers%20%26%20Basic%20Operations">Numbers &amp; Basic Operations</a>, <a href="/psc/#topic/degree-prelims/Arithmetic/Algebra">Algebra</a></td></tr>
+            <tr><th scope="row"><a href="/psc/#topic/degree-prelims/Malayalam">Malayalam</a></th><td>10</td><td><a href="/psc/#topic/degree-prelims/Malayalam/Synonyms%20%26%20Meanings">Synonyms &amp; Meanings</a>, <a href="/psc/#topic/degree-prelims/Malayalam/Correct%20Sentences">Correct Sentences</a>, <a href="/psc/#topic/degree-prelims/Malayalam/Sandhi%20%26%20Splitting%20Words">Sandhi &amp; Splitting Words</a></td></tr>
+            <tr><th scope="row"><a href="/psc/#topic/degree-prelims/Arts%2C%20Sports%2C%20Literature%20%26%20Culture">Arts, Sports, Literature &amp; Culture</a></th><td>8</td><td><a href="/psc/#topic/degree-prelims/Arts%2C%20Sports%2C%20Literature%20%26%20Culture/Art%20Forms">Art Forms</a>, <a href="/psc/#topic/degree-prelims/Arts%2C%20Sports%2C%20Literature%20%26%20Culture/Festivals%20%26%20Places%20of%20Worship">Festivals &amp; Places of Worship</a>, <a href="/psc/#topic/degree-prelims/Arts%2C%20Sports%2C%20Literature%20%26%20Culture/Other%20Games%20%26%20Events">Other Games &amp; Events</a></td></tr>
+            <tr><th scope="row"><a href="/psc/#topic/degree-prelims/Mental%20Ability">Mental Ability</a></th><td>7</td><td><a href="/psc/#topic/degree-prelims/Mental%20Ability/Coding%20%26%20Decoding">Coding &amp; Decoding</a>, <a href="/psc/#topic/degree-prelims/Mental%20Ability/Series">Series</a>, <a href="/psc/#topic/degree-prelims/Mental%20Ability/Family%20Relations">Family Relations</a></td></tr>
+            <tr><th scope="row"><a href="/psc/#topic/degree-prelims/Economy">Economy</a></th><td>5</td><td><a href="/psc/#topic/degree-prelims/Economy/National%20Income%20%26%20Basic%20Ideas">National Income &amp; Basic Ideas</a>, <a href="/psc/#topic/degree-prelims/Economy/Taxes%2C%20GST%20%26%20Budget">Taxes, GST &amp; Budget</a>, <a href="/psc/#topic/degree-prelims/Economy/Schemes%2C%20Jobs%20%26%20Poverty">Schemes, Jobs &amp; Poverty</a></td></tr>
+            <tr><th scope="row"><a href="/psc/#topic/degree-prelims/Geography">Geography</a></th><td>5</td><td><a href="/psc/#topic/degree-prelims/Geography/Atmosphere%2C%20Winds%20%26%20Climate">Atmosphere, Winds &amp; Climate</a>, <a href="/psc/#topic/degree-prelims/Geography/Earth%20%26%20its%20Structure">Earth &amp; its Structure</a>, <a href="/psc/#topic/degree-prelims/Geography/Maps%2C%20Time%20%26%20Remote%20Sensing">Maps, Time &amp; Remote Sensing</a></td></tr>
+            <tr><th scope="row"><a href="/psc/#topic/degree-prelims/Computer">Computer</a></th><td>5</td><td><a href="/psc/#topic/degree-prelims/Computer/Software%20%26%20Operating%20Systems">Software &amp; Operating Systems</a>, <a href="/psc/#topic/degree-prelims/Computer/Internet%20%26%20Web">Internet &amp; Web</a>, <a href="/psc/#topic/degree-prelims/Computer/Cyber%20Crimes%20%26%20Cyber%20Laws">Cyber Crimes &amp; Cyber Laws</a></td></tr>
+            <tr><th scope="row"><a href="/psc/#topic/degree-prelims/Indian%20Constitution">Indian Constitution</a></th><td>4</td><td><a href="/psc/#topic/degree-prelims/Indian%20Constitution/Panchayati%20Raj%20%26%20Local%20Bodies">Panchayati Raj &amp; Local Bodies</a>, <a href="/psc/#topic/degree-prelims/Indian%20Constitution/President%2C%20Ministers%20%26%20Executive">President, Ministers &amp; Executive</a>, <a href="/psc/#topic/degree-prelims/Indian%20Constitution/Courts">Courts</a></td></tr>
+            <tr><th scope="row"><a href="/psc/#topic/degree-prelims/Important%20Laws">Important Laws</a></th><td>3</td><td><a href="/psc/#topic/degree-prelims/Important%20Laws/Right%20to%20Information">Right to Information</a>, <a href="/psc/#topic/degree-prelims/Important%20Laws/Labour%20%26%20Trade%20Laws">Labour &amp; Trade Laws</a>, <a href="/psc/#topic/degree-prelims/Important%20Laws/Anti-Corruption%20%26%20Service%20Rights">Anti-Corruption &amp; Service Rights</a></td></tr>
+            <tr><th scope="row"><a href="/psc/#topic/degree-prelims/Science%20%26%20Technology">Science &amp; Technology</a></th><td>3</td><td><a href="/psc/#topic/degree-prelims/Science%20%26%20Technology/Energy%20%26%20Nuclear%20Power">Energy &amp; Nuclear Power</a>, <a href="/psc/#topic/degree-prelims/Science%20%26%20Technology/Space%20%26%20ISRO">Space &amp; ISRO</a></td></tr>
+            <tr><th scope="row"><a href="/psc/#topic/degree-prelims/Biology%20%26%20Public%20Health">Biology &amp; Public Health</a></th><td>2</td><td><a href="/psc/#topic/degree-prelims/Biology%20%26%20Public%20Health/Environment">Environment</a></td></tr>
+            <tr><th scope="row"><a href="/psc/#topic/degree-prelims/Current%20Affairs">Current Affairs</a></th><td>1</td><td>Mixed</td></tr>
           </tbody>
         </table>
 
@@ -375,6 +390,7 @@ footer { margin-top: 40px; padding-top: 12px; border-top: 1px solid var(--line);
           <li><a href="/psc/driver/">Driver posts</a></li>
           <li><a href="/psc/degree-mains/">Degree Mains</a></li>
           <li><a href="/psc/10th-level/">Other 10th-level posts</a></li>
+          <li><a href="/psc/general-knowledge/">General knowledge: office-holders, awards and sports</a></li>
         </ul>
       </main>
       <footer class="muted">

@@ -1823,7 +1823,7 @@
     {
       "id": "076-2023-M-A-037",
       "number": 37,
-      "topic": "Science – Biology",
+      "topic": "Science – Biology (Nervous System)",
       "question_ml": "ഒരു ന്യൂറോണിന്റെ ആക്സോണിനെ പൊതിയുന്ന കൊഴുപ്പിന്റെയും പ്രോട്ടീനിന്റെയും സംരക്ഷണ പാളി.",
       "question_en": "Protective layer of fat and protein that coats axon of a neuron is",
       "options": {
@@ -2159,7 +2159,7 @@
     {
       "id": "076-2023-M-A-044",
       "number": 44,
-      "topic": "Current Affairs – Nobel Prize",
+      "topic": "Current Affairs – Nobel Prize (Medicine)",
       "question_ml": "2022-ലെ ഫിസിയോളജി അല്ലെങ്കിൽ മെഡിസിൻ നോബൽ സമ്മാനം സ്വാന്റേ പാബോയ്ക്ക് ലഭിച്ചത് ഏതുമായി ബന്ധപ്പെട്ട കണ്ടെത്തലുകൾക്കാണ്?",
       "question_en": "The Nobel Prize in Physiology or Medicine 2022 was awarded to Svante Pääbo for discoveries related to",
       "options": {
@@ -2205,7 +2205,7 @@
     {
       "id": "076-2023-M-A-045",
       "number": 45,
-      "topic": "Science – Physics",
+      "topic": "Science – Physics (Heat)",
       "question_ml": "1°F (ഒരു ഡിഗ്രി ഫാരൻഹീറ്റ്) __________ നോട് യോജിക്കുന്നു.",
       "question_en": "1°F (one degree Fahrenheit) correspond to",
       "options": {
@@ -2247,7 +2247,7 @@
     {
       "id": "076-2023-M-A-046",
       "number": 46,
-      "topic": "Science – Physics",
+      "topic": "Science – Physics (Force and Pressure)",
       "question_ml": "ഒരു സോപ്പ് ലായനിയുടെ ഉപരിതല പിരിമുറുക്കം (surface tension) 0.028 Nm⁻¹ ആണെങ്കിൽ, 6 cm ആരമുള്ള ഒരു സോപ്പ് കുമിള ഊതുന്നതിനായുള്ള വർക്ക് ജൂളിൽ കണക്കാക്കുക.",
       "question_en": "If the surface tension of a soap solution is 0.028 Nm⁻¹, what is the work done in blowing a soap bubble of radius 6 cm in units of joule?",
       "options": {
@@ -2292,7 +2292,7 @@
     {
       "id": "076-2023-M-A-047",
       "number": 47,
-      "topic": "Science – Physics",
+      "topic": "Science – Physics (Modern Physics)",
       "question_ml": "താഴെപ്പറയുന്നവയിൽ ഏതാണ് സ്വഭാവ X-ray-കളുടെ ഉത്ഭവം?",
       "question_en": "Which of the following is the origin of characteristic X-rays?",
       "options": {
@@ -2342,7 +2342,7 @@
     {
       "id": "076-2023-M-A-048",
       "number": 48,
-      "topic": "Science & Technology – Space",
+      "topic": "Current Affairs – Space",
       "question_ml": "കാലക്രമേണ വീനസിന്റെ അന്തരീക്ഷ വ്യതിയാനത്തെക്കുറിച്ച് പഠിക്കാൻ NASA 2021-ൽ പ്രഖ്യാപിച്ച ദൗത്യം ആണ്",
       "question_en": "The mission announced by NASA in 2021 to study the atmospheric change of Venus over time is",
       "options": {
@@ -2387,7 +2387,7 @@
     {
       "id": "076-2023-M-A-049",
       "number": 49,
-      "topic": "Science – Chemistry",
+      "topic": "Science – Chemistry (Atomic Structure)",
       "question_ml": "ആറ്റോമിക വലിപ്പ ക്രമം",
       "question_en": "Atomic size is of the order of",
       "options": {
@@ -2429,7 +2429,7 @@
     {
       "id": "076-2023-M-A-050",
       "number": 50,
-      "topic": "Science – Chemistry",
+      "topic": "Science – Chemistry (Atomic Structure)",
       "question_ml": "താഴെപ്പറയുന്നവയിൽ ഏതിന്റെ +3 അയോണിലാണ് 4f സബ്ഷെൽ പകുതി നിറഞ്ഞത്?",
       "question_en": "The +3 ion of which one of the following has half filled 4f-subshell?",
       "options": {
@@ -2471,7 +2471,7 @@
     {
       "id": "076-2023-M-A-051",
       "number": 51,
-      "topic": "Science – Chemistry",
+      "topic": "Science – Chemistry (Carbon Compounds)",
       "question_ml": "ഇൻഡോളിന്റെ കെമിക്കൽ വിഭാഗത്തിന് കീഴിലുള്ള മരുന്നല്ലാത്തത് ഏതാണ്?",
       "question_en": "Which drug is not under the chemical class of indole?",
       "options": {
@@ -2847,7 +2847,7 @@
     {
       "id": "076-2023-M-A-059",
       "number": 59,
-      "topic": "Science & Technology – Supercomputers",
+      "topic": "Current Affairs – Science & Technology",
       "question_ml": "പരം പ്രവേഗവുമായി ബന്ധപ്പെട്ട് ഏതൊക്കെ പ്രസ്താവനകളാണ് ശരി?",
       "question_en": "Which statements are true in relation to Param Pravega?",
       "statements": [

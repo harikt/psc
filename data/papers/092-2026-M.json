@@ -1440,7 +1440,7 @@
     {
       "id": "092-2026-M-A-047",
       "number": 47,
-      "topic": "Science & Technology – Energy",
+      "topic": "Current Affairs – Science & Technology",
       "question_ml": "ഇന്ത്യയിലെ ആദ്യത്തെ ഹൈഡ്രജൻ ട്രെയിനായ നമോഗ്രീൻ റെയിലിൽ വൈദ്യുതി ഉൽപാദിപ്പിക്കുന്ന ഫ്യുവൽ സെൽ പുറന്തള്ളുന്ന ഉപോൽപ്പന്നമേത്?",
       "options": {
         "A": "ഓക്സിജൻ",
@@ -1471,7 +1471,7 @@
     {
       "id": "092-2026-M-A-048",
       "number": 48,
-      "topic": "Science – Chemistry",
+      "topic": "Science – Chemistry (Carbon Compounds)",
       "question_ml": "രാസലഹരിയായ MDMA യുടെ രാസനാമം :",
       "options": {
         "A": "3, 4 – മെത്തിലീൻ ഡയോക്സി മെത്താംഫെറ്റാമൈൻ",
@@ -1556,7 +1556,7 @@
     {
       "id": "092-2026-M-A-051",
       "number": 51,
-      "topic": "Science – Physics",
+      "topic": "Science – Physics (Gas Laws)",
       "question_ml": "സ്ഥിര താപനിലയിൽ 2 atm മർദ്ദമുള്ള ഒരു വാതകത്തിന്റെ വ്യാപ്തം 4 ലിറ്റർ ആണ്. വ്യാപ്തം 2 ലിറ്റർ ആയി കുറക്കണമെങ്കിൽ മർദ്ദം എത്രയാക്കണം?",
       "options": {
         "A": "4",
@@ -1760,7 +1760,7 @@
     {
       "id": "092-2026-M-A-057",
       "number": 57,
-      "topic": "Current Affairs – Awards",
+      "topic": "Current Affairs – Film Awards",
       "question_ml": "'ഭ്രമയുഗം' എന്ന ചിത്രത്തിലെ ദൃശ്യാവിഷ്കാരത്തിന് മികച്ച ഛായാഗ്രഹണത്തിനുള്ള ദേശീയ പുരസ്കാരം നേടിയതാര്?",
       "options": {
         "A": "ഗിരീഷ് ഗംഗാധരൻ",

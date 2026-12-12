@@ -1551,7 +1551,7 @@
     {
       "id": "119-2025-M-A-037",
       "number": 37,
-      "topic": "Current Affairs – Awards",
+      "topic": "Current Affairs – Nobel Prize (Medicine)",
       "question_ml": "2024 ലെ വൈദ്യശാസ്ത്ര നോബൽ പുരസ്കാരം നേടിയത് :",
       "question_en": "The Nobel prize in Medicine 2024 was awarded to",
       "options": {
@@ -1593,7 +1593,7 @@
     {
       "id": "119-2025-M-A-038",
       "number": 38,
-      "topic": "Science – Physics",
+      "topic": "Science – Physics (Modern Physics)",
       "question_ml": "ഐൻസ്റ്റീന്റെ അഭിപ്രായത്തിൽ, ഫോട്ടോഇലക്ട്രിക് ഇഫക്റ്റിൽ :",
       "question_en": "According to Einstein, in the photoelectric effect,",
       "options": {
@@ -1631,7 +1631,7 @@
     {
       "id": "119-2025-M-A-039",
       "number": 39,
-      "topic": "Science – Physics",
+      "topic": "Science – Physics (Motion)",
       "question_ml": "ഒരു വസ്തു എപ്പോഴും ഏത് ദിശയിലേക്കാണ് നീങ്ങുന്നത്?",
       "question_en": "In which direction does a body always move?",
       "options": {
@@ -1669,7 +1669,7 @@
     {
       "id": "119-2025-M-A-040",
       "number": 40,
-      "topic": "Science – Physics",
+      "topic": "Science – Physics (Light)",
       "question_ml": "നൽകിയിരിക്കുന്ന ഗ്ലാസ് പ്ലേറ്റിന്റെ വസ്തുവിന്റെ അപവർത്തന സൂചിക :",
       "question_en": "The refractive index of the material of a given glass plate :",
       "options": {
@@ -1707,7 +1707,7 @@
     {
       "id": "119-2025-M-A-041",
       "number": 41,
-      "topic": "Science & Technology – Space",
+      "topic": "Current Affairs – Space",
       "question_ml": "ഇന്ത്യൻ ബഹിരാകാശ ഗവേഷണ സംഘടന (ഐഎസ്ആർഒ) EOS-08 ഭൗമ നിരീക്ഷണ ഉപഗ്രഹം വിജയകരമായി വിക്ഷേപിച്ചത് :",
       "question_en": "The Indian Space Research Organisation (ISRO) successfully launched the EOS-08 Earth Observation Satellite on :",
       "options": {
@@ -1745,7 +1745,7 @@
     {
       "id": "119-2025-M-A-042",
       "number": 42,
-      "topic": "Science – Chemistry",
+      "topic": "Science – Chemistry (Periodic Table)",
       "question_ml": "താഴെ പറയുന്നവയിൽ ആറ്റമിക് നമ്പർ വർദ്ധനവിന്റെ അടിസ്ഥാനത്തിൽ പിരിയഡിക് ടേബിളിലെ മൂലകങ്ങളുടെ ശരിയായ ക്രമം ഏതാണ്?",
       "question_en": "Which of the following shows the correct order of elements in the periodic table based on increasing atomic number?",
       "options": {
@@ -1786,7 +1786,7 @@
     {
       "id": "119-2025-M-A-043",
       "number": 43,
-      "topic": "Science – Chemistry",
+      "topic": "Science – Chemistry (Carbon Compounds)",
       "question_ml": "ഗ്രാഫൈറ്റ് കാർബണിന്റെ ഒരു _________ ആണ്.",
       "question_en": "Graphite is a _________ of carbon.",
       "options": {
@@ -1828,7 +1828,7 @@
     {
       "id": "119-2025-M-A-044",
       "number": 44,
-      "topic": "Science – Physics",
+      "topic": "Science – Physics (Heat)",
       "question_ml": "ഒരു ദ്രവത്തിന്റെ വാതകമർദ്ദം അന്തരീക്ഷമർദ്ദത്തിനു തുല്യമായിരിക്കുന്ന താപനിലയെ എന്ത് പറയുന്നു?",
       "question_en": "The pressure at which a liquid's vapour pressure equals atmospheric pressure is called :",
       "options": {

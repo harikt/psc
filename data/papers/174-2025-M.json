@@ -1531,7 +1531,7 @@
     {
       "id": "174-2025-M-A-035",
       "number": 35,
-      "topic": "Current Affairs – Awards",
+      "topic": "Current Affairs – Literary Awards",
       "question_ml": "2024-ലെ വയലാർ രാമവർമ്മ സ്മാരക സാഹിത്യ പുരസ്കാരം ആർക്കാണ് ലഭിച്ചത്?",
       "question_en": "Who won the Vayalar Ramavarma Memorial Literary Award in 2024?",
       "options": {
@@ -1615,7 +1615,7 @@
     {
       "id": "174-2025-M-A-037",
       "number": 37,
-      "topic": "Science – Biology",
+      "topic": "Science – Biology (Cell)",
       "question_ml": "മനുഷ്യകോശങ്ങളിലെ ഗോൾഗി വസ്തുക്കളുടെ പ്രാഥമിക പ്രവർത്തനം എന്താണ്?",
       "question_en": "What is the primary function of the Golgi apparatus in human cells?",
       "options": {
@@ -1938,7 +1938,7 @@
     {
       "id": "174-2025-M-A-045",
       "number": 45,
-      "topic": "Science – Physics",
+      "topic": "Science – Physics (Motion)",
       "question_ml": "ഭൂമിയെ ചുറ്റി വൃത്താകൃതിയിലുള്ള ഭ്രമണപഥത്തിൽ (uniform ആയി) സഞ്ചരിക്കുന്ന ഒരു കൃത്രിമ ഉപഗ്രഹത്തെ പരിഗണിക്കുക. ഉപഗ്രഹത്തിന്റെ ചലനത്തെക്കുറിച്ച് ഇനിപ്പറയുന്ന പ്രസ്താവനകളിൽ ഏതാണ് ശരി?",
       "question_en": "Consider an artificial satellite which is uniformity moving around the earth in a circular orbit. Which of the following statements is true about the motion of the satellite?",
       "options": {
@@ -1976,7 +1976,7 @@
     {
       "id": "174-2025-M-A-046",
       "number": 46,
-      "topic": "Science – Physics",
+      "topic": "Science – Physics (Modern Physics)",
       "question_ml": "ഫോട്ടോഇലക്ട്രിക് പ്രഭാവത്തെക്കുറിച്ച് താഴെ പറയുന്ന പ്രസ്താവനകളിൽ ഏതാണ് ശരി?",
       "question_en": "Which of the following statements on photoelectric effect is/are true?",
       "statements": [
@@ -2029,7 +2029,7 @@
     {
       "id": "174-2025-M-A-047",
       "number": 47,
-      "topic": "Science – Physics",
+      "topic": "Science – Physics (Force and Pressure)",
       "question_ml": "ഒരു ടാപ്പിന്റെ അറ്റത്ത് സ്വതന്ത്രമായി തൂങ്ങിക്കിടക്കുന്ന ഒരു തുള്ളി വെള്ളം ഗോളാകൃതി പ്രാപിക്കുന്നത് ________ കാരണമാണ്.",
       "question_en": "A freely suspended drop of water, formed at the end of a tap assumes spherical shape due to ___________.",
       "options": {
@@ -2071,7 +2071,7 @@
     {
       "id": "174-2025-M-A-048",
       "number": 48,
-      "topic": "Science & Technology – Space",
+      "topic": "Current Affairs – Space",
       "question_ml": "2025 ജനുവരി 16-ന്, ബഹിരാകാശ ഡോക്കിംഗ് വിജയകരമായി പൂർത്തിയാക്കിയ നാലാമത്തെ രാജ്യമായി ഇന്ത്യ മാറി. ________ എന്ന പേരിലുള്ള ഒരു ദൗത്യത്തിൽ I.S.R.O. രണ്ട് ചെറിയ ബഹിരാകാശ പേടകങ്ങളെ - ചേസർ, ടാർഗെറ്റ് എന്നിവ - വിജയകരമായി ബഹിരാകാശത്ത് ഡോക്ക് ചെയ്തു. വിടവുകൾ പൂരിപ്പിക്കുക :",
       "question_en": "On January 16, 2025, India became the fourth nation to successfully complete space docking. In a mission named ___________, I.S.R.O. successfully space docked two small spacecrafts – the Chaser and the Target. Fill in the blank.",
       "options": {
@@ -2105,7 +2105,7 @@
     {
       "id": "174-2025-M-A-049",
       "number": 49,
-      "topic": "Science – Chemistry",
+      "topic": "Science – Chemistry (Chemical Bonding)",
       "question_ml": "തന്നിരിക്കുന്ന പ്രസ്താവനകളിൽ ഏതാണ് ശരി?",
       "question_en": "Which of the given statements are correct?",
       "statements": [
@@ -2155,7 +2155,7 @@
     {
       "id": "174-2025-M-A-050",
       "number": 50,
-      "topic": "Science – Chemistry",
+      "topic": "Science – Chemistry (Periodic Table)",
       "question_ml": "അയോണിക് ആരങ്ങൾ വർദ്ധിക്കുന്ന ക്രമത്തിൽ അയോണുകൾ ക്രമീകരിക്കുക :",
       "question_en": "Arrange the ions in the order of increasing ionic radii :",
       "options": {

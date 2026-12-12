@@ -1247,7 +1247,7 @@
     {
       "id": "057-2025-M-A-039",
       "number": 39,
-      "topic": "Science – Physics",
+      "topic": "Science – Physics (Motion)",
       "question_ml": "ഒരു പ്രൊജക്ടൈലിന്റെ പറക്കൽ സമയം 2 sec ആണ്. അതിന്റെ പരമാവധി ഉയരം കണക്കാക്കുക. (g = 10 m/s²)",
       "options": {
         "A": "10 m",
@@ -1312,7 +1312,7 @@
     {
       "id": "057-2025-M-A-041",
       "number": 41,
-      "topic": "Science & Technology – Space",
+      "topic": "Current Affairs – Space",
       "question_ml": "ബഹിരാകാശത്തുവച്ച് ഉപഗ്രഹങ്ങളെ കൂട്ടിയോജിപ്പിക്കുന്ന 'സ്പേസ് ഡോക്കിംഗ്' വിജയകരമായി പരീക്ഷിച്ച നാലാമത്തെ രാജ്യമാണ് ഇന്ത്യ. ഏതൊക്കെ ഉപഗ്രഹങ്ങളെയാണ് 'സ്പേസ് ഡോക്കിംഗ്' വഴി ബന്ധിപ്പിച്ചത്?",
       "options": {
         "A": "SDX-01 and SDX-02",
@@ -1339,7 +1339,7 @@
     {
       "id": "057-2025-M-A-042",
       "number": 42,
-      "topic": "Science – Chemistry",
+      "topic": "Science – Chemistry (Periodic Table)",
       "question_ml": "ചില മൂലകങ്ങളെ ബ്ലോക്ക് അടിസ്ഥാനത്തിൽ പട്ടികപ്പെടുത്തിയിരിക്കുന്നു. ഇതിൽ നിന്നും ട്രാൻസ് യുറേനിയം മൂലകത്തെ കണ്ടെത്തുക?",
       "statements": [
         "മൂലകം – ബ്ലോക്ക്",
@@ -1377,7 +1377,7 @@
     {
       "id": "057-2025-M-A-043",
       "number": 43,
-      "topic": "Science – Chemistry",
+      "topic": "Science – Chemistry (Hydrogen, Oxygen and Other Gases)",
       "question_ml": "താഴെ കൊടുത്തിട്ടുള്ള പ്രസ്താവനകളിൽ അമോണിയ എന്ന സംയുക്തത്തിനെക്കുറിച്ച് ശരിയായവ കണ്ടെത്തുക?",
       "statements": [
         "(i) അമോണിയ തന്മാത്രയ്ക്ക് ത്രികോണീയ പിരമിഡ് ആകൃതിയാണ്.",
@@ -1448,7 +1448,7 @@
     {
       "id": "057-2025-M-A-045",
       "number": 45,
-      "topic": "Science & Technology – Space",
+      "topic": "Current Affairs – Space",
       "question_ml": "ചന്ദ്രന്റെ ദക്ഷിണ ധ്രുവത്തിൽ ഏത് അലോഹ മൂലകത്തിന്റെ സാന്നിധ്യമാണ് ചാന്ദ്രയാൻ-3 കണ്ടെത്തിയത്?",
       "options": {
         "A": "S",
@@ -2930,7 +2930,7 @@
     {
       "id": "057-2025-M-A-096",
       "number": 96,
-      "topic": "Science – Psychology",
+      "topic": "Science – Psychology (Personality)",
       "question_ml": "മനോവിശ്ലേഷണ സിദ്ധാന്തത്തിൽ സിഗ്മണ്ട് ഫ്രോയിഡ് വ്യക്തിത്വത്തിന്റെ ഘടനാപര മാതൃക രൂപപ്പെടുത്തുന്നത് ഏതൊക്കെ ഘടകങ്ങൾ ഉൾച്ചേർത്താണ്?",
       "options": {
         "A": "ഇദ്, സൂപ്പർ ഈഗോ, ലിബിഡോ",
@@ -2961,7 +2961,7 @@
     {
       "id": "057-2025-M-A-097",
       "number": 97,
-      "topic": "Science – Psychology",
+      "topic": "Science – Psychology (Stress and Mental Health)",
       "question_ml": "മാനസിക സമ്മർദ്ദം ലഘൂകരിക്കുന്നതിന് ഉപയുക്മാവുന്ന ആരോഗ്യകരമായ മനോസാന്ത്വന രീതിയേത്?",
       "options": {
         "A": "സമ്മർദ്ദത്തെ അതിജീവിക്കാൻ ഉടനടി ഉറങ്ങുന്നത്",
@@ -2988,7 +2988,7 @@
     {
       "id": "057-2025-M-A-098",
       "number": 98,
-      "topic": "Science – Psychology",
+      "topic": "Science – Psychology (Motivation)",
       "question_ml": "അബ്രഹാം മാസ്ലോവിന്റെ ആവശ്യകതകളുടെ ശ്രേണീ സിദ്ധാന്ത പ്രകാരം ഒരു വ്യക്തിയുടെ പരമാവധി ശേഷികൾ സ്വയം തിരിച്ചറിയുന്നത് ഏത് ഘട്ടത്തിലാണ്?",
       "options": {
         "A": "ആത്മ വിശ്വാസം",
@@ -3015,7 +3015,7 @@
     {
       "id": "057-2025-M-A-099",
       "number": 99,
-      "topic": "Science – Psychology",
+      "topic": "Science – Psychology (Stress and Mental Health)",
       "question_ml": "ഉത്കണ്ഠയെ മന:ശാസ്ത്രപരമായി വ്യക്തമാക്കുന്ന ഉത്തരം തെരഞ്ഞെടുക്കുക.",
       "statements": [
         "(i) ഭയവും ഉത്കണ്ഠയും ഒന്നു തന്നെയാണ്.",
@@ -3045,7 +3045,7 @@
     {
       "id": "057-2025-M-A-100",
       "number": 100,
-      "topic": "Science – Psychology",
+      "topic": "Science – Psychology (Intelligence)",
       "question_ml": "ഹോവാർഡ് ഗാർഡ്നറിന്റെ ബഹുമുഖ ബുദ്ധി സിദ്ധാന്തത്തെ അടിസ്ഥാനമാക്കി ആന്തരിക - വൈയക്തിക ബുദ്ധിയുമായി ബന്ധപ്പെട്ട വ്യക്തിഗത സ്വഭാവം ഏതാണ്?",
       "options": {
         "A": "സംഗീതം ആസ്വദിക്കുന്നതിനുള്ള കഴിവ്",

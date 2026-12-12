@@ -1238,7 +1238,7 @@
     {
       "id": "122-2025-M-A-029",
       "number": 29,
-      "topic": "Science – Physics",
+      "topic": "Science – Physics (Work and Energy)",
       "question_ml": "ഒരു സൈക്കിൾ നിർത്തുമ്പോൾ, ഒരു സൈക്കിൾ യാത്രികൻ 5 മീറ്റർ തെന്നിമാറുന്നു. ചലനത്തിന് എതിർവശത്ത് റോഡ് 200 N ബലം പ്രയോഗിക്കുന്നു :",
       "question_en": "While coming to a stop, a cyclist skids 5 m. The road exerts a 200 N force opposite to the motion?",
       "statements": [
@@ -1280,7 +1280,7 @@
     {
       "id": "122-2025-M-A-030",
       "number": 30,
-      "topic": "Science – Physics",
+      "topic": "Science – Physics (Gas Laws)",
       "question_ml": "സ്കൂബ ഡൈവിംഗ് സമയത്ത് ആഴത്തിൽ നിന്ന് മുകളിലേക്ക് കയറുമ്പോൾ ശ്വാസം പിടിച്ചു നിർത്തുന്നത് അപകടകരമാകുന്നത് എന്തുകൊണ്ട്?",
       "question_en": "Why is it dangerous to hold your breath while ascending from depth during scuba diving?",
       "options": {
@@ -1314,7 +1314,7 @@
     {
       "id": "122-2025-M-A-031",
       "number": 31,
-      "topic": "Science & Technology – Space",
+      "topic": "Current Affairs – Space",
       "question_ml": "ഇസ്രോയുടെ സ്പാഡെക്സ് ദൗത്യത്തെക്കുറിച്ചുള്ള താഴെപ്പറയുന്ന പ്രസ്താവനകളിൽ ഏതാണ് തെറ്റ്?",
       "question_en": "Which of the following statements about ISRO's SpaDeX mission is INCORRECT?",
       "options": {
@@ -1352,7 +1352,7 @@
     {
       "id": "122-2025-M-A-032",
       "number": 32,
-      "topic": "Science – Physics",
+      "topic": "Science – Physics (Gravitation)",
       "question_ml": "ഭൂമിയിൽ നിന്ന് ചന്ദ്രനിലേക്കുള്ള യാത്ര, അല്ലെങ്കിൽ ചന്ദ്രനിൽ നിന്ന് ഭൂമിയിലേക്കുള്ള യാത്ര ഏതിനാണ് കൂടുതൽ ഇന്ധനം ആവശ്യമുള്ളത്?",
       "question_en": "Which requires more fuel: a voyage from the Earth to the Moon, or a voyage from the Moon to the Earth?",
       "options": {
@@ -1386,7 +1386,7 @@
     {
       "id": "122-2025-M-A-033",
       "number": 33,
-      "topic": "Science – Physics",
+      "topic": "Science – Physics (Motion)",
       "question_ml": "ഒരു ക്രിക്കറ്റ് കളിക്കാരൻ ഒരു ഫാസ്റ്റ് ബോൾ പിടിക്കുമ്പോൾ കൈകൾ താഴ്ത്തുന്നു. ഏത് ന്യൂട്ടന്റെ നിയമമാണ് നേരിട്ട് പ്രയോഗിക്കുന്നത്, ഇത് പരിക്ക് കുറയ്ക്കുന്നത് എന്തുകൊണ്ട്?",
       "question_en": "A cricket player lowers his hands while catching a fast ball. Which Newton's law is directly applied, and why does this reduce injury?",
       "options": {
@@ -1427,7 +1427,7 @@
     {
       "id": "122-2025-M-A-034",
       "number": 34,
-      "topic": "Science – Physics",
+      "topic": "Science – Physics (Force and Pressure)",
       "question_ml": "ഒരു അന്തർവാഹിനിക്ക് അതിന്റെ ബാലസ്റ്റ് ടാങ്കുകൾ നിയന്ത്രിക്കുന്നതിലൂടെ വെള്ളത്തിൽ ഉയരുകയോ മുങ്ങുകയോ ചെയ്യാം. ടാങ്കുകളിൽ വെള്ളം നിറയ്ക്കുമ്പോൾ, അന്തർവാഹിനി മുങ്ങുകയും ടാങ്കുകളിൽ വായു നിറയ്ക്കുകയും ചെയ്യുമ്പോൾ, അത് ഉയരുകയും ചെയ്യുന്നു. ഈ കഴിവ് വിശദീകരിക്കുന്ന തത്വം ഏതാണ്?",
       "question_en": "A submarine can rise or sink in water by controlling its ballast tanks. When the tanks are filled with water, the submarine sinks and the tanks are filled with air, it rises. Which principle explains this ability?",
       "options": {
@@ -1469,7 +1469,7 @@
     {
       "id": "122-2025-M-A-035",
       "number": 35,
-      "topic": "Science – Physics",
+      "topic": "Science – Physics (Electromagnetic Waves)",
       "question_ml": "താഴെപ്പറയുന്ന EM തരംഗ തരങ്ങളെ അവയുടെ പ്രയോഗവുമായി പൊരുത്തപ്പെടുത്തുക :",
       "question_en": "Match the following EM wave types with their application",
       "statements": [
@@ -1641,7 +1641,7 @@
     {
       "id": "122-2025-M-A-039",
       "number": 39,
-      "topic": "Science – Chemistry",
+      "topic": "Science – Chemistry (Periodic Table)",
       "question_ml": "ആദ്യത്തെ ആന്തരിക സംക്രമണ ശ്രേണിയിൽ എത്ര മൂലകങ്ങളുണ്ട്?",
       "question_en": "How many elements are present in the first inner transition series?",
       "options": {
@@ -1679,7 +1679,7 @@
     {
       "id": "122-2025-M-A-040",
       "number": 40,
-      "topic": "Science – Chemistry",
+      "topic": "Science – Chemistry (Atomic Structure)",
       "question_ml": "3d ഓർബിറ്റലുകൾ പൂർണ്ണമായും നിറയുമ്പോൾ, പുതിയ ഇലക്ട്രോൺ ______ ഓർബിറ്റലുകൾ പ്രവേശിക്കും.",
       "question_en": "When 3d orbitals are completely filled, the new electron will enter into :",
       "options": {
@@ -1713,7 +1713,7 @@
     {
       "id": "122-2025-M-A-041",
       "number": 41,
-      "topic": "Science – Chemistry",
+      "topic": "Science – Chemistry (Atomic Structure)",
       "question_ml": "മാഗ്നറ്റിക് ക്വാണ്ടം നമ്പർ എന്താണ് സൂചിപ്പിക്കുന്നത്?",
       "question_en": "What does the magnetic quantum number signify?",
       "options": {
@@ -1758,7 +1758,7 @@
     {
       "id": "122-2025-M-A-042",
       "number": 42,
-      "topic": "Science – Chemistry",
+      "topic": "Science – Chemistry (Periodic Table)",
       "question_ml": "താഴെപ്പറയുന്ന ഗുണങ്ങളിൽ ഏതാണ് ഒരു പീരിയഡിൽ ഇടത്തുനിന്ന് വലത്തോട്ട് കുറയുന്നത്?",
       "question_en": "Which among the following properties decreases left to right along a period?",
       "options": {

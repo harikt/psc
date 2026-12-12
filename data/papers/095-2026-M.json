@@ -1676,7 +1676,7 @@
     {
       "id": "095-2026-M-A-038",
       "number": 38,
-      "topic": "Science – Physics",
+      "topic": "Science – Physics (Modern Physics)",
       "question_ml": "X, Y എന്നീ രണ്ട് ലോഹങ്ങൾക്ക് യഥാക്രമം fx, fy ത്രെഷോൾഡ് ആവൃത്തികളുണ്ട്, ഇവിടെ (fx > fy) ആണ്. ആവൃത്തിയുടെ മോണോക്രോമാറ്റിക് ലൈറ്റ് (f), (fy < f < fx) നെ തൃപ്തിപ്പെടുത്തുന്നുവെങ്കിൽ, അപ്പോൾ,",
       "question_en": "Two metals X and Y have threshold frequencies fx and fy respectively, where (fx > fy). If monochromatic light of frequency (f) satisfies (fy < f < fx), then",
       "options": {
@@ -1714,7 +1714,7 @@
     {
       "id": "095-2026-M-A-039",
       "number": 39,
-      "topic": "Science – Physics",
+      "topic": "Science – Physics (Gravitation)",
       "question_ml": "എസ്കേപ്പ് വെലോസിറ്റിയെ കുറിച്ച് താഴെ പറയുന്നവയിൽ ഏത് പ്രസ്താവനയാണ് തെറ്റായത്?",
       "question_en": "Which of the following statement is/are incorrect about escape velocity?",
       "statements": [
@@ -1809,7 +1809,7 @@
     {
       "id": "095-2026-M-A-041",
       "number": 41,
-      "topic": "Science – Physics",
+      "topic": "Science – Physics (Work and Energy)",
       "question_ml": "ഒരു കണിക കേന്ദ്രാഭിമുഖ ബലത്തിന്റെ സ്വാധീനത്തിൽ ഏകതാനമായ വൃത്തപാതയിൽ ചലിക്കുന്നു. ഒരു പൂർണ്ണ ഭ്രമണത്തിൽ കേന്ദ്രാഭിമുഖ ബലം ചെയ്യുന്ന പ്രവൃത്തി എത്രയാണ്?",
       "question_en": "A particle moves in a uniform circular path under the action of a centripetal force. The work done by the centripetal force over one complete revolution is",
       "options": {
@@ -1843,7 +1843,7 @@
     {
       "id": "095-2026-M-A-042",
       "number": 42,
-      "topic": "Science – Chemistry",
+      "topic": "Science – Chemistry (Acids and Bases)",
       "question_ml": "ലൂയിസ് ബേസിന് ഒരു ഉദാഹരണം",
       "question_en": "An example of Lewis base",
       "statements": [
@@ -1892,7 +1892,7 @@
     {
       "id": "095-2026-M-A-043",
       "number": 43,
-      "topic": "Science – Chemistry",
+      "topic": "Science – Chemistry (Solutions)",
       "question_ml": "ഫീനോൾ-ജല മിശ്രിതത്തിലേക്ക് സോഡിയം ഒലിയേറ്റ് ചേർക്കുമ്പോൾ എന്ത് സംഭവിക്കുന്നു?",
       "question_en": "What happens when sodium oleate is added to phenol-water system",
       "statements": [
@@ -1938,7 +1938,7 @@
     {
       "id": "095-2026-M-A-044",
       "number": 44,
-      "topic": "Science – Chemistry",
+      "topic": "Science – Chemistry (Periodic Table)",
       "question_ml": "ഒരു മൂലകത്തിന്റെ അയോണീകരണ ഊർജ്ജത്തെക്കുറിച്ച് താഴെ പറയുന്നവയിൽ ഏതാണ് ശരി?",
       "question_en": "Which of the following is true about the ionisation energy of an element.",
       "statements": [
@@ -1986,7 +1986,7 @@
     {
       "id": "095-2026-M-A-045",
       "number": 45,
-      "topic": "Kerala Culture – Cinema",
+      "topic": "Kerala Culture – Film Awards",
       "question_ml": "അഭിനയത്തിന് ഏറ്റവും കൂടുതൽ ദേശീയ ചലച്ചിത്ര പുരസ്കാരങ്ങൾ നേടിയ ഇന്ത്യൻ അഭിനേതാക്കൾ (നടൻ/നടി) ആര്?",
       "question_en": "Among the Indian actors/actresses, who won the highest number of National Film Awards for acting?",
       "statements": [

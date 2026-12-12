@@ -587,7 +587,7 @@
     {
       "id": "103-2026-M-A-015",
       "number": 15,
-      "topic": "Science – Physics",
+      "topic": "Science – Physics (Units and Measurement)",
       "question_ml": "ഒരു യൂണിറ്റ് വൈദ്യുതോർജ്ജം (1 kWh) എത്ര ജൂളിന് തുല്യമാണ് ?",
       "question_en": "One unit of electrical energy (1 kWh) is equivalent to how many joules ?",
       "options": {
@@ -625,7 +625,7 @@
     {
       "id": "103-2026-M-A-016",
       "number": 16,
-      "topic": "Science – Physics",
+      "topic": "Science – Physics (Gravitation)",
       "question_ml": "ഒരു ഗ്രഹത്തിൽ നിന്നുള്ള പലായന പ്രവേഗത്തെ ഉപഗ്രഹത്തിന്റെ പിണ്ഡം എങ്ങനെ സ്വാധീനിക്കുന്നു ?",
       "question_en": "How does the mass of a Satellite affect the escape velocity from a planet ?",
       "options": {
@@ -667,7 +667,7 @@
     {
       "id": "103-2026-M-A-017",
       "number": 17,
-      "topic": "Science – Physics",
+      "topic": "Science – Physics (Modern Physics)",
       "question_ml": "2012-ൽ ലാർജ് ഹാഡ്രോൺ കൊളൈഡറിൽ നിന്നുള്ള വിവരങ്ങൾ ഉപയോഗിച്ച് കണ്ടെത്തിയ കണം ഏതാണ് ?",
       "question_en": "Which particle was discovered using data from Large Hadron collider in 2012 ?",
       "options": {
@@ -755,7 +755,7 @@
     {
       "id": "103-2026-M-A-019",
       "number": 19,
-      "topic": "Science – Chemistry",
+      "topic": "Science – Chemistry (Periodic Table)",
       "question_ml": "സാധാരണ മർദ്ദത്തിൽ മുറിയിലെ താപനിലയിൽ താപഗതികപരമായി സ്ഥിരതയുള്ള സൾഫറിന്റെ അലോട്രോപ്പ് ഏതാണ് ?",
       "question_en": "Which allotrope of sulphur is thermodynamically stable at room temperature under ordinary pressure ?",
       "options": {
@@ -797,7 +797,7 @@
     {
       "id": "103-2026-M-A-020",
       "number": 20,
-      "topic": "Current Affairs – Nobel Prize",
+      "topic": "Current Affairs – Nobel Prize (Chemistry)",
       "question_ml": "2026-ലെ രസതന്ത്രത്തിനുള്ള നോബേൽ സമ്മാനം ആർക്കാണ് ലഭിച്ചത് ?",
       "question_en": "Who received the Nobel Prize in Chemistry in 2026 ?",
       "options": {

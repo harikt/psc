@@ -2160,7 +2160,7 @@
     {
       "id": "189-2023-M-A-060",
       "number": 60,
-      "topic": "Science – Physics",
+      "topic": "Science – Physics (Light)",
       "question_ml": "പ്രകാശം അതിന്റെ ഘടകവർണ്ണങ്ങളായി മാറുന്ന പ്രതിഭാസമാണ് :",
       "options": {
         "A": "അപവർത്തനം",
@@ -2195,7 +2195,7 @@
     {
       "id": "189-2023-M-A-061",
       "number": 61,
-      "topic": "Science – Physics",
+      "topic": "Science – Physics (Force and Pressure)",
       "question_ml": "അന്തരീക്ഷമർദ്ദം അളക്കാൻ ഉപയോഗിക്കുന്ന ഉപകരണമാണ് ബാരോമീറ്റർ. ആദ്യമായി ബാരോമീറ്റർ നിർമ്മിച്ച് അന്തരീക്ഷമർദ്ദം അളന്ന ശാസ്ത്രജ്ഞനാണ് :",
       "options": {
         "A": "ആർക്കിമിഡിസ്",
@@ -2234,7 +2234,7 @@
     {
       "id": "189-2023-M-A-062",
       "number": 62,
-      "topic": "Science – Chemistry",
+      "topic": "Science – Chemistry (Daily Life)",
       "question_ml": "ഭക്ഷ്യവസ്തുക്കൾ ദീർഘകാലം കേടുവരാതെ സൂക്ഷിക്കാൻ ഉപയോഗിക്കുന്ന രാസവസ്തു താഴെ തന്നിരിക്കുന്നവയിൽ ഏതാണ്?",
       "options": {
         "A": "സോഡിയം ബൈൻസോയേറ്റ്",
@@ -2269,7 +2269,7 @@
     {
       "id": "189-2023-M-A-063",
       "number": 63,
-      "topic": "Science – Chemistry",
+      "topic": "Science – Chemistry (Hydrogen, Oxygen and Other Gases)",
       "question_ml": "സോഡാക്കുപ്പി തുറക്കുമ്പോൾ വാതകകുമിളകൾ ഉയർന്നു വരുന്നു. ജലത്തിൽ ലയിച്ചു ചേർന്ന ഏതു വാതകമാണ് കുമിളകളായി പുറത്തു വരുന്നത്?",
       "options": {
         "A": "ഹൈഡ്രജൻ",
@@ -2304,7 +2304,7 @@
     {
       "id": "189-2023-M-A-064",
       "number": 64,
-      "topic": "Science – Physics",
+      "topic": "Science – Physics (Sound)",
       "question_ml": "ദ്രുതഗതിയിലുള്ള ദോലനങ്ങളെ പറയുന്ന പേരാണ് :",
       "options": {
         "A": "ഭ്രമണം",
@@ -2343,7 +2343,7 @@
     {
       "id": "189-2023-M-A-065",
       "number": 65,
-      "topic": "Current Affairs – Nobel Prize",
+      "topic": "Current Affairs – Nobel Prize (Chemistry)",
       "question_ml": "രസതന്ത്രത്തിൽ 2020-ൽ നോബൽ സമ്മാനം നേടിയ ശാസ്ത്രജ്ഞനാണ് :",
       "options": {
         "A": "ഇമാനുവെൽ ഷാർപെന്റിയെ",

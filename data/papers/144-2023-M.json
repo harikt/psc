@@ -1532,7 +1532,7 @@
     {
       "id": "144-2023-M-A-044",
       "number": 44,
-      "topic": "Science – Physics",
+      "topic": "Science – Physics (Light)",
       "question_ml": "ആകാശത്തിന്റെ നീല നിറത്തിന് കാരണമായ പ്രകാശ പ്രതിഭാസം :",
       "options": {
         "A": "പ്രകീർണ്ണനം",
@@ -1571,7 +1571,7 @@
     {
       "id": "144-2023-M-A-045",
       "number": 45,
-      "topic": "Science – Chemistry",
+      "topic": "Science – Chemistry (Periodic Table)",
       "question_ml": "ഏതു മൂലകത്തിന്റെ ആറ്റോമിക നമ്പർ ആണ് 100 :",
       "options": {
         "A": "ഫെർമിയം",
@@ -2109,7 +2109,7 @@
     {
       "id": "144-2023-M-A-060",
       "number": 60,
-      "topic": "Science – Physics",
+      "topic": "Science – Physics (Light)",
       "question_ml": "സ്ട്രീറ്റ് ലൈറ്റുകളിൽ റിഫ്ലക്ടറായി ഉപയോഗിക്കുന്ന ദർപ്പണം :",
       "options": {
         "A": "കോൺവെക്സ് ദർപ്പണം",
@@ -2182,7 +2182,7 @@
     {
       "id": "144-2023-M-A-062",
       "number": 62,
-      "topic": "Science – Physics",
+      "topic": "Science – Physics (Force and Pressure)",
       "question_ml": "ജലത്തിന്റെ സാന്ദ്രത :",
       "options": {
         "A": "1400 kg/m³",
@@ -2217,7 +2217,7 @@
     {
       "id": "144-2023-M-A-063",
       "number": 63,
-      "topic": "Science – Physics",
+      "topic": "Science – Physics (Work and Energy)",
       "question_ml": "മൊബൈൽ ചാർജ്ജ് ചെയ്യുമ്പോഴുണ്ടാകുന്ന ഊർജ്ജമാറ്റം :",
       "options": {
         "A": "വൈദ്യുതോർജ്ജം → രാസോർജ്ജം",
@@ -2252,7 +2252,7 @@
     {
       "id": "144-2023-M-A-064",
       "number": 64,
-      "topic": "Science – Chemistry",
+      "topic": "Science – Chemistry (Carbon Compounds)",
       "question_ml": "സ്വാഭാവിക റബ്ബറിന്റെ ഗുണങ്ങൾ മെച്ചപ്പെടുത്താനായി അതിൽ ചേർക്കുന്ന പദാർത്ഥം :",
       "options": {
         "A": "ഫോസ്ഫറസ്",
