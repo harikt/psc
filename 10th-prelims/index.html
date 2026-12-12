@@ -73,14 +73,20 @@ p { margin: 8px 0; }
 .ml { font-family: "Noto Sans Malayalam", "Inter", sans-serif; }
 .muted { color: var(--muted); font-size: 0.9rem; }
 
-.top { display: flex; justify-content: space-between; align-items: center; gap: 12px; padding: 16px 0; }
+.top { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 12px; padding: 16px 0; }
+.controls { display: flex; flex-wrap: wrap; gap: 8px; margin-left: auto; }
+.seg { display: inline-flex; border: 1px solid var(--line); border-radius: 10px; overflow: hidden; }
+.seg button { border: none; background: var(--surface); color: var(--text); font: inherit; font-size: 0.9rem; padding: 6px 12px; cursor: pointer; }
+.seg button.on { background: var(--accent-soft); color: var(--accent); font-weight: 600; }
+/* Phones: the buttons go under the name and the link. */
+@media (max-width: 720px) { .controls { order: 3; flex-basis: 100%; margin: 0; } .seg button { font-size: 0.82rem; padding: 6px 9px; } }
 .brand { color: var(--text); text-decoration: none; font-weight: 700; font-size: 1.15rem; }
 .brand span { color: var(--accent); font-size: 0.8em; font-weight: 600; }
 
 h1 { font-size: 1.6rem; line-height: 1.3; margin: 12px 0 16px; }
-h1 .ml { display: block; font-size: 1.15rem; line-height: 1.5; margin-top: 6px; }
+h1 .t-ml { display: block; font-size: 1.15rem; line-height: 1.5; margin-top: 6px; }
 h2 { font-size: 1.2rem; margin: 36px 0 8px; }
-h2 .ml { font-size: 0.95rem; font-weight: 600; color: var(--muted); margin-left: 6px; }
+h2 .t-ml { font-size: 0.95rem; font-weight: 600; color: var(--muted); margin-left: 6px; }
 
 .mock {
   display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px 24px; margin-top: 20px;
@@ -106,7 +112,11 @@ h3 { font-size: 1rem; color: var(--muted); margin: 24px 0 8px; }
 table { width: 100%; border-collapse: collapse; margin-top: 12px; }
 th, td { text-align: left; vertical-align: top; padding: 8px 12px 8px 0; border-top: 1px solid var(--line); }
 thead th { border-top: none; color: var(--muted); font-size: 0.85rem; }
-td a { display: inline-block; }
+/* Long Malayalam words break instead of making the page wider than a phone. */
+th, td { overflow-wrap: anywhere; }
+.topics { table-layout: fixed; }
+.topics th:nth-child(1) { width: 38%; }
+.topics th:nth-child(2) { width: 5.4em; }
 td:nth-child(2) { font-variant-numeric: tabular-nums; }
 
 
@@ -127,12 +137,18 @@ footer { margin-top: 40px; padding-top: 12px; border-top: 1px solid var(--line);
 .award[open] { padding-bottom: 16px; }
 .award summary { padding: 12px 0; }
 .award h3 { display: inline-block; vertical-align: top; width: calc(100% - 1.5em); color: var(--text); font-size: 1.05rem; margin: 0; }
-.award h3 .ml { display: block; font-size: 0.95rem; font-weight: 600; color: var(--muted); }
+.award h3 .t-ml { display: block; font-size: 0.95rem; font-weight: 600; color: var(--muted); }
 .award table { table-layout: fixed; }
 .award th { width: 34%; font-weight: 600; }
 .award th .muted { font-weight: 400; }
 .award th, .award td { overflow-wrap: anywhere; }
 h2[id] { scroll-margin-top: 12px; }
+.line { display: block; }
+.note { color: var(--muted); font-size: 0.9rem; }
+
+/* Language: both, unless one is chosen. Last, so that nothing above shows the hidden one again. */
+:root[data-lang="ml"] :is(h1, h2, .award h3) .t-ml { font-size: inherit; font-weight: inherit; color: inherit; margin: 0; }
+:root[data-lang="ml"] :is(.t-en, .not-ml), :root[data-lang="en"] .t-ml, :root:not([data-lang="ml"]) .only-ml { display: none; }
 </style>
     <!-- Google Tag Manager (GTM-NH3LJZW7). Google Analytics is set up inside the GTM container. -->
     <script>
@@ -169,93 +185,124 @@ h2[id] { scroll-margin-top: 12px; }
     <div class="page">
       <header class="top">
         <a class="brand" href="/psc/">Utharam <span>Kerala PSC</span></a>
-        <a href="/psc/#exam/prelims-10th">Practise by subject</a>
+        <div class="controls">
+          <div class="seg" role="group" aria-label="Language" data-key="psc.lang"><button type="button" value="both">Both</button><button type="button" value="ml">മലയാളം</button><button type="button" value="en">English</button></div>
+          <div class="seg" role="group" aria-label="Theme" data-key="psc.theme"><button type="button" value="auto" title="Follow system setting" aria-label="Follow system setting">Auto</button><button type="button" value="light" title="Light theme" aria-label="Light theme">☀</button><button type="button" value="dark" title="Dark theme" aria-label="Dark theme">☾</button></div>
+        </div>
+        <a href="/psc/#exam/prelims-10th"><span class="not-ml">Practise by subject</span><span class="ml only-ml" lang="ml">വിഷയം തിരിച്ച് പഠിക്കുക</span></a>
       </header>
+      <script>
+        (function () {
+          var groups = document.querySelectorAll(".seg"), first = { "psc.lang": "both", "psc.theme": "auto" };
+          function show() {
+            groups.forEach(function (g) {
+              var key = g.dataset.key, now = first[key];
+              try { now = JSON.parse(localStorage.getItem(key)) || now; } catch (e) {}
+              set(g, now);
+            });
+          }
+          function set(g, now) {
+            var name = g.dataset.key === "psc.lang" ? "data-lang" : "data-theme", root = document.documentElement;
+            if (now === first[g.dataset.key]) root.removeAttribute(name); else root.setAttribute(name, now);
+            g.querySelectorAll("button").forEach(function (b) { b.className = b.value === now ? "on" : ""; b.setAttribute("aria-pressed", b.value === now); });
+          }
+          groups.forEach(function (g) {
+            g.addEventListener("click", function (e) {
+              var b = e.target.closest("button");
+              if (!b) return;
+              try { localStorage.setItem(g.dataset.key, JSON.stringify(b.value)); } catch (e) {}
+              set(g, b.value);
+            });
+          });
+          show();
+          addEventListener("pageshow", show); // back from the app, where the choice may have changed
+        })();
+      </script>
       <main>
-        <h1>Kerala PSC 10th Prelims Previous Question Papers<span class="ml" lang="ml">കേരള പി.എസ്.സി പത്താം ക്ലാസ് പ്രിലിംസ് മുൻവർഷ ചോദ്യപേപ്പറുകൾ</span></h1>
-        <p>10th Level Common Preliminary Examination (LDC, LGS, Storeman etc.) papers set by Kerala PSC, with the official answers and an explanation for each question.</p>
-        <p class="ml" lang="ml">പത്താം ക്ലാസ് യോഗ്യതയുള്ള എൽ.ഡി.സി, ലാസ്റ്റ് ഗ്രേഡ്, സ്റ്റോർമാൻ തുടങ്ങിയ പൊതു പ്രാഥമിക പരീക്ഷകളുടെ ചോദ്യപേപ്പറുകൾ, ഉത്തരങ്ങളും വിശദീകരണങ്ങളും സഹിതം.</p>
-        <p class="muted">7 papers · 700 questions (25 cancelled by PSC)</p>
+        <h1><span class="t-en">Kerala PSC 10th Prelims Previous Question Papers</span> <span class="ml t-ml" lang="ml">കേരള പി.എസ്.സി പത്താം ക്ലാസ് പ്രിലിംസ് മുൻവർഷ ചോദ്യപേപ്പറുകൾ</span></h1>
+        <p class="t-en">10th Level Common Preliminary Examination (LDC, LGS, Storeman etc.) papers set by Kerala PSC, with the official answers and an explanation for each question.</p>
+        <p class="ml t-ml" lang="ml">പത്താം ക്ലാസ് യോഗ്യതയുള്ള എൽ.ഡി.സി, ലാസ്റ്റ് ഗ്രേഡ്, സ്റ്റോർമാൻ തുടങ്ങിയ പൊതു പ്രാഥമിക പരീക്ഷകളുടെ ചോദ്യപേപ്പറുകൾ, ഉത്തരങ്ങളും വിശദീകരണങ്ങളും സഹിതം.</p>
+        <p class="muted"><span class="not-ml">7 papers · 700 questions (25 cancelled by PSC)</span><span class="ml only-ml" lang="ml">7 ചോദ്യപേപ്പർ · 700 ചോദ്യങ്ങൾ (25 എണ്ണം പി.എസ്.സി. റദ്ദാക്കി)</span></p>
 
         <section class="mock">
           <div>
-            <h2>10th Prelims mock test</h2>
-            <p>100 marks · 75 minutes · ⅓ mark lost for each wrong answer</p>
-            <p class="muted">Questions from these papers, in this exam's usual subject mix. Free, no sign-up.</p>
+            <h2><span class="not-ml">10th Prelims mock test</span><span class="ml only-ml" lang="ml">പത്താം ക്ലാസ് പ്രിലിംസ്: മാതൃകാ പരീക്ഷ</span></h2>
+            <p><span class="not-ml">100 marks · 75 minutes · ⅓ mark lost for each wrong answer</span><span class="ml only-ml" lang="ml">100 മാർക്ക് · 75 മിനിറ്റ് · ഓരോ തെറ്റുത്തരത്തിനും ⅓ മാർക്ക് കുറയും</span></p>
+            <p class="muted"><span class="not-ml">Questions from these papers, in this exam's usual subject mix. Free, no sign-up.</span><span class="ml only-ml" lang="ml">ഈ ചോദ്യപേപ്പറുകളിൽനിന്നുള്ള ചോദ്യങ്ങൾ, ഈ പരീക്ഷയിലെ പതിവ് വിഷയക്രമത്തിൽ. സൗജന്യം.</span></p>
           </div>
-          <a class="button" href="/psc/#mock/prelims-10th">Start mock test</a>
+          <a class="button" href="/psc/#mock/prelims-10th"><span class="not-ml">Start mock test</span><span class="ml only-ml" lang="ml">പരീക്ഷ തുടങ്ങുക</span></a>
         </section>
 
         <nav class="jump" aria-label="On this page">
-          <a href="#papers">Papers</a> <a href="#topics">Topics</a> <a href="#samples">Sample questions</a>
+          <a href="#papers"><span class="not-ml">Papers</span><span class="ml only-ml" lang="ml">ചോദ്യപേപ്പറുകൾ</span></a> <a href="#topics"><span class="not-ml">Topics</span><span class="ml only-ml" lang="ml">വിഷയങ്ങൾ</span></a> <a href="#samples"><span class="not-ml">Sample questions</span><span class="ml only-ml" lang="ml">മാതൃകാ ചോദ്യങ്ങൾ</span></a>
         </nav>
 
-        <h2 id="papers">Question papers <span class="ml" lang="ml">ചോദ്യപേപ്പറുകൾ</span></h2>
+        <h2 id="papers"><span class="t-en">Question papers</span> <span class="ml t-ml" lang="ml">ചോദ്യപേപ്പറുകൾ</span></h2>
 
         <h3>2026</h3>
         <ul class="papers">
           <li>
             <a class="paper" href="/psc/#paper/080-2026-M">Last Grade Servants, Storeman, Lower Division Clerk etc. (Stage II)</a>
-            <div class="muted">22 August 2026 · 080/2026-M · 75 minutes</div>
-            <div class="links"><a href="https://www.keralapsc.gov.in/sites/default/files/2026-08/080-2026-M-A.pdf">PSC question paper</a> · <a href="https://www.keralapsc.gov.in/sites/default/files/2026-09/final_answer_key__malayalam.pdf">PSC answer key</a></div>
+            <div class="muted">22 August 2026 · 080/2026-M · 75 <span class="not-ml">minutes</span><span class="ml only-ml" lang="ml">മിനിറ്റ്</span></div>
+            <div class="links"><a href="https://www.keralapsc.gov.in/sites/default/files/2026-08/080-2026-M-A.pdf"><span class="not-ml">PSC question paper</span><span class="ml only-ml" lang="ml">പി.എസ്.സി. ചോദ്യപേപ്പർ</span></a> · <a href="https://www.keralapsc.gov.in/sites/default/files/2026-09/final_answer_key__malayalam.pdf"><span class="not-ml">PSC answer key</span><span class="ml only-ml" lang="ml">പി.എസ്.സി. ഉത്തരസൂചിക</span></a></div>
           </li>
           <li>
             <a class="paper" href="/psc/#paper/073-2026-M">Last Grade Servants, Storeman, Lower Division Clerk etc.</a>
-            <div class="muted">1 August 2026 · 073/2026-M · 75 minutes</div>
-            <div class="links"><a href="https://www.keralapsc.gov.in/sites/default/files/2026-08/73-26-M%20%28A%29.pdf">PSC question paper</a> · <a href="https://www.keralapsc.gov.in/sites/default/files/2026-09/final_answer_key_lgs_m__.pdf">PSC answer key</a></div>
+            <div class="muted">1 August 2026 · 073/2026-M · 75 <span class="not-ml">minutes</span><span class="ml only-ml" lang="ml">മിനിറ്റ്</span></div>
+            <div class="links"><a href="https://www.keralapsc.gov.in/sites/default/files/2026-08/73-26-M%20%28A%29.pdf"><span class="not-ml">PSC question paper</span><span class="ml only-ml" lang="ml">പി.എസ്.സി. ചോദ്യപേപ്പർ</span></a> · <a href="https://www.keralapsc.gov.in/sites/default/files/2026-09/final_answer_key_lgs_m__.pdf"><span class="not-ml">PSC answer key</span><span class="ml only-ml" lang="ml">പി.എസ്.സി. ഉത്തരസൂചിക</span></a></div>
           </li>
           <li>
             <a class="paper" href="/psc/#paper/072-2026-M">Last Grade Servants, Storeman, Lower Division Clerk etc.</a>
-            <div class="muted">1 August 2026 · 072/2026-M · 75 minutes</div>
-            <div class="links"><a href="https://www.keralapsc.gov.in/sites/default/files/2026-08/072-20206-A.pdf">PSC question paper</a> · <a href="https://www.keralapsc.gov.in/sites/default/files/2026-09/finalkey-72-26.pdf">PSC answer key</a></div>
+            <div class="muted">1 August 2026 · 072/2026-M · 75 <span class="not-ml">minutes</span><span class="ml only-ml" lang="ml">മിനിറ്റ്</span></div>
+            <div class="links"><a href="https://www.keralapsc.gov.in/sites/default/files/2026-08/072-20206-A.pdf"><span class="not-ml">PSC question paper</span><span class="ml only-ml" lang="ml">പി.എസ്.സി. ചോദ്യപേപ്പർ</span></a> · <a href="https://www.keralapsc.gov.in/sites/default/files/2026-09/finalkey-72-26.pdf"><span class="not-ml">PSC answer key</span><span class="ml only-ml" lang="ml">പി.എസ്.സി. ഉത്തരസൂചിക</span></a></div>
           </li>
           <li>
             <a class="paper" href="/psc/#paper/066-2026-M">Last Grade Servants, Storeman, Lower Division Clerk etc.</a>
-            <div class="muted">18 July 2026 · 066/2026-M · 75 minutes</div>
-            <div class="links"><a href="https://www.keralapsc.gov.in/sites/default/files/2026-07/66-26-M%20%28A%29.pdf">PSC question paper</a> · <a href="https://www.keralapsc.gov.in/sites/default/files/2026-08/fkey-66-26.pdf">PSC answer key</a></div>
+            <div class="muted">18 July 2026 · 066/2026-M · 75 <span class="not-ml">minutes</span><span class="ml only-ml" lang="ml">മിനിറ്റ്</span></div>
+            <div class="links"><a href="https://www.keralapsc.gov.in/sites/default/files/2026-07/66-26-M%20%28A%29.pdf"><span class="not-ml">PSC question paper</span><span class="ml only-ml" lang="ml">പി.എസ്.സി. ചോദ്യപേപ്പർ</span></a> · <a href="https://www.keralapsc.gov.in/sites/default/files/2026-08/fkey-66-26.pdf"><span class="not-ml">PSC answer key</span><span class="ml only-ml" lang="ml">പി.എസ്.സി. ഉത്തരസൂചിക</span></a></div>
           </li>
         </ul>
         <h3>2025</h3>
         <ul class="papers">
           <li>
             <a class="paper" href="/psc/#paper/017-2025-M">10th Level Common Preliminary Examination</a>
-            <div class="muted">8 February 2025 · 017/2025-M · 75 minutes</div>
-            <div class="links"><a href="https://www.keralapsc.gov.in/sites/default/files/2025-02/017-2025-M-A.pdf">PSC question paper</a> · <a href="https://www.keralapsc.gov.in/sites/default/files/2025-02/10th_level_common_preliminary_examination____store_keep-2.pdf">PSC answer key</a></div>
+            <div class="muted">8 February 2025 · 017/2025-M · 75 <span class="not-ml">minutes</span><span class="ml only-ml" lang="ml">മിനിറ്റ്</span></div>
+            <div class="links"><a href="https://www.keralapsc.gov.in/sites/default/files/2025-02/017-2025-M-A.pdf"><span class="not-ml">PSC question paper</span><span class="ml only-ml" lang="ml">പി.എസ്.സി. ചോദ്യപേപ്പർ</span></a> · <a href="https://www.keralapsc.gov.in/sites/default/files/2025-02/10th_level_common_preliminary_examination____store_keep-2.pdf"><span class="not-ml">PSC answer key</span><span class="ml only-ml" lang="ml">പി.എസ്.സി. ഉത്തരസൂചിക</span></a></div>
           </li>
           <li>
             <a class="paper" href="/psc/#paper/011-2025-M">10th Level Common Preliminary Examination</a>
-            <div class="muted">25 January 2025 · 011/2025-M · 75 minutes</div>
-            <div class="links"><a href="https://www.keralapsc.gov.in/sites/default/files/2025-01/11-2025_A.pdf">PSC question paper</a> · <a href="https://www.keralapsc.gov.in/sites/default/files/2025-02/final_anser_key_stor_keeper-2_0.pdf">PSC answer key</a></div>
+            <div class="muted">25 January 2025 · 011/2025-M · 75 <span class="not-ml">minutes</span><span class="ml only-ml" lang="ml">മിനിറ്റ്</span></div>
+            <div class="links"><a href="https://www.keralapsc.gov.in/sites/default/files/2025-01/11-2025_A.pdf"><span class="not-ml">PSC question paper</span><span class="ml only-ml" lang="ml">പി.എസ്.സി. ചോദ്യപേപ്പർ</span></a> · <a href="https://www.keralapsc.gov.in/sites/default/files/2025-02/final_anser_key_stor_keeper-2_0.pdf"><span class="not-ml">PSC answer key</span><span class="ml only-ml" lang="ml">പി.എസ്.സി. ഉത്തരസൂചിക</span></a></div>
           </li>
           <li>
             <a class="paper" href="/psc/#paper/005-2025-M">10th Level Common Preliminary Examination (Stage II)</a>
-            <div class="muted">11 January 2025 · 005/2025-M · 75 minutes</div>
-            <div class="links"><a href="https://www.keralapsc.gov.in/sites/default/files/2025-01/05-25%20%28A%29.pdf">PSC question paper</a> · <a href="https://www.keralapsc.gov.in/sites/default/files/2025-02/finalkeyforomr05_25.pdf">PSC answer key</a></div>
+            <div class="muted">11 January 2025 · 005/2025-M · 75 <span class="not-ml">minutes</span><span class="ml only-ml" lang="ml">മിനിറ്റ്</span></div>
+            <div class="links"><a href="https://www.keralapsc.gov.in/sites/default/files/2025-01/05-25%20%28A%29.pdf"><span class="not-ml">PSC question paper</span><span class="ml only-ml" lang="ml">പി.എസ്.സി. ചോദ്യപേപ്പർ</span></a> · <a href="https://www.keralapsc.gov.in/sites/default/files/2025-02/finalkeyforomr05_25.pdf"><span class="not-ml">PSC answer key</span><span class="ml only-ml" lang="ml">പി.എസ്.സി. ഉത്തരസൂചിക</span></a></div>
           </li>
         </ul>
 
-        <h2 id="topics">What is asked most <span class="ml" lang="ml">കൂടുതൽ ചോദിക്കുന്ന വിഷയങ്ങൾ</span></h2>
-        <p class="muted">Marks in a typical paper, counted from the 7 papers above. Tap a subject or topic to practise it.</p>
-        <table>
-          <thead><tr><th scope="col">Subject</th><th scope="col">Marks</th><th scope="col">Common topics</th></tr></thead>
+        <h2 id="topics"><span class="t-en">What is asked most</span> <span class="ml t-ml" lang="ml">കൂടുതൽ ചോദിക്കുന്ന വിഷയങ്ങൾ</span></h2>
+        <p class="muted"><span class="not-ml">Marks in a typical paper, counted from the 7 papers above. Tap a subject or topic to practise it.</span><span class="ml only-ml" lang="ml">ഒരു ചോദ്യപേപ്പറിൽ സാധാരണ വരുന്ന മാർക്ക്, മുകളിലെ 7 ചോദ്യപേപ്പറുകളിൽനിന്ന് കണക്കാക്കിയത്. പരിശീലിക്കാൻ വിഷയത്തിൽ തൊടുക.</span></p>
+        <table class="topics">
+          <thead><tr><th scope="col"><span class="not-ml">Subject</span><span class="ml only-ml" lang="ml">വിഷയം</span></th><th scope="col"><span class="not-ml">Marks</span><span class="ml only-ml" lang="ml">മാർക്ക്</span></th><th scope="col"><span class="not-ml">Common topics</span><span class="ml only-ml" lang="ml">പ്രധാന ഭാഗങ്ങൾ</span></th></tr></thead>
           <tbody>
-            <tr><th scope="row"><a href="/psc/#topic/prelims-10th/History">History</a></th><td>25</td><td><a href="/psc/#topic/prelims-10th/History/Kerala%3A%20Social%20Reform%20%26%20Renaissance">Kerala: Social Reform &amp; Renaissance</a>, <a href="/psc/#topic/prelims-10th/History/Kerala%3A%20National%20Movement%20%26%20Revolts">Kerala: National Movement &amp; Revolts</a>, <a href="/psc/#topic/prelims-10th/History/India%20after%20Independence">India after Independence</a></td></tr>
-            <tr><th scope="row"><a href="/psc/#topic/prelims-10th/Geography">Geography</a></th><td>15</td><td><a href="/psc/#topic/prelims-10th/Geography/Mountains%2C%20Plains%20%26%20Borders">Mountains, Plains &amp; Borders</a>, <a href="/psc/#topic/prelims-10th/Geography/Kerala%3A%20Rivers%2C%20Lakes%20%26%20Dams">Kerala: Rivers, Lakes &amp; Dams</a>, <a href="/psc/#topic/prelims-10th/Geography/Kerala%3A%20Farming%2C%20Industry%2C%20Energy%20%26%20Transport">Kerala: Farming, Industry, Energy &amp; Transport</a></td></tr>
-            <tr><th scope="row"><a href="/psc/#topic/prelims-10th/Arithmetic">Arithmetic</a></th><td>13</td><td><a href="/psc/#topic/prelims-10th/Arithmetic/Fractions%20%26%20Decimals">Fractions &amp; Decimals</a>, <a href="/psc/#topic/prelims-10th/Arithmetic/Numbers%20%26%20Basic%20Operations">Numbers &amp; Basic Operations</a>, <a href="/psc/#topic/prelims-10th/Arithmetic/Squares%20%26%20Square%20Roots">Squares &amp; Square Roots</a></td></tr>
-            <tr><th scope="row"><a href="/psc/#topic/prelims-10th/Biology%20%26%20Public%20Health">Biology &amp; Public Health</a></th><td>8</td><td><a href="/psc/#topic/prelims-10th/Biology%20%26%20Public%20Health/Human%20Body">Human Body</a>, <a href="/psc/#topic/prelims-10th/Biology%20%26%20Public%20Health/Environment">Environment</a>, <a href="/psc/#topic/prelims-10th/Biology%20%26%20Public%20Health/Diseases">Diseases</a></td></tr>
-            <tr><th scope="row"><a href="/psc/#topic/prelims-10th/Mental%20Ability">Mental Ability</a></th><td>7</td><td><a href="/psc/#topic/prelims-10th/Mental%20Ability/Series">Series</a>, <a href="/psc/#topic/prelims-10th/Mental%20Ability/Ranking%20%26%20Position">Ranking &amp; Position</a>, <a href="/psc/#topic/prelims-10th/Mental%20Ability/Analogy">Analogy</a></td></tr>
-            <tr><th scope="row"><a href="/psc/#topic/prelims-10th/Indian%20Constitution">Indian Constitution</a></th><td>6</td><td><a href="/psc/#topic/prelims-10th/Indian%20Constitution/National%20Symbols">National Symbols</a>, <a href="/psc/#topic/prelims-10th/Indian%20Constitution/Fundamental%20Rights%20%26%20Writs">Fundamental Rights &amp; Writs</a>, <a href="/psc/#topic/prelims-10th/Indian%20Constitution/Sources%2C%20Parts%20%26%20Schedules">Sources, Parts &amp; Schedules</a></td></tr>
-            <tr><th scope="row"><a href="/psc/#topic/prelims-10th/Physics">Physics</a></th><td>6</td><td><a href="/psc/#topic/prelims-10th/Physics/Work%2C%20Energy%20%26%20Power">Work, Energy &amp; Power</a>, <a href="/psc/#topic/prelims-10th/Physics/Sound%20%26%20Waves">Sound &amp; Waves</a>, <a href="/psc/#topic/prelims-10th/Physics/Units%20%26%20Measurement">Units &amp; Measurement</a></td></tr>
-            <tr><th scope="row"><a href="/psc/#topic/prelims-10th/Current%20Affairs">Current Affairs</a></th><td>5</td><td><a href="/psc/#topic/prelims-10th/Current%20Affairs/Kerala">Kerala</a>, <a href="/psc/#topic/prelims-10th/Current%20Affairs/Economy%2C%20Schemes%20%26%20Reports">Economy, Schemes &amp; Reports</a>, <a href="/psc/#topic/prelims-10th/Current%20Affairs/World%20%26%20Summits">World &amp; Summits</a></td></tr>
-            <tr><th scope="row"><a href="/psc/#topic/prelims-10th/Kerala%3A%20Governance%20%26%20Welfare">Kerala: Governance &amp; Welfare</a></th><td>4</td><td><a href="/psc/#topic/prelims-10th/Kerala%3A%20Governance%20%26%20Welfare/Welfare%20Schemes%20%26%20Social%20Security">Welfare Schemes &amp; Social Security</a>, <a href="/psc/#topic/prelims-10th/Kerala%3A%20Governance%20%26%20Welfare/Civil%20Service%20%26%20Government">Civil Service &amp; Government</a>, <a href="/psc/#topic/prelims-10th/Kerala%3A%20Governance%20%26%20Welfare/Kerala%20Basics%20%26%20Firsts">Kerala Basics &amp; Firsts</a></td></tr>
-            <tr><th scope="row"><a href="/psc/#topic/prelims-10th/Chemistry">Chemistry</a></th><td>4</td><td><a href="/psc/#topic/prelims-10th/Chemistry/Atoms%20%26%20Molecules">Atoms &amp; Molecules</a>, <a href="/psc/#topic/prelims-10th/Chemistry/Metals%2C%20Ores%20%26%20Alloys">Metals, Ores &amp; Alloys</a>, <a href="/psc/#topic/prelims-10th/Chemistry/Elements%20%26%20Periodic%20Table">Elements &amp; Periodic Table</a></td></tr>
-            <tr><th scope="row"><a href="/psc/#topic/prelims-10th/Arts%2C%20Sports%2C%20Literature%20%26%20Culture">Arts, Sports, Literature &amp; Culture</a></th><td>3</td><td><a href="/psc/#topic/prelims-10th/Arts%2C%20Sports%2C%20Literature%20%26%20Culture/Sports%20Awards%2C%20Players%20%26%20Terms">Sports Awards, Players &amp; Terms</a>, <a href="/psc/#topic/prelims-10th/Arts%2C%20Sports%2C%20Literature%20%26%20Culture/Other%20Games%20%26%20Events">Other Games &amp; Events</a></td></tr>
-            <tr><th scope="row"><a href="/psc/#topic/prelims-10th/Economy">Economy</a></th><td>2</td><td><a href="/psc/#topic/prelims-10th/Economy/Planning%20%26%20Five%20Year%20Plans">Planning &amp; Five Year Plans</a>, <a href="/psc/#topic/prelims-10th/Economy/Industry%2C%20Minerals%20%26%20Trade">Industry, Minerals &amp; Trade</a></td></tr>
-            <tr><th scope="row"><a href="/psc/#topic/prelims-10th/Important%20Laws">Important Laws</a></th><td>2</td><td><a href="/psc/#topic/prelims-10th/Important%20Laws/Right%20to%20Information">Right to Information</a>, <a href="/psc/#topic/prelims-10th/Important%20Laws/Human%20Rights">Human Rights</a></td></tr>
+            <tr><th scope="row"><a href="/psc/#topic/prelims-10th/History"><span class="not-ml">History</span><span class="ml only-ml" lang="ml">ചരിത്രം</span></a></th><td>25</td><td><a href="/psc/#topic/prelims-10th/History/Kerala%3A%20Social%20Reform%20%26%20Renaissance"><span class="not-ml">Kerala: Social Reform &amp; Renaissance</span><span class="ml only-ml" lang="ml">കേരളം: സാമൂഹിക പരിഷ്കരണവും നവോത്ഥാനവും</span></a>, <a href="/psc/#topic/prelims-10th/History/Kerala%3A%20National%20Movement%20%26%20Revolts"><span class="not-ml">Kerala: National Movement &amp; Revolts</span><span class="ml only-ml" lang="ml">കേരളം: ദേശീയപ്രസ്ഥാനവും കലാപങ്ങളും</span></a>, <a href="/psc/#topic/prelims-10th/History/India%20after%20Independence"><span class="not-ml">India after Independence</span><span class="ml only-ml" lang="ml">സ്വാതന്ത്ര്യാനന്തര ഇന്ത്യ</span></a></td></tr>
+            <tr><th scope="row"><a href="/psc/#topic/prelims-10th/Geography"><span class="not-ml">Geography</span><span class="ml only-ml" lang="ml">ഭൂമിശാസ്ത്രം</span></a></th><td>15</td><td><a href="/psc/#topic/prelims-10th/Geography/Mountains%2C%20Plains%20%26%20Borders"><span class="not-ml">Mountains, Plains &amp; Borders</span><span class="ml only-ml" lang="ml">പർവതങ്ങൾ, സമതലങ്ങൾ, അതിർത്തികൾ</span></a>, <a href="/psc/#topic/prelims-10th/Geography/Kerala%3A%20Rivers%2C%20Lakes%20%26%20Dams"><span class="not-ml">Kerala: Rivers, Lakes &amp; Dams</span><span class="ml only-ml" lang="ml">കേരളം: നദികൾ, കായലുകൾ, അണക്കെട്ടുകൾ</span></a>, <a href="/psc/#topic/prelims-10th/Geography/Kerala%3A%20Farming%2C%20Industry%2C%20Energy%20%26%20Transport"><span class="not-ml">Kerala: Farming, Industry, Energy &amp; Transport</span><span class="ml only-ml" lang="ml">കേരളം: കൃഷി, വ്യവസായം, ഊർജം, ഗതാഗതം</span></a></td></tr>
+            <tr><th scope="row"><a href="/psc/#topic/prelims-10th/Arithmetic"><span class="not-ml">Arithmetic</span><span class="ml only-ml" lang="ml">ലഘുഗണിതം</span></a></th><td>13</td><td><a href="/psc/#topic/prelims-10th/Arithmetic/Fractions%20%26%20Decimals"><span class="not-ml">Fractions &amp; Decimals</span><span class="ml only-ml" lang="ml">ഭിന്നസംഖ്യകളും ദശാംശ സംഖ്യകളും</span></a>, <a href="/psc/#topic/prelims-10th/Arithmetic/Numbers%20%26%20Basic%20Operations"><span class="not-ml">Numbers &amp; Basic Operations</span><span class="ml only-ml" lang="ml">സംഖ്യകളും അടിസ്ഥാന ക്രിയകളും</span></a>, <a href="/psc/#topic/prelims-10th/Arithmetic/Squares%20%26%20Square%20Roots"><span class="not-ml">Squares &amp; Square Roots</span><span class="ml only-ml" lang="ml">വർഗവും വർഗമൂലവും</span></a></td></tr>
+            <tr><th scope="row"><a href="/psc/#topic/prelims-10th/Biology%20%26%20Public%20Health"><span class="not-ml">Biology &amp; Public Health</span><span class="ml only-ml" lang="ml">ജീവശാസ്ത്രവും പൊതുജനാരോഗ്യവും</span></a></th><td>8</td><td><a href="/psc/#topic/prelims-10th/Biology%20%26%20Public%20Health/Human%20Body"><span class="not-ml">Human Body</span><span class="ml only-ml" lang="ml">മനുഷ്യശരീരം</span></a>, <a href="/psc/#topic/prelims-10th/Biology%20%26%20Public%20Health/Environment"><span class="not-ml">Environment</span><span class="ml only-ml" lang="ml">പരിസ്ഥിതിയും പരിസ്ഥിതി പ്രശ്നങ്ങളും</span></a>, <a href="/psc/#topic/prelims-10th/Biology%20%26%20Public%20Health/Diseases"><span class="not-ml">Diseases</span><span class="ml only-ml" lang="ml">രോഗങ്ങളും രോഗകാരികളും</span></a></td></tr>
+            <tr><th scope="row"><a href="/psc/#topic/prelims-10th/Mental%20Ability"><span class="not-ml">Mental Ability</span><span class="ml only-ml" lang="ml">മാനസികശേഷി</span></a></th><td>7</td><td><a href="/psc/#topic/prelims-10th/Mental%20Ability/Series"><span class="not-ml">Series</span><span class="ml only-ml" lang="ml">ശ്രേണികൾ</span></a>, <a href="/psc/#topic/prelims-10th/Mental%20Ability/Ranking%20%26%20Position"><span class="not-ml">Ranking &amp; Position</span><span class="ml only-ml" lang="ml">സ്ഥാനനിർണയം</span></a>, <a href="/psc/#topic/prelims-10th/Mental%20Ability/Analogy"><span class="not-ml">Analogy</span><span class="ml only-ml" lang="ml">സമാന ബന്ധങ്ങൾ</span></a></td></tr>
+            <tr><th scope="row"><a href="/psc/#topic/prelims-10th/Indian%20Constitution"><span class="not-ml">Indian Constitution</span><span class="ml only-ml" lang="ml">ഇന്ത്യൻ ഭരണഘടന</span></a></th><td>6</td><td><a href="/psc/#topic/prelims-10th/Indian%20Constitution/National%20Symbols"><span class="not-ml">National Symbols</span><span class="ml only-ml" lang="ml">ദേശീയ ചിഹ്നങ്ങൾ</span></a>, <a href="/psc/#topic/prelims-10th/Indian%20Constitution/Fundamental%20Rights%20%26%20Writs"><span class="not-ml">Fundamental Rights &amp; Writs</span><span class="ml only-ml" lang="ml">മൗലികാവകാശങ്ങളും റിട്ടുകളും</span></a>, <a href="/psc/#topic/prelims-10th/Indian%20Constitution/Sources%2C%20Parts%20%26%20Schedules"><span class="not-ml">Sources, Parts &amp; Schedules</span><span class="ml only-ml" lang="ml">ഉറവിടങ്ങൾ, ഭാഗങ്ങൾ, പട്ടികകൾ</span></a></td></tr>
+            <tr><th scope="row"><a href="/psc/#topic/prelims-10th/Physics"><span class="not-ml">Physics</span><span class="ml only-ml" lang="ml">ഭൗതികശാസ്ത്രം</span></a></th><td>6</td><td><a href="/psc/#topic/prelims-10th/Physics/Work%2C%20Energy%20%26%20Power"><span class="not-ml">Work, Energy &amp; Power</span><span class="ml only-ml" lang="ml">പ്രവൃത്തി, ഊർജം, പവർ</span></a>, <a href="/psc/#topic/prelims-10th/Physics/Sound%20%26%20Waves"><span class="not-ml">Sound &amp; Waves</span><span class="ml only-ml" lang="ml">ശബ്ദവും തരംഗങ്ങളും</span></a>, <a href="/psc/#topic/prelims-10th/Physics/Units%20%26%20Measurement"><span class="not-ml">Units &amp; Measurement</span><span class="ml only-ml" lang="ml">യൂണിറ്റുകളും അളവുകളും</span></a></td></tr>
+            <tr><th scope="row"><a href="/psc/#topic/prelims-10th/Current%20Affairs"><span class="not-ml">Current Affairs</span><span class="ml only-ml" lang="ml">ആനുകാലിക വിഷയങ്ങൾ</span></a></th><td>5</td><td><a href="/psc/#topic/prelims-10th/Current%20Affairs/Kerala"><span class="not-ml">Kerala</span><span class="ml only-ml" lang="ml">കേരളം</span></a>, <a href="/psc/#topic/prelims-10th/Current%20Affairs/Economy%2C%20Schemes%20%26%20Reports"><span class="not-ml">Economy, Schemes &amp; Reports</span><span class="ml only-ml" lang="ml">സമ്പദ്‌വ്യവസ്ഥ, പദ്ധതികൾ, റിപ്പോർട്ടുകൾ</span></a>, <a href="/psc/#topic/prelims-10th/Current%20Affairs/World%20%26%20Summits"><span class="not-ml">World &amp; Summits</span><span class="ml only-ml" lang="ml">ലോകവും ഉച്ചകോടികളും</span></a></td></tr>
+            <tr><th scope="row"><a href="/psc/#topic/prelims-10th/Kerala%3A%20Governance%20%26%20Welfare"><span class="not-ml">Kerala: Governance &amp; Welfare</span><span class="ml only-ml" lang="ml">കേരളം: ഭരണവും ഭരണസംവിധാനങ്ങളും</span></a></th><td>4</td><td><a href="/psc/#topic/prelims-10th/Kerala%3A%20Governance%20%26%20Welfare/Welfare%20Schemes%20%26%20Social%20Security"><span class="not-ml">Welfare Schemes &amp; Social Security</span><span class="ml only-ml" lang="ml">ക്ഷേമപദ്ധതികളും സാമൂഹിക സുരക്ഷയും</span></a>, <a href="/psc/#topic/prelims-10th/Kerala%3A%20Governance%20%26%20Welfare/Civil%20Service%20%26%20Government"><span class="not-ml">Civil Service &amp; Government</span><span class="ml only-ml" lang="ml">സിവിൽ സർവീസും സർക്കാരും</span></a>, <a href="/psc/#topic/prelims-10th/Kerala%3A%20Governance%20%26%20Welfare/Kerala%20Basics%20%26%20Firsts"><span class="not-ml">Kerala Basics &amp; Firsts</span><span class="ml only-ml" lang="ml">കേരളം: അടിസ്ഥാന വിവരങ്ങളും ആദ്യത്തേതും</span></a></td></tr>
+            <tr><th scope="row"><a href="/psc/#topic/prelims-10th/Chemistry"><span class="not-ml">Chemistry</span><span class="ml only-ml" lang="ml">രസതന്ത്രം</span></a></th><td>4</td><td><a href="/psc/#topic/prelims-10th/Chemistry/Atoms%20%26%20Molecules"><span class="not-ml">Atoms &amp; Molecules</span><span class="ml only-ml" lang="ml">ആറ്റവും തന്മാത്രയും</span></a>, <a href="/psc/#topic/prelims-10th/Chemistry/Metals%2C%20Ores%20%26%20Alloys"><span class="not-ml">Metals, Ores &amp; Alloys</span><span class="ml only-ml" lang="ml">ലോഹങ്ങൾ, അയിരുകൾ, ലോഹസങ്കരങ്ങൾ</span></a>, <a href="/psc/#topic/prelims-10th/Chemistry/Elements%20%26%20Periodic%20Table"><span class="not-ml">Elements &amp; Periodic Table</span><span class="ml only-ml" lang="ml">മൂലകങ്ങളും ആവർത്തനപ്പട്ടികയും</span></a></td></tr>
+            <tr><th scope="row"><a href="/psc/#topic/prelims-10th/Arts%2C%20Sports%2C%20Literature%20%26%20Culture"><span class="not-ml">Arts, Sports, Literature &amp; Culture</span><span class="ml only-ml" lang="ml">കല, കായികം, സാഹിത്യം, സംസ്കാരം</span></a></th><td>3</td><td><a href="/psc/#topic/prelims-10th/Arts%2C%20Sports%2C%20Literature%20%26%20Culture/Sports%20Awards%2C%20Players%20%26%20Terms"><span class="not-ml">Sports Awards, Players &amp; Terms</span><span class="ml only-ml" lang="ml">കായിക അവാർഡുകൾ, താരങ്ങൾ, പദങ്ങൾ</span></a>, <a href="/psc/#topic/prelims-10th/Arts%2C%20Sports%2C%20Literature%20%26%20Culture/Other%20Games%20%26%20Events"><span class="not-ml">Other Games &amp; Events</span><span class="ml only-ml" lang="ml">മറ്റ് കളികളും ഗെയിംസുകളും</span></a></td></tr>
+            <tr><th scope="row"><a href="/psc/#topic/prelims-10th/Economy"><span class="not-ml">Economy</span><span class="ml only-ml" lang="ml">ധനതത്വശാസ്ത്രം</span></a></th><td>2</td><td><a href="/psc/#topic/prelims-10th/Economy/Planning%20%26%20Five%20Year%20Plans"><span class="not-ml">Planning &amp; Five Year Plans</span><span class="ml only-ml" lang="ml">ആസൂത്രണവും പഞ്ചവത്സര പദ്ധതികളും</span></a>, <a href="/psc/#topic/prelims-10th/Economy/Industry%2C%20Minerals%20%26%20Trade"><span class="not-ml">Industry, Minerals &amp; Trade</span><span class="ml only-ml" lang="ml">വ്യവസായം, ധാതുക്കൾ, വ്യാപാരം</span></a></td></tr>
+            <tr><th scope="row"><a href="/psc/#topic/prelims-10th/Important%20Laws"><span class="not-ml">Important Laws</span><span class="ml only-ml" lang="ml">സുപ്രധാന നിയമങ്ങൾ</span></a></th><td>2</td><td><a href="/psc/#topic/prelims-10th/Important%20Laws/Right%20to%20Information"><span class="not-ml">Right to Information</span><span class="ml only-ml" lang="ml">വിവരാവകാശ നിയമം</span></a>, <a href="/psc/#topic/prelims-10th/Important%20Laws/Human%20Rights"><span class="not-ml">Human Rights</span><span class="ml only-ml" lang="ml">മനുഷ്യാവകാശം</span></a></td></tr>
           </tbody>
         </table>
 
-        <h2 id="samples">Sample questions <span class="ml" lang="ml">മാതൃകാ ചോദ്യങ്ങൾ</span></h2>
+        <h2 id="samples"><span class="t-en">Sample questions</span> <span class="ml t-ml" lang="ml">മാതൃകാ ചോദ്യങ്ങൾ</span></h2>
         <ol class="samples">
           <li>
             <p class="q" lang="ml">സാധുജന പരിപാലന സംഘത്തിന്റെ സ്ഥാപകൻ ആര് ?</p>
@@ -266,18 +313,18 @@ h2[id] { scroll-margin-top: 12px; }
               <li><b>D</b> <span lang="ml">കെ. കേളപ്പൻ</span></li>
             </ul>
             <details>
-              <summary>Show answer</summary>
-              <p><b>Answer: C</b> <span lang="ml">അയ്യങ്കാളി</span></p>
-              <p class="ml" lang="ml">1907-ൽ അയ്യങ്കാളിയാണ് സാധുജന പരിപാലന സംഘം സ്ഥാപിച്ചത്; അധഃസ്ഥിത വിഭാഗങ്ങളുടെ അവകാശങ്ങൾക്കായി.</p>
-              <p>Ayyankali founded the Sadhu Jana Paripalana Sangham in 1907 to fight for the rights of the depressed classes.</p>
-              <h4>Also remember <span class="ml" lang="ml">ഇതും ഓർക്കുക</span></h4>
+              <summary><span class="not-ml">Show answer</span><span class="ml only-ml" lang="ml">ഉത്തരം കാണുക</span></summary>
+              <p><b><span class="not-ml">Answer</span><span class="ml only-ml" lang="ml">ഉത്തരം</span>: C</b> <span lang="ml">അയ്യങ്കാളി</span></p>
+              <p class="ml t-ml" lang="ml">1907-ൽ അയ്യങ്കാളിയാണ് സാധുജന പരിപാലന സംഘം സ്ഥാപിച്ചത്; അധഃസ്ഥിത വിഭാഗങ്ങളുടെ അവകാശങ്ങൾക്കായി.</p>
+              <p class="t-en">Ayyankali founded the Sadhu Jana Paripalana Sangham in 1907 to fight for the rights of the depressed classes.</p>
+              <h4><span class="t-en">Also remember</span> <span class="ml t-ml" lang="ml">ഇതും ഓർക്കുക</span></h4>
               <ul class="facts">
-                <li><span class="ml" lang="ml">വൈകുണ്ഠ സ്വാമികൾ സ്ഥാപിച്ചത് സമത്വ സമാജം (1836).</span><br />Vaikunda Swamikal founded the Samatva Samajam (1836).</li>
-                <li><span class="ml" lang="ml">ടി.കെ. മാധവൻ: വൈക്കം സത്യാഗ്രഹത്തിന്റെ (1924-25) പ്രധാന സംഘാടകൻ.</span><br />T.K. Madhavan: a leading organiser of the Vaikom Satyagraha (1924-25).</li>
-                <li><span class="ml" lang="ml">കെ. കേളപ്പൻ: ഗുരുവായൂർ സത്യാഗ്രഹത്തിന്റെ (1931-32) നേതാവ്; 'കേരള ഗാന്ധി'.</span><br />K. Kelappan: led the Guruvayur Satyagraha (1931-32); called 'Kerala Gandhi'.</li>
+                <li><span class="ml t-ml line" lang="ml">വൈകുണ്ഠ സ്വാമികൾ സ്ഥാപിച്ചത് സമത്വ സമാജം (1836).</span><span class="t-en line">Vaikunda Swamikal founded the Samatva Samajam (1836).</span></li>
+                <li><span class="ml t-ml line" lang="ml">ടി.കെ. മാധവൻ: വൈക്കം സത്യാഗ്രഹത്തിന്റെ (1924-25) പ്രധാന സംഘാടകൻ.</span><span class="t-en line">T.K. Madhavan: a leading organiser of the Vaikom Satyagraha (1924-25).</span></li>
+                <li><span class="ml t-ml line" lang="ml">കെ. കേളപ്പൻ: ഗുരുവായൂർ സത്യാഗ്രഹത്തിന്റെ (1931-32) നേതാവ്; 'കേരള ഗാന്ധി'.</span><span class="t-en line">K. Kelappan: led the Guruvayur Satyagraha (1931-32); called 'Kerala Gandhi'.</span></li>
               </ul>
             </details>
-            <p class="muted">Paper 066/2026-M, question 51 · <a href="/psc/#q/066-2026-M-A-051">Practise this question</a></p>
+            <p class="muted"><span class="not-ml">Paper</span><span class="ml only-ml" lang="ml">ചോദ്യപേപ്പർ</span> 066/2026-M, <span class="not-ml">question</span><span class="ml only-ml" lang="ml">ചോദ്യം</span> 51 · <a href="/psc/#q/066-2026-M-A-051"><span class="not-ml">Practise this question</span><span class="ml only-ml" lang="ml">ഈ ചോദ്യം പരിശീലിക്കുക</span></a></p>
           </li>
           <li>
             <p class="q" lang="ml">കൃഷ്ണാനദി ഡെൽറ്റ മുതൽ കന്യാകുമാരി വരെ നീളുന്ന തീരസമതലഭാഗം ഏതാണ് ?</p>
@@ -288,18 +335,18 @@ h2[id] { scroll-margin-top: 12px; }
               <li><b>D</b> <span lang="ml">ഡക്കാൻ പീഠഭൂമി</span></li>
             </ul>
             <details>
-              <summary>Show answer</summary>
-              <p><b>Answer: A</b> <span lang="ml">കോറമാന്റൽ തീരം</span></p>
-              <p class="ml" lang="ml">കിഴക്കൻ തീരസമതലത്തിന്റെ തെക്കൻ ഭാഗം, കൃഷ്ണാ ഡെൽറ്റ മുതൽ കന്യാകുമാരി വരെ, കോറമാന്റൽ തീരം എന്നറിയപ്പെടുന്നു.</p>
-              <p>The southern part of the East Coastal Plain, from the Krishna delta to Kanyakumari, is the Coromandel Coast.</p>
-              <h4>Also remember <span class="ml" lang="ml">ഇതും ഓർക്കുക</span></h4>
+              <summary><span class="not-ml">Show answer</span><span class="ml only-ml" lang="ml">ഉത്തരം കാണുക</span></summary>
+              <p><b><span class="not-ml">Answer</span><span class="ml only-ml" lang="ml">ഉത്തരം</span>: A</b> <span lang="ml">കോറമാന്റൽ തീരം</span></p>
+              <p class="ml t-ml" lang="ml">കിഴക്കൻ തീരസമതലത്തിന്റെ തെക്കൻ ഭാഗം, കൃഷ്ണാ ഡെൽറ്റ മുതൽ കന്യാകുമാരി വരെ, കോറമാന്റൽ തീരം എന്നറിയപ്പെടുന്നു.</p>
+              <p class="t-en">The southern part of the East Coastal Plain, from the Krishna delta to Kanyakumari, is the Coromandel Coast.</p>
+              <h4><span class="t-en">Also remember</span> <span class="ml t-ml" lang="ml">ഇതും ഓർക്കുക</span></h4>
               <ul class="facts">
-                <li><span class="ml" lang="ml">കിഴക്കൻ തീരസമതലം കിഴക്കൻ തീരം മുഴുവനും; കോറമാന്റൽ അതിന്റെ തെക്കൻ ഭാഗം മാത്രം.</span><br />Eastern Coastal Plain is the whole east coast; Coromandel is only its southern part.</li>
-                <li><span class="ml" lang="ml">വടക്കൻ സിർക്കാർ: മഹാനദി–കൃഷ്ണ ഡെൽറ്റകൾക്കിടയിലെ കിഴക്കൻ തീരത്തിന്റെ വടക്കൻ ഭാഗം.</span><br />Northern Circars: the northern part of the east coast, between the Mahanadi and Krishna deltas.</li>
-                <li><span class="ml" lang="ml">ഡക്കാൻ പീഠഭൂമി തീരസമതലമല്ല, പീഠഭൂമിയാണ്.</span><br />Deccan Plateau is a plateau, not a coastal plain.</li>
+                <li><span class="ml t-ml line" lang="ml">കിഴക്കൻ തീരസമതലം കിഴക്കൻ തീരം മുഴുവനും; കോറമാന്റൽ അതിന്റെ തെക്കൻ ഭാഗം മാത്രം.</span><span class="t-en line">Eastern Coastal Plain is the whole east coast; Coromandel is only its southern part.</span></li>
+                <li><span class="ml t-ml line" lang="ml">വടക്കൻ സിർക്കാർ: മഹാനദി–കൃഷ്ണ ഡെൽറ്റകൾക്കിടയിലെ കിഴക്കൻ തീരത്തിന്റെ വടക്കൻ ഭാഗം.</span><span class="t-en line">Northern Circars: the northern part of the east coast, between the Mahanadi and Krishna deltas.</span></li>
+                <li><span class="ml t-ml line" lang="ml">ഡക്കാൻ പീഠഭൂമി തീരസമതലമല്ല, പീഠഭൂമിയാണ്.</span><span class="t-en line">Deccan Plateau is a plateau, not a coastal plain.</span></li>
               </ul>
             </details>
-            <p class="muted">Paper 073/2026-M, question 16 · <a href="/psc/#q/073-2026-M-A-016">Practise this question</a></p>
+            <p class="muted"><span class="not-ml">Paper</span><span class="ml only-ml" lang="ml">ചോദ്യപേപ്പർ</span> 073/2026-M, <span class="not-ml">question</span><span class="ml only-ml" lang="ml">ചോദ്യം</span> 16 · <a href="/psc/#q/073-2026-M-A-016"><span class="not-ml">Practise this question</span><span class="ml only-ml" lang="ml">ഈ ചോദ്യം പരിശീലിക്കുക</span></a></p>
           </li>
           <li>
             <p class="q" lang="ml">മൗലീക കർത്തവ്യങ്ങളെ കുറിച്ച് നിർദ്ദേശങ്ങൾ സമർപ്പിക്കുന്നതിനായി രൂപീകൃതമായ കമ്മിറ്റി ഏതാണ്?</p>
@@ -310,18 +357,18 @@ h2[id] { scroll-margin-top: 12px; }
               <li><b>D</b> <span lang="ml">കേൽക്കർ കമ്മീഷൻ</span></li>
             </ul>
             <details>
-              <summary>Show answer</summary>
-              <p><b>Answer: A</b> <span lang="ml">സ്വരൺസിംഗ് കമ്മിറ്റി</span></p>
-              <p class="ml" lang="ml">1976-ലെ സ്വരൺസിംഗ് കമ്മിറ്റിയുടെ ശുപാർശ പ്രകാരം 42-ആം ഭേദഗതിയിലൂടെ മൗലിക കടമകൾ ഭാഗം IV-A, അനുച്ഛേദം 51A ആയി ചേർത്തു (സോവിയറ്റ് യൂണിയനിൽ നിന്ന് കടമെടുത്തത്). ആദ്യം 10; 2002-ൽ 11-ആമത്തേത് ചേർത്തു.</p>
-              <p>The Swaran Singh Committee (1976) recommended Fundamental Duties. They were added as Part IV-A, Article 51A, by the 42nd Amendment (1976), inspired by the USSR constitution. Originally 10; the 11th was added in 2002.</p>
-              <h4>Also remember <span class="ml" lang="ml">ഇതും ഓർക്കുക</span></h4>
+              <summary><span class="not-ml">Show answer</span><span class="ml only-ml" lang="ml">ഉത്തരം കാണുക</span></summary>
+              <p><b><span class="not-ml">Answer</span><span class="ml only-ml" lang="ml">ഉത്തരം</span>: A</b> <span lang="ml">സ്വരൺസിംഗ് കമ്മിറ്റി</span></p>
+              <p class="ml t-ml" lang="ml">1976-ലെ സ്വരൺസിംഗ് കമ്മിറ്റിയുടെ ശുപാർശ പ്രകാരം 42-ആം ഭേദഗതിയിലൂടെ മൗലിക കടമകൾ ഭാഗം IV-A, അനുച്ഛേദം 51A ആയി ചേർത്തു (സോവിയറ്റ് യൂണിയനിൽ നിന്ന് കടമെടുത്തത്). ആദ്യം 10; 2002-ൽ 11-ആമത്തേത് ചേർത്തു.</p>
+              <p class="t-en">The Swaran Singh Committee (1976) recommended Fundamental Duties. They were added as Part IV-A, Article 51A, by the 42nd Amendment (1976), inspired by the USSR constitution. Originally 10; the 11th was added in 2002.</p>
+              <h4><span class="t-en">Also remember</span> <span class="ml t-ml" lang="ml">ഇതും ഓർക്കുക</span></h4>
               <ul class="facts">
-                <li><span class="ml" lang="ml">സർക്കാരിയ കമ്മീഷൻ (1983): കേന്ദ്ര-സംസ്ഥാന ബന്ധങ്ങൾ.</span><br />Sarkaria Commission (1983): Centre–State relations.</li>
-                <li><span class="ml" lang="ml">രാജമന്നാർ കമ്മിറ്റി (1969): തമിഴ്നാട് നിയോഗിച്ചു; കേന്ദ്ര-സംസ്ഥാന ബന്ധം.</span><br />Rajamannar Committee (1969): set up by Tamil Nadu on Centre–State relations.</li>
-                <li><span class="ml" lang="ml">വിജയ് കേൽക്കർ സമിതികൾ: നികുതി, ധനകാര്യ പരിഷ്കരണം. ആദ്യ പിന്നാക്ക വിഭാഗ കമ്മീഷൻ (1953) അധ്യക്ഷൻ കാക്കാ കലേൽക്കർ.</span><br />Vijay Kelkar committees dealt with tax and fiscal reforms. Do not confuse with Kaka Kalelkar, head of the first Backward Classes Commission (1953).</li>
+                <li><span class="ml t-ml line" lang="ml">സർക്കാരിയ കമ്മീഷൻ (1983): കേന്ദ്ര-സംസ്ഥാന ബന്ധങ്ങൾ.</span><span class="t-en line">Sarkaria Commission (1983): Centre–State relations.</span></li>
+                <li><span class="ml t-ml line" lang="ml">രാജമന്നാർ കമ്മിറ്റി (1969): തമിഴ്നാട് നിയോഗിച്ചു; കേന്ദ്ര-സംസ്ഥാന ബന്ധം.</span><span class="t-en line">Rajamannar Committee (1969): set up by Tamil Nadu on Centre–State relations.</span></li>
+                <li><span class="ml t-ml line" lang="ml">വിജയ് കേൽക്കർ സമിതികൾ: നികുതി, ധനകാര്യ പരിഷ്കരണം. ആദ്യ പിന്നാക്ക വിഭാഗ കമ്മീഷൻ (1953) അധ്യക്ഷൻ കാക്കാ കലേൽക്കർ.</span><span class="t-en line">Vijay Kelkar committees dealt with tax and fiscal reforms. Do not confuse with Kaka Kalelkar, head of the first Backward Classes Commission (1953).</span></li>
               </ul>
             </details>
-            <p class="muted">Paper 072/2026-M, question 33 · <a href="/psc/#q/072-2026-M-A-033">Practise this question</a></p>
+            <p class="muted"><span class="not-ml">Paper</span><span class="ml only-ml" lang="ml">ചോദ്യപേപ്പർ</span> 072/2026-M, <span class="not-ml">question</span><span class="ml only-ml" lang="ml">ചോദ്യം</span> 33 · <a href="/psc/#q/072-2026-M-A-033"><span class="not-ml">Practise this question</span><span class="ml only-ml" lang="ml">ഈ ചോദ്യം പരിശീലിക്കുക</span></a></p>
           </li>
           <li>
             <p class="q" lang="ml">&quot;DOTS&quot; ഏത് രോഗത്തിന്റെ ചികിത്സാ രീതിയാണ് ?</p>
@@ -332,18 +379,18 @@ h2[id] { scroll-margin-top: 12px; }
               <li><b>D</b> <span lang="ml">കോളറ</span></li>
             </ul>
             <details>
-              <summary>Show answer</summary>
-              <p><b>Answer: C</b> <span lang="ml">ക്ഷയം</span></p>
-              <p class="ml" lang="ml">ക്ഷയരോഗ ചികിത്സയ്ക്കായി ലോകാരോഗ്യ സംഘടന നിർദ്ദേശിച്ച രീതിയാണ് DOTS (Directly Observed Treatment, Short-course).</p>
-              <p>DOTS (Directly Observed Treatment, Short-course) is the WHO-recommended treatment strategy for tuberculosis.</p>
-              <h4>Also remember <span class="ml" lang="ml">ഇതും ഓർക്കുക</span></h4>
+              <summary><span class="not-ml">Show answer</span><span class="ml only-ml" lang="ml">ഉത്തരം കാണുക</span></summary>
+              <p><b><span class="not-ml">Answer</span><span class="ml only-ml" lang="ml">ഉത്തരം</span>: C</b> <span lang="ml">ക്ഷയം</span></p>
+              <p class="ml t-ml" lang="ml">ക്ഷയരോഗ ചികിത്സയ്ക്കായി ലോകാരോഗ്യ സംഘടന നിർദ്ദേശിച്ച രീതിയാണ് DOTS (Directly Observed Treatment, Short-course).</p>
+              <p class="t-en">DOTS (Directly Observed Treatment, Short-course) is the WHO-recommended treatment strategy for tuberculosis.</p>
+              <h4><span class="t-en">Also remember</span> <span class="ml t-ml" lang="ml">ഇതും ഓർക്കുക</span></h4>
               <ul class="facts">
-                <li><span class="ml" lang="ml">എലിപ്പനിക്ക് കാരണം ലെപ്റ്റോസ്പൈറ ബാക്ടീരിയ.</span><br />Leptospirosis (rat fever) is caused by the bacterium Leptospira.</li>
-                <li><span class="ml" lang="ml">എയ്ഡ്സിന് കാരണം HIV; ചികിത്സ ART.</span><br />AIDS is caused by HIV; treated with ART (antiretroviral therapy).</li>
-                <li><span class="ml" lang="ml">കോളറ: വിബ്രിയോ കോളറ; ORS ഉപയോഗിക്കുന്നു.</span><br />Cholera: Vibrio cholerae; treated with ORS.</li>
+                <li><span class="ml t-ml line" lang="ml">എലിപ്പനിക്ക് കാരണം ലെപ്റ്റോസ്പൈറ ബാക്ടീരിയ.</span><span class="t-en line">Leptospirosis (rat fever) is caused by the bacterium Leptospira.</span></li>
+                <li><span class="ml t-ml line" lang="ml">എയ്ഡ്സിന് കാരണം HIV; ചികിത്സ ART.</span><span class="t-en line">AIDS is caused by HIV; treated with ART (antiretroviral therapy).</span></li>
+                <li><span class="ml t-ml line" lang="ml">കോളറ: വിബ്രിയോ കോളറ; ORS ഉപയോഗിക്കുന്നു.</span><span class="t-en line">Cholera: Vibrio cholerae; treated with ORS.</span></li>
               </ul>
             </details>
-            <p class="muted">Paper 066/2026-M, question 63 · <a href="/psc/#q/066-2026-M-A-063">Practise this question</a></p>
+            <p class="muted"><span class="not-ml">Paper</span><span class="ml only-ml" lang="ml">ചോദ്യപേപ്പർ</span> 066/2026-M, <span class="not-ml">question</span><span class="ml only-ml" lang="ml">ചോദ്യം</span> 63 · <a href="/psc/#q/066-2026-M-A-063"><span class="not-ml">Practise this question</span><span class="ml only-ml" lang="ml">ഈ ചോദ്യം പരിശീലിക്കുക</span></a></p>
           </li>
           <li>
             <p class="q" lang="ml">പ്രവൃത്തിയുടെ അതേ യൂണിറ്റ് ഉപയോഗിക്കുന്ന അളവ് ചുവടെ നൽകിയിരിക്കുന്നവയിൽ നിന്ന് കണ്ടെത്തുക :</p>
@@ -354,33 +401,33 @@ h2[id] { scroll-margin-top: 12px; }
               <li><b>D</b> <span lang="ml">മർദ്ദം</span></li>
             </ul>
             <details>
-              <summary>Show answer</summary>
-              <p><b>Answer: B</b> <span lang="ml">ഊർജ്ജം</span></p>
-              <p class="ml" lang="ml">പ്രവൃത്തിയും ഊർജ്ജവും അളക്കുന്നത് ജൂൾ (J) എന്ന യൂണിറ്റിലാണ്.</p>
-              <p>Work and energy are both measured in joule (J).</p>
-              <h4>Also remember <span class="ml" lang="ml">ഇതും ഓർക്കുക</span></h4>
+              <summary><span class="not-ml">Show answer</span><span class="ml only-ml" lang="ml">ഉത്തരം കാണുക</span></summary>
+              <p><b><span class="not-ml">Answer</span><span class="ml only-ml" lang="ml">ഉത്തരം</span>: B</b> <span lang="ml">ഊർജ്ജം</span></p>
+              <p class="ml t-ml" lang="ml">പ്രവൃത്തിയും ഊർജ്ജവും അളക്കുന്നത് ജൂൾ (J) എന്ന യൂണിറ്റിലാണ്.</p>
+              <p class="t-en">Work and energy are both measured in joule (J).</p>
+              <h4><span class="t-en">Also remember</span> <span class="ml t-ml" lang="ml">ഇതും ഓർക്കുക</span></h4>
               <ul class="facts">
-                <li><span class="ml" lang="ml">പവർ: വാട്ട് (W) = J/s.</span><br />Power: watt (W) = J/s.</li>
-                <li><span class="ml" lang="ml">ബലം: ന്യൂട്ടൺ (N).</span><br />Force: newton (N).</li>
-                <li><span class="ml" lang="ml">മർദ്ദം: പാസ്കൽ (Pa) = N/m².</span><br />Pressure: pascal (Pa) = N/m².</li>
+                <li><span class="ml t-ml line" lang="ml">പവർ: വാട്ട് (W) = J/s.</span><span class="t-en line">Power: watt (W) = J/s.</span></li>
+                <li><span class="ml t-ml line" lang="ml">ബലം: ന്യൂട്ടൺ (N).</span><span class="t-en line">Force: newton (N).</span></li>
+                <li><span class="ml t-ml line" lang="ml">മർദ്ദം: പാസ്കൽ (Pa) = N/m².</span><span class="t-en line">Pressure: pascal (Pa) = N/m².</span></li>
               </ul>
             </details>
-            <p class="muted">Paper 017/2025-M, question 72 · <a href="/psc/#q/017-2025-M-A-072">Practise this question</a></p>
+            <p class="muted"><span class="not-ml">Paper</span><span class="ml only-ml" lang="ml">ചോദ്യപേപ്പർ</span> 017/2025-M, <span class="not-ml">question</span><span class="ml only-ml" lang="ml">ചോദ്യം</span> 72 · <a href="/psc/#q/017-2025-M-A-072"><span class="not-ml">Practise this question</span><span class="ml only-ml" lang="ml">ഈ ചോദ്യം പരിശീലിക്കുക</span></a></p>
           </li>
         </ol>
 
-        <h2>Other exams <span class="ml" lang="ml">മറ്റ് പരീക്ഷകൾ</span></h2>
+        <h2><span class="t-en">Other exams</span> <span class="ml t-ml" lang="ml">മറ്റ് പരീക്ഷകൾ</span></h2>
         <ul class="exams">
-          <li><a href="/psc/ldc/">LDC / Clerk</a></li>
-          <li><a href="/psc/lgs/">LGS / Attender</a></li>
-          <li><a href="/psc/typist/">Typist / Office Assistant</a></li>
-          <li><a href="/psc/junior-assistant/">Junior Assistant</a></li>
-          <li><a href="/psc/police-excise-fire/">Police, Prison, Excise, Fire, Forest</a></li>
-          <li><a href="/psc/driver/">Driver posts</a></li>
-          <li><a href="/psc/degree-prelims/">Degree Prelims</a></li>
-          <li><a href="/psc/degree-mains/">Degree Mains</a></li>
-          <li><a href="/psc/10th-level/">Other 10th-level posts</a></li>
-          <li><a href="/psc/general-knowledge/">General knowledge: office-holders, awards and sports</a></li>
+          <li><a href="/psc/ldc/"><span class="not-ml">LDC / Clerk</span><span class="ml only-ml" lang="ml">എൽ.ഡി. ക്ലർക്ക്</span></a></li>
+          <li><a href="/psc/lgs/"><span class="not-ml">LGS / Attender</span><span class="ml only-ml" lang="ml">ലാസ്റ്റ് ഗ്രേഡ് / അറ്റൻഡർ</span></a></li>
+          <li><a href="/psc/typist/"><span class="not-ml">Typist / Office Assistant</span><span class="ml only-ml" lang="ml">ടൈപ്പിസ്റ്റ് / ഓഫീസ് അസിസ്റ്റന്റ്</span></a></li>
+          <li><a href="/psc/junior-assistant/"><span class="not-ml">Junior Assistant</span><span class="ml only-ml" lang="ml">ജൂനിയർ അസിസ്റ്റന്റ്</span></a></li>
+          <li><a href="/psc/police-excise-fire/"><span class="not-ml">Police, Prison, Excise, Fire, Forest</span><span class="ml only-ml" lang="ml">പോലീസ്, ജയിൽ, എക്സൈസ്, ഫയർ, ഫോറസ്റ്റ്</span></a></li>
+          <li><a href="/psc/driver/"><span class="not-ml">Driver posts</span><span class="ml only-ml" lang="ml">ഡ്രൈവർ തസ്തികകൾ</span></a></li>
+          <li><a href="/psc/degree-prelims/"><span class="not-ml">Degree Prelims</span><span class="ml only-ml" lang="ml">ഡിഗ്രി പ്രിലിംസ്</span></a></li>
+          <li><a href="/psc/degree-mains/"><span class="not-ml">Degree Mains</span><span class="ml only-ml" lang="ml">ഡിഗ്രി മെയിൻസ്</span></a></li>
+          <li><a href="/psc/10th-level/"><span class="not-ml">Other 10th-level posts</span><span class="ml only-ml" lang="ml">മറ്റ് പത്താം ക്ലാസ് തസ്തികകൾ</span></a></li>
+          <li><a href="/psc/general-knowledge/"><span class="not-ml">General knowledge: office-holders, awards and sports</span><span class="ml only-ml" lang="ml">പൊതുവിജ്ഞാനം: പദവികൾ, അവാർഡുകൾ, കായികം</span></a></li>
         </ul>
       </main>
       <footer class="muted">

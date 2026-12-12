@@ -73,14 +73,20 @@ p { margin: 8px 0; }
 .ml { font-family: "Noto Sans Malayalam", "Inter", sans-serif; }
 .muted { color: var(--muted); font-size: 0.9rem; }
 
-.top { display: flex; justify-content: space-between; align-items: center; gap: 12px; padding: 16px 0; }
+.top { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 12px; padding: 16px 0; }
+.controls { display: flex; flex-wrap: wrap; gap: 8px; margin-left: auto; }
+.seg { display: inline-flex; border: 1px solid var(--line); border-radius: 10px; overflow: hidden; }
+.seg button { border: none; background: var(--surface); color: var(--text); font: inherit; font-size: 0.9rem; padding: 6px 12px; cursor: pointer; }
+.seg button.on { background: var(--accent-soft); color: var(--accent); font-weight: 600; }
+/* Phones: the buttons go under the name and the link. */
+@media (max-width: 720px) { .controls { order: 3; flex-basis: 100%; margin: 0; } .seg button { font-size: 0.82rem; padding: 6px 9px; } }
 .brand { color: var(--text); text-decoration: none; font-weight: 700; font-size: 1.15rem; }
 .brand span { color: var(--accent); font-size: 0.8em; font-weight: 600; }
 
 h1 { font-size: 1.6rem; line-height: 1.3; margin: 12px 0 16px; }
-h1 .ml { display: block; font-size: 1.15rem; line-height: 1.5; margin-top: 6px; }
+h1 .t-ml { display: block; font-size: 1.15rem; line-height: 1.5; margin-top: 6px; }
 h2 { font-size: 1.2rem; margin: 36px 0 8px; }
-h2 .ml { font-size: 0.95rem; font-weight: 600; color: var(--muted); margin-left: 6px; }
+h2 .t-ml { font-size: 0.95rem; font-weight: 600; color: var(--muted); margin-left: 6px; }
 
 .mock {
   display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px 24px; margin-top: 20px;
@@ -106,7 +112,11 @@ h3 { font-size: 1rem; color: var(--muted); margin: 24px 0 8px; }
 table { width: 100%; border-collapse: collapse; margin-top: 12px; }
 th, td { text-align: left; vertical-align: top; padding: 8px 12px 8px 0; border-top: 1px solid var(--line); }
 thead th { border-top: none; color: var(--muted); font-size: 0.85rem; }
-td a { display: inline-block; }
+/* Long Malayalam words break instead of making the page wider than a phone. */
+th, td { overflow-wrap: anywhere; }
+.topics { table-layout: fixed; }
+.topics th:nth-child(1) { width: 38%; }
+.topics th:nth-child(2) { width: 5.4em; }
 td:nth-child(2) { font-variant-numeric: tabular-nums; }
 
 
@@ -127,12 +137,18 @@ footer { margin-top: 40px; padding-top: 12px; border-top: 1px solid var(--line);
 .award[open] { padding-bottom: 16px; }
 .award summary { padding: 12px 0; }
 .award h3 { display: inline-block; vertical-align: top; width: calc(100% - 1.5em); color: var(--text); font-size: 1.05rem; margin: 0; }
-.award h3 .ml { display: block; font-size: 0.95rem; font-weight: 600; color: var(--muted); }
+.award h3 .t-ml { display: block; font-size: 0.95rem; font-weight: 600; color: var(--muted); }
 .award table { table-layout: fixed; }
 .award th { width: 34%; font-weight: 600; }
 .award th .muted { font-weight: 400; }
 .award th, .award td { overflow-wrap: anywhere; }
 h2[id] { scroll-margin-top: 12px; }
+.line { display: block; }
+.note { color: var(--muted); font-size: 0.9rem; }
+
+/* Language: both, unless one is chosen. Last, so that nothing above shows the hidden one again. */
+:root[data-lang="ml"] :is(h1, h2, .award h3) .t-ml { font-size: inherit; font-weight: inherit; color: inherit; margin: 0; }
+:root[data-lang="ml"] :is(.t-en, .not-ml), :root[data-lang="en"] .t-ml, :root:not([data-lang="ml"]) .only-ml { display: none; }
 </style>
     <!-- Google Tag Manager (GTM-NH3LJZW7). Google Analytics is set up inside the GTM container. -->
     <script>
@@ -169,99 +185,130 @@ h2[id] { scroll-margin-top: 12px; }
     <div class="page">
       <header class="top">
         <a class="brand" href="/psc/">Utharam <span>Kerala PSC</span></a>
-        <a href="/psc/#exam/driver">Practise by subject</a>
+        <div class="controls">
+          <div class="seg" role="group" aria-label="Language" data-key="psc.lang"><button type="button" value="both">Both</button><button type="button" value="ml">മലയാളം</button><button type="button" value="en">English</button></div>
+          <div class="seg" role="group" aria-label="Theme" data-key="psc.theme"><button type="button" value="auto" title="Follow system setting" aria-label="Follow system setting">Auto</button><button type="button" value="light" title="Light theme" aria-label="Light theme">☀</button><button type="button" value="dark" title="Dark theme" aria-label="Dark theme">☾</button></div>
+        </div>
+        <a href="/psc/#exam/driver"><span class="not-ml">Practise by subject</span><span class="ml only-ml" lang="ml">വിഷയം തിരിച്ച് പഠിക്കുക</span></a>
       </header>
+      <script>
+        (function () {
+          var groups = document.querySelectorAll(".seg"), first = { "psc.lang": "both", "psc.theme": "auto" };
+          function show() {
+            groups.forEach(function (g) {
+              var key = g.dataset.key, now = first[key];
+              try { now = JSON.parse(localStorage.getItem(key)) || now; } catch (e) {}
+              set(g, now);
+            });
+          }
+          function set(g, now) {
+            var name = g.dataset.key === "psc.lang" ? "data-lang" : "data-theme", root = document.documentElement;
+            if (now === first[g.dataset.key]) root.removeAttribute(name); else root.setAttribute(name, now);
+            g.querySelectorAll("button").forEach(function (b) { b.className = b.value === now ? "on" : ""; b.setAttribute("aria-pressed", b.value === now); });
+          }
+          groups.forEach(function (g) {
+            g.addEventListener("click", function (e) {
+              var b = e.target.closest("button");
+              if (!b) return;
+              try { localStorage.setItem(g.dataset.key, JSON.stringify(b.value)); } catch (e) {}
+              set(g, b.value);
+            });
+          });
+          show();
+          addEventListener("pageshow", show); // back from the app, where the choice may have changed
+        })();
+      </script>
       <main>
-        <h1>Kerala PSC Driver Previous Question Papers<span class="ml" lang="ml">കേരള പി.എസ്.സി ഡ്രൈവർ മുൻവർഷ ചോദ്യപേപ്പറുകൾ</span></h1>
-        <p>Police Constable Driver, Excise, Fire and Rescue, Prison and other driver papers set by Kerala PSC, with the official answers and an explanation for each question.</p>
-        <p class="ml" lang="ml">പോലീസ്, എക്സൈസ്, ഫയർ, ജയിൽ തുടങ്ങിയ വകുപ്പുകളിലെ ഡ്രൈവർ പരീക്ഷകളുടെ ചോദ്യപേപ്പറുകൾ, ഉത്തരങ്ങളും വിശദീകരണങ്ങളും സഹിതം.</p>
-        <p class="muted">7 papers · 700 questions (17 cancelled by PSC)</p>
+        <h1><span class="t-en">Kerala PSC Driver Previous Question Papers</span> <span class="ml t-ml" lang="ml">കേരള പി.എസ്.സി ഡ്രൈവർ മുൻവർഷ ചോദ്യപേപ്പറുകൾ</span></h1>
+        <p class="t-en">Police Constable Driver, Excise, Fire and Rescue, Prison and other driver papers set by Kerala PSC, with the official answers and an explanation for each question.</p>
+        <p class="ml t-ml" lang="ml">പോലീസ്, എക്സൈസ്, ഫയർ, ജയിൽ തുടങ്ങിയ വകുപ്പുകളിലെ ഡ്രൈവർ പരീക്ഷകളുടെ ചോദ്യപേപ്പറുകൾ, ഉത്തരങ്ങളും വിശദീകരണങ്ങളും സഹിതം.</p>
+        <p class="muted"><span class="not-ml">7 papers · 700 questions (17 cancelled by PSC)</span><span class="ml only-ml" lang="ml">7 ചോദ്യപേപ്പർ · 700 ചോദ്യങ്ങൾ (17 എണ്ണം പി.എസ്.സി. റദ്ദാക്കി)</span></p>
 
         <section class="mock">
           <div>
-            <h2>Driver posts mock test</h2>
-            <p>100 marks · 90 minutes · ⅓ mark lost for each wrong answer</p>
-            <p class="muted">Questions from these papers, in this exam's usual subject mix. Free, no sign-up.</p>
+            <h2><span class="not-ml">Driver posts mock test</span><span class="ml only-ml" lang="ml">ഡ്രൈവർ തസ്തികകൾ: മാതൃകാ പരീക്ഷ</span></h2>
+            <p><span class="not-ml">100 marks · 90 minutes · ⅓ mark lost for each wrong answer</span><span class="ml only-ml" lang="ml">100 മാർക്ക് · 90 മിനിറ്റ് · ഓരോ തെറ്റുത്തരത്തിനും ⅓ മാർക്ക് കുറയും</span></p>
+            <p class="muted"><span class="not-ml">Questions from these papers, in this exam's usual subject mix. Free, no sign-up.</span><span class="ml only-ml" lang="ml">ഈ ചോദ്യപേപ്പറുകളിൽനിന്നുള്ള ചോദ്യങ്ങൾ, ഈ പരീക്ഷയിലെ പതിവ് വിഷയക്രമത്തിൽ. സൗജന്യം.</span></p>
           </div>
-          <a class="button" href="/psc/#mock/driver">Start mock test</a>
+          <a class="button" href="/psc/#mock/driver"><span class="not-ml">Start mock test</span><span class="ml only-ml" lang="ml">പരീക്ഷ തുടങ്ങുക</span></a>
         </section>
 
         <nav class="jump" aria-label="On this page">
-          <a href="#papers">Papers</a> <a href="#topics">Topics</a> <a href="#samples">Sample questions</a>
+          <a href="#papers"><span class="not-ml">Papers</span><span class="ml only-ml" lang="ml">ചോദ്യപേപ്പറുകൾ</span></a> <a href="#topics"><span class="not-ml">Topics</span><span class="ml only-ml" lang="ml">വിഷയങ്ങൾ</span></a> <a href="#samples"><span class="not-ml">Sample questions</span><span class="ml only-ml" lang="ml">മാതൃകാ ചോദ്യങ്ങൾ</span></a>
         </nav>
 
-        <h2 id="papers">Question papers <span class="ml" lang="ml">ചോദ്യപേപ്പറുകൾ</span></h2>
+        <h2 id="papers"><span class="t-en">Question papers</span> <span class="ml t-ml" lang="ml">ചോദ്യപേപ്പറുകൾ</span></h2>
 
         <h3>2026</h3>
         <ul class="papers">
           <li>
             <a class="paper" href="/psc/#paper/099-2026-M">Police Constable Driver</a>
-            <div class="muted">25 November 2026 · 099/2026-M · 90 minutes</div>
-            <div class="links"><a href="https://www.keralapsc.gov.in/sites/default/files/2026-11/099-26M.pdf">PSC question paper</a> · <a href="https://www.keralapsc.gov.in/sites/default/files/2026-11/099-26MAK.pdf">PSC provisional key</a></div>
+            <div class="muted">25 November 2026 · 099/2026-M · 90 <span class="not-ml">minutes</span><span class="ml only-ml" lang="ml">മിനിറ്റ്</span></div>
+            <div class="links"><a href="https://www.keralapsc.gov.in/sites/default/files/2026-11/099-26M.pdf"><span class="not-ml">PSC question paper</span><span class="ml only-ml" lang="ml">പി.എസ്.സി. ചോദ്യപേപ്പർ</span></a> · <a href="https://www.keralapsc.gov.in/sites/default/files/2026-11/099-26MAK.pdf"><span class="not-ml">PSC provisional key</span><span class="ml only-ml" lang="ml">പി.എസ്.സി. താൽക്കാലിക ഉത്തരസൂചിക</span></a></div>
           </li>
           <li>
             <a class="paper" href="/psc/#paper/056-2026-M">Fire and Rescue Officer Driver (Trainee)</a>
-            <div class="muted">17 June 2026 · 056/2026-M · 90 minutes</div>
-            <div class="links"><a href="https://www.keralapsc.gov.in/sites/default/files/2026-06/056-2026%20M.pdf">PSC question paper</a> · <a href="https://www.keralapsc.gov.in/sites/default/files/2026-07/finalkey_malayalam.pdf">PSC answer key</a></div>
+            <div class="muted">17 June 2026 · 056/2026-M · 90 <span class="not-ml">minutes</span><span class="ml only-ml" lang="ml">മിനിറ്റ്</span></div>
+            <div class="links"><a href="https://www.keralapsc.gov.in/sites/default/files/2026-06/056-2026%20M.pdf"><span class="not-ml">PSC question paper</span><span class="ml only-ml" lang="ml">പി.എസ്.സി. ചോദ്യപേപ്പർ</span></a> · <a href="https://www.keralapsc.gov.in/sites/default/files/2026-07/finalkey_malayalam.pdf"><span class="not-ml">PSC answer key</span><span class="ml only-ml" lang="ml">പി.എസ്.സി. ഉത്തരസൂചിക</span></a></div>
           </li>
           <li>
             <a class="paper" href="/psc/#paper/012-2026-M">Civil Excise Officer Driver</a>
-            <div class="muted">25 February 2026 · 012/2026-M · 90 minutes</div>
-            <div class="links"><a href="https://www.keralapsc.gov.in/sites/default/files/2026-02/12-26-M%20%28A%29.pdf">PSC question paper</a> · <a href="https://www.keralapsc.gov.in/sites/default/files/2026-04/fkey-12-26-m.pdf">PSC answer key</a></div>
+            <div class="muted">25 February 2026 · 012/2026-M · 90 <span class="not-ml">minutes</span><span class="ml only-ml" lang="ml">മിനിറ്റ്</span></div>
+            <div class="links"><a href="https://www.keralapsc.gov.in/sites/default/files/2026-02/12-26-M%20%28A%29.pdf"><span class="not-ml">PSC question paper</span><span class="ml only-ml" lang="ml">പി.എസ്.സി. ചോദ്യപേപ്പർ</span></a> · <a href="https://www.keralapsc.gov.in/sites/default/files/2026-04/fkey-12-26-m.pdf"><span class="not-ml">PSC answer key</span><span class="ml only-ml" lang="ml">പി.എസ്.സി. ഉത്തരസൂചിക</span></a></div>
           </li>
         </ul>
         <h3>2025</h3>
         <ul class="papers">
           <li>
             <a class="paper" href="/psc/#paper/107-2025-M">Driver / Chauffeur / Security Guard / Forest Driver</a>
-            <div class="muted">26 August 2025 · 107/2025-M · 90 minutes</div>
-            <div class="links"><a href="https://www.keralapsc.gov.in/sites/default/files/2025-08/107-2025-M-A.pdf">PSC question paper</a> · <a href="https://www.keralapsc.gov.in/sites/default/files/2025-10/final_answer_key_107_25m.pdf">PSC answer key</a></div>
+            <div class="muted">26 August 2025 · 107/2025-M · 90 <span class="not-ml">minutes</span><span class="ml only-ml" lang="ml">മിനിറ്റ്</span></div>
+            <div class="links"><a href="https://www.keralapsc.gov.in/sites/default/files/2025-08/107-2025-M-A.pdf"><span class="not-ml">PSC question paper</span><span class="ml only-ml" lang="ml">പി.എസ്.സി. ചോദ്യപേപ്പർ</span></a> · <a href="https://www.keralapsc.gov.in/sites/default/files/2025-10/final_answer_key_107_25m.pdf"><span class="not-ml">PSC answer key</span><span class="ml only-ml" lang="ml">പി.എസ്.സി. ഉത്തരസൂചിക</span></a></div>
           </li>
           <li>
             <a class="paper" href="/psc/#paper/089-2025-M">Assistant Prison Officer cum Driver (Warder Driver)</a>
-            <div class="muted">16 August 2025 · 089/2025-M · 90 minutes</div>
-            <div class="links"><a href="https://www.keralapsc.gov.in/sites/default/files/2025-08/89-25-M%20%28A%29.pdf">PSC question paper</a> · <a href="https://www.keralapsc.gov.in/sites/default/files/2025-10/finalkey_malayalam.pdf">PSC answer key</a></div>
+            <div class="muted">16 August 2025 · 089/2025-M · 90 <span class="not-ml">minutes</span><span class="ml only-ml" lang="ml">മിനിറ്റ്</span></div>
+            <div class="links"><a href="https://www.keralapsc.gov.in/sites/default/files/2025-08/89-25-M%20%28A%29.pdf"><span class="not-ml">PSC question paper</span><span class="ml only-ml" lang="ml">പി.എസ്.സി. ചോദ്യപേപ്പർ</span></a> · <a href="https://www.keralapsc.gov.in/sites/default/files/2025-10/finalkey_malayalam.pdf"><span class="not-ml">PSC answer key</span><span class="ml only-ml" lang="ml">പി.എസ്.സി. ഉത്തരസൂചിക</span></a></div>
           </li>
           <li>
             <a class="paper" href="/psc/#paper/086-2025-M">Police Constable Driver / Woman Police Constable Driver</a>
-            <div class="muted">17 July 2025 · 086/2025-M · 90 minutes</div>
-            <div class="links"><a href="https://www.keralapsc.gov.in/sites/default/files/2025-07/86-2025-M.pdf">PSC question paper</a> · <a href="https://www.keralapsc.gov.in/sites/default/files/2025-09/finalkeyforomr_86_25m-1.pdf">PSC answer key</a></div>
+            <div class="muted">17 July 2025 · 086/2025-M · 90 <span class="not-ml">minutes</span><span class="ml only-ml" lang="ml">മിനിറ്റ്</span></div>
+            <div class="links"><a href="https://www.keralapsc.gov.in/sites/default/files/2025-07/86-2025-M.pdf"><span class="not-ml">PSC question paper</span><span class="ml only-ml" lang="ml">പി.എസ്.സി. ചോദ്യപേപ്പർ</span></a> · <a href="https://www.keralapsc.gov.in/sites/default/files/2025-09/finalkeyforomr_86_25m-1.pdf"><span class="not-ml">PSC answer key</span><span class="ml only-ml" lang="ml">പി.എസ്.സി. ഉത്തരസൂചിക</span></a></div>
           </li>
           <li>
             <a class="paper" href="/psc/#paper/085-2025-M">Fire and Rescue Officer (Driver) (Trainee)</a>
-            <div class="muted">15 July 2025 · 085/2025-M · 90 minutes</div>
-            <div class="links"><a href="https://www.keralapsc.gov.in/sites/default/files/2025-07/85-25-M%20%28A%29.pdf">PSC question paper</a> · <a href="https://www.keralapsc.gov.in/sites/default/files/2025-08/finalkeyforomr85_25m.pdf">PSC answer key</a></div>
+            <div class="muted">15 July 2025 · 085/2025-M · 90 <span class="not-ml">minutes</span><span class="ml only-ml" lang="ml">മിനിറ്റ്</span></div>
+            <div class="links"><a href="https://www.keralapsc.gov.in/sites/default/files/2025-07/85-25-M%20%28A%29.pdf"><span class="not-ml">PSC question paper</span><span class="ml only-ml" lang="ml">പി.എസ്.സി. ചോദ്യപേപ്പർ</span></a> · <a href="https://www.keralapsc.gov.in/sites/default/files/2025-08/finalkeyforomr85_25m.pdf"><span class="not-ml">PSC answer key</span><span class="ml only-ml" lang="ml">പി.എസ്.സി. ഉത്തരസൂചിക</span></a></div>
           </li>
         </ul>
 
-        <h2 id="topics">What is asked most <span class="ml" lang="ml">കൂടുതൽ ചോദിക്കുന്ന വിഷയങ്ങൾ</span></h2>
-        <p class="muted">Marks in a typical paper, counted from the 7 papers above. Tap a subject or topic to practise it.</p>
-        <table>
-          <thead><tr><th scope="col">Subject</th><th scope="col">Marks</th><th scope="col">Common topics</th></tr></thead>
+        <h2 id="topics"><span class="t-en">What is asked most</span> <span class="ml t-ml" lang="ml">കൂടുതൽ ചോദിക്കുന്ന വിഷയങ്ങൾ</span></h2>
+        <p class="muted"><span class="not-ml">Marks in a typical paper, counted from the 7 papers above. Tap a subject or topic to practise it.</span><span class="ml only-ml" lang="ml">ഒരു ചോദ്യപേപ്പറിൽ സാധാരണ വരുന്ന മാർക്ക്, മുകളിലെ 7 ചോദ്യപേപ്പറുകളിൽനിന്ന് കണക്കാക്കിയത്. പരിശീലിക്കാൻ വിഷയത്തിൽ തൊടുക.</span></p>
+        <table class="topics">
+          <thead><tr><th scope="col"><span class="not-ml">Subject</span><span class="ml only-ml" lang="ml">വിഷയം</span></th><th scope="col"><span class="not-ml">Marks</span><span class="ml only-ml" lang="ml">മാർക്ക്</span></th><th scope="col"><span class="not-ml">Common topics</span><span class="ml only-ml" lang="ml">പ്രധാന ഭാഗങ്ങൾ</span></th></tr></thead>
           <tbody>
-            <tr><th scope="row"><a href="/psc/#topic/driver/Motor%20Vehicles%20%26%20Road%20Safety">Motor Vehicles &amp; Road Safety</a></th><td>34</td><td><a href="/psc/#topic/driver/Motor%20Vehicles%20%26%20Road%20Safety/Motor%20Vehicles%20Act%20%26%20Rules">Motor Vehicles Act &amp; Rules</a>, <a href="/psc/#topic/driver/Motor%20Vehicles%20%26%20Road%20Safety/Road%20Rules%2C%20Signs%20%26%20Safety">Road Rules, Signs &amp; Safety</a>, <a href="/psc/#topic/driver/Motor%20Vehicles%20%26%20Road%20Safety/Vehicle%20Parts%20%26%20Maintenance">Vehicle Parts &amp; Maintenance</a></td></tr>
-            <tr><th scope="row"><a href="/psc/#topic/driver/Indian%20Constitution">Indian Constitution</a></th><td>7</td><td><a href="/psc/#topic/driver/Indian%20Constitution/Amendments">Amendments</a>, <a href="/psc/#topic/driver/Indian%20Constitution/Elections%20%26%20Constitutional%20Bodies">Elections &amp; Constitutional Bodies</a>, <a href="/psc/#topic/driver/Indian%20Constitution/Making%20of%20the%20Constitution">Making of the Constitution</a></td></tr>
-            <tr><th scope="row"><a href="/psc/#topic/driver/History">History</a></th><td>5</td><td><a href="/psc/#topic/driver/History/Gandhian%20Era">Gandhian Era</a>, <a href="/psc/#topic/driver/History/Kerala%3A%20Travancore%2C%20Cochin%20%26%20Malabar">Kerala: Travancore, Cochin &amp; Malabar</a>, <a href="/psc/#topic/driver/History/Revolt%20of%201857">Revolt of 1857</a></td></tr>
-            <tr><th scope="row"><a href="/psc/#topic/driver/Economy">Economy</a></th><td>5</td><td><a href="/psc/#topic/driver/Economy/Agriculture%20%26%20Green%20Revolution">Agriculture &amp; Green Revolution</a>, <a href="/psc/#topic/driver/Economy/Planning%20%26%20Five%20Year%20Plans">Planning &amp; Five Year Plans</a>, <a href="/psc/#topic/driver/Economy/Economic%20Reforms">Economic Reforms</a></td></tr>
-            <tr><th scope="row"><a href="/psc/#topic/driver/Geography">Geography</a></th><td>5</td><td><a href="/psc/#topic/driver/Geography/Atmosphere%2C%20Winds%20%26%20Climate">Atmosphere, Winds &amp; Climate</a>, <a href="/psc/#topic/driver/Geography/Mountains%2C%20Plains%20%26%20Borders">Mountains, Plains &amp; Borders</a>, <a href="/psc/#topic/driver/Geography/Kerala%3A%20Farming%2C%20Industry%2C%20Energy%20%26%20Transport">Kerala: Farming, Industry, Energy &amp; Transport</a></td></tr>
-            <tr><th scope="row"><a href="/psc/#topic/driver/Arithmetic">Arithmetic</a></th><td>5</td><td><a href="/psc/#topic/driver/Arithmetic/Percentage">Percentage</a>, <a href="/psc/#topic/driver/Arithmetic/Numbers%20%26%20Basic%20Operations">Numbers &amp; Basic Operations</a>, <a href="/psc/#topic/driver/Arithmetic/Mensuration%20%26%20Geometry">Mensuration &amp; Geometry</a></td></tr>
-            <tr><th scope="row"><a href="/psc/#topic/driver/Mental%20Ability">Mental Ability</a></th><td>5</td><td><a href="/psc/#topic/driver/Mental%20Ability/Series">Series</a>, <a href="/psc/#topic/driver/Mental%20Ability/Clock">Clock</a>, <a href="/psc/#topic/driver/Mental%20Ability/Calendar">Calendar</a></td></tr>
-            <tr><th scope="row"><a href="/psc/#topic/driver/Current%20Affairs">Current Affairs</a></th><td>4</td><td><a href="/psc/#topic/driver/Current%20Affairs/Nobel%20Prize">Nobel Prize</a>, <a href="/psc/#topic/driver/Current%20Affairs/Science%2C%20Space%20%26%20Defence">Science, Space &amp; Defence</a></td></tr>
-            <tr><th scope="row"><a href="/psc/#topic/driver/Arts%2C%20Sports%2C%20Literature%20%26%20Culture">Arts, Sports, Literature &amp; Culture</a></th><td>4</td><td><a href="/psc/#topic/driver/Arts%2C%20Sports%2C%20Literature%20%26%20Culture/Authors%2C%20Works%20%26%20Pen%20Names">Authors, Works &amp; Pen Names</a>, <a href="/psc/#topic/driver/Arts%2C%20Sports%2C%20Literature%20%26%20Culture/Art%20Forms">Art Forms</a>, <a href="/psc/#topic/driver/Arts%2C%20Sports%2C%20Literature%20%26%20Culture/Institutions%2C%20Places%20%26%20People">Institutions, Places &amp; People</a></td></tr>
-            <tr><th scope="row"><a href="/psc/#topic/driver/Police%20%26%20Criminal%20Law">Police &amp; Criminal Law</a></th><td>4</td><td><a href="/psc/#topic/driver/Police%20%26%20Criminal%20Law/Bharatiya%20Nyaya%20Sanhita">Bharatiya Nyaya Sanhita</a>, <a href="/psc/#topic/driver/Police%20%26%20Criminal%20Law/Bharatiya%20Nagarik%20Suraksha%20Sanhita">Bharatiya Nagarik Suraksha Sanhita</a>, <a href="/psc/#topic/driver/Police%20%26%20Criminal%20Law/Kerala%20Police%20Act">Kerala Police Act</a></td></tr>
-            <tr><th scope="row"><a href="/psc/#topic/driver/Fire%20%26%20First%20Aid">Fire &amp; First Aid</a></th><td>4</td><td><a href="/psc/#topic/driver/Fire%20%26%20First%20Aid/First%20Aid">First Aid</a>, <a href="/psc/#topic/driver/Fire%20%26%20First%20Aid/Fire%20Safety">Fire Safety</a></td></tr>
-            <tr><th scope="row"><a href="/psc/#topic/driver/Kerala%3A%20Governance%20%26%20Welfare">Kerala: Governance &amp; Welfare</a></th><td>3</td><td><a href="/psc/#topic/driver/Kerala%3A%20Governance%20%26%20Welfare/Civil%20Service%20%26%20Government">Civil Service &amp; Government</a>, <a href="/psc/#topic/driver/Kerala%3A%20Governance%20%26%20Welfare/Welfare%20Schemes%20%26%20Social%20Security">Welfare Schemes &amp; Social Security</a>, <a href="/psc/#topic/driver/Kerala%3A%20Governance%20%26%20Welfare/Commissions%20%26%20Statutory%20Bodies">Commissions &amp; Statutory Bodies</a></td></tr>
-            <tr><th scope="row"><a href="/psc/#topic/driver/Physics">Physics</a></th><td>3</td><td><a href="/psc/#topic/driver/Physics/Heat">Heat</a>, <a href="/psc/#topic/driver/Physics/Light">Light</a></td></tr>
-            <tr><th scope="row"><a href="/psc/#topic/driver/Biology%20%26%20Public%20Health">Biology &amp; Public Health</a></th><td>3</td><td><a href="/psc/#topic/driver/Biology%20%26%20Public%20Health/Human%20Body">Human Body</a>, <a href="/psc/#topic/driver/Biology%20%26%20Public%20Health/Environment">Environment</a>, <a href="/psc/#topic/driver/Biology%20%26%20Public%20Health/Vitamins%2C%20Minerals%20%26%20Nutrition">Vitamins, Minerals &amp; Nutrition</a></td></tr>
-            <tr><th scope="row"><a href="/psc/#topic/driver/Excise%20Laws">Excise Laws</a></th><td>3</td><td><a href="/psc/#topic/driver/Excise%20Laws/Abkari%20Act%20%26%20Liquor%20Rules">Abkari Act &amp; Liquor Rules</a>, <a href="/psc/#topic/driver/Excise%20Laws/NDPS%20Act">NDPS Act</a>, <a href="/psc/#topic/driver/Excise%20Laws/Vimukthi%20%26%20Excise%20Department">Vimukthi &amp; Excise Department</a></td></tr>
-            <tr><th scope="row"><a href="/psc/#topic/driver/Chemistry">Chemistry</a></th><td>2</td><td><a href="/psc/#topic/driver/Chemistry/Atoms%20%26%20Molecules">Atoms &amp; Molecules</a>, <a href="/psc/#topic/driver/Chemistry/States%20of%20Matter%20%26%20Gas%20Laws">States of Matter &amp; Gas Laws</a>, <a href="/psc/#topic/driver/Chemistry/Acids%2C%20Bases%20%26%20pH">Acids, Bases &amp; pH</a></td></tr>
-            <tr><th scope="row"><a href="/psc/#topic/driver/Important%20Laws">Important Laws</a></th><td>2</td><td><a href="/psc/#topic/driver/Important%20Laws/Right%20to%20Information">Right to Information</a>, <a href="/psc/#topic/driver/Important%20Laws/IT%20Act%20%26%20Cyber%20Laws">IT Act &amp; Cyber Laws</a>, <a href="/psc/#topic/driver/Important%20Laws/Children%20%26%20POCSO">Children &amp; POCSO</a></td></tr>
-            <tr><th scope="row"><a href="/psc/#topic/driver/Prison%20Rules">Prison Rules</a></th><td>1</td><td>Mixed</td></tr>
-            <tr><th scope="row"><a href="/psc/#topic/driver/Psychology">Psychology</a></th><td>1</td><td>Mixed</td></tr>
+            <tr><th scope="row"><a href="/psc/#topic/driver/Motor%20Vehicles%20%26%20Road%20Safety"><span class="not-ml">Motor Vehicles &amp; Road Safety</span><span class="ml only-ml" lang="ml">മോട്ടോർ വാഹനങ്ങളും റോഡ് സുരക്ഷയും</span></a></th><td>34</td><td><a href="/psc/#topic/driver/Motor%20Vehicles%20%26%20Road%20Safety/Motor%20Vehicles%20Act%20%26%20Rules"><span class="not-ml">Motor Vehicles Act &amp; Rules</span><span class="ml only-ml" lang="ml">മോട്ടോർ വാഹന നിയമം</span></a>, <a href="/psc/#topic/driver/Motor%20Vehicles%20%26%20Road%20Safety/Road%20Rules%2C%20Signs%20%26%20Safety"><span class="not-ml">Road Rules, Signs &amp; Safety</span><span class="ml only-ml" lang="ml">റോഡ് നിയമങ്ങൾ, അടയാളങ്ങൾ, സുരക്ഷ</span></a>, <a href="/psc/#topic/driver/Motor%20Vehicles%20%26%20Road%20Safety/Vehicle%20Parts%20%26%20Maintenance"><span class="not-ml">Vehicle Parts &amp; Maintenance</span><span class="ml only-ml" lang="ml">വാഹനഭാഗങ്ങളും പരിപാലനവും</span></a></td></tr>
+            <tr><th scope="row"><a href="/psc/#topic/driver/Indian%20Constitution"><span class="not-ml">Indian Constitution</span><span class="ml only-ml" lang="ml">ഇന്ത്യൻ ഭരണഘടന</span></a></th><td>7</td><td><a href="/psc/#topic/driver/Indian%20Constitution/Amendments"><span class="not-ml">Amendments</span><span class="ml only-ml" lang="ml">ഭരണഘടനാ ഭേദഗതികൾ</span></a>, <a href="/psc/#topic/driver/Indian%20Constitution/Elections%20%26%20Constitutional%20Bodies"><span class="not-ml">Elections &amp; Constitutional Bodies</span><span class="ml only-ml" lang="ml">തിരഞ്ഞെടുപ്പും ഭരണഘടനാ സ്ഥാപനങ്ങളും</span></a>, <a href="/psc/#topic/driver/Indian%20Constitution/Making%20of%20the%20Constitution"><span class="not-ml">Making of the Constitution</span><span class="ml only-ml" lang="ml">ഭരണഘടനാ നിർമാണം</span></a></td></tr>
+            <tr><th scope="row"><a href="/psc/#topic/driver/History"><span class="not-ml">History</span><span class="ml only-ml" lang="ml">ചരിത്രം</span></a></th><td>5</td><td><a href="/psc/#topic/driver/History/Gandhian%20Era"><span class="not-ml">Gandhian Era</span><span class="ml only-ml" lang="ml">ഗാന്ധിയൻ കാലഘട്ടം</span></a>, <a href="/psc/#topic/driver/History/Kerala%3A%20Travancore%2C%20Cochin%20%26%20Malabar"><span class="not-ml">Kerala: Travancore, Cochin &amp; Malabar</span><span class="ml only-ml" lang="ml">കേരളം: തിരുവിതാംകൂർ, കൊച്ചി, മലബാർ</span></a>, <a href="/psc/#topic/driver/History/Revolt%20of%201857"><span class="not-ml">Revolt of 1857</span><span class="ml only-ml" lang="ml">1857-ലെ സമരം</span></a></td></tr>
+            <tr><th scope="row"><a href="/psc/#topic/driver/Economy"><span class="not-ml">Economy</span><span class="ml only-ml" lang="ml">ധനതത്വശാസ്ത്രം</span></a></th><td>5</td><td><a href="/psc/#topic/driver/Economy/Agriculture%20%26%20Green%20Revolution"><span class="not-ml">Agriculture &amp; Green Revolution</span><span class="ml only-ml" lang="ml">കൃഷിയും ഹരിതവിപ്ലവവും</span></a>, <a href="/psc/#topic/driver/Economy/Planning%20%26%20Five%20Year%20Plans"><span class="not-ml">Planning &amp; Five Year Plans</span><span class="ml only-ml" lang="ml">ആസൂത്രണവും പഞ്ചവത്സര പദ്ധതികളും</span></a>, <a href="/psc/#topic/driver/Economy/Economic%20Reforms"><span class="not-ml">Economic Reforms</span><span class="ml only-ml" lang="ml">നവസാമ്പത്തിക പരിഷ്കാരങ്ങൾ</span></a></td></tr>
+            <tr><th scope="row"><a href="/psc/#topic/driver/Geography"><span class="not-ml">Geography</span><span class="ml only-ml" lang="ml">ഭൂമിശാസ്ത്രം</span></a></th><td>5</td><td><a href="/psc/#topic/driver/Geography/Atmosphere%2C%20Winds%20%26%20Climate"><span class="not-ml">Atmosphere, Winds &amp; Climate</span><span class="ml only-ml" lang="ml">അന്തരീക്ഷം, കാറ്റുകൾ, കാലാവസ്ഥ</span></a>, <a href="/psc/#topic/driver/Geography/Mountains%2C%20Plains%20%26%20Borders"><span class="not-ml">Mountains, Plains &amp; Borders</span><span class="ml only-ml" lang="ml">പർവതങ്ങൾ, സമതലങ്ങൾ, അതിർത്തികൾ</span></a>, <a href="/psc/#topic/driver/Geography/Kerala%3A%20Farming%2C%20Industry%2C%20Energy%20%26%20Transport"><span class="not-ml">Kerala: Farming, Industry, Energy &amp; Transport</span><span class="ml only-ml" lang="ml">കേരളം: കൃഷി, വ്യവസായം, ഊർജം, ഗതാഗതം</span></a></td></tr>
+            <tr><th scope="row"><a href="/psc/#topic/driver/Arithmetic"><span class="not-ml">Arithmetic</span><span class="ml only-ml" lang="ml">ലഘുഗണിതം</span></a></th><td>5</td><td><a href="/psc/#topic/driver/Arithmetic/Percentage"><span class="not-ml">Percentage</span><span class="ml only-ml" lang="ml">ശതമാനം</span></a>, <a href="/psc/#topic/driver/Arithmetic/Numbers%20%26%20Basic%20Operations"><span class="not-ml">Numbers &amp; Basic Operations</span><span class="ml only-ml" lang="ml">സംഖ്യകളും അടിസ്ഥാന ക്രിയകളും</span></a>, <a href="/psc/#topic/driver/Arithmetic/Mensuration%20%26%20Geometry"><span class="not-ml">Mensuration &amp; Geometry</span><span class="ml only-ml" lang="ml">ചുറ്റളവ്, വിസ്തീർണം, വ്യാപ്തം, ജ്യാമിതി</span></a></td></tr>
+            <tr><th scope="row"><a href="/psc/#topic/driver/Mental%20Ability"><span class="not-ml">Mental Ability</span><span class="ml only-ml" lang="ml">മാനസികശേഷി</span></a></th><td>5</td><td><a href="/psc/#topic/driver/Mental%20Ability/Series"><span class="not-ml">Series</span><span class="ml only-ml" lang="ml">ശ്രേണികൾ</span></a>, <a href="/psc/#topic/driver/Mental%20Ability/Clock"><span class="not-ml">Clock</span><span class="ml only-ml" lang="ml">ക്ലോക്കിലെ സമയവും കോണളവും</span></a>, <a href="/psc/#topic/driver/Mental%20Ability/Calendar"><span class="not-ml">Calendar</span><span class="ml only-ml" lang="ml">കലണ്ടറും തീയതിയും</span></a></td></tr>
+            <tr><th scope="row"><a href="/psc/#topic/driver/Current%20Affairs"><span class="not-ml">Current Affairs</span><span class="ml only-ml" lang="ml">ആനുകാലിക വിഷയങ്ങൾ</span></a></th><td>4</td><td><a href="/psc/#topic/driver/Current%20Affairs/Nobel%20Prize"><span class="not-ml">Nobel Prize</span><span class="ml only-ml" lang="ml">നൊബേൽ സമ്മാനം</span></a>, <a href="/psc/#topic/driver/Current%20Affairs/Science%2C%20Space%20%26%20Defence"><span class="not-ml">Science, Space &amp; Defence</span><span class="ml only-ml" lang="ml">ശാസ്ത്രം, ബഹിരാകാശം, പ്രതിരോധം</span></a></td></tr>
+            <tr><th scope="row"><a href="/psc/#topic/driver/Arts%2C%20Sports%2C%20Literature%20%26%20Culture"><span class="not-ml">Arts, Sports, Literature &amp; Culture</span><span class="ml only-ml" lang="ml">കല, കായികം, സാഹിത്യം, സംസ്കാരം</span></a></th><td>4</td><td><a href="/psc/#topic/driver/Arts%2C%20Sports%2C%20Literature%20%26%20Culture/Authors%2C%20Works%20%26%20Pen%20Names"><span class="not-ml">Authors, Works &amp; Pen Names</span><span class="ml only-ml" lang="ml">എഴുത്തുകാർ, കൃതികൾ, തൂലികാനാമങ്ങൾ</span></a>, <a href="/psc/#topic/driver/Arts%2C%20Sports%2C%20Literature%20%26%20Culture/Art%20Forms"><span class="not-ml">Art Forms</span><span class="ml only-ml" lang="ml">കലാരൂപങ്ങൾ</span></a>, <a href="/psc/#topic/driver/Arts%2C%20Sports%2C%20Literature%20%26%20Culture/Institutions%2C%20Places%20%26%20People"><span class="not-ml">Institutions, Places &amp; People</span><span class="ml only-ml" lang="ml">സ്ഥാപനങ്ങൾ, സ്ഥലങ്ങൾ, വ്യക്തികൾ</span></a></td></tr>
+            <tr><th scope="row"><a href="/psc/#topic/driver/Police%20%26%20Criminal%20Law"><span class="not-ml">Police &amp; Criminal Law</span><span class="ml only-ml" lang="ml">പോലീസും ക്രിമിനൽ നിയമങ്ങളും</span></a></th><td>4</td><td><a href="/psc/#topic/driver/Police%20%26%20Criminal%20Law/Bharatiya%20Nyaya%20Sanhita"><span class="not-ml">Bharatiya Nyaya Sanhita</span><span class="ml only-ml" lang="ml">ഭാരതീയ ന്യായ സംഹിത</span></a>, <a href="/psc/#topic/driver/Police%20%26%20Criminal%20Law/Bharatiya%20Nagarik%20Suraksha%20Sanhita"><span class="not-ml">Bharatiya Nagarik Suraksha Sanhita</span><span class="ml only-ml" lang="ml">ഭാരതീയ നാഗരിക് സുരക്ഷാ സംഹിത</span></a>, <a href="/psc/#topic/driver/Police%20%26%20Criminal%20Law/Kerala%20Police%20Act"><span class="not-ml">Kerala Police Act</span><span class="ml only-ml" lang="ml">കേരള പോലീസ് നിയമം</span></a></td></tr>
+            <tr><th scope="row"><a href="/psc/#topic/driver/Fire%20%26%20First%20Aid"><span class="not-ml">Fire &amp; First Aid</span><span class="ml only-ml" lang="ml">അഗ്നിസുരക്ഷയും പ്രഥമശുശ്രൂഷയും</span></a></th><td>4</td><td><a href="/psc/#topic/driver/Fire%20%26%20First%20Aid/First%20Aid"><span class="not-ml">First Aid</span><span class="ml only-ml" lang="ml">പ്രഥമശുശ്രൂഷ</span></a>, <a href="/psc/#topic/driver/Fire%20%26%20First%20Aid/Fire%20Safety"><span class="not-ml">Fire Safety</span><span class="ml only-ml" lang="ml">അഗ്നിസുരക്ഷ</span></a></td></tr>
+            <tr><th scope="row"><a href="/psc/#topic/driver/Kerala%3A%20Governance%20%26%20Welfare"><span class="not-ml">Kerala: Governance &amp; Welfare</span><span class="ml only-ml" lang="ml">കേരളം: ഭരണവും ഭരണസംവിധാനങ്ങളും</span></a></th><td>3</td><td><a href="/psc/#topic/driver/Kerala%3A%20Governance%20%26%20Welfare/Civil%20Service%20%26%20Government"><span class="not-ml">Civil Service &amp; Government</span><span class="ml only-ml" lang="ml">സിവിൽ സർവീസും സർക്കാരും</span></a>, <a href="/psc/#topic/driver/Kerala%3A%20Governance%20%26%20Welfare/Welfare%20Schemes%20%26%20Social%20Security"><span class="not-ml">Welfare Schemes &amp; Social Security</span><span class="ml only-ml" lang="ml">ക്ഷേമപദ്ധതികളും സാമൂഹിക സുരക്ഷയും</span></a>, <a href="/psc/#topic/driver/Kerala%3A%20Governance%20%26%20Welfare/Commissions%20%26%20Statutory%20Bodies"><span class="not-ml">Commissions &amp; Statutory Bodies</span><span class="ml only-ml" lang="ml">കമ്മീഷനുകളും നിയമാനുസൃത സ്ഥാപനങ്ങളും</span></a></td></tr>
+            <tr><th scope="row"><a href="/psc/#topic/driver/Physics"><span class="not-ml">Physics</span><span class="ml only-ml" lang="ml">ഭൗതികശാസ്ത്രം</span></a></th><td>3</td><td><a href="/psc/#topic/driver/Physics/Heat"><span class="not-ml">Heat</span><span class="ml only-ml" lang="ml">താപം</span></a>, <a href="/psc/#topic/driver/Physics/Light"><span class="not-ml">Light</span><span class="ml only-ml" lang="ml">പ്രകാശം</span></a></td></tr>
+            <tr><th scope="row"><a href="/psc/#topic/driver/Biology%20%26%20Public%20Health"><span class="not-ml">Biology &amp; Public Health</span><span class="ml only-ml" lang="ml">ജീവശാസ്ത്രവും പൊതുജനാരോഗ്യവും</span></a></th><td>3</td><td><a href="/psc/#topic/driver/Biology%20%26%20Public%20Health/Human%20Body"><span class="not-ml">Human Body</span><span class="ml only-ml" lang="ml">മനുഷ്യശരീരം</span></a>, <a href="/psc/#topic/driver/Biology%20%26%20Public%20Health/Environment"><span class="not-ml">Environment</span><span class="ml only-ml" lang="ml">പരിസ്ഥിതിയും പരിസ്ഥിതി പ്രശ്നങ്ങളും</span></a>, <a href="/psc/#topic/driver/Biology%20%26%20Public%20Health/Vitamins%2C%20Minerals%20%26%20Nutrition"><span class="not-ml">Vitamins, Minerals &amp; Nutrition</span><span class="ml only-ml" lang="ml">ജീവകങ്ങൾ, ധാതുക്കൾ, പോഷണം</span></a></td></tr>
+            <tr><th scope="row"><a href="/psc/#topic/driver/Excise%20Laws"><span class="not-ml">Excise Laws</span><span class="ml only-ml" lang="ml">എക്സൈസ് നിയമങ്ങൾ</span></a></th><td>3</td><td><a href="/psc/#topic/driver/Excise%20Laws/Abkari%20Act%20%26%20Liquor%20Rules"><span class="not-ml">Abkari Act &amp; Liquor Rules</span><span class="ml only-ml" lang="ml">അബ്കാരി നിയമവും മദ്യചട്ടങ്ങളും</span></a>, <a href="/psc/#topic/driver/Excise%20Laws/NDPS%20Act"><span class="not-ml">NDPS Act</span><span class="ml only-ml" lang="ml">എൻ.ഡി.പി.എസ്. നിയമം</span></a>, <a href="/psc/#topic/driver/Excise%20Laws/Vimukthi%20%26%20Excise%20Department"><span class="not-ml">Vimukthi &amp; Excise Department</span><span class="ml only-ml" lang="ml">വിമുക്തിയും എക്സൈസ് വകുപ്പും</span></a></td></tr>
+            <tr><th scope="row"><a href="/psc/#topic/driver/Chemistry"><span class="not-ml">Chemistry</span><span class="ml only-ml" lang="ml">രസതന്ത്രം</span></a></th><td>2</td><td><a href="/psc/#topic/driver/Chemistry/Atoms%20%26%20Molecules"><span class="not-ml">Atoms &amp; Molecules</span><span class="ml only-ml" lang="ml">ആറ്റവും തന്മാത്രയും</span></a>, <a href="/psc/#topic/driver/Chemistry/States%20of%20Matter%20%26%20Gas%20Laws"><span class="not-ml">States of Matter &amp; Gas Laws</span><span class="ml only-ml" lang="ml">ദ്രവ്യത്തിന്റെ അവസ്ഥകളും വാതകനിയമങ്ങളും</span></a>, <a href="/psc/#topic/driver/Chemistry/Acids%2C%20Bases%20%26%20pH"><span class="not-ml">Acids, Bases &amp; pH</span><span class="ml only-ml" lang="ml">ആസിഡ്, ആൽക്കലി, pH</span></a></td></tr>
+            <tr><th scope="row"><a href="/psc/#topic/driver/Important%20Laws"><span class="not-ml">Important Laws</span><span class="ml only-ml" lang="ml">സുപ്രധാന നിയമങ്ങൾ</span></a></th><td>2</td><td><a href="/psc/#topic/driver/Important%20Laws/Right%20to%20Information"><span class="not-ml">Right to Information</span><span class="ml only-ml" lang="ml">വിവരാവകാശ നിയമം</span></a>, <a href="/psc/#topic/driver/Important%20Laws/IT%20Act%20%26%20Cyber%20Laws"><span class="not-ml">IT Act &amp; Cyber Laws</span><span class="ml only-ml" lang="ml">ഐ.ടി. നിയമവും സൈബർ നിയമങ്ങളും</span></a>, <a href="/psc/#topic/driver/Important%20Laws/Children%20%26%20POCSO"><span class="not-ml">Children &amp; POCSO</span><span class="ml only-ml" lang="ml">കുട്ടികളുടെ സംരക്ഷണം, പോക്സോ</span></a></td></tr>
+            <tr><th scope="row"><a href="/psc/#topic/driver/Prison%20Rules"><span class="not-ml">Prison Rules</span><span class="ml only-ml" lang="ml">ജയിൽ നിയമങ്ങൾ</span></a></th><td>1</td><td><span class="not-ml">Mixed</span><span class="ml only-ml" lang="ml">പലവക</span></td></tr>
+            <tr><th scope="row"><a href="/psc/#topic/driver/Psychology"><span class="not-ml">Psychology</span><span class="ml only-ml" lang="ml">മനഃശാസ്ത്രം</span></a></th><td>1</td><td><span class="not-ml">Mixed</span><span class="ml only-ml" lang="ml">പലവക</span></td></tr>
           </tbody>
         </table>
 
-        <h2 id="samples">Sample questions <span class="ml" lang="ml">മാതൃകാ ചോദ്യങ്ങൾ</span></h2>
+        <h2 id="samples"><span class="t-en">Sample questions</span> <span class="ml t-ml" lang="ml">മാതൃകാ ചോദ്യങ്ങൾ</span></h2>
         <ol class="samples">
           <li>
             <p class="q" lang="ml">ഒരു വാഹനം വളവ് തിരിയുമ്പോൾ ഒരേ ആക്സിലിലെ ടയറുകൾ വ്യത്യസ്ത വേഗതയിൽ കറങ്ങാൻ ഉപയോഗിക്കുന്ന സംവിധാനം</p>
@@ -272,18 +319,18 @@ h2[id] { scroll-margin-top: 12px; }
               <li><b>D</b> <span lang="ml">ഡിഫറൻഷ്യൽ</span></li>
             </ul>
             <details>
-              <summary>Show answer</summary>
-              <p><b>Answer: D</b> <span lang="ml">ഡിഫറൻഷ്യൽ</span></p>
-              <p class="ml" lang="ml">വളവിൽ പുറത്തെ ചക്രം അകത്തെ ചക്രത്തേക്കാൾ കൂടുതൽ ദൂരം സഞ്ചരിക്കണം. ഒരേ ആക്സിലിലെ ചക്രങ്ങൾ വ്യത്യസ്ത വേഗതയിൽ കറങ്ങാൻ ഡിഫറൻഷ്യൽ സഹായിക്കുന്നു.</p>
-              <p>On a turn the outer wheel travels farther than the inner wheel. The differential lets the two driven wheels on an axle turn at different speeds.</p>
-              <h4>Also remember <span class="ml" lang="ml">ഇതും ഓർക്കുക</span></h4>
+              <summary><span class="not-ml">Show answer</span><span class="ml only-ml" lang="ml">ഉത്തരം കാണുക</span></summary>
+              <p><b><span class="not-ml">Answer</span><span class="ml only-ml" lang="ml">ഉത്തരം</span>: D</b> <span lang="ml">ഡിഫറൻഷ്യൽ</span></p>
+              <p class="ml t-ml" lang="ml">വളവിൽ പുറത്തെ ചക്രം അകത്തെ ചക്രത്തേക്കാൾ കൂടുതൽ ദൂരം സഞ്ചരിക്കണം. ഒരേ ആക്സിലിലെ ചക്രങ്ങൾ വ്യത്യസ്ത വേഗതയിൽ കറങ്ങാൻ ഡിഫറൻഷ്യൽ സഹായിക്കുന്നു.</p>
+              <p class="t-en">On a turn the outer wheel travels farther than the inner wheel. The differential lets the two driven wheels on an axle turn at different speeds.</p>
+              <h4><span class="t-en">Also remember</span> <span class="ml t-ml" lang="ml">ഇതും ഓർക്കുക</span></h4>
               <ul class="facts">
-                <li><span class="ml" lang="ml">കോണിലുള്ള ഷാഫ്റ്റുകൾക്കിടയിൽ ശക്തി കൈമാറുന്നത് യൂണിവേഴ്സൽ ജോയിന്റ്.</span><br />A universal joint transmits drive between shafts at an angle.</li>
-                <li><span class="ml" lang="ml">ഗിയർബോക്സിൽ നിന്ന് പിൻ ആക്സിലിലേക്ക് (ഡിഫറൻഷ്യൽ) ശക്തി എത്തിക്കുന്നത് പ്രൊപ്പല്ലർ ഷാഫ്റ്റ്.</span><br />The propeller shaft carries power from the gearbox to the rear axle (differential).</li>
-                <li><span class="ml" lang="ml">സ്റ്റിയറിംഗ് വീലിന്റെ കറക്കം സ്റ്റിയറിംഗ് ലിങ്കേജിന്റെ ചലനമാക്കുന്നത് സ്റ്റിയറിംഗ് ഗിയർ ബോക്സ്.</span><br />The steering gearbox converts the rotation of the steering wheel into movement of the steering linkage.</li>
+                <li><span class="ml t-ml line" lang="ml">കോണിലുള്ള ഷാഫ്റ്റുകൾക്കിടയിൽ ശക്തി കൈമാറുന്നത് യൂണിവേഴ്സൽ ജോയിന്റ്.</span><span class="t-en line">A universal joint transmits drive between shafts at an angle.</span></li>
+                <li><span class="ml t-ml line" lang="ml">ഗിയർബോക്സിൽ നിന്ന് പിൻ ആക്സിലിലേക്ക് (ഡിഫറൻഷ്യൽ) ശക്തി എത്തിക്കുന്നത് പ്രൊപ്പല്ലർ ഷാഫ്റ്റ്.</span><span class="t-en line">The propeller shaft carries power from the gearbox to the rear axle (differential).</span></li>
+                <li><span class="ml t-ml line" lang="ml">സ്റ്റിയറിംഗ് വീലിന്റെ കറക്കം സ്റ്റിയറിംഗ് ലിങ്കേജിന്റെ ചലനമാക്കുന്നത് സ്റ്റിയറിംഗ് ഗിയർ ബോക്സ്.</span><span class="t-en line">The steering gearbox converts the rotation of the steering wheel into movement of the steering linkage.</span></li>
               </ul>
             </details>
-            <p class="muted">Paper 107/2025-M, question 65 · <a href="/psc/#q/107-2025-M-A-065">Practise this question</a></p>
+            <p class="muted"><span class="not-ml">Paper</span><span class="ml only-ml" lang="ml">ചോദ്യപേപ്പർ</span> 107/2025-M, <span class="not-ml">question</span><span class="ml only-ml" lang="ml">ചോദ്യം</span> 65 · <a href="/psc/#q/107-2025-M-A-065"><span class="not-ml">Practise this question</span><span class="ml only-ml" lang="ml">ഈ ചോദ്യം പരിശീലിക്കുക</span></a></p>
           </li>
           <li>
             <p class="q" lang="ml">ബ്രേക്ക് അമിതമായി ഉപയോഗിച്ചത് മൂലം ലൈനർ ചൂടായി ബ്രേക്ക് ലഭിക്കാത്ത അവസ്ഥ</p>
@@ -294,18 +341,18 @@ h2[id] { scroll-margin-top: 12px; }
               <li><b>D</b> <span lang="ml">ഇതൊന്നുമല്ല</span></li>
             </ul>
             <details>
-              <summary>Show answer</summary>
-              <p><b>Answer: B</b> <span lang="ml">ബ്രേക്ക് ഫേഡിങ്</span></p>
-              <p class="ml" lang="ml">തുടർച്ചയായി ബ്രേക്ക് ചെയ്യുമ്പോൾ (ഉദാ: നീണ്ട ഇറക്കങ്ങളിൽ) ലൈനറും ഡ്രം/ഡിസ്കും അമിതമായി ചൂടായി ബ്രേക്കിന്റെ ശക്തി കുറയുന്നതാണ് ബ്രേക്ക് ഫേഡിങ്.</p>
-              <p>Brake fade is the loss of braking power when the linings and drums/discs overheat from continuous braking, e.g. on long descents.</p>
-              <h4>Also remember <span class="ml" lang="ml">ഇതും ഓർക്കുക</span></h4>
+              <summary><span class="not-ml">Show answer</span><span class="ml only-ml" lang="ml">ഉത്തരം കാണുക</span></summary>
+              <p><b><span class="not-ml">Answer</span><span class="ml only-ml" lang="ml">ഉത്തരം</span>: B</b> <span lang="ml">ബ്രേക്ക് ഫേഡിങ്</span></p>
+              <p class="ml t-ml" lang="ml">തുടർച്ചയായി ബ്രേക്ക് ചെയ്യുമ്പോൾ (ഉദാ: നീണ്ട ഇറക്കങ്ങളിൽ) ലൈനറും ഡ്രം/ഡിസ്കും അമിതമായി ചൂടായി ബ്രേക്കിന്റെ ശക്തി കുറയുന്നതാണ് ബ്രേക്ക് ഫേഡിങ്.</p>
+              <p class="t-en">Brake fade is the loss of braking power when the linings and drums/discs overheat from continuous braking, e.g. on long descents.</p>
+              <h4><span class="t-en">Also remember</span> <span class="ml t-ml" lang="ml">ഇതും ഓർക്കുക</span></h4>
               <ul class="facts">
-                <li><span class="ml" lang="ml">സ്കിഡ്ഡിങ്: ടയറുകൾക്ക് റോഡിലെ പിടിത്തം നഷ്ടപ്പെട്ട് തെന്നിനീങ്ങൽ.</span><br />Skidding: the tyres lose grip and slide on the road.</li>
-                <li><span class="ml" lang="ml">സ്പോഞ്ചി ബ്രേക്ക്: ഹൈഡ്രോളിക് ലൈനിലെ വായു മൂലം പെഡൽ മൃദുവാകുന്നത് (ബ്ലീഡിങ് വഴി പരിഹരിക്കാം).</span><br />Spongy brakes: a soft pedal, usually from air in the hydraulic lines (cured by bleeding).</li>
-                <li><span class="ml" lang="ml">ഇറക്കങ്ങളിൽ ഫേഡിങ് ഒഴിവാക്കാൻ താഴ്ന്ന ഗിയർ ഉപയോഗിക്കുക (എൻജിൻ ബ്രേക്കിങ്).</span><br />To avoid fade on descents, use a lower gear (engine braking).</li>
+                <li><span class="ml t-ml line" lang="ml">സ്കിഡ്ഡിങ്: ടയറുകൾക്ക് റോഡിലെ പിടിത്തം നഷ്ടപ്പെട്ട് തെന്നിനീങ്ങൽ.</span><span class="t-en line">Skidding: the tyres lose grip and slide on the road.</span></li>
+                <li><span class="ml t-ml line" lang="ml">സ്പോഞ്ചി ബ്രേക്ക്: ഹൈഡ്രോളിക് ലൈനിലെ വായു മൂലം പെഡൽ മൃദുവാകുന്നത് (ബ്ലീഡിങ് വഴി പരിഹരിക്കാം).</span><span class="t-en line">Spongy brakes: a soft pedal, usually from air in the hydraulic lines (cured by bleeding).</span></li>
+                <li><span class="ml t-ml line" lang="ml">ഇറക്കങ്ങളിൽ ഫേഡിങ് ഒഴിവാക്കാൻ താഴ്ന്ന ഗിയർ ഉപയോഗിക്കുക (എൻജിൻ ബ്രേക്കിങ്).</span><span class="t-en line">To avoid fade on descents, use a lower gear (engine braking).</span></li>
               </ul>
             </details>
-            <p class="muted">Paper 107/2025-M, question 72 · <a href="/psc/#q/107-2025-M-A-072">Practise this question</a></p>
+            <p class="muted"><span class="not-ml">Paper</span><span class="ml only-ml" lang="ml">ചോദ്യപേപ്പർ</span> 107/2025-M, <span class="not-ml">question</span><span class="ml only-ml" lang="ml">ചോദ്യം</span> 72 · <a href="/psc/#q/107-2025-M-A-072"><span class="not-ml">Practise this question</span><span class="ml only-ml" lang="ml">ഈ ചോദ്യം പരിശീലിക്കുക</span></a></p>
           </li>
           <li>
             <p class="q" lang="ml">1988-ലെ മോട്ടോർ വാഹനനിയമത്തിലെ സെക്ഷൻ (Section) 129 പ്രതിപാദിക്കുന്നത് എന്തിനെ കുറിച്ചാണ് ?</p>
@@ -316,17 +363,17 @@ h2[id] { scroll-margin-top: 12px; }
               <li><b>D</b> <span lang="ml">ട്രാഫിക് സിഗ്നൽ ലംഘനത്തെപ്പറ്റി</span></li>
             </ul>
             <details>
-              <summary>Show answer</summary>
-              <p><b>Answer: B</b> <span lang="ml">മോട്ടോർ സൈക്കിൾ ഓടിക്കുമ്പോൾ ഹെൽമെറ്റ് ധരിക്കുന്നതിനെപ്പറ്റി</span></p>
-              <p class="ml" lang="ml">നാല് വയസ്സിനു മുകളിലുള്ള, മോട്ടോർ സൈക്കിൾ ഓടിക്കുന്ന അല്ലെങ്കിൽ അതിൽ യാത്ര ചെയ്യുന്ന ഓരോരുത്തരും നിർദ്ദിഷ്ട നിലവാരത്തിലുള്ള ഹെൽമെറ്റ് ധരിക്കണമെന്ന് സെക്ഷൻ 129 പറയുന്നു. തലപ്പാവ് ധരിച്ച സിഖുകാർക്ക് ഇളവുണ്ട്.</p>
-              <p>Section 129 requires every person aged above four years driving or riding on a motorcycle to wear protective headgear (helmet) of the prescribed standard. Turbaned Sikhs are exempt.</p>
-              <h4>Also remember <span class="ml" lang="ml">ഇതും ഓർക്കുക</span></h4>
+              <summary><span class="not-ml">Show answer</span><span class="ml only-ml" lang="ml">ഉത്തരം കാണുക</span></summary>
+              <p><b><span class="not-ml">Answer</span><span class="ml only-ml" lang="ml">ഉത്തരം</span>: B</b> <span lang="ml">മോട്ടോർ സൈക്കിൾ ഓടിക്കുമ്പോൾ ഹെൽമെറ്റ് ധരിക്കുന്നതിനെപ്പറ്റി</span></p>
+              <p class="ml t-ml" lang="ml">നാല് വയസ്സിനു മുകളിലുള്ള, മോട്ടോർ സൈക്കിൾ ഓടിക്കുന്ന അല്ലെങ്കിൽ അതിൽ യാത്ര ചെയ്യുന്ന ഓരോരുത്തരും നിർദ്ദിഷ്ട നിലവാരത്തിലുള്ള ഹെൽമെറ്റ് ധരിക്കണമെന്ന് സെക്ഷൻ 129 പറയുന്നു. തലപ്പാവ് ധരിച്ച സിഖുകാർക്ക് ഇളവുണ്ട്.</p>
+              <p class="t-en">Section 129 requires every person aged above four years driving or riding on a motorcycle to wear protective headgear (helmet) of the prescribed standard. Turbaned Sikhs are exempt.</p>
+              <h4><span class="t-en">Also remember</span> <span class="ml t-ml" lang="ml">ഇതും ഓർക്കുക</span></h4>
               <ul class="facts">
-                <li><span class="ml" lang="ml">ഹെൽമെറ്റ് ധരിക്കാത്തതിനുള്ള ശിക്ഷ സെക്ഷൻ 194D-യിൽ: ₹1,000 പിഴയും 3 മാസം ലൈസൻസ് അയോഗ്യതയും.</span><br />The penalty for not wearing a helmet is under Section 194D: ₹1,000 and disqualification of the licence for 3 months.</li>
-                <li><span class="ml" lang="ml">സെക്ഷൻ 113: ഭാരപരിധി; സെക്ഷൻ 112: വേഗപരിധി.</span><br />Section 113: limits of weight; Section 112: limits of speed.</li>
+                <li><span class="ml t-ml line" lang="ml">ഹെൽമെറ്റ് ധരിക്കാത്തതിനുള്ള ശിക്ഷ സെക്ഷൻ 194D-യിൽ: ₹1,000 പിഴയും 3 മാസം ലൈസൻസ് അയോഗ്യതയും.</span><span class="t-en line">The penalty for not wearing a helmet is under Section 194D: ₹1,000 and disqualification of the licence for 3 months.</span></li>
+                <li><span class="ml t-ml line" lang="ml">സെക്ഷൻ 113: ഭാരപരിധി; സെക്ഷൻ 112: വേഗപരിധി.</span><span class="t-en line">Section 113: limits of weight; Section 112: limits of speed.</span></li>
               </ul>
             </details>
-            <p class="muted">Paper 085/2025-M, question 87 · <a href="/psc/#q/085-2025-M-A-087">Practise this question</a></p>
+            <p class="muted"><span class="not-ml">Paper</span><span class="ml only-ml" lang="ml">ചോദ്യപേപ്പർ</span> 085/2025-M, <span class="not-ml">question</span><span class="ml only-ml" lang="ml">ചോദ്യം</span> 87 · <a href="/psc/#q/085-2025-M-A-087"><span class="not-ml">Practise this question</span><span class="ml only-ml" lang="ml">ഈ ചോദ്യം പരിശീലിക്കുക</span></a></p>
           </li>
           <li>
             <p class="q" lang="ml">ട്രാൻസ്പോർട്ട് വാഹനം ഓടിക്കുന്നതിനുള്ള കുറഞ്ഞ പ്രായപരിധി</p>
@@ -337,17 +384,17 @@ h2[id] { scroll-margin-top: 12px; }
               <li><b>D</b> <span lang="ml">18</span></li>
             </ul>
             <details>
-              <summary>Show answer</summary>
-              <p><b>Answer: C</b> <span lang="ml">20</span></p>
-              <p class="ml" lang="ml">മോട്ടോർ വാഹന നിയമം 1988, വകുപ്പ് 4(2): 20 വയസ്സിൽ താഴെയുള്ളവർ പൊതുസ്ഥലത്ത് ട്രാൻസ്പോർട്ട് വാഹനം ഓടിക്കാൻ പാടില്ല.</p>
-              <p>Section 4(2) of the Motor Vehicles Act, 1988: no person under 20 years of age shall drive a transport vehicle in a public place.</p>
-              <h4>Also remember <span class="ml" lang="ml">ഇതും ഓർക്കുക</span></h4>
+              <summary><span class="not-ml">Show answer</span><span class="ml only-ml" lang="ml">ഉത്തരം കാണുക</span></summary>
+              <p><b><span class="not-ml">Answer</span><span class="ml only-ml" lang="ml">ഉത്തരം</span>: C</b> <span lang="ml">20</span></p>
+              <p class="ml t-ml" lang="ml">മോട്ടോർ വാഹന നിയമം 1988, വകുപ്പ് 4(2): 20 വയസ്സിൽ താഴെയുള്ളവർ പൊതുസ്ഥലത്ത് ട്രാൻസ്പോർട്ട് വാഹനം ഓടിക്കാൻ പാടില്ല.</p>
+              <p class="t-en">Section 4(2) of the Motor Vehicles Act, 1988: no person under 20 years of age shall drive a transport vehicle in a public place.</p>
+              <h4><span class="t-en">Also remember</span> <span class="ml t-ml" lang="ml">ഇതും ഓർക്കുക</span></h4>
               <ul class="facts">
-                <li><span class="ml" lang="ml">16 വയസ്സ്: 50 സി.സി. വരെയുള്ള ഗിയറില്ലാത്ത മോട്ടോർസൈക്കിൾ (രക്ഷിതാവിന്റെ സമ്മതത്തോടെ).</span><br />16 years: motorcycle without gear, engine up to 50 cc (with parent's consent).</li>
-                <li><span class="ml" lang="ml">18 വയസ്സ്: മോട്ടോർ വാഹനം ഓടിക്കാനുള്ള പൊതുവായ കുറഞ്ഞ പ്രായം (വകുപ്പ് 4(1)).</span><br />18 years: general minimum age for driving a motor vehicle (Section 4(1)).</li>
+                <li><span class="ml t-ml line" lang="ml">16 വയസ്സ്: 50 സി.സി. വരെയുള്ള ഗിയറില്ലാത്ത മോട്ടോർസൈക്കിൾ (രക്ഷിതാവിന്റെ സമ്മതത്തോടെ).</span><span class="t-en line">16 years: motorcycle without gear, engine up to 50 cc (with parent's consent).</span></li>
+                <li><span class="ml t-ml line" lang="ml">18 വയസ്സ്: മോട്ടോർ വാഹനം ഓടിക്കാനുള്ള പൊതുവായ കുറഞ്ഞ പ്രായം (വകുപ്പ് 4(1)).</span><span class="t-en line">18 years: general minimum age for driving a motor vehicle (Section 4(1)).</span></li>
               </ul>
             </details>
-            <p class="muted">Paper 089/2025-M, question 73 · <a href="/psc/#q/089-2025-M-A-073">Practise this question</a></p>
+            <p class="muted"><span class="not-ml">Paper</span><span class="ml only-ml" lang="ml">ചോദ്യപേപ്പർ</span> 089/2025-M, <span class="not-ml">question</span><span class="ml only-ml" lang="ml">ചോദ്യം</span> 73 · <a href="/psc/#q/089-2025-M-A-073"><span class="not-ml">Practise this question</span><span class="ml only-ml" lang="ml">ഈ ചോദ്യം പരിശീലിക്കുക</span></a></p>
           </li>
           <li>
             <p class="q" lang="ml">ഒരു വാഹനത്തിൽ ഓഡോമീറ്റർ ഉപയോഗിക്കുന്നത് എന്തിന് ?</p>
@@ -358,33 +405,33 @@ h2[id] { scroll-margin-top: 12px; }
               <li><b>D</b> <span lang="ml">വാഹനം അതുവരെ ഓടിയിട്ടുള്ള മൊത്തം കിലോമീറ്റർ അറിയാൻ</span></li>
             </ul>
             <details>
-              <summary>Show answer</summary>
-              <p><b>Answer: D</b> <span lang="ml">വാഹനം അതുവരെ ഓടിയിട്ടുള്ള മൊത്തം കിലോമീറ്റർ അറിയാൻ</span></p>
-              <p class="ml" lang="ml">വാഹനം ആകെ ഓടിയ ദൂരം രേഖപ്പെടുത്തുന്ന ഉപകരണമാണ് ഓഡോമീറ്റർ.</p>
-              <p>An odometer records the total distance the vehicle has travelled.</p>
-              <h4>Also remember <span class="ml" lang="ml">ഇതും ഓർക്കുക</span></h4>
+              <summary><span class="not-ml">Show answer</span><span class="ml only-ml" lang="ml">ഉത്തരം കാണുക</span></summary>
+              <p><b><span class="not-ml">Answer</span><span class="ml only-ml" lang="ml">ഉത്തരം</span>: D</b> <span lang="ml">വാഹനം അതുവരെ ഓടിയിട്ടുള്ള മൊത്തം കിലോമീറ്റർ അറിയാൻ</span></p>
+              <p class="ml t-ml" lang="ml">വാഹനം ആകെ ഓടിയ ദൂരം രേഖപ്പെടുത്തുന്ന ഉപകരണമാണ് ഓഡോമീറ്റർ.</p>
+              <p class="t-en">An odometer records the total distance the vehicle has travelled.</p>
+              <h4><span class="t-en">Also remember</span> <span class="ml t-ml" lang="ml">ഇതും ഓർക്കുക</span></h4>
               <ul class="facts">
-                <li><span class="ml" lang="ml">സ്പീഡോമീറ്റർ: വാഹനത്തിന്റെ വേഗത കാണിക്കുന്നു.</span><br />Speedometer: shows the vehicle's speed.</li>
-                <li><span class="ml" lang="ml">ഫ്യുവൽ ഗേജ്: ഇന്ധനത്തിന്റെ അളവ് കാണിക്കുന്നു.</span><br />Fuel gauge: shows the fuel level.</li>
-                <li><span class="ml" lang="ml">ടാക്കോമീറ്റർ: എൻജിന്റെ വേഗം RPM-ൽ കാണിക്കുന്നു.</span><br />Tachometer: shows engine speed in RPM.</li>
+                <li><span class="ml t-ml line" lang="ml">സ്പീഡോമീറ്റർ: വാഹനത്തിന്റെ വേഗത കാണിക്കുന്നു.</span><span class="t-en line">Speedometer: shows the vehicle's speed.</span></li>
+                <li><span class="ml t-ml line" lang="ml">ഫ്യുവൽ ഗേജ്: ഇന്ധനത്തിന്റെ അളവ് കാണിക്കുന്നു.</span><span class="t-en line">Fuel gauge: shows the fuel level.</span></li>
+                <li><span class="ml t-ml line" lang="ml">ടാക്കോമീറ്റർ: എൻജിന്റെ വേഗം RPM-ൽ കാണിക്കുന്നു.</span><span class="t-en line">Tachometer: shows engine speed in RPM.</span></li>
               </ul>
             </details>
-            <p class="muted">Paper 085/2025-M, question 84 · <a href="/psc/#q/085-2025-M-A-084">Practise this question</a></p>
+            <p class="muted"><span class="not-ml">Paper</span><span class="ml only-ml" lang="ml">ചോദ്യപേപ്പർ</span> 085/2025-M, <span class="not-ml">question</span><span class="ml only-ml" lang="ml">ചോദ്യം</span> 84 · <a href="/psc/#q/085-2025-M-A-084"><span class="not-ml">Practise this question</span><span class="ml only-ml" lang="ml">ഈ ചോദ്യം പരിശീലിക്കുക</span></a></p>
           </li>
         </ol>
 
-        <h2>Other exams <span class="ml" lang="ml">മറ്റ് പരീക്ഷകൾ</span></h2>
+        <h2><span class="t-en">Other exams</span> <span class="ml t-ml" lang="ml">മറ്റ് പരീക്ഷകൾ</span></h2>
         <ul class="exams">
-          <li><a href="/psc/ldc/">LDC / Clerk</a></li>
-          <li><a href="/psc/lgs/">LGS / Attender</a></li>
-          <li><a href="/psc/10th-prelims/">10th Prelims</a></li>
-          <li><a href="/psc/typist/">Typist / Office Assistant</a></li>
-          <li><a href="/psc/junior-assistant/">Junior Assistant</a></li>
-          <li><a href="/psc/police-excise-fire/">Police, Prison, Excise, Fire, Forest</a></li>
-          <li><a href="/psc/degree-prelims/">Degree Prelims</a></li>
-          <li><a href="/psc/degree-mains/">Degree Mains</a></li>
-          <li><a href="/psc/10th-level/">Other 10th-level posts</a></li>
-          <li><a href="/psc/general-knowledge/">General knowledge: office-holders, awards and sports</a></li>
+          <li><a href="/psc/ldc/"><span class="not-ml">LDC / Clerk</span><span class="ml only-ml" lang="ml">എൽ.ഡി. ക്ലർക്ക്</span></a></li>
+          <li><a href="/psc/lgs/"><span class="not-ml">LGS / Attender</span><span class="ml only-ml" lang="ml">ലാസ്റ്റ് ഗ്രേഡ് / അറ്റൻഡർ</span></a></li>
+          <li><a href="/psc/10th-prelims/"><span class="not-ml">10th Prelims</span><span class="ml only-ml" lang="ml">പത്താം ക്ലാസ് പ്രിലിംസ്</span></a></li>
+          <li><a href="/psc/typist/"><span class="not-ml">Typist / Office Assistant</span><span class="ml only-ml" lang="ml">ടൈപ്പിസ്റ്റ് / ഓഫീസ് അസിസ്റ്റന്റ്</span></a></li>
+          <li><a href="/psc/junior-assistant/"><span class="not-ml">Junior Assistant</span><span class="ml only-ml" lang="ml">ജൂനിയർ അസിസ്റ്റന്റ്</span></a></li>
+          <li><a href="/psc/police-excise-fire/"><span class="not-ml">Police, Prison, Excise, Fire, Forest</span><span class="ml only-ml" lang="ml">പോലീസ്, ജയിൽ, എക്സൈസ്, ഫയർ, ഫോറസ്റ്റ്</span></a></li>
+          <li><a href="/psc/degree-prelims/"><span class="not-ml">Degree Prelims</span><span class="ml only-ml" lang="ml">ഡിഗ്രി പ്രിലിംസ്</span></a></li>
+          <li><a href="/psc/degree-mains/"><span class="not-ml">Degree Mains</span><span class="ml only-ml" lang="ml">ഡിഗ്രി മെയിൻസ്</span></a></li>
+          <li><a href="/psc/10th-level/"><span class="not-ml">Other 10th-level posts</span><span class="ml only-ml" lang="ml">മറ്റ് പത്താം ക്ലാസ് തസ്തികകൾ</span></a></li>
+          <li><a href="/psc/general-knowledge/"><span class="not-ml">General knowledge: office-holders, awards and sports</span><span class="ml only-ml" lang="ml">പൊതുവിജ്ഞാനം: പദവികൾ, അവാർഡുകൾ, കായികം</span></a></li>
         </ul>
       </main>
       <footer class="muted">

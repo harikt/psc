@@ -73,14 +73,20 @@ p { margin: 8px 0; }
 .ml { font-family: "Noto Sans Malayalam", "Inter", sans-serif; }
 .muted { color: var(--muted); font-size: 0.9rem; }
 
-.top { display: flex; justify-content: space-between; align-items: center; gap: 12px; padding: 16px 0; }
+.top { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 12px; padding: 16px 0; }
+.controls { display: flex; flex-wrap: wrap; gap: 8px; margin-left: auto; }
+.seg { display: inline-flex; border: 1px solid var(--line); border-radius: 10px; overflow: hidden; }
+.seg button { border: none; background: var(--surface); color: var(--text); font: inherit; font-size: 0.9rem; padding: 6px 12px; cursor: pointer; }
+.seg button.on { background: var(--accent-soft); color: var(--accent); font-weight: 600; }
+/* Phones: the buttons go under the name and the link. */
+@media (max-width: 720px) { .controls { order: 3; flex-basis: 100%; margin: 0; } .seg button { font-size: 0.82rem; padding: 6px 9px; } }
 .brand { color: var(--text); text-decoration: none; font-weight: 700; font-size: 1.15rem; }
 .brand span { color: var(--accent); font-size: 0.8em; font-weight: 600; }
 
 h1 { font-size: 1.6rem; line-height: 1.3; margin: 12px 0 16px; }
-h1 .ml { display: block; font-size: 1.15rem; line-height: 1.5; margin-top: 6px; }
+h1 .t-ml { display: block; font-size: 1.15rem; line-height: 1.5; margin-top: 6px; }
 h2 { font-size: 1.2rem; margin: 36px 0 8px; }
-h2 .ml { font-size: 0.95rem; font-weight: 600; color: var(--muted); margin-left: 6px; }
+h2 .t-ml { font-size: 0.95rem; font-weight: 600; color: var(--muted); margin-left: 6px; }
 
 .mock {
   display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px 24px; margin-top: 20px;
@@ -106,7 +112,11 @@ h3 { font-size: 1rem; color: var(--muted); margin: 24px 0 8px; }
 table { width: 100%; border-collapse: collapse; margin-top: 12px; }
 th, td { text-align: left; vertical-align: top; padding: 8px 12px 8px 0; border-top: 1px solid var(--line); }
 thead th { border-top: none; color: var(--muted); font-size: 0.85rem; }
-td a { display: inline-block; }
+/* Long Malayalam words break instead of making the page wider than a phone. */
+th, td { overflow-wrap: anywhere; }
+.topics { table-layout: fixed; }
+.topics th:nth-child(1) { width: 38%; }
+.topics th:nth-child(2) { width: 5.4em; }
 td:nth-child(2) { font-variant-numeric: tabular-nums; }
 
 
@@ -127,12 +137,18 @@ footer { margin-top: 40px; padding-top: 12px; border-top: 1px solid var(--line);
 .award[open] { padding-bottom: 16px; }
 .award summary { padding: 12px 0; }
 .award h3 { display: inline-block; vertical-align: top; width: calc(100% - 1.5em); color: var(--text); font-size: 1.05rem; margin: 0; }
-.award h3 .ml { display: block; font-size: 0.95rem; font-weight: 600; color: var(--muted); }
+.award h3 .t-ml { display: block; font-size: 0.95rem; font-weight: 600; color: var(--muted); }
 .award table { table-layout: fixed; }
 .award th { width: 34%; font-weight: 600; }
 .award th .muted { font-weight: 400; }
 .award th, .award td { overflow-wrap: anywhere; }
 h2[id] { scroll-margin-top: 12px; }
+.line { display: block; }
+.note { color: var(--muted); font-size: 0.9rem; }
+
+/* Language: both, unless one is chosen. Last, so that nothing above shows the hidden one again. */
+:root[data-lang="ml"] :is(h1, h2, .award h3) .t-ml { font-size: inherit; font-weight: inherit; color: inherit; margin: 0; }
+:root[data-lang="ml"] :is(.t-en, .not-ml), :root[data-lang="en"] .t-ml, :root:not([data-lang="ml"]) .only-ml { display: none; }
 </style>
     <!-- Google Tag Manager (GTM-NH3LJZW7). Google Analytics is set up inside the GTM container. -->
     <script>
@@ -169,204 +185,235 @@ h2[id] { scroll-margin-top: 12px; }
     <div class="page">
       <header class="top">
         <a class="brand" href="/psc/">Utharam <span>Kerala PSC</span></a>
-        <a href="/psc/#exam/degree-mains">Practise by subject</a>
+        <div class="controls">
+          <div class="seg" role="group" aria-label="Language" data-key="psc.lang"><button type="button" value="both">Both</button><button type="button" value="ml">മലയാളം</button><button type="button" value="en">English</button></div>
+          <div class="seg" role="group" aria-label="Theme" data-key="psc.theme"><button type="button" value="auto" title="Follow system setting" aria-label="Follow system setting">Auto</button><button type="button" value="light" title="Light theme" aria-label="Light theme">☀</button><button type="button" value="dark" title="Dark theme" aria-label="Dark theme">☾</button></div>
+        </div>
+        <a href="/psc/#exam/degree-mains"><span class="not-ml">Practise by subject</span><span class="ml only-ml" lang="ml">വിഷയം തിരിച്ച് പഠിക്കുക</span></a>
       </header>
+      <script>
+        (function () {
+          var groups = document.querySelectorAll(".seg"), first = { "psc.lang": "both", "psc.theme": "auto" };
+          function show() {
+            groups.forEach(function (g) {
+              var key = g.dataset.key, now = first[key];
+              try { now = JSON.parse(localStorage.getItem(key)) || now; } catch (e) {}
+              set(g, now);
+            });
+          }
+          function set(g, now) {
+            var name = g.dataset.key === "psc.lang" ? "data-lang" : "data-theme", root = document.documentElement;
+            if (now === first[g.dataset.key]) root.removeAttribute(name); else root.setAttribute(name, now);
+            g.querySelectorAll("button").forEach(function (b) { b.className = b.value === now ? "on" : ""; b.setAttribute("aria-pressed", b.value === now); });
+          }
+          groups.forEach(function (g) {
+            g.addEventListener("click", function (e) {
+              var b = e.target.closest("button");
+              if (!b) return;
+              try { localStorage.setItem(g.dataset.key, JSON.stringify(b.value)); } catch (e) {}
+              set(g, b.value);
+            });
+          });
+          show();
+          addEventListener("pageshow", show); // back from the app, where the choice may have changed
+        })();
+      </script>
       <main>
-        <h1>Kerala PSC Degree Mains Previous Question Papers<span class="ml" lang="ml">കേരള പി.എസ്.സി ഡിഗ്രി മെയിൻസ് മുൻവർഷ ചോദ്യപേപ്പറുകൾ</span></h1>
-        <p>Degree Level Main (Sub Inspector, Excise Inspector, University Assistant, Assistant Auditor etc.) papers set by Kerala PSC, with the official answers and an explanation for each question.</p>
-        <p class="ml" lang="ml">സബ് ഇൻസ്പെക്ടർ, എക്സൈസ് ഇൻസ്പെക്ടർ, യൂണിവേഴ്സിറ്റി അസിസ്റ്റന്റ്, അസിസ്റ്റന്റ് ഓഡിറ്റർ തുടങ്ങിയ ഡിഗ്രി മെയിൻ പരീക്ഷകളുടെ ചോദ്യപേപ്പറുകൾ, ഉത്തരങ്ങളും വിശദീകരണങ്ങളും സഹിതം.</p>
-        <p class="muted">13 papers · 1,300 questions (20 cancelled by PSC)</p>
+        <h1><span class="t-en">Kerala PSC Degree Mains Previous Question Papers</span> <span class="ml t-ml" lang="ml">കേരള പി.എസ്.സി ഡിഗ്രി മെയിൻസ് മുൻവർഷ ചോദ്യപേപ്പറുകൾ</span></h1>
+        <p class="t-en">Degree Level Main (Sub Inspector, Excise Inspector, University Assistant, Assistant Auditor etc.) papers set by Kerala PSC, with the official answers and an explanation for each question.</p>
+        <p class="ml t-ml" lang="ml">സബ് ഇൻസ്പെക്ടർ, എക്സൈസ് ഇൻസ്പെക്ടർ, യൂണിവേഴ്സിറ്റി അസിസ്റ്റന്റ്, അസിസ്റ്റന്റ് ഓഡിറ്റർ തുടങ്ങിയ ഡിഗ്രി മെയിൻ പരീക്ഷകളുടെ ചോദ്യപേപ്പറുകൾ, ഉത്തരങ്ങളും വിശദീകരണങ്ങളും സഹിതം.</p>
+        <p class="muted"><span class="not-ml">13 papers · 1,300 questions (20 cancelled by PSC)</span><span class="ml only-ml" lang="ml">13 ചോദ്യപേപ്പർ · 1,300 ചോദ്യങ്ങൾ (20 എണ്ണം പി.എസ്.സി. റദ്ദാക്കി)</span></p>
 
         <section class="mock">
           <div>
-            <h2>Degree Mains mock test</h2>
-            <p>100 marks · 90 minutes · ⅓ mark lost for each wrong answer</p>
-            <p class="muted">Questions from these papers, in this exam's usual subject mix. Free, no sign-up.</p>
+            <h2><span class="not-ml">Degree Mains mock test</span><span class="ml only-ml" lang="ml">ഡിഗ്രി മെയിൻസ്: മാതൃകാ പരീക്ഷ</span></h2>
+            <p><span class="not-ml">100 marks · 90 minutes · ⅓ mark lost for each wrong answer</span><span class="ml only-ml" lang="ml">100 മാർക്ക് · 90 മിനിറ്റ് · ഓരോ തെറ്റുത്തരത്തിനും ⅓ മാർക്ക് കുറയും</span></p>
+            <p class="muted"><span class="not-ml">Questions from these papers, in this exam's usual subject mix. Free, no sign-up.</span><span class="ml only-ml" lang="ml">ഈ ചോദ്യപേപ്പറുകളിൽനിന്നുള്ള ചോദ്യങ്ങൾ, ഈ പരീക്ഷയിലെ പതിവ് വിഷയക്രമത്തിൽ. സൗജന്യം.</span></p>
           </div>
-          <a class="button" href="/psc/#mock/degree-mains">Start mock test</a>
+          <a class="button" href="/psc/#mock/degree-mains"><span class="not-ml">Start mock test</span><span class="ml only-ml" lang="ml">പരീക്ഷ തുടങ്ങുക</span></a>
         </section>
 
         <nav class="jump" aria-label="On this page">
-          <a href="#papers">Papers</a> <a href="#topics">Topics</a> <a href="#samples">Sample questions</a>
+          <a href="#papers"><span class="not-ml">Papers</span><span class="ml only-ml" lang="ml">ചോദ്യപേപ്പറുകൾ</span></a> <a href="#topics"><span class="not-ml">Topics</span><span class="ml only-ml" lang="ml">വിഷയങ്ങൾ</span></a> <a href="#samples"><span class="not-ml">Sample questions</span><span class="ml only-ml" lang="ml">മാതൃകാ ചോദ്യങ്ങൾ</span></a>
         </nav>
 
-        <h2 id="papers">Question papers <span class="ml" lang="ml">ചോദ്യപേപ്പറുകൾ</span></h2>
+        <h2 id="papers"><span class="t-en">Question papers</span> <span class="ml t-ml" lang="ml">ചോദ്യപേപ്പറുകൾ</span></h2>
 
         <h3>2026</h3>
         <ul class="papers">
           <li>
             <a class="paper" href="/psc/#paper/103-2026-M">Assistant (Kerala Administrative Tribunal)</a>
-            <div class="muted">8 December 2026 · 103/2026-M · 90 minutes</div>
-            <div class="links"><a href="https://www.keralapsc.gov.in/sites/default/files/2026-12/103-26-M%20-%20%28A%29.pdf">PSC question paper</a> · <a href="https://www.keralapsc.gov.in/sites/default/files/2026-12/AnswerKeysFromJumpled-M.pdf">PSC provisional key</a></div>
+            <div class="muted">8 December 2026 · 103/2026-M · 90 <span class="not-ml">minutes</span><span class="ml only-ml" lang="ml">മിനിറ്റ്</span></div>
+            <div class="links"><a href="https://www.keralapsc.gov.in/sites/default/files/2026-12/103-26-M%20-%20%28A%29.pdf"><span class="not-ml">PSC question paper</span><span class="ml only-ml" lang="ml">പി.എസ്.സി. ചോദ്യപേപ്പർ</span></a> · <a href="https://www.keralapsc.gov.in/sites/default/files/2026-12/AnswerKeysFromJumpled-M.pdf"><span class="not-ml">PSC provisional key</span><span class="ml only-ml" lang="ml">പി.എസ്.സി. താൽക്കാലിക ഉത്തരസൂചിക</span></a></div>
           </li>
           <li>
             <a class="paper" href="/psc/#paper/096-2026-M">Excise Inspector (Trainee)</a>
-            <div class="muted">17 November 2026 · 096/2026-M · 90 minutes</div>
-            <div class="links"><a href="https://www.keralapsc.gov.in/sites/default/files/2026-11/096-2026-M-A.pdf">PSC question paper</a> · <a href="https://www.keralapsc.gov.in/sites/default/files/2026-11/Answer%20Keys%20Malayalam.pdf">PSC provisional key</a></div>
+            <div class="muted">17 November 2026 · 096/2026-M · 90 <span class="not-ml">minutes</span><span class="ml only-ml" lang="ml">മിനിറ്റ്</span></div>
+            <div class="links"><a href="https://www.keralapsc.gov.in/sites/default/files/2026-11/096-2026-M-A.pdf"><span class="not-ml">PSC question paper</span><span class="ml only-ml" lang="ml">പി.എസ്.സി. ചോദ്യപേപ്പർ</span></a> · <a href="https://www.keralapsc.gov.in/sites/default/files/2026-11/Answer%20Keys%20Malayalam.pdf"><span class="not-ml">PSC provisional key</span><span class="ml only-ml" lang="ml">പി.എസ്.സി. താൽക്കാലിക ഉത്തരസൂചിക</span></a></div>
           </li>
           <li>
             <a class="paper" href="/psc/#paper/095-2026-M">Assistant Jailor Grade I / Superintendent Sub Jail / Supervisor Open Prison</a>
-            <div class="muted">11 November 2026 · 095/2026-M · 90 minutes</div>
-            <div class="links"><a href="https://www.keralapsc.gov.in/sites/default/files/2026-11/095-2026-M-A_0.pdf">PSC question paper</a> · <a href="https://www.keralapsc.gov.in/sites/default/files/2026-11/Malayalam%20Answer%20Key_0.pdf">PSC provisional key</a></div>
+            <div class="muted">11 November 2026 · 095/2026-M · 90 <span class="not-ml">minutes</span><span class="ml only-ml" lang="ml">മിനിറ്റ്</span></div>
+            <div class="links"><a href="https://www.keralapsc.gov.in/sites/default/files/2026-11/095-2026-M-A_0.pdf"><span class="not-ml">PSC question paper</span><span class="ml only-ml" lang="ml">പി.എസ്.സി. ചോദ്യപേപ്പർ</span></a> · <a href="https://www.keralapsc.gov.in/sites/default/files/2026-11/Malayalam%20Answer%20Key_0.pdf"><span class="not-ml">PSC provisional key</span><span class="ml only-ml" lang="ml">പി.എസ്.സി. താൽക്കാലിക ഉത്തരസൂചിക</span></a></div>
           </li>
           <li>
             <a class="paper" href="/psc/#paper/093-2026-M">Special Branch Assistant, SBCID (Kerala Police Service)</a>
-            <div class="muted">28 October 2026 · 093/2026-M · 90 minutes</div>
-            <div class="links"><a href="https://www.keralapsc.gov.in/sites/default/files/2026-10/93-26-M%20%28A%29.pdf">PSC question paper</a> · <a href="https://www.keralapsc.gov.in/sites/default/files/2026-10/AnswerKey%20093-2026%20M.pdf">PSC provisional key</a></div>
+            <div class="muted">28 October 2026 · 093/2026-M · 90 <span class="not-ml">minutes</span><span class="ml only-ml" lang="ml">മിനിറ്റ്</span></div>
+            <div class="links"><a href="https://www.keralapsc.gov.in/sites/default/files/2026-10/93-26-M%20%28A%29.pdf"><span class="not-ml">PSC question paper</span><span class="ml only-ml" lang="ml">പി.എസ്.സി. ചോദ്യപേപ്പർ</span></a> · <a href="https://www.keralapsc.gov.in/sites/default/files/2026-10/AnswerKey%20093-2026%20M.pdf"><span class="not-ml">PSC provisional key</span><span class="ml only-ml" lang="ml">പി.എസ്.സി. താൽക്കാലിക ഉത്തരസൂചിക</span></a></div>
           </li>
           <li>
             <a class="paper" href="/psc/#paper/091-2026-M">Assistant (Universities in Kerala)</a>
-            <div class="muted">14 October 2026 · 091/2026-M · 90 minutes</div>
-            <div class="links"><a href="https://www.keralapsc.gov.in/sites/default/files/2026-10/University%20Assistant%20Malayalam.pdf">PSC question paper</a> · <a href="https://www.keralapsc.gov.in/sites/default/files/2026-11/final_key_malayalam.pdf">PSC answer key</a></div>
+            <div class="muted">14 October 2026 · 091/2026-M · 90 <span class="not-ml">minutes</span><span class="ml only-ml" lang="ml">മിനിറ്റ്</span></div>
+            <div class="links"><a href="https://www.keralapsc.gov.in/sites/default/files/2026-10/University%20Assistant%20Malayalam.pdf"><span class="not-ml">PSC question paper</span><span class="ml only-ml" lang="ml">പി.എസ്.സി. ചോദ്യപേപ്പർ</span></a> · <a href="https://www.keralapsc.gov.in/sites/default/files/2026-11/final_key_malayalam.pdf"><span class="not-ml">PSC answer key</span><span class="ml only-ml" lang="ml">പി.എസ്.സി. ഉത്തരസൂചിക</span></a></div>
           </li>
           <li>
             <a class="paper" href="/psc/#paper/003-2026-M">Administrative Assistant (Kerala Police Department)</a>
-            <div class="muted">17 January 2026 · 003/2026-M · 90 minutes</div>
-            <div class="links"><a href="https://www.keralapsc.gov.in/sites/default/files/2026-01/003-2026-M-A.pdf">PSC question paper</a> · <a href="https://www.keralapsc.gov.in/sites/default/files/2026-02/administrative_assistant_M.pdf">PSC answer key</a></div>
+            <div class="muted">17 January 2026 · 003/2026-M · 90 <span class="not-ml">minutes</span><span class="ml only-ml" lang="ml">മിനിറ്റ്</span></div>
+            <div class="links"><a href="https://www.keralapsc.gov.in/sites/default/files/2026-01/003-2026-M-A.pdf"><span class="not-ml">PSC question paper</span><span class="ml only-ml" lang="ml">പി.എസ്.സി. ചോദ്യപേപ്പർ</span></a> · <a href="https://www.keralapsc.gov.in/sites/default/files/2026-02/administrative_assistant_M.pdf"><span class="not-ml">PSC answer key</span><span class="ml only-ml" lang="ml">പി.എസ്.സി. ഉത്തരസൂചിക</span></a></div>
           </li>
         </ul>
         <h3>2025</h3>
         <ul class="papers">
           <li>
             <a class="paper" href="/psc/#paper/176-2025-M">Deputy Superintendent of Police (Trainee)</a>
-            <div class="muted">31 December 2025 · 176/2025-M · 90 minutes</div>
-            <div class="links"><a href="https://www.keralapsc.gov.in/sites/default/files/2025-12/176-2025-M-A.pdf">PSC question paper</a> · <a href="https://www.keralapsc.gov.in/sites/default/files/2026-01/deputy_superintendent_m.pdf">PSC answer key</a></div>
+            <div class="muted">31 December 2025 · 176/2025-M · 90 <span class="not-ml">minutes</span><span class="ml only-ml" lang="ml">മിനിറ്റ്</span></div>
+            <div class="links"><a href="https://www.keralapsc.gov.in/sites/default/files/2025-12/176-2025-M-A.pdf"><span class="not-ml">PSC question paper</span><span class="ml only-ml" lang="ml">പി.എസ്.സി. ചോദ്യപേപ്പർ</span></a> · <a href="https://www.keralapsc.gov.in/sites/default/files/2026-01/deputy_superintendent_m.pdf"><span class="not-ml">PSC answer key</span><span class="ml only-ml" lang="ml">പി.എസ്.സി. ഉത്തരസൂചിക</span></a></div>
           </li>
           <li>
             <a class="paper" href="/psc/#paper/123-2025-M">Assistant Auditor (Secretariat / KPSC etc.) Paper II</a>
-            <div class="muted">27 September 2025 · 123/2025-M · 90 minutes</div>
-            <div class="links"><a href="https://www.keralapsc.gov.in/sites/default/files/2025-09/123-2025-M-A.pdf">PSC question paper</a> · <a href="https://www.keralapsc.gov.in/sites/default/files/2025-11/finalkeyforomr123_25_m.pdf">PSC answer key</a></div>
+            <div class="muted">27 September 2025 · 123/2025-M · 90 <span class="not-ml">minutes</span><span class="ml only-ml" lang="ml">മിനിറ്റ്</span></div>
+            <div class="links"><a href="https://www.keralapsc.gov.in/sites/default/files/2025-09/123-2025-M-A.pdf"><span class="not-ml">PSC question paper</span><span class="ml only-ml" lang="ml">പി.എസ്.സി. ചോദ്യപേപ്പർ</span></a> · <a href="https://www.keralapsc.gov.in/sites/default/files/2025-11/finalkeyforomr123_25_m.pdf"><span class="not-ml">PSC answer key</span><span class="ml only-ml" lang="ml">പി.എസ്.സി. ഉത്തരസൂചിക</span></a></div>
           </li>
           <li>
             <a class="paper" href="/psc/#paper/122-2025-M">Assistant Auditor (Secretariat / KPSC etc.) Paper I</a>
-            <div class="muted">27 September 2025 · 122/2025-M · 90 minutes</div>
-            <div class="links"><a href="https://www.keralapsc.gov.in/sites/default/files/2025-09/122-2025-M-A.pdf">PSC question paper</a> · <a href="https://www.keralapsc.gov.in/sites/default/files/2025-11/finalkeyforomr122_25_m.pdf">PSC answer key</a></div>
+            <div class="muted">27 September 2025 · 122/2025-M · 90 <span class="not-ml">minutes</span><span class="ml only-ml" lang="ml">മിനിറ്റ്</span></div>
+            <div class="links"><a href="https://www.keralapsc.gov.in/sites/default/files/2025-09/122-2025-M-A.pdf"><span class="not-ml">PSC question paper</span><span class="ml only-ml" lang="ml">പി.എസ്.സി. ചോദ്യപേപ്പർ</span></a> · <a href="https://www.keralapsc.gov.in/sites/default/files/2025-11/finalkeyforomr122_25_m.pdf"><span class="not-ml">PSC answer key</span><span class="ml only-ml" lang="ml">പി.എസ്.സി. ഉത്തരസൂചിക</span></a></div>
           </li>
           <li>
             <a class="paper" href="/psc/#paper/114-2025">Assistant/Cashier-cum-Accountant</a>
-            <div class="muted">13 September 2025 · 114/2025 · 90 minutes</div>
-            <div class="links"><a href="https://www.keralapsc.gov.in/sites/default/files/2025-09/114-2025-A.pdf">PSC question paper</a> · <a href="https://www.keralapsc.gov.in/sites/default/files/2025-10/finalkeyforomr_114_25.pdf">PSC answer key</a></div>
+            <div class="muted">13 September 2025 · 114/2025 · 90 <span class="not-ml">minutes</span><span class="ml only-ml" lang="ml">മിനിറ്റ്</span></div>
+            <div class="links"><a href="https://www.keralapsc.gov.in/sites/default/files/2025-09/114-2025-A.pdf"><span class="not-ml">PSC question paper</span><span class="ml only-ml" lang="ml">പി.എസ്.സി. ചോദ്യപേപ്പർ</span></a> · <a href="https://www.keralapsc.gov.in/sites/default/files/2025-10/finalkeyforomr_114_25.pdf"><span class="not-ml">PSC answer key</span><span class="ml only-ml" lang="ml">പി.എസ്.സി. ഉത്തരസൂചിക</span></a></div>
           </li>
           <li>
             <a class="paper" href="/psc/#paper/103-2025-OL-M">Excise Inspector (Trainee)</a>
-            <div class="muted">11 September 2025 · 103/2025-OL-M · 90 minutes</div>
-            <div class="links"><a href="https://www.keralapsc.gov.in/sites/default/files/2025-10/103-2025%20Final.pdf">PSC question paper</a> · <a href="https://www.keralapsc.gov.in/sites/default/files/2025-10/103-2025%20Final.pdf">PSC answer key</a></div>
+            <div class="muted">11 September 2025 · 103/2025-OL-M · 90 <span class="not-ml">minutes</span><span class="ml only-ml" lang="ml">മിനിറ്റ്</span></div>
+            <div class="links"><a href="https://www.keralapsc.gov.in/sites/default/files/2025-10/103-2025%20Final.pdf"><span class="not-ml">PSC question paper</span><span class="ml only-ml" lang="ml">പി.എസ്.സി. ചോദ്യപേപ്പർ</span></a> · <a href="https://www.keralapsc.gov.in/sites/default/files/2025-10/103-2025%20Final.pdf"><span class="not-ml">PSC answer key</span><span class="ml only-ml" lang="ml">പി.എസ്.സി. ഉത്തരസൂചിക</span></a></div>
           </li>
           <li>
             <a class="paper" href="/psc/#paper/109-2025-M">Sub Inspector of Police / Armed Police Sub Inspector (Main)</a>
-            <div class="muted">30 August 2025 · 109/2025-M · 90 minutes</div>
-            <div class="links"><a href="https://www.keralapsc.gov.in/sites/default/files/2025-08/109-2025-M-A.pdf">PSC question paper</a> · <a href="https://www.keralapsc.gov.in/sites/default/files/2025-10/final_answer_key_109_25m.pdf">PSC answer key</a></div>
+            <div class="muted">30 August 2025 · 109/2025-M · 90 <span class="not-ml">minutes</span><span class="ml only-ml" lang="ml">മിനിറ്റ്</span></div>
+            <div class="links"><a href="https://www.keralapsc.gov.in/sites/default/files/2025-08/109-2025-M-A.pdf"><span class="not-ml">PSC question paper</span><span class="ml only-ml" lang="ml">പി.എസ്.സി. ചോദ്യപേപ്പർ</span></a> · <a href="https://www.keralapsc.gov.in/sites/default/files/2025-10/final_answer_key_109_25m.pdf"><span class="not-ml">PSC answer key</span><span class="ml only-ml" lang="ml">പി.എസ്.സി. ഉത്തരസൂചിക</span></a></div>
           </li>
           <li>
             <a class="paper" href="/psc/#paper/025-2025-M">Supervisor (ICDS), Women and Child Development</a>
-            <div class="muted">24 February 2025 · 025/2025-M · 90 minutes</div>
-            <div class="links"><a href="https://www.keralapsc.gov.in/sites/default/files/2025-02/025-2025-M-A.pdf">PSC question paper</a> · <a href="https://www.keralapsc.gov.in/sites/default/files/2025-03/final_answer_key__supervisor_icds_malayalam_0.pdf">PSC answer key</a></div>
+            <div class="muted">24 February 2025 · 025/2025-M · 90 <span class="not-ml">minutes</span><span class="ml only-ml" lang="ml">മിനിറ്റ്</span></div>
+            <div class="links"><a href="https://www.keralapsc.gov.in/sites/default/files/2025-02/025-2025-M-A.pdf"><span class="not-ml">PSC question paper</span><span class="ml only-ml" lang="ml">പി.എസ്.സി. ചോദ്യപേപ്പർ</span></a> · <a href="https://www.keralapsc.gov.in/sites/default/files/2025-03/final_answer_key__supervisor_icds_malayalam_0.pdf"><span class="not-ml">PSC answer key</span><span class="ml only-ml" lang="ml">പി.എസ്.സി. ഉത്തരസൂചിക</span></a></div>
           </li>
         </ul>
 
-        <h2 id="topics">What is asked most <span class="ml" lang="ml">കൂടുതൽ ചോദിക്കുന്ന വിഷയങ്ങൾ</span></h2>
-        <p class="muted">Marks in a typical paper, counted from the 13 papers above. Tap a subject or topic to practise it.</p>
-        <table>
-          <thead><tr><th scope="col">Subject</th><th scope="col">Marks</th><th scope="col">Common topics</th></tr></thead>
+        <h2 id="topics"><span class="t-en">What is asked most</span> <span class="ml t-ml" lang="ml">കൂടുതൽ ചോദിക്കുന്ന വിഷയങ്ങൾ</span></h2>
+        <p class="muted"><span class="not-ml">Marks in a typical paper, counted from the 13 papers above. Tap a subject or topic to practise it.</span><span class="ml only-ml" lang="ml">ഒരു ചോദ്യപേപ്പറിൽ സാധാരണ വരുന്ന മാർക്ക്, മുകളിലെ 13 ചോദ്യപേപ്പറുകളിൽനിന്ന് കണക്കാക്കിയത്. പരിശീലിക്കാൻ വിഷയത്തിൽ തൊടുക.</span></p>
+        <table class="topics">
+          <thead><tr><th scope="col"><span class="not-ml">Subject</span><span class="ml only-ml" lang="ml">വിഷയം</span></th><th scope="col"><span class="not-ml">Marks</span><span class="ml only-ml" lang="ml">മാർക്ക്</span></th><th scope="col"><span class="not-ml">Common topics</span><span class="ml only-ml" lang="ml">പ്രധാന ഭാഗങ്ങൾ</span></th></tr></thead>
           <tbody>
-            <tr><th scope="row"><a href="/psc/#topic/degree-mains/English">English</a></th><td>10</td><td><a href="/psc/#topic/degree-mains/English/Subject%E2%80%93Verb%20Agreement">Subject–Verb Agreement</a>, <a href="/psc/#topic/degree-mains/English/Active%20%26%20Passive%20Voice">Active &amp; Passive Voice</a>, <a href="/psc/#topic/degree-mains/English/Idioms">Idioms</a></td></tr>
-            <tr><th scope="row"><a href="/psc/#topic/degree-mains/Malayalam">Malayalam</a></th><td>10</td><td><a href="/psc/#topic/degree-mains/Malayalam/Synonyms%20%26%20Meanings">Synonyms &amp; Meanings</a>, <a href="/psc/#topic/degree-mains/Malayalam/Sandhi%20%26%20Splitting%20Words">Sandhi &amp; Splitting Words</a>, <a href="/psc/#topic/degree-mains/Malayalam/Idioms%20%26%20Proverbs">Idioms &amp; Proverbs</a></td></tr>
-            <tr><th scope="row"><a href="/psc/#topic/degree-mains/Indian%20Constitution">Indian Constitution</a></th><td>9</td><td><a href="/psc/#topic/degree-mains/Indian%20Constitution/Fundamental%20Rights%20%26%20Writs">Fundamental Rights &amp; Writs</a>, <a href="/psc/#topic/degree-mains/Indian%20Constitution/Elections%20%26%20Constitutional%20Bodies">Elections &amp; Constitutional Bodies</a>, <a href="/psc/#topic/degree-mains/Indian%20Constitution/Amendments">Amendments</a></td></tr>
-            <tr><th scope="row"><a href="/psc/#topic/degree-mains/History">History</a></th><td>6</td><td><a href="/psc/#topic/degree-mains/History/UN%20%26%20International%20Organisations">UN &amp; International Organisations</a>, <a href="/psc/#topic/degree-mains/History/India%20after%20Independence">India after Independence</a>, <a href="/psc/#topic/degree-mains/History/Revolutions%20of%20the%20World">Revolutions of the World</a></td></tr>
-            <tr><th scope="row"><a href="/psc/#topic/degree-mains/Biology%20%26%20Public%20Health">Biology &amp; Public Health</a></th><td>6</td><td><a href="/psc/#topic/degree-mains/Biology%20%26%20Public%20Health/Environment">Environment</a>, <a href="/psc/#topic/degree-mains/Biology%20%26%20Public%20Health/Diseases">Diseases</a>, <a href="/psc/#topic/degree-mains/Biology%20%26%20Public%20Health/Human%20Body">Human Body</a></td></tr>
-            <tr><th scope="row"><a href="/psc/#topic/degree-mains/Police%20%26%20Criminal%20Law">Police &amp; Criminal Law</a></th><td>6</td><td><a href="/psc/#topic/degree-mains/Police%20%26%20Criminal%20Law/Bharatiya%20Nagarik%20Suraksha%20Sanhita">Bharatiya Nagarik Suraksha Sanhita</a>, <a href="/psc/#topic/degree-mains/Police%20%26%20Criminal%20Law/Bharatiya%20Nyaya%20Sanhita">Bharatiya Nyaya Sanhita</a>, <a href="/psc/#topic/degree-mains/Police%20%26%20Criminal%20Law/Bharatiya%20Sakshya%20Adhiniyam">Bharatiya Sakshya Adhiniyam</a></td></tr>
-            <tr><th scope="row"><a href="/psc/#topic/degree-mains/Geography">Geography</a></th><td>5</td><td><a href="/psc/#topic/degree-mains/Geography/Atmosphere%2C%20Winds%20%26%20Climate">Atmosphere, Winds &amp; Climate</a>, <a href="/psc/#topic/degree-mains/Geography/Rivers%2C%20Lakes%20%26%20Dams">Rivers, Lakes &amp; Dams</a>, <a href="/psc/#topic/degree-mains/Geography/Disasters">Disasters</a></td></tr>
-            <tr><th scope="row"><a href="/psc/#topic/degree-mains/Economy">Economy</a></th><td>5</td><td><a href="/psc/#topic/degree-mains/Economy/Kerala%20Economy">Kerala Economy</a>, <a href="/psc/#topic/degree-mains/Economy/Schemes%2C%20Jobs%20%26%20Poverty">Schemes, Jobs &amp; Poverty</a>, <a href="/psc/#topic/degree-mains/Economy/Planning%20%26%20Five%20Year%20Plans">Planning &amp; Five Year Plans</a></td></tr>
-            <tr><th scope="row"><a href="/psc/#topic/degree-mains/Arithmetic">Arithmetic</a></th><td>5</td><td><a href="/psc/#topic/degree-mains/Arithmetic/Percentage">Percentage</a>, <a href="/psc/#topic/degree-mains/Arithmetic/Time%20%26%20Work">Time &amp; Work</a>, <a href="/psc/#topic/degree-mains/Arithmetic/Average">Average</a></td></tr>
-            <tr><th scope="row"><a href="/psc/#topic/degree-mains/Mental%20Ability">Mental Ability</a></th><td>4</td><td><a href="/psc/#topic/degree-mains/Mental%20Ability/Coding%20%26%20Decoding">Coding &amp; Decoding</a>, <a href="/psc/#topic/degree-mains/Mental%20Ability/Other%20Reasoning">Other Reasoning</a>, <a href="/psc/#topic/degree-mains/Mental%20Ability/Analogy">Analogy</a></td></tr>
-            <tr><th scope="row"><a href="/psc/#topic/degree-mains/Important%20Laws">Important Laws</a></th><td>4</td><td><a href="/psc/#topic/degree-mains/Important%20Laws/Administrative%20%26%20Other%20Laws">Administrative &amp; Other Laws</a>, <a href="/psc/#topic/degree-mains/Important%20Laws/IT%20Act%20%26%20Cyber%20Laws">IT Act &amp; Cyber Laws</a>, <a href="/psc/#topic/degree-mains/Important%20Laws/Labour%20%26%20Trade%20Laws">Labour &amp; Trade Laws</a></td></tr>
-            <tr><th scope="row"><a href="/psc/#topic/degree-mains/Psychology">Psychology</a></th><td>4</td><td><a href="/psc/#topic/degree-mains/Psychology/Learning%20%26%20Education">Learning &amp; Education</a>, <a href="/psc/#topic/degree-mains/Psychology/Child%20%26%20Life%20Development">Child &amp; Life Development</a>, <a href="/psc/#topic/degree-mains/Psychology/Memory%2C%20Attention%20%26%20Perception">Memory, Attention &amp; Perception</a></td></tr>
-            <tr><th scope="row"><a href="/psc/#topic/degree-mains/Excise%20Laws">Excise Laws</a></th><td>4</td><td><a href="/psc/#topic/degree-mains/Excise%20Laws/Abkari%20Act%20%26%20Liquor%20Rules">Abkari Act &amp; Liquor Rules</a>, <a href="/psc/#topic/degree-mains/Excise%20Laws/Vimukthi%20%26%20Excise%20Department">Vimukthi &amp; Excise Department</a>, <a href="/psc/#topic/degree-mains/Excise%20Laws/NDPS%20Act">NDPS Act</a></td></tr>
-            <tr><th scope="row"><a href="/psc/#topic/degree-mains/Current%20Affairs">Current Affairs</a></th><td>3</td><td><a href="/psc/#topic/degree-mains/Current%20Affairs/Science%2C%20Space%20%26%20Defence">Science, Space &amp; Defence</a>, <a href="/psc/#topic/degree-mains/Current%20Affairs/Kerala">Kerala</a>, <a href="/psc/#topic/degree-mains/Current%20Affairs/Environment">Environment</a></td></tr>
-            <tr><th scope="row"><a href="/psc/#topic/degree-mains/Physics">Physics</a></th><td>3</td><td><a href="/psc/#topic/degree-mains/Physics/Gravitation">Gravitation</a>, <a href="/psc/#topic/degree-mains/Physics/Force%20%26%20Pressure">Force &amp; Pressure</a>, <a href="/psc/#topic/degree-mains/Physics/Space%20%26%20ISRO">Space &amp; ISRO</a></td></tr>
-            <tr><th scope="row"><a href="/psc/#topic/degree-mains/Chemistry">Chemistry</a></th><td>3</td><td><a href="/psc/#topic/degree-mains/Chemistry/Elements%20%26%20Periodic%20Table">Elements &amp; Periodic Table</a>, <a href="/psc/#topic/degree-mains/Chemistry/Acids%2C%20Bases%20%26%20pH">Acids, Bases &amp; pH</a>, <a href="/psc/#topic/degree-mains/Chemistry/Everyday%20%26%20Carbon%20Chemistry">Everyday &amp; Carbon Chemistry</a></td></tr>
-            <tr><th scope="row"><a href="/psc/#topic/degree-mains/Arts%2C%20Sports%2C%20Literature%20%26%20Culture">Arts, Sports, Literature &amp; Culture</a></th><td>3</td><td><a href="/psc/#topic/degree-mains/Arts%2C%20Sports%2C%20Literature%20%26%20Culture/Poetry">Poetry</a>, <a href="/psc/#topic/degree-mains/Arts%2C%20Sports%2C%20Literature%20%26%20Culture/Novels%20%26%20Stories">Novels &amp; Stories</a>, <a href="/psc/#topic/degree-mains/Arts%2C%20Sports%2C%20Literature%20%26%20Culture/Other%20Games%20%26%20Events">Other Games &amp; Events</a></td></tr>
-            <tr><th scope="row"><a href="/psc/#topic/degree-mains/Kerala%3A%20Governance%20%26%20Welfare">Kerala: Governance &amp; Welfare</a></th><td>3</td><td><a href="/psc/#topic/degree-mains/Kerala%3A%20Governance%20%26%20Welfare/Welfare%20Schemes%20%26%20Social%20Security">Welfare Schemes &amp; Social Security</a>, <a href="/psc/#topic/degree-mains/Kerala%3A%20Governance%20%26%20Welfare/Local%20Self-Government%20%26%20Kudumbashree">Local Self-Government &amp; Kudumbashree</a>, <a href="/psc/#topic/degree-mains/Kerala%3A%20Governance%20%26%20Welfare/Planning%20%26%20e-Governance">Planning &amp; e-Governance</a></td></tr>
-            <tr><th scope="row"><a href="/psc/#topic/degree-mains/Computer">Computer</a></th><td>3</td><td><a href="/psc/#topic/degree-mains/Computer/Cyber%20Crimes%20%26%20Cyber%20Laws">Cyber Crimes &amp; Cyber Laws</a>, <a href="/psc/#topic/degree-mains/Computer/Networks">Networks</a>, <a href="/psc/#topic/degree-mains/Computer/E-Governance">E-Governance</a></td></tr>
-            <tr><th scope="row"><a href="/psc/#topic/degree-mains/Office%20Procedure">Office Procedure</a></th><td>2</td><td>Mixed</td></tr>
-            <tr><th scope="row"><a href="/psc/#topic/degree-mains/Prison%20Rules">Prison Rules</a></th><td>2</td><td>Mixed</td></tr>
+            <tr><th scope="row"><a href="/psc/#topic/degree-mains/English"><span class="not-ml">English</span><span class="ml only-ml" lang="ml">ഇംഗ്ലീഷ്</span></a></th><td>10</td><td><a href="/psc/#topic/degree-mains/English/Subject%E2%80%93Verb%20Agreement"><span class="not-ml">Subject–Verb Agreement</span><span class="ml only-ml" lang="ml">Subject–Verb Agreement</span></a>, <a href="/psc/#topic/degree-mains/English/Active%20%26%20Passive%20Voice"><span class="not-ml">Active &amp; Passive Voice</span><span class="ml only-ml" lang="ml">Active &amp; Passive Voice</span></a>, <a href="/psc/#topic/degree-mains/English/Idioms"><span class="not-ml">Idioms</span><span class="ml only-ml" lang="ml">Idioms</span></a></td></tr>
+            <tr><th scope="row"><a href="/psc/#topic/degree-mains/Malayalam"><span class="not-ml">Malayalam</span><span class="ml only-ml" lang="ml">മലയാളം</span></a></th><td>10</td><td><a href="/psc/#topic/degree-mains/Malayalam/Synonyms%20%26%20Meanings"><span class="not-ml">Synonyms &amp; Meanings</span><span class="ml only-ml" lang="ml">പര്യായവും അർത്ഥവും</span></a>, <a href="/psc/#topic/degree-mains/Malayalam/Sandhi%20%26%20Splitting%20Words"><span class="not-ml">Sandhi &amp; Splitting Words</span><span class="ml only-ml" lang="ml">സന്ധിയും പിരിച്ചെഴുതലും</span></a>, <a href="/psc/#topic/degree-mains/Malayalam/Idioms%20%26%20Proverbs"><span class="not-ml">Idioms &amp; Proverbs</span><span class="ml only-ml" lang="ml">ശൈലികളും പഴഞ്ചൊല്ലുകളും</span></a></td></tr>
+            <tr><th scope="row"><a href="/psc/#topic/degree-mains/Indian%20Constitution"><span class="not-ml">Indian Constitution</span><span class="ml only-ml" lang="ml">ഇന്ത്യൻ ഭരണഘടന</span></a></th><td>9</td><td><a href="/psc/#topic/degree-mains/Indian%20Constitution/Fundamental%20Rights%20%26%20Writs"><span class="not-ml">Fundamental Rights &amp; Writs</span><span class="ml only-ml" lang="ml">മൗലികാവകാശങ്ങളും റിട്ടുകളും</span></a>, <a href="/psc/#topic/degree-mains/Indian%20Constitution/Elections%20%26%20Constitutional%20Bodies"><span class="not-ml">Elections &amp; Constitutional Bodies</span><span class="ml only-ml" lang="ml">തിരഞ്ഞെടുപ്പും ഭരണഘടനാ സ്ഥാപനങ്ങളും</span></a>, <a href="/psc/#topic/degree-mains/Indian%20Constitution/Amendments"><span class="not-ml">Amendments</span><span class="ml only-ml" lang="ml">ഭരണഘടനാ ഭേദഗതികൾ</span></a></td></tr>
+            <tr><th scope="row"><a href="/psc/#topic/degree-mains/History"><span class="not-ml">History</span><span class="ml only-ml" lang="ml">ചരിത്രം</span></a></th><td>6</td><td><a href="/psc/#topic/degree-mains/History/UN%20%26%20International%20Organisations"><span class="not-ml">UN &amp; International Organisations</span><span class="ml only-ml" lang="ml">ഐക്യരാഷ്ട്രസഭയും അന്താരാഷ്ട്ര സംഘടനകളും</span></a>, <a href="/psc/#topic/degree-mains/History/India%20after%20Independence"><span class="not-ml">India after Independence</span><span class="ml only-ml" lang="ml">സ്വാതന്ത്ര്യാനന്തര ഇന്ത്യ</span></a>, <a href="/psc/#topic/degree-mains/History/Revolutions%20of%20the%20World"><span class="not-ml">Revolutions of the World</span><span class="ml only-ml" lang="ml">ലോകവിപ്ലവങ്ങൾ</span></a></td></tr>
+            <tr><th scope="row"><a href="/psc/#topic/degree-mains/Biology%20%26%20Public%20Health"><span class="not-ml">Biology &amp; Public Health</span><span class="ml only-ml" lang="ml">ജീവശാസ്ത്രവും പൊതുജനാരോഗ്യവും</span></a></th><td>6</td><td><a href="/psc/#topic/degree-mains/Biology%20%26%20Public%20Health/Environment"><span class="not-ml">Environment</span><span class="ml only-ml" lang="ml">പരിസ്ഥിതിയും പരിസ്ഥിതി പ്രശ്നങ്ങളും</span></a>, <a href="/psc/#topic/degree-mains/Biology%20%26%20Public%20Health/Diseases"><span class="not-ml">Diseases</span><span class="ml only-ml" lang="ml">രോഗങ്ങളും രോഗകാരികളും</span></a>, <a href="/psc/#topic/degree-mains/Biology%20%26%20Public%20Health/Human%20Body"><span class="not-ml">Human Body</span><span class="ml only-ml" lang="ml">മനുഷ്യശരീരം</span></a></td></tr>
+            <tr><th scope="row"><a href="/psc/#topic/degree-mains/Police%20%26%20Criminal%20Law"><span class="not-ml">Police &amp; Criminal Law</span><span class="ml only-ml" lang="ml">പോലീസും ക്രിമിനൽ നിയമങ്ങളും</span></a></th><td>6</td><td><a href="/psc/#topic/degree-mains/Police%20%26%20Criminal%20Law/Bharatiya%20Nagarik%20Suraksha%20Sanhita"><span class="not-ml">Bharatiya Nagarik Suraksha Sanhita</span><span class="ml only-ml" lang="ml">ഭാരതീയ നാഗരിക് സുരക്ഷാ സംഹിത</span></a>, <a href="/psc/#topic/degree-mains/Police%20%26%20Criminal%20Law/Bharatiya%20Nyaya%20Sanhita"><span class="not-ml">Bharatiya Nyaya Sanhita</span><span class="ml only-ml" lang="ml">ഭാരതീയ ന്യായ സംഹിത</span></a>, <a href="/psc/#topic/degree-mains/Police%20%26%20Criminal%20Law/Bharatiya%20Sakshya%20Adhiniyam"><span class="not-ml">Bharatiya Sakshya Adhiniyam</span><span class="ml only-ml" lang="ml">ഭാരതീയ സാക്ഷ്യ അധിനിയമം</span></a></td></tr>
+            <tr><th scope="row"><a href="/psc/#topic/degree-mains/Geography"><span class="not-ml">Geography</span><span class="ml only-ml" lang="ml">ഭൂമിശാസ്ത്രം</span></a></th><td>5</td><td><a href="/psc/#topic/degree-mains/Geography/Atmosphere%2C%20Winds%20%26%20Climate"><span class="not-ml">Atmosphere, Winds &amp; Climate</span><span class="ml only-ml" lang="ml">അന്തരീക്ഷം, കാറ്റുകൾ, കാലാവസ്ഥ</span></a>, <a href="/psc/#topic/degree-mains/Geography/Rivers%2C%20Lakes%20%26%20Dams"><span class="not-ml">Rivers, Lakes &amp; Dams</span><span class="ml only-ml" lang="ml">നദികൾ, തടാകങ്ങൾ, അണക്കെട്ടുകൾ</span></a>, <a href="/psc/#topic/degree-mains/Geography/Disasters"><span class="not-ml">Disasters</span><span class="ml only-ml" lang="ml">ദുരന്തങ്ങൾ</span></a></td></tr>
+            <tr><th scope="row"><a href="/psc/#topic/degree-mains/Economy"><span class="not-ml">Economy</span><span class="ml only-ml" lang="ml">ധനതത്വശാസ്ത്രം</span></a></th><td>5</td><td><a href="/psc/#topic/degree-mains/Economy/Kerala%20Economy"><span class="not-ml">Kerala Economy</span><span class="ml only-ml" lang="ml">കേരള സമ്പദ്‌വ്യവസ്ഥ</span></a>, <a href="/psc/#topic/degree-mains/Economy/Schemes%2C%20Jobs%20%26%20Poverty"><span class="not-ml">Schemes, Jobs &amp; Poverty</span><span class="ml only-ml" lang="ml">പദ്ധതികൾ, തൊഴിൽ, ദാരിദ്ര്യം</span></a>, <a href="/psc/#topic/degree-mains/Economy/Planning%20%26%20Five%20Year%20Plans"><span class="not-ml">Planning &amp; Five Year Plans</span><span class="ml only-ml" lang="ml">ആസൂത്രണവും പഞ്ചവത്സര പദ്ധതികളും</span></a></td></tr>
+            <tr><th scope="row"><a href="/psc/#topic/degree-mains/Arithmetic"><span class="not-ml">Arithmetic</span><span class="ml only-ml" lang="ml">ലഘുഗണിതം</span></a></th><td>5</td><td><a href="/psc/#topic/degree-mains/Arithmetic/Percentage"><span class="not-ml">Percentage</span><span class="ml only-ml" lang="ml">ശതമാനം</span></a>, <a href="/psc/#topic/degree-mains/Arithmetic/Time%20%26%20Work"><span class="not-ml">Time &amp; Work</span><span class="ml only-ml" lang="ml">സമയവും പ്രവൃത്തിയും</span></a>, <a href="/psc/#topic/degree-mains/Arithmetic/Average"><span class="not-ml">Average</span><span class="ml only-ml" lang="ml">ശരാശരി</span></a></td></tr>
+            <tr><th scope="row"><a href="/psc/#topic/degree-mains/Mental%20Ability"><span class="not-ml">Mental Ability</span><span class="ml only-ml" lang="ml">മാനസികശേഷി</span></a></th><td>4</td><td><a href="/psc/#topic/degree-mains/Mental%20Ability/Coding%20%26%20Decoding"><span class="not-ml">Coding &amp; Decoding</span><span class="ml only-ml" lang="ml">കോഡിംഗും ഡീകോഡിംഗും</span></a>, <a href="/psc/#topic/degree-mains/Mental%20Ability/Other%20Reasoning"><span class="not-ml">Other Reasoning</span><span class="ml only-ml" lang="ml">മറ്റ് ചോദ്യങ്ങൾ</span></a>, <a href="/psc/#topic/degree-mains/Mental%20Ability/Analogy"><span class="not-ml">Analogy</span><span class="ml only-ml" lang="ml">സമാന ബന്ധങ്ങൾ</span></a></td></tr>
+            <tr><th scope="row"><a href="/psc/#topic/degree-mains/Important%20Laws"><span class="not-ml">Important Laws</span><span class="ml only-ml" lang="ml">സുപ്രധാന നിയമങ്ങൾ</span></a></th><td>4</td><td><a href="/psc/#topic/degree-mains/Important%20Laws/Administrative%20%26%20Other%20Laws"><span class="not-ml">Administrative &amp; Other Laws</span><span class="ml only-ml" lang="ml">ഭരണപരവും മറ്റുമുള്ള നിയമങ്ങൾ</span></a>, <a href="/psc/#topic/degree-mains/Important%20Laws/IT%20Act%20%26%20Cyber%20Laws"><span class="not-ml">IT Act &amp; Cyber Laws</span><span class="ml only-ml" lang="ml">ഐ.ടി. നിയമവും സൈബർ നിയമങ്ങളും</span></a>, <a href="/psc/#topic/degree-mains/Important%20Laws/Labour%20%26%20Trade%20Laws"><span class="not-ml">Labour &amp; Trade Laws</span><span class="ml only-ml" lang="ml">തൊഴിൽ, വാണിജ്യ നിയമങ്ങൾ</span></a></td></tr>
+            <tr><th scope="row"><a href="/psc/#topic/degree-mains/Psychology"><span class="not-ml">Psychology</span><span class="ml only-ml" lang="ml">മനഃശാസ്ത്രം</span></a></th><td>4</td><td><a href="/psc/#topic/degree-mains/Psychology/Learning%20%26%20Education"><span class="not-ml">Learning &amp; Education</span><span class="ml only-ml" lang="ml">പഠനവും വിദ്യാഭ്യാസവും</span></a>, <a href="/psc/#topic/degree-mains/Psychology/Child%20%26%20Life%20Development"><span class="not-ml">Child &amp; Life Development</span><span class="ml only-ml" lang="ml">ശിശുവികാസവും ജീവിതഘട്ടങ്ങളും</span></a>, <a href="/psc/#topic/degree-mains/Psychology/Memory%2C%20Attention%20%26%20Perception"><span class="not-ml">Memory, Attention &amp; Perception</span><span class="ml only-ml" lang="ml">ഓർമ, ശ്രദ്ധ, പ്രത്യക്ഷണം</span></a></td></tr>
+            <tr><th scope="row"><a href="/psc/#topic/degree-mains/Excise%20Laws"><span class="not-ml">Excise Laws</span><span class="ml only-ml" lang="ml">എക്സൈസ് നിയമങ്ങൾ</span></a></th><td>4</td><td><a href="/psc/#topic/degree-mains/Excise%20Laws/Abkari%20Act%20%26%20Liquor%20Rules"><span class="not-ml">Abkari Act &amp; Liquor Rules</span><span class="ml only-ml" lang="ml">അബ്കാരി നിയമവും മദ്യചട്ടങ്ങളും</span></a>, <a href="/psc/#topic/degree-mains/Excise%20Laws/Vimukthi%20%26%20Excise%20Department"><span class="not-ml">Vimukthi &amp; Excise Department</span><span class="ml only-ml" lang="ml">വിമുക്തിയും എക്സൈസ് വകുപ്പും</span></a>, <a href="/psc/#topic/degree-mains/Excise%20Laws/NDPS%20Act"><span class="not-ml">NDPS Act</span><span class="ml only-ml" lang="ml">എൻ.ഡി.പി.എസ്. നിയമം</span></a></td></tr>
+            <tr><th scope="row"><a href="/psc/#topic/degree-mains/Current%20Affairs"><span class="not-ml">Current Affairs</span><span class="ml only-ml" lang="ml">ആനുകാലിക വിഷയങ്ങൾ</span></a></th><td>3</td><td><a href="/psc/#topic/degree-mains/Current%20Affairs/Science%2C%20Space%20%26%20Defence"><span class="not-ml">Science, Space &amp; Defence</span><span class="ml only-ml" lang="ml">ശാസ്ത്രം, ബഹിരാകാശം, പ്രതിരോധം</span></a>, <a href="/psc/#topic/degree-mains/Current%20Affairs/Kerala"><span class="not-ml">Kerala</span><span class="ml only-ml" lang="ml">കേരളം</span></a>, <a href="/psc/#topic/degree-mains/Current%20Affairs/Environment"><span class="not-ml">Environment</span><span class="ml only-ml" lang="ml">പരിസ്ഥിതി</span></a></td></tr>
+            <tr><th scope="row"><a href="/psc/#topic/degree-mains/Physics"><span class="not-ml">Physics</span><span class="ml only-ml" lang="ml">ഭൗതികശാസ്ത്രം</span></a></th><td>3</td><td><a href="/psc/#topic/degree-mains/Physics/Gravitation"><span class="not-ml">Gravitation</span><span class="ml only-ml" lang="ml">ഗുരുത്വാകർഷണം</span></a>, <a href="/psc/#topic/degree-mains/Physics/Force%20%26%20Pressure"><span class="not-ml">Force &amp; Pressure</span><span class="ml only-ml" lang="ml">ബലവും മർദവും</span></a>, <a href="/psc/#topic/degree-mains/Physics/Space%20%26%20ISRO"><span class="not-ml">Space &amp; ISRO</span><span class="ml only-ml" lang="ml">ബഹിരാകാശവും ഐ.എസ്.ആർ.ഒ.യും</span></a></td></tr>
+            <tr><th scope="row"><a href="/psc/#topic/degree-mains/Chemistry"><span class="not-ml">Chemistry</span><span class="ml only-ml" lang="ml">രസതന്ത്രം</span></a></th><td>3</td><td><a href="/psc/#topic/degree-mains/Chemistry/Elements%20%26%20Periodic%20Table"><span class="not-ml">Elements &amp; Periodic Table</span><span class="ml only-ml" lang="ml">മൂലകങ്ങളും ആവർത്തനപ്പട്ടികയും</span></a>, <a href="/psc/#topic/degree-mains/Chemistry/Acids%2C%20Bases%20%26%20pH"><span class="not-ml">Acids, Bases &amp; pH</span><span class="ml only-ml" lang="ml">ആസിഡ്, ആൽക്കലി, pH</span></a>, <a href="/psc/#topic/degree-mains/Chemistry/Everyday%20%26%20Carbon%20Chemistry"><span class="not-ml">Everyday &amp; Carbon Chemistry</span><span class="ml only-ml" lang="ml">നിത്യജീവിതത്തിലെ രസതന്ത്രവും കാർബണും</span></a></td></tr>
+            <tr><th scope="row"><a href="/psc/#topic/degree-mains/Arts%2C%20Sports%2C%20Literature%20%26%20Culture"><span class="not-ml">Arts, Sports, Literature &amp; Culture</span><span class="ml only-ml" lang="ml">കല, കായികം, സാഹിത്യം, സംസ്കാരം</span></a></th><td>3</td><td><a href="/psc/#topic/degree-mains/Arts%2C%20Sports%2C%20Literature%20%26%20Culture/Poetry"><span class="not-ml">Poetry</span><span class="ml only-ml" lang="ml">കവിത</span></a>, <a href="/psc/#topic/degree-mains/Arts%2C%20Sports%2C%20Literature%20%26%20Culture/Novels%20%26%20Stories"><span class="not-ml">Novels &amp; Stories</span><span class="ml only-ml" lang="ml">നോവലുകളും കഥകളും</span></a>, <a href="/psc/#topic/degree-mains/Arts%2C%20Sports%2C%20Literature%20%26%20Culture/Other%20Games%20%26%20Events"><span class="not-ml">Other Games &amp; Events</span><span class="ml only-ml" lang="ml">മറ്റ് കളികളും ഗെയിംസുകളും</span></a></td></tr>
+            <tr><th scope="row"><a href="/psc/#topic/degree-mains/Kerala%3A%20Governance%20%26%20Welfare"><span class="not-ml">Kerala: Governance &amp; Welfare</span><span class="ml only-ml" lang="ml">കേരളം: ഭരണവും ഭരണസംവിധാനങ്ങളും</span></a></th><td>3</td><td><a href="/psc/#topic/degree-mains/Kerala%3A%20Governance%20%26%20Welfare/Welfare%20Schemes%20%26%20Social%20Security"><span class="not-ml">Welfare Schemes &amp; Social Security</span><span class="ml only-ml" lang="ml">ക്ഷേമപദ്ധതികളും സാമൂഹിക സുരക്ഷയും</span></a>, <a href="/psc/#topic/degree-mains/Kerala%3A%20Governance%20%26%20Welfare/Local%20Self-Government%20%26%20Kudumbashree"><span class="not-ml">Local Self-Government &amp; Kudumbashree</span><span class="ml only-ml" lang="ml">തദ്ദേശ സ്വയംഭരണവും കുടുംബശ്രീയും</span></a>, <a href="/psc/#topic/degree-mains/Kerala%3A%20Governance%20%26%20Welfare/Planning%20%26%20e-Governance"><span class="not-ml">Planning &amp; e-Governance</span><span class="ml only-ml" lang="ml">ആസൂത്രണവും ഇ-ഗവേണൻസും</span></a></td></tr>
+            <tr><th scope="row"><a href="/psc/#topic/degree-mains/Computer"><span class="not-ml">Computer</span><span class="ml only-ml" lang="ml">കമ്പ്യൂട്ടർ</span></a></th><td>3</td><td><a href="/psc/#topic/degree-mains/Computer/Cyber%20Crimes%20%26%20Cyber%20Laws"><span class="not-ml">Cyber Crimes &amp; Cyber Laws</span><span class="ml only-ml" lang="ml">സൈബർ കുറ്റകൃത്യങ്ങളും നിയമങ്ങളും</span></a>, <a href="/psc/#topic/degree-mains/Computer/Networks"><span class="not-ml">Networks</span><span class="ml only-ml" lang="ml">കമ്പ്യൂട്ടർ ശൃംഖലകൾ</span></a>, <a href="/psc/#topic/degree-mains/Computer/E-Governance"><span class="not-ml">E-Governance</span><span class="ml only-ml" lang="ml">ഇ-ഗവേണൻസ്</span></a></td></tr>
+            <tr><th scope="row"><a href="/psc/#topic/degree-mains/Office%20Procedure"><span class="not-ml">Office Procedure</span><span class="ml only-ml" lang="ml">ഓഫീസ് നടപടിക്രമം</span></a></th><td>2</td><td><span class="not-ml">Mixed</span><span class="ml only-ml" lang="ml">പലവക</span></td></tr>
+            <tr><th scope="row"><a href="/psc/#topic/degree-mains/Prison%20Rules"><span class="not-ml">Prison Rules</span><span class="ml only-ml" lang="ml">ജയിൽ നിയമങ്ങൾ</span></a></th><td>2</td><td><span class="not-ml">Mixed</span><span class="ml only-ml" lang="ml">പലവക</span></td></tr>
           </tbody>
         </table>
 
-        <h2 id="samples">Sample questions <span class="ml" lang="ml">മാതൃകാ ചോദ്യങ്ങൾ</span></h2>
+        <h2 id="samples"><span class="t-en">Sample questions</span> <span class="ml t-ml" lang="ml">മാതൃകാ ചോദ്യങ്ങൾ</span></h2>
         <ol class="samples">
           <li>
-            <p class="q" lang="ml">ഏത് ഭരണഘടനാ ഭേദഗതിയാണ് &quot;മിനി കോൺസ്റ്റിറ്റ്യൂഷൻ&quot; എന്ന് വിളിക്കപ്പെടുന്നത്?</p>
-            <p class="q" lang="en">Which Constitutional Amendment is called &quot;Mini Constitution&quot;?</p>
+            <p class="q t-ml" lang="ml">ഏത് ഭരണഘടനാ ഭേദഗതിയാണ് &quot;മിനി കോൺസ്റ്റിറ്റ്യൂഷൻ&quot; എന്ന് വിളിക്കപ്പെടുന്നത്?</p>
+            <p class="q t-en" lang="en">Which Constitutional Amendment is called &quot;Mini Constitution&quot;?</p>
             <ul class="options">
-              <li><b>A</b> <span lang="ml">44-ആമത്</span> <span class="muted">44th</span></li>
-              <li><b>B</b> <span lang="ml">86-ആമത്</span> <span class="muted">86th</span></li>
-              <li><b>C</b> <span lang="ml">42-ആമത്</span> <span class="muted">42nd</span></li>
-              <li><b>D</b> <span lang="ml">73-ആമത്</span> <span class="muted">73rd</span></li>
+              <li><b>A</b> <span class="t-ml" lang="ml">44-ആമത്</span> <span class="muted t-en">44th</span></li>
+              <li><b>B</b> <span class="t-ml" lang="ml">86-ആമത്</span> <span class="muted t-en">86th</span></li>
+              <li><b>C</b> <span class="t-ml" lang="ml">42-ആമത്</span> <span class="muted t-en">42nd</span></li>
+              <li><b>D</b> <span class="t-ml" lang="ml">73-ആമത്</span> <span class="muted t-en">73rd</span></li>
             </ul>
             <details>
-              <summary>Show answer</summary>
-              <p><b>Answer: C</b> <span lang="ml">42-ആമത്</span> <span class="muted">42nd</span></p>
-              <p class="ml" lang="ml">42-ആം ഭേദഗതി (1976) വ്യാപകമായ മാറ്റങ്ങൾ വരുത്തി (ആമുഖത്തിൽ 'സോഷ്യലിസ്റ്റ്', 'സെക്കുലർ', 'അഖണ്ഡത'; മൗലിക കടമകൾ); അതിനാൽ 'മിനി കോൺസ്റ്റിറ്റ്യൂഷൻ' എന്നറിയപ്പെടുന്നു.</p>
-              <p>The 42nd Amendment (1976) made sweeping changes (Preamble words 'Socialist', 'Secular', 'Integrity'; Fundamental Duties), so it is called the Mini Constitution.</p>
-              <h4>Also remember <span class="ml" lang="ml">ഇതും ഓർക്കുക</span></h4>
+              <summary><span class="not-ml">Show answer</span><span class="ml only-ml" lang="ml">ഉത്തരം കാണുക</span></summary>
+              <p><b><span class="not-ml">Answer</span><span class="ml only-ml" lang="ml">ഉത്തരം</span>: C</b> <span class="t-ml" lang="ml">42-ആമത്</span> <span class="muted t-en">42nd</span></p>
+              <p class="ml t-ml" lang="ml">42-ആം ഭേദഗതി (1976) വ്യാപകമായ മാറ്റങ്ങൾ വരുത്തി (ആമുഖത്തിൽ 'സോഷ്യലിസ്റ്റ്', 'സെക്കുലർ', 'അഖണ്ഡത'; മൗലിക കടമകൾ); അതിനാൽ 'മിനി കോൺസ്റ്റിറ്റ്യൂഷൻ' എന്നറിയപ്പെടുന്നു.</p>
+              <p class="t-en">The 42nd Amendment (1976) made sweeping changes (Preamble words 'Socialist', 'Secular', 'Integrity'; Fundamental Duties), so it is called the Mini Constitution.</p>
+              <h4><span class="t-en">Also remember</span> <span class="ml t-ml" lang="ml">ഇതും ഓർക്കുക</span></h4>
               <ul class="facts">
-                <li><span class="ml" lang="ml">44-ആം ഭേദഗതി (1978) സ്വത്തവകാശം മൗലികാവകാശങ്ങളിൽ നിന്ന് നീക്കി; 'ആഭ്യന്തര കലാപം' എന്നതിന് പകരം 'സായുധ കലാപം'.</span><br />44th Amendment (1978) removed the Right to Property from Fundamental Rights and replaced 'internal disturbance' with 'armed rebellion'.</li>
-                <li><span class="ml" lang="ml">86-ആം ഭേദഗതി (2002) പ്രാഥമിക വിദ്യാഭ്യാസം മൗലികാവകാശമാക്കി (അനുച്ഛേദം 21A).</span><br />86th Amendment (2002) made elementary education a Fundamental Right (Art. 21A).</li>
-                <li><span class="ml" lang="ml">73-ആം ഭേദഗതി (1992) പഞ്ചായത്തീരാജിന് ഭരണഘടനാ പദവി നൽകി.</span><br />73rd Amendment (1992) gave constitutional status to Panchayati Raj.</li>
+                <li><span class="ml t-ml line" lang="ml">44-ആം ഭേദഗതി (1978) സ്വത്തവകാശം മൗലികാവകാശങ്ങളിൽ നിന്ന് നീക്കി; 'ആഭ്യന്തര കലാപം' എന്നതിന് പകരം 'സായുധ കലാപം'.</span><span class="t-en line">44th Amendment (1978) removed the Right to Property from Fundamental Rights and replaced 'internal disturbance' with 'armed rebellion'.</span></li>
+                <li><span class="ml t-ml line" lang="ml">86-ആം ഭേദഗതി (2002) പ്രാഥമിക വിദ്യാഭ്യാസം മൗലികാവകാശമാക്കി (അനുച്ഛേദം 21A).</span><span class="t-en line">86th Amendment (2002) made elementary education a Fundamental Right (Art. 21A).</span></li>
+                <li><span class="ml t-ml line" lang="ml">73-ആം ഭേദഗതി (1992) പഞ്ചായത്തീരാജിന് ഭരണഘടനാ പദവി നൽകി.</span><span class="t-en line">73rd Amendment (1992) gave constitutional status to Panchayati Raj.</span></li>
               </ul>
             </details>
-            <p class="muted">Paper 003/2026-M, question 19 · <a href="/psc/#q/003-2026-M-A-019">Practise this question</a></p>
+            <p class="muted"><span class="not-ml">Paper</span><span class="ml only-ml" lang="ml">ചോദ്യപേപ്പർ</span> 003/2026-M, <span class="not-ml">question</span><span class="ml only-ml" lang="ml">ചോദ്യം</span> 19 · <a href="/psc/#q/003-2026-M-A-019"><span class="not-ml">Practise this question</span><span class="ml only-ml" lang="ml">ഈ ചോദ്യം പരിശീലിക്കുക</span></a></p>
           </li>
           <li>
-            <p class="q" lang="ml">ഏത് ആർട്ടിക്കിളിനു കീഴിലാണ് ഇന്ത്യൻ രാഷ്ട്രപതിക്ക് പാർലമെന്റിന്റെ ഏതെങ്കിലും സഭയെയോ ഇരുസഭകളെയോ അഭിസംബോധന ചെയ്യാൻ കഴിയുക?</p>
-            <p class="q" lang="en">Under which Article does the President of India may address either House or both Houses of Parliament?</p>
+            <p class="q t-ml" lang="ml">ഏത് ആർട്ടിക്കിളിനു കീഴിലാണ് ഇന്ത്യൻ രാഷ്ട്രപതിക്ക് പാർലമെന്റിന്റെ ഏതെങ്കിലും സഭയെയോ ഇരുസഭകളെയോ അഭിസംബോധന ചെയ്യാൻ കഴിയുക?</p>
+            <p class="q t-en" lang="en">Under which Article does the President of India may address either House or both Houses of Parliament?</p>
             <ul class="options">
-              <li><b>A</b> <span lang="ml">ആർട്ടിക്കിൾ 100</span> <span class="muted">Article 100</span></li>
-              <li><b>B</b> <span lang="ml">ആർട്ടിക്കിൾ 86</span> <span class="muted">Article 86</span></li>
-              <li><b>C</b> <span lang="ml">ആർട്ടിക്കിൾ 92</span> <span class="muted">Article 92</span></li>
-              <li><b>D</b> <span lang="ml">ആർട്ടിക്കിൾ 102</span> <span class="muted">Article 102</span></li>
+              <li><b>A</b> <span class="t-ml" lang="ml">ആർട്ടിക്കിൾ 100</span> <span class="muted t-en">Article 100</span></li>
+              <li><b>B</b> <span class="t-ml" lang="ml">ആർട്ടിക്കിൾ 86</span> <span class="muted t-en">Article 86</span></li>
+              <li><b>C</b> <span class="t-ml" lang="ml">ആർട്ടിക്കിൾ 92</span> <span class="muted t-en">Article 92</span></li>
+              <li><b>D</b> <span class="t-ml" lang="ml">ആർട്ടിക്കിൾ 102</span> <span class="muted t-en">Article 102</span></li>
             </ul>
             <details>
-              <summary>Show answer</summary>
-              <p><b>Answer: B</b> <span lang="ml">ആർട്ടിക്കിൾ 86</span> <span class="muted">Article 86</span></p>
-              <p class="ml" lang="ml">ഏതെങ്കിലും സഭയെയോ ഇരുസഭകളെയും ഒന്നിച്ചോ അഭിസംബോധന ചെയ്യാനും സന്ദേശം അയയ്ക്കാനും രാഷ്ട്രപതിക്ക് അധികാരം നൽകുന്നത് ആർട്ടിക്കിൾ 86 ആണ്.</p>
-              <p>Article 86 gives the President the right to address either House or both Houses assembled together, and to send messages to them.</p>
-              <h4>Also remember <span class="ml" lang="ml">ഇതും ഓർക്കുക</span></h4>
+              <summary><span class="not-ml">Show answer</span><span class="ml only-ml" lang="ml">ഉത്തരം കാണുക</span></summary>
+              <p><b><span class="not-ml">Answer</span><span class="ml only-ml" lang="ml">ഉത്തരം</span>: B</b> <span class="t-ml" lang="ml">ആർട്ടിക്കിൾ 86</span> <span class="muted t-en">Article 86</span></p>
+              <p class="ml t-ml" lang="ml">ഏതെങ്കിലും സഭയെയോ ഇരുസഭകളെയും ഒന്നിച്ചോ അഭിസംബോധന ചെയ്യാനും സന്ദേശം അയയ്ക്കാനും രാഷ്ട്രപതിക്ക് അധികാരം നൽകുന്നത് ആർട്ടിക്കിൾ 86 ആണ്.</p>
+              <p class="t-en">Article 86 gives the President the right to address either House or both Houses assembled together, and to send messages to them.</p>
+              <h4><span class="t-en">Also remember</span> <span class="ml t-ml" lang="ml">ഇതും ഓർക്കുക</span></h4>
               <ul class="facts">
-                <li><span class="ml" lang="ml">ആർട്ടിക്കിൾ 87: പൊതുതിരഞ്ഞെടുപ്പിനു ശേഷമുള്ള ആദ്യ സമ്മേളനത്തിലും ഓരോ വർഷത്തെ ആദ്യ സമ്മേളനത്തിലും രാഷ്ട്രപതിയുടെ പ്രത്യേക പ്രസംഗം.</span><br />Article 87: special address by the President at the first session after each general election and at the start of each year's first session.</li>
-                <li><span class="ml" lang="ml">ആർട്ടിക്കിൾ 92: തന്നെ നീക്കാനുള്ള പ്രമേയം പരിഗണിക്കുമ്പോൾ ചെയർമാൻ/ഡെപ്യൂട്ടി ചെയർമാൻ അധ്യക്ഷത വഹിക്കരുത്.</span><br />Article 92: the Chairman/Deputy Chairman shall not preside while a resolution for his removal is under consideration.</li>
-                <li><span class="ml" lang="ml">ആർട്ടിക്കിൾ 102: പാർലമെന്റ് അംഗത്വത്തിനുള്ള അയോഗ്യതകൾ.</span><br />Article 102: disqualifications for membership of Parliament.</li>
+                <li><span class="ml t-ml line" lang="ml">ആർട്ടിക്കിൾ 87: പൊതുതിരഞ്ഞെടുപ്പിനു ശേഷമുള്ള ആദ്യ സമ്മേളനത്തിലും ഓരോ വർഷത്തെ ആദ്യ സമ്മേളനത്തിലും രാഷ്ട്രപതിയുടെ പ്രത്യേക പ്രസംഗം.</span><span class="t-en line">Article 87: special address by the President at the first session after each general election and at the start of each year's first session.</span></li>
+                <li><span class="ml t-ml line" lang="ml">ആർട്ടിക്കിൾ 92: തന്നെ നീക്കാനുള്ള പ്രമേയം പരിഗണിക്കുമ്പോൾ ചെയർമാൻ/ഡെപ്യൂട്ടി ചെയർമാൻ അധ്യക്ഷത വഹിക്കരുത്.</span><span class="t-en line">Article 92: the Chairman/Deputy Chairman shall not preside while a resolution for his removal is under consideration.</span></li>
+                <li><span class="ml t-ml line" lang="ml">ആർട്ടിക്കിൾ 102: പാർലമെന്റ് അംഗത്വത്തിനുള്ള അയോഗ്യതകൾ.</span><span class="t-en line">Article 102: disqualifications for membership of Parliament.</span></li>
               </ul>
             </details>
-            <p class="muted">Paper 109/2025-M, question 57 · <a href="/psc/#q/109-2025-M-A-057">Practise this question</a></p>
+            <p class="muted"><span class="not-ml">Paper</span><span class="ml only-ml" lang="ml">ചോദ്യപേപ്പർ</span> 109/2025-M, <span class="not-ml">question</span><span class="ml only-ml" lang="ml">ചോദ്യം</span> 57 · <a href="/psc/#q/109-2025-M-A-057"><span class="not-ml">Practise this question</span><span class="ml only-ml" lang="ml">ഈ ചോദ്യം പരിശീലിക്കുക</span></a></p>
           </li>
           <li>
-            <p class="q" lang="ml">ഇന്ത്യയിൽ പരിസ്ഥിതി സംരക്ഷണത്തിനായുള്ള ഒരു കുട നിയമനിർമ്മാണമായി കണക്കാക്കപ്പെടുന്ന നിയമം ഏതാണ്?</p>
-            <p class="q" lang="en">Which Act is considered as umbrella legislation for environmental protection in India?</p>
+            <p class="q t-ml" lang="ml">ഇന്ത്യയിൽ പരിസ്ഥിതി സംരക്ഷണത്തിനായുള്ള ഒരു കുട നിയമനിർമ്മാണമായി കണക്കാക്കപ്പെടുന്ന നിയമം ഏതാണ്?</p>
+            <p class="q t-en" lang="en">Which Act is considered as umbrella legislation for environmental protection in India?</p>
             <ul class="options">
-              <li><b>A</b> <span lang="ml">വന്യജീവി സംരക്ഷണ നിയമം, 1972</span> <span class="muted">Wildlife Protection Act, 1972</span></li>
-              <li><b>B</b> <span lang="ml">പരിസ്ഥിതി സംരക്ഷണ നിയമം, 1986</span> <span class="muted">Environment Protection Act, 1986</span></li>
-              <li><b>C</b> <span lang="ml">വന സംരക്ഷണ നിയമം, 1980</span> <span class="muted">Forest Conservation Act, 1980</span></li>
-              <li><b>D</b> <span lang="ml">ജല (മലിനീകരണം തടയലും നിയന്ത്രണവും) നിയമം, 1974</span> <span class="muted">Water (Prevention and Control of Pollution) Act, 1974</span></li>
+              <li><b>A</b> <span class="t-ml" lang="ml">വന്യജീവി സംരക്ഷണ നിയമം, 1972</span> <span class="muted t-en">Wildlife Protection Act, 1972</span></li>
+              <li><b>B</b> <span class="t-ml" lang="ml">പരിസ്ഥിതി സംരക്ഷണ നിയമം, 1986</span> <span class="muted t-en">Environment Protection Act, 1986</span></li>
+              <li><b>C</b> <span class="t-ml" lang="ml">വന സംരക്ഷണ നിയമം, 1980</span> <span class="muted t-en">Forest Conservation Act, 1980</span></li>
+              <li><b>D</b> <span class="t-ml" lang="ml">ജല (മലിനീകരണം തടയലും നിയന്ത്രണവും) നിയമം, 1974</span> <span class="muted t-en">Water (Prevention and Control of Pollution) Act, 1974</span></li>
             </ul>
             <details>
-              <summary>Show answer</summary>
-              <p><b>Answer: B</b> <span lang="ml">പരിസ്ഥിതി സംരക്ഷണ നിയമം, 1986</span> <span class="muted">Environment Protection Act, 1986</span></p>
-              <p class="ml" lang="ml">ഭോപ്പാൽ ദുരന്തത്തിന് (1984) ശേഷം പാസാക്കിയ 1986-ലെ പരിസ്ഥിതി സംരക്ഷണ നിയമം പരിസ്ഥിതി സംരക്ഷണത്തിന് കേന്ദ്രത്തിന് വിപുലമായ അധികാരം നൽകുകയും മറ്റ് നിയമങ്ങളെ ഏകോപിപ്പിക്കുകയും ചെയ്യുന്നതിനാൽ 'കുട നിയമം' എന്നറിയപ്പെടുന്നു.</p>
-              <p>The Environment (Protection) Act, 1986, passed after the Bhopal gas tragedy (1984), gives the Centre wide powers to protect and improve the environment and coordinate other environmental laws, so it is called umbrella legislation.</p>
-              <h4>Also remember <span class="ml" lang="ml">ഇതും ഓർക്കുക</span></h4>
+              <summary><span class="not-ml">Show answer</span><span class="ml only-ml" lang="ml">ഉത്തരം കാണുക</span></summary>
+              <p><b><span class="not-ml">Answer</span><span class="ml only-ml" lang="ml">ഉത്തരം</span>: B</b> <span class="t-ml" lang="ml">പരിസ്ഥിതി സംരക്ഷണ നിയമം, 1986</span> <span class="muted t-en">Environment Protection Act, 1986</span></p>
+              <p class="ml t-ml" lang="ml">ഭോപ്പാൽ ദുരന്തത്തിന് (1984) ശേഷം പാസാക്കിയ 1986-ലെ പരിസ്ഥിതി സംരക്ഷണ നിയമം പരിസ്ഥിതി സംരക്ഷണത്തിന് കേന്ദ്രത്തിന് വിപുലമായ അധികാരം നൽകുകയും മറ്റ് നിയമങ്ങളെ ഏകോപിപ്പിക്കുകയും ചെയ്യുന്നതിനാൽ 'കുട നിയമം' എന്നറിയപ്പെടുന്നു.</p>
+              <p class="t-en">The Environment (Protection) Act, 1986, passed after the Bhopal gas tragedy (1984), gives the Centre wide powers to protect and improve the environment and coordinate other environmental laws, so it is called umbrella legislation.</p>
+              <h4><span class="t-en">Also remember</span> <span class="ml t-ml" lang="ml">ഇതും ഓർക്കുക</span></h4>
               <ul class="facts">
-                <li><span class="ml" lang="ml">1972-ലെ സ്റ്റോക്ക്ഹോം സമ്മേളനത്തിലെ തീരുമാനങ്ങൾ നടപ്പാക്കാൻ അനുച്ഛേദം 253 പ്രകാരമാണ് ഈ നിയമം.</span><br />The EP Act was enacted under Article 253, to implement decisions of the 1972 Stockholm Conference.</li>
-                <li><span class="ml" lang="ml">1974-ലെ ജല നിയമമാണ് കേന്ദ്ര-സംസ്ഥാന മലിനീകരണ നിയന്ത്രണ ബോർഡുകൾ രൂപീകരിച്ചത്.</span><br />Water Act 1974 created the Central and State Pollution Control Boards.</li>
-                <li><span class="ml" lang="ml">വനഭൂമി വനേതര ആവശ്യങ്ങൾക്ക് ഉപയോഗിക്കാൻ കേന്ദ്രാനുമതി വേണമെന്ന് 1980-ലെ വന സംരക്ഷണ നിയമം നിഷ്കർഷിക്കുന്നു.</span><br />The Forest (Conservation) Act, 1980 requires central approval to divert forest land for non-forest use.</li>
+                <li><span class="ml t-ml line" lang="ml">1972-ലെ സ്റ്റോക്ക്ഹോം സമ്മേളനത്തിലെ തീരുമാനങ്ങൾ നടപ്പാക്കാൻ അനുച്ഛേദം 253 പ്രകാരമാണ് ഈ നിയമം.</span><span class="t-en line">The EP Act was enacted under Article 253, to implement decisions of the 1972 Stockholm Conference.</span></li>
+                <li><span class="ml t-ml line" lang="ml">1974-ലെ ജല നിയമമാണ് കേന്ദ്ര-സംസ്ഥാന മലിനീകരണ നിയന്ത്രണ ബോർഡുകൾ രൂപീകരിച്ചത്.</span><span class="t-en line">Water Act 1974 created the Central and State Pollution Control Boards.</span></li>
+                <li><span class="ml t-ml line" lang="ml">വനഭൂമി വനേതര ആവശ്യങ്ങൾക്ക് ഉപയോഗിക്കാൻ കേന്ദ്രാനുമതി വേണമെന്ന് 1980-ലെ വന സംരക്ഷണ നിയമം നിഷ്കർഷിക്കുന്നു.</span><span class="t-en line">The Forest (Conservation) Act, 1980 requires central approval to divert forest land for non-forest use.</span></li>
               </ul>
             </details>
-            <p class="muted">Paper 123/2025-M, question 78 · <a href="/psc/#q/123-2025-M-A-078">Practise this question</a></p>
+            <p class="muted"><span class="not-ml">Paper</span><span class="ml only-ml" lang="ml">ചോദ്യപേപ്പർ</span> 123/2025-M, <span class="not-ml">question</span><span class="ml only-ml" lang="ml">ചോദ്യം</span> 78 · <a href="/psc/#q/123-2025-M-A-078"><span class="not-ml">Practise this question</span><span class="ml only-ml" lang="ml">ഈ ചോദ്യം പരിശീലിക്കുക</span></a></p>
           </li>
           <li>
-            <p class="q" lang="ml">ചെറായിയിൽ __________ ലാണ് സഹോദരൻ അയ്യപ്പൻ ആദ്യമായി മിശ്രഭോജനം സംഘടിപ്പിച്ചത്.</p>
-            <p class="q" lang="en">Sahodaran Ayyappan organized first Misrabhojanam at Cherai in :</p>
+            <p class="q t-ml" lang="ml">ചെറായിയിൽ __________ ലാണ് സഹോദരൻ അയ്യപ്പൻ ആദ്യമായി മിശ്രഭോജനം സംഘടിപ്പിച്ചത്.</p>
+            <p class="q t-en" lang="en">Sahodaran Ayyappan organized first Misrabhojanam at Cherai in :</p>
             <ul class="options">
               <li><b>A</b> <span lang="ml">1911</span></li>
               <li><b>B</b> <span lang="ml">1901</span></li>
@@ -374,55 +421,55 @@ h2[id] { scroll-margin-top: 12px; }
               <li><b>D</b> <span lang="ml">1924</span></li>
             </ul>
             <details>
-              <summary>Show answer</summary>
-              <p><b>Answer: C</b> <span lang="ml">1917</span></p>
-              <p class="ml" lang="ml">1917 മേയ് 29-ന് ചെറായിയിൽ സഹോദരൻ അയ്യപ്പൻ ആദ്യ മിശ്രഭോജനം സംഘടിപ്പിച്ചു; ഇതോടെ 'പുലയൻ അയ്യപ്പൻ' എന്ന് വിളിക്കപ്പെട്ടു.</p>
-              <p>Sahodaran Ayyappan organised the first Misrabhojanam (inter-dining) at Cherai on 29 May 1917, which earned him the nickname 'Pulayan Ayyappan'.</p>
-              <h4>Also remember <span class="ml" lang="ml">ഇതും ഓർക്കുക</span></h4>
+              <summary><span class="not-ml">Show answer</span><span class="ml only-ml" lang="ml">ഉത്തരം കാണുക</span></summary>
+              <p><b><span class="not-ml">Answer</span><span class="ml only-ml" lang="ml">ഉത്തരം</span>: C</b> <span lang="ml">1917</span></p>
+              <p class="ml t-ml" lang="ml">1917 മേയ് 29-ന് ചെറായിയിൽ സഹോദരൻ അയ്യപ്പൻ ആദ്യ മിശ്രഭോജനം സംഘടിപ്പിച്ചു; ഇതോടെ 'പുലയൻ അയ്യപ്പൻ' എന്ന് വിളിക്കപ്പെട്ടു.</p>
+              <p class="t-en">Sahodaran Ayyappan organised the first Misrabhojanam (inter-dining) at Cherai on 29 May 1917, which earned him the nickname 'Pulayan Ayyappan'.</p>
+              <h4><span class="t-en">Also remember</span> <span class="ml t-ml" lang="ml">ഇതും ഓർക്കുക</span></h4>
               <ul class="facts">
-                <li><span class="ml" lang="ml">സഹോദര പ്രസ്ഥാനവും (1917) 'സഹോദരൻ' മാസികയും സ്ഥാപിച്ചത് സഹോദരൻ അയ്യപ്പനാണ്.</span><br />Sahodaran Ayyappan founded the Sahodara Prasthanam (1917) and the journal 'Sahodaran'.</li>
-                <li><span class="ml" lang="ml">'ജാതി വേണ്ട, മതം വേണ്ട, ദൈവം വേണ്ട മനുഷ്യന്' എന്ന മുദ്രാവാക്യം സഹോദരൻ അയ്യപ്പന്റേതാണ്.</span><br />His slogan: 'No caste, no religion, no God for man' (a reworking of Sree Narayana Guru's message).</li>
+                <li><span class="ml t-ml line" lang="ml">സഹോദര പ്രസ്ഥാനവും (1917) 'സഹോദരൻ' മാസികയും സ്ഥാപിച്ചത് സഹോദരൻ അയ്യപ്പനാണ്.</span><span class="t-en line">Sahodaran Ayyappan founded the Sahodara Prasthanam (1917) and the journal 'Sahodaran'.</span></li>
+                <li><span class="ml t-ml line" lang="ml">'ജാതി വേണ്ട, മതം വേണ്ട, ദൈവം വേണ്ട മനുഷ്യന്' എന്ന മുദ്രാവാക്യം സഹോദരൻ അയ്യപ്പന്റേതാണ്.</span><span class="t-en line">His slogan: 'No caste, no religion, no God for man' (a reworking of Sree Narayana Guru's message).</span></li>
               </ul>
             </details>
-            <p class="muted">Paper 122/2025-M, question 45 · <a href="/psc/#q/122-2025-M-A-045">Practise this question</a></p>
+            <p class="muted"><span class="not-ml">Paper</span><span class="ml only-ml" lang="ml">ചോദ്യപേപ്പർ</span> 122/2025-M, <span class="not-ml">question</span><span class="ml only-ml" lang="ml">ചോദ്യം</span> 45 · <a href="/psc/#q/122-2025-M-A-045"><span class="not-ml">Practise this question</span><span class="ml only-ml" lang="ml">ഈ ചോദ്യം പരിശീലിക്കുക</span></a></p>
           </li>
           <li>
-            <p class="q" lang="ml">1688-ൽ മഹത്തായ വിപ്ലവകാലത്ത് ഇംഗ്ലണ്ടിലെ രാജാവ് ആരായിരുന്നു?</p>
-            <p class="q" lang="en">Who was the King of England during time of the Glorious Revolution in 1688?</p>
+            <p class="q t-ml" lang="ml">1688-ൽ മഹത്തായ വിപ്ലവകാലത്ത് ഇംഗ്ലണ്ടിലെ രാജാവ് ആരായിരുന്നു?</p>
+            <p class="q t-en" lang="en">Who was the King of England during time of the Glorious Revolution in 1688?</p>
             <ul class="options">
-              <li><b>A</b> <span lang="ml">ഒലിവർ ക്രോംവെൽ</span> <span class="muted">Oliver Cromwell</span></li>
-              <li><b>B</b> <span lang="ml">ചാൾസ് രണ്ടാമൻ</span> <span class="muted">Charles II</span></li>
-              <li><b>C</b> <span lang="ml">ഓറഞ്ചിലെ വില്യം</span> <span class="muted">William of Orange</span></li>
-              <li><b>D</b> <span lang="ml">ജെയിംസ് രണ്ടാമൻ</span> <span class="muted">James II</span></li>
+              <li><b>A</b> <span class="t-ml" lang="ml">ഒലിവർ ക്രോംവെൽ</span> <span class="muted t-en">Oliver Cromwell</span></li>
+              <li><b>B</b> <span class="t-ml" lang="ml">ചാൾസ് രണ്ടാമൻ</span> <span class="muted t-en">Charles II</span></li>
+              <li><b>C</b> <span class="t-ml" lang="ml">ഓറഞ്ചിലെ വില്യം</span> <span class="muted t-en">William of Orange</span></li>
+              <li><b>D</b> <span class="t-ml" lang="ml">ജെയിംസ് രണ്ടാമൻ</span> <span class="muted t-en">James II</span></li>
             </ul>
             <details>
-              <summary>Show answer</summary>
-              <p><b>Answer: D</b> <span lang="ml">ജെയിംസ് രണ്ടാമൻ</span> <span class="muted">James II</span></p>
-              <p class="ml" lang="ml">1688-ലെ മഹത്തായ വിപ്ലവത്തിൽ ജെയിംസ് രണ്ടാമൻ രാജാവ് പുറത്താക്കപ്പെട്ടു; തുടർന്ന് ഓറഞ്ചിലെ വില്യമും മേരിയും അധികാരമേറ്റു.</p>
-              <p>The Glorious Revolution (1688) deposed King James II; Parliament then offered the throne to William of Orange and Mary.</p>
-              <h4>Also remember <span class="ml" lang="ml">ഇതും ഓർക്കുക</span></h4>
+              <summary><span class="not-ml">Show answer</span><span class="ml only-ml" lang="ml">ഉത്തരം കാണുക</span></summary>
+              <p><b><span class="not-ml">Answer</span><span class="ml only-ml" lang="ml">ഉത്തരം</span>: D</b> <span class="t-ml" lang="ml">ജെയിംസ് രണ്ടാമൻ</span> <span class="muted t-en">James II</span></p>
+              <p class="ml t-ml" lang="ml">1688-ലെ മഹത്തായ വിപ്ലവത്തിൽ ജെയിംസ് രണ്ടാമൻ രാജാവ് പുറത്താക്കപ്പെട്ടു; തുടർന്ന് ഓറഞ്ചിലെ വില്യമും മേരിയും അധികാരമേറ്റു.</p>
+              <p class="t-en">The Glorious Revolution (1688) deposed King James II; Parliament then offered the throne to William of Orange and Mary.</p>
+              <h4><span class="t-en">Also remember</span> <span class="ml t-ml" lang="ml">ഇതും ഓർക്കുക</span></h4>
               <ul class="facts">
-                <li><span class="ml" lang="ml">വില്യം മൂന്നാമനും മേരി രണ്ടാമനും 1689-ലെ ബിൽ ഓഫ് റൈറ്റ്സ് അംഗീകരിച്ചു.</span><br />William III and Mary II accepted the Bill of Rights (1689).</li>
-                <li><span class="ml" lang="ml">ചാൾസ് ഒന്നാമന്റെ വധത്തിനുശേഷം ഒലിവർ ക്രോംവെൽ ലോർഡ് പ്രൊട്ടക്ടറായി (1653-58).</span><br />Oliver Cromwell was Lord Protector (1653-58) after the execution of Charles I.</li>
-                <li><span class="ml" lang="ml">ചാൾസ് രണ്ടാമന്റെ പുനഃസ്ഥാപനം 1660-ൽ; 1685-ൽ അദ്ദേഹത്തിനുശേഷം ജെയിംസ് രണ്ടാമൻ രാജാവായി.</span><br />Charles II's restoration (1660) ended the Commonwealth; he died in 1685 and was succeeded by James II.</li>
+                <li><span class="ml t-ml line" lang="ml">വില്യം മൂന്നാമനും മേരി രണ്ടാമനും 1689-ലെ ബിൽ ഓഫ് റൈറ്റ്സ് അംഗീകരിച്ചു.</span><span class="t-en line">William III and Mary II accepted the Bill of Rights (1689).</span></li>
+                <li><span class="ml t-ml line" lang="ml">ചാൾസ് ഒന്നാമന്റെ വധത്തിനുശേഷം ഒലിവർ ക്രോംവെൽ ലോർഡ് പ്രൊട്ടക്ടറായി (1653-58).</span><span class="t-en line">Oliver Cromwell was Lord Protector (1653-58) after the execution of Charles I.</span></li>
+                <li><span class="ml t-ml line" lang="ml">ചാൾസ് രണ്ടാമന്റെ പുനഃസ്ഥാപനം 1660-ൽ; 1685-ൽ അദ്ദേഹത്തിനുശേഷം ജെയിംസ് രണ്ടാമൻ രാജാവായി.</span><span class="t-en line">Charles II's restoration (1660) ended the Commonwealth; he died in 1685 and was succeeded by James II.</span></li>
               </ul>
             </details>
-            <p class="muted">Paper 003/2026-M, question 4 · <a href="/psc/#q/003-2026-M-A-004">Practise this question</a></p>
+            <p class="muted"><span class="not-ml">Paper</span><span class="ml only-ml" lang="ml">ചോദ്യപേപ്പർ</span> 003/2026-M, <span class="not-ml">question</span><span class="ml only-ml" lang="ml">ചോദ്യം</span> 4 · <a href="/psc/#q/003-2026-M-A-004"><span class="not-ml">Practise this question</span><span class="ml only-ml" lang="ml">ഈ ചോദ്യം പരിശീലിക്കുക</span></a></p>
           </li>
         </ol>
 
-        <h2>Other exams <span class="ml" lang="ml">മറ്റ് പരീക്ഷകൾ</span></h2>
+        <h2><span class="t-en">Other exams</span> <span class="ml t-ml" lang="ml">മറ്റ് പരീക്ഷകൾ</span></h2>
         <ul class="exams">
-          <li><a href="/psc/ldc/">LDC / Clerk</a></li>
-          <li><a href="/psc/lgs/">LGS / Attender</a></li>
-          <li><a href="/psc/10th-prelims/">10th Prelims</a></li>
-          <li><a href="/psc/typist/">Typist / Office Assistant</a></li>
-          <li><a href="/psc/junior-assistant/">Junior Assistant</a></li>
-          <li><a href="/psc/police-excise-fire/">Police, Prison, Excise, Fire, Forest</a></li>
-          <li><a href="/psc/driver/">Driver posts</a></li>
-          <li><a href="/psc/degree-prelims/">Degree Prelims</a></li>
-          <li><a href="/psc/10th-level/">Other 10th-level posts</a></li>
-          <li><a href="/psc/general-knowledge/">General knowledge: office-holders, awards and sports</a></li>
+          <li><a href="/psc/ldc/"><span class="not-ml">LDC / Clerk</span><span class="ml only-ml" lang="ml">എൽ.ഡി. ക്ലർക്ക്</span></a></li>
+          <li><a href="/psc/lgs/"><span class="not-ml">LGS / Attender</span><span class="ml only-ml" lang="ml">ലാസ്റ്റ് ഗ്രേഡ് / അറ്റൻഡർ</span></a></li>
+          <li><a href="/psc/10th-prelims/"><span class="not-ml">10th Prelims</span><span class="ml only-ml" lang="ml">പത്താം ക്ലാസ് പ്രിലിംസ്</span></a></li>
+          <li><a href="/psc/typist/"><span class="not-ml">Typist / Office Assistant</span><span class="ml only-ml" lang="ml">ടൈപ്പിസ്റ്റ് / ഓഫീസ് അസിസ്റ്റന്റ്</span></a></li>
+          <li><a href="/psc/junior-assistant/"><span class="not-ml">Junior Assistant</span><span class="ml only-ml" lang="ml">ജൂനിയർ അസിസ്റ്റന്റ്</span></a></li>
+          <li><a href="/psc/police-excise-fire/"><span class="not-ml">Police, Prison, Excise, Fire, Forest</span><span class="ml only-ml" lang="ml">പോലീസ്, ജയിൽ, എക്സൈസ്, ഫയർ, ഫോറസ്റ്റ്</span></a></li>
+          <li><a href="/psc/driver/"><span class="not-ml">Driver posts</span><span class="ml only-ml" lang="ml">ഡ്രൈവർ തസ്തികകൾ</span></a></li>
+          <li><a href="/psc/degree-prelims/"><span class="not-ml">Degree Prelims</span><span class="ml only-ml" lang="ml">ഡിഗ്രി പ്രിലിംസ്</span></a></li>
+          <li><a href="/psc/10th-level/"><span class="not-ml">Other 10th-level posts</span><span class="ml only-ml" lang="ml">മറ്റ് പത്താം ക്ലാസ് തസ്തികകൾ</span></a></li>
+          <li><a href="/psc/general-knowledge/"><span class="not-ml">General knowledge: office-holders, awards and sports</span><span class="ml only-ml" lang="ml">പൊതുവിജ്ഞാനം: പദവികൾ, അവാർഡുകൾ, കായികം</span></a></li>
         </ul>
       </main>
       <footer class="muted">

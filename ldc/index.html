@@ -73,14 +73,20 @@ p { margin: 8px 0; }
 .ml { font-family: "Noto Sans Malayalam", "Inter", sans-serif; }
 .muted { color: var(--muted); font-size: 0.9rem; }
 
-.top { display: flex; justify-content: space-between; align-items: center; gap: 12px; padding: 16px 0; }
+.top { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 12px; padding: 16px 0; }
+.controls { display: flex; flex-wrap: wrap; gap: 8px; margin-left: auto; }
+.seg { display: inline-flex; border: 1px solid var(--line); border-radius: 10px; overflow: hidden; }
+.seg button { border: none; background: var(--surface); color: var(--text); font: inherit; font-size: 0.9rem; padding: 6px 12px; cursor: pointer; }
+.seg button.on { background: var(--accent-soft); color: var(--accent); font-weight: 600; }
+/* Phones: the buttons go under the name and the link. */
+@media (max-width: 720px) { .controls { order: 3; flex-basis: 100%; margin: 0; } .seg button { font-size: 0.82rem; padding: 6px 9px; } }
 .brand { color: var(--text); text-decoration: none; font-weight: 700; font-size: 1.15rem; }
 .brand span { color: var(--accent); font-size: 0.8em; font-weight: 600; }
 
 h1 { font-size: 1.6rem; line-height: 1.3; margin: 12px 0 16px; }
-h1 .ml { display: block; font-size: 1.15rem; line-height: 1.5; margin-top: 6px; }
+h1 .t-ml { display: block; font-size: 1.15rem; line-height: 1.5; margin-top: 6px; }
 h2 { font-size: 1.2rem; margin: 36px 0 8px; }
-h2 .ml { font-size: 0.95rem; font-weight: 600; color: var(--muted); margin-left: 6px; }
+h2 .t-ml { font-size: 0.95rem; font-weight: 600; color: var(--muted); margin-left: 6px; }
 
 .mock {
   display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px 24px; margin-top: 20px;
@@ -106,7 +112,11 @@ h3 { font-size: 1rem; color: var(--muted); margin: 24px 0 8px; }
 table { width: 100%; border-collapse: collapse; margin-top: 12px; }
 th, td { text-align: left; vertical-align: top; padding: 8px 12px 8px 0; border-top: 1px solid var(--line); }
 thead th { border-top: none; color: var(--muted); font-size: 0.85rem; }
-td a { display: inline-block; }
+/* Long Malayalam words break instead of making the page wider than a phone. */
+th, td { overflow-wrap: anywhere; }
+.topics { table-layout: fixed; }
+.topics th:nth-child(1) { width: 38%; }
+.topics th:nth-child(2) { width: 5.4em; }
 td:nth-child(2) { font-variant-numeric: tabular-nums; }
 
 
@@ -127,12 +137,18 @@ footer { margin-top: 40px; padding-top: 12px; border-top: 1px solid var(--line);
 .award[open] { padding-bottom: 16px; }
 .award summary { padding: 12px 0; }
 .award h3 { display: inline-block; vertical-align: top; width: calc(100% - 1.5em); color: var(--text); font-size: 1.05rem; margin: 0; }
-.award h3 .ml { display: block; font-size: 0.95rem; font-weight: 600; color: var(--muted); }
+.award h3 .t-ml { display: block; font-size: 0.95rem; font-weight: 600; color: var(--muted); }
 .award table { table-layout: fixed; }
 .award th { width: 34%; font-weight: 600; }
 .award th .muted { font-weight: 400; }
 .award th, .award td { overflow-wrap: anywhere; }
 h2[id] { scroll-margin-top: 12px; }
+.line { display: block; }
+.note { color: var(--muted); font-size: 0.9rem; }
+
+/* Language: both, unless one is chosen. Last, so that nothing above shows the hidden one again. */
+:root[data-lang="ml"] :is(h1, h2, .award h3) .t-ml { font-size: inherit; font-weight: inherit; color: inherit; margin: 0; }
+:root[data-lang="ml"] :is(.t-en, .not-ml), :root[data-lang="en"] .t-ml, :root:not([data-lang="ml"]) .only-ml { display: none; }
 </style>
     <!-- Google Tag Manager (GTM-NH3LJZW7). Google Analytics is set up inside the GTM container. -->
     <script>
@@ -169,232 +185,263 @@ h2[id] { scroll-margin-top: 12px; }
     <div class="page">
       <header class="top">
         <a class="brand" href="/psc/">Utharam <span>Kerala PSC</span></a>
-        <a href="/psc/#exam/ldc">Practise by subject</a>
+        <div class="controls">
+          <div class="seg" role="group" aria-label="Language" data-key="psc.lang"><button type="button" value="both">Both</button><button type="button" value="ml">മലയാളം</button><button type="button" value="en">English</button></div>
+          <div class="seg" role="group" aria-label="Theme" data-key="psc.theme"><button type="button" value="auto" title="Follow system setting" aria-label="Follow system setting">Auto</button><button type="button" value="light" title="Light theme" aria-label="Light theme">☀</button><button type="button" value="dark" title="Dark theme" aria-label="Dark theme">☾</button></div>
+        </div>
+        <a href="/psc/#exam/ldc"><span class="not-ml">Practise by subject</span><span class="ml only-ml" lang="ml">വിഷയം തിരിച്ച് പഠിക്കുക</span></a>
       </header>
+      <script>
+        (function () {
+          var groups = document.querySelectorAll(".seg"), first = { "psc.lang": "both", "psc.theme": "auto" };
+          function show() {
+            groups.forEach(function (g) {
+              var key = g.dataset.key, now = first[key];
+              try { now = JSON.parse(localStorage.getItem(key)) || now; } catch (e) {}
+              set(g, now);
+            });
+          }
+          function set(g, now) {
+            var name = g.dataset.key === "psc.lang" ? "data-lang" : "data-theme", root = document.documentElement;
+            if (now === first[g.dataset.key]) root.removeAttribute(name); else root.setAttribute(name, now);
+            g.querySelectorAll("button").forEach(function (b) { b.className = b.value === now ? "on" : ""; b.setAttribute("aria-pressed", b.value === now); });
+          }
+          groups.forEach(function (g) {
+            g.addEventListener("click", function (e) {
+              var b = e.target.closest("button");
+              if (!b) return;
+              try { localStorage.setItem(g.dataset.key, JSON.stringify(b.value)); } catch (e) {}
+              set(g, b.value);
+            });
+          });
+          show();
+          addEventListener("pageshow", show); // back from the app, where the choice may have changed
+        })();
+      </script>
       <main>
-        <h1>Kerala PSC LDC Previous Question Papers<span class="ml" lang="ml">കേരള പി.എസ്.സി എൽ.ഡി. ക്ലർക്ക് മുൻവർഷ ചോദ്യപേപ്പറുകൾ</span></h1>
-        <p>LD Clerk and other clerk papers set by Kerala PSC, with the official answers and an explanation for each question.</p>
-        <p class="ml" lang="ml">എൽ.ഡി. ക്ലർക്ക് പരീക്ഷകളുടെ ചോദ്യപേപ്പറുകൾ, ഉത്തരങ്ങളും വിശദീകരണങ്ങളും സഹിതം.</p>
-        <p class="muted">18 papers · 1,800 questions (75 cancelled by PSC)</p>
+        <h1><span class="t-en">Kerala PSC LDC Previous Question Papers</span> <span class="ml t-ml" lang="ml">കേരള പി.എസ്.സി എൽ.ഡി. ക്ലർക്ക് മുൻവർഷ ചോദ്യപേപ്പറുകൾ</span></h1>
+        <p class="t-en">LD Clerk and other clerk papers set by Kerala PSC, with the official answers and an explanation for each question.</p>
+        <p class="ml t-ml" lang="ml">എൽ.ഡി. ക്ലർക്ക് പരീക്ഷകളുടെ ചോദ്യപേപ്പറുകൾ, ഉത്തരങ്ങളും വിശദീകരണങ്ങളും സഹിതം.</p>
+        <p class="muted"><span class="not-ml">18 papers · 1,800 questions (75 cancelled by PSC)</span><span class="ml only-ml" lang="ml">18 ചോദ്യപേപ്പർ · 1,800 ചോദ്യങ്ങൾ (75 എണ്ണം പി.എസ്.സി. റദ്ദാക്കി)</span></p>
 
         <section class="mock">
           <div>
-            <h2>LDC / Clerk mock test</h2>
-            <p>100 marks · 90 minutes · ⅓ mark lost for each wrong answer</p>
-            <p class="muted">Questions from these papers, in this exam's usual subject mix. Free, no sign-up.</p>
+            <h2><span class="not-ml">LDC / Clerk mock test</span><span class="ml only-ml" lang="ml">എൽ.ഡി. ക്ലർക്ക്: മാതൃകാ പരീക്ഷ</span></h2>
+            <p><span class="not-ml">100 marks · 90 minutes · ⅓ mark lost for each wrong answer</span><span class="ml only-ml" lang="ml">100 മാർക്ക് · 90 മിനിറ്റ് · ഓരോ തെറ്റുത്തരത്തിനും ⅓ മാർക്ക് കുറയും</span></p>
+            <p class="muted"><span class="not-ml">Questions from these papers, in this exam's usual subject mix. Free, no sign-up.</span><span class="ml only-ml" lang="ml">ഈ ചോദ്യപേപ്പറുകളിൽനിന്നുള്ള ചോദ്യങ്ങൾ, ഈ പരീക്ഷയിലെ പതിവ് വിഷയക്രമത്തിൽ. സൗജന്യം.</span></p>
           </div>
-          <a class="button" href="/psc/#mock/ldc">Start mock test</a>
+          <a class="button" href="/psc/#mock/ldc"><span class="not-ml">Start mock test</span><span class="ml only-ml" lang="ml">പരീക്ഷ തുടങ്ങുക</span></a>
         </section>
 
         <nav class="jump" aria-label="On this page">
-          <a href="#papers">Papers</a> <a href="#topics">Topics</a> <a href="#samples">Sample questions</a>
+          <a href="#papers"><span class="not-ml">Papers</span><span class="ml only-ml" lang="ml">ചോദ്യപേപ്പറുകൾ</span></a> <a href="#topics"><span class="not-ml">Topics</span><span class="ml only-ml" lang="ml">വിഷയങ്ങൾ</span></a> <a href="#samples"><span class="not-ml">Sample questions</span><span class="ml only-ml" lang="ml">മാതൃകാ ചോദ്യങ്ങൾ</span></a>
         </nav>
 
-        <h2 id="papers">Question papers <span class="ml" lang="ml">ചോദ്യപേപ്പറുകൾ</span></h2>
+        <h2 id="papers"><span class="t-en">Question papers</span> <span class="ml t-ml" lang="ml">ചോദ്യപേപ്പറുകൾ</span></h2>
 
         <h3>2026</h3>
         <ul class="papers">
           <li>
             <a class="paper" href="/psc/#paper/102-2026-M">Junior Assistant / Assistant Gr II / LD Clerk / Supervisor (Personnel)</a>
-            <div class="muted">5 December 2026 · 102/2026-M · 90 minutes</div>
-            <div class="links"><a href="https://www.keralapsc.gov.in/sites/default/files/2026-12/102-2026-M_A.pdf">PSC question paper</a> · <a href="https://www.keralapsc.gov.in/sites/default/files/2026-12/102-26%20AK%20M.pdf">PSC provisional key</a></div>
+            <div class="muted">5 December 2026 · 102/2026-M · 90 <span class="not-ml">minutes</span><span class="ml only-ml" lang="ml">മിനിറ്റ്</span></div>
+            <div class="links"><a href="https://www.keralapsc.gov.in/sites/default/files/2026-12/102-2026-M_A.pdf"><span class="not-ml">PSC question paper</span><span class="ml only-ml" lang="ml">പി.എസ്.സി. ചോദ്യപേപ്പർ</span></a> · <a href="https://www.keralapsc.gov.in/sites/default/files/2026-12/102-26%20AK%20M.pdf"><span class="not-ml">PSC provisional key</span><span class="ml only-ml" lang="ml">പി.എസ്.സി. താൽക്കാലിക ഉത്തരസൂചിക</span></a></div>
           </li>
           <li>
             <a class="paper" href="/psc/#paper/088-2026-M">Clerk / Amenities Assistant / Security Guard / Sales Assistant / Attender etc.</a>
-            <div class="muted">26 September 2026 · 088/2026-M · 90 minutes</div>
-            <div class="links"><a href="https://www.keralapsc.gov.in/sites/default/files/2026-09/088-2026-M-A.pdf">PSC question paper</a> · <a href="https://www.keralapsc.gov.in/sites/default/files/2026-10/final_answer_key__m_.pdf">PSC answer key</a></div>
+            <div class="muted">26 September 2026 · 088/2026-M · 90 <span class="not-ml">minutes</span><span class="ml only-ml" lang="ml">മിനിറ്റ്</span></div>
+            <div class="links"><a href="https://www.keralapsc.gov.in/sites/default/files/2026-09/088-2026-M-A.pdf"><span class="not-ml">PSC question paper</span><span class="ml only-ml" lang="ml">പി.എസ്.സി. ചോദ്യപേപ്പർ</span></a> · <a href="https://www.keralapsc.gov.in/sites/default/files/2026-10/final_answer_key__m_.pdf"><span class="not-ml">PSC answer key</span><span class="ml only-ml" lang="ml">പി.എസ്.സി. ഉത്തരസൂചിക</span></a></div>
           </li>
           <li>
             <a class="paper" href="/psc/#paper/069-2026-M">Sergeant, Assistant Manager, Assistant, Lower Division Clerk etc</a>
-            <div class="muted">25 July 2026 · 069/2026-M · 90 minutes</div>
-            <div class="links"><a href="https://www.keralapsc.gov.in/sites/default/files/2026-07/069-2026-M-A.pdf">PSC question paper</a> · <a href="https://www.keralapsc.gov.in/sites/default/files/2026-09/final_answer_key_m.pdf">PSC answer key</a></div>
+            <div class="muted">25 July 2026 · 069/2026-M · 90 <span class="not-ml">minutes</span><span class="ml only-ml" lang="ml">മിനിറ്റ്</span></div>
+            <div class="links"><a href="https://www.keralapsc.gov.in/sites/default/files/2026-07/069-2026-M-A.pdf"><span class="not-ml">PSC question paper</span><span class="ml only-ml" lang="ml">പി.എസ്.സി. ചോദ്യപേപ്പർ</span></a> · <a href="https://www.keralapsc.gov.in/sites/default/files/2026-09/final_answer_key_m.pdf"><span class="not-ml">PSC answer key</span><span class="ml only-ml" lang="ml">പി.എസ്.സി. ഉത്തരസൂചിക</span></a></div>
           </li>
         </ul>
         <h3>2025</h3>
         <ul class="papers">
           <li>
             <a class="paper" href="/psc/#paper/079-2025-M">Clerk - Special Recruitment</a>
-            <div class="muted">5 July 2025 · 079/2025-M · 90 minutes</div>
-            <div class="links"><a href="https://www.keralapsc.gov.in/sites/default/files/2025-07/079-2025-M-A.pdf">PSC question paper</a> · <a href="https://www.keralapsc.gov.in/sites/default/files/2025-08/clerk_special_recruitment_final_key_malayalam.pdf">PSC answer key</a></div>
+            <div class="muted">5 July 2025 · 079/2025-M · 90 <span class="not-ml">minutes</span><span class="ml only-ml" lang="ml">മിനിറ്റ്</span></div>
+            <div class="links"><a href="https://www.keralapsc.gov.in/sites/default/files/2025-07/079-2025-M-A.pdf"><span class="not-ml">PSC question paper</span><span class="ml only-ml" lang="ml">പി.എസ്.സി. ചോദ്യപേപ്പർ</span></a> · <a href="https://www.keralapsc.gov.in/sites/default/files/2025-08/clerk_special_recruitment_final_key_malayalam.pdf"><span class="not-ml">PSC answer key</span><span class="ml only-ml" lang="ml">പി.എസ്.സി. ഉത്തരസൂചിക</span></a></div>
           </li>
           <li>
             <a class="paper" href="/psc/#paper/043-2025-OL-M">LDC / Time Keeper / Computer Programmer (Kerala Water Authority)</a>
-            <div class="muted">22 April 2025 · 043/2025-OL-M · 90 minutes</div>
-            <div class="links"><a href="https://www.keralapsc.gov.in/sites/default/files/2025-05/43-2025%20Final%20OL%20M.pdf">PSC question paper</a> · <a href="https://www.keralapsc.gov.in/sites/default/files/2025-05/43-2025%20Final%20OL%20M.pdf">PSC answer key</a></div>
+            <div class="muted">22 April 2025 · 043/2025-OL-M · 90 <span class="not-ml">minutes</span><span class="ml only-ml" lang="ml">മിനിറ്റ്</span></div>
+            <div class="links"><a href="https://www.keralapsc.gov.in/sites/default/files/2025-05/43-2025%20Final%20OL%20M.pdf"><span class="not-ml">PSC question paper</span><span class="ml only-ml" lang="ml">പി.എസ്.സി. ചോദ്യപേപ്പർ</span></a> · <a href="https://www.keralapsc.gov.in/sites/default/files/2025-05/43-2025%20Final%20OL%20M.pdf"><span class="not-ml">PSC answer key</span><span class="ml only-ml" lang="ml">പി.എസ്.സി. ഉത്തരസൂചിക</span></a></div>
           </li>
           <li>
             <a class="paper" href="/psc/#paper/023-2025-OL-M">Clerk (Various)</a>
-            <div class="muted">11 March 2025 · 023/2025-OL-M · 90 minutes</div>
-            <div class="links"><a href="https://www.keralapsc.gov.in/sites/default/files/2025-03/23-2025%20Final%20OL.pdf">PSC question paper</a> · <a href="https://www.keralapsc.gov.in/sites/default/files/2025-03/23-2025%20Final%20OL.pdf">PSC answer key</a></div>
+            <div class="muted">11 March 2025 · 023/2025-OL-M · 90 <span class="not-ml">minutes</span><span class="ml only-ml" lang="ml">മിനിറ്റ്</span></div>
+            <div class="links"><a href="https://www.keralapsc.gov.in/sites/default/files/2025-03/23-2025%20Final%20OL.pdf"><span class="not-ml">PSC question paper</span><span class="ml only-ml" lang="ml">പി.എസ്.സി. ചോദ്യപേപ്പർ</span></a> · <a href="https://www.keralapsc.gov.in/sites/default/files/2025-03/23-2025%20Final%20OL.pdf"><span class="not-ml">PSC answer key</span><span class="ml only-ml" lang="ml">പി.എസ്.സി. ഉത്തരസൂചിക</span></a></div>
           </li>
         </ul>
         <h3>2024</h3>
         <ul class="papers">
           <li>
             <a class="paper" href="/psc/#paper/140-2024-M">Clerk - Various (Idukki, Malappuram)</a>
-            <div class="muted">19 October 2024 · 140/2024-M · 90 minutes</div>
-            <div class="links"><a href="https://www.keralapsc.gov.in/sites/default/files/2024-10/140-24%20M%20%28A%29.pdf">PSC question paper</a> · <a href="https://www.keralapsc.gov.in/sites/default/files/2024-11/finalkey_503_23_m.pdf">PSC answer key</a></div>
+            <div class="muted">19 October 2024 · 140/2024-M · 90 <span class="not-ml">minutes</span><span class="ml only-ml" lang="ml">മിനിറ്റ്</span></div>
+            <div class="links"><a href="https://www.keralapsc.gov.in/sites/default/files/2024-10/140-24%20M%20%28A%29.pdf"><span class="not-ml">PSC question paper</span><span class="ml only-ml" lang="ml">പി.എസ്.സി. ചോദ്യപേപ്പർ</span></a> · <a href="https://www.keralapsc.gov.in/sites/default/files/2024-11/finalkey_503_23_m.pdf"><span class="not-ml">PSC answer key</span><span class="ml only-ml" lang="ml">പി.എസ്.സി. ഉത്തരസൂചിക</span></a></div>
           </li>
           <li>
             <a class="paper" href="/psc/#paper/135-2024-M">Clerk - Various - By Transfer</a>
-            <div class="muted">9 October 2024 · 135/2024-M · 90 minutes</div>
-            <div class="links"><a href="https://www.keralapsc.gov.in/sites/default/files/2024-10/135-24%20M%20%28A%29_0.pdf">PSC question paper</a> · <a href="https://www.keralapsc.gov.in/sites/default/files/2024-11/finalkeyforomr_135_24m.pdf">PSC answer key</a></div>
+            <div class="muted">9 October 2024 · 135/2024-M · 90 <span class="not-ml">minutes</span><span class="ml only-ml" lang="ml">മിനിറ്റ്</span></div>
+            <div class="links"><a href="https://www.keralapsc.gov.in/sites/default/files/2024-10/135-24%20M%20%28A%29_0.pdf"><span class="not-ml">PSC question paper</span><span class="ml only-ml" lang="ml">പി.എസ്.സി. ചോദ്യപേപ്പർ</span></a> · <a href="https://www.keralapsc.gov.in/sites/default/files/2024-11/finalkeyforomr_135_24m.pdf"><span class="not-ml">PSC answer key</span><span class="ml only-ml" lang="ml">പി.എസ്.സി. ഉത്തരസൂചിക</span></a></div>
           </li>
           <li>
             <a class="paper" href="/psc/#paper/133-2024-M">Clerk - Various (Ernakulam, Wayanad)</a>
-            <div class="muted">5 October 2024 · 133/2024-M · 90 minutes</div>
-            <div class="links"><a href="https://www.keralapsc.gov.in/sites/default/files/2024-10/133-2024-M-A.pdf">PSC question paper</a> · <a href="https://www.keralapsc.gov.in/sites/default/files/2024-10/finalkeyfor133_24_m.pdf">PSC answer key</a></div>
+            <div class="muted">5 October 2024 · 133/2024-M · 90 <span class="not-ml">minutes</span><span class="ml only-ml" lang="ml">മിനിറ്റ്</span></div>
+            <div class="links"><a href="https://www.keralapsc.gov.in/sites/default/files/2024-10/133-2024-M-A.pdf"><span class="not-ml">PSC question paper</span><span class="ml only-ml" lang="ml">പി.എസ്.സി. ചോദ്യപേപ്പർ</span></a> · <a href="https://www.keralapsc.gov.in/sites/default/files/2024-10/finalkeyfor133_24_m.pdf"><span class="not-ml">PSC answer key</span><span class="ml only-ml" lang="ml">പി.എസ്.സി. ഉത്തരസൂചിക</span></a></div>
           </li>
           <li>
             <a class="paper" href="/psc/#paper/128-2024-M">Clerk - Various (Kottayam, Kozhikode)</a>
-            <div class="muted">28 September 2024 · 128/2024-M · 90 minutes</div>
-            <div class="links"><a href="https://www.keralapsc.gov.in/sites/default/files/2024-09/128-2024-M-A.pdf">PSC question paper</a> · <a href="https://www.keralapsc.gov.in/sites/default/files/2024-10/clerk__various__ktm__kkd__503_2023_malayalam_finalkeyfo-1.pdf">PSC answer key</a></div>
+            <div class="muted">28 September 2024 · 128/2024-M · 90 <span class="not-ml">minutes</span><span class="ml only-ml" lang="ml">മിനിറ്റ്</span></div>
+            <div class="links"><a href="https://www.keralapsc.gov.in/sites/default/files/2024-09/128-2024-M-A.pdf"><span class="not-ml">PSC question paper</span><span class="ml only-ml" lang="ml">പി.എസ്.സി. ചോദ്യപേപ്പർ</span></a> · <a href="https://www.keralapsc.gov.in/sites/default/files/2024-10/clerk__various__ktm__kkd__503_2023_malayalam_finalkeyfo-1.pdf"><span class="not-ml">PSC answer key</span><span class="ml only-ml" lang="ml">പി.എസ്.സി. ഉത്തരസൂചിക</span></a></div>
           </li>
           <li>
             <a class="paper" href="/psc/#paper/122-2024-M">Clerk - Various (Alappuzha, Palakkad)</a>
-            <div class="muted">7 September 2024 · 122/2024-M · 90 minutes</div>
-            <div class="links"><a href="https://www.keralapsc.gov.in/sites/default/files/2024-09/122-24M%20%28A%29.pdf">PSC question paper</a> · <a href="https://www.keralapsc.gov.in/sites/default/files/2024-09/122-24M.pdf">PSC answer key</a></div>
+            <div class="muted">7 September 2024 · 122/2024-M · 90 <span class="not-ml">minutes</span><span class="ml only-ml" lang="ml">മിനിറ്റ്</span></div>
+            <div class="links"><a href="https://www.keralapsc.gov.in/sites/default/files/2024-09/122-24M%20%28A%29.pdf"><span class="not-ml">PSC question paper</span><span class="ml only-ml" lang="ml">പി.എസ്.സി. ചോദ്യപേപ്പർ</span></a> · <a href="https://www.keralapsc.gov.in/sites/default/files/2024-09/122-24M.pdf"><span class="not-ml">PSC answer key</span><span class="ml only-ml" lang="ml">പി.എസ്.സി. ഉത്തരസൂചിക</span></a></div>
           </li>
           <li>
             <a class="paper" href="/psc/#paper/117-2024-M">Clerk - Various (Pathanamthitta, Thrissur, Kasaragod)</a>
-            <div class="muted">31 August 2024 · 117/2024-M · 90 minutes</div>
-            <div class="links"><a href="https://www.keralapsc.gov.in/sites/default/files/2024-08/117-24M%20%28A%29.pdf">PSC question paper</a> · <a href="https://www.keralapsc.gov.in/sites/default/files/2024-09/117-24m.pdf">PSC answer key</a></div>
+            <div class="muted">31 August 2024 · 117/2024-M · 90 <span class="not-ml">minutes</span><span class="ml only-ml" lang="ml">മിനിറ്റ്</span></div>
+            <div class="links"><a href="https://www.keralapsc.gov.in/sites/default/files/2024-08/117-24M%20%28A%29.pdf"><span class="not-ml">PSC question paper</span><span class="ml only-ml" lang="ml">പി.എസ്.സി. ചോദ്യപേപ്പർ</span></a> · <a href="https://www.keralapsc.gov.in/sites/default/files/2024-09/117-24m.pdf"><span class="not-ml">PSC answer key</span><span class="ml only-ml" lang="ml">പി.എസ്.സി. ഉത്തരസൂചിക</span></a></div>
           </li>
           <li>
             <a class="paper" href="/psc/#paper/109-2024-M">Clerk - Various (Kollam, Kannur)</a>
-            <div class="muted">17 August 2024 · 109/2024-M · 90 minutes</div>
-            <div class="links"><a href="https://www.keralapsc.gov.in/sites/default/files/2024-08/109-2024-M-A.pdf">PSC question paper</a> · <a href="https://www.keralapsc.gov.in/sites/default/files/2024-09/finalkey_17_08_24_503_2023_m%20%281%29.pdf">PSC answer key</a></div>
+            <div class="muted">17 August 2024 · 109/2024-M · 90 <span class="not-ml">minutes</span><span class="ml only-ml" lang="ml">മിനിറ്റ്</span></div>
+            <div class="links"><a href="https://www.keralapsc.gov.in/sites/default/files/2024-08/109-2024-M-A.pdf"><span class="not-ml">PSC question paper</span><span class="ml only-ml" lang="ml">പി.എസ്.സി. ചോദ്യപേപ്പർ</span></a> · <a href="https://www.keralapsc.gov.in/sites/default/files/2024-09/finalkey_17_08_24_503_2023_m%20%281%29.pdf"><span class="not-ml">PSC answer key</span><span class="ml only-ml" lang="ml">പി.എസ്.സി. ഉത്തരസൂചിക</span></a></div>
           </li>
           <li>
             <a class="paper" href="/psc/#paper/097-2024-M">LD Clerk / Accountant / Cashier / Clerk Cum Accountant / II Grade Assistant</a>
-            <div class="muted">30 July 2024 · 097/2024-M · 90 minutes</div>
-            <div class="links"><a href="https://www.keralapsc.gov.in/sites/default/files/2024-07/097-2024-M-A.pdf">PSC question paper</a> · <a href="https://www.keralapsc.gov.in/sites/default/files/2024-09/97-24m.pdf">PSC answer key</a></div>
+            <div class="muted">30 July 2024 · 097/2024-M · 90 <span class="not-ml">minutes</span><span class="ml only-ml" lang="ml">മിനിറ്റ്</span></div>
+            <div class="links"><a href="https://www.keralapsc.gov.in/sites/default/files/2024-07/097-2024-M-A.pdf"><span class="not-ml">PSC question paper</span><span class="ml only-ml" lang="ml">പി.എസ്.സി. ചോദ്യപേപ്പർ</span></a> · <a href="https://www.keralapsc.gov.in/sites/default/files/2024-09/97-24m.pdf"><span class="not-ml">PSC answer key</span><span class="ml only-ml" lang="ml">പി.എസ്.സി. ഉത്തരസൂചിക</span></a></div>
           </li>
           <li>
             <a class="paper" href="/psc/#paper/094-2024-M">Clerk (Various Departments)</a>
-            <div class="muted">27 July 2024 · 094/2024-M · 90 minutes</div>
-            <div class="links"><a href="https://www.keralapsc.gov.in/sites/default/files/2024-07/94-24M%20%28A%29.pdf">PSC question paper</a> · <a href="https://www.keralapsc.gov.in/sites/default/files/2024-08/94-24M%2C.pdf">PSC answer key</a></div>
+            <div class="muted">27 July 2024 · 094/2024-M · 90 <span class="not-ml">minutes</span><span class="ml only-ml" lang="ml">മിനിറ്റ്</span></div>
+            <div class="links"><a href="https://www.keralapsc.gov.in/sites/default/files/2024-07/94-24M%20%28A%29.pdf"><span class="not-ml">PSC question paper</span><span class="ml only-ml" lang="ml">പി.എസ്.സി. ചോദ്യപേപ്പർ</span></a> · <a href="https://www.keralapsc.gov.in/sites/default/files/2024-08/94-24M%2C.pdf"><span class="not-ml">PSC answer key</span><span class="ml only-ml" lang="ml">പി.എസ്.സി. ഉത്തരസൂചിക</span></a></div>
           </li>
           <li>
             <a class="paper" href="/psc/#paper/041-2024-M">Junior Assistant, LD Clerk, Senior Superintendent</a>
-            <div class="muted">18 April 2024 · 041/2024-M · 90 minutes</div>
-            <div class="links"><a href="https://www.keralapsc.gov.in/sites/default/files/2024-04/41-24M%20%28A%29.pdf">PSC question paper</a> · <a href="https://www.keralapsc.gov.in/sites/default/files/2024-05/041_2024m_slxs.pdf">PSC answer key</a></div>
+            <div class="muted">18 April 2024 · 041/2024-M · 90 <span class="not-ml">minutes</span><span class="ml only-ml" lang="ml">മിനിറ്റ്</span></div>
+            <div class="links"><a href="https://www.keralapsc.gov.in/sites/default/files/2024-04/41-24M%20%28A%29.pdf"><span class="not-ml">PSC question paper</span><span class="ml only-ml" lang="ml">പി.എസ്.സി. ചോദ്യപേപ്പർ</span></a> · <a href="https://www.keralapsc.gov.in/sites/default/files/2024-05/041_2024m_slxs.pdf"><span class="not-ml">PSC answer key</span><span class="ml only-ml" lang="ml">പി.എസ്.സി. ഉത്തരസൂചിക</span></a></div>
           </li>
         </ul>
         <h3>2023</h3>
         <ul class="papers">
           <li>
             <a class="paper" href="/psc/#paper/034-2023-M">Junior Assistant / Clerk / LD Clerk (SSLC Level Main Exam 2022)</a>
-            <div class="muted">6 May 2023 · 034/2023-M · 90 minutes</div>
-            <div class="links"><a href="https://www.keralapsc.gov.in/sites/default/files/2023-05/034_2023_m_a.pdf">PSC question paper</a> · <a href="https://www.keralapsc.gov.in/sites/default/files/2023-07/fky-034-2023_m.pdf">PSC answer key</a></div>
+            <div class="muted">6 May 2023 · 034/2023-M · 90 <span class="not-ml">minutes</span><span class="ml only-ml" lang="ml">മിനിറ്റ്</span></div>
+            <div class="links"><a href="https://www.keralapsc.gov.in/sites/default/files/2023-05/034_2023_m_a.pdf"><span class="not-ml">PSC question paper</span><span class="ml only-ml" lang="ml">പി.എസ്.സി. ചോദ്യപേപ്പർ</span></a> · <a href="https://www.keralapsc.gov.in/sites/default/files/2023-07/fky-034-2023_m.pdf"><span class="not-ml">PSC answer key</span><span class="ml only-ml" lang="ml">പി.എസ്.സി. ഉത്തരസൂചിക</span></a></div>
           </li>
         </ul>
         <h3>2021</h3>
         <ul class="papers">
           <li>
             <a class="paper" href="/psc/#paper/117-2021-M">Upto SSLC Level Main Examination (L.D. Clerk) - Various</a>
-            <div class="muted">20 November 2021 · 117/2021-M · 90 minutes</div>
-            <div class="links"><a href="https://www.keralapsc.gov.in/sites/default/files/2021-11/pvl%20qst.pdf">PSC question paper</a> · <a href="https://www.keralapsc.gov.in/sites/default/files/2021-12/fky-117_2021.pdf">PSC answer key</a></div>
+            <div class="muted">20 November 2021 · 117/2021-M · 90 <span class="not-ml">minutes</span><span class="ml only-ml" lang="ml">മിനിറ്റ്</span></div>
+            <div class="links"><a href="https://www.keralapsc.gov.in/sites/default/files/2021-11/pvl%20qst.pdf"><span class="not-ml">PSC question paper</span><span class="ml only-ml" lang="ml">പി.എസ്.സി. ചോദ്യപേപ്പർ</span></a> · <a href="https://www.keralapsc.gov.in/sites/default/files/2021-12/fky-117_2021.pdf"><span class="not-ml">PSC answer key</span><span class="ml only-ml" lang="ml">പി.എസ്.സി. ഉത്തരസൂചിക</span></a></div>
           </li>
         </ul>
 
-        <h2 id="topics">What is asked most <span class="ml" lang="ml">കൂടുതൽ ചോദിക്കുന്ന വിഷയങ്ങൾ</span></h2>
-        <p class="muted">Marks in a typical paper, counted from the 18 papers above. Tap a subject or topic to practise it.</p>
-        <table>
-          <thead><tr><th scope="col">Subject</th><th scope="col">Marks</th><th scope="col">Common topics</th></tr></thead>
+        <h2 id="topics"><span class="t-en">What is asked most</span> <span class="ml t-ml" lang="ml">കൂടുതൽ ചോദിക്കുന്ന വിഷയങ്ങൾ</span></h2>
+        <p class="muted"><span class="not-ml">Marks in a typical paper, counted from the 18 papers above. Tap a subject or topic to practise it.</span><span class="ml only-ml" lang="ml">ഒരു ചോദ്യപേപ്പറിൽ സാധാരണ വരുന്ന മാർക്ക്, മുകളിലെ 18 ചോദ്യപേപ്പറുകളിൽനിന്ന് കണക്കാക്കിയത്. പരിശീലിക്കാൻ വിഷയത്തിൽ തൊടുക.</span></p>
+        <table class="topics">
+          <thead><tr><th scope="col"><span class="not-ml">Subject</span><span class="ml only-ml" lang="ml">വിഷയം</span></th><th scope="col"><span class="not-ml">Marks</span><span class="ml only-ml" lang="ml">മാർക്ക്</span></th><th scope="col"><span class="not-ml">Common topics</span><span class="ml only-ml" lang="ml">പ്രധാന ഭാഗങ്ങൾ</span></th></tr></thead>
           <tbody>
-            <tr><th scope="row"><a href="/psc/#topic/ldc/English">English</a></th><td>10</td><td><a href="/psc/#topic/ldc/English/Synonyms">Synonyms</a>, <a href="/psc/#topic/ldc/English/Idioms">Idioms</a>, <a href="/psc/#topic/ldc/English/Question%20Tags">Question Tags</a></td></tr>
-            <tr><th scope="row"><a href="/psc/#topic/ldc/Malayalam">Malayalam</a></th><td>10</td><td><a href="/psc/#topic/ldc/Malayalam/Synonyms%20%26%20Meanings">Synonyms &amp; Meanings</a>, <a href="/psc/#topic/ldc/Malayalam/Sandhi%20%26%20Splitting%20Words">Sandhi &amp; Splitting Words</a>, <a href="/psc/#topic/ldc/Malayalam/Idioms%20%26%20Proverbs">Idioms &amp; Proverbs</a></td></tr>
-            <tr><th scope="row"><a href="/psc/#topic/ldc/Indian%20Constitution">Indian Constitution</a></th><td>8</td><td><a href="/psc/#topic/ldc/Indian%20Constitution/Elections%20%26%20Constitutional%20Bodies">Elections &amp; Constitutional Bodies</a>, <a href="/psc/#topic/ldc/Indian%20Constitution/Fundamental%20Rights%20%26%20Writs">Fundamental Rights &amp; Writs</a>, <a href="/psc/#topic/ldc/Indian%20Constitution/Making%20of%20the%20Constitution">Making of the Constitution</a></td></tr>
-            <tr><th scope="row"><a href="/psc/#topic/ldc/Current%20Affairs">Current Affairs</a></th><td>8</td><td><a href="/psc/#topic/ldc/Current%20Affairs/Science%2C%20Space%20%26%20Defence">Science, Space &amp; Defence</a>, <a href="/psc/#topic/ldc/Current%20Affairs/People%20%26%20Office%20Holders">People &amp; Office Holders</a>, <a href="/psc/#topic/ldc/Current%20Affairs/Nobel%20Prize">Nobel Prize</a></td></tr>
-            <tr><th scope="row"><a href="/psc/#topic/ldc/History">History</a></th><td>7</td><td><a href="/psc/#topic/ldc/History/UN%20%26%20International%20Organisations">UN &amp; International Organisations</a>, <a href="/psc/#topic/ldc/History/Revolutions%20of%20the%20World">Revolutions of the World</a>, <a href="/psc/#topic/ldc/History/Kerala%3A%20Social%20Reform%20%26%20Renaissance">Kerala: Social Reform &amp; Renaissance</a></td></tr>
-            <tr><th scope="row"><a href="/psc/#topic/ldc/Economy">Economy</a></th><td>7</td><td><a href="/psc/#topic/ldc/Economy/Agriculture%20%26%20Green%20Revolution">Agriculture &amp; Green Revolution</a>, <a href="/psc/#topic/ldc/Economy/Planning%20%26%20Five%20Year%20Plans">Planning &amp; Five Year Plans</a>, <a href="/psc/#topic/ldc/Economy/Banking%20%26%20Financial%20Institutions">Banking &amp; Financial Institutions</a></td></tr>
-            <tr><th scope="row"><a href="/psc/#topic/ldc/Biology%20%26%20Public%20Health">Biology &amp; Public Health</a></th><td>7</td><td><a href="/psc/#topic/ldc/Biology%20%26%20Public%20Health/Human%20Body">Human Body</a>, <a href="/psc/#topic/ldc/Biology%20%26%20Public%20Health/Diseases">Diseases</a>, <a href="/psc/#topic/ldc/Biology%20%26%20Public%20Health/Environment">Environment</a></td></tr>
-            <tr><th scope="row"><a href="/psc/#topic/ldc/Important%20Laws">Important Laws</a></th><td>7</td><td><a href="/psc/#topic/ldc/Important%20Laws/Right%20to%20Information">Right to Information</a>, <a href="/psc/#topic/ldc/Important%20Laws/Women's%20Protection">Women's Protection</a>, <a href="/psc/#topic/ldc/Important%20Laws/Consumer%20Protection">Consumer Protection</a></td></tr>
-            <tr><th scope="row"><a href="/psc/#topic/ldc/Geography">Geography</a></th><td>6</td><td><a href="/psc/#topic/ldc/Geography/Atmosphere%2C%20Winds%20%26%20Climate">Atmosphere, Winds &amp; Climate</a>, <a href="/psc/#topic/ldc/Geography/Mountains%2C%20Plains%20%26%20Borders">Mountains, Plains &amp; Borders</a>, <a href="/psc/#topic/ldc/Geography/Earth%20%26%20its%20Structure">Earth &amp; its Structure</a></td></tr>
-            <tr><th scope="row"><a href="/psc/#topic/ldc/Arithmetic">Arithmetic</a></th><td>6</td><td><a href="/psc/#topic/ldc/Arithmetic/Mensuration%20%26%20Geometry">Mensuration &amp; Geometry</a>, <a href="/psc/#topic/ldc/Arithmetic/Numbers%20%26%20Basic%20Operations">Numbers &amp; Basic Operations</a>, <a href="/psc/#topic/ldc/Arithmetic/Simple%20%26%20Compound%20Interest">Simple &amp; Compound Interest</a></td></tr>
-            <tr><th scope="row"><a href="/psc/#topic/ldc/Arts%2C%20Sports%2C%20Literature%20%26%20Culture">Arts, Sports, Literature &amp; Culture</a></th><td>5</td><td><a href="/psc/#topic/ldc/Arts%2C%20Sports%2C%20Literature%20%26%20Culture/Authors%2C%20Works%20%26%20Pen%20Names">Authors, Works &amp; Pen Names</a>, <a href="/psc/#topic/ldc/Arts%2C%20Sports%2C%20Literature%20%26%20Culture/Art%20Forms">Art Forms</a>, <a href="/psc/#topic/ldc/Arts%2C%20Sports%2C%20Literature%20%26%20Culture/Sports%20Awards%2C%20Players%20%26%20Terms">Sports Awards, Players &amp; Terms</a></td></tr>
-            <tr><th scope="row"><a href="/psc/#topic/ldc/Kerala%3A%20Governance%20%26%20Welfare">Kerala: Governance &amp; Welfare</a></th><td>4</td><td><a href="/psc/#topic/ldc/Kerala%3A%20Governance%20%26%20Welfare/Welfare%20Schemes%20%26%20Social%20Security">Welfare Schemes &amp; Social Security</a>, <a href="/psc/#topic/ldc/Kerala%3A%20Governance%20%26%20Welfare/Commissions%20%26%20Statutory%20Bodies">Commissions &amp; Statutory Bodies</a>, <a href="/psc/#topic/ldc/Kerala%3A%20Governance%20%26%20Welfare/Civil%20Service%20%26%20Government">Civil Service &amp; Government</a></td></tr>
-            <tr><th scope="row"><a href="/psc/#topic/ldc/Physics">Physics</a></th><td>4</td><td><a href="/psc/#topic/ldc/Physics/Light">Light</a>, <a href="/psc/#topic/ldc/Physics/Heat">Heat</a>, <a href="/psc/#topic/ldc/Physics/Sound%20%26%20Waves">Sound &amp; Waves</a></td></tr>
-            <tr><th scope="row"><a href="/psc/#topic/ldc/Computer">Computer</a></th><td>4</td><td><a href="/psc/#topic/ldc/Computer/Networks">Networks</a>, <a href="/psc/#topic/ldc/Computer/Internet%20%26%20Web">Internet &amp; Web</a>, <a href="/psc/#topic/ldc/Computer/Software%20%26%20Operating%20Systems">Software &amp; Operating Systems</a></td></tr>
-            <tr><th scope="row"><a href="/psc/#topic/ldc/Mental%20Ability">Mental Ability</a></th><td>4</td><td><a href="/psc/#topic/ldc/Mental%20Ability/Coding%20%26%20Decoding">Coding &amp; Decoding</a>, <a href="/psc/#topic/ldc/Mental%20Ability/Clock">Clock</a>, <a href="/psc/#topic/ldc/Mental%20Ability/Series">Series</a></td></tr>
-            <tr><th scope="row"><a href="/psc/#topic/ldc/Chemistry">Chemistry</a></th><td>3</td><td><a href="/psc/#topic/ldc/Chemistry/Reactions%20%26%20Solutions">Reactions &amp; Solutions</a>, <a href="/psc/#topic/ldc/Chemistry/Acids%2C%20Bases%20%26%20pH">Acids, Bases &amp; pH</a>, <a href="/psc/#topic/ldc/Chemistry/Elements%20%26%20Periodic%20Table">Elements &amp; Periodic Table</a></td></tr>
+            <tr><th scope="row"><a href="/psc/#topic/ldc/English"><span class="not-ml">English</span><span class="ml only-ml" lang="ml">ഇംഗ്ലീഷ്</span></a></th><td>10</td><td><a href="/psc/#topic/ldc/English/Synonyms"><span class="not-ml">Synonyms</span><span class="ml only-ml" lang="ml">Synonyms</span></a>, <a href="/psc/#topic/ldc/English/Idioms"><span class="not-ml">Idioms</span><span class="ml only-ml" lang="ml">Idioms</span></a>, <a href="/psc/#topic/ldc/English/Question%20Tags"><span class="not-ml">Question Tags</span><span class="ml only-ml" lang="ml">Question Tags</span></a></td></tr>
+            <tr><th scope="row"><a href="/psc/#topic/ldc/Malayalam"><span class="not-ml">Malayalam</span><span class="ml only-ml" lang="ml">മലയാളം</span></a></th><td>10</td><td><a href="/psc/#topic/ldc/Malayalam/Synonyms%20%26%20Meanings"><span class="not-ml">Synonyms &amp; Meanings</span><span class="ml only-ml" lang="ml">പര്യായവും അർത്ഥവും</span></a>, <a href="/psc/#topic/ldc/Malayalam/Sandhi%20%26%20Splitting%20Words"><span class="not-ml">Sandhi &amp; Splitting Words</span><span class="ml only-ml" lang="ml">സന്ധിയും പിരിച്ചെഴുതലും</span></a>, <a href="/psc/#topic/ldc/Malayalam/Idioms%20%26%20Proverbs"><span class="not-ml">Idioms &amp; Proverbs</span><span class="ml only-ml" lang="ml">ശൈലികളും പഴഞ്ചൊല്ലുകളും</span></a></td></tr>
+            <tr><th scope="row"><a href="/psc/#topic/ldc/Indian%20Constitution"><span class="not-ml">Indian Constitution</span><span class="ml only-ml" lang="ml">ഇന്ത്യൻ ഭരണഘടന</span></a></th><td>8</td><td><a href="/psc/#topic/ldc/Indian%20Constitution/Elections%20%26%20Constitutional%20Bodies"><span class="not-ml">Elections &amp; Constitutional Bodies</span><span class="ml only-ml" lang="ml">തിരഞ്ഞെടുപ്പും ഭരണഘടനാ സ്ഥാപനങ്ങളും</span></a>, <a href="/psc/#topic/ldc/Indian%20Constitution/Fundamental%20Rights%20%26%20Writs"><span class="not-ml">Fundamental Rights &amp; Writs</span><span class="ml only-ml" lang="ml">മൗലികാവകാശങ്ങളും റിട്ടുകളും</span></a>, <a href="/psc/#topic/ldc/Indian%20Constitution/Making%20of%20the%20Constitution"><span class="not-ml">Making of the Constitution</span><span class="ml only-ml" lang="ml">ഭരണഘടനാ നിർമാണം</span></a></td></tr>
+            <tr><th scope="row"><a href="/psc/#topic/ldc/Current%20Affairs"><span class="not-ml">Current Affairs</span><span class="ml only-ml" lang="ml">ആനുകാലിക വിഷയങ്ങൾ</span></a></th><td>8</td><td><a href="/psc/#topic/ldc/Current%20Affairs/Science%2C%20Space%20%26%20Defence"><span class="not-ml">Science, Space &amp; Defence</span><span class="ml only-ml" lang="ml">ശാസ്ത്രം, ബഹിരാകാശം, പ്രതിരോധം</span></a>, <a href="/psc/#topic/ldc/Current%20Affairs/People%20%26%20Office%20Holders"><span class="not-ml">People &amp; Office Holders</span><span class="ml only-ml" lang="ml">വ്യക്തികളും പദവികളും</span></a>, <a href="/psc/#topic/ldc/Current%20Affairs/Nobel%20Prize"><span class="not-ml">Nobel Prize</span><span class="ml only-ml" lang="ml">നൊബേൽ സമ്മാനം</span></a></td></tr>
+            <tr><th scope="row"><a href="/psc/#topic/ldc/History"><span class="not-ml">History</span><span class="ml only-ml" lang="ml">ചരിത്രം</span></a></th><td>7</td><td><a href="/psc/#topic/ldc/History/UN%20%26%20International%20Organisations"><span class="not-ml">UN &amp; International Organisations</span><span class="ml only-ml" lang="ml">ഐക്യരാഷ്ട്രസഭയും അന്താരാഷ്ട്ര സംഘടനകളും</span></a>, <a href="/psc/#topic/ldc/History/Revolutions%20of%20the%20World"><span class="not-ml">Revolutions of the World</span><span class="ml only-ml" lang="ml">ലോകവിപ്ലവങ്ങൾ</span></a>, <a href="/psc/#topic/ldc/History/Kerala%3A%20Social%20Reform%20%26%20Renaissance"><span class="not-ml">Kerala: Social Reform &amp; Renaissance</span><span class="ml only-ml" lang="ml">കേരളം: സാമൂഹിക പരിഷ്കരണവും നവോത്ഥാനവും</span></a></td></tr>
+            <tr><th scope="row"><a href="/psc/#topic/ldc/Economy"><span class="not-ml">Economy</span><span class="ml only-ml" lang="ml">ധനതത്വശാസ്ത്രം</span></a></th><td>7</td><td><a href="/psc/#topic/ldc/Economy/Agriculture%20%26%20Green%20Revolution"><span class="not-ml">Agriculture &amp; Green Revolution</span><span class="ml only-ml" lang="ml">കൃഷിയും ഹരിതവിപ്ലവവും</span></a>, <a href="/psc/#topic/ldc/Economy/Planning%20%26%20Five%20Year%20Plans"><span class="not-ml">Planning &amp; Five Year Plans</span><span class="ml only-ml" lang="ml">ആസൂത്രണവും പഞ്ചവത്സര പദ്ധതികളും</span></a>, <a href="/psc/#topic/ldc/Economy/Banking%20%26%20Financial%20Institutions"><span class="not-ml">Banking &amp; Financial Institutions</span><span class="ml only-ml" lang="ml">ബാങ്കിംഗും ധനകാര്യ സ്ഥാപനങ്ങളും</span></a></td></tr>
+            <tr><th scope="row"><a href="/psc/#topic/ldc/Biology%20%26%20Public%20Health"><span class="not-ml">Biology &amp; Public Health</span><span class="ml only-ml" lang="ml">ജീവശാസ്ത്രവും പൊതുജനാരോഗ്യവും</span></a></th><td>7</td><td><a href="/psc/#topic/ldc/Biology%20%26%20Public%20Health/Human%20Body"><span class="not-ml">Human Body</span><span class="ml only-ml" lang="ml">മനുഷ്യശരീരം</span></a>, <a href="/psc/#topic/ldc/Biology%20%26%20Public%20Health/Diseases"><span class="not-ml">Diseases</span><span class="ml only-ml" lang="ml">രോഗങ്ങളും രോഗകാരികളും</span></a>, <a href="/psc/#topic/ldc/Biology%20%26%20Public%20Health/Environment"><span class="not-ml">Environment</span><span class="ml only-ml" lang="ml">പരിസ്ഥിതിയും പരിസ്ഥിതി പ്രശ്നങ്ങളും</span></a></td></tr>
+            <tr><th scope="row"><a href="/psc/#topic/ldc/Important%20Laws"><span class="not-ml">Important Laws</span><span class="ml only-ml" lang="ml">സുപ്രധാന നിയമങ്ങൾ</span></a></th><td>7</td><td><a href="/psc/#topic/ldc/Important%20Laws/Right%20to%20Information"><span class="not-ml">Right to Information</span><span class="ml only-ml" lang="ml">വിവരാവകാശ നിയമം</span></a>, <a href="/psc/#topic/ldc/Important%20Laws/Women's%20Protection"><span class="not-ml">Women's Protection</span><span class="ml only-ml" lang="ml">സ്ത്രീ സംരക്ഷണം</span></a>, <a href="/psc/#topic/ldc/Important%20Laws/Consumer%20Protection"><span class="not-ml">Consumer Protection</span><span class="ml only-ml" lang="ml">ഉപഭോക്തൃ സംരക്ഷണം</span></a></td></tr>
+            <tr><th scope="row"><a href="/psc/#topic/ldc/Geography"><span class="not-ml">Geography</span><span class="ml only-ml" lang="ml">ഭൂമിശാസ്ത്രം</span></a></th><td>6</td><td><a href="/psc/#topic/ldc/Geography/Atmosphere%2C%20Winds%20%26%20Climate"><span class="not-ml">Atmosphere, Winds &amp; Climate</span><span class="ml only-ml" lang="ml">അന്തരീക്ഷം, കാറ്റുകൾ, കാലാവസ്ഥ</span></a>, <a href="/psc/#topic/ldc/Geography/Mountains%2C%20Plains%20%26%20Borders"><span class="not-ml">Mountains, Plains &amp; Borders</span><span class="ml only-ml" lang="ml">പർവതങ്ങൾ, സമതലങ്ങൾ, അതിർത്തികൾ</span></a>, <a href="/psc/#topic/ldc/Geography/Earth%20%26%20its%20Structure"><span class="not-ml">Earth &amp; its Structure</span><span class="ml only-ml" lang="ml">ഭൂമിയും അതിന്റെ ഘടനയും</span></a></td></tr>
+            <tr><th scope="row"><a href="/psc/#topic/ldc/Arithmetic"><span class="not-ml">Arithmetic</span><span class="ml only-ml" lang="ml">ലഘുഗണിതം</span></a></th><td>6</td><td><a href="/psc/#topic/ldc/Arithmetic/Mensuration%20%26%20Geometry"><span class="not-ml">Mensuration &amp; Geometry</span><span class="ml only-ml" lang="ml">ചുറ്റളവ്, വിസ്തീർണം, വ്യാപ്തം, ജ്യാമിതി</span></a>, <a href="/psc/#topic/ldc/Arithmetic/Numbers%20%26%20Basic%20Operations"><span class="not-ml">Numbers &amp; Basic Operations</span><span class="ml only-ml" lang="ml">സംഖ്യകളും അടിസ്ഥാന ക്രിയകളും</span></a>, <a href="/psc/#topic/ldc/Arithmetic/Simple%20%26%20Compound%20Interest"><span class="not-ml">Simple &amp; Compound Interest</span><span class="ml only-ml" lang="ml">സാധാരണ പലിശയും കൂട്ടുപലിശയും</span></a></td></tr>
+            <tr><th scope="row"><a href="/psc/#topic/ldc/Arts%2C%20Sports%2C%20Literature%20%26%20Culture"><span class="not-ml">Arts, Sports, Literature &amp; Culture</span><span class="ml only-ml" lang="ml">കല, കായികം, സാഹിത്യം, സംസ്കാരം</span></a></th><td>5</td><td><a href="/psc/#topic/ldc/Arts%2C%20Sports%2C%20Literature%20%26%20Culture/Authors%2C%20Works%20%26%20Pen%20Names"><span class="not-ml">Authors, Works &amp; Pen Names</span><span class="ml only-ml" lang="ml">എഴുത്തുകാർ, കൃതികൾ, തൂലികാനാമങ്ങൾ</span></a>, <a href="/psc/#topic/ldc/Arts%2C%20Sports%2C%20Literature%20%26%20Culture/Art%20Forms"><span class="not-ml">Art Forms</span><span class="ml only-ml" lang="ml">കലാരൂപങ്ങൾ</span></a>, <a href="/psc/#topic/ldc/Arts%2C%20Sports%2C%20Literature%20%26%20Culture/Sports%20Awards%2C%20Players%20%26%20Terms"><span class="not-ml">Sports Awards, Players &amp; Terms</span><span class="ml only-ml" lang="ml">കായിക അവാർഡുകൾ, താരങ്ങൾ, പദങ്ങൾ</span></a></td></tr>
+            <tr><th scope="row"><a href="/psc/#topic/ldc/Kerala%3A%20Governance%20%26%20Welfare"><span class="not-ml">Kerala: Governance &amp; Welfare</span><span class="ml only-ml" lang="ml">കേരളം: ഭരണവും ഭരണസംവിധാനങ്ങളും</span></a></th><td>4</td><td><a href="/psc/#topic/ldc/Kerala%3A%20Governance%20%26%20Welfare/Welfare%20Schemes%20%26%20Social%20Security"><span class="not-ml">Welfare Schemes &amp; Social Security</span><span class="ml only-ml" lang="ml">ക്ഷേമപദ്ധതികളും സാമൂഹിക സുരക്ഷയും</span></a>, <a href="/psc/#topic/ldc/Kerala%3A%20Governance%20%26%20Welfare/Commissions%20%26%20Statutory%20Bodies"><span class="not-ml">Commissions &amp; Statutory Bodies</span><span class="ml only-ml" lang="ml">കമ്മീഷനുകളും നിയമാനുസൃത സ്ഥാപനങ്ങളും</span></a>, <a href="/psc/#topic/ldc/Kerala%3A%20Governance%20%26%20Welfare/Civil%20Service%20%26%20Government"><span class="not-ml">Civil Service &amp; Government</span><span class="ml only-ml" lang="ml">സിവിൽ സർവീസും സർക്കാരും</span></a></td></tr>
+            <tr><th scope="row"><a href="/psc/#topic/ldc/Physics"><span class="not-ml">Physics</span><span class="ml only-ml" lang="ml">ഭൗതികശാസ്ത്രം</span></a></th><td>4</td><td><a href="/psc/#topic/ldc/Physics/Light"><span class="not-ml">Light</span><span class="ml only-ml" lang="ml">പ്രകാശം</span></a>, <a href="/psc/#topic/ldc/Physics/Heat"><span class="not-ml">Heat</span><span class="ml only-ml" lang="ml">താപം</span></a>, <a href="/psc/#topic/ldc/Physics/Sound%20%26%20Waves"><span class="not-ml">Sound &amp; Waves</span><span class="ml only-ml" lang="ml">ശബ്ദവും തരംഗങ്ങളും</span></a></td></tr>
+            <tr><th scope="row"><a href="/psc/#topic/ldc/Computer"><span class="not-ml">Computer</span><span class="ml only-ml" lang="ml">കമ്പ്യൂട്ടർ</span></a></th><td>4</td><td><a href="/psc/#topic/ldc/Computer/Networks"><span class="not-ml">Networks</span><span class="ml only-ml" lang="ml">കമ്പ്യൂട്ടർ ശൃംഖലകൾ</span></a>, <a href="/psc/#topic/ldc/Computer/Internet%20%26%20Web"><span class="not-ml">Internet &amp; Web</span><span class="ml only-ml" lang="ml">ഇന്റർനെറ്റും വെബും</span></a>, <a href="/psc/#topic/ldc/Computer/Software%20%26%20Operating%20Systems"><span class="not-ml">Software &amp; Operating Systems</span><span class="ml only-ml" lang="ml">സോഫ്റ്റ്‌വെയറും ഓപ്പറേറ്റിംഗ് സിസ്റ്റവും</span></a></td></tr>
+            <tr><th scope="row"><a href="/psc/#topic/ldc/Mental%20Ability"><span class="not-ml">Mental Ability</span><span class="ml only-ml" lang="ml">മാനസികശേഷി</span></a></th><td>4</td><td><a href="/psc/#topic/ldc/Mental%20Ability/Coding%20%26%20Decoding"><span class="not-ml">Coding &amp; Decoding</span><span class="ml only-ml" lang="ml">കോഡിംഗും ഡീകോഡിംഗും</span></a>, <a href="/psc/#topic/ldc/Mental%20Ability/Clock"><span class="not-ml">Clock</span><span class="ml only-ml" lang="ml">ക്ലോക്കിലെ സമയവും കോണളവും</span></a>, <a href="/psc/#topic/ldc/Mental%20Ability/Series"><span class="not-ml">Series</span><span class="ml only-ml" lang="ml">ശ്രേണികൾ</span></a></td></tr>
+            <tr><th scope="row"><a href="/psc/#topic/ldc/Chemistry"><span class="not-ml">Chemistry</span><span class="ml only-ml" lang="ml">രസതന്ത്രം</span></a></th><td>3</td><td><a href="/psc/#topic/ldc/Chemistry/Reactions%20%26%20Solutions"><span class="not-ml">Reactions &amp; Solutions</span><span class="ml only-ml" lang="ml">രാസപ്രവർത്തനങ്ങളും ലായനികളും</span></a>, <a href="/psc/#topic/ldc/Chemistry/Acids%2C%20Bases%20%26%20pH"><span class="not-ml">Acids, Bases &amp; pH</span><span class="ml only-ml" lang="ml">ആസിഡ്, ആൽക്കലി, pH</span></a>, <a href="/psc/#topic/ldc/Chemistry/Elements%20%26%20Periodic%20Table"><span class="not-ml">Elements &amp; Periodic Table</span><span class="ml only-ml" lang="ml">മൂലകങ്ങളും ആവർത്തനപ്പട്ടികയും</span></a></td></tr>
           </tbody>
         </table>
 
-        <h2 id="samples">Sample questions <span class="ml" lang="ml">മാതൃകാ ചോദ്യങ്ങൾ</span></h2>
+        <h2 id="samples"><span class="t-en">Sample questions</span> <span class="ml t-ml" lang="ml">മാതൃകാ ചോദ്യങ്ങൾ</span></h2>
         <ol class="samples">
           <li>
-            <p class="q" lang="ml">“The Zamorins of Calicut” എന്ന പുസ്തകം എഴുതിയത് ആരാണ്?</p>
-            <p class="q" lang="en">The book “The Zamorins of Calicut” was written by :</p>
+            <p class="q t-ml" lang="ml">“The Zamorins of Calicut” എന്ന പുസ്തകം എഴുതിയത് ആരാണ്?</p>
+            <p class="q t-en" lang="en">The book “The Zamorins of Calicut” was written by :</p>
             <ul class="options">
-              <li><b>A</b> <span lang="ml">വി. നഗം അയ്യ</span> <span class="muted">V. Nagam Aiya</span></li>
-              <li><b>B</b> <span lang="ml">കെ.വി. കൃഷ്ണ അയ്യർ</span> <span class="muted">K.V. Krishna Iyer</span></li>
-              <li><b>C</b> <span lang="ml">കെ.എം. പണിക്കർ</span> <span class="muted">K.M. Panikkar</span></li>
-              <li><b>D</b> <span lang="ml">ടി.എ. ഗോപിനാഥ റാവു</span> <span class="muted">T.A. Gopinatha Rao</span></li>
+              <li><b>A</b> <span class="t-ml" lang="ml">വി. നഗം അയ്യ</span> <span class="muted t-en">V. Nagam Aiya</span></li>
+              <li><b>B</b> <span class="t-ml" lang="ml">കെ.വി. കൃഷ്ണ അയ്യർ</span> <span class="muted t-en">K.V. Krishna Iyer</span></li>
+              <li><b>C</b> <span class="t-ml" lang="ml">കെ.എം. പണിക്കർ</span> <span class="muted t-en">K.M. Panikkar</span></li>
+              <li><b>D</b> <span class="t-ml" lang="ml">ടി.എ. ഗോപിനാഥ റാവു</span> <span class="muted t-en">T.A. Gopinatha Rao</span></li>
             </ul>
             <details>
-              <summary>Show answer</summary>
-              <p><b>Answer: B</b> <span lang="ml">കെ.വി. കൃഷ്ണ അയ്യർ</span> <span class="muted">K.V. Krishna Iyer</span></p>
-              <p class="ml" lang="ml">കോഴിക്കോട് സാമൂതിരിമാരുടെ ചരിത്രം പറയുന്ന 'The Zamorins of Calicut' (1938) എന്ന പുസ്തകം എഴുതിയത് കെ.വി. കൃഷ്ണ അയ്യർ ആണ്.</p>
-              <p>The book 'The Zamorins of Calicut' (1938), a classic history of the Zamorin rulers of Kozhikode, was written by K.V. Krishna Iyer.</p>
-              <h4>Also remember <span class="ml" lang="ml">ഇതും ഓർക്കുക</span></h4>
+              <summary><span class="not-ml">Show answer</span><span class="ml only-ml" lang="ml">ഉത്തരം കാണുക</span></summary>
+              <p><b><span class="not-ml">Answer</span><span class="ml only-ml" lang="ml">ഉത്തരം</span>: B</b> <span class="t-ml" lang="ml">കെ.വി. കൃഷ്ണ അയ്യർ</span> <span class="muted t-en">K.V. Krishna Iyer</span></p>
+              <p class="ml t-ml" lang="ml">കോഴിക്കോട് സാമൂതിരിമാരുടെ ചരിത്രം പറയുന്ന 'The Zamorins of Calicut' (1938) എന്ന പുസ്തകം എഴുതിയത് കെ.വി. കൃഷ്ണ അയ്യർ ആണ്.</p>
+              <p class="t-en">The book 'The Zamorins of Calicut' (1938), a classic history of the Zamorin rulers of Kozhikode, was written by K.V. Krishna Iyer.</p>
+              <h4><span class="t-en">Also remember</span> <span class="ml t-ml" lang="ml">ഇതും ഓർക്കുക</span></h4>
               <ul class="facts">
-                <li><span class="ml" lang="ml">വി. നാഗം അയ്യ: 'ട്രാവൻകൂർ സ്റ്റേറ്റ് മാനുവൽ' (1906) രചയിതാവ്.</span><br />V. Nagam Aiya: author of 'The Travancore State Manual' (1906).</li>
-                <li><span class="ml" lang="ml">കെ.എം. പണിക്കർ: 'Malabar and the Portuguese', 'A History of Kerala'.</span><br />K.M. Panikkar: 'Malabar and the Portuguese', 'A History of Kerala'.</li>
-                <li><span class="ml" lang="ml">ടി.എ. ഗോപിനാഥ റാവു: 'ട്രാവൻകൂർ ആർക്കിയോളജിക്കൽ സീരീസ്' എഡിറ്റർ; 'Elements of Hindu Iconography' രചയിതാവ്.</span><br />T.A. Gopinatha Rao: edited the 'Travancore Archaeological Series'; wrote 'Elements of Hindu Iconography'.</li>
+                <li><span class="ml t-ml line" lang="ml">വി. നാഗം അയ്യ: 'ട്രാവൻകൂർ സ്റ്റേറ്റ് മാനുവൽ' (1906) രചയിതാവ്.</span><span class="t-en line">V. Nagam Aiya: author of 'The Travancore State Manual' (1906).</span></li>
+                <li><span class="ml t-ml line" lang="ml">കെ.എം. പണിക്കർ: 'Malabar and the Portuguese', 'A History of Kerala'.</span><span class="t-en line">K.M. Panikkar: 'Malabar and the Portuguese', 'A History of Kerala'.</span></li>
+                <li><span class="ml t-ml line" lang="ml">ടി.എ. ഗോപിനാഥ റാവു: 'ട്രാവൻകൂർ ആർക്കിയോളജിക്കൽ സീരീസ്' എഡിറ്റർ; 'Elements of Hindu Iconography' രചയിതാവ്.</span><span class="t-en line">T.A. Gopinatha Rao: edited the 'Travancore Archaeological Series'; wrote 'Elements of Hindu Iconography'.</span></li>
               </ul>
             </details>
-            <p class="muted">Paper 069/2026-M, question 2 · <a href="/psc/#q/069-2026-M-A-002">Practise this question</a></p>
+            <p class="muted"><span class="not-ml">Paper</span><span class="ml only-ml" lang="ml">ചോദ്യപേപ്പർ</span> 069/2026-M, <span class="not-ml">question</span><span class="ml only-ml" lang="ml">ചോദ്യം</span> 2 · <a href="/psc/#q/069-2026-M-A-002"><span class="not-ml">Practise this question</span><span class="ml only-ml" lang="ml">ഈ ചോദ്യം പരിശീലിക്കുക</span></a></p>
           </li>
           <li>
-            <p class="q" lang="ml">താഴെപ്പറയുന്നവയിൽ ഏതാണ് ഇന്ത്യയുടെ പടിഞ്ഞാറൻ തീര സമതലത്തിന്റെ ഭാഗമല്ലാത്തത് ?</p>
-            <p class="q" lang="en">Which among the following is not a part of West Coastal Plain of India ?</p>
+            <p class="q t-ml" lang="ml">താഴെപ്പറയുന്നവയിൽ ഏതാണ് ഇന്ത്യയുടെ പടിഞ്ഞാറൻ തീര സമതലത്തിന്റെ ഭാഗമല്ലാത്തത് ?</p>
+            <p class="q t-en" lang="en">Which among the following is not a part of West Coastal Plain of India ?</p>
             <ul class="options">
-              <li><b>A</b> <span lang="ml">കൊങ്കൺ സമതലം</span> <span class="muted">Konkan Plain</span></li>
-              <li><b>B</b> <span lang="ml">കത്തിയവാർ പെനിൻസുല</span> <span class="muted">Kathiawar Peninsula</span></li>
-              <li><b>C</b> <span lang="ml">കച്ച് സമതലം</span> <span class="muted">Kachchh Plain</span></li>
-              <li><b>D</b> <span lang="ml">ഉത്കൽ സമതലം</span> <span class="muted">Utkal Plain</span></li>
+              <li><b>A</b> <span class="t-ml" lang="ml">കൊങ്കൺ സമതലം</span> <span class="muted t-en">Konkan Plain</span></li>
+              <li><b>B</b> <span class="t-ml" lang="ml">കത്തിയവാർ പെനിൻസുല</span> <span class="muted t-en">Kathiawar Peninsula</span></li>
+              <li><b>C</b> <span class="t-ml" lang="ml">കച്ച് സമതലം</span> <span class="muted t-en">Kachchh Plain</span></li>
+              <li><b>D</b> <span class="t-ml" lang="ml">ഉത്കൽ സമതലം</span> <span class="muted t-en">Utkal Plain</span></li>
             </ul>
             <details>
-              <summary>Show answer</summary>
-              <p><b>Answer: D</b> <span lang="ml">ഉത്കൽ സമതലം</span> <span class="muted">Utkal Plain</span></p>
-              <p class="ml" lang="ml">ഒഡീഷയുടെ തീരസമതലമാണ് ഉത്കൽ സമതലം; അത് കിഴക്കൻ തീരത്താണ്. മറ്റ് മൂന്നും പടിഞ്ഞാറൻ തീരത്താണ്.</p>
-              <p>The Utkal Plain is the coastal plain of Odisha, on the east coast. The other three lie on the west coast.</p>
-              <h4>Also remember <span class="ml" lang="ml">ഇതും ഓർക്കുക</span></h4>
+              <summary><span class="not-ml">Show answer</span><span class="ml only-ml" lang="ml">ഉത്തരം കാണുക</span></summary>
+              <p><b><span class="not-ml">Answer</span><span class="ml only-ml" lang="ml">ഉത്തരം</span>: D</b> <span class="t-ml" lang="ml">ഉത്കൽ സമതലം</span> <span class="muted t-en">Utkal Plain</span></p>
+              <p class="ml t-ml" lang="ml">ഒഡീഷയുടെ തീരസമതലമാണ് ഉത്കൽ സമതലം; അത് കിഴക്കൻ തീരത്താണ്. മറ്റ് മൂന്നും പടിഞ്ഞാറൻ തീരത്താണ്.</p>
+              <p class="t-en">The Utkal Plain is the coastal plain of Odisha, on the east coast. The other three lie on the west coast.</p>
+              <h4><span class="t-en">Also remember</span> <span class="ml t-ml" lang="ml">ഇതും ഓർക്കുക</span></h4>
               <ul class="facts">
-                <li><span class="ml" lang="ml">മഹാരാഷ്ട്ര, ഗോവ എന്നിവിടങ്ങളിലാണ് കൊങ്കൺ തീരം.</span><br />The Konkan coast runs through Maharashtra and Goa.</li>
-                <li><span class="ml" lang="ml">കച്ചും കത്തിയവാറും ഗുജറാത്തിലാണ്.</span><br />Kachchh and Kathiawar are in Gujarat.</li>
-                <li><span class="ml" lang="ml">ചിലിക തടാകം ഉത്കൽ തീരത്താണ്. പടിഞ്ഞാറൻ തീരത്തിന്റെ കേരളത്തിലെ ഭാഗമാണ് മലബാർ തീരം.</span><br />Chilika Lake lies on the Utkal coast. The Malabar Coast is the Kerala part of the west coast.</li>
+                <li><span class="ml t-ml line" lang="ml">മഹാരാഷ്ട്ര, ഗോവ എന്നിവിടങ്ങളിലാണ് കൊങ്കൺ തീരം.</span><span class="t-en line">The Konkan coast runs through Maharashtra and Goa.</span></li>
+                <li><span class="ml t-ml line" lang="ml">കച്ചും കത്തിയവാറും ഗുജറാത്തിലാണ്.</span><span class="t-en line">Kachchh and Kathiawar are in Gujarat.</span></li>
+                <li><span class="ml t-ml line" lang="ml">ചിലിക തടാകം ഉത്കൽ തീരത്താണ്. പടിഞ്ഞാറൻ തീരത്തിന്റെ കേരളത്തിലെ ഭാഗമാണ് മലബാർ തീരം.</span><span class="t-en line">Chilika Lake lies on the Utkal coast. The Malabar Coast is the Kerala part of the west coast.</span></li>
               </ul>
             </details>
-            <p class="muted">Paper 041/2024-M, question 7 · <a href="/psc/#q/041-2024-M-A-007">Practise this question</a></p>
+            <p class="muted"><span class="not-ml">Paper</span><span class="ml only-ml" lang="ml">ചോദ്യപേപ്പർ</span> 041/2024-M, <span class="not-ml">question</span><span class="ml only-ml" lang="ml">ചോദ്യം</span> 7 · <a href="/psc/#q/041-2024-M-A-007"><span class="not-ml">Practise this question</span><span class="ml only-ml" lang="ml">ഈ ചോദ്യം പരിശീലിക്കുക</span></a></p>
           </li>
           <li>
-            <p class="q" lang="ml">സംസ്ഥാന പബ്ലിക് സർവീസ് കമ്മീഷൻ ചെയർമാനെ നിയമിക്കുന്നത് ആരാണ്?</p>
-            <p class="q" lang="en">Who appoints the Chairman of State Public Service Commission?</p>
+            <p class="q t-ml" lang="ml">സംസ്ഥാന പബ്ലിക് സർവീസ് കമ്മീഷൻ ചെയർമാനെ നിയമിക്കുന്നത് ആരാണ്?</p>
+            <p class="q t-en" lang="en">Who appoints the Chairman of State Public Service Commission?</p>
             <ul class="options">
-              <li><b>A</b> <span lang="ml">ഇന്ത്യയുടെ രാഷ്ട്രപതി</span> <span class="muted">President of India</span></li>
-              <li><b>B</b> <span lang="ml">പ്രധാനമന്ത്രി</span> <span class="muted">Prime Minister</span></li>
-              <li><b>C</b> <span lang="ml">സംസ്ഥാന മുഖ്യമന്ത്രി</span> <span class="muted">Chief Minister of the State</span></li>
-              <li><b>D</b> <span lang="ml">സംസ്ഥാന ഗവർണർ</span> <span class="muted">Governor of the State</span></li>
+              <li><b>A</b> <span class="t-ml" lang="ml">ഇന്ത്യയുടെ രാഷ്ട്രപതി</span> <span class="muted t-en">President of India</span></li>
+              <li><b>B</b> <span class="t-ml" lang="ml">പ്രധാനമന്ത്രി</span> <span class="muted t-en">Prime Minister</span></li>
+              <li><b>C</b> <span class="t-ml" lang="ml">സംസ്ഥാന മുഖ്യമന്ത്രി</span> <span class="muted t-en">Chief Minister of the State</span></li>
+              <li><b>D</b> <span class="t-ml" lang="ml">സംസ്ഥാന ഗവർണർ</span> <span class="muted t-en">Governor of the State</span></li>
             </ul>
             <details>
-              <summary>Show answer</summary>
-              <p><b>Answer: D</b> <span lang="ml">സംസ്ഥാന ഗവർണർ</span> <span class="muted">Governor of the State</span></p>
-              <p class="ml" lang="ml">അനുച്ഛേദം 316 പ്രകാരം സംസ്ഥാന PSC ചെയർമാനെയും അംഗങ്ങളെയും നിയമിക്കുന്നത് ഗവർണർ. എന്നാൽ നീക്കം ചെയ്യാൻ രാഷ്ട്രപതിക്ക് മാത്രമേ അധികാരമുള്ളൂ (അനുച്ഛേദം 317).</p>
-              <p>Under Article 316, the chairman and members of a State PSC are appointed by the Governor. However, they can be removed only by the President (Article 317).</p>
-              <h4>Also remember <span class="ml" lang="ml">ഇതും ഓർക്കുക</span></h4>
+              <summary><span class="not-ml">Show answer</span><span class="ml only-ml" lang="ml">ഉത്തരം കാണുക</span></summary>
+              <p><b><span class="not-ml">Answer</span><span class="ml only-ml" lang="ml">ഉത്തരം</span>: D</b> <span class="t-ml" lang="ml">സംസ്ഥാന ഗവർണർ</span> <span class="muted t-en">Governor of the State</span></p>
+              <p class="ml t-ml" lang="ml">അനുച്ഛേദം 316 പ്രകാരം സംസ്ഥാന PSC ചെയർമാനെയും അംഗങ്ങളെയും നിയമിക്കുന്നത് ഗവർണർ. എന്നാൽ നീക്കം ചെയ്യാൻ രാഷ്ട്രപതിക്ക് മാത്രമേ അധികാരമുള്ളൂ (അനുച്ഛേദം 317).</p>
+              <p class="t-en">Under Article 316, the chairman and members of a State PSC are appointed by the Governor. However, they can be removed only by the President (Article 317).</p>
+              <h4><span class="t-en">Also remember</span> <span class="ml t-ml" lang="ml">ഇതും ഓർക്കുക</span></h4>
               <ul class="facts">
-                <li><span class="ml" lang="ml">UPSC ചെയർമാനെയും അംഗങ്ങളെയും നിയമിക്കുന്നത് രാഷ്ട്രപതി.</span><br />UPSC chairman and members are appointed by the President.</li>
-                <li><span class="ml" lang="ml">സംസ്ഥാന PSC അംഗങ്ങളുടെ കാലാവധി 6 വർഷം അല്ലെങ്കിൽ 62 വയസ്സ്; UPSC – 65 വയസ്സ്.</span><br />State PSC members hold office for 6 years or till age 62; UPSC members till 65.</li>
+                <li><span class="ml t-ml line" lang="ml">UPSC ചെയർമാനെയും അംഗങ്ങളെയും നിയമിക്കുന്നത് രാഷ്ട്രപതി.</span><span class="t-en line">UPSC chairman and members are appointed by the President.</span></li>
+                <li><span class="ml t-ml line" lang="ml">സംസ്ഥാന PSC അംഗങ്ങളുടെ കാലാവധി 6 വർഷം അല്ലെങ്കിൽ 62 വയസ്സ്; UPSC – 65 വയസ്സ്.</span><span class="t-en line">State PSC members hold office for 6 years or till age 62; UPSC members till 65.</span></li>
               </ul>
             </details>
-            <p class="muted">Paper 069/2026-M, question 20 · <a href="/psc/#q/069-2026-M-A-020">Practise this question</a></p>
+            <p class="muted"><span class="not-ml">Paper</span><span class="ml only-ml" lang="ml">ചോദ്യപേപ്പർ</span> 069/2026-M, <span class="not-ml">question</span><span class="ml only-ml" lang="ml">ചോദ്യം</span> 20 · <a href="/psc/#q/069-2026-M-A-020"><span class="not-ml">Practise this question</span><span class="ml only-ml" lang="ml">ഈ ചോദ്യം പരിശീലിക്കുക</span></a></p>
           </li>
           <li>
-            <p class="q" lang="ml">ഒരു മുതിർന്ന മനുഷ്യശരീരത്തിലെ ആകെ അസ്ഥികളുടെ എണ്ണം എത്ര?</p>
-            <p class="q" lang="en">Total number of bones in an adult human body is</p>
+            <p class="q t-ml" lang="ml">ഒരു മുതിർന്ന മനുഷ്യശരീരത്തിലെ ആകെ അസ്ഥികളുടെ എണ്ണം എത്ര?</p>
+            <p class="q t-en" lang="en">Total number of bones in an adult human body is</p>
             <ul class="options">
               <li><b>A</b> <span lang="ml">206</span></li>
               <li><b>B</b> <span lang="ml">226</span></li>
@@ -402,55 +449,55 @@ h2[id] { scroll-margin-top: 12px; }
               <li><b>D</b> <span lang="ml">266</span></li>
             </ul>
             <details>
-              <summary>Show answer</summary>
-              <p><b>Answer: A</b> <span lang="ml">206</span></p>
-              <p class="ml" lang="ml">മുതിർന്ന മനുഷ്യനിൽ 206 അസ്ഥികളുണ്ട്: അക്ഷാസ്ഥികൂടത്തിൽ 80, അനുബന്ധാസ്ഥികൂടത്തിൽ 126.</p>
-              <p>An adult human has 206 bones: 80 in the axial skeleton and 126 in the appendicular skeleton.</p>
-              <h4>Also remember <span class="ml" lang="ml">ഇതും ഓർക്കുക</span></h4>
+              <summary><span class="not-ml">Show answer</span><span class="ml only-ml" lang="ml">ഉത്തരം കാണുക</span></summary>
+              <p><b><span class="not-ml">Answer</span><span class="ml only-ml" lang="ml">ഉത്തരം</span>: A</b> <span lang="ml">206</span></p>
+              <p class="ml t-ml" lang="ml">മുതിർന്ന മനുഷ്യനിൽ 206 അസ്ഥികളുണ്ട്: അക്ഷാസ്ഥികൂടത്തിൽ 80, അനുബന്ധാസ്ഥികൂടത്തിൽ 126.</p>
+              <p class="t-en">An adult human has 206 bones: 80 in the axial skeleton and 126 in the appendicular skeleton.</p>
+              <h4><span class="t-en">Also remember</span> <span class="ml t-ml" lang="ml">ഇതും ഓർക്കുക</span></h4>
               <ul class="facts">
-                <li><span class="ml" lang="ml">നവജാതശിശുവിൽ ഏകദേശം 300 അസ്ഥികളുണ്ട്. വളരുമ്പോൾ പലതും കൂടിച്ചേരുന്നു.</span><br />A newborn has about 300 bones. Many of them join together as the child grows.</li>
-                <li><span class="ml" lang="ml">ഏറ്റവും നീളമുള്ള അസ്ഥി തുടയെല്ല് (ഫീമർ); ഏറ്റവും ചെറുത് ചെവിയിലെ സ്റ്റേപ്പിസ്.</span><br />The longest bone is the femur (thigh) and the smallest is the stapes (ear).</li>
+                <li><span class="ml t-ml line" lang="ml">നവജാതശിശുവിൽ ഏകദേശം 300 അസ്ഥികളുണ്ട്. വളരുമ്പോൾ പലതും കൂടിച്ചേരുന്നു.</span><span class="t-en line">A newborn has about 300 bones. Many of them join together as the child grows.</span></li>
+                <li><span class="ml t-ml line" lang="ml">ഏറ്റവും നീളമുള്ള അസ്ഥി തുടയെല്ല് (ഫീമർ); ഏറ്റവും ചെറുത് ചെവിയിലെ സ്റ്റേപ്പിസ്.</span><span class="t-en line">The longest bone is the femur (thigh) and the smallest is the stapes (ear).</span></li>
               </ul>
             </details>
-            <p class="muted">Paper 043/2025-OL-M, question 37 · <a href="/psc/#q/043-2025-OL-M-A-037">Practise this question</a></p>
+            <p class="muted"><span class="not-ml">Paper</span><span class="ml only-ml" lang="ml">ചോദ്യപേപ്പർ</span> 043/2025-OL-M, <span class="not-ml">question</span><span class="ml only-ml" lang="ml">ചോദ്യം</span> 37 · <a href="/psc/#q/043-2025-OL-M-A-037"><span class="not-ml">Practise this question</span><span class="ml only-ml" lang="ml">ഈ ചോദ്യം പരിശീലിക്കുക</span></a></p>
           </li>
           <li>
-            <p class="q" lang="ml">വ്യത്യസ്ത നെറ്റ്‌വർക്കുകളെ ബന്ധിപ്പിക്കുന്നതിനും ഡാറ്റാ ട്രാൻസ്മിഷനുള്ള ഏറ്റവും മികച്ച പാത നിർണ്ണയിക്കുന്നതിനും ഏത് നെറ്റ്‌വർക്ക് ഡിവൈസാണ് പ്രധാനമായും ഉപയോഗിക്കുന്നത്?</p>
-            <p class="q" lang="en">Which network device is primarily used to connect different networks and determine the best path for data transmission?</p>
+            <p class="q t-ml" lang="ml">വ്യത്യസ്ത നെറ്റ്‌വർക്കുകളെ ബന്ധിപ്പിക്കുന്നതിനും ഡാറ്റാ ട്രാൻസ്മിഷനുള്ള ഏറ്റവും മികച്ച പാത നിർണ്ണയിക്കുന്നതിനും ഏത് നെറ്റ്‌വർക്ക് ഡിവൈസാണ് പ്രധാനമായും ഉപയോഗിക്കുന്നത്?</p>
+            <p class="q t-en" lang="en">Which network device is primarily used to connect different networks and determine the best path for data transmission?</p>
             <ul class="options">
-              <li><b>A</b> <span lang="ml">ഹബ്</span> <span class="muted">Hub</span></li>
-              <li><b>B</b> <span lang="ml">റൂട്ടർ</span> <span class="muted">Router</span></li>
-              <li><b>C</b> <span lang="ml">സ്വിച്ച്</span> <span class="muted">Switch</span></li>
-              <li><b>D</b> <span lang="ml">ബ്രിഡ്ജ്</span> <span class="muted">Bridge</span></li>
+              <li><b>A</b> <span class="t-ml" lang="ml">ഹബ്</span> <span class="muted t-en">Hub</span></li>
+              <li><b>B</b> <span class="t-ml" lang="ml">റൂട്ടർ</span> <span class="muted t-en">Router</span></li>
+              <li><b>C</b> <span class="t-ml" lang="ml">സ്വിച്ച്</span> <span class="muted t-en">Switch</span></li>
+              <li><b>D</b> <span class="t-ml" lang="ml">ബ്രിഡ്ജ്</span> <span class="muted t-en">Bridge</span></li>
             </ul>
             <details>
-              <summary>Show answer</summary>
-              <p><b>Answer: B</b> <span lang="ml">റൂട്ടർ</span> <span class="muted">Router</span></p>
-              <p class="ml" lang="ml">റൂട്ടർ വ്യത്യസ്ത നെറ്റ്‌വർക്കുകളെ ബന്ധിപ്പിക്കുകയും ഐ.പി. വിലാസം ഉപയോഗിച്ച് ഡാറ്റാ പാക്കറ്റുകൾക്ക് മികച്ച പാത (റൂട്ടിങ്) തിരഞ്ഞെടുക്കുകയും ചെയ്യുന്നു. നെറ്റ്‌വർക്ക് ലെയറിൽ പ്രവർത്തിക്കുന്നു.</p>
-              <p>A router connects different networks and chooses the best path (routing) for data packets using IP addresses. It works at the network layer.</p>
-              <h4>Also remember <span class="ml" lang="ml">ഇതും ഓർക്കുക</span></h4>
+              <summary><span class="not-ml">Show answer</span><span class="ml only-ml" lang="ml">ഉത്തരം കാണുക</span></summary>
+              <p><b><span class="not-ml">Answer</span><span class="ml only-ml" lang="ml">ഉത്തരം</span>: B</b> <span class="t-ml" lang="ml">റൂട്ടർ</span> <span class="muted t-en">Router</span></p>
+              <p class="ml t-ml" lang="ml">റൂട്ടർ വ്യത്യസ്ത നെറ്റ്‌വർക്കുകളെ ബന്ധിപ്പിക്കുകയും ഐ.പി. വിലാസം ഉപയോഗിച്ച് ഡാറ്റാ പാക്കറ്റുകൾക്ക് മികച്ച പാത (റൂട്ടിങ്) തിരഞ്ഞെടുക്കുകയും ചെയ്യുന്നു. നെറ്റ്‌വർക്ക് ലെയറിൽ പ്രവർത്തിക്കുന്നു.</p>
+              <p class="t-en">A router connects different networks and chooses the best path (routing) for data packets using IP addresses. It works at the network layer.</p>
+              <h4><span class="t-en">Also remember</span> <span class="ml t-ml" lang="ml">ഇതും ഓർക്കുക</span></h4>
               <ul class="facts">
-                <li><span class="ml" lang="ml">ഹബ്: ലഭിക്കുന്ന ഡാറ്റ ബന്ധിപ്പിച്ച എല്ലാ ഉപകരണങ്ങളിലേക്കും അയയ്ക്കുന്നു (ഫിസിക്കൽ ലെയർ).</span><br />Hub: sends incoming data to all connected devices (physical layer).</li>
-                <li><span class="ml" lang="ml">സ്വിച്ച്: MAC വിലാസം ഉപയോഗിച്ച് LAN-ലെ ഉദ്ദിഷ്ട ഉപകരണത്തിലേക്ക് മാത്രം ഡാറ്റ അയയ്ക്കുന്നു.</span><br />Switch: forwards data only to the intended device in a LAN using MAC addresses.</li>
-                <li><span class="ml" lang="ml">ബ്രിഡ്ജ്: ഒരേ LAN-ന്റെ രണ്ട് ഭാഗങ്ങളെ ബന്ധിപ്പിക്കുന്നു.</span><br />Bridge: joins two segments of the same LAN.</li>
+                <li><span class="ml t-ml line" lang="ml">ഹബ്: ലഭിക്കുന്ന ഡാറ്റ ബന്ധിപ്പിച്ച എല്ലാ ഉപകരണങ്ങളിലേക്കും അയയ്ക്കുന്നു (ഫിസിക്കൽ ലെയർ).</span><span class="t-en line">Hub: sends incoming data to all connected devices (physical layer).</span></li>
+                <li><span class="ml t-ml line" lang="ml">സ്വിച്ച്: MAC വിലാസം ഉപയോഗിച്ച് LAN-ലെ ഉദ്ദിഷ്ട ഉപകരണത്തിലേക്ക് മാത്രം ഡാറ്റ അയയ്ക്കുന്നു.</span><span class="t-en line">Switch: forwards data only to the intended device in a LAN using MAC addresses.</span></li>
+                <li><span class="ml t-ml line" lang="ml">ബ്രിഡ്ജ്: ഒരേ LAN-ന്റെ രണ്ട് ഭാഗങ്ങളെ ബന്ധിപ്പിക്കുന്നു.</span><span class="t-en line">Bridge: joins two segments of the same LAN.</span></li>
               </ul>
             </details>
-            <p class="muted">Paper 069/2026-M, question 61 · <a href="/psc/#q/069-2026-M-A-061">Practise this question</a></p>
+            <p class="muted"><span class="not-ml">Paper</span><span class="ml only-ml" lang="ml">ചോദ്യപേപ്പർ</span> 069/2026-M, <span class="not-ml">question</span><span class="ml only-ml" lang="ml">ചോദ്യം</span> 61 · <a href="/psc/#q/069-2026-M-A-061"><span class="not-ml">Practise this question</span><span class="ml only-ml" lang="ml">ഈ ചോദ്യം പരിശീലിക്കുക</span></a></p>
           </li>
         </ol>
 
-        <h2>Other exams <span class="ml" lang="ml">മറ്റ് പരീക്ഷകൾ</span></h2>
+        <h2><span class="t-en">Other exams</span> <span class="ml t-ml" lang="ml">മറ്റ് പരീക്ഷകൾ</span></h2>
         <ul class="exams">
-          <li><a href="/psc/lgs/">LGS / Attender</a></li>
-          <li><a href="/psc/10th-prelims/">10th Prelims</a></li>
-          <li><a href="/psc/typist/">Typist / Office Assistant</a></li>
-          <li><a href="/psc/junior-assistant/">Junior Assistant</a></li>
-          <li><a href="/psc/police-excise-fire/">Police, Prison, Excise, Fire, Forest</a></li>
-          <li><a href="/psc/driver/">Driver posts</a></li>
-          <li><a href="/psc/degree-prelims/">Degree Prelims</a></li>
-          <li><a href="/psc/degree-mains/">Degree Mains</a></li>
-          <li><a href="/psc/10th-level/">Other 10th-level posts</a></li>
-          <li><a href="/psc/general-knowledge/">General knowledge: office-holders, awards and sports</a></li>
+          <li><a href="/psc/lgs/"><span class="not-ml">LGS / Attender</span><span class="ml only-ml" lang="ml">ലാസ്റ്റ് ഗ്രേഡ് / അറ്റൻഡർ</span></a></li>
+          <li><a href="/psc/10th-prelims/"><span class="not-ml">10th Prelims</span><span class="ml only-ml" lang="ml">പത്താം ക്ലാസ് പ്രിലിംസ്</span></a></li>
+          <li><a href="/psc/typist/"><span class="not-ml">Typist / Office Assistant</span><span class="ml only-ml" lang="ml">ടൈപ്പിസ്റ്റ് / ഓഫീസ് അസിസ്റ്റന്റ്</span></a></li>
+          <li><a href="/psc/junior-assistant/"><span class="not-ml">Junior Assistant</span><span class="ml only-ml" lang="ml">ജൂനിയർ അസിസ്റ്റന്റ്</span></a></li>
+          <li><a href="/psc/police-excise-fire/"><span class="not-ml">Police, Prison, Excise, Fire, Forest</span><span class="ml only-ml" lang="ml">പോലീസ്, ജയിൽ, എക്സൈസ്, ഫയർ, ഫോറസ്റ്റ്</span></a></li>
+          <li><a href="/psc/driver/"><span class="not-ml">Driver posts</span><span class="ml only-ml" lang="ml">ഡ്രൈവർ തസ്തികകൾ</span></a></li>
+          <li><a href="/psc/degree-prelims/"><span class="not-ml">Degree Prelims</span><span class="ml only-ml" lang="ml">ഡിഗ്രി പ്രിലിംസ്</span></a></li>
+          <li><a href="/psc/degree-mains/"><span class="not-ml">Degree Mains</span><span class="ml only-ml" lang="ml">ഡിഗ്രി മെയിൻസ്</span></a></li>
+          <li><a href="/psc/10th-level/"><span class="not-ml">Other 10th-level posts</span><span class="ml only-ml" lang="ml">മറ്റ് പത്താം ക്ലാസ് തസ്തികകൾ</span></a></li>
+          <li><a href="/psc/general-knowledge/"><span class="not-ml">General knowledge: office-holders, awards and sports</span><span class="ml only-ml" lang="ml">പൊതുവിജ്ഞാനം: പദവികൾ, അവാർഡുകൾ, കായികം</span></a></li>
         </ul>
       </main>
       <footer class="muted">

@@ -73,14 +73,20 @@ p { margin: 8px 0; }
 .ml { font-family: "Noto Sans Malayalam", "Inter", sans-serif; }
 .muted { color: var(--muted); font-size: 0.9rem; }
 
-.top { display: flex; justify-content: space-between; align-items: center; gap: 12px; padding: 16px 0; }
+.top { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 12px; padding: 16px 0; }
+.controls { display: flex; flex-wrap: wrap; gap: 8px; margin-left: auto; }
+.seg { display: inline-flex; border: 1px solid var(--line); border-radius: 10px; overflow: hidden; }
+.seg button { border: none; background: var(--surface); color: var(--text); font: inherit; font-size: 0.9rem; padding: 6px 12px; cursor: pointer; }
+.seg button.on { background: var(--accent-soft); color: var(--accent); font-weight: 600; }
+/* Phones: the buttons go under the name and the link. */
+@media (max-width: 720px) { .controls { order: 3; flex-basis: 100%; margin: 0; } .seg button { font-size: 0.82rem; padding: 6px 9px; } }
 .brand { color: var(--text); text-decoration: none; font-weight: 700; font-size: 1.15rem; }
 .brand span { color: var(--accent); font-size: 0.8em; font-weight: 600; }
 
 h1 { font-size: 1.6rem; line-height: 1.3; margin: 12px 0 16px; }
-h1 .ml { display: block; font-size: 1.15rem; line-height: 1.5; margin-top: 6px; }
+h1 .t-ml { display: block; font-size: 1.15rem; line-height: 1.5; margin-top: 6px; }
 h2 { font-size: 1.2rem; margin: 36px 0 8px; }
-h2 .ml { font-size: 0.95rem; font-weight: 600; color: var(--muted); margin-left: 6px; }
+h2 .t-ml { font-size: 0.95rem; font-weight: 600; color: var(--muted); margin-left: 6px; }
 
 .mock {
   display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px 24px; margin-top: 20px;
@@ -106,7 +112,11 @@ h3 { font-size: 1rem; color: var(--muted); margin: 24px 0 8px; }
 table { width: 100%; border-collapse: collapse; margin-top: 12px; }
 th, td { text-align: left; vertical-align: top; padding: 8px 12px 8px 0; border-top: 1px solid var(--line); }
 thead th { border-top: none; color: var(--muted); font-size: 0.85rem; }
-td a { display: inline-block; }
+/* Long Malayalam words break instead of making the page wider than a phone. */
+th, td { overflow-wrap: anywhere; }
+.topics { table-layout: fixed; }
+.topics th:nth-child(1) { width: 38%; }
+.topics th:nth-child(2) { width: 5.4em; }
 td:nth-child(2) { font-variant-numeric: tabular-nums; }
 
 
@@ -127,12 +137,18 @@ footer { margin-top: 40px; padding-top: 12px; border-top: 1px solid var(--line);
 .award[open] { padding-bottom: 16px; }
 .award summary { padding: 12px 0; }
 .award h3 { display: inline-block; vertical-align: top; width: calc(100% - 1.5em); color: var(--text); font-size: 1.05rem; margin: 0; }
-.award h3 .ml { display: block; font-size: 0.95rem; font-weight: 600; color: var(--muted); }
+.award h3 .t-ml { display: block; font-size: 0.95rem; font-weight: 600; color: var(--muted); }
 .award table { table-layout: fixed; }
 .award th { width: 34%; font-weight: 600; }
 .award th .muted { font-weight: 400; }
 .award th, .award td { overflow-wrap: anywhere; }
 h2[id] { scroll-margin-top: 12px; }
+.line { display: block; }
+.note { color: var(--muted); font-size: 0.9rem; }
+
+/* Language: both, unless one is chosen. Last, so that nothing above shows the hidden one again. */
+:root[data-lang="ml"] :is(h1, h2, .award h3) .t-ml { font-size: inherit; font-weight: inherit; color: inherit; margin: 0; }
+:root[data-lang="ml"] :is(.t-en, .not-ml), :root[data-lang="en"] .t-ml, :root:not([data-lang="ml"]) .only-ml { display: none; }
 </style>
     <!-- Google Tag Manager (GTM-NH3LJZW7). Google Analytics is set up inside the GTM container. -->
     <script>
@@ -169,65 +185,96 @@ h2[id] { scroll-margin-top: 12px; }
     <div class="page">
       <header class="top">
         <a class="brand" href="/psc/">Utharam <span>Kerala PSC</span></a>
-        <a href="/psc/#exam/typist">Practise by subject</a>
+        <div class="controls">
+          <div class="seg" role="group" aria-label="Language" data-key="psc.lang"><button type="button" value="both">Both</button><button type="button" value="ml">മലയാളം</button><button type="button" value="en">English</button></div>
+          <div class="seg" role="group" aria-label="Theme" data-key="psc.theme"><button type="button" value="auto" title="Follow system setting" aria-label="Follow system setting">Auto</button><button type="button" value="light" title="Light theme" aria-label="Light theme">☀</button><button type="button" value="dark" title="Dark theme" aria-label="Dark theme">☾</button></div>
+        </div>
+        <a href="/psc/#exam/typist"><span class="not-ml">Practise by subject</span><span class="ml only-ml" lang="ml">വിഷയം തിരിച്ച് പഠിക്കുക</span></a>
       </header>
+      <script>
+        (function () {
+          var groups = document.querySelectorAll(".seg"), first = { "psc.lang": "both", "psc.theme": "auto" };
+          function show() {
+            groups.forEach(function (g) {
+              var key = g.dataset.key, now = first[key];
+              try { now = JSON.parse(localStorage.getItem(key)) || now; } catch (e) {}
+              set(g, now);
+            });
+          }
+          function set(g, now) {
+            var name = g.dataset.key === "psc.lang" ? "data-lang" : "data-theme", root = document.documentElement;
+            if (now === first[g.dataset.key]) root.removeAttribute(name); else root.setAttribute(name, now);
+            g.querySelectorAll("button").forEach(function (b) { b.className = b.value === now ? "on" : ""; b.setAttribute("aria-pressed", b.value === now); });
+          }
+          groups.forEach(function (g) {
+            g.addEventListener("click", function (e) {
+              var b = e.target.closest("button");
+              if (!b) return;
+              try { localStorage.setItem(g.dataset.key, JSON.stringify(b.value)); } catch (e) {}
+              set(g, b.value);
+            });
+          });
+          show();
+          addEventListener("pageshow", show); // back from the app, where the choice may have changed
+        })();
+      </script>
       <main>
-        <h1>Kerala PSC Typist and Office Assistant Previous Question Papers<span class="ml" lang="ml">കേരള പി.എസ്.സി ടൈപ്പിസ്റ്റ്, ഓഫീസ് അസിസ്റ്റന്റ് മുൻവർഷ ചോദ്യപേപ്പറുകൾ</span></h1>
-        <p>LD Typist, Stenographer and Office Assistant papers set by Kerala PSC, with the official answers and an explanation for each question.</p>
-        <p class="ml" lang="ml">എൽ.ഡി. ടൈപ്പിസ്റ്റ്, സ്റ്റെനോഗ്രാഫർ, ഓഫീസ് അസിസ്റ്റന്റ് പരീക്ഷകളുടെ ചോദ്യപേപ്പറുകൾ, ഉത്തരങ്ങളും വിശദീകരണങ്ങളും സഹിതം.</p>
-        <p class="muted">2 papers · 200 questions (7 cancelled by PSC)</p>
+        <h1><span class="t-en">Kerala PSC Typist and Office Assistant Previous Question Papers</span> <span class="ml t-ml" lang="ml">കേരള പി.എസ്.സി ടൈപ്പിസ്റ്റ്, ഓഫീസ് അസിസ്റ്റന്റ് മുൻവർഷ ചോദ്യപേപ്പറുകൾ</span></h1>
+        <p class="t-en">LD Typist, Stenographer and Office Assistant papers set by Kerala PSC, with the official answers and an explanation for each question.</p>
+        <p class="ml t-ml" lang="ml">എൽ.ഡി. ടൈപ്പിസ്റ്റ്, സ്റ്റെനോഗ്രാഫർ, ഓഫീസ് അസിസ്റ്റന്റ് പരീക്ഷകളുടെ ചോദ്യപേപ്പറുകൾ, ഉത്തരങ്ങളും വിശദീകരണങ്ങളും സഹിതം.</p>
+        <p class="muted"><span class="not-ml">2 papers · 200 questions (7 cancelled by PSC)</span><span class="ml only-ml" lang="ml">2 ചോദ്യപേപ്പർ · 200 ചോദ്യങ്ങൾ (7 എണ്ണം പി.എസ്.സി. റദ്ദാക്കി)</span></p>
 
         <section class="mock">
           <div>
-            <h2>Typist / Office Assistant mock test</h2>
-            <p>100 marks · 90 minutes · ⅓ mark lost for each wrong answer</p>
-            <p class="muted">Questions from these papers, in this exam's usual subject mix. Free, no sign-up.</p>
+            <h2><span class="not-ml">Typist / Office Assistant mock test</span><span class="ml only-ml" lang="ml">ടൈപ്പിസ്റ്റ് / ഓഫീസ് അസിസ്റ്റന്റ്: മാതൃകാ പരീക്ഷ</span></h2>
+            <p><span class="not-ml">100 marks · 90 minutes · ⅓ mark lost for each wrong answer</span><span class="ml only-ml" lang="ml">100 മാർക്ക് · 90 മിനിറ്റ് · ഓരോ തെറ്റുത്തരത്തിനും ⅓ മാർക്ക് കുറയും</span></p>
+            <p class="muted"><span class="not-ml">Questions from these papers, in this exam's usual subject mix. Free, no sign-up.</span><span class="ml only-ml" lang="ml">ഈ ചോദ്യപേപ്പറുകളിൽനിന്നുള്ള ചോദ്യങ്ങൾ, ഈ പരീക്ഷയിലെ പതിവ് വിഷയക്രമത്തിൽ. സൗജന്യം.</span></p>
           </div>
-          <a class="button" href="/psc/#mock/typist">Start mock test</a>
+          <a class="button" href="/psc/#mock/typist"><span class="not-ml">Start mock test</span><span class="ml only-ml" lang="ml">പരീക്ഷ തുടങ്ങുക</span></a>
         </section>
 
         <nav class="jump" aria-label="On this page">
-          <a href="#papers">Papers</a> <a href="#topics">Topics</a> <a href="#samples">Sample questions</a>
+          <a href="#papers"><span class="not-ml">Papers</span><span class="ml only-ml" lang="ml">ചോദ്യപേപ്പറുകൾ</span></a> <a href="#topics"><span class="not-ml">Topics</span><span class="ml only-ml" lang="ml">വിഷയങ്ങൾ</span></a> <a href="#samples"><span class="not-ml">Sample questions</span><span class="ml only-ml" lang="ml">മാതൃകാ ചോദ്യങ്ങൾ</span></a>
         </nav>
 
-        <h2 id="papers">Question papers <span class="ml" lang="ml">ചോദ്യപേപ്പറുകൾ</span></h2>
+        <h2 id="papers"><span class="t-en">Question papers</span> <span class="ml t-ml" lang="ml">ചോദ്യപേപ്പറുകൾ</span></h2>
 
         <h3>2025</h3>
         <ul class="papers">
           <li>
             <a class="paper" href="/psc/#paper/173-2025-M">Office Assistant (Kerala Tourism Development Corporation)</a>
-            <div class="muted">23 December 2025 · 173/2025-M · 90 minutes</div>
-            <div class="links"><a href="https://www.keralapsc.gov.in/sites/default/files/2025-12/173-2025-M-A.pdf">PSC question paper</a> · <a href="https://www.keralapsc.gov.in/sites/default/files/2026-02/ma.pdf">PSC answer key</a></div>
+            <div class="muted">23 December 2025 · 173/2025-M · 90 <span class="not-ml">minutes</span><span class="ml only-ml" lang="ml">മിനിറ്റ്</span></div>
+            <div class="links"><a href="https://www.keralapsc.gov.in/sites/default/files/2025-12/173-2025-M-A.pdf"><span class="not-ml">PSC question paper</span><span class="ml only-ml" lang="ml">പി.എസ്.സി. ചോദ്യപേപ്പർ</span></a> · <a href="https://www.keralapsc.gov.in/sites/default/files/2026-02/ma.pdf"><span class="not-ml">PSC answer key</span><span class="ml only-ml" lang="ml">പി.എസ്.സി. ഉത്തരസൂചിക</span></a></div>
           </li>
           <li>
             <a class="paper" href="/psc/#paper/132-2025-M">LD Typist, Stenographer, Confidential Assistant etc.</a>
-            <div class="muted">22 October 2025 · 132/2025-M · 90 minutes</div>
-            <div class="links"><a href="https://www.keralapsc.gov.in/sites/default/files/2025-10/132-25-M%20%28A%29.pdf">PSC question paper</a> · <a href="https://www.keralapsc.gov.in/sites/default/files/2025-11/final_answer_key_ld_typist__m_.pdf">PSC answer key</a></div>
+            <div class="muted">22 October 2025 · 132/2025-M · 90 <span class="not-ml">minutes</span><span class="ml only-ml" lang="ml">മിനിറ്റ്</span></div>
+            <div class="links"><a href="https://www.keralapsc.gov.in/sites/default/files/2025-10/132-25-M%20%28A%29.pdf"><span class="not-ml">PSC question paper</span><span class="ml only-ml" lang="ml">പി.എസ്.സി. ചോദ്യപേപ്പർ</span></a> · <a href="https://www.keralapsc.gov.in/sites/default/files/2025-11/final_answer_key_ld_typist__m_.pdf"><span class="not-ml">PSC answer key</span><span class="ml only-ml" lang="ml">പി.എസ്.സി. ഉത്തരസൂചിക</span></a></div>
           </li>
         </ul>
 
-        <h2 id="topics">What is asked most <span class="ml" lang="ml">കൂടുതൽ ചോദിക്കുന്ന വിഷയങ്ങൾ</span></h2>
-        <p class="muted">Marks in a typical paper, counted from the 2 papers above. Tap a subject or topic to practise it.</p>
-        <table>
-          <thead><tr><th scope="col">Subject</th><th scope="col">Marks</th><th scope="col">Common topics</th></tr></thead>
+        <h2 id="topics"><span class="t-en">What is asked most</span> <span class="ml t-ml" lang="ml">കൂടുതൽ ചോദിക്കുന്ന വിഷയങ്ങൾ</span></h2>
+        <p class="muted"><span class="not-ml">Marks in a typical paper, counted from the 2 papers above. Tap a subject or topic to practise it.</span><span class="ml only-ml" lang="ml">ഒരു ചോദ്യപേപ്പറിൽ സാധാരണ വരുന്ന മാർക്ക്, മുകളിലെ 2 ചോദ്യപേപ്പറുകളിൽനിന്ന് കണക്കാക്കിയത്. പരിശീലിക്കാൻ വിഷയത്തിൽ തൊടുക.</span></p>
+        <table class="topics">
+          <thead><tr><th scope="col"><span class="not-ml">Subject</span><span class="ml only-ml" lang="ml">വിഷയം</span></th><th scope="col"><span class="not-ml">Marks</span><span class="ml only-ml" lang="ml">മാർക്ക്</span></th><th scope="col"><span class="not-ml">Common topics</span><span class="ml only-ml" lang="ml">പ്രധാന ഭാഗങ്ങൾ</span></th></tr></thead>
           <tbody>
-            <tr><th scope="row"><a href="/psc/#topic/typist/Computer">Computer</a></th><td>40</td><td><a href="/psc/#topic/typist/Computer/Word%20Processing">Word Processing</a>, <a href="/psc/#topic/typist/Computer/Spreadsheets">Spreadsheets</a>, <a href="/psc/#topic/typist/Computer/Presentations">Presentations</a></td></tr>
-            <tr><th scope="row"><a href="/psc/#topic/typist/English">English</a></th><td>20</td><td><a href="/psc/#topic/typist/English/Parts%20of%20Speech">Parts of Speech</a>, <a href="/psc/#topic/typist/English/Subject%E2%80%93Verb%20Agreement">Subject–Verb Agreement</a>, <a href="/psc/#topic/typist/English/Sentences%20%26%20Corrections">Sentences &amp; Corrections</a></td></tr>
-            <tr><th scope="row"><a href="/psc/#topic/typist/Malayalam">Malayalam</a></th><td>20</td><td><a href="/psc/#topic/typist/Malayalam/Idioms%20%26%20Proverbs">Idioms &amp; Proverbs</a>, <a href="/psc/#topic/typist/Malayalam/Sandhi%20%26%20Splitting%20Words">Sandhi &amp; Splitting Words</a>, <a href="/psc/#topic/typist/Malayalam/Correct%20Words">Correct Words</a></td></tr>
-            <tr><th scope="row"><a href="/psc/#topic/typist/Office%20Procedure">Office Procedure</a></th><td>9</td><td><a href="/psc/#topic/typist/Office%20Procedure/Typewriter">Typewriter</a></td></tr>
-            <tr><th scope="row"><a href="/psc/#topic/typist/History">History</a></th><td>6</td><td><a href="/psc/#topic/typist/History/National%20Movement">National Movement</a>, <a href="/psc/#topic/typist/History/Kerala%3A%20Social%20Reform%20%26%20Renaissance">Kerala: Social Reform &amp; Renaissance</a></td></tr>
-            <tr><th scope="row"><a href="/psc/#topic/typist/Geography">Geography</a></th><td>2</td><td>Mixed</td></tr>
-            <tr><th scope="row"><a href="/psc/#topic/typist/Economy">Economy</a></th><td>1</td><td>Mixed</td></tr>
-            <tr><th scope="row"><a href="/psc/#topic/typist/Current%20Affairs">Current Affairs</a></th><td>1</td><td>Mixed</td></tr>
-            <tr><th scope="row"><a href="/psc/#topic/typist/Arts%2C%20Sports%2C%20Literature%20%26%20Culture">Arts, Sports, Literature &amp; Culture</a></th><td>1</td><td>Mixed</td></tr>
+            <tr><th scope="row"><a href="/psc/#topic/typist/Computer"><span class="not-ml">Computer</span><span class="ml only-ml" lang="ml">കമ്പ്യൂട്ടർ</span></a></th><td>40</td><td><a href="/psc/#topic/typist/Computer/Word%20Processing"><span class="not-ml">Word Processing</span><span class="ml only-ml" lang="ml">വേഡ് പ്രോസസിംഗ്</span></a>, <a href="/psc/#topic/typist/Computer/Spreadsheets"><span class="not-ml">Spreadsheets</span><span class="ml only-ml" lang="ml">സ്‌പ്രെഡ്ഷീറ്റ്</span></a>, <a href="/psc/#topic/typist/Computer/Presentations"><span class="not-ml">Presentations</span><span class="ml only-ml" lang="ml">പ്രസന്റേഷൻ</span></a></td></tr>
+            <tr><th scope="row"><a href="/psc/#topic/typist/English"><span class="not-ml">English</span><span class="ml only-ml" lang="ml">ഇംഗ്ലീഷ്</span></a></th><td>20</td><td><a href="/psc/#topic/typist/English/Parts%20of%20Speech"><span class="not-ml">Parts of Speech</span><span class="ml only-ml" lang="ml">Parts of Speech</span></a>, <a href="/psc/#topic/typist/English/Subject%E2%80%93Verb%20Agreement"><span class="not-ml">Subject–Verb Agreement</span><span class="ml only-ml" lang="ml">Subject–Verb Agreement</span></a>, <a href="/psc/#topic/typist/English/Sentences%20%26%20Corrections"><span class="not-ml">Sentences &amp; Corrections</span><span class="ml only-ml" lang="ml">Sentences &amp; Corrections</span></a></td></tr>
+            <tr><th scope="row"><a href="/psc/#topic/typist/Malayalam"><span class="not-ml">Malayalam</span><span class="ml only-ml" lang="ml">മലയാളം</span></a></th><td>20</td><td><a href="/psc/#topic/typist/Malayalam/Idioms%20%26%20Proverbs"><span class="not-ml">Idioms &amp; Proverbs</span><span class="ml only-ml" lang="ml">ശൈലികളും പഴഞ്ചൊല്ലുകളും</span></a>, <a href="/psc/#topic/typist/Malayalam/Sandhi%20%26%20Splitting%20Words"><span class="not-ml">Sandhi &amp; Splitting Words</span><span class="ml only-ml" lang="ml">സന്ധിയും പിരിച്ചെഴുതലും</span></a>, <a href="/psc/#topic/typist/Malayalam/Correct%20Words"><span class="not-ml">Correct Words</span><span class="ml only-ml" lang="ml">പദശുദ്ധി</span></a></td></tr>
+            <tr><th scope="row"><a href="/psc/#topic/typist/Office%20Procedure"><span class="not-ml">Office Procedure</span><span class="ml only-ml" lang="ml">ഓഫീസ് നടപടിക്രമം</span></a></th><td>9</td><td><a href="/psc/#topic/typist/Office%20Procedure/Typewriter"><span class="not-ml">Typewriter</span><span class="ml only-ml" lang="ml">ടൈപ്പ്റൈറ്റർ</span></a></td></tr>
+            <tr><th scope="row"><a href="/psc/#topic/typist/History"><span class="not-ml">History</span><span class="ml only-ml" lang="ml">ചരിത്രം</span></a></th><td>6</td><td><a href="/psc/#topic/typist/History/National%20Movement"><span class="not-ml">National Movement</span><span class="ml only-ml" lang="ml">ഇന്ത്യൻ ദേശീയപ്രസ്ഥാനം</span></a>, <a href="/psc/#topic/typist/History/Kerala%3A%20Social%20Reform%20%26%20Renaissance"><span class="not-ml">Kerala: Social Reform &amp; Renaissance</span><span class="ml only-ml" lang="ml">കേരളം: സാമൂഹിക പരിഷ്കരണവും നവോത്ഥാനവും</span></a></td></tr>
+            <tr><th scope="row"><a href="/psc/#topic/typist/Geography"><span class="not-ml">Geography</span><span class="ml only-ml" lang="ml">ഭൂമിശാസ്ത്രം</span></a></th><td>2</td><td><span class="not-ml">Mixed</span><span class="ml only-ml" lang="ml">പലവക</span></td></tr>
+            <tr><th scope="row"><a href="/psc/#topic/typist/Economy"><span class="not-ml">Economy</span><span class="ml only-ml" lang="ml">ധനതത്വശാസ്ത്രം</span></a></th><td>1</td><td><span class="not-ml">Mixed</span><span class="ml only-ml" lang="ml">പലവക</span></td></tr>
+            <tr><th scope="row"><a href="/psc/#topic/typist/Current%20Affairs"><span class="not-ml">Current Affairs</span><span class="ml only-ml" lang="ml">ആനുകാലിക വിഷയങ്ങൾ</span></a></th><td>1</td><td><span class="not-ml">Mixed</span><span class="ml only-ml" lang="ml">പലവക</span></td></tr>
+            <tr><th scope="row"><a href="/psc/#topic/typist/Arts%2C%20Sports%2C%20Literature%20%26%20Culture"><span class="not-ml">Arts, Sports, Literature &amp; Culture</span><span class="ml only-ml" lang="ml">കല, കായികം, സാഹിത്യം, സംസ്കാരം</span></a></th><td>1</td><td><span class="not-ml">Mixed</span><span class="ml only-ml" lang="ml">പലവക</span></td></tr>
           </tbody>
         </table>
 
-        <h2 id="samples">Sample questions <span class="ml" lang="ml">മാതൃകാ ചോദ്യങ്ങൾ</span></h2>
+        <h2 id="samples"><span class="t-en">Sample questions</span> <span class="ml t-ml" lang="ml">മാതൃകാ ചോദ്യങ്ങൾ</span></h2>
         <ol class="samples">
           <li>
             <p class="q" lang="en">Which is the fastest memory in a computer ?</p>
-            <p class="q" lang="ml">കമ്പ്യൂട്ടറിലെ ഏറ്റവും വേഗതയേറിയ മെമ്മറി ഏത്?</p>
+            <p class="q t-ml" lang="ml">കമ്പ്യൂട്ടറിലെ ഏറ്റവും വേഗതയേറിയ മെമ്മറി ഏത്?</p>
             <ul class="options">
               <li><b>A</b> <span lang="en">ROM</span></li>
               <li><b>B</b> <span lang="en">RAM</span></li>
@@ -235,22 +282,22 @@ h2[id] { scroll-margin-top: 12px; }
               <li><b>D</b> <span lang="en">BIOS</span></li>
             </ul>
             <details>
-              <summary>Show answer</summary>
-              <p><b>Answer: C</b> <span lang="en">CACHE</span></p>
-              <p class="ml" lang="ml">ഓപ്ഷനുകളിൽ ഏറ്റവും വേഗതയേറിയത് കാഷെ മെമ്മറിയാണ്. സി.പി.യു.വിനും റാമിനും ഇടയിൽ, പതിവായി ഉപയോഗിക്കുന്ന ഡാറ്റ സൂക്ഷിക്കുന്ന ചെറിയ അതിവേഗ മെമ്മറിയാണിത്. (സി.പി.യു. രജിസ്റ്ററുകൾ ഇതിലും വേഗതയേറിയതാണ്, പക്ഷേ ഓപ്ഷനിൽ ഇല്ല.)</p>
-              <p>Among the options, cache memory is the fastest. It is a small, high-speed memory between the CPU and RAM that holds frequently used data. (CPU registers are faster still, but are not an option.)</p>
-              <h4>Also remember <span class="ml" lang="ml">ഇതും ഓർക്കുക</span></h4>
+              <summary><span class="not-ml">Show answer</span><span class="ml only-ml" lang="ml">ഉത്തരം കാണുക</span></summary>
+              <p><b><span class="not-ml">Answer</span><span class="ml only-ml" lang="ml">ഉത്തരം</span>: C</b> <span lang="en">CACHE</span></p>
+              <p class="ml t-ml" lang="ml">ഓപ്ഷനുകളിൽ ഏറ്റവും വേഗതയേറിയത് കാഷെ മെമ്മറിയാണ്. സി.പി.യു.വിനും റാമിനും ഇടയിൽ, പതിവായി ഉപയോഗിക്കുന്ന ഡാറ്റ സൂക്ഷിക്കുന്ന ചെറിയ അതിവേഗ മെമ്മറിയാണിത്. (സി.പി.യു. രജിസ്റ്ററുകൾ ഇതിലും വേഗതയേറിയതാണ്, പക്ഷേ ഓപ്ഷനിൽ ഇല്ല.)</p>
+              <p class="t-en">Among the options, cache memory is the fastest. It is a small, high-speed memory between the CPU and RAM that holds frequently used data. (CPU registers are faster still, but are not an option.)</p>
+              <h4><span class="t-en">Also remember</span> <span class="ml t-ml" lang="ml">ഇതും ഓർക്കുക</span></h4>
               <ul class="facts">
-                <li><span class="ml" lang="ml">റാം താൽക്കാലിക (volatile) പ്രധാന മെമ്മറിയാണ്; വൈദ്യുതി നിലച്ചാൽ ഉള്ളടക്കം നഷ്ടപ്പെടും.</span><br />RAM is volatile main memory; contents are lost when power is off.</li>
-                <li><span class="ml" lang="ml">റോം സ്ഥിര (non-volatile) റീഡ്-ഓൺലി മെമ്മറിയാണ്.</span><br />ROM is non-volatile, read-only memory.</li>
-                <li><span class="ml" lang="ml">കമ്പ്യൂട്ടർ സ്റ്റാർട്ട് ചെയ്യുന്ന (POST, ബൂട്ട്) റോമിൽ/ഫ്ലാഷിൽ സൂക്ഷിച്ച ഫേംവെയറാണ് ബയോസ്.</span><br />BIOS is firmware stored in ROM/flash that starts the computer (POST and boot).</li>
+                <li><span class="ml t-ml line" lang="ml">റാം താൽക്കാലിക (volatile) പ്രധാന മെമ്മറിയാണ്; വൈദ്യുതി നിലച്ചാൽ ഉള്ളടക്കം നഷ്ടപ്പെടും.</span><span class="t-en line">RAM is volatile main memory; contents are lost when power is off.</span></li>
+                <li><span class="ml t-ml line" lang="ml">റോം സ്ഥിര (non-volatile) റീഡ്-ഓൺലി മെമ്മറിയാണ്.</span><span class="t-en line">ROM is non-volatile, read-only memory.</span></li>
+                <li><span class="ml t-ml line" lang="ml">കമ്പ്യൂട്ടർ സ്റ്റാർട്ട് ചെയ്യുന്ന (POST, ബൂട്ട്) റോമിൽ/ഫ്ലാഷിൽ സൂക്ഷിച്ച ഫേംവെയറാണ് ബയോസ്.</span><span class="t-en line">BIOS is firmware stored in ROM/flash that starts the computer (POST and boot).</span></li>
               </ul>
             </details>
-            <p class="muted">Paper 132/2025-M, question 12 · <a href="/psc/#q/132-2025-M-A-012">Practise this question</a></p>
+            <p class="muted"><span class="not-ml">Paper</span><span class="ml only-ml" lang="ml">ചോദ്യപേപ്പർ</span> 132/2025-M, <span class="not-ml">question</span><span class="ml only-ml" lang="ml">ചോദ്യം</span> 12 · <a href="/psc/#q/132-2025-M-A-012"><span class="not-ml">Practise this question</span><span class="ml only-ml" lang="ml">ഈ ചോദ്യം പരിശീലിക്കുക</span></a></p>
           </li>
           <li>
             <p class="q" lang="en">How does the shortcut key Ctrl + I in Word works ?</p>
-            <p class="q" lang="ml">വേഡിൽ Ctrl + I എന്ന ഷോർട്ട്കട്ട് കീ എങ്ങനെ പ്രവർത്തിക്കുന്നു?</p>
+            <p class="q t-ml" lang="ml">വേഡിൽ Ctrl + I എന്ന ഷോർട്ട്കട്ട് കീ എങ്ങനെ പ്രവർത്തിക്കുന്നു?</p>
             <ul class="options">
               <li><b>A</b> <span lang="en">Makes the selected text italic</span></li>
               <li><b>B</b> <span lang="en">Increase the font size</span></li>
@@ -258,22 +305,22 @@ h2[id] { scroll-margin-top: 12px; }
               <li><b>D</b> <span lang="en">Capitalize the selected text</span></li>
             </ul>
             <details>
-              <summary>Show answer</summary>
-              <p><b>Answer: A</b> <span lang="en">Makes the selected text italic</span></p>
-              <p class="ml" lang="ml">Ctrl + I സെലക്ട് ചെയ്ത ടെക്സ്റ്റ് ഇറ്റാലിക് ആക്കുന്നു (Ctrl + B ബോൾഡ്, Ctrl + U അടിവര).</p>
-              <p>Ctrl + I makes the selected text italic (Ctrl + B bold, Ctrl + U underline).</p>
-              <h4>Also remember <span class="ml" lang="ml">ഇതും ഓർക്കുക</span></h4>
+              <summary><span class="not-ml">Show answer</span><span class="ml only-ml" lang="ml">ഉത്തരം കാണുക</span></summary>
+              <p><b><span class="not-ml">Answer</span><span class="ml only-ml" lang="ml">ഉത്തരം</span>: A</b> <span lang="en">Makes the selected text italic</span></p>
+              <p class="ml t-ml" lang="ml">Ctrl + I സെലക്ട് ചെയ്ത ടെക്സ്റ്റ് ഇറ്റാലിക് ആക്കുന്നു (Ctrl + B ബോൾഡ്, Ctrl + U അടിവര).</p>
+              <p class="t-en">Ctrl + I makes the selected text italic (Ctrl + B bold, Ctrl + U underline).</p>
+              <h4><span class="t-en">Also remember</span> <span class="ml t-ml" lang="ml">ഇതും ഓർക്കുക</span></h4>
               <ul class="facts">
-                <li><span class="ml" lang="ml">Ctrl + Shift + &gt; (അല്ലെങ്കിൽ Ctrl + ]) ഫോണ്ട് വലിപ്പം കൂട്ടുന്നു.</span><br />Ctrl + Shift + &gt; (or Ctrl + ]) increases font size.</li>
-                <li><span class="ml" lang="ml">Ctrl + M ഖണ്ഡികയെ ഇടതുവശത്തുനിന്ന് ഇൻഡന്റ് ചെയ്യുന്നു.</span><br />Ctrl + M indents the paragraph from the left.</li>
-                <li><span class="ml" lang="ml">Shift + F3 കേസ് മാറ്റുന്നു; Ctrl + Shift + A എല്ലാം ക്യാപിറ്റൽ ആക്കുന്നു.</span><br />Shift + F3 changes case; Ctrl + Shift + A makes text all caps.</li>
+                <li><span class="ml t-ml line" lang="ml">Ctrl + Shift + &gt; (അല്ലെങ്കിൽ Ctrl + ]) ഫോണ്ട് വലിപ്പം കൂട്ടുന്നു.</span><span class="t-en line">Ctrl + Shift + &gt; (or Ctrl + ]) increases font size.</span></li>
+                <li><span class="ml t-ml line" lang="ml">Ctrl + M ഖണ്ഡികയെ ഇടതുവശത്തുനിന്ന് ഇൻഡന്റ് ചെയ്യുന്നു.</span><span class="t-en line">Ctrl + M indents the paragraph from the left.</span></li>
+                <li><span class="ml t-ml line" lang="ml">Shift + F3 കേസ് മാറ്റുന്നു; Ctrl + Shift + A എല്ലാം ക്യാപിറ്റൽ ആക്കുന്നു.</span><span class="t-en line">Shift + F3 changes case; Ctrl + Shift + A makes text all caps.</span></li>
               </ul>
             </details>
-            <p class="muted">Paper 132/2025-M, question 31 · <a href="/psc/#q/132-2025-M-A-031">Practise this question</a></p>
+            <p class="muted"><span class="not-ml">Paper</span><span class="ml only-ml" lang="ml">ചോദ്യപേപ്പർ</span> 132/2025-M, <span class="not-ml">question</span><span class="ml only-ml" lang="ml">ചോദ്യം</span> 31 · <a href="/psc/#q/132-2025-M-A-031"><span class="not-ml">Practise this question</span><span class="ml only-ml" lang="ml">ഈ ചോദ്യം പരിശീലിക്കുക</span></a></p>
           </li>
           <li>
             <p class="q" lang="en">Which Change Case option will convert &quot;mICROSOFT word&quot; into &quot;Microsoft Word&quot;?</p>
-            <p class="q" lang="ml">&quot;mICROSOFT word&quot; എന്നതിനെ &quot;Microsoft Word&quot; ആക്കി മാറ്റുന്ന Change Case ഓപ്ഷൻ ഏത്?</p>
+            <p class="q t-ml" lang="ml">&quot;mICROSOFT word&quot; എന്നതിനെ &quot;Microsoft Word&quot; ആക്കി മാറ്റുന്ന Change Case ഓപ്ഷൻ ഏത്?</p>
             <ul class="options">
               <li><b>A</b> <span lang="en">Sentence case</span></li>
               <li><b>B</b> <span lang="en">Capitalize Each Word</span></li>
@@ -281,22 +328,22 @@ h2[id] { scroll-margin-top: 12px; }
               <li><b>D</b> <span lang="en">Toggle Case</span></li>
             </ul>
             <details>
-              <summary>Show answer</summary>
-              <p><b>Answer: B</b> <span lang="en">Capitalize Each Word</span></p>
-              <p class="ml" lang="ml">'Capitalize Each Word' ഓരോ വാക്കിന്റെയും ആദ്യ അക്ഷരം വലുതും ബാക്കി ചെറുതുമാക്കുന്നു: 'Microsoft Word'.</p>
-              <p>'Capitalize Each Word' makes the first letter of every word capital and the rest small, giving 'Microsoft Word'.</p>
-              <h4>Also remember <span class="ml" lang="ml">ഇതും ഓർക്കുക</span></h4>
+              <summary><span class="not-ml">Show answer</span><span class="ml only-ml" lang="ml">ഉത്തരം കാണുക</span></summary>
+              <p><b><span class="not-ml">Answer</span><span class="ml only-ml" lang="ml">ഉത്തരം</span>: B</b> <span lang="en">Capitalize Each Word</span></p>
+              <p class="ml t-ml" lang="ml">'Capitalize Each Word' ഓരോ വാക്കിന്റെയും ആദ്യ അക്ഷരം വലുതും ബാക്കി ചെറുതുമാക്കുന്നു: 'Microsoft Word'.</p>
+              <p class="t-en">'Capitalize Each Word' makes the first letter of every word capital and the rest small, giving 'Microsoft Word'.</p>
+              <h4><span class="t-en">Also remember</span> <span class="ml t-ml" lang="ml">ഇതും ഓർക്കുക</span></h4>
               <ul class="facts">
-                <li><span class="ml" lang="ml">Sentence case: 'Microsoft word' (വാക്യത്തിന്റെ ആദ്യ അക്ഷരം മാത്രം വലുത്).</span><br />Sentence case would give 'Microsoft word' (only the first letter of the sentence capital).</li>
-                <li><span class="ml" lang="ml">UPPERCASE: 'MICROSOFT WORD'; Toggle Case ഓരോ അക്ഷരത്തിന്റെയും കേസ് മറിക്കുന്നു: 'Microsoft WORD'.</span><br />UPPERCASE gives 'MICROSOFT WORD'; tOGGLE cASE reverses each letter's case, giving 'Microsoft WORD'.</li>
-                <li><span class="ml" lang="ml">Shift+F3 ഉപയോഗിച്ച് കേസ് മാറ്റാം.</span><br />Shift+F3 cycles through change-case options in Word.</li>
+                <li><span class="ml t-ml line" lang="ml">Sentence case: 'Microsoft word' (വാക്യത്തിന്റെ ആദ്യ അക്ഷരം മാത്രം വലുത്).</span><span class="t-en line">Sentence case would give 'Microsoft word' (only the first letter of the sentence capital).</span></li>
+                <li><span class="ml t-ml line" lang="ml">UPPERCASE: 'MICROSOFT WORD'; Toggle Case ഓരോ അക്ഷരത്തിന്റെയും കേസ് മറിക്കുന്നു: 'Microsoft WORD'.</span><span class="t-en line">UPPERCASE gives 'MICROSOFT WORD'; tOGGLE cASE reverses each letter's case, giving 'Microsoft WORD'.</span></li>
+                <li><span class="ml t-ml line" lang="ml">Shift+F3 ഉപയോഗിച്ച് കേസ് മാറ്റാം.</span><span class="t-en line">Shift+F3 cycles through change-case options in Word.</span></li>
               </ul>
             </details>
-            <p class="muted">Paper 173/2025-M, question 28 · <a href="/psc/#q/173-2025-M-A-028">Practise this question</a></p>
+            <p class="muted"><span class="not-ml">Paper</span><span class="ml only-ml" lang="ml">ചോദ്യപേപ്പർ</span> 173/2025-M, <span class="not-ml">question</span><span class="ml only-ml" lang="ml">ചോദ്യം</span> 28 · <a href="/psc/#q/173-2025-M-A-028"><span class="not-ml">Practise this question</span><span class="ml only-ml" lang="ml">ഈ ചോദ്യം പരിശീലിക്കുക</span></a></p>
           </li>
           <li>
             <p class="q" lang="en">A single Excel file is called :</p>
-            <p class="q" lang="ml">ഒരു Excel ഫയൽ അറിയപ്പെടുന്നത്:</p>
+            <p class="q t-ml" lang="ml">ഒരു Excel ഫയൽ അറിയപ്പെടുന്നത്:</p>
             <ul class="options">
               <li><b>A</b> <span lang="en">Worksheet</span></li>
               <li><b>B</b> <span lang="en">Work book</span></li>
@@ -304,21 +351,21 @@ h2[id] { scroll-margin-top: 12px; }
               <li><b>D</b> <span lang="en">Document</span></li>
             </ul>
             <details>
-              <summary>Show answer</summary>
-              <p><b>Answer: B</b> <span lang="en">Work book</span></p>
-              <p class="ml" lang="ml">ഒരു എക്സൽ ഫയലിനെ വർക്ക്ബുക്ക് (.xlsx) എന്ന് വിളിക്കുന്നു; അതിൽ ഒന്നോ അതിലധികമോ വർക്ക്ഷീറ്റുകൾ ഉണ്ടാകും.</p>
-              <p>An Excel file is a workbook (.xlsx), which contains one or more worksheets.</p>
-              <h4>Also remember <span class="ml" lang="ml">ഇതും ഓർക്കുക</span></h4>
+              <summary><span class="not-ml">Show answer</span><span class="ml only-ml" lang="ml">ഉത്തരം കാണുക</span></summary>
+              <p><b><span class="not-ml">Answer</span><span class="ml only-ml" lang="ml">ഉത്തരം</span>: B</b> <span lang="en">Work book</span></p>
+              <p class="ml t-ml" lang="ml">ഒരു എക്സൽ ഫയലിനെ വർക്ക്ബുക്ക് (.xlsx) എന്ന് വിളിക്കുന്നു; അതിൽ ഒന്നോ അതിലധികമോ വർക്ക്ഷീറ്റുകൾ ഉണ്ടാകും.</p>
+              <p class="t-en">An Excel file is a workbook (.xlsx), which contains one or more worksheets.</p>
+              <h4><span class="t-en">Also remember</span> <span class="ml t-ml" lang="ml">ഇതും ഓർക്കുക</span></h4>
               <ul class="facts">
-                <li><span class="ml" lang="ml">വർക്ക്ഷീറ്റ്: വർക്ക്ബുക്കിനുള്ളിലെ വരികളും നിരകളുമുള്ള ഒരു ഷീറ്റ്; താഴെയുള്ള ഷീറ്റ് ടാബുകൾ വഴി മാറാം.</span><br />Worksheet: a single grid of rows and columns inside a workbook; sheet tabs at the bottom switch between worksheets.</li>
-                <li><span class="ml" lang="ml">'ഡോക്യുമെന്റ്' എന്നത് Word ഫയലാണ് (.docx).</span><br />'Document' is the term for a Word file (.docx).</li>
+                <li><span class="ml t-ml line" lang="ml">വർക്ക്ഷീറ്റ്: വർക്ക്ബുക്കിനുള്ളിലെ വരികളും നിരകളുമുള്ള ഒരു ഷീറ്റ്; താഴെയുള്ള ഷീറ്റ് ടാബുകൾ വഴി മാറാം.</span><span class="t-en line">Worksheet: a single grid of rows and columns inside a workbook; sheet tabs at the bottom switch between worksheets.</span></li>
+                <li><span class="ml t-ml line" lang="ml">'ഡോക്യുമെന്റ്' എന്നത് Word ഫയലാണ് (.docx).</span><span class="t-en line">'Document' is the term for a Word file (.docx).</span></li>
               </ul>
             </details>
-            <p class="muted">Paper 173/2025-M, question 31 · <a href="/psc/#q/173-2025-M-A-031">Practise this question</a></p>
+            <p class="muted"><span class="not-ml">Paper</span><span class="ml only-ml" lang="ml">ചോദ്യപേപ്പർ</span> 173/2025-M, <span class="not-ml">question</span><span class="ml only-ml" lang="ml">ചോദ്യം</span> 31 · <a href="/psc/#q/173-2025-M-A-031"><span class="not-ml">Practise this question</span><span class="ml only-ml" lang="ml">ഈ ചോദ്യം പരിശീലിക്കുക</span></a></p>
           </li>
           <li>
             <p class="q" lang="en">Different size of typewriters are :</p>
-            <p class="q" lang="ml">ടൈപ്പ്റൈറ്ററുകളുടെ വിവിധ വലിപ്പങ്ങൾ:</p>
+            <p class="q t-ml" lang="ml">ടൈപ്പ്റൈറ്ററുകളുടെ വിവിധ വലിപ്പങ്ങൾ:</p>
             <ul class="options">
               <li><b>A</b> <span lang="en">Foolscap, Draft, Policy and Manifest</span></li>
               <li><b>B</b> <span lang="en">Pica, Elite, Policy and Manifest</span></li>
@@ -326,32 +373,32 @@ h2[id] { scroll-margin-top: 12px; }
               <li><b>D</b> <span lang="en">Foolscap, Draft, Policy and Gothic</span></li>
             </ul>
             <details>
-              <summary>Show answer</summary>
-              <p><b>Answer: A</b> <span lang="en">Foolscap, Draft, Policy and Manifest</span></p>
-              <p class="ml" lang="ml">കാരിയേജിന്റെ നീളം (എടുക്കാവുന്ന പേപ്പറിന്റെ വീതി) അനുസരിച്ച് ടൈപ്പ്റൈറ്ററുകളുടെ വലിപ്പങ്ങൾ: ഫൂൾസ്കാപ്പ്, ഡ്രാഫ്റ്റ്, പോളിസി, മാനിഫെസ്റ്റ്.</p>
-              <p>Typewriters are classified by the length of their carriage (the width of paper they take): Foolscap, Draft, Policy and Manifest.</p>
-              <h4>Also remember <span class="ml" lang="ml">ഇതും ഓർക്കുക</span></h4>
+              <summary><span class="not-ml">Show answer</span><span class="ml only-ml" lang="ml">ഉത്തരം കാണുക</span></summary>
+              <p><b><span class="not-ml">Answer</span><span class="ml only-ml" lang="ml">ഉത്തരം</span>: A</b> <span lang="en">Foolscap, Draft, Policy and Manifest</span></p>
+              <p class="ml t-ml" lang="ml">കാരിയേജിന്റെ നീളം (എടുക്കാവുന്ന പേപ്പറിന്റെ വീതി) അനുസരിച്ച് ടൈപ്പ്റൈറ്ററുകളുടെ വലിപ്പങ്ങൾ: ഫൂൾസ്കാപ്പ്, ഡ്രാഫ്റ്റ്, പോളിസി, മാനിഫെസ്റ്റ്.</p>
+              <p class="t-en">Typewriters are classified by the length of their carriage (the width of paper they take): Foolscap, Draft, Policy and Manifest.</p>
+              <h4><span class="t-en">Also remember</span> <span class="ml t-ml" lang="ml">ഇതും ഓർക്കുക</span></h4>
               <ul class="facts">
-                <li><span class="ml" lang="ml">പൈക്ക, എലൈറ്റ് എന്നിവ അക്ഷരങ്ങളുടെ വലിപ്പമാണ്, യന്ത്രത്തിന്റെ വലിപ്പമല്ല: പൈക്ക – ഇഞ്ചിൽ 10 അക്ഷരം, എലൈറ്റ് – 12.</span><br />Pica and Elite are type (letter) sizes, not machine sizes: Pica gives 10 characters per inch, Elite 12.</li>
-                <li><span class="ml" lang="ml">റോമൻ, ഗോഥിക് എന്നിവ അക്ഷരശൈലികളാണ് (typefaces).</span><br />Roman and Gothic are typefaces (letter styles).</li>
+                <li><span class="ml t-ml line" lang="ml">പൈക്ക, എലൈറ്റ് എന്നിവ അക്ഷരങ്ങളുടെ വലിപ്പമാണ്, യന്ത്രത്തിന്റെ വലിപ്പമല്ല: പൈക്ക – ഇഞ്ചിൽ 10 അക്ഷരം, എലൈറ്റ് – 12.</span><span class="t-en line">Pica and Elite are type (letter) sizes, not machine sizes: Pica gives 10 characters per inch, Elite 12.</span></li>
+                <li><span class="ml t-ml line" lang="ml">റോമൻ, ഗോഥിക് എന്നിവ അക്ഷരശൈലികളാണ് (typefaces).</span><span class="t-en line">Roman and Gothic are typefaces (letter styles).</span></li>
               </ul>
             </details>
-            <p class="muted">Paper 173/2025-M, question 51 · <a href="/psc/#q/173-2025-M-A-051">Practise this question</a></p>
+            <p class="muted"><span class="not-ml">Paper</span><span class="ml only-ml" lang="ml">ചോദ്യപേപ്പർ</span> 173/2025-M, <span class="not-ml">question</span><span class="ml only-ml" lang="ml">ചോദ്യം</span> 51 · <a href="/psc/#q/173-2025-M-A-051"><span class="not-ml">Practise this question</span><span class="ml only-ml" lang="ml">ഈ ചോദ്യം പരിശീലിക്കുക</span></a></p>
           </li>
         </ol>
 
-        <h2>Other exams <span class="ml" lang="ml">മറ്റ് പരീക്ഷകൾ</span></h2>
+        <h2><span class="t-en">Other exams</span> <span class="ml t-ml" lang="ml">മറ്റ് പരീക്ഷകൾ</span></h2>
         <ul class="exams">
-          <li><a href="/psc/ldc/">LDC / Clerk</a></li>
-          <li><a href="/psc/lgs/">LGS / Attender</a></li>
-          <li><a href="/psc/10th-prelims/">10th Prelims</a></li>
-          <li><a href="/psc/junior-assistant/">Junior Assistant</a></li>
-          <li><a href="/psc/police-excise-fire/">Police, Prison, Excise, Fire, Forest</a></li>
-          <li><a href="/psc/driver/">Driver posts</a></li>
-          <li><a href="/psc/degree-prelims/">Degree Prelims</a></li>
-          <li><a href="/psc/degree-mains/">Degree Mains</a></li>
-          <li><a href="/psc/10th-level/">Other 10th-level posts</a></li>
-          <li><a href="/psc/general-knowledge/">General knowledge: office-holders, awards and sports</a></li>
+          <li><a href="/psc/ldc/"><span class="not-ml">LDC / Clerk</span><span class="ml only-ml" lang="ml">എൽ.ഡി. ക്ലർക്ക്</span></a></li>
+          <li><a href="/psc/lgs/"><span class="not-ml">LGS / Attender</span><span class="ml only-ml" lang="ml">ലാസ്റ്റ് ഗ്രേഡ് / അറ്റൻഡർ</span></a></li>
+          <li><a href="/psc/10th-prelims/"><span class="not-ml">10th Prelims</span><span class="ml only-ml" lang="ml">പത്താം ക്ലാസ് പ്രിലിംസ്</span></a></li>
+          <li><a href="/psc/junior-assistant/"><span class="not-ml">Junior Assistant</span><span class="ml only-ml" lang="ml">ജൂനിയർ അസിസ്റ്റന്റ്</span></a></li>
+          <li><a href="/psc/police-excise-fire/"><span class="not-ml">Police, Prison, Excise, Fire, Forest</span><span class="ml only-ml" lang="ml">പോലീസ്, ജയിൽ, എക്സൈസ്, ഫയർ, ഫോറസ്റ്റ്</span></a></li>
+          <li><a href="/psc/driver/"><span class="not-ml">Driver posts</span><span class="ml only-ml" lang="ml">ഡ്രൈവർ തസ്തികകൾ</span></a></li>
+          <li><a href="/psc/degree-prelims/"><span class="not-ml">Degree Prelims</span><span class="ml only-ml" lang="ml">ഡിഗ്രി പ്രിലിംസ്</span></a></li>
+          <li><a href="/psc/degree-mains/"><span class="not-ml">Degree Mains</span><span class="ml only-ml" lang="ml">ഡിഗ്രി മെയിൻസ്</span></a></li>
+          <li><a href="/psc/10th-level/"><span class="not-ml">Other 10th-level posts</span><span class="ml only-ml" lang="ml">മറ്റ് പത്താം ക്ലാസ് തസ്തികകൾ</span></a></li>
+          <li><a href="/psc/general-knowledge/"><span class="not-ml">General knowledge: office-holders, awards and sports</span><span class="ml only-ml" lang="ml">പൊതുവിജ്ഞാനം: പദവികൾ, അവാർഡുകൾ, കായികം</span></a></li>
         </ul>
       </main>
       <footer class="muted">

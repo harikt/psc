@@ -73,14 +73,20 @@ p { margin: 8px 0; }
 .ml { font-family: "Noto Sans Malayalam", "Inter", sans-serif; }
 .muted { color: var(--muted); font-size: 0.9rem; }
 
-.top { display: flex; justify-content: space-between; align-items: center; gap: 12px; padding: 16px 0; }
+.top { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 12px; padding: 16px 0; }
+.controls { display: flex; flex-wrap: wrap; gap: 8px; margin-left: auto; }
+.seg { display: inline-flex; border: 1px solid var(--line); border-radius: 10px; overflow: hidden; }
+.seg button { border: none; background: var(--surface); color: var(--text); font: inherit; font-size: 0.9rem; padding: 6px 12px; cursor: pointer; }
+.seg button.on { background: var(--accent-soft); color: var(--accent); font-weight: 600; }
+/* Phones: the buttons go under the name and the link. */
+@media (max-width: 720px) { .controls { order: 3; flex-basis: 100%; margin: 0; } .seg button { font-size: 0.82rem; padding: 6px 9px; } }
 .brand { color: var(--text); text-decoration: none; font-weight: 700; font-size: 1.15rem; }
 .brand span { color: var(--accent); font-size: 0.8em; font-weight: 600; }
 
 h1 { font-size: 1.6rem; line-height: 1.3; margin: 12px 0 16px; }
-h1 .ml { display: block; font-size: 1.15rem; line-height: 1.5; margin-top: 6px; }
+h1 .t-ml { display: block; font-size: 1.15rem; line-height: 1.5; margin-top: 6px; }
 h2 { font-size: 1.2rem; margin: 36px 0 8px; }
-h2 .ml { font-size: 0.95rem; font-weight: 600; color: var(--muted); margin-left: 6px; }
+h2 .t-ml { font-size: 0.95rem; font-weight: 600; color: var(--muted); margin-left: 6px; }
 
 .mock {
   display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px 24px; margin-top: 20px;
@@ -106,7 +112,11 @@ h3 { font-size: 1rem; color: var(--muted); margin: 24px 0 8px; }
 table { width: 100%; border-collapse: collapse; margin-top: 12px; }
 th, td { text-align: left; vertical-align: top; padding: 8px 12px 8px 0; border-top: 1px solid var(--line); }
 thead th { border-top: none; color: var(--muted); font-size: 0.85rem; }
-td a { display: inline-block; }
+/* Long Malayalam words break instead of making the page wider than a phone. */
+th, td { overflow-wrap: anywhere; }
+.topics { table-layout: fixed; }
+.topics th:nth-child(1) { width: 38%; }
+.topics th:nth-child(2) { width: 5.4em; }
 td:nth-child(2) { font-variant-numeric: tabular-nums; }
 
 
@@ -127,12 +137,18 @@ footer { margin-top: 40px; padding-top: 12px; border-top: 1px solid var(--line);
 .award[open] { padding-bottom: 16px; }
 .award summary { padding: 12px 0; }
 .award h3 { display: inline-block; vertical-align: top; width: calc(100% - 1.5em); color: var(--text); font-size: 1.05rem; margin: 0; }
-.award h3 .ml { display: block; font-size: 0.95rem; font-weight: 600; color: var(--muted); }
+.award h3 .t-ml { display: block; font-size: 0.95rem; font-weight: 600; color: var(--muted); }
 .award table { table-layout: fixed; }
 .award th { width: 34%; font-weight: 600; }
 .award th .muted { font-weight: 400; }
 .award th, .award td { overflow-wrap: anywhere; }
 h2[id] { scroll-margin-top: 12px; }
+.line { display: block; }
+.note { color: var(--muted); font-size: 0.9rem; }
+
+/* Language: both, unless one is chosen. Last, so that nothing above shows the hidden one again. */
+:root[data-lang="ml"] :is(h1, h2, .award h3) .t-ml { font-size: inherit; font-weight: inherit; color: inherit; margin: 0; }
+:root[data-lang="ml"] :is(.t-en, .not-ml), :root[data-lang="en"] .t-ml, :root:not([data-lang="ml"]) .only-ml { display: none; }
 </style>
     <!-- Google Tag Manager (GTM-NH3LJZW7). Google Analytics is set up inside the GTM container. -->
     <script>
@@ -169,270 +185,301 @@ h2[id] { scroll-margin-top: 12px; }
     <div class="page">
       <header class="top">
         <a class="brand" href="/psc/">Utharam <span>Kerala PSC</span></a>
-        <a href="/psc/#exam/junior-assistant">Practise by subject</a>
+        <div class="controls">
+          <div class="seg" role="group" aria-label="Language" data-key="psc.lang"><button type="button" value="both">Both</button><button type="button" value="ml">മലയാളം</button><button type="button" value="en">English</button></div>
+          <div class="seg" role="group" aria-label="Theme" data-key="psc.theme"><button type="button" value="auto" title="Follow system setting" aria-label="Follow system setting">Auto</button><button type="button" value="light" title="Light theme" aria-label="Light theme">☀</button><button type="button" value="dark" title="Dark theme" aria-label="Dark theme">☾</button></div>
+        </div>
+        <a href="/psc/#exam/junior-assistant"><span class="not-ml">Practise by subject</span><span class="ml only-ml" lang="ml">വിഷയം തിരിച്ച് പഠിക്കുക</span></a>
       </header>
+      <script>
+        (function () {
+          var groups = document.querySelectorAll(".seg"), first = { "psc.lang": "both", "psc.theme": "auto" };
+          function show() {
+            groups.forEach(function (g) {
+              var key = g.dataset.key, now = first[key];
+              try { now = JSON.parse(localStorage.getItem(key)) || now; } catch (e) {}
+              set(g, now);
+            });
+          }
+          function set(g, now) {
+            var name = g.dataset.key === "psc.lang" ? "data-lang" : "data-theme", root = document.documentElement;
+            if (now === first[g.dataset.key]) root.removeAttribute(name); else root.setAttribute(name, now);
+            g.querySelectorAll("button").forEach(function (b) { b.className = b.value === now ? "on" : ""; b.setAttribute("aria-pressed", b.value === now); });
+          }
+          groups.forEach(function (g) {
+            g.addEventListener("click", function (e) {
+              var b = e.target.closest("button");
+              if (!b) return;
+              try { localStorage.setItem(g.dataset.key, JSON.stringify(b.value)); } catch (e) {}
+              set(g, b.value);
+            });
+          });
+          show();
+          addEventListener("pageshow", show); // back from the app, where the choice may have changed
+        })();
+      </script>
       <main>
-        <h1>Kerala PSC Junior Assistant Previous Question Papers<span class="ml" lang="ml">കേരള പി.എസ്.സി ജൂനിയർ അസിസ്റ്റന്റ് മുൻവർഷ ചോദ്യപേപ്പറുകൾ</span></h1>
-        <p>Junior Assistant and Assistant Grade II papers set by Kerala PSC, with the official answers and an explanation for each question.</p>
-        <p class="ml" lang="ml">ജൂനിയർ അസിസ്റ്റന്റ്, അസിസ്റ്റന്റ് ഗ്രേഡ് II പരീക്ഷകളുടെ ചോദ്യപേപ്പറുകൾ, ഉത്തരങ്ങളും വിശദീകരണങ്ങളും സഹിതം.</p>
-        <p class="muted">12 papers · 1,200 questions (27 cancelled by PSC)</p>
+        <h1><span class="t-en">Kerala PSC Junior Assistant Previous Question Papers</span> <span class="ml t-ml" lang="ml">കേരള പി.എസ്.സി ജൂനിയർ അസിസ്റ്റന്റ് മുൻവർഷ ചോദ്യപേപ്പറുകൾ</span></h1>
+        <p class="t-en">Junior Assistant and Assistant Grade II papers set by Kerala PSC, with the official answers and an explanation for each question.</p>
+        <p class="ml t-ml" lang="ml">ജൂനിയർ അസിസ്റ്റന്റ്, അസിസ്റ്റന്റ് ഗ്രേഡ് II പരീക്ഷകളുടെ ചോദ്യപേപ്പറുകൾ, ഉത്തരങ്ങളും വിശദീകരണങ്ങളും സഹിതം.</p>
+        <p class="muted"><span class="not-ml">12 papers · 1,200 questions (27 cancelled by PSC)</span><span class="ml only-ml" lang="ml">12 ചോദ്യപേപ്പർ · 1,200 ചോദ്യങ്ങൾ (27 എണ്ണം പി.എസ്.സി. റദ്ദാക്കി)</span></p>
 
         <section class="mock">
           <div>
-            <h2>Junior Assistant mock test</h2>
-            <p>100 marks · 90 minutes · ⅓ mark lost for each wrong answer</p>
-            <p class="muted">Questions from these papers, in this exam's usual subject mix. Free, no sign-up.</p>
+            <h2><span class="not-ml">Junior Assistant mock test</span><span class="ml only-ml" lang="ml">ജൂനിയർ അസിസ്റ്റന്റ്: മാതൃകാ പരീക്ഷ</span></h2>
+            <p><span class="not-ml">100 marks · 90 minutes · ⅓ mark lost for each wrong answer</span><span class="ml only-ml" lang="ml">100 മാർക്ക് · 90 മിനിറ്റ് · ഓരോ തെറ്റുത്തരത്തിനും ⅓ മാർക്ക് കുറയും</span></p>
+            <p class="muted"><span class="not-ml">Questions from these papers, in this exam's usual subject mix. Free, no sign-up.</span><span class="ml only-ml" lang="ml">ഈ ചോദ്യപേപ്പറുകളിൽനിന്നുള്ള ചോദ്യങ്ങൾ, ഈ പരീക്ഷയിലെ പതിവ് വിഷയക്രമത്തിൽ. സൗജന്യം.</span></p>
           </div>
-          <a class="button" href="/psc/#mock/junior-assistant">Start mock test</a>
+          <a class="button" href="/psc/#mock/junior-assistant"><span class="not-ml">Start mock test</span><span class="ml only-ml" lang="ml">പരീക്ഷ തുടങ്ങുക</span></a>
         </section>
 
         <nav class="jump" aria-label="On this page">
-          <a href="#papers">Papers</a> <a href="#topics">Topics</a> <a href="#samples">Sample questions</a>
+          <a href="#papers"><span class="not-ml">Papers</span><span class="ml only-ml" lang="ml">ചോദ്യപേപ്പറുകൾ</span></a> <a href="#topics"><span class="not-ml">Topics</span><span class="ml only-ml" lang="ml">വിഷയങ്ങൾ</span></a> <a href="#samples"><span class="not-ml">Sample questions</span><span class="ml only-ml" lang="ml">മാതൃകാ ചോദ്യങ്ങൾ</span></a>
         </nav>
 
-        <h2 id="papers">Question papers <span class="ml" lang="ml">ചോദ്യപേപ്പറുകൾ</span></h2>
+        <h2 id="papers"><span class="t-en">Question papers</span> <span class="ml t-ml" lang="ml">ചോദ്യപേപ്പറുകൾ</span></h2>
 
         <h3>2026</h3>
         <ul class="papers">
           <li>
             <a class="paper" href="/psc/#paper/102-2026-M">Junior Assistant / Assistant Gr II / LD Clerk / Supervisor (Personnel)</a>
-            <div class="muted">5 December 2026 · 102/2026-M · 90 minutes</div>
-            <div class="links"><a href="https://www.keralapsc.gov.in/sites/default/files/2026-12/102-2026-M_A.pdf">PSC question paper</a> · <a href="https://www.keralapsc.gov.in/sites/default/files/2026-12/102-26%20AK%20M.pdf">PSC provisional key</a></div>
+            <div class="muted">5 December 2026 · 102/2026-M · 90 <span class="not-ml">minutes</span><span class="ml only-ml" lang="ml">മിനിറ്റ്</span></div>
+            <div class="links"><a href="https://www.keralapsc.gov.in/sites/default/files/2026-12/102-2026-M_A.pdf"><span class="not-ml">PSC question paper</span><span class="ml only-ml" lang="ml">പി.എസ്.സി. ചോദ്യപേപ്പർ</span></a> · <a href="https://www.keralapsc.gov.in/sites/default/files/2026-12/102-26%20AK%20M.pdf"><span class="not-ml">PSC provisional key</span><span class="ml only-ml" lang="ml">പി.എസ്.സി. താൽക്കാലിക ഉത്തരസൂചിക</span></a></div>
           </li>
           <li>
             <a class="paper" href="/psc/#paper/101-2026-M">Junior Assistant (Kerala State Backward Classes Development Corporation)</a>
-            <div class="muted">1 December 2026 · 101/2026-M · 90 minutes</div>
-            <div class="links"><a href="https://www.keralapsc.gov.in/sites/default/files/2026-12/101-2026-M_A.pdf">PSC question paper</a> · <a href="https://www.keralapsc.gov.in/sites/default/files/2026-12/AnswerKeys-M_0.pdf">PSC provisional key</a></div>
+            <div class="muted">1 December 2026 · 101/2026-M · 90 <span class="not-ml">minutes</span><span class="ml only-ml" lang="ml">മിനിറ്റ്</span></div>
+            <div class="links"><a href="https://www.keralapsc.gov.in/sites/default/files/2026-12/101-2026-M_A.pdf"><span class="not-ml">PSC question paper</span><span class="ml only-ml" lang="ml">പി.എസ്.സി. ചോദ്യപേപ്പർ</span></a> · <a href="https://www.keralapsc.gov.in/sites/default/files/2026-12/AnswerKeys-M_0.pdf"><span class="not-ml">PSC provisional key</span><span class="ml only-ml" lang="ml">പി.എസ്.സി. താൽക്കാലിക ഉത്തരസൂചിക</span></a></div>
           </li>
           <li>
             <a class="paper" href="/psc/#paper/082-2026-M">Junior Project Assistant</a>
-            <div class="muted">9 September 2026 · 082/2026-M · 90 minutes</div>
-            <div class="links"><a href="https://www.keralapsc.gov.in/sites/default/files/2026-09/82-26-M%20%28A%29_1.pdf">PSC question paper</a> · <a href="https://www.keralapsc.gov.in/sites/default/files/2026-09/finalkey-82-26-m.pdf">PSC answer key</a></div>
+            <div class="muted">9 September 2026 · 082/2026-M · 90 <span class="not-ml">minutes</span><span class="ml only-ml" lang="ml">മിനിറ്റ്</span></div>
+            <div class="links"><a href="https://www.keralapsc.gov.in/sites/default/files/2026-09/82-26-M%20%28A%29_1.pdf"><span class="not-ml">PSC question paper</span><span class="ml only-ml" lang="ml">പി.എസ്.സി. ചോദ്യപേപ്പർ</span></a> · <a href="https://www.keralapsc.gov.in/sites/default/files/2026-09/finalkey-82-26-m.pdf"><span class="not-ml">PSC answer key</span><span class="ml only-ml" lang="ml">പി.എസ്.സി. ഉത്തരസൂചിക</span></a></div>
           </li>
           <li>
             <a class="paper" href="/psc/#paper/126-2026-OL-M">Traffic Superintendent / Junior Assistant</a>
-            <div class="muted">7 July 2026 · 126/2026-OL-M · 90 minutes</div>
-            <div class="links"><a href="https://www.keralapsc.gov.in/sites/default/files/2026-07/126-2026%20M.pdf">PSC question paper</a> · <a href="https://www.keralapsc.gov.in/sites/default/files/2026-07/126-2026%20M.pdf">PSC answer key</a></div>
+            <div class="muted">7 July 2026 · 126/2026-OL-M · 90 <span class="not-ml">minutes</span><span class="ml only-ml" lang="ml">മിനിറ്റ്</span></div>
+            <div class="links"><a href="https://www.keralapsc.gov.in/sites/default/files/2026-07/126-2026%20M.pdf"><span class="not-ml">PSC question paper</span><span class="ml only-ml" lang="ml">പി.എസ്.സി. ചോദ്യപേപ്പർ</span></a> · <a href="https://www.keralapsc.gov.in/sites/default/files/2026-07/126-2026%20M.pdf"><span class="not-ml">PSC answer key</span><span class="ml only-ml" lang="ml">പി.എസ്.സി. ഉത്തരസൂചിക</span></a></div>
           </li>
         </ul>
         <h3>2025</h3>
         <ul class="papers">
           <li>
             <a class="paper" href="/psc/#paper/119-2025-M">Assistant Grade II / Junior Assistant</a>
-            <div class="muted">24 September 2025 · 119/2025-M · 90 minutes</div>
-            <div class="links"><a href="https://www.keralapsc.gov.in/sites/default/files/2025-09/119-2025-M-A_0.pdf">PSC question paper</a> · <a href="https://www.keralapsc.gov.in/sites/default/files/2025-10/finalkey-malayalam-25.pdf">PSC answer key</a></div>
+            <div class="muted">24 September 2025 · 119/2025-M · 90 <span class="not-ml">minutes</span><span class="ml only-ml" lang="ml">മിനിറ്റ്</span></div>
+            <div class="links"><a href="https://www.keralapsc.gov.in/sites/default/files/2025-09/119-2025-M-A_0.pdf"><span class="not-ml">PSC question paper</span><span class="ml only-ml" lang="ml">പി.എസ്.സി. ചോദ്യപേപ്പർ</span></a> · <a href="https://www.keralapsc.gov.in/sites/default/files/2025-10/finalkey-malayalam-25.pdf"><span class="not-ml">PSC answer key</span><span class="ml only-ml" lang="ml">പി.എസ്.സി. ഉത്തരസൂചിക</span></a></div>
           </li>
         </ul>
         <h3>2024</h3>
         <ul class="papers">
           <li>
             <a class="paper" href="/psc/#paper/114-2024-M">Assistant Gr II / Data Entry Operator (Kerala State Housing Board)</a>
-            <div class="muted">24 August 2024 · 114/2024-M · 90 minutes</div>
-            <div class="links"><a href="https://www.keralapsc.gov.in/sites/default/files/2024-08/114-2024-M-A.pdf">PSC question paper</a> · <a href="https://www.keralapsc.gov.in/sites/default/files/2024-09/114-24m.pdf">PSC answer key</a></div>
+            <div class="muted">24 August 2024 · 114/2024-M · 90 <span class="not-ml">minutes</span><span class="ml only-ml" lang="ml">മിനിറ്റ്</span></div>
+            <div class="links"><a href="https://www.keralapsc.gov.in/sites/default/files/2024-08/114-2024-M-A.pdf"><span class="not-ml">PSC question paper</span><span class="ml only-ml" lang="ml">പി.എസ്.സി. ചോദ്യപേപ്പർ</span></a> · <a href="https://www.keralapsc.gov.in/sites/default/files/2024-09/114-24m.pdf"><span class="not-ml">PSC answer key</span><span class="ml only-ml" lang="ml">പി.എസ്.സി. ഉത്തരസൂചിക</span></a></div>
           </li>
           <li>
             <a class="paper" href="/psc/#paper/041-2024-M">Junior Assistant, LD Clerk, Senior Superintendent</a>
-            <div class="muted">18 April 2024 · 041/2024-M · 90 minutes</div>
-            <div class="links"><a href="https://www.keralapsc.gov.in/sites/default/files/2024-04/41-24M%20%28A%29.pdf">PSC question paper</a> · <a href="https://www.keralapsc.gov.in/sites/default/files/2024-05/041_2024m_slxs.pdf">PSC answer key</a></div>
+            <div class="muted">18 April 2024 · 041/2024-M · 90 <span class="not-ml">minutes</span><span class="ml only-ml" lang="ml">മിനിറ്റ്</span></div>
+            <div class="links"><a href="https://www.keralapsc.gov.in/sites/default/files/2024-04/41-24M%20%28A%29.pdf"><span class="not-ml">PSC question paper</span><span class="ml only-ml" lang="ml">പി.എസ്.സി. ചോദ്യപേപ്പർ</span></a> · <a href="https://www.keralapsc.gov.in/sites/default/files/2024-05/041_2024m_slxs.pdf"><span class="not-ml">PSC answer key</span><span class="ml only-ml" lang="ml">പി.എസ്.സി. ഉത്തരസൂചിക</span></a></div>
           </li>
         </ul>
         <h3>2023</h3>
         <ul class="papers">
           <li>
             <a class="paper" href="/psc/#paper/076-2023-M">Assistant Gr II / LD Clerk / Junior Employment Officer / Junior Assistant etc (Degree Level Main Exam 2022)</a>
-            <div class="muted">17 June 2023 · 076/2023-M · 90 minutes</div>
-            <div class="links"><a href="https://www.keralapsc.gov.in/sites/default/files/2023-06/qp__assistant_dlme__malayalam.pdf">PSC question paper</a> · <a href="https://www.keralapsc.gov.in/sites/default/files/2023-08/076_2023_mslsx.pdf">PSC answer key</a></div>
+            <div class="muted">17 June 2023 · 076/2023-M · 90 <span class="not-ml">minutes</span><span class="ml only-ml" lang="ml">മിനിറ്റ്</span></div>
+            <div class="links"><a href="https://www.keralapsc.gov.in/sites/default/files/2023-06/qp__assistant_dlme__malayalam.pdf"><span class="not-ml">PSC question paper</span><span class="ml only-ml" lang="ml">പി.എസ്.സി. ചോദ്യപേപ്പർ</span></a> · <a href="https://www.keralapsc.gov.in/sites/default/files/2023-08/076_2023_mslsx.pdf"><span class="not-ml">PSC answer key</span><span class="ml only-ml" lang="ml">പി.എസ്.സി. ഉത്തരസൂചിക</span></a></div>
           </li>
           <li>
             <a class="paper" href="/psc/#paper/060-2023-M">Junior Assistant / Cashier / Assistant Gr II / Junior Clerk etc (Degree Level Main Exam 2022)</a>
-            <div class="muted">6 June 2023 · 060/2023-M · 90 minutes</div>
-            <div class="links"><a href="https://www.keralapsc.gov.in/sites/default/files/2023-06/qp-60-23-malayalam.pdf">PSC question paper</a> · <a href="https://www.keralapsc.gov.in/sites/default/files/2023-08/fky-060-2023-m.pdf">PSC answer key</a></div>
+            <div class="muted">6 June 2023 · 060/2023-M · 90 <span class="not-ml">minutes</span><span class="ml only-ml" lang="ml">മിനിറ്റ്</span></div>
+            <div class="links"><a href="https://www.keralapsc.gov.in/sites/default/files/2023-06/qp-60-23-malayalam.pdf"><span class="not-ml">PSC question paper</span><span class="ml only-ml" lang="ml">പി.എസ്.സി. ചോദ്യപേപ്പർ</span></a> · <a href="https://www.keralapsc.gov.in/sites/default/files/2023-08/fky-060-2023-m.pdf"><span class="not-ml">PSC answer key</span><span class="ml only-ml" lang="ml">പി.എസ്.സി. ഉത്തരസൂചിക</span></a></div>
           </li>
           <li>
             <a class="paper" href="/psc/#paper/034-2023-M">Junior Assistant / Clerk / LD Clerk (SSLC Level Main Exam 2022)</a>
-            <div class="muted">6 May 2023 · 034/2023-M · 90 minutes</div>
-            <div class="links"><a href="https://www.keralapsc.gov.in/sites/default/files/2023-05/034_2023_m_a.pdf">PSC question paper</a> · <a href="https://www.keralapsc.gov.in/sites/default/files/2023-07/fky-034-2023_m.pdf">PSC answer key</a></div>
+            <div class="muted">6 May 2023 · 034/2023-M · 90 <span class="not-ml">minutes</span><span class="ml only-ml" lang="ml">മിനിറ്റ്</span></div>
+            <div class="links"><a href="https://www.keralapsc.gov.in/sites/default/files/2023-05/034_2023_m_a.pdf"><span class="not-ml">PSC question paper</span><span class="ml only-ml" lang="ml">പി.എസ്.സി. ചോദ്യപേപ്പർ</span></a> · <a href="https://www.keralapsc.gov.in/sites/default/files/2023-07/fky-034-2023_m.pdf"><span class="not-ml">PSC answer key</span><span class="ml only-ml" lang="ml">പി.എസ്.സി. ഉത്തരസൂചിക</span></a></div>
           </li>
         </ul>
         <h3>2022</h3>
         <ul class="papers">
           <li>
             <a class="paper" href="/psc/#paper/061-2022-M">Junior Assistant / Assistant Gr II / EDP Assistant (KSBCDC, ODEPC etc)</a>
-            <div class="muted">31 May 2022 · 061/2022-M · 90 minutes</div>
-            <div class="links"><a href="https://www.keralapsc.gov.in/sites/default/files/2022-05/qp_4.pdf">PSC question paper</a> · <a href="https://www.keralapsc.gov.in/sites/default/files/2022-06/061_2022_m.pdf">PSC answer key</a></div>
+            <div class="muted">31 May 2022 · 061/2022-M · 90 <span class="not-ml">minutes</span><span class="ml only-ml" lang="ml">മിനിറ്റ്</span></div>
+            <div class="links"><a href="https://www.keralapsc.gov.in/sites/default/files/2022-05/qp_4.pdf"><span class="not-ml">PSC question paper</span><span class="ml only-ml" lang="ml">പി.എസ്.സി. ചോദ്യപേപ്പർ</span></a> · <a href="https://www.keralapsc.gov.in/sites/default/files/2022-06/061_2022_m.pdf"><span class="not-ml">PSC answer key</span><span class="ml only-ml" lang="ml">പി.എസ്.സി. ഉത്തരസൂചിക</span></a></div>
           </li>
         </ul>
         <h3>2021</h3>
         <ul class="papers">
           <li>
             <a class="paper" href="/psc/#paper/110-2021-M">Assistant Gr II / Sergeant (Kerala State Cashew Development Corporation etc)</a>
-            <div class="muted">11 November 2021 · 110/2021-M · 75 minutes</div>
-            <div class="links"><a href="https://www.keralapsc.gov.in/sites/default/files/2021-11/malayalam.pdf">PSC question paper</a> · <a href="https://www.keralapsc.gov.in/sites/default/files/2021-12/110_2021_m.pdf">PSC answer key</a></div>
+            <div class="muted">11 November 2021 · 110/2021-M · 75 <span class="not-ml">minutes</span><span class="ml only-ml" lang="ml">മിനിറ്റ്</span></div>
+            <div class="links"><a href="https://www.keralapsc.gov.in/sites/default/files/2021-11/malayalam.pdf"><span class="not-ml">PSC question paper</span><span class="ml only-ml" lang="ml">പി.എസ്.സി. ചോദ്യപേപ്പർ</span></a> · <a href="https://www.keralapsc.gov.in/sites/default/files/2021-12/110_2021_m.pdf"><span class="not-ml">PSC answer key</span><span class="ml only-ml" lang="ml">പി.എസ്.സി. ഉത്തരസൂചിക</span></a></div>
           </li>
         </ul>
 
-        <h2 id="topics">What is asked most <span class="ml" lang="ml">കൂടുതൽ ചോദിക്കുന്ന വിഷയങ്ങൾ</span></h2>
-        <p class="muted">Marks in a typical paper, counted from the 12 papers above. Tap a subject or topic to practise it.</p>
-        <table>
-          <thead><tr><th scope="col">Subject</th><th scope="col">Marks</th><th scope="col">Common topics</th></tr></thead>
+        <h2 id="topics"><span class="t-en">What is asked most</span> <span class="ml t-ml" lang="ml">കൂടുതൽ ചോദിക്കുന്ന വിഷയങ്ങൾ</span></h2>
+        <p class="muted"><span class="not-ml">Marks in a typical paper, counted from the 12 papers above. Tap a subject or topic to practise it.</span><span class="ml only-ml" lang="ml">ഒരു ചോദ്യപേപ്പറിൽ സാധാരണ വരുന്ന മാർക്ക്, മുകളിലെ 12 ചോദ്യപേപ്പറുകളിൽനിന്ന് കണക്കാക്കിയത്. പരിശീലിക്കാൻ വിഷയത്തിൽ തൊടുക.</span></p>
+        <table class="topics">
+          <thead><tr><th scope="col"><span class="not-ml">Subject</span><span class="ml only-ml" lang="ml">വിഷയം</span></th><th scope="col"><span class="not-ml">Marks</span><span class="ml only-ml" lang="ml">മാർക്ക്</span></th><th scope="col"><span class="not-ml">Common topics</span><span class="ml only-ml" lang="ml">പ്രധാന ഭാഗങ്ങൾ</span></th></tr></thead>
           <tbody>
-            <tr><th scope="row"><a href="/psc/#topic/junior-assistant/Computer">Computer</a></th><td>13</td><td><a href="/psc/#topic/junior-assistant/Computer/Programming">Programming</a>, <a href="/psc/#topic/junior-assistant/Computer/Spreadsheets">Spreadsheets</a>, <a href="/psc/#topic/junior-assistant/Computer/Databases">Databases</a></td></tr>
-            <tr><th scope="row"><a href="/psc/#topic/junior-assistant/English">English</a></th><td>10</td><td><a href="/psc/#topic/junior-assistant/English/Subject%E2%80%93Verb%20Agreement">Subject–Verb Agreement</a>, <a href="/psc/#topic/junior-assistant/English/Prepositions">Prepositions</a>, <a href="/psc/#topic/junior-assistant/English/One-Word%20Substitutes">One-Word Substitutes</a></td></tr>
-            <tr><th scope="row"><a href="/psc/#topic/junior-assistant/Malayalam">Malayalam</a></th><td>10</td><td><a href="/psc/#topic/junior-assistant/Malayalam/Synonyms%20%26%20Meanings">Synonyms &amp; Meanings</a>, <a href="/psc/#topic/junior-assistant/Malayalam/Sandhi%20%26%20Splitting%20Words">Sandhi &amp; Splitting Words</a>, <a href="/psc/#topic/junior-assistant/Malayalam/Idioms%20%26%20Proverbs">Idioms &amp; Proverbs</a></td></tr>
-            <tr><th scope="row"><a href="/psc/#topic/junior-assistant/Indian%20Constitution">Indian Constitution</a></th><td>8</td><td><a href="/psc/#topic/junior-assistant/Indian%20Constitution/Fundamental%20Rights%20%26%20Writs">Fundamental Rights &amp; Writs</a>, <a href="/psc/#topic/junior-assistant/Indian%20Constitution/Elections%20%26%20Constitutional%20Bodies">Elections &amp; Constitutional Bodies</a>, <a href="/psc/#topic/junior-assistant/Indian%20Constitution/Amendments">Amendments</a></td></tr>
-            <tr><th scope="row"><a href="/psc/#topic/junior-assistant/History">History</a></th><td>7</td><td><a href="/psc/#topic/junior-assistant/History/Revolutions%20of%20the%20World">Revolutions of the World</a>, <a href="/psc/#topic/junior-assistant/History/Kerala%3A%20Social%20Reform%20%26%20Renaissance">Kerala: Social Reform &amp; Renaissance</a>, <a href="/psc/#topic/junior-assistant/History/India%20after%20Independence">India after Independence</a></td></tr>
-            <tr><th scope="row"><a href="/psc/#topic/junior-assistant/Economy">Economy</a></th><td>7</td><td><a href="/psc/#topic/junior-assistant/Economy/Taxes%2C%20GST%20%26%20Budget">Taxes, GST &amp; Budget</a>, <a href="/psc/#topic/junior-assistant/Economy/Agriculture%20%26%20Green%20Revolution">Agriculture &amp; Green Revolution</a>, <a href="/psc/#topic/junior-assistant/Economy/Banking%20%26%20Financial%20Institutions">Banking &amp; Financial Institutions</a></td></tr>
-            <tr><th scope="row"><a href="/psc/#topic/junior-assistant/Biology%20%26%20Public%20Health">Biology &amp; Public Health</a></th><td>6</td><td><a href="/psc/#topic/junior-assistant/Biology%20%26%20Public%20Health/Diseases">Diseases</a>, <a href="/psc/#topic/junior-assistant/Biology%20%26%20Public%20Health/Human%20Body">Human Body</a>, <a href="/psc/#topic/junior-assistant/Biology%20%26%20Public%20Health/Vitamins%2C%20Minerals%20%26%20Nutrition">Vitamins, Minerals &amp; Nutrition</a></td></tr>
-            <tr><th scope="row"><a href="/psc/#topic/junior-assistant/Arithmetic">Arithmetic</a></th><td>6</td><td><a href="/psc/#topic/junior-assistant/Arithmetic/Time%20%26%20Work">Time &amp; Work</a>, <a href="/psc/#topic/junior-assistant/Arithmetic/Profit%2C%20Loss%20%26%20Discount">Profit, Loss &amp; Discount</a>, <a href="/psc/#topic/junior-assistant/Arithmetic/Percentage">Percentage</a></td></tr>
-            <tr><th scope="row"><a href="/psc/#topic/junior-assistant/Geography">Geography</a></th><td>5</td><td><a href="/psc/#topic/junior-assistant/Geography/Earth%20%26%20its%20Structure">Earth &amp; its Structure</a>, <a href="/psc/#topic/junior-assistant/Geography/Mountains%2C%20Plains%20%26%20Borders">Mountains, Plains &amp; Borders</a>, <a href="/psc/#topic/junior-assistant/Geography/Atmosphere%2C%20Winds%20%26%20Climate">Atmosphere, Winds &amp; Climate</a></td></tr>
-            <tr><th scope="row"><a href="/psc/#topic/junior-assistant/Kerala%3A%20Governance%20%26%20Welfare">Kerala: Governance &amp; Welfare</a></th><td>5</td><td><a href="/psc/#topic/junior-assistant/Kerala%3A%20Governance%20%26%20Welfare/Welfare%20Schemes%20%26%20Social%20Security">Welfare Schemes &amp; Social Security</a>, <a href="/psc/#topic/junior-assistant/Kerala%3A%20Governance%20%26%20Welfare/Civil%20Service%20%26%20Government">Civil Service &amp; Government</a>, <a href="/psc/#topic/junior-assistant/Kerala%3A%20Governance%20%26%20Welfare/Disaster%20Management">Disaster Management</a></td></tr>
-            <tr><th scope="row"><a href="/psc/#topic/junior-assistant/Current%20Affairs">Current Affairs</a></th><td>5</td><td><a href="/psc/#topic/junior-assistant/Current%20Affairs/Nobel%20Prize">Nobel Prize</a>, <a href="/psc/#topic/junior-assistant/Current%20Affairs/Kerala">Kerala</a>, <a href="/psc/#topic/junior-assistant/Current%20Affairs/Economy%2C%20Schemes%20%26%20Reports">Economy, Schemes &amp; Reports</a></td></tr>
-            <tr><th scope="row"><a href="/psc/#topic/junior-assistant/Arts%2C%20Sports%2C%20Literature%20%26%20Culture">Arts, Sports, Literature &amp; Culture</a></th><td>4</td><td><a href="/psc/#topic/junior-assistant/Arts%2C%20Sports%2C%20Literature%20%26%20Culture/Art%20Forms">Art Forms</a>, <a href="/psc/#topic/junior-assistant/Arts%2C%20Sports%2C%20Literature%20%26%20Culture/Novels%20%26%20Stories">Novels &amp; Stories</a>, <a href="/psc/#topic/junior-assistant/Arts%2C%20Sports%2C%20Literature%20%26%20Culture/Other%20Games%20%26%20Events">Other Games &amp; Events</a></td></tr>
-            <tr><th scope="row"><a href="/psc/#topic/junior-assistant/Important%20Laws">Important Laws</a></th><td>4</td><td><a href="/psc/#topic/junior-assistant/Important%20Laws/Right%20to%20Information">Right to Information</a>, <a href="/psc/#topic/junior-assistant/Important%20Laws/Women's%20Protection">Women's Protection</a>, <a href="/psc/#topic/junior-assistant/Important%20Laws/Anti-Corruption%20%26%20Service%20Rights">Anti-Corruption &amp; Service Rights</a></td></tr>
-            <tr><th scope="row"><a href="/psc/#topic/junior-assistant/Mental%20Ability">Mental Ability</a></th><td>4</td><td><a href="/psc/#topic/junior-assistant/Mental%20Ability/Clock">Clock</a>, <a href="/psc/#topic/junior-assistant/Mental%20Ability/Coding%20%26%20Decoding">Coding &amp; Decoding</a>, <a href="/psc/#topic/junior-assistant/Mental%20Ability/Odd%20One%20Out">Odd One Out</a></td></tr>
-            <tr><th scope="row"><a href="/psc/#topic/junior-assistant/Physics">Physics</a></th><td>3</td><td><a href="/psc/#topic/junior-assistant/Physics/Light">Light</a>, <a href="/psc/#topic/junior-assistant/Physics/Atoms%20%26%20Modern%20Physics">Atoms &amp; Modern Physics</a>, <a href="/psc/#topic/junior-assistant/Physics/Motion">Motion</a></td></tr>
-            <tr><th scope="row"><a href="/psc/#topic/junior-assistant/Chemistry">Chemistry</a></th><td>3</td><td><a href="/psc/#topic/junior-assistant/Chemistry/Reactions%20%26%20Solutions">Reactions &amp; Solutions</a>, <a href="/psc/#topic/junior-assistant/Chemistry/States%20of%20Matter%20%26%20Gas%20Laws">States of Matter &amp; Gas Laws</a>, <a href="/psc/#topic/junior-assistant/Chemistry/Everyday%20%26%20Carbon%20Chemistry">Everyday &amp; Carbon Chemistry</a></td></tr>
+            <tr><th scope="row"><a href="/psc/#topic/junior-assistant/Computer"><span class="not-ml">Computer</span><span class="ml only-ml" lang="ml">കമ്പ്യൂട്ടർ</span></a></th><td>13</td><td><a href="/psc/#topic/junior-assistant/Computer/Programming"><span class="not-ml">Programming</span><span class="ml only-ml" lang="ml">പ്രോഗ്രാമിംഗ്</span></a>, <a href="/psc/#topic/junior-assistant/Computer/Spreadsheets"><span class="not-ml">Spreadsheets</span><span class="ml only-ml" lang="ml">സ്‌പ്രെഡ്ഷീറ്റ്</span></a>, <a href="/psc/#topic/junior-assistant/Computer/Databases"><span class="not-ml">Databases</span><span class="ml only-ml" lang="ml">ഡാറ്റാബേസ്</span></a></td></tr>
+            <tr><th scope="row"><a href="/psc/#topic/junior-assistant/English"><span class="not-ml">English</span><span class="ml only-ml" lang="ml">ഇംഗ്ലീഷ്</span></a></th><td>10</td><td><a href="/psc/#topic/junior-assistant/English/Subject%E2%80%93Verb%20Agreement"><span class="not-ml">Subject–Verb Agreement</span><span class="ml only-ml" lang="ml">Subject–Verb Agreement</span></a>, <a href="/psc/#topic/junior-assistant/English/Prepositions"><span class="not-ml">Prepositions</span><span class="ml only-ml" lang="ml">Prepositions</span></a>, <a href="/psc/#topic/junior-assistant/English/One-Word%20Substitutes"><span class="not-ml">One-Word Substitutes</span><span class="ml only-ml" lang="ml">One-Word Substitutes</span></a></td></tr>
+            <tr><th scope="row"><a href="/psc/#topic/junior-assistant/Malayalam"><span class="not-ml">Malayalam</span><span class="ml only-ml" lang="ml">മലയാളം</span></a></th><td>10</td><td><a href="/psc/#topic/junior-assistant/Malayalam/Synonyms%20%26%20Meanings"><span class="not-ml">Synonyms &amp; Meanings</span><span class="ml only-ml" lang="ml">പര്യായവും അർത്ഥവും</span></a>, <a href="/psc/#topic/junior-assistant/Malayalam/Sandhi%20%26%20Splitting%20Words"><span class="not-ml">Sandhi &amp; Splitting Words</span><span class="ml only-ml" lang="ml">സന്ധിയും പിരിച്ചെഴുതലും</span></a>, <a href="/psc/#topic/junior-assistant/Malayalam/Idioms%20%26%20Proverbs"><span class="not-ml">Idioms &amp; Proverbs</span><span class="ml only-ml" lang="ml">ശൈലികളും പഴഞ്ചൊല്ലുകളും</span></a></td></tr>
+            <tr><th scope="row"><a href="/psc/#topic/junior-assistant/Indian%20Constitution"><span class="not-ml">Indian Constitution</span><span class="ml only-ml" lang="ml">ഇന്ത്യൻ ഭരണഘടന</span></a></th><td>8</td><td><a href="/psc/#topic/junior-assistant/Indian%20Constitution/Fundamental%20Rights%20%26%20Writs"><span class="not-ml">Fundamental Rights &amp; Writs</span><span class="ml only-ml" lang="ml">മൗലികാവകാശങ്ങളും റിട്ടുകളും</span></a>, <a href="/psc/#topic/junior-assistant/Indian%20Constitution/Elections%20%26%20Constitutional%20Bodies"><span class="not-ml">Elections &amp; Constitutional Bodies</span><span class="ml only-ml" lang="ml">തിരഞ്ഞെടുപ്പും ഭരണഘടനാ സ്ഥാപനങ്ങളും</span></a>, <a href="/psc/#topic/junior-assistant/Indian%20Constitution/Amendments"><span class="not-ml">Amendments</span><span class="ml only-ml" lang="ml">ഭരണഘടനാ ഭേദഗതികൾ</span></a></td></tr>
+            <tr><th scope="row"><a href="/psc/#topic/junior-assistant/History"><span class="not-ml">History</span><span class="ml only-ml" lang="ml">ചരിത്രം</span></a></th><td>7</td><td><a href="/psc/#topic/junior-assistant/History/Revolutions%20of%20the%20World"><span class="not-ml">Revolutions of the World</span><span class="ml only-ml" lang="ml">ലോകവിപ്ലവങ്ങൾ</span></a>, <a href="/psc/#topic/junior-assistant/History/Kerala%3A%20Social%20Reform%20%26%20Renaissance"><span class="not-ml">Kerala: Social Reform &amp; Renaissance</span><span class="ml only-ml" lang="ml">കേരളം: സാമൂഹിക പരിഷ്കരണവും നവോത്ഥാനവും</span></a>, <a href="/psc/#topic/junior-assistant/History/India%20after%20Independence"><span class="not-ml">India after Independence</span><span class="ml only-ml" lang="ml">സ്വാതന്ത്ര്യാനന്തര ഇന്ത്യ</span></a></td></tr>
+            <tr><th scope="row"><a href="/psc/#topic/junior-assistant/Economy"><span class="not-ml">Economy</span><span class="ml only-ml" lang="ml">ധനതത്വശാസ്ത്രം</span></a></th><td>7</td><td><a href="/psc/#topic/junior-assistant/Economy/Taxes%2C%20GST%20%26%20Budget"><span class="not-ml">Taxes, GST &amp; Budget</span><span class="ml only-ml" lang="ml">നികുതികൾ, ജി.എസ്.ടി., ബജറ്റ്</span></a>, <a href="/psc/#topic/junior-assistant/Economy/Agriculture%20%26%20Green%20Revolution"><span class="not-ml">Agriculture &amp; Green Revolution</span><span class="ml only-ml" lang="ml">കൃഷിയും ഹരിതവിപ്ലവവും</span></a>, <a href="/psc/#topic/junior-assistant/Economy/Banking%20%26%20Financial%20Institutions"><span class="not-ml">Banking &amp; Financial Institutions</span><span class="ml only-ml" lang="ml">ബാങ്കിംഗും ധനകാര്യ സ്ഥാപനങ്ങളും</span></a></td></tr>
+            <tr><th scope="row"><a href="/psc/#topic/junior-assistant/Biology%20%26%20Public%20Health"><span class="not-ml">Biology &amp; Public Health</span><span class="ml only-ml" lang="ml">ജീവശാസ്ത്രവും പൊതുജനാരോഗ്യവും</span></a></th><td>6</td><td><a href="/psc/#topic/junior-assistant/Biology%20%26%20Public%20Health/Diseases"><span class="not-ml">Diseases</span><span class="ml only-ml" lang="ml">രോഗങ്ങളും രോഗകാരികളും</span></a>, <a href="/psc/#topic/junior-assistant/Biology%20%26%20Public%20Health/Human%20Body"><span class="not-ml">Human Body</span><span class="ml only-ml" lang="ml">മനുഷ്യശരീരം</span></a>, <a href="/psc/#topic/junior-assistant/Biology%20%26%20Public%20Health/Vitamins%2C%20Minerals%20%26%20Nutrition"><span class="not-ml">Vitamins, Minerals &amp; Nutrition</span><span class="ml only-ml" lang="ml">ജീവകങ്ങൾ, ധാതുക്കൾ, പോഷണം</span></a></td></tr>
+            <tr><th scope="row"><a href="/psc/#topic/junior-assistant/Arithmetic"><span class="not-ml">Arithmetic</span><span class="ml only-ml" lang="ml">ലഘുഗണിതം</span></a></th><td>6</td><td><a href="/psc/#topic/junior-assistant/Arithmetic/Time%20%26%20Work"><span class="not-ml">Time &amp; Work</span><span class="ml only-ml" lang="ml">സമയവും പ്രവൃത്തിയും</span></a>, <a href="/psc/#topic/junior-assistant/Arithmetic/Profit%2C%20Loss%20%26%20Discount"><span class="not-ml">Profit, Loss &amp; Discount</span><span class="ml only-ml" lang="ml">ലാഭവും നഷ്ടവും</span></a>, <a href="/psc/#topic/junior-assistant/Arithmetic/Percentage"><span class="not-ml">Percentage</span><span class="ml only-ml" lang="ml">ശതമാനം</span></a></td></tr>
+            <tr><th scope="row"><a href="/psc/#topic/junior-assistant/Geography"><span class="not-ml">Geography</span><span class="ml only-ml" lang="ml">ഭൂമിശാസ്ത്രം</span></a></th><td>5</td><td><a href="/psc/#topic/junior-assistant/Geography/Earth%20%26%20its%20Structure"><span class="not-ml">Earth &amp; its Structure</span><span class="ml only-ml" lang="ml">ഭൂമിയും അതിന്റെ ഘടനയും</span></a>, <a href="/psc/#topic/junior-assistant/Geography/Mountains%2C%20Plains%20%26%20Borders"><span class="not-ml">Mountains, Plains &amp; Borders</span><span class="ml only-ml" lang="ml">പർവതങ്ങൾ, സമതലങ്ങൾ, അതിർത്തികൾ</span></a>, <a href="/psc/#topic/junior-assistant/Geography/Atmosphere%2C%20Winds%20%26%20Climate"><span class="not-ml">Atmosphere, Winds &amp; Climate</span><span class="ml only-ml" lang="ml">അന്തരീക്ഷം, കാറ്റുകൾ, കാലാവസ്ഥ</span></a></td></tr>
+            <tr><th scope="row"><a href="/psc/#topic/junior-assistant/Kerala%3A%20Governance%20%26%20Welfare"><span class="not-ml">Kerala: Governance &amp; Welfare</span><span class="ml only-ml" lang="ml">കേരളം: ഭരണവും ഭരണസംവിധാനങ്ങളും</span></a></th><td>5</td><td><a href="/psc/#topic/junior-assistant/Kerala%3A%20Governance%20%26%20Welfare/Welfare%20Schemes%20%26%20Social%20Security"><span class="not-ml">Welfare Schemes &amp; Social Security</span><span class="ml only-ml" lang="ml">ക്ഷേമപദ്ധതികളും സാമൂഹിക സുരക്ഷയും</span></a>, <a href="/psc/#topic/junior-assistant/Kerala%3A%20Governance%20%26%20Welfare/Civil%20Service%20%26%20Government"><span class="not-ml">Civil Service &amp; Government</span><span class="ml only-ml" lang="ml">സിവിൽ സർവീസും സർക്കാരും</span></a>, <a href="/psc/#topic/junior-assistant/Kerala%3A%20Governance%20%26%20Welfare/Disaster%20Management"><span class="not-ml">Disaster Management</span><span class="ml only-ml" lang="ml">ദുരന്ത നിവാരണം</span></a></td></tr>
+            <tr><th scope="row"><a href="/psc/#topic/junior-assistant/Current%20Affairs"><span class="not-ml">Current Affairs</span><span class="ml only-ml" lang="ml">ആനുകാലിക വിഷയങ്ങൾ</span></a></th><td>5</td><td><a href="/psc/#topic/junior-assistant/Current%20Affairs/Nobel%20Prize"><span class="not-ml">Nobel Prize</span><span class="ml only-ml" lang="ml">നൊബേൽ സമ്മാനം</span></a>, <a href="/psc/#topic/junior-assistant/Current%20Affairs/Kerala"><span class="not-ml">Kerala</span><span class="ml only-ml" lang="ml">കേരളം</span></a>, <a href="/psc/#topic/junior-assistant/Current%20Affairs/Economy%2C%20Schemes%20%26%20Reports"><span class="not-ml">Economy, Schemes &amp; Reports</span><span class="ml only-ml" lang="ml">സമ്പദ്‌വ്യവസ്ഥ, പദ്ധതികൾ, റിപ്പോർട്ടുകൾ</span></a></td></tr>
+            <tr><th scope="row"><a href="/psc/#topic/junior-assistant/Arts%2C%20Sports%2C%20Literature%20%26%20Culture"><span class="not-ml">Arts, Sports, Literature &amp; Culture</span><span class="ml only-ml" lang="ml">കല, കായികം, സാഹിത്യം, സംസ്കാരം</span></a></th><td>4</td><td><a href="/psc/#topic/junior-assistant/Arts%2C%20Sports%2C%20Literature%20%26%20Culture/Art%20Forms"><span class="not-ml">Art Forms</span><span class="ml only-ml" lang="ml">കലാരൂപങ്ങൾ</span></a>, <a href="/psc/#topic/junior-assistant/Arts%2C%20Sports%2C%20Literature%20%26%20Culture/Novels%20%26%20Stories"><span class="not-ml">Novels &amp; Stories</span><span class="ml only-ml" lang="ml">നോവലുകളും കഥകളും</span></a>, <a href="/psc/#topic/junior-assistant/Arts%2C%20Sports%2C%20Literature%20%26%20Culture/Other%20Games%20%26%20Events"><span class="not-ml">Other Games &amp; Events</span><span class="ml only-ml" lang="ml">മറ്റ് കളികളും ഗെയിംസുകളും</span></a></td></tr>
+            <tr><th scope="row"><a href="/psc/#topic/junior-assistant/Important%20Laws"><span class="not-ml">Important Laws</span><span class="ml only-ml" lang="ml">സുപ്രധാന നിയമങ്ങൾ</span></a></th><td>4</td><td><a href="/psc/#topic/junior-assistant/Important%20Laws/Right%20to%20Information"><span class="not-ml">Right to Information</span><span class="ml only-ml" lang="ml">വിവരാവകാശ നിയമം</span></a>, <a href="/psc/#topic/junior-assistant/Important%20Laws/Women's%20Protection"><span class="not-ml">Women's Protection</span><span class="ml only-ml" lang="ml">സ്ത്രീ സംരക്ഷണം</span></a>, <a href="/psc/#topic/junior-assistant/Important%20Laws/Anti-Corruption%20%26%20Service%20Rights"><span class="not-ml">Anti-Corruption &amp; Service Rights</span><span class="ml only-ml" lang="ml">അഴിമതി നിരോധനവും സേവനാവകാശവും</span></a></td></tr>
+            <tr><th scope="row"><a href="/psc/#topic/junior-assistant/Mental%20Ability"><span class="not-ml">Mental Ability</span><span class="ml only-ml" lang="ml">മാനസികശേഷി</span></a></th><td>4</td><td><a href="/psc/#topic/junior-assistant/Mental%20Ability/Clock"><span class="not-ml">Clock</span><span class="ml only-ml" lang="ml">ക്ലോക്കിലെ സമയവും കോണളവും</span></a>, <a href="/psc/#topic/junior-assistant/Mental%20Ability/Coding%20%26%20Decoding"><span class="not-ml">Coding &amp; Decoding</span><span class="ml only-ml" lang="ml">കോഡിംഗും ഡീകോഡിംഗും</span></a>, <a href="/psc/#topic/junior-assistant/Mental%20Ability/Odd%20One%20Out"><span class="not-ml">Odd One Out</span><span class="ml only-ml" lang="ml">ഒറ്റയാനെ കണ്ടെത്തുക</span></a></td></tr>
+            <tr><th scope="row"><a href="/psc/#topic/junior-assistant/Physics"><span class="not-ml">Physics</span><span class="ml only-ml" lang="ml">ഭൗതികശാസ്ത്രം</span></a></th><td>3</td><td><a href="/psc/#topic/junior-assistant/Physics/Light"><span class="not-ml">Light</span><span class="ml only-ml" lang="ml">പ്രകാശം</span></a>, <a href="/psc/#topic/junior-assistant/Physics/Atoms%20%26%20Modern%20Physics"><span class="not-ml">Atoms &amp; Modern Physics</span><span class="ml only-ml" lang="ml">ആറ്റവും ആധുനിക ഭൗതികശാസ്ത്രവും</span></a>, <a href="/psc/#topic/junior-assistant/Physics/Motion"><span class="not-ml">Motion</span><span class="ml only-ml" lang="ml">ചലനം</span></a></td></tr>
+            <tr><th scope="row"><a href="/psc/#topic/junior-assistant/Chemistry"><span class="not-ml">Chemistry</span><span class="ml only-ml" lang="ml">രസതന്ത്രം</span></a></th><td>3</td><td><a href="/psc/#topic/junior-assistant/Chemistry/Reactions%20%26%20Solutions"><span class="not-ml">Reactions &amp; Solutions</span><span class="ml only-ml" lang="ml">രാസപ്രവർത്തനങ്ങളും ലായനികളും</span></a>, <a href="/psc/#topic/junior-assistant/Chemistry/States%20of%20Matter%20%26%20Gas%20Laws"><span class="not-ml">States of Matter &amp; Gas Laws</span><span class="ml only-ml" lang="ml">ദ്രവ്യത്തിന്റെ അവസ്ഥകളും വാതകനിയമങ്ങളും</span></a>, <a href="/psc/#topic/junior-assistant/Chemistry/Everyday%20%26%20Carbon%20Chemistry"><span class="not-ml">Everyday &amp; Carbon Chemistry</span><span class="ml only-ml" lang="ml">നിത്യജീവിതത്തിലെ രസതന്ത്രവും കാർബണും</span></a></td></tr>
           </tbody>
         </table>
 
-        <h2 id="samples">Sample questions <span class="ml" lang="ml">മാതൃകാ ചോദ്യങ്ങൾ</span></h2>
+        <h2 id="samples"><span class="t-en">Sample questions</span> <span class="ml t-ml" lang="ml">മാതൃകാ ചോദ്യങ്ങൾ</span></h2>
         <ol class="samples">
           <li>
-            <p class="q" lang="ml">ഉഷാ മേത്തയുമായി ബന്ധപ്പെട്ടിരിക്കുന്നത്</p>
-            <p class="q" lang="en">Usha Mehta was related to</p>
+            <p class="q t-ml" lang="ml">ഉഷാ മേത്തയുമായി ബന്ധപ്പെട്ടിരിക്കുന്നത്</p>
+            <p class="q t-en" lang="en">Usha Mehta was related to</p>
             <ul class="options">
-              <li><b>A</b> <span lang="ml">ക്വിറ്റ് ഇന്ത്യ പ്രസ്ഥാനത്തിന്റെ സമയത്ത് രഹസ്യ റേഡിയോ പ്രവർത്തിപ്പിച്ചു</span> <span class="muted">Operated Secret Radio during Quit India Movement</span></li>
-              <li><b>B</b> <span lang="ml">ഭൂഗർഭ പ്രസ്ഥാനത്തിന്റെ നേതാവ്</span> <span class="muted">A leader of Underground Movement</span></li>
-              <li><b>C</b> <span lang="ml">ആസാദ് ഹിന്ദ് ഫൗജിൽ ചേർന്നു</span> <span class="muted">Joined Azad Hind Fauj</span></li>
-              <li><b>D</b> <span lang="ml">ധർസാനയിൽ ഉപ്പ് സത്യാഗ്രഹത്തിന് നേതൃത്വം നൽകി</span> <span class="muted">Led Salt Satyagraha at Dharsana</span></li>
+              <li><b>A</b> <span class="t-ml" lang="ml">ക്വിറ്റ് ഇന്ത്യ പ്രസ്ഥാനത്തിന്റെ സമയത്ത് രഹസ്യ റേഡിയോ പ്രവർത്തിപ്പിച്ചു</span> <span class="muted t-en">Operated Secret Radio during Quit India Movement</span></li>
+              <li><b>B</b> <span class="t-ml" lang="ml">ഭൂഗർഭ പ്രസ്ഥാനത്തിന്റെ നേതാവ്</span> <span class="muted t-en">A leader of Underground Movement</span></li>
+              <li><b>C</b> <span class="t-ml" lang="ml">ആസാദ് ഹിന്ദ് ഫൗജിൽ ചേർന്നു</span> <span class="muted t-en">Joined Azad Hind Fauj</span></li>
+              <li><b>D</b> <span class="t-ml" lang="ml">ധർസാനയിൽ ഉപ്പ് സത്യാഗ്രഹത്തിന് നേതൃത്വം നൽകി</span> <span class="muted t-en">Led Salt Satyagraha at Dharsana</span></li>
             </ul>
             <details>
-              <summary>Show answer</summary>
-              <p><b>Answer: A</b> <span lang="ml">ക്വിറ്റ് ഇന്ത്യ പ്രസ്ഥാനത്തിന്റെ സമയത്ത് രഹസ്യ റേഡിയോ പ്രവർത്തിപ്പിച്ചു</span> <span class="muted">Operated Secret Radio during Quit India Movement</span></p>
-              <p class="ml" lang="ml">1942-ലെ ക്വിറ്റ് ഇന്ത്യ സമരകാലത്ത് ബോംബെയിൽ നിന്ന് രഹസ്യ കോൺഗ്രസ് റേഡിയോ നടത്തിയത് ഉഷാ മേത്തയാണ്.</p>
-              <p>Usha Mehta ran the secret Congress Radio from Bombay during the Quit India Movement of 1942.</p>
-              <h4>Also remember <span class="ml" lang="ml">ഇതും ഓർക്കുക</span></h4>
+              <summary><span class="not-ml">Show answer</span><span class="ml only-ml" lang="ml">ഉത്തരം കാണുക</span></summary>
+              <p><b><span class="not-ml">Answer</span><span class="ml only-ml" lang="ml">ഉത്തരം</span>: A</b> <span class="t-ml" lang="ml">ക്വിറ്റ് ഇന്ത്യ പ്രസ്ഥാനത്തിന്റെ സമയത്ത് രഹസ്യ റേഡിയോ പ്രവർത്തിപ്പിച്ചു</span> <span class="muted t-en">Operated Secret Radio during Quit India Movement</span></p>
+              <p class="ml t-ml" lang="ml">1942-ലെ ക്വിറ്റ് ഇന്ത്യ സമരകാലത്ത് ബോംബെയിൽ നിന്ന് രഹസ്യ കോൺഗ്രസ് റേഡിയോ നടത്തിയത് ഉഷാ മേത്തയാണ്.</p>
+              <p class="t-en">Usha Mehta ran the secret Congress Radio from Bombay during the Quit India Movement of 1942.</p>
+              <h4><span class="t-en">Also remember</span> <span class="ml t-ml" lang="ml">ഇതും ഓർക്കുക</span></h4>
               <ul class="facts">
-                <li><span class="ml" lang="ml">ക്വിറ്റ് ഇന്ത്യ സമരത്തിലെ ഒളിപ്രവർത്തന നേതാക്കളിൽ ജയപ്രകാശ് നാരായൺ, അരുണ ആസഫ് അലി, റാം മനോഹർ ലോഹ്യ എന്നിവർ ഉൾപ്പെടുന്നു.</span><br />Underground leaders of the Quit India Movement included Jayaprakash Narayan, Aruna Asaf Ali and Ram Manohar Lohia.</li>
-                <li><span class="ml" lang="ml">ആസാദ് ഹിന്ദ് ഫൗജിലെ (INA) റാണി ഓഫ് ഝാൻസി റെജിമെന്റിനെ നയിച്ചത് ക്യാപ്റ്റൻ ലക്ഷ്മിയാണ്.</span><br />Captain Lakshmi led the Rani of Jhansi Regiment of the Azad Hind Fauj (INA).</li>
-                <li><span class="ml" lang="ml">1930-ൽ ധരാസനയിലെ ഉപ്പുസത്യാഗ്രഹം നയിച്ചത് സരോജിനി നായിഡുവാണ്.</span><br />Sarojini Naidu led the salt satyagraha at Dharasana in 1930.</li>
+                <li><span class="ml t-ml line" lang="ml">ക്വിറ്റ് ഇന്ത്യ സമരത്തിലെ ഒളിപ്രവർത്തന നേതാക്കളിൽ ജയപ്രകാശ് നാരായൺ, അരുണ ആസഫ് അലി, റാം മനോഹർ ലോഹ്യ എന്നിവർ ഉൾപ്പെടുന്നു.</span><span class="t-en line">Underground leaders of the Quit India Movement included Jayaprakash Narayan, Aruna Asaf Ali and Ram Manohar Lohia.</span></li>
+                <li><span class="ml t-ml line" lang="ml">ആസാദ് ഹിന്ദ് ഫൗജിലെ (INA) റാണി ഓഫ് ഝാൻസി റെജിമെന്റിനെ നയിച്ചത് ക്യാപ്റ്റൻ ലക്ഷ്മിയാണ്.</span><span class="t-en line">Captain Lakshmi led the Rani of Jhansi Regiment of the Azad Hind Fauj (INA).</span></li>
+                <li><span class="ml t-ml line" lang="ml">1930-ൽ ധരാസനയിലെ ഉപ്പുസത്യാഗ്രഹം നയിച്ചത് സരോജിനി നായിഡുവാണ്.</span><span class="t-en line">Sarojini Naidu led the salt satyagraha at Dharasana in 1930.</span></li>
               </ul>
             </details>
-            <p class="muted">Paper 060/2023-M, question 3 · <a href="/psc/#q/060-2023-M-A-003">Practise this question</a></p>
+            <p class="muted"><span class="not-ml">Paper</span><span class="ml only-ml" lang="ml">ചോദ്യപേപ്പർ</span> 060/2023-M, <span class="not-ml">question</span><span class="ml only-ml" lang="ml">ചോദ്യം</span> 3 · <a href="/psc/#q/060-2023-M-A-003"><span class="not-ml">Practise this question</span><span class="ml only-ml" lang="ml">ഈ ചോദ്യം പരിശീലിക്കുക</span></a></p>
           </li>
           <li>
-            <p class="q" lang="ml">താഴെ പറയുന്ന കേസുകളിൽ ഏത് കേസാണ് ഇന്ത്യയുടെ സുപ്രീം കോടതി അടിസ്ഥാന ഘടന സിദ്ധാന്തത്തെക്കുറിച്ച് വിധിച്ചിരിക്കുന്നത്?</p>
-            <p class="q" lang="en">Which one of the following cases Supreme Court of India ruled on Basic Structure Doctrine?</p>
+            <p class="q t-ml" lang="ml">താഴെ പറയുന്ന കേസുകളിൽ ഏത് കേസാണ് ഇന്ത്യയുടെ സുപ്രീം കോടതി അടിസ്ഥാന ഘടന സിദ്ധാന്തത്തെക്കുറിച്ച് വിധിച്ചിരിക്കുന്നത്?</p>
+            <p class="q t-en" lang="en">Which one of the following cases Supreme Court of India ruled on Basic Structure Doctrine?</p>
             <ul class="options">
-              <li><b>A</b> <span lang="ml">മിനർവ vs യൂണിയൻ ഓഫ് ഇന്ത്യ</span> <span class="muted">Minerva Vs Union of India</span></li>
-              <li><b>B</b> <span lang="ml">മേനക ഗാന്ധി vs യൂണിയൻ ഓഫ് ഇന്ത്യ 1978 ജനുവരി 25</span> <span class="muted">Maneka Gandhi vs Union of India on 25 January, 1978</span></li>
-              <li><b>C</b> <span lang="ml">എ.കെ. ഗോപാലൻ vs ദി സ്റ്റേറ്റ് ഓഫ് മദ്രാസ്</span> <span class="muted">A.K. Gopalan vs The State of Madras</span></li>
-              <li><b>D</b> <span lang="ml">കേശവാനന്ദ ഭാരതി കേസ്</span> <span class="muted">Kesavananda Bharati case</span></li>
+              <li><b>A</b> <span class="t-ml" lang="ml">മിനർവ vs യൂണിയൻ ഓഫ് ഇന്ത്യ</span> <span class="muted t-en">Minerva Vs Union of India</span></li>
+              <li><b>B</b> <span class="t-ml" lang="ml">മേനക ഗാന്ധി vs യൂണിയൻ ഓഫ് ഇന്ത്യ 1978 ജനുവരി 25</span> <span class="muted t-en">Maneka Gandhi vs Union of India on 25 January, 1978</span></li>
+              <li><b>C</b> <span class="t-ml" lang="ml">എ.കെ. ഗോപാലൻ vs ദി സ്റ്റേറ്റ് ഓഫ് മദ്രാസ്</span> <span class="muted t-en">A.K. Gopalan vs The State of Madras</span></li>
+              <li><b>D</b> <span class="t-ml" lang="ml">കേശവാനന്ദ ഭാരതി കേസ്</span> <span class="muted t-en">Kesavananda Bharati case</span></li>
             </ul>
             <details>
-              <summary>Show answer</summary>
-              <p><b>Answer: D</b> <span lang="ml">കേശവാനന്ദ ഭാരതി കേസ്</span> <span class="muted">Kesavananda Bharati case</span></p>
-              <p class="ml" lang="ml">അടിസ്ഥാന ഘടന സിദ്ധാന്തം ആവിഷ്കരിച്ചത് കേശവാനന്ദ ഭാരതി v. കേരള സംസ്ഥാനം (1973) കേസിൽ 13 അംഗ ബെഞ്ചാണ് (7:6). മിനർവ മിൽസ് (1980) കേസ് പിന്നീട് ഇത് ഉറപ്പിച്ചു.</p>
-              <p>The Basic Structure Doctrine was laid down in Kesavananda Bharati v. State of Kerala (1973) by a 13-judge bench (7:6). Minerva Mills (1980) later applied and reaffirmed it, but the doctrine originates in Kesavananda.</p>
-              <h4>Also remember <span class="ml" lang="ml">ഇതും ഓർക്കുക</span></h4>
+              <summary><span class="not-ml">Show answer</span><span class="ml only-ml" lang="ml">ഉത്തരം കാണുക</span></summary>
+              <p><b><span class="not-ml">Answer</span><span class="ml only-ml" lang="ml">ഉത്തരം</span>: D</b> <span class="t-ml" lang="ml">കേശവാനന്ദ ഭാരതി കേസ്</span> <span class="muted t-en">Kesavananda Bharati case</span></p>
+              <p class="ml t-ml" lang="ml">അടിസ്ഥാന ഘടന സിദ്ധാന്തം ആവിഷ്കരിച്ചത് കേശവാനന്ദ ഭാരതി v. കേരള സംസ്ഥാനം (1973) കേസിൽ 13 അംഗ ബെഞ്ചാണ് (7:6). മിനർവ മിൽസ് (1980) കേസ് പിന്നീട് ഇത് ഉറപ്പിച്ചു.</p>
+              <p class="t-en">The Basic Structure Doctrine was laid down in Kesavananda Bharati v. State of Kerala (1973) by a 13-judge bench (7:6). Minerva Mills (1980) later applied and reaffirmed it, but the doctrine originates in Kesavananda.</p>
+              <h4><span class="t-en">Also remember</span> <span class="ml t-ml" lang="ml">ഇതും ഓർക്കുക</span></h4>
               <ul class="facts">
-                <li><span class="ml" lang="ml">പരിമിതമായ ഭേദഗതി അധികാരവും മൗലികാവകാശ–നിർദ്ദേശക തത്വ സന്തുലനവും അടിസ്ഥാന ഘടനയുടെ ഭാഗമെന്ന് മിനർവ മിൽസ് (1980).</span><br />Minerva Mills (1980) held that limited amending power and the balance between Fundamental Rights and DPSP are part of the basic structure.</li>
-                <li><span class="ml" lang="ml">മേനക ഗാന്ധി കേസ് (1978) അനുച്ഛേദം 21-ന്റെ വ്യാപ്തി വർദ്ധിപ്പിച്ചു.</span><br />Maneka Gandhi (1978) widened Article 21 ('procedure established by law' must be fair, just and reasonable).</li>
-                <li><span class="ml" lang="ml">എ.കെ. ഗോപാലൻ കേസ് (1950) കരുതൽ തടങ്കലുമായി ബന്ധപ്പെട്ടത്; അനുച്ഛേദം 21-നെ സങ്കുചിതമായി വ്യാഖ്യാനിച്ചു.</span><br />A.K. Gopalan (1950) was a preventive-detention case that read Article 21 narrowly.</li>
+                <li><span class="ml t-ml line" lang="ml">പരിമിതമായ ഭേദഗതി അധികാരവും മൗലികാവകാശ–നിർദ്ദേശക തത്വ സന്തുലനവും അടിസ്ഥാന ഘടനയുടെ ഭാഗമെന്ന് മിനർവ മിൽസ് (1980).</span><span class="t-en line">Minerva Mills (1980) held that limited amending power and the balance between Fundamental Rights and DPSP are part of the basic structure.</span></li>
+                <li><span class="ml t-ml line" lang="ml">മേനക ഗാന്ധി കേസ് (1978) അനുച്ഛേദം 21-ന്റെ വ്യാപ്തി വർദ്ധിപ്പിച്ചു.</span><span class="t-en line">Maneka Gandhi (1978) widened Article 21 ('procedure established by law' must be fair, just and reasonable).</span></li>
+                <li><span class="ml t-ml line" lang="ml">എ.കെ. ഗോപാലൻ കേസ് (1950) കരുതൽ തടങ്കലുമായി ബന്ധപ്പെട്ടത്; അനുച്ഛേദം 21-നെ സങ്കുചിതമായി വ്യാഖ്യാനിച്ചു.</span><span class="t-en line">A.K. Gopalan (1950) was a preventive-detention case that read Article 21 narrowly.</span></li>
               </ul>
             </details>
-            <p class="muted">Paper 119/2025-M, question 22 · <a href="/psc/#q/119-2025-M-A-022">Practise this question</a></p>
+            <p class="muted"><span class="not-ml">Paper</span><span class="ml only-ml" lang="ml">ചോദ്യപേപ്പർ</span> 119/2025-M, <span class="not-ml">question</span><span class="ml only-ml" lang="ml">ചോദ്യം</span> 22 · <a href="/psc/#q/119-2025-M-A-022"><span class="not-ml">Practise this question</span><span class="ml only-ml" lang="ml">ഈ ചോദ്യം പരിശീലിക്കുക</span></a></p>
           </li>
           <li>
-            <p class="q" lang="ml">ഒരു ന്യൂറോണിന്റെ ആക്സോണിനെ പൊതിയുന്ന കൊഴുപ്പിന്റെയും പ്രോട്ടീനിന്റെയും സംരക്ഷണ പാളി.</p>
-            <p class="q" lang="en">Protective layer of fat and protein that coats axon of a neuron is</p>
+            <p class="q t-ml" lang="ml">ഒരു ന്യൂറോണിന്റെ ആക്സോണിനെ പൊതിയുന്ന കൊഴുപ്പിന്റെയും പ്രോട്ടീനിന്റെയും സംരക്ഷണ പാളി.</p>
+            <p class="q t-en" lang="en">Protective layer of fat and protein that coats axon of a neuron is</p>
             <ul class="options">
-              <li><b>A</b> <span lang="ml">ഗ്ലൈക്കോക്കാലിക്സ്</span> <span class="muted">Glycocalyx</span></li>
-              <li><b>B</b> <span lang="ml">മൈലിൻ കവചം</span> <span class="muted">Myelin sheath</span></li>
-              <li><b>C</b> <span lang="ml">എപിമിസിയം</span> <span class="muted">Epimysium</span></li>
-              <li><b>D</b> <span lang="ml">പ്ലൂറൽ മെംബ്രയിൻ</span> <span class="muted">Pleural membrane</span></li>
+              <li><b>A</b> <span class="t-ml" lang="ml">ഗ്ലൈക്കോക്കാലിക്സ്</span> <span class="muted t-en">Glycocalyx</span></li>
+              <li><b>B</b> <span class="t-ml" lang="ml">മൈലിൻ കവചം</span> <span class="muted t-en">Myelin sheath</span></li>
+              <li><b>C</b> <span class="t-ml" lang="ml">എപിമിസിയം</span> <span class="muted t-en">Epimysium</span></li>
+              <li><b>D</b> <span class="t-ml" lang="ml">പ്ലൂറൽ മെംബ്രയിൻ</span> <span class="muted t-en">Pleural membrane</span></li>
             </ul>
             <details>
-              <summary>Show answer</summary>
-              <p><b>Answer: B</b> <span lang="ml">മൈലിൻ കവചം</span> <span class="muted">Myelin sheath</span></p>
-              <p class="ml" lang="ml">ആക്സോണിനു ചുറ്റുമുള്ള, കൊഴുപ്പും (ലിപിഡ്) പ്രോട്ടീനും ചേർന്ന പാളിയാണ് മൈലിൻ കവചം. ഇത് ആക്സോണിനെ ഇൻസുലേറ്റ് ചെയ്യുകയും ആവേഗങ്ങളുടെ വേഗം കൂട്ടുകയും ചെയ്യുന്നു.</p>
-              <p>The myelin sheath is a layer of fat (lipid) and protein around the axon. It insulates the axon and speeds up nerve impulses.</p>
-              <h4>Also remember <span class="ml" lang="ml">ഇതും ഓർക്കുക</span></h4>
+              <summary><span class="not-ml">Show answer</span><span class="ml only-ml" lang="ml">ഉത്തരം കാണുക</span></summary>
+              <p><b><span class="not-ml">Answer</span><span class="ml only-ml" lang="ml">ഉത്തരം</span>: B</b> <span class="t-ml" lang="ml">മൈലിൻ കവചം</span> <span class="muted t-en">Myelin sheath</span></p>
+              <p class="ml t-ml" lang="ml">ആക്സോണിനു ചുറ്റുമുള്ള, കൊഴുപ്പും (ലിപിഡ്) പ്രോട്ടീനും ചേർന്ന പാളിയാണ് മൈലിൻ കവചം. ഇത് ആക്സോണിനെ ഇൻസുലേറ്റ് ചെയ്യുകയും ആവേഗങ്ങളുടെ വേഗം കൂട്ടുകയും ചെയ്യുന്നു.</p>
+              <p class="t-en">The myelin sheath is a layer of fat (lipid) and protein around the axon. It insulates the axon and speeds up nerve impulses.</p>
+              <h4><span class="t-en">Also remember</span> <span class="ml t-ml" lang="ml">ഇതും ഓർക്കുക</span></h4>
               <ul class="facts">
-                <li><span class="ml" lang="ml">കോശങ്ങളുടെ പുറംഭാഗത്തെ, കാർബോഹൈഡ്രേറ്റ് കൂടുതലുള്ള ആവരണമാണ് ഗ്ലൈക്കോക്കാലിക്സ്.</span><br />Glycocalyx is a carbohydrate-rich coat on the outer surface of cells.</li>
-                <li><span class="ml" lang="ml">ഒരു പേശിയെ മുഴുവനായി പൊതിയുന്ന യോജകകലയാണ് എപിമിസിയം.</span><br />Epimysium is the connective tissue covering a whole muscle.</li>
-                <li><span class="ml" lang="ml">ശ്വാസകോശത്തെ പൊതിയുന്ന ഇരട്ടസ്തരമാണ് പ്ലൂറ.</span><br />The pleural membrane (pleura) is the double membrane around the lungs.</li>
-                <li><span class="ml" lang="ml">നാഡികളിൽ ഷ്വാൻ കോശങ്ങളും മസ്തിഷ്കത്തിലും സുഷുമ്നയിലും ഒളിഗോഡെൻഡ്രോസൈറ്റുകളുമാണ് മൈലിൻ ഉണ്ടാക്കുന്നത്.</span><br />Myelin is made by Schwann cells in the peripheral nerves and by oligodendrocytes in the brain and spinal cord.</li>
+                <li><span class="ml t-ml line" lang="ml">കോശങ്ങളുടെ പുറംഭാഗത്തെ, കാർബോഹൈഡ്രേറ്റ് കൂടുതലുള്ള ആവരണമാണ് ഗ്ലൈക്കോക്കാലിക്സ്.</span><span class="t-en line">Glycocalyx is a carbohydrate-rich coat on the outer surface of cells.</span></li>
+                <li><span class="ml t-ml line" lang="ml">ഒരു പേശിയെ മുഴുവനായി പൊതിയുന്ന യോജകകലയാണ് എപിമിസിയം.</span><span class="t-en line">Epimysium is the connective tissue covering a whole muscle.</span></li>
+                <li><span class="ml t-ml line" lang="ml">ശ്വാസകോശത്തെ പൊതിയുന്ന ഇരട്ടസ്തരമാണ് പ്ലൂറ.</span><span class="t-en line">The pleural membrane (pleura) is the double membrane around the lungs.</span></li>
+                <li><span class="ml t-ml line" lang="ml">നാഡികളിൽ ഷ്വാൻ കോശങ്ങളും മസ്തിഷ്കത്തിലും സുഷുമ്നയിലും ഒളിഗോഡെൻഡ്രോസൈറ്റുകളുമാണ് മൈലിൻ ഉണ്ടാക്കുന്നത്.</span><span class="t-en line">Myelin is made by Schwann cells in the peripheral nerves and by oligodendrocytes in the brain and spinal cord.</span></li>
               </ul>
             </details>
-            <p class="muted">Paper 076/2023-M, question 37 · <a href="/psc/#q/076-2023-M-A-037">Practise this question</a></p>
+            <p class="muted"><span class="not-ml">Paper</span><span class="ml only-ml" lang="ml">ചോദ്യപേപ്പർ</span> 076/2023-M, <span class="not-ml">question</span><span class="ml only-ml" lang="ml">ചോദ്യം</span> 37 · <a href="/psc/#q/076-2023-M-A-037"><span class="not-ml">Practise this question</span><span class="ml only-ml" lang="ml">ഈ ചോദ്യം പരിശീലിക്കുക</span></a></p>
           </li>
           <li>
-            <p class="q" lang="ml">താഴെ നൽകിയിരിക്കുന്നവയിൽ നിന്ന് ക്ഷുദ്രകരമായ സോഫ്റ്റ്‌വെയർ തിരഞ്ഞെടുക്കുക.</p>
-            <p class="q" lang="en">Select the malicious software from those given below.</p>
+            <p class="q t-ml" lang="ml">താഴെ നൽകിയിരിക്കുന്നവയിൽ നിന്ന് ക്ഷുദ്രകരമായ സോഫ്റ്റ്‌വെയർ തിരഞ്ഞെടുക്കുക.</p>
+            <p class="q t-en" lang="en">Select the malicious software from those given below.</p>
             <ul class="options">
-              <li><b>A</b> <span lang="ml">ഡിവൈസ് ഡ്രൈവർ</span> <span class="muted">Device Driver</span></li>
-              <li><b>B</b> <span lang="ml">ആന്റിവൈറസ്</span> <span class="muted">Antivirus</span></li>
-              <li><b>C</b> <span lang="ml">ഫയർവാൾ</span> <span class="muted">Firewall</span></li>
-              <li><b>D</b> <span lang="ml">കീലോഗർ</span> <span class="muted">Keylogger</span></li>
+              <li><b>A</b> <span class="t-ml" lang="ml">ഡിവൈസ് ഡ്രൈവർ</span> <span class="muted t-en">Device Driver</span></li>
+              <li><b>B</b> <span class="t-ml" lang="ml">ആന്റിവൈറസ്</span> <span class="muted t-en">Antivirus</span></li>
+              <li><b>C</b> <span class="t-ml" lang="ml">ഫയർവാൾ</span> <span class="muted t-en">Firewall</span></li>
+              <li><b>D</b> <span class="t-ml" lang="ml">കീലോഗർ</span> <span class="muted t-en">Keylogger</span></li>
             </ul>
             <details>
-              <summary>Show answer</summary>
-              <p><b>Answer: D</b> <span lang="ml">കീലോഗർ</span> <span class="muted">Keylogger</span></p>
-              <p class="ml" lang="ml">ഉപയോക്താവ് ടൈപ്പ് ചെയ്യുന്നത് രഹസ്യമായി രേഖപ്പെടുത്തി പാസ്‌വേഡുകളും മറ്റും ചോർത്തുന്ന ക്ഷുദ്ര സോഫ്റ്റ്‌വെയറാണ് (സ്പൈവെയർ) കീലോഗർ.</p>
-              <p>A keylogger secretly records the user's keystrokes to steal passwords and other data, so it is malicious software (spyware).</p>
-              <h4>Also remember <span class="ml" lang="ml">ഇതും ഓർക്കുക</span></h4>
+              <summary><span class="not-ml">Show answer</span><span class="ml only-ml" lang="ml">ഉത്തരം കാണുക</span></summary>
+              <p><b><span class="not-ml">Answer</span><span class="ml only-ml" lang="ml">ഉത്തരം</span>: D</b> <span class="t-ml" lang="ml">കീലോഗർ</span> <span class="muted t-en">Keylogger</span></p>
+              <p class="ml t-ml" lang="ml">ഉപയോക്താവ് ടൈപ്പ് ചെയ്യുന്നത് രഹസ്യമായി രേഖപ്പെടുത്തി പാസ്‌വേഡുകളും മറ്റും ചോർത്തുന്ന ക്ഷുദ്ര സോഫ്റ്റ്‌വെയറാണ് (സ്പൈവെയർ) കീലോഗർ.</p>
+              <p class="t-en">A keylogger secretly records the user's keystrokes to steal passwords and other data, so it is malicious software (spyware).</p>
+              <h4><span class="t-en">Also remember</span> <span class="ml t-ml" lang="ml">ഇതും ഓർക്കുക</span></h4>
               <ul class="facts">
-                <li><span class="ml" lang="ml">ഡിവൈസ് ഡ്രൈവർ: ഹാർഡ്‌വെയർ ഉപകരണവുമായി പ്രവർത്തിക്കാൻ ഓപ്പറേറ്റിംഗ് സിസ്റ്റത്തെ സഹായിക്കുന്നു.</span><br />Device driver: lets the operating system work with a hardware device.</li>
-                <li><span class="ml" lang="ml">ആന്റിവൈറസ്: മാൽവെയർ കണ്ടെത്തി നീക്കം ചെയ്യുന്നു.</span><br />Antivirus: detects and removes malware.</li>
-                <li><span class="ml" lang="ml">ഫയർവാൾ: നെറ്റ്‌വർക്കിലേക്കും പുറത്തേക്കുമുള്ള ഡാറ്റാപ്രവാഹം നിയന്ത്രിക്കുന്നു.</span><br />Firewall: filters the traffic entering and leaving a network.</li>
+                <li><span class="ml t-ml line" lang="ml">ഡിവൈസ് ഡ്രൈവർ: ഹാർഡ്‌വെയർ ഉപകരണവുമായി പ്രവർത്തിക്കാൻ ഓപ്പറേറ്റിംഗ് സിസ്റ്റത്തെ സഹായിക്കുന്നു.</span><span class="t-en line">Device driver: lets the operating system work with a hardware device.</span></li>
+                <li><span class="ml t-ml line" lang="ml">ആന്റിവൈറസ്: മാൽവെയർ കണ്ടെത്തി നീക്കം ചെയ്യുന്നു.</span><span class="t-en line">Antivirus: detects and removes malware.</span></li>
+                <li><span class="ml t-ml line" lang="ml">ഫയർവാൾ: നെറ്റ്‌വർക്കിലേക്കും പുറത്തേക്കുമുള്ള ഡാറ്റാപ്രവാഹം നിയന്ത്രിക്കുന്നു.</span><span class="t-en line">Firewall: filters the traffic entering and leaving a network.</span></li>
               </ul>
             </details>
-            <p class="muted">Paper 060/2023-M, question 62 · <a href="/psc/#q/060-2023-M-A-062">Practise this question</a></p>
+            <p class="muted"><span class="not-ml">Paper</span><span class="ml only-ml" lang="ml">ചോദ്യപേപ്പർ</span> 060/2023-M, <span class="not-ml">question</span><span class="ml only-ml" lang="ml">ചോദ്യം</span> 62 · <a href="/psc/#q/060-2023-M-A-062"><span class="not-ml">Practise this question</span><span class="ml only-ml" lang="ml">ഈ ചോദ്യം പരിശീലിക്കുക</span></a></p>
           </li>
           <li>
-            <p class="q" lang="ml">ഇന്ത്യൻ ഭരണഘടനയുടെ ആർട്ടിക്കിൾ 280 ഇനിപ്പറയുന്നവയെക്കുറിച്ച് പ്രതിപാദിക്കുന്നു</p>
-            <p class="q" lang="en">Article 280 of Indian Constitution deals with</p>
+            <p class="q t-ml" lang="ml">ഇന്ത്യൻ ഭരണഘടനയുടെ ആർട്ടിക്കിൾ 280 ഇനിപ്പറയുന്നവയെക്കുറിച്ച് പ്രതിപാദിക്കുന്നു</p>
+            <p class="q t-en" lang="en">Article 280 of Indian Constitution deals with</p>
             <ul class="options">
-              <li><b>A</b> <span lang="ml">തിരഞ്ഞെടുപ്പ് കമ്മീഷൻ</span> <span class="muted">Election Commission</span></li>
-              <li><b>B</b> <span lang="ml">ആസൂത്രണ കമ്മീഷൻ</span> <span class="muted">Planning Commission</span></li>
-              <li><b>C</b> <span lang="ml">ഇന്റർ സ്റ്റേറ്റ് കൗൺസിൽ</span> <span class="muted">Inter State Council</span></li>
-              <li><b>D</b> <span lang="ml">ധനകാര്യ കമ്മീഷൻ</span> <span class="muted">Finance commission</span></li>
+              <li><b>A</b> <span class="t-ml" lang="ml">തിരഞ്ഞെടുപ്പ് കമ്മീഷൻ</span> <span class="muted t-en">Election Commission</span></li>
+              <li><b>B</b> <span class="t-ml" lang="ml">ആസൂത്രണ കമ്മീഷൻ</span> <span class="muted t-en">Planning Commission</span></li>
+              <li><b>C</b> <span class="t-ml" lang="ml">ഇന്റർ സ്റ്റേറ്റ് കൗൺസിൽ</span> <span class="muted t-en">Inter State Council</span></li>
+              <li><b>D</b> <span class="t-ml" lang="ml">ധനകാര്യ കമ്മീഷൻ</span> <span class="muted t-en">Finance commission</span></li>
             </ul>
             <details>
-              <summary>Show answer</summary>
-              <p><b>Answer: D</b> <span lang="ml">ധനകാര്യ കമ്മീഷൻ</span> <span class="muted">Finance commission</span></p>
-              <p class="ml" lang="ml">അനുച്ഛേദം 280 ധനകാര്യ കമ്മീഷനെക്കുറിച്ചാണ്. അഞ്ച് വർഷത്തിലൊരിക്കലോ, ആവശ്യമെങ്കിൽ അതിനു മുമ്പോ രാഷ്ട്രപതി ഇത് രൂപീകരിക്കുന്നു. ഒരു അധ്യക്ഷനും മറ്റ് നാല് അംഗങ്ങളുമുണ്ട്; എല്ലാവരെയും നിയമിക്കുന്നത് രാഷ്ട്രപതിയാണ്.</p>
-              <p>Article 280 provides for the Finance Commission. The President constitutes it every five years, or earlier if needed. It has a chairman and four other members, all appointed by the President.</p>
-              <h4>Also remember <span class="ml" lang="ml">ഇതും ഓർക്കുക</span></h4>
+              <summary><span class="not-ml">Show answer</span><span class="ml only-ml" lang="ml">ഉത്തരം കാണുക</span></summary>
+              <p><b><span class="not-ml">Answer</span><span class="ml only-ml" lang="ml">ഉത്തരം</span>: D</b> <span class="t-ml" lang="ml">ധനകാര്യ കമ്മീഷൻ</span> <span class="muted t-en">Finance commission</span></p>
+              <p class="ml t-ml" lang="ml">അനുച്ഛേദം 280 ധനകാര്യ കമ്മീഷനെക്കുറിച്ചാണ്. അഞ്ച് വർഷത്തിലൊരിക്കലോ, ആവശ്യമെങ്കിൽ അതിനു മുമ്പോ രാഷ്ട്രപതി ഇത് രൂപീകരിക്കുന്നു. ഒരു അധ്യക്ഷനും മറ്റ് നാല് അംഗങ്ങളുമുണ്ട്; എല്ലാവരെയും നിയമിക്കുന്നത് രാഷ്ട്രപതിയാണ്.</p>
+              <p class="t-en">Article 280 provides for the Finance Commission. The President constitutes it every five years, or earlier if needed. It has a chairman and four other members, all appointed by the President.</p>
+              <h4><span class="t-en">Also remember</span> <span class="ml t-ml" lang="ml">ഇതും ഓർക്കുക</span></h4>
               <ul class="facts">
-                <li><span class="ml" lang="ml">അംഗങ്ങളുടെ യോഗ്യതയും തിരഞ്ഞെടുക്കുന്ന രീതിയും പാർലമെന്റ് നിയമത്തിലൂടെ നിശ്ചയിക്കുന്നു (അനുച്ഛേദം 280(2)).</span><br />Parliament decides by law the qualifications of the members and how they are selected (Article 280(2)).</li>
-                <li><span class="ml" lang="ml">ചുമതല 1 – നികുതി വിഭജനം: അറ്റ നികുതി വരുമാനം കേന്ദ്രവും സംസ്ഥാനങ്ങളും തമ്മിലും സംസ്ഥാനങ്ങൾക്കിടയിലും എങ്ങനെ പങ്കിടണം.</span><br />Duty 1 – Tax sharing: how net tax proceeds are divided between the Union and the states, and among the states.</li>
-                <li><span class="ml" lang="ml">ചുമതല 2 – സഹായധനം: ഇന്ത്യയുടെ സഞ്ചിത നിധിയിൽ നിന്ന് സംസ്ഥാനങ്ങൾക്ക് സഹായധനം നൽകുന്നതിനുള്ള തത്വങ്ങൾ.</span><br />Duty 2 – Grants-in-aid: the principles for grants to the states from the Consolidated Fund of India.</li>
-                <li><span class="ml" lang="ml">ചുമതല 3 – തദ്ദേശ സ്ഥാപനങ്ങൾ: സംസ്ഥാന ധനകാര്യ കമ്മീഷന്റെ ശുപാർശകളുടെ അടിസ്ഥാനത്തിൽ, പഞ്ചായത്തുകളെയും മുനിസിപ്പാലിറ്റികളെയും സഹായിക്കാൻ സംസ്ഥാനത്തിന്റെ സഞ്ചിത നിധി എങ്ങനെ വർധിപ്പിക്കാം.</span><br />Duty 3 – Local bodies: how to increase a state's Consolidated Fund to support Panchayats and Municipalities, based on the State Finance Commission's recommendations.</li>
-                <li><span class="ml" lang="ml">ചുമതല 4 – മെച്ചപ്പെട്ട ധനകാര്യ സ്ഥിതിക്കായി രാഷ്ട്രപതി വിടുന്ന മറ്റ് വിഷയങ്ങൾ.</span><br />Duty 4 – Any other matter the President refers to it in the interests of sound finance.</li>
-                <li><span class="ml" lang="ml">ആദ്യ ധനകാര്യ കമ്മീഷന്റെ (1951) അധ്യക്ഷൻ കെ.സി. നിയോഗി. 16-ആം കമ്മീഷന്റെ (2023 ഡിസംബറിൽ രൂപീകരിച്ചത്) അധ്യക്ഷൻ അരവിന്ദ് പനഗരിയ.</span><br />The first Finance Commission (1951) was headed by K.C. Neogy. The 16th (constituted in December 2023) is headed by Arvind Panagariya.</li>
-                <li><span class="ml" lang="ml">തിരഞ്ഞെടുപ്പ് കമ്മീഷൻ – അനുച്ഛേദം 324.</span><br />Election Commission – Article 324.</li>
-                <li><span class="ml" lang="ml">അന്തർസംസ്ഥാന കൗൺസിൽ – അനുച്ഛേദം 263.</span><br />Inter-State Council – Article 263.</li>
-                <li><span class="ml" lang="ml">ആസൂത്രണ കമ്മീഷൻ ഭരണഘടനാ സ്ഥാപനമായിരുന്നില്ല; 1950-ൽ മന്ത്രിസഭാ പ്രമേയത്തിലൂടെ രൂപീകരിച്ചു, 2015-ൽ നിതി ആയോഗ് പകരം വന്നു.</span><br />The Planning Commission was not a constitutional body. It was set up by a cabinet resolution in 1950 and replaced by NITI Aayog in 2015.</li>
+                <li><span class="ml t-ml line" lang="ml">അംഗങ്ങളുടെ യോഗ്യതയും തിരഞ്ഞെടുക്കുന്ന രീതിയും പാർലമെന്റ് നിയമത്തിലൂടെ നിശ്ചയിക്കുന്നു (അനുച്ഛേദം 280(2)).</span><span class="t-en line">Parliament decides by law the qualifications of the members and how they are selected (Article 280(2)).</span></li>
+                <li><span class="ml t-ml line" lang="ml">ചുമതല 1 – നികുതി വിഭജനം: അറ്റ നികുതി വരുമാനം കേന്ദ്രവും സംസ്ഥാനങ്ങളും തമ്മിലും സംസ്ഥാനങ്ങൾക്കിടയിലും എങ്ങനെ പങ്കിടണം.</span><span class="t-en line">Duty 1 – Tax sharing: how net tax proceeds are divided between the Union and the states, and among the states.</span></li>
+                <li><span class="ml t-ml line" lang="ml">ചുമതല 2 – സഹായധനം: ഇന്ത്യയുടെ സഞ്ചിത നിധിയിൽ നിന്ന് സംസ്ഥാനങ്ങൾക്ക് സഹായധനം നൽകുന്നതിനുള്ള തത്വങ്ങൾ.</span><span class="t-en line">Duty 2 – Grants-in-aid: the principles for grants to the states from the Consolidated Fund of India.</span></li>
+                <li><span class="ml t-ml line" lang="ml">ചുമതല 3 – തദ്ദേശ സ്ഥാപനങ്ങൾ: സംസ്ഥാന ധനകാര്യ കമ്മീഷന്റെ ശുപാർശകളുടെ അടിസ്ഥാനത്തിൽ, പഞ്ചായത്തുകളെയും മുനിസിപ്പാലിറ്റികളെയും സഹായിക്കാൻ സംസ്ഥാനത്തിന്റെ സഞ്ചിത നിധി എങ്ങനെ വർധിപ്പിക്കാം.</span><span class="t-en line">Duty 3 – Local bodies: how to increase a state's Consolidated Fund to support Panchayats and Municipalities, based on the State Finance Commission's recommendations.</span></li>
+                <li><span class="ml t-ml line" lang="ml">ചുമതല 4 – മെച്ചപ്പെട്ട ധനകാര്യ സ്ഥിതിക്കായി രാഷ്ട്രപതി വിടുന്ന മറ്റ് വിഷയങ്ങൾ.</span><span class="t-en line">Duty 4 – Any other matter the President refers to it in the interests of sound finance.</span></li>
+                <li><span class="ml t-ml line" lang="ml">ആദ്യ ധനകാര്യ കമ്മീഷന്റെ (1951) അധ്യക്ഷൻ കെ.സി. നിയോഗി. 16-ആം കമ്മീഷന്റെ (2023 ഡിസംബറിൽ രൂപീകരിച്ചത്) അധ്യക്ഷൻ അരവിന്ദ് പനഗരിയ.</span><span class="t-en line">The first Finance Commission (1951) was headed by K.C. Neogy. The 16th (constituted in December 2023) is headed by Arvind Panagariya.</span></li>
+                <li><span class="ml t-ml line" lang="ml">തിരഞ്ഞെടുപ്പ് കമ്മീഷൻ – അനുച്ഛേദം 324.</span><span class="t-en line">Election Commission – Article 324.</span></li>
+                <li><span class="ml t-ml line" lang="ml">അന്തർസംസ്ഥാന കൗൺസിൽ – അനുച്ഛേദം 263.</span><span class="t-en line">Inter-State Council – Article 263.</span></li>
+                <li><span class="ml t-ml line" lang="ml">ആസൂത്രണ കമ്മീഷൻ ഭരണഘടനാ സ്ഥാപനമായിരുന്നില്ല; 1950-ൽ മന്ത്രിസഭാ പ്രമേയത്തിലൂടെ രൂപീകരിച്ചു, 2015-ൽ നിതി ആയോഗ് പകരം വന്നു.</span><span class="t-en line">The Planning Commission was not a constitutional body. It was set up by a cabinet resolution in 1950 and replaced by NITI Aayog in 2015.</span></li>
               </ul>
             </details>
-            <p class="muted">Paper 126/2026-OL-M, question 21 · <a href="/psc/#q/126-2026-OL-M-A-021">Practise this question</a></p>
+            <p class="muted"><span class="not-ml">Paper</span><span class="ml only-ml" lang="ml">ചോദ്യപേപ്പർ</span> 126/2026-OL-M, <span class="not-ml">question</span><span class="ml only-ml" lang="ml">ചോദ്യം</span> 21 · <a href="/psc/#q/126-2026-OL-M-A-021"><span class="not-ml">Practise this question</span><span class="ml only-ml" lang="ml">ഈ ചോദ്യം പരിശീലിക്കുക</span></a></p>
           </li>
         </ol>
 
-        <h2>Other exams <span class="ml" lang="ml">മറ്റ് പരീക്ഷകൾ</span></h2>
+        <h2><span class="t-en">Other exams</span> <span class="ml t-ml" lang="ml">മറ്റ് പരീക്ഷകൾ</span></h2>
         <ul class="exams">
-          <li><a href="/psc/ldc/">LDC / Clerk</a></li>
-          <li><a href="/psc/lgs/">LGS / Attender</a></li>
-          <li><a href="/psc/10th-prelims/">10th Prelims</a></li>
-          <li><a href="/psc/typist/">Typist / Office Assistant</a></li>
-          <li><a href="/psc/police-excise-fire/">Police, Prison, Excise, Fire, Forest</a></li>
-          <li><a href="/psc/driver/">Driver posts</a></li>
-          <li><a href="/psc/degree-prelims/">Degree Prelims</a></li>
-          <li><a href="/psc/degree-mains/">Degree Mains</a></li>
-          <li><a href="/psc/10th-level/">Other 10th-level posts</a></li>
-          <li><a href="/psc/general-knowledge/">General knowledge: office-holders, awards and sports</a></li>
+          <li><a href="/psc/ldc/"><span class="not-ml">LDC / Clerk</span><span class="ml only-ml" lang="ml">എൽ.ഡി. ക്ലർക്ക്</span></a></li>
+          <li><a href="/psc/lgs/"><span class="not-ml">LGS / Attender</span><span class="ml only-ml" lang="ml">ലാസ്റ്റ് ഗ്രേഡ് / അറ്റൻഡർ</span></a></li>
+          <li><a href="/psc/10th-prelims/"><span class="not-ml">10th Prelims</span><span class="ml only-ml" lang="ml">പത്താം ക്ലാസ് പ്രിലിംസ്</span></a></li>
+          <li><a href="/psc/typist/"><span class="not-ml">Typist / Office Assistant</span><span class="ml only-ml" lang="ml">ടൈപ്പിസ്റ്റ് / ഓഫീസ് അസിസ്റ്റന്റ്</span></a></li>
+          <li><a href="/psc/police-excise-fire/"><span class="not-ml">Police, Prison, Excise, Fire, Forest</span><span class="ml only-ml" lang="ml">പോലീസ്, ജയിൽ, എക്സൈസ്, ഫയർ, ഫോറസ്റ്റ്</span></a></li>
+          <li><a href="/psc/driver/"><span class="not-ml">Driver posts</span><span class="ml only-ml" lang="ml">ഡ്രൈവർ തസ്തികകൾ</span></a></li>
+          <li><a href="/psc/degree-prelims/"><span class="not-ml">Degree Prelims</span><span class="ml only-ml" lang="ml">ഡിഗ്രി പ്രിലിംസ്</span></a></li>
+          <li><a href="/psc/degree-mains/"><span class="not-ml">Degree Mains</span><span class="ml only-ml" lang="ml">ഡിഗ്രി മെയിൻസ്</span></a></li>
+          <li><a href="/psc/10th-level/"><span class="not-ml">Other 10th-level posts</span><span class="ml only-ml" lang="ml">മറ്റ് പത്താം ക്ലാസ് തസ്തികകൾ</span></a></li>
+          <li><a href="/psc/general-knowledge/"><span class="not-ml">General knowledge: office-holders, awards and sports</span><span class="ml only-ml" lang="ml">പൊതുവിജ്ഞാനം: പദവികൾ, അവാർഡുകൾ, കായികം</span></a></li>
         </ul>
       </main>
       <footer class="muted">
