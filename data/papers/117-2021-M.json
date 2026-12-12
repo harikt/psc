@@ -836,7 +836,7 @@
         },
         {
           "en": "Arya Rajendran became the youngest mayor in India at 21.",
-          "ml": "21-ാം വയസ്സിൽ മേയറായ ആര്യ രാജേന്ദ്രൻ ഇന്ത്യയിലെ ഏറ്റവും പ്രായം കുറഞ്ഞ മേയറായി."
+          "ml": "21-ആം വയസ്സിൽ മേയറായ ആര്യ രാജേന്ദ്രൻ ഇന്ത്യയിലെ ഏറ്റവും പ്രായം കുറഞ്ഞ മേയറായി."
         }
       ],
       "memory_tip": null,
@@ -909,7 +909,7 @@
       "deleted": false,
       "explanation": {
         "en": "Statement 2 is wrong: universal adult franchise is in Article 326, not 327. The 61st Amendment (Act of 1988, in force from March 1989) lowered the voting age from 21 to 18. So 1, 3 and 4.",
-        "ml": "പ്രസ്താവന 2 തെറ്റാണ്: സാർവ്വത്രിക പ്രായപൂർത്തി വോട്ടവകാശം അനുച്ഛേദം 326-ലാണ്, 327-ൽ അല്ല. 61-ാം ഭേദഗതി (1988-ലെ നിയമം, 1989 മാർച്ച് മുതൽ പ്രാബല്യം) വോട്ടിംഗ് പ്രായം 21-ൽ നിന്ന് 18 ആക്കി. അതിനാൽ 1, 3, 4."
+        "ml": "പ്രസ്താവന 2 തെറ്റാണ്: സാർവ്വത്രിക പ്രായപൂർത്തി വോട്ടവകാശം അനുച്ഛേദം 326-ലാണ്, 327-ൽ അല്ല. 61-ആം ഭേദഗതി (1988-ലെ നിയമം, 1989 മാർച്ച് മുതൽ പ്രാബല്യം) വോട്ടിംഗ് പ്രായം 21-ൽ നിന്ന് 18 ആക്കി. അതിനാൽ 1, 3, 4."
       },
       "facts": [
         {
@@ -923,7 +923,7 @@
       ],
       "memory_tip": {
         "en": "326 = vote at 18 (61st Amendment).",
-        "ml": "326 = 18-ൽ വോട്ട് (61-ാം ഭേദഗതി)."
+        "ml": "326 = 18-ൽ വോട്ട് (61-ആം ഭേദഗതി)."
       },
       "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
       "review_status": "unreviewed"
@@ -995,12 +995,12 @@
       "deleted": false,
       "explanation": {
         "en": "The anti-defection law came through the 52nd Amendment (1985), which added the Tenth Schedule. So 1 and 3 are correct; it came in 1985 (not 1990) and is in the Tenth Schedule, not Article 107.",
-        "ml": "കൂറുമാറ്റ നിരോധന നിയമം 52-ാം ഭേദഗതി (1985) വഴി പത്താം ഷെഡ്യൂൾ കൂട്ടിച്ചേർത്താണ് നിലവിൽ വന്നത്. അതിനാൽ 1, 3 ശരി; 1990-ൽ അല്ല, അനുച്ഛേദം 107-ലും അല്ല."
+        "ml": "കൂറുമാറ്റ നിരോധന നിയമം 52-ആം ഭേദഗതി (1985) വഴി പത്താം ഷെഡ്യൂൾ കൂട്ടിച്ചേർത്താണ് നിലവിൽ വന്നത്. അതിനാൽ 1, 3 ശരി; 1990-ൽ അല്ല, അനുച്ഛേദം 107-ലും അല്ല."
       },
       "facts": [
         {
           "en": "The 91st Amendment (2003) tightened the law by removing the \"split\" exception (one-third) and capping the size of ministries.",
-          "ml": "91-ാം ഭേദഗതി (2003) \"പിളർപ്പ്\" (മൂന്നിലൊന്ന്) ഇളവ് ഒഴിവാക്കി; മന്ത്രിസഭയുടെ വലുപ്പവും പരിമിതപ്പെടുത്തി."
+          "ml": "91-ആം ഭേദഗതി (2003) \"പിളർപ്പ്\" (മൂന്നിലൊന്ന്) ഇളവ് ഒഴിവാക്കി; മന്ത്രിസഭയുടെ വലുപ്പവും പരിമിതപ്പെടുത്തി."
         },
         {
           "en": "Article 107: provisions on introduction and passing of Bills in Parliament.",
@@ -1009,7 +1009,7 @@
       ],
       "memory_tip": {
         "en": "52nd Amendment → 10th Schedule (1985), during Rajiv Gandhi's term.",
-        "ml": "52-ാം ഭേദഗതി → പത്താം ഷെഡ്യൂൾ (1985), രാജീവ് ഗാന്ധിയുടെ കാലം."
+        "ml": "52-ആം ഭേദഗതി → പത്താം ഷെഡ്യൂൾ (1985), രാജീവ് ഗാന്ധിയുടെ കാലം."
       },
       "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
       "review_status": "unreviewed"
@@ -1736,7 +1736,7 @@
       "facts": [
         {
           "en": "Thullal (Ottan, Seethankan, Parayan) was created by Kunchan Nambiar in the 18th century.",
-          "ml": "തുള്ളൽ (ഓട്ടൻ, ശീതങ്കൻ, പറയൻ) 18-ാം നൂറ്റാണ്ടിൽ കുഞ്ചൻ നമ്പ്യാർ രൂപം നൽകിയ കലയാണ്."
+          "ml": "തുള്ളൽ (ഓട്ടൻ, ശീതങ്കൻ, പറയൻ) 18-ആം നൂറ്റാണ്ടിൽ കുഞ്ചൻ നമ്പ്യാർ രൂപം നൽകിയ കലയാണ്."
         },
         {
           "en": "Kerala Kalamandalam was founded in 1930 by Vallathol Narayana Menon; it is at Cheruthuruthy, Thrissur.",
@@ -1762,7 +1762,7 @@
       "deleted": false,
       "explanation": {
         "en": "In the FIFA men's world ranking of August 2021, India was placed 105th. Rankings change every few months, so this figure applies only to that date.",
-        "ml": "2021 ആഗസ്റ്റിലെ ഫിഫ പുരുഷ ലോക റാങ്കിംഗിൽ ഇന്ത്യ 105-ാം സ്ഥാനത്തായിരുന്നു. റാങ്കിംഗ് ഇടയ്ക്കിടെ മാറുന്നതിനാൽ ഈ സംഖ്യ ആ തീയതിക്ക് മാത്രം ബാധകം."
+        "ml": "2021 ആഗസ്റ്റിലെ ഫിഫ പുരുഷ ലോക റാങ്കിംഗിൽ ഇന്ത്യ 105-ആം സ്ഥാനത്തായിരുന്നു. റാങ്കിംഗ് ഇടയ്ക്കിടെ മാറുന്നതിനാൽ ഈ സംഖ്യ ആ തീയതിക്ക് മാത്രം ബാധകം."
       },
       "facts": [
         {
@@ -1882,7 +1882,7 @@
       "deleted": false,
       "explanation": {
         "en": "'My Octopus Teacher' (South Africa) won Best Documentary Feature at the 93rd Academy Awards (2021).",
-        "ml": "93-ാമത് ഓസ്കാർ (2021) പുരസ്കാരങ്ങളിൽ മികച്ച ഡോക്യുമെന്ററി ഫീച്ചറായി ദക്ഷിണാഫ്രിക്കൻ ചിത്രം 'മൈ ഒക്ടോപസ് ടീച്ചർ' തിരഞ്ഞെടുക്കപ്പെട്ടു."
+        "ml": "93-ആമത് ഓസ്കാർ (2021) പുരസ്കാരങ്ങളിൽ മികച്ച ഡോക്യുമെന്ററി ഫീച്ചറായി ദക്ഷിണാഫ്രിക്കൻ ചിത്രം 'മൈ ഒക്ടോപസ് ടീച്ചർ' തിരഞ്ഞെടുക്കപ്പെട്ടു."
       },
       "facts": [
         {
@@ -2186,7 +2186,7 @@
         },
         {
           "en": "Article 17 of the Constitution abolishes untouchability.",
-          "ml": "ഭരണഘടനയുടെ 17-ാം അനുച്ഛേദം അയിത്തം നിർമാർജനം ചെയ്യുന്നു."
+          "ml": "ഭരണഘടനയുടെ 17-ആം അനുച്ഛേദം അയിത്തം നിർമാർജനം ചെയ്യുന്നു."
         }
       ],
       "memory_tip": null,
@@ -2343,7 +2343,7 @@
       "deleted": false,
       "explanation": {
         "en": "d = −7 − (−4) = −3, so I is true. nth term = −4 + (n − 1)(−3) = −3n − 1, not −3n + 1, so II is false.",
-        "ml": "d = −7 − (−4) = −3, അതിനാൽ I ശരി. n-ാം പദം = −4 + (n − 1)(−3) = −3n − 1; −3n + 1 അല്ല, അതിനാൽ II തെറ്റ്."
+        "ml": "d = −7 − (−4) = −3, അതിനാൽ I ശരി. n-ആം പദം = −4 + (n − 1)(−3) = −3n − 1; −3n + 1 അല്ല, അതിനാൽ II തെറ്റ്."
       },
       "facts": [
         {

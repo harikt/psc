@@ -10,6 +10,7 @@
     "medium": "Malayalam",
     "booklet": "A",
     "answer_key_status": "provisional",
+    "english_prevails": true,
     "sources": {
       "question_paper": "https://www.keralapsc.gov.in/sites/default/files/2026-10/93-26-M%20%28A%29.pdf",
       "answer_key": "https://www.keralapsc.gov.in/sites/default/files/2026-10/AnswerKey%20093-2026%20M.pdf"
@@ -302,12 +303,12 @@
       "deleted": false,
       "explanation": {
         "en": "Key: 2 and 3. India chaired BRICS in 2026 and hosted the 18th summit at Bharat Mandapam, New Delhi, where the New Delhi Declaration was adopted. Statement 1 is the theme of the 17th summit (Rio de Janeiro, Brazil, 2025), not the 18th. Statement 4 is treated as wrong by the key; verify who represented Brazil.",
-        "ml": "ഉത്തരസൂചിക: 2, 3. 2026-ൽ BRICS അധ്യക്ഷത വഹിച്ച ഇന്ത്യ 18-ാം ഉച്ചകോടി ന്യൂഡൽഹി ഭാരത് മണ്ഡപത്തിൽ നടത്തി; ന്യൂഡൽഹി പ്രഖ്യാപനം അംഗീകരിച്ചു. പ്രസ്താവന 1-ലെ പ്രമേയം 2025-ലെ 17-ാം ഉച്ചകോടിയുടേതാണ് (റിയോ ഡി ജനീറോ, ബ്രസീൽ). പ്രസ്താവന 4 തെറ്റാണെന്നാണ് സൂചിക; ബ്രസീലിനെ ആരാണ് പ്രതിനിധീകരിച്ചതെന്ന് പരിശോധിക്കുക."
+        "ml": "ഉത്തരസൂചിക: 2, 3. 2026-ൽ BRICS അധ്യക്ഷത വഹിച്ച ഇന്ത്യ 18-ആം ഉച്ചകോടി ന്യൂഡൽഹി ഭാരത് മണ്ഡപത്തിൽ നടത്തി; ന്യൂഡൽഹി പ്രഖ്യാപനം അംഗീകരിച്ചു. പ്രസ്താവന 1-ലെ പ്രമേയം 2025-ലെ 17-ആം ഉച്ചകോടിയുടേതാണ് (റിയോ ഡി ജനീറോ, ബ്രസീൽ). പ്രസ്താവന 4 തെറ്റാണെന്നാണ് സൂചിക; ബ്രസീലിനെ ആരാണ് പ്രതിനിധീകരിച്ചതെന്ന് പരിശോധിക്കുക."
       },
       "facts": [
         {
           "en": "The 17th BRICS summit (2025) was held in Rio de Janeiro under Brazil's chairship.",
-          "ml": "17-ാം BRICS ഉച്ചകോടി (2025) ബ്രസീലിന്റെ അധ്യക്ഷതയിൽ റിയോ ഡി ജനീറോയിൽ നടന്നു."
+          "ml": "17-ആം BRICS ഉച്ചകോടി (2025) ബ്രസീലിന്റെ അധ്യക്ഷതയിൽ റിയോ ഡി ജനീറോയിൽ നടന്നു."
         },
         {
           "en": "Bharat Mandapam (Pragati Maidan, New Delhi) also hosted the G20 Leaders' Summit in September 2023.",
@@ -946,16 +947,16 @@
       "deleted": false,
       "explanation": {
         "en": "The 73rd Amendment (Panchayats, Part IX) and the 74th Amendment (Municipalities, Part IX-A), both of 1992 and in force in 1993, gave constitutional status to local bodies. Kerala followed with the Kerala Panchayat Raj Act and Kerala Municipality Act, 1994.",
-        "ml": "73-ാം ഭേദഗതി (പഞ്ചായത്തുകൾ, ഭാഗം IX), 74-ാം ഭേദഗതി (നഗരസഭകൾ, ഭാഗം IX-A) എന്നിവയാണ് (1992; 1993-ൽ നിലവിൽ) തദ്ദേശസ്ഥാപനങ്ങൾക്ക് ഭരണഘടനാ പദവി നൽകിയത്. തുടർന്ന് കേരളം 1994-ൽ കേരള പഞ്ചായത്ത് രാജ് നിയമവും കേരള മുനിസിപ്പാലിറ്റി നിയമവും പാസാക്കി."
+        "ml": "73-ആം ഭേദഗതി (പഞ്ചായത്തുകൾ, ഭാഗം IX), 74-ആം ഭേദഗതി (നഗരസഭകൾ, ഭാഗം IX-A) എന്നിവയാണ് (1992; 1993-ൽ നിലവിൽ) തദ്ദേശസ്ഥാപനങ്ങൾക്ക് ഭരണഘടനാ പദവി നൽകിയത്. തുടർന്ന് കേരളം 1994-ൽ കേരള പഞ്ചായത്ത് രാജ് നിയമവും കേരള മുനിസിപ്പാലിറ്റി നിയമവും പാസാക്കി."
       },
       "facts": [
         {
           "en": "42nd Amendment (1976) added 'socialist', 'secular' and 'integrity' to the Preamble; 44th (1978) removed property from Fundamental Rights.",
-          "ml": "42-ാം ഭേദഗതി (1976) ആമുഖത്തിൽ 'സോഷ്യലിസ്റ്റ്', 'മതേതര', 'അഖണ്ഡത' ചേർത്തു; 44-ാം ഭേദഗതി (1978) സ്വത്തവകാശം മൗലികാവകാശങ്ങളിൽ നിന്ന് നീക്കി."
+          "ml": "42-ആം ഭേദഗതി (1976) ആമുഖത്തിൽ 'സോഷ്യലിസ്റ്റ്', 'മതേതര', 'അഖണ്ഡത' ചേർത്തു; 44-ആം ഭേദഗതി (1978) സ്വത്തവകാശം മൗലികാവകാശങ്ങളിൽ നിന്ന് നീക്കി."
         },
         {
           "en": "86th Amendment (2002) made education for 6-14-year-olds a Fundamental Right (Art. 21A); 91st (2003) capped the size of the Council of Ministers at 15%.",
-          "ml": "86-ാം ഭേദഗതി (2002) 6-14 വയസ്സുകാർക്ക് വിദ്യാഭ്യാസം മൗലികാവകാശമാക്കി (അനു. 21A); 91-ാം ഭേദഗതി (2003) മന്ത്രിസഭയുടെ വലുപ്പം 15% ആയി പരിമിതപ്പെടുത്തി."
+          "ml": "86-ആം ഭേദഗതി (2002) 6-14 വയസ്സുകാർക്ക് വിദ്യാഭ്യാസം മൗലികാവകാശമാക്കി (അനു. 21A); 91-ആം ഭേദഗതി (2003) മന്ത്രിസഭയുടെ വലുപ്പം 15% ആയി പരിമിതപ്പെടുത്തി."
         },
         {
           "en": "Kerala's People's Plan Campaign (1996) devolved about 35-40% of plan funds to local bodies.",
@@ -1008,7 +1009,7 @@
       "facts": [
         {
           "en": "The 61st Amendment (1988) lowered the voting age from 21 to 18.",
-          "ml": "61-ാം ഭേദഗതി (1988) വോട്ടിംഗ് പ്രായം 21-ൽ നിന്ന് 18 ആക്കി."
+          "ml": "61-ആം ഭേദഗതി (1988) വോട്ടിംഗ് പ്രായം 21-ൽ നിന്ന് 18 ആക്കി."
         }
       ],
       "memory_tip": {
@@ -1091,7 +1092,7 @@
         },
         {
           "en": "GST was introduced by the 101st Amendment and came into force on 1 July 2017.",
-          "ml": "101-ാം ഭേദഗതിയിലൂടെ GST വന്നു; 2017 ജൂലൈ 1-ന് നിലവിൽ വന്നു."
+          "ml": "101-ആം ഭേദഗതിയിലൂടെ GST വന്നു; 2017 ജൂലൈ 1-ന് നിലവിൽ വന്നു."
         }
       ],
       "memory_tip": null,
@@ -1406,7 +1407,7 @@
         },
         {
           "en": "Article 51A lists the Fundamental Duties (added by the 42nd Amendment, 1976).",
-          "ml": "അനുച്ഛേദം 51A മൗലിക കർത്തവ്യങ്ങൾ (42-ാം ഭേദഗതി, 1976)."
+          "ml": "അനുച്ഛേദം 51A മൗലിക കർത്തവ്യങ്ങൾ (42-ആം ഭേദഗതി, 1976)."
         },
         {
           "en": "Article 270 deals with taxes levied and distributed between the Union and States.",
@@ -1570,7 +1571,7 @@
       "facts": [
         {
           "en": "In the Sustainable Development Report 2025, India ranked 99th of 167, entering the top 100 for the first time.",
-          "ml": "2025-ലെ സുസ്ഥിര വികസന റിപ്പോർട്ടിൽ ഇന്ത്യ 167-ൽ 99-ാം സ്ഥാനത്ത്; ആദ്യമായി ആദ്യ 100-ൽ."
+          "ml": "2025-ലെ സുസ്ഥിര വികസന റിപ്പോർട്ടിൽ ഇന്ത്യ 167-ൽ 99-ആം സ്ഥാനത്ത്; ആദ്യമായി ആദ്യ 100-ൽ."
         },
         {
           "en": "Finland has topped the SDG Index in recent editions.",

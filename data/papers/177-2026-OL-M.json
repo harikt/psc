@@ -648,15 +648,15 @@
       "facts": [
         {
           "en": "42nd Amendment (1976): the 'mini Constitution'; it added Fundamental Duties.",
-          "ml": "42-ാം ഭേദഗതി (1976): 'ചെറുഭരണഘടന'; മൗലിക കർത്തവ്യങ്ങൾ കൂട്ടിച്ചേർത്തു."
+          "ml": "42-ആം ഭേദഗതി (1976): 'ചെറുഭരണഘടന'; മൗലിക കർത്തവ്യങ്ങൾ കൂട്ടിച്ചേർത്തു."
         },
         {
           "en": "44th Amendment (1978): the right to property ceased to be a fundamental right.",
-          "ml": "44-ാം ഭേദഗതി (1978): സ്വത്തവകാശം മൗലികാവകാശമല്ലാതായി."
+          "ml": "44-ആം ഭേദഗതി (1978): സ്വത്തവകാശം മൗലികാവകാശമല്ലാതായി."
         },
         {
           "en": "86th Amendment (2002): education became a fundamental right (Article 21A).",
-          "ml": "86-ാം ഭേദഗതി (2002): വിദ്യാഭ്യാസം മൗലികാവകാശമായി (അനുച്ഛേദം 21A)."
+          "ml": "86-ആം ഭേദഗതി (2002): വിദ്യാഭ്യാസം മൗലികാവകാശമായി (അനുച്ഛേദം 21A)."
         }
       ],
       "memory_tip": null,
@@ -2129,7 +2129,7 @@
         },
         {
           "en": "Article 4: laws made under Articles 2 and 3 are not treated as constitutional amendments under Article 368.",
-          "ml": "അനുച്ഛേദം 4: അനുച്ഛേദം 2, 3 പ്രകാരമുള്ള നിയമങ്ങൾ 368-ാം അനുച്ഛേദ പ്രകാരമുള്ള ഭരണഘടനാ ഭേദഗതിയായി കണക്കാക്കില്ല."
+          "ml": "അനുച്ഛേദം 4: അനുച്ഛേദം 2, 3 പ്രകാരമുള്ള നിയമങ്ങൾ 368-ആം അനുച്ഛേദ പ്രകാരമുള്ള ഭരണഘടനാ ഭേദഗതിയായി കണക്കാക്കില്ല."
         },
         {
           "en": "Articles 5 and 6 deal with citizenship (6: people who migrated from Pakistan).",
@@ -2300,7 +2300,7 @@
       ],
       "memory_tip": {
         "en": "Budded: height 125, girth 50. Question 80 of this paper asks the same point.",
-        "ml": "ബഡ്ഡ് മരം: ഉയരം 125, വണ്ണം 50. ഇതേ ചോദ്യപേപ്പറിലെ 80-ാം ചോദ്യവും ഇതുതന്നെ."
+        "ml": "ബഡ്ഡ് മരം: ഉയരം 125, വണ്ണം 50. ഇതേ ചോദ്യപേപ്പറിലെ 80-ആം ചോദ്യവും ഇതുതന്നെ."
       },
       "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
       "review_status": "unreviewed"
@@ -3073,7 +3073,7 @@
       "deleted": false,
       "explanation": {
         "en": "PSC's key is B (sodium sulphate), but this looks doubtful. The chemical recommended to stop darkening and give good colour is sodium bisulphite, and question 95 of this same paper accepts that. Option A (printed 'bisulphate') seems closer.",
-        "ml": "PSC ഉത്തരസൂചിക B (സോഡിയം സൾഫേറ്റ്) ആണ്; എന്നാൽ ഇത് സംശയകരമാണ്. ഷീറ്റ് കറുക്കാതെ നല്ല നിറം കിട്ടാൻ ശുപാർശ ചെയ്യുന്നത് സോഡിയം ബൈസൾഫൈറ്റ് ആണ്; ഇതേ പേപ്പറിലെ 95-ാം ചോദ്യവും അത് ശരിവയ്ക്കുന്നു. 'ബൈ സൾഫേറ്റ്' എന്ന് അച്ചടിച്ച ഓപ്ഷൻ A ആണ് കൂടുതൽ യോജിക്കുന്നത്."
+        "ml": "PSC ഉത്തരസൂചിക B (സോഡിയം സൾഫേറ്റ്) ആണ്; എന്നാൽ ഇത് സംശയകരമാണ്. ഷീറ്റ് കറുക്കാതെ നല്ല നിറം കിട്ടാൻ ശുപാർശ ചെയ്യുന്നത് സോഡിയം ബൈസൾഫൈറ്റ് ആണ്; ഇതേ പേപ്പറിലെ 95-ആം ചോദ്യവും അത് ശരിവയ്ക്കുന്നു. 'ബൈ സൾഫേറ്റ്' എന്ന് അച്ചടിച്ച ഓപ്ഷൻ A ആണ് കൂടുതൽ യോജിക്കുന്നത്."
       },
       "facts": [
         {
@@ -3094,7 +3094,7 @@
       "review_status": "needs_check",
       "attention": {
         "en": "PSC's final key says sodium sulphate (B). The chemical recommended to stop rubber sheets darkening is sodium bisulphite, and Q95 of this same paper agrees. Option A, printed as \"bisulphate\", looks closer. If you have a Rubber Board handbook, please tell us what it says.",
-        "ml": "PSC-യുടെ അന്തിമ ഉത്തരസൂചിക സോഡിയം സൾഫേറ്റ് (B) ആണ്. റബ്ബർ ഷീറ്റ് കറുക്കുന്നത് തടയാൻ ശുപാർശ ചെയ്യുന്നത് സോഡിയം ബൈസൾഫൈറ്റ് ആണ്; ഇതേ പേപ്പറിലെ 95-ാം ചോദ്യവും അതു ശരിവയ്ക്കുന്നു. ‘ബൈ സൾഫേറ്റ്’ എന്ന് അച്ചടിച്ച ഓപ്ഷൻ A ആണ് കൂടുതൽ അടുത്തത്. റബ്ബർ ബോർഡിന്റെ കൈപ്പുസ്തകം കൈവശമുണ്ടെങ്കിൽ അതിൽ എന്താണെന്ന് അറിയിക്കുക."
+        "ml": "PSC-യുടെ അന്തിമ ഉത്തരസൂചിക സോഡിയം സൾഫേറ്റ് (B) ആണ്. റബ്ബർ ഷീറ്റ് കറുക്കുന്നത് തടയാൻ ശുപാർശ ചെയ്യുന്നത് സോഡിയം ബൈസൾഫൈറ്റ് ആണ്; ഇതേ പേപ്പറിലെ 95-ആം ചോദ്യവും അതു ശരിവയ്ക്കുന്നു. ‘ബൈ സൾഫേറ്റ്’ എന്ന് അച്ചടിച്ച ഓപ്ഷൻ A ആണ് കൂടുതൽ അടുത്തത്. റബ്ബർ ബോർഡിന്റെ കൈപ്പുസ്തകം കൈവശമുണ്ടെങ്കിൽ അതിൽ എന്താണെന്ന് അറിയിക്കുക."
       }
     },
     {

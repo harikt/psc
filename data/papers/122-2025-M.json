@@ -8,6 +8,7 @@
     "medium": "Malayalam",
     "booklet": "A",
     "answer_key_status": "final",
+    "english_prevails": true,
     "sources": {
       "question_paper": "https://www.keralapsc.gov.in/sites/default/files/2025-09/122-2025-M-A.pdf",
       "answer_key": "https://www.keralapsc.gov.in/sites/default/files/2025-11/finalkeyforomr122_25_m.pdf"
@@ -160,7 +161,7 @@
       },
       "explanation": {
         "en": "(i) Mangal Pande of the 34th Bengal Native Infantry attacked his officers at Barrackpore (29 March 1857) and was hanged on 8 April 1857. (iii) Hugh Rose's tribute to Rani Lakshmibai is well known. (ii) is wrong: Bahadur Shah II was captured and exiled to Rangoon, where he died in 1862. (iv) is wrong: South India was largely unaffected.",
-        "ml": "(i) 34-ാം ബംഗാൾ നേറ്റീവ് ഇൻഫൻട്രിയിലെ മംഗൾ പാണ്ഡെ ബാരക്പൂരിൽ (1857 മാർച്ച് 29) മേലുദ്യോഗസ്ഥരെ ആക്രമിച്ചു; 1857 ഏപ്രിൽ 8-ന് തൂക്കിലേറ്റപ്പെട്ടു. (iii) ഹ്യൂ റോസിന്റെ ആദരാഞ്ജലി പ്രസിദ്ധമാണ്. (ii) തെറ്റ്: ബഹദൂർ ഷാ രണ്ടാമനെ പിടികൂടി റംഗൂണിലേക്ക് നാടുകടത്തി; 1862-ൽ അവിടെ മരിച്ചു. (iv) തെറ്റ്: ദക്ഷിണേന്ത്യയെ കലാപം കാര്യമായി ബാധിച്ചില്ല."
+        "ml": "(i) 34-ആം ബംഗാൾ നേറ്റീവ് ഇൻഫൻട്രിയിലെ മംഗൾ പാണ്ഡെ ബാരക്പൂരിൽ (1857 മാർച്ച് 29) മേലുദ്യോഗസ്ഥരെ ആക്രമിച്ചു; 1857 ഏപ്രിൽ 8-ന് തൂക്കിലേറ്റപ്പെട്ടു. (iii) ഹ്യൂ റോസിന്റെ ആദരാഞ്ജലി പ്രസിദ്ധമാണ്. (ii) തെറ്റ്: ബഹദൂർ ഷാ രണ്ടാമനെ പിടികൂടി റംഗൂണിലേക്ക് നാടുകടത്തി; 1862-ൽ അവിടെ മരിച്ചു. (iv) തെറ്റ്: ദക്ഷിണേന്ത്യയെ കലാപം കാര്യമായി ബാധിച്ചില്ല."
       },
       "facts": [
         {
@@ -832,7 +833,7 @@
       "facts": [
         {
           "en": "GST came into force on 1 July 2017 (101st Constitutional Amendment).",
-          "ml": "ജിഎസ്ടി 2017 ജൂലൈ 1-ന് നിലവിൽ വന്നു (101-ാം ഭരണഘടനാ ഭേദഗതി)."
+          "ml": "ജിഎസ്ടി 2017 ജൂലൈ 1-ന് നിലവിൽ വന്നു (101-ആം ഭരണഘടനാ ഭേദഗതി)."
         },
         {
           "en": "Article 279A provides for the GST Council, chaired by the Union Finance Minister.",
@@ -2136,16 +2137,16 @@
       "deleted": false,
       "explanation": {
         "en": "The key says all three are correct: at the 38th National Games, Uttarakhand (Jan–Feb 2025), Sawan Barwal won the men's 10,000 m gold with a record, swimmer Dhinidhi Desinghu won gold with record swims, and weightlifter Mehak Sharma won gold with a record lift. (Record details not independently verified.)",
-        "ml": "മൂന്നും ശരിയാണെന്നാണ് കീ: 38-ാമത് ദേശീയ ഗെയിംസിൽ (ഉത്തരാഖണ്ഡ്, 2025 ജനുവരി–ഫെബ്രുവരി) സാവൻ ബർവാൾ 10,000 മീറ്ററിൽ റെക്കോർഡോടെ സ്വർണ്ണം നേടി; നീന്തൽ താരം ധിനിധി ദേശിങ്കു റെക്കോർഡോടെ സ്വർണ്ണം നേടി; ഭാരോദ്വഹനത്തിൽ മെഹക് ശർമ്മ റെക്കോർഡോടെ സ്വർണ്ണം നേടി. (റെക്കോർഡ് വിവരങ്ങൾ സ്വതന്ത്രമായി പരിശോധിച്ചിട്ടില്ല.)"
+        "ml": "മൂന്നും ശരിയാണെന്നാണ് കീ: 38-ആമത് ദേശീയ ഗെയിംസിൽ (ഉത്തരാഖണ്ഡ്, 2025 ജനുവരി–ഫെബ്രുവരി) സാവൻ ബർവാൾ 10,000 മീറ്ററിൽ റെക്കോർഡോടെ സ്വർണ്ണം നേടി; നീന്തൽ താരം ധിനിധി ദേശിങ്കു റെക്കോർഡോടെ സ്വർണ്ണം നേടി; ഭാരോദ്വഹനത്തിൽ മെഹക് ശർമ്മ റെക്കോർഡോടെ സ്വർണ്ണം നേടി. (റെക്കോർഡ് വിവരങ്ങൾ സ്വതന്ത്രമായി പരിശോധിച്ചിട്ടില്ല.)"
       },
       "facts": [
         {
           "en": "The 38th National Games were held in Uttarakhand from 28 January to 14 February 2025; Services (SSCB) topped the medal table.",
-          "ml": "38-ാമത് ദേശീയ ഗെയിംസ് 2025 ജനുവരി 28 മുതൽ ഫെബ്രുവരി 14 വരെ ഉത്തരാഖണ്ഡിൽ നടന്നു; സർവീസസ് (SSCB) മെഡൽ പട്ടികയിൽ ഒന്നാമതെത്തി."
+          "ml": "38-ആമത് ദേശീയ ഗെയിംസ് 2025 ജനുവരി 28 മുതൽ ഫെബ്രുവരി 14 വരെ ഉത്തരാഖണ്ഡിൽ നടന്നു; സർവീസസ് (SSCB) മെഡൽ പട്ടികയിൽ ഒന്നാമതെത്തി."
         },
         {
           "en": "The 37th National Games were held in Goa (2023); Kerala hosted the 35th National Games in 2015.",
-          "ml": "37-ാമത് ദേശീയ ഗെയിംസ് ഗോവയിൽ (2023); 35-ാമത് ദേശീയ ഗെയിംസിന് 2015-ൽ കേരളം ആതിഥേയത്വം വഹിച്ചു."
+          "ml": "37-ആമത് ദേശീയ ഗെയിംസ് ഗോവയിൽ (2023); 35-ആമത് ദേശീയ ഗെയിംസിന് 2015-ൽ കേരളം ആതിഥേയത്വം വഹിച്ചു."
         }
       ],
       "memory_tip": null,

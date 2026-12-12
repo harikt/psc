@@ -8,6 +8,7 @@
     "medium": "Malayalam",
     "booklet": "A",
     "answer_key_status": "final",
+    "english_prevails": true,
     "sources": {
       "question_paper": "https://www.keralapsc.gov.in/sites/default/files/2025-09/119-2025-M-A_0.pdf",
       "answer_key": "https://www.keralapsc.gov.in/sites/default/files/2025-10/finalkey-malayalam-25.pdf"
@@ -36,7 +37,7 @@
       "deleted": false,
       "explanation": {
         "en": "Sree Chithira Thirunal Balarama Varma issued the Temple Entry Proclamation on 12 November 1936 (his 24th birthday), opening Travancore's government-controlled temples to all Hindus regardless of caste.",
-        "ml": "ശ്രീചിത്തിര തിരുനാൾ ബാലരാമവർമ്മ 1936 നവംബർ 12-ന് (അദ്ദേഹത്തിന്റെ 24-ാം പിറന്നാളിന്) ക്ഷേത്രപ്രവേശന വിളംബരം പുറപ്പെടുവിച്ചു. ജാതിഭേദമില്ലാതെ എല്ലാ ഹിന്ദുക്കൾക്കും തിരുവിതാംകൂറിലെ സർക്കാർ ക്ഷേത്രങ്ങളിൽ പ്രവേശനം ലഭിച്ചു."
+        "ml": "ശ്രീചിത്തിര തിരുനാൾ ബാലരാമവർമ്മ 1936 നവംബർ 12-ന് (അദ്ദേഹത്തിന്റെ 24-ആം പിറന്നാളിന്) ക്ഷേത്രപ്രവേശന വിളംബരം പുറപ്പെടുവിച്ചു. ജാതിഭേദമില്ലാതെ എല്ലാ ഹിന്ദുക്കൾക്കും തിരുവിതാംകൂറിലെ സർക്കാർ ക്ഷേത്രങ്ങളിൽ പ്രവേശനം ലഭിച്ചു."
       },
       "facts": [
         {
@@ -507,12 +508,12 @@
       "deleted": false,
       "explanation": {
         "en": "The 19th G20 Summit was held in Rio de Janeiro, Brazil, on 18-19 November 2024 under Brazil's presidency.",
-        "ml": "19-ാമത് ജി20 ഉച്ചകോടി ബ്രസീലിന്റെ അധ്യക്ഷതയിൽ 2024 നവംബർ 18-19 തീയതികളിൽ റിയോ ഡി ജനീറോയിൽ നടന്നു."
+        "ml": "19-ആമത് ജി20 ഉച്ചകോടി ബ്രസീലിന്റെ അധ്യക്ഷതയിൽ 2024 നവംബർ 18-19 തീയതികളിൽ റിയോ ഡി ജനീറോയിൽ നടന്നു."
       },
       "facts": [
         {
           "en": "New Delhi hosted the 18th G20 Summit in September 2023, where the African Union became a permanent member.",
-          "ml": "2023 സെപ്റ്റംബറിൽ ന്യൂഡൽഹിയിൽ 18-ാമത് ജി20 ഉച്ചകോടി; ആഫ്രിക്കൻ യൂണിയൻ സ്ഥിരാംഗമായി."
+          "ml": "2023 സെപ്റ്റംബറിൽ ന്യൂഡൽഹിയിൽ 18-ആമത് ജി20 ഉച്ചകോടി; ആഫ്രിക്കൻ യൂണിയൻ സ്ഥിരാംഗമായി."
         },
         {
           "en": "Johannesburg, South Africa hosted the 2025 G20 Summit — the first in Africa.",
@@ -549,16 +550,16 @@
       "deleted": false,
       "explanation": {
         "en": "The 12th Five Year Plan (2012-17), the last one, had the theme 'Faster, More Inclusive and Sustainable Growth'. Planning Commission was replaced by NITI Aayog in 2015.",
-        "ml": "അവസാന പഞ്ചവത്സര പദ്ധതിയായ 12-ാം പദ്ധതിയുടെ (2012-17) ലക്ഷ്യം 'വേഗതയേറിയതും കൂടുതൽ ഉൾക്കൊള്ളുന്നതും സുസ്ഥിരവുമായ വളർച്ച' ആയിരുന്നു. 2015-ൽ ആസൂത്രണ കമ്മീഷനു പകരം നീതി ആയോഗ് വന്നു."
+        "ml": "അവസാന പഞ്ചവത്സര പദ്ധതിയായ 12-ആം പദ്ധതിയുടെ (2012-17) ലക്ഷ്യം 'വേഗതയേറിയതും കൂടുതൽ ഉൾക്കൊള്ളുന്നതും സുസ്ഥിരവുമായ വളർച്ച' ആയിരുന്നു. 2015-ൽ ആസൂത്രണ കമ്മീഷനു പകരം നീതി ആയോഗ് വന്നു."
       },
       "facts": [
         {
           "en": "The 11th Plan (2007-12) aimed at 'Faster and More Inclusive Growth'.",
-          "ml": "11-ാം പദ്ധതി (2007-12): 'വേഗതയേറിയതും കൂടുതൽ ഉൾക്കൊള്ളുന്നതുമായ വളർച്ച'."
+          "ml": "11-ആം പദ്ധതി (2007-12): 'വേഗതയേറിയതും കൂടുതൽ ഉൾക്കൊള്ളുന്നതുമായ വളർച്ച'."
         },
         {
           "en": "'Garibi Hatao' was the slogan of the 5th Plan (1974-79) era under Indira Gandhi.",
-          "ml": "'ഗരീബി ഹഠാവോ' ഇന്ദിരാഗാന്ധിയുടെ കാലത്തെ 5-ാം പദ്ധതിയുമായി (1974-79) ബന്ധപ്പെട്ട മുദ്രാവാക്യം."
+          "ml": "'ഗരീബി ഹഠാവോ' ഇന്ദിരാഗാന്ധിയുടെ കാലത്തെ 5-ആം പദ്ധതിയുമായി (1974-79) ബന്ധപ്പെട്ട മുദ്രാവാക്യം."
         },
         {
           "en": "The 1st Plan (1951-56) gave priority to agriculture.",
@@ -676,7 +677,7 @@
         },
         {
           "en": "GST came into force on 1 July 2017 through the 101st Constitutional Amendment.",
-          "ml": "101-ാം ഭരണഘടനാ ഭേദഗതിയിലൂടെ 2017 ജൂലൈ 1-ന് ജിഎസ്ടി നിലവിൽ വന്നു."
+          "ml": "101-ആം ഭരണഘടനാ ഭേദഗതിയിലൂടെ 2017 ജൂലൈ 1-ന് ജിഎസ്ടി നിലവിൽ വന്നു."
         }
       ],
       "memory_tip": null,
@@ -835,12 +836,12 @@
       "deleted": false,
       "explanation": {
         "en": "Dr. Arvind Panagariya, former Vice-Chairman of NITI Aayog, was appointed Chairman of the 16th Finance Commission on 31 December 2023 (for the period 2026-31).",
-        "ml": "നീതി ആയോഗ് മുൻ ഉപാധ്യക്ഷൻ ഡോ. അരവിന്ദ് പനഗരിയയെ 2023 ഡിസംബർ 31-ന് 16-ാം ധനകാര്യ കമ്മീഷൻ ചെയർമാനായി നിയമിച്ചു (2026-31 കാലയളവിലേക്ക്)."
+        "ml": "നീതി ആയോഗ് മുൻ ഉപാധ്യക്ഷൻ ഡോ. അരവിന്ദ് പനഗരിയയെ 2023 ഡിസംബർ 31-ന് 16-ആം ധനകാര്യ കമ്മീഷൻ ചെയർമാനായി നിയമിച്ചു (2026-31 കാലയളവിലേക്ക്)."
       },
       "facts": [
         {
           "en": "N.K. Singh chaired the 15th Finance Commission.",
-          "ml": "15-ാം ധനകാര്യ കമ്മീഷൻ ചെയർമാൻ എൻ.കെ. സിംഗ്."
+          "ml": "15-ആം ധനകാര്യ കമ്മീഷൻ ചെയർമാൻ എൻ.കെ. സിംഗ്."
         },
         {
           "en": "The Finance Commission is constituted under Article 280; K.C. Neogy chaired the first (1951).",
@@ -889,7 +890,7 @@
       "deleted": false,
       "explanation": {
         "en": "The 42nd Amendment (1976) made so many changes (Preamble, Fundamental Duties, etc.) that it is called the 'Mini-Constitution'.",
-        "ml": "ആമുഖം, മൗലിക കടമകൾ തുടങ്ങി ഏറെ മാറ്റങ്ങൾ വരുത്തിയതിനാൽ 42-ാം ഭേദഗതി (1976) 'മിനി ഭരണഘടന' എന്നറിയപ്പെടുന്നു."
+        "ml": "ആമുഖം, മൗലിക കടമകൾ തുടങ്ങി ഏറെ മാറ്റങ്ങൾ വരുത്തിയതിനാൽ 42-ആം ഭേദഗതി (1976) 'മിനി ഭരണഘടന' എന്നറിയപ്പെടുന്നു."
       },
       "facts": [
         {
@@ -898,7 +899,7 @@
         },
         {
           "en": "The 44th Amendment (1978) removed the Right to Property from Fundamental Rights.",
-          "ml": "44-ാം ഭേദഗതി (1978) സ്വത്തവകാശത്തെ മൗലികാവകാശങ്ങളിൽനിന്ന് നീക്കി."
+          "ml": "44-ആം ഭേദഗതി (1978) സ്വത്തവകാശത്തെ മൗലികാവകാശങ്ങളിൽനിന്ന് നീക്കി."
         }
       ],
       "memory_tip": null,
@@ -1076,7 +1077,7 @@
       "facts": [
         {
           "en": "The 61st Amendment (1988) lowered the voting age from 21 to 18.",
-          "ml": "61-ാം ഭേദഗതി (1988) വോട്ടിംഗ് പ്രായം 21-ൽ നിന്ന് 18 ആക്കി."
+          "ml": "61-ആം ഭേദഗതി (1988) വോട്ടിംഗ് പ്രായം 21-ൽ നിന്ന് 18 ആക്കി."
         },
         {
           "en": "Citizenship is dealt with in Part II (Articles 5-11) and the Citizenship Act, 1955.",

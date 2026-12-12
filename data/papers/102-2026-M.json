@@ -12,6 +12,7 @@
     "medium": "Malayalam",
     "booklet": "A",
     "answer_key_status": "provisional",
+    "english_prevails": true,
     "sources": {
       "question_paper": "https://www.keralapsc.gov.in/sites/default/files/2026-12/102-2026-M_A.pdf",
       "answer_key": "https://www.keralapsc.gov.in/sites/default/files/2026-12/102-26%20AK%20M.pdf"
@@ -40,21 +41,21 @@
       "deleted": false,
       "explanation": {
         "en": "The Barrackpore Mutiny (November 1824) was by the 47th Bengal Native Infantry, which refused to march to Burma during the First Anglo-Burmese War (crossing the sea was against caste rules). The British fired on the sepoys and the regiment was disbanded.",
-        "ml": "ഒന്നാം ആംഗ്ലോ-ബർമീസ് യുദ്ധകാലത്ത് (1824) ബർമ്മയിലേക്ക് പോകാൻ വിസമ്മതിച്ച 47-ാം ബംഗാൾ നേറ്റീവ് ഇൻഫൻട്രിയാണ് ബാരക്പൂർ കലാപം നടത്തിയത്. കടൽ കടക്കുന്നത് ജാതിവിലക്കായി കണ്ടു. ബ്രിട്ടീഷുകാർ വെടിയുതിർക്കുകയും റെജിമെന്റ് പിരിച്ചുവിടുകയും ചെയ്തു."
+        "ml": "ഒന്നാം ആംഗ്ലോ-ബർമീസ് യുദ്ധകാലത്ത് (1824) ബർമ്മയിലേക്ക് പോകാൻ വിസമ്മതിച്ച 47-ആം ബംഗാൾ നേറ്റീവ് ഇൻഫൻട്രിയാണ് ബാരക്പൂർ കലാപം നടത്തിയത്. കടൽ കടക്കുന്നത് ജാതിവിലക്കായി കണ്ടു. ബ്രിട്ടീഷുകാർ വെടിയുതിർക്കുകയും റെജിമെന്റ് പിരിച്ചുവിടുകയും ചെയ്തു."
       },
       "facts": [
         {
           "en": "34th BNI: Mangal Pandey's regiment; it was disbanded after his attack at Barrackpore on 29 March 1857.",
-          "ml": "34-ാം ബംഗാൾ നേറ്റീവ് ഇൻഫൻട്രി: മംഗൾ പാണ്ഡെയുടെ റെജിമെന്റ്; 1857 മാർച്ച് 29-ലെ ബാരക്പൂർ സംഭവത്തിനുശേഷം പിരിച്ചുവിട്ടു."
+          "ml": "34-ആം ബംഗാൾ നേറ്റീവ് ഇൻഫൻട്രി: മംഗൾ പാണ്ഡെയുടെ റെജിമെന്റ്; 1857 മാർച്ച് 29-ലെ ബാരക്പൂർ സംഭവത്തിനുശേഷം പിരിച്ചുവിട്ടു."
         },
         {
           "en": "19th BNI: refused the new Enfield cartridges at Berhampore in February 1857 and was disbanded.",
-          "ml": "19-ാം ബംഗാൾ നേറ്റീവ് ഇൻഫൻട്രി: 1857 ഫെബ്രുവരിയിൽ ബെർഹാംപൂരിൽ പുതിയ കാട്രിഡ്ജുകൾ നിരസിച്ചു; പിരിച്ചുവിട്ടു."
+          "ml": "19-ആം ബംഗാൾ നേറ്റീവ് ഇൻഫൻട്രി: 1857 ഫെബ്രുവരിയിൽ ബെർഹാംപൂരിൽ പുതിയ കാട്രിഡ്ജുകൾ നിരസിച്ചു; പിരിച്ചുവിട്ടു."
         }
       ],
       "memory_tip": {
         "en": "Barrackpore has two mutinies: 1824 = 47th, 1857 = 34th (Mangal Pandey).",
-        "ml": "ബാരക്പൂരിൽ രണ്ട് കലാപങ്ങൾ: 1824 – 47-ാം റെജിമെന്റ്, 1857 – 34-ാം റെജിമെന്റ് (മംഗൾ പാണ്ഡെ)."
+        "ml": "ബാരക്പൂരിൽ രണ്ട് കലാപങ്ങൾ: 1824 – 47-ആം റെജിമെന്റ്, 1857 – 34-ആം റെജിമെന്റ് (മംഗൾ പാണ്ഡെ)."
       },
       "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
       "review_status": "unreviewed"
@@ -781,7 +782,7 @@
         },
         {
           "en": "GST came into force on 1 July 2017 through the 101st Constitutional Amendment.",
-          "ml": "101-ാം ഭരണഘടനാ ഭേദഗതിയിലൂടെ 2017 ജൂലൈ 1-ന് GST നിലവിൽ വന്നു."
+          "ml": "101-ആം ഭരണഘടനാ ഭേദഗതിയിലൂടെ 2017 ജൂലൈ 1-ന് GST നിലവിൽ വന്നു."
         }
       ],
       "memory_tip": {
@@ -818,7 +819,7 @@
       "facts": [
         {
           "en": "India holds the BRICS chair in 2026 and hosts the 18th summit; the 17th summit was held in Rio de Janeiro, Brazil (July 2025).",
-          "ml": "2026-ൽ ബ്രിക്സ് അധ്യക്ഷപദവി ഇന്ത്യയ്ക്ക്; 18-ാം ഉച്ചകോടിയുടെ ആതിഥേയൻ ഇന്ത്യ. 17-ാം ഉച്ചകോടി റിയോ ഡി ജനീറോയിൽ (2025 ജൂലൈ)."
+          "ml": "2026-ൽ ബ്രിക്സ് അധ്യക്ഷപദവി ഇന്ത്യയ്ക്ക്; 18-ആം ഉച്ചകോടിയുടെ ആതിഥേയൻ ഇന്ത്യ. 17-ആം ഉച്ചകോടി റിയോ ഡി ജനീറോയിൽ (2025 ജൂലൈ)."
         },
         {
           "en": "CBAM puts a carbon price on imports into the EU of carbon-intensive goods such as steel, aluminium, cement and fertilisers.",
@@ -851,12 +852,12 @@
       "deleted": false,
       "explanation": {
         "en": "Article 43B (a Directive Principle added by the 97th Amendment, 2011) asks the State to promote voluntary formation, autonomous functioning, democratic control and professional management of cooperative societies.",
-        "ml": "97-ാം ഭേദഗതി (2011) കൂട്ടിച്ചേർത്ത ആർട്ടിക്കിൾ 43B, സഹകരണ സംഘങ്ങളുടെ സ്വമേധയാ രൂപീകരണം, സ്വയംഭരണം, ജനാധിപത്യ നിയന്ത്രണം, പ്രൊഫഷണൽ മാനേജ്മെന്റ് എന്നിവ പ്രോത്സാഹിപ്പിക്കാൻ നിർദ്ദേശിക്കുന്നു."
+        "ml": "97-ആം ഭേദഗതി (2011) കൂട്ടിച്ചേർത്ത ആർട്ടിക്കിൾ 43B, സഹകരണ സംഘങ്ങളുടെ സ്വമേധയാ രൂപീകരണം, സ്വയംഭരണം, ജനാധിപത്യ നിയന്ത്രണം, പ്രൊഫഷണൽ മാനേജ്മെന്റ് എന്നിവ പ്രോത്സാഹിപ്പിക്കാൻ നിർദ്ദേശിക്കുന്നു."
       },
       "facts": [
         {
           "en": "Article 43A: workers' participation in management of industries (42nd Amendment, 1976).",
-          "ml": "ആർട്ടിക്കിൾ 43A: വ്യവസായ മാനേജ്മെന്റിൽ തൊഴിലാളി പങ്കാളിത്തം (42-ാം ഭേദഗതി, 1976)."
+          "ml": "ആർട്ടിക്കിൾ 43A: വ്യവസായ മാനേജ്മെന്റിൽ തൊഴിലാളി പങ്കാളിത്തം (42-ആം ഭേദഗതി, 1976)."
         },
         {
           "en": "Article 44: Uniform Civil Code.",
@@ -864,11 +865,11 @@
         },
         {
           "en": "Article 48A: protection of environment, forests and wildlife (42nd Amendment).",
-          "ml": "ആർട്ടിക്കിൾ 48A: പരിസ്ഥിതി, വനം, വന്യജീവി സംരക്ഷണം (42-ാം ഭേദഗതി)."
+          "ml": "ആർട്ടിക്കിൾ 48A: പരിസ്ഥിതി, വനം, വന്യജീവി സംരക്ഷണം (42-ആം ഭേദഗതി)."
         },
         {
           "en": "The 97th Amendment also made forming cooperatives a fundamental right (Art. 19(1)(c)) and added Part IXB.",
-          "ml": "97-ാം ഭേദഗതി സഹകരണ സംഘം രൂപീകരിക്കുന്നത് മൗലികാവകാശമാക്കി (19(1)(c)), ഭാഗം IXB കൂട്ടിച്ചേർത്തു."
+          "ml": "97-ആം ഭേദഗതി സഹകരണ സംഘം രൂപീകരിക്കുന്നത് മൗലികാവകാശമാക്കി (19(1)(c)), ഭാഗം IXB കൂട്ടിച്ചേർത്തു."
         }
       ],
       "memory_tip": null,
@@ -918,7 +919,7 @@
         },
         {
           "en": "The 1st Finance Commission was chaired by K.C. Neogy (1951); the 16th is chaired by Arvind Panagariya.",
-          "ml": "ഒന്നാം ധനകാര്യ കമ്മീഷൻ അധ്യക്ഷൻ കെ.സി. നിയോഗി (1951); 16-ാം കമ്മീഷൻ അധ്യക്ഷൻ അരവിന്ദ് പനഗരിയ."
+          "ml": "ഒന്നാം ധനകാര്യ കമ്മീഷൻ അധ്യക്ഷൻ കെ.സി. നിയോഗി (1951); 16-ആം കമ്മീഷൻ അധ്യക്ഷൻ അരവിന്ദ് പനഗരിയ."
         }
       ],
       "memory_tip": null,
@@ -952,16 +953,16 @@
       "facts": [
         {
           "en": "The Eighth Schedule has 22 languages. Konkani, Manipuri and Nepali were added by the 71st Amendment (1992); Bodo, Dogri, Maithili and Santali by the 92nd Amendment (2003).",
-          "ml": "എട്ടാം ഷെഡ്യൂളിൽ 22 ഭാഷകൾ. കൊങ്കണി, മണിപ്പൂരി, നേപ്പാളി – 71-ാം ഭേദഗതി (1992); ബോഡോ, ഡോഗ്രി, മൈഥിലി, സന്താലി – 92-ാം ഭേദഗതി (2003)."
+          "ml": "എട്ടാം ഷെഡ്യൂളിൽ 22 ഭാഷകൾ. കൊങ്കണി, മണിപ്പൂരി, നേപ്പാളി – 71-ആം ഭേദഗതി (1992); ബോഡോ, ഡോഗ്രി, മൈഥിലി, സന്താലി – 92-ആം ഭേദഗതി (2003)."
         },
         {
           "en": "Sindhi was added by the 21st Amendment (1967).",
-          "ml": "സിന്ധി – 21-ാം ഭേദഗതി (1967)."
+          "ml": "സിന്ധി – 21-ആം ഭേദഗതി (1967)."
         }
       ],
       "memory_tip": {
         "en": "92nd Amendment = 'BDMS': Bodo, Dogri, Maithili, Santali.",
-        "ml": "92-ാം ഭേദഗതി = ബോഡോ, ഡോഗ്രി, മൈഥിലി, സന്താലി (BDMS)."
+        "ml": "92-ആം ഭേദഗതി = ബോഡോ, ഡോഗ്രി, മൈഥിലി, സന്താലി (BDMS)."
       },
       "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
       "review_status": "unreviewed"
@@ -1009,7 +1010,7 @@
         },
         {
           "en": "Education, forests, weights and measures, wildlife protection and administration of justice moved to the Concurrent List by the 42nd Amendment (1976).",
-          "ml": "വിദ്യാഭ്യാസം, വനം, അളവുതൂക്കം, വന്യജീവി സംരക്ഷണം, നീതിനിർവഹണം എന്നിവ 42-ാം ഭേദഗതിയിലൂടെ (1976) കൺകറന്റ് ലിസ്റ്റിലേക്ക് മാറ്റി."
+          "ml": "വിദ്യാഭ്യാസം, വനം, അളവുതൂക്കം, വന്യജീവി സംരക്ഷണം, നീതിനിർവഹണം എന്നിവ 42-ആം ഭേദഗതിയിലൂടെ (1976) കൺകറന്റ് ലിസ്റ്റിലേക്ക് മാറ്റി."
         }
       ],
       "memory_tip": null,
@@ -2428,16 +2429,16 @@
       "deleted": false,
       "explanation": {
         "en": "The 50th Vayalar Award (announced October 2026) went to R. Rajasree for her novel \"Athreyakam\" (ആത്രേയകം). The paper prints it as \"Agneyakam\", apparently a misprint, but option B is clearly the intended answer.",
-        "ml": "50-ാമത് വയലാർ പുരസ്കാരം (2026 ഒക്ടോബർ) ആർ. രാജശ്രീയുടെ \"ആത്രേയകം\" എന്ന നോവലിന്. ചോദ്യപേപ്പറിൽ \"ആഗ്നേയകം\" എന്നത് അച്ചടിപ്പിശകാണെന്ന് തോന്നുന്നു; ഉദ്ദേശിച്ച ഉത്തരം B തന്നെ."
+        "ml": "50-ആമത് വയലാർ പുരസ്കാരം (2026 ഒക്ടോബർ) ആർ. രാജശ്രീയുടെ \"ആത്രേയകം\" എന്ന നോവലിന്. ചോദ്യപേപ്പറിൽ \"ആഗ്നേയകം\" എന്നത് അച്ചടിപ്പിശകാണെന്ന് തോന്നുന്നു; ഉദ്ദേശിച്ച ഉത്തരം B തന്നെ."
       },
       "facts": [
         {
           "en": "Thapomayiyude Achan by E. Santhosh Kumar won the 49th Vayalar Award (2025).",
-          "ml": "ഇ. സന്തോഷ് കുമാറിന്റെ \"തപോമയിയുടെ അച്ഛൻ\": 49-ാമത് വയലാർ പുരസ്കാരം (2025)."
+          "ml": "ഇ. സന്തോഷ് കുമാറിന്റെ \"തപോമയിയുടെ അച്ഛൻ\": 49-ആമത് വയലാർ പുരസ്കാരം (2025)."
         },
         {
           "en": "Meesha by S. Hareesh won the 46th Vayalar Award (2022) and the JCB Prize (2020, translation \"Moustache\").",
-          "ml": "എസ്. ഹരീഷിന്റെ \"മീശ\": 46-ാമത് വയലാർ പുരസ്കാരം (2022); ഇംഗ്ലീഷ് പരിഭാഷ \"Moustache\" 2020-ലെ JCB പുരസ്കാരം."
+          "ml": "എസ്. ഹരീഷിന്റെ \"മീശ\": 46-ആമത് വയലാർ പുരസ്കാരം (2022); ഇംഗ്ലീഷ് പരിഭാഷ \"Moustache\" 2020-ലെ JCB പുരസ്കാരം."
         },
         {
           "en": "Vayalar Award: instituted in memory of poet Vayalar Ramavarma; ₹1 lakh and a sculpture by Kanayi Kunhiraman. First winner (1977): Lalithambika Antharjanam for Agnisakshi.",

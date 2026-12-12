@@ -1,0 +1,353 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#0f6b5c" />
+    <meta name="description" content="Kerala PSC LD Typist, Stenographer and Office Assistant previous question papers with answers and explanations. MS Word, Excel, PowerPoint and typewriting questions. Practise full papers or take a free mock test." />
+    <link rel="icon" type="image/png" sizes="32x32" href="/psc/icons/favicon-32.png" />
+    <link rel="apple-touch-icon" href="/psc/icons/apple-touch-icon.png" />
+    <meta name="apple-mobile-web-app-title" content="Utharam" />
+    <title>Typist and Office Assistant Previous Question Papers | Kerala PSC</title>
+    <style>
+/* Colours, shared by the app (styles.css) and the exam landing pages (landing.css). */
+:root {
+  --bg: #f6f4ef;
+  --surface: #ffffff;
+  --text: #1d2330;
+  --muted: #6b7280;
+  --line: #e4e0d6;
+  --accent: #0f6b5c;
+  --accent-soft: #e2f1ee;
+  --ok: #157f3b;
+  --ok-soft: #e3f5e8;
+  --bad: #b42318;
+  --bad-soft: #fde8e6;
+  --warn: #9a6700;
+  --warn-soft: #fff4d6;
+  --radius: 12px;
+  color-scheme: light;
+}
+
+/* Dark theme: chosen explicitly (data-theme="dark"), or by the system when the user picked Auto. */
+:root[data-theme="dark"] {
+  --bg: #14171c;
+  --surface: #1d2128;
+  --text: #e8e6e1;
+  --muted: #9aa1ad;
+  --line: #2e333c;
+  --accent: #4cc3a8;
+  --accent-soft: #1b3530;
+  --ok: #5bd17f;
+  --ok-soft: #173322;
+  --bad: #ff7b6e;
+  --bad-soft: #3a1d1a;
+  --warn: #f2c14e;
+  --warn-soft: #3a3016;
+  color-scheme: dark;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --bg: #14171c;
+    --surface: #1d2128;
+    --text: #e8e6e1;
+    --muted: #9aa1ad;
+    --line: #2e333c;
+    --accent: #4cc3a8;
+    --accent-soft: #1b3530;
+    --ok: #5bd17f;
+    --ok-soft: #173322;
+    --bad: #ff7b6e;
+    --bad-soft: #3a1d1a;
+    --warn: #f2c14e;
+    --warn-soft: #3a3016;
+    color-scheme: dark;
+  }
+}
+/* Exam landing pages (src/landing.ts). Put inside each page after theme.css, so no extra file has to load. */
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--bg); color: var(--text); font: 16px/1.6 "Inter", "Noto Sans Malayalam", system-ui, sans-serif; }
+.page { max-width: 820px; margin: 0 auto; padding: 0 16px 48px; }
+a { color: var(--accent); }
+p { margin: 8px 0; }
+.ml { font-family: "Noto Sans Malayalam", "Inter", sans-serif; }
+.muted { color: var(--muted); font-size: 0.9rem; }
+
+.top { display: flex; justify-content: space-between; align-items: center; gap: 12px; padding: 16px 0; }
+.brand { color: var(--text); text-decoration: none; font-weight: 700; font-size: 1.15rem; }
+.brand span { color: var(--accent); font-size: 0.8em; font-weight: 600; }
+
+h1 { font-size: 1.6rem; line-height: 1.3; margin: 12px 0 16px; }
+h1 .ml { display: block; font-size: 1.15rem; line-height: 1.5; margin-top: 6px; }
+h2 { font-size: 1.2rem; margin: 36px 0 8px; }
+h2 .ml { font-size: 0.95rem; font-weight: 600; color: var(--muted); margin-left: 6px; }
+
+.mock {
+  display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px 24px; margin-top: 20px;
+  background: var(--accent-soft); border-radius: var(--radius); padding: 16px;
+}
+.mock > div { flex: 1 1 300px; }
+.mock h2 { margin: 0; }
+.mock p { margin: 4px 0; }
+.button {
+  background: var(--accent); color: var(--surface); text-decoration: none; font-weight: 600; text-align: center;
+  border-radius: 10px; padding: 12px 20px; flex: 0 1 auto;
+}
+@media (max-width: 560px) { .button { flex: 1 1 100%; } }
+
+ul, ol { padding: 0; margin: 12px 0; list-style: none; }
+h3 { font-size: 1rem; color: var(--muted); margin: 24px 0 8px; }
+.jump { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 20px; }
+.jump a { border: 1px solid var(--line); background: var(--surface); border-radius: 10px; padding: 8px 14px; text-decoration: none; font-weight: 600; font-size: 0.9rem; }
+.papers li { padding: 12px 0; border-top: 1px solid var(--line); }
+.paper { font-weight: 600; }
+.links { font-size: 0.9rem; }
+
+table { width: 100%; border-collapse: collapse; margin-top: 12px; }
+th, td { text-align: left; vertical-align: top; padding: 8px 12px 8px 0; border-top: 1px solid var(--line); }
+thead th { border-top: none; color: var(--muted); font-size: 0.85rem; }
+td a { display: inline-block; }
+td:nth-child(2) { font-variant-numeric: tabular-nums; }
+
+
+.samples > li { background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); padding: 14px 16px; margin: 12px 0; }
+.q { font-weight: 600; }
+.options li { padding: 4px 0 4px 1.6em; text-indent: -1.6em; }
+.options b { display: inline-block; width: 1.6em; text-indent: 0; color: var(--accent); }
+h4 { margin: 16px 0 4px; }
+.facts { list-style: disc; padding-left: 1.2em; margin: 4px 0 12px; }
+.facts li { margin: 8px 0; }
+summary { cursor: pointer; color: var(--accent); font-weight: 600; padding: 8px 0; }
+
+.exams { display: flex; flex-wrap: wrap; gap: 8px 20px; }
+footer { margin-top: 40px; padding-top: 12px; border-top: 1px solid var(--line); }
+</style>
+    <!-- Google Tag Manager (GTM-NH3LJZW7). Google Analytics is set up inside the GTM container. -->
+    <script>
+      (function (w, d, s, l, i) {
+        w[l] = w[l] || [];
+        w[l].push({ "gtm.start": new Date().getTime(), event: "gtm.js" });
+        var f = d.getElementsByTagName(s)[0], j = d.createElement(s), dl = l != "dataLayer" ? "&l=" + l : "";
+        j.async = true;
+        j.src = "https://www.googletagmanager.com/gtm.js?id=" + i + dl;
+        f.parentNode.insertBefore(j, f);
+      })(window, document, "script", "dataLayer", "GTM-NH3LJZW7");
+    </script>
+    <!-- web-only -->
+    <link rel="canonical" href="https://harikt.com/psc/typist/" />
+    <!-- Google AdSense (same publisher as harikt.com/ads.txt). Ads are placed via Auto ads in the AdSense dashboard. -->
+    <meta name="google-adsense-account" content="ca-pub-7042158324915190" />
+    <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7042158324915190" crossorigin="anonymous"></script>
+    <!-- /web-only -->
+    <script>
+      // Apply the saved theme before the page paints (avoids a light flash in dark mode).
+      try {
+        const t = JSON.parse(localStorage.getItem("psc.theme") || '"auto"');
+        if (t === "light" || t === "dark") document.documentElement.setAttribute("data-theme", t);
+      } catch {}
+    </script>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Noto+Sans+Malayalam:wght@400;600;700&family=Inter:wght@400;600;700&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <div class="page">
+      <header class="top">
+        <a class="brand" href="/psc/">Utharam <span>Kerala PSC</span></a>
+        <a href="/psc/#exam/typist">Practise by subject</a>
+      </header>
+      <main>
+        <h1>Kerala PSC Typist and Office Assistant Previous Question Papers<span class="ml" lang="ml">കേരള പി.എസ്.സി ടൈപ്പിസ്റ്റ്, ഓഫീസ് അസിസ്റ്റന്റ് മുൻവർഷ ചോദ്യപേപ്പറുകൾ</span></h1>
+        <p>LD Typist, Stenographer and Office Assistant papers set by Kerala PSC, with the official answers and an explanation for each question.</p>
+        <p class="ml" lang="ml">എൽ.ഡി. ടൈപ്പിസ്റ്റ്, സ്റ്റെനോഗ്രാഫർ, ഓഫീസ് അസിസ്റ്റന്റ് പരീക്ഷകളുടെ ചോദ്യപേപ്പറുകൾ, ഉത്തരങ്ങളും വിശദീകരണങ്ങളും സഹിതം.</p>
+        <p class="muted">2 papers · 200 questions (7 cancelled by PSC)</p>
+
+        <section class="mock">
+          <div>
+            <h2>Typist / Office Assistant mock test</h2>
+            <p>100 marks · 90 minutes · ⅓ mark lost for each wrong answer</p>
+            <p class="muted">Questions from these papers, in this exam's usual subject mix. Free, no sign-up.</p>
+          </div>
+          <a class="button" href="/psc/#mock/typist">Start mock test</a>
+        </section>
+
+        <nav class="jump" aria-label="On this page">
+          <a href="#papers">Papers</a> <a href="#topics">Topics</a> <a href="#samples">Sample questions</a>
+        </nav>
+
+        <h2 id="papers">Question papers <span class="ml" lang="ml">ചോദ്യപേപ്പറുകൾ</span></h2>
+
+        <h3>2025</h3>
+        <ul class="papers">
+          <li>
+            <a class="paper" href="/psc/#paper/173-2025-M">Office Assistant (Kerala Tourism Development Corporation)</a>
+            <div class="muted">23 December 2025 · 173/2025-M · 90 minutes</div>
+            <div class="links"><a href="https://www.keralapsc.gov.in/sites/default/files/2025-12/173-2025-M-A.pdf">PSC question paper</a> · <a href="https://www.keralapsc.gov.in/sites/default/files/2026-02/ma.pdf">PSC answer key</a></div>
+          </li>
+          <li>
+            <a class="paper" href="/psc/#paper/132-2025-M">LD Typist, Stenographer, Confidential Assistant etc.</a>
+            <div class="muted">22 October 2025 · 132/2025-M · 90 minutes</div>
+            <div class="links"><a href="https://www.keralapsc.gov.in/sites/default/files/2025-10/132-25-M%20%28A%29.pdf">PSC question paper</a> · <a href="https://www.keralapsc.gov.in/sites/default/files/2025-11/final_answer_key_ld_typist__m_.pdf">PSC answer key</a></div>
+          </li>
+        </ul>
+
+        <h2 id="topics">What is asked most <span class="ml" lang="ml">കൂടുതൽ ചോദിക്കുന്ന വിഷയങ്ങൾ</span></h2>
+        <p class="muted">Marks in a typical paper, counted from the 2 papers above. Tap a subject or topic to practise it.</p>
+        <table>
+          <thead><tr><th scope="col">Subject</th><th scope="col">Marks</th><th scope="col">Common topics</th></tr></thead>
+          <tbody>
+            <tr><th scope="row"><a href="/psc/#topic/typist/Computer">Computer</a></th><td>40</td><td><a href="/psc/#topic/typist/Computer/MS%20Word">MS Word</a>, <a href="/psc/#topic/typist/Computer/MS%20Excel">MS Excel</a>, <a href="/psc/#topic/typist/Computer/MS%20PowerPoint">MS PowerPoint</a></td></tr>
+            <tr><th scope="row"><a href="/psc/#topic/typist/English">English</a></th><td>20</td><td><a href="/psc/#topic/typist/English/Subject-Verb%20Agreement">Subject-Verb Agreement</a></td></tr>
+            <tr><th scope="row"><a href="/psc/#topic/typist/Malayalam">Malayalam</a></th><td>20</td><td><a href="/psc/#topic/typist/Malayalam/Sandhi">Sandhi</a>, <a href="/psc/#topic/typist/Malayalam/Idioms">Idioms</a>, <a href="/psc/#topic/typist/Malayalam/Number">Number</a></td></tr>
+            <tr><th scope="row"><a href="/psc/#topic/typist/Office%20Procedure">Office Procedure</a></th><td>10</td><td><a href="/psc/#topic/typist/Office%20Procedure/Typewriter">Typewriter</a></td></tr>
+            <tr><th scope="row"><a href="/psc/#topic/typist/History">History</a></th><td>6</td><td>Mixed</td></tr>
+            <tr><th scope="row"><a href="/psc/#topic/typist/Geography">Geography</a></th><td>2</td><td>Mixed</td></tr>
+            <tr><th scope="row"><a href="/psc/#topic/typist/Economy">Economy</a></th><td>1</td><td>Mixed</td></tr>
+            <tr><th scope="row"><a href="/psc/#topic/typist/Current%20Affairs">Current Affairs</a></th><td>1</td><td>Mixed</td></tr>
+          </tbody>
+        </table>
+
+        <h2 id="samples">Sample questions <span class="ml" lang="ml">മാതൃകാ ചോദ്യങ്ങൾ</span></h2>
+        <ol class="samples">
+          <li>
+            <p class="q" lang="en">Which is the fastest memory in a computer ?</p>
+            <p class="q" lang="ml">കമ്പ്യൂട്ടറിലെ ഏറ്റവും വേഗതയേറിയ മെമ്മറി ഏത്?</p>
+            <ul class="options">
+              <li><b>A</b> <span lang="en">ROM</span></li>
+              <li><b>B</b> <span lang="en">RAM</span></li>
+              <li><b>C</b> <span lang="en">CACHE</span></li>
+              <li><b>D</b> <span lang="en">BIOS</span></li>
+            </ul>
+            <details>
+              <summary>Show answer</summary>
+              <p><b>Answer: C</b> <span lang="en">CACHE</span></p>
+              <p class="ml" lang="ml">ഓപ്ഷനുകളിൽ ഏറ്റവും വേഗതയേറിയത് കാഷെ മെമ്മറിയാണ്. സി.പി.യു.വിനും റാമിനും ഇടയിൽ, പതിവായി ഉപയോഗിക്കുന്ന ഡാറ്റ സൂക്ഷിക്കുന്ന ചെറിയ അതിവേഗ മെമ്മറിയാണിത്. (സി.പി.യു. രജിസ്റ്ററുകൾ ഇതിലും വേഗതയേറിയതാണ്, പക്ഷേ ഓപ്ഷനിൽ ഇല്ല.)</p>
+              <p>Among the options, cache memory is the fastest. It is a small, high-speed memory between the CPU and RAM that holds frequently used data. (CPU registers are faster still, but are not an option.)</p>
+              <h4>Also remember <span class="ml" lang="ml">ഇതും ഓർക്കുക</span></h4>
+              <ul class="facts">
+                <li><span class="ml" lang="ml">റാം താൽക്കാലിക (volatile) പ്രധാന മെമ്മറിയാണ്; വൈദ്യുതി നിലച്ചാൽ ഉള്ളടക്കം നഷ്ടപ്പെടും.</span><br />RAM is volatile main memory; contents are lost when power is off.</li>
+                <li><span class="ml" lang="ml">റോം സ്ഥിര (non-volatile) റീഡ്-ഓൺലി മെമ്മറിയാണ്.</span><br />ROM is non-volatile, read-only memory.</li>
+                <li><span class="ml" lang="ml">കമ്പ്യൂട്ടർ സ്റ്റാർട്ട് ചെയ്യുന്ന (POST, ബൂട്ട്) റോമിൽ/ഫ്ലാഷിൽ സൂക്ഷിച്ച ഫേംവെയറാണ് ബയോസ്.</span><br />BIOS is firmware stored in ROM/flash that starts the computer (POST and boot).</li>
+              </ul>
+            </details>
+            <p class="muted">Paper 132/2025-M, question 12 · <a href="/psc/#q/132-2025-M-A-012">Practise this question</a></p>
+          </li>
+          <li>
+            <p class="q" lang="en">How does the shortcut key Ctrl + I in Word works ?</p>
+            <p class="q" lang="ml">വേഡിൽ Ctrl + I എന്ന ഷോർട്ട്കട്ട് കീ എങ്ങനെ പ്രവർത്തിക്കുന്നു?</p>
+            <ul class="options">
+              <li><b>A</b> <span lang="en">Makes the selected text italic</span></li>
+              <li><b>B</b> <span lang="en">Increase the font size</span></li>
+              <li><b>C</b> <span lang="en">Add an indent to left</span></li>
+              <li><b>D</b> <span lang="en">Capitalize the selected text</span></li>
+            </ul>
+            <details>
+              <summary>Show answer</summary>
+              <p><b>Answer: A</b> <span lang="en">Makes the selected text italic</span></p>
+              <p class="ml" lang="ml">Ctrl + I സെലക്ട് ചെയ്ത ടെക്സ്റ്റ് ഇറ്റാലിക് ആക്കുന്നു (Ctrl + B ബോൾഡ്, Ctrl + U അടിവര).</p>
+              <p>Ctrl + I makes the selected text italic (Ctrl + B bold, Ctrl + U underline).</p>
+              <h4>Also remember <span class="ml" lang="ml">ഇതും ഓർക്കുക</span></h4>
+              <ul class="facts">
+                <li><span class="ml" lang="ml">Ctrl + Shift + &gt; (അല്ലെങ്കിൽ Ctrl + ]) ഫോണ്ട് വലിപ്പം കൂട്ടുന്നു.</span><br />Ctrl + Shift + &gt; (or Ctrl + ]) increases font size.</li>
+                <li><span class="ml" lang="ml">Ctrl + M ഖണ്ഡികയെ ഇടതുവശത്തുനിന്ന് ഇൻഡന്റ് ചെയ്യുന്നു.</span><br />Ctrl + M indents the paragraph from the left.</li>
+                <li><span class="ml" lang="ml">Shift + F3 കേസ് മാറ്റുന്നു; Ctrl + Shift + A എല്ലാം ക്യാപിറ്റൽ ആക്കുന്നു.</span><br />Shift + F3 changes case; Ctrl + Shift + A makes text all caps.</li>
+              </ul>
+            </details>
+            <p class="muted">Paper 132/2025-M, question 31 · <a href="/psc/#q/132-2025-M-A-031">Practise this question</a></p>
+          </li>
+          <li>
+            <p class="q" lang="en">Which Change Case option will convert &quot;mICROSOFT word&quot; into &quot;Microsoft Word&quot;?</p>
+            <p class="q" lang="ml">&quot;mICROSOFT word&quot; എന്നതിനെ &quot;Microsoft Word&quot; ആക്കി മാറ്റുന്ന Change Case ഓപ്ഷൻ ഏത്?</p>
+            <ul class="options">
+              <li><b>A</b> <span lang="en">Sentence case</span></li>
+              <li><b>B</b> <span lang="en">Capitalize Each Word</span></li>
+              <li><b>C</b> <span lang="en">UPPERCASE</span></li>
+              <li><b>D</b> <span lang="en">Toggle Case</span></li>
+            </ul>
+            <details>
+              <summary>Show answer</summary>
+              <p><b>Answer: B</b> <span lang="en">Capitalize Each Word</span></p>
+              <p class="ml" lang="ml">'Capitalize Each Word' ഓരോ വാക്കിന്റെയും ആദ്യ അക്ഷരം വലുതും ബാക്കി ചെറുതുമാക്കുന്നു: 'Microsoft Word'.</p>
+              <p>'Capitalize Each Word' makes the first letter of every word capital and the rest small, giving 'Microsoft Word'.</p>
+              <h4>Also remember <span class="ml" lang="ml">ഇതും ഓർക്കുക</span></h4>
+              <ul class="facts">
+                <li><span class="ml" lang="ml">Sentence case: 'Microsoft word' (വാക്യത്തിന്റെ ആദ്യ അക്ഷരം മാത്രം വലുത്).</span><br />Sentence case would give 'Microsoft word' (only the first letter of the sentence capital).</li>
+                <li><span class="ml" lang="ml">UPPERCASE: 'MICROSOFT WORD'; Toggle Case ഓരോ അക്ഷരത്തിന്റെയും കേസ് മറിക്കുന്നു: 'Microsoft WORD'.</span><br />UPPERCASE gives 'MICROSOFT WORD'; tOGGLE cASE reverses each letter's case, giving 'Microsoft WORD'.</li>
+                <li><span class="ml" lang="ml">Shift+F3 ഉപയോഗിച്ച് കേസ് മാറ്റാം.</span><br />Shift+F3 cycles through change-case options in Word.</li>
+              </ul>
+            </details>
+            <p class="muted">Paper 173/2025-M, question 28 · <a href="/psc/#q/173-2025-M-A-028">Practise this question</a></p>
+          </li>
+          <li>
+            <p class="q" lang="en">A single Excel file is called :</p>
+            <p class="q" lang="ml">ഒരു Excel ഫയൽ അറിയപ്പെടുന്നത്:</p>
+            <ul class="options">
+              <li><b>A</b> <span lang="en">Worksheet</span></li>
+              <li><b>B</b> <span lang="en">Work book</span></li>
+              <li><b>C</b> <span lang="en">Sheet tab</span></li>
+              <li><b>D</b> <span lang="en">Document</span></li>
+            </ul>
+            <details>
+              <summary>Show answer</summary>
+              <p><b>Answer: B</b> <span lang="en">Work book</span></p>
+              <p class="ml" lang="ml">ഒരു എക്സൽ ഫയലിനെ വർക്ക്ബുക്ക് (.xlsx) എന്ന് വിളിക്കുന്നു; അതിൽ ഒന്നോ അതിലധികമോ വർക്ക്ഷീറ്റുകൾ ഉണ്ടാകും.</p>
+              <p>An Excel file is a workbook (.xlsx), which contains one or more worksheets.</p>
+              <h4>Also remember <span class="ml" lang="ml">ഇതും ഓർക്കുക</span></h4>
+              <ul class="facts">
+                <li><span class="ml" lang="ml">വർക്ക്ഷീറ്റ്: വർക്ക്ബുക്കിനുള്ളിലെ വരികളും നിരകളുമുള്ള ഒരു ഷീറ്റ്; താഴെയുള്ള ഷീറ്റ് ടാബുകൾ വഴി മാറാം.</span><br />Worksheet: a single grid of rows and columns inside a workbook; sheet tabs at the bottom switch between worksheets.</li>
+                <li><span class="ml" lang="ml">'ഡോക്യുമെന്റ്' എന്നത് Word ഫയലാണ് (.docx).</span><br />'Document' is the term for a Word file (.docx).</li>
+              </ul>
+            </details>
+            <p class="muted">Paper 173/2025-M, question 31 · <a href="/psc/#q/173-2025-M-A-031">Practise this question</a></p>
+          </li>
+          <li>
+            <p class="q" lang="en">Different size of typewriters are :</p>
+            <p class="q" lang="ml">ടൈപ്പ്റൈറ്ററുകളുടെ വിവിധ വലിപ്പങ്ങൾ:</p>
+            <ul class="options">
+              <li><b>A</b> <span lang="en">Foolscap, Draft, Policy and Manifest</span></li>
+              <li><b>B</b> <span lang="en">Pica, Elite, Policy and Manifest</span></li>
+              <li><b>C</b> <span lang="en">Pica, Elite, Roman and Brief</span></li>
+              <li><b>D</b> <span lang="en">Foolscap, Draft, Policy and Gothic</span></li>
+            </ul>
+            <details>
+              <summary>Show answer</summary>
+              <p><b>Answer: A</b> <span lang="en">Foolscap, Draft, Policy and Manifest</span></p>
+              <p class="ml" lang="ml">കാരിയേജിന്റെ നീളം (എടുക്കാവുന്ന പേപ്പറിന്റെ വീതി) അനുസരിച്ച് ടൈപ്പ്റൈറ്ററുകളുടെ വലിപ്പങ്ങൾ: ഫൂൾസ്കാപ്പ്, ഡ്രാഫ്റ്റ്, പോളിസി, മാനിഫെസ്റ്റ്.</p>
+              <p>Typewriters are classified by the length of their carriage (the width of paper they take): Foolscap, Draft, Policy and Manifest.</p>
+              <h4>Also remember <span class="ml" lang="ml">ഇതും ഓർക്കുക</span></h4>
+              <ul class="facts">
+                <li><span class="ml" lang="ml">പൈക്ക, എലൈറ്റ് എന്നിവ അക്ഷരങ്ങളുടെ വലിപ്പമാണ്, യന്ത്രത്തിന്റെ വലിപ്പമല്ല: പൈക്ക – ഇഞ്ചിൽ 10 അക്ഷരം, എലൈറ്റ് – 12.</span><br />Pica and Elite are type (letter) sizes, not machine sizes: Pica gives 10 characters per inch, Elite 12.</li>
+                <li><span class="ml" lang="ml">റോമൻ, ഗോഥിക് എന്നിവ അക്ഷരശൈലികളാണ് (typefaces).</span><br />Roman and Gothic are typefaces (letter styles).</li>
+              </ul>
+            </details>
+            <p class="muted">Paper 173/2025-M, question 51 · <a href="/psc/#q/173-2025-M-A-051">Practise this question</a></p>
+          </li>
+        </ol>
+
+        <h2>Other exams <span class="ml" lang="ml">മറ്റ് പരീക്ഷകൾ</span></h2>
+        <ul class="exams">
+          <li><a href="/psc/ldc/">LDC / Clerk</a></li>
+          <li><a href="/psc/lgs/">LGS / Attender</a></li>
+          <li><a href="/psc/10th-prelims/">10th Prelims</a></li>
+          <li><a href="/psc/junior-assistant/">Junior Assistant</a></li>
+          <li><a href="/psc/police-excise-fire/">Police, Prison, Excise, Fire, Forest</a></li>
+          <li><a href="/psc/driver/">Driver posts</a></li>
+          <li><a href="/psc/degree-prelims/">Degree Prelims</a></li>
+          <li><a href="/psc/degree-mains/">Degree Mains</a></li>
+          <li><a href="/psc/10th-level/">Other 10th-level posts</a></li>
+        </ul>
+      </main>
+      <footer class="muted">
+        <p>
+          This is not an official PSC website. It is not affiliated with or endorsed by the Kerala Public Service Commission or the
+          Government of Kerala. Questions and answers are from the papers and answer keys published at
+          <a href="https://www.keralapsc.gov.in/">keralapsc.gov.in</a>. The explanations are not from PSC.
+        </p>
+        <p><a href="/psc/">All exams</a> · <a href="/psc/privacy.html">Privacy policy</a></p>
+      </footer>
+    </div>
+  </body>
+</html>

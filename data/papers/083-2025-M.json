@@ -8,6 +8,7 @@
     "medium": "Malayalam",
     "booklet": "A",
     "answer_key_status": "final",
+    "english_prevails": true,
     "sources": {
       "question_paper": "https://www.keralapsc.gov.in/sites/default/files/2025-07/83-25-M%20%28A%29.pdf",
       "answer_key": "https://www.keralapsc.gov.in/sites/default/files/2025-08/finalkey__malayalam-1.pdf"
@@ -718,7 +719,7 @@
       "facts": [
         {
           "en": "GST was introduced by the 101st Constitutional Amendment Act, 2016; Article 279A creates the GST Council.",
-          "ml": "101-ാം ഭരണഘടനാ ഭേദഗതി (2016) വഴിയാണ് GST; അനുച്ഛേദം 279A പ്രകാരം GST കൗൺസിൽ."
+          "ml": "101-ആം ഭരണഘടനാ ഭേദഗതി (2016) വഴിയാണ് GST; അനുച്ഛേദം 279A പ്രകാരം GST കൗൺസിൽ."
         },
         {
           "en": "The Union Finance Minister chairs the GST Council.",
@@ -973,7 +974,7 @@
       "facts": [
         {
           "en": "'Integrity' was added to the Preamble by the 42nd Amendment (1976), along with 'Socialist' and 'Secular'.",
-          "ml": "42-ാം ഭേദഗതി (1976) 'സോഷ്യലിസ്റ്റ്', 'മതേതര' എന്നിവയോടൊപ്പം 'അഖണ്ഡത' എന്ന വാക്കും ആമുഖത്തിൽ ചേർത്തു."
+          "ml": "42-ആം ഭേദഗതി (1976) 'സോഷ്യലിസ്റ്റ്', 'മതേതര' എന്നിവയോടൊപ്പം 'അഖണ്ഡത' എന്ന വാക്കും ആമുഖത്തിൽ ചേർത്തു."
         },
         {
           "en": "'Unity of the Nation' was in the original Preamble of 1950.",
@@ -1006,20 +1007,20 @@
       "deleted": false,
       "explanation": {
         "en": "The 86th Amendment (2002) inserted Article 21A: free and compulsory education for children aged 6–14 as a Fundamental Right. The RTE Act came into force on 1 April 2010.",
-        "ml": "86-ാം ഭേദഗതി (2002) അനുച്ഛേദം 21A കൂട്ടിച്ചേർത്തു: 6–14 വയസ്സുള്ള കുട്ടികൾക്ക് സൗജന്യവും നിർബന്ധിതവുമായ വിദ്യാഭ്യാസം മൗലികാവകാശം. വിദ്യാഭ്യാസ അവകാശ നിയമം 2010 ഏപ്രിൽ 1-ന് പ്രാബല്യത്തിൽ വന്നു."
+        "ml": "86-ആം ഭേദഗതി (2002) അനുച്ഛേദം 21A കൂട്ടിച്ചേർത്തു: 6–14 വയസ്സുള്ള കുട്ടികൾക്ക് സൗജന്യവും നിർബന്ധിതവുമായ വിദ്യാഭ്യാസം മൗലികാവകാശം. വിദ്യാഭ്യാസ അവകാശ നിയമം 2010 ഏപ്രിൽ 1-ന് പ്രാബല്യത്തിൽ വന്നു."
       },
       "facts": [
         {
           "en": "The 86th Amendment also added Article 51A(k), the duty of parents to educate children aged 6–14, and amended Article 45.",
-          "ml": "86-ാം ഭേദഗതി 6–14 വയസ്സുള്ള കുട്ടികൾക്ക് വിദ്യാഭ്യാസം നൽകാനുള്ള രക്ഷിതാക്കളുടെ കടമ (51A(k)) ചേർക്കുകയും അനുച്ഛേദം 45 മാറ്റുകയും ചെയ്തു."
+          "ml": "86-ആം ഭേദഗതി 6–14 വയസ്സുള്ള കുട്ടികൾക്ക് വിദ്യാഭ്യാസം നൽകാനുള്ള രക്ഷിതാക്കളുടെ കടമ (51A(k)) ചേർക്കുകയും അനുച്ഛേദം 45 മാറ്റുകയും ചെയ്തു."
         },
         {
           "en": "44th Amendment (1978) removed the Right to Property from Fundamental Rights.",
-          "ml": "44-ാം ഭേദഗതി (1978) സ്വത്തവകാശത്തെ മൗലികാവകാശങ്ങളിൽ നിന്ന് നീക്കി."
+          "ml": "44-ആം ഭേദഗതി (1978) സ്വത്തവകാശത്തെ മൗലികാവകാശങ്ങളിൽ നിന്ന് നീക്കി."
         },
         {
           "en": "96th Amendment (2011) replaced 'Oriya' with 'Odia'; 102nd Amendment (2018) gave constitutional status to the National Commission for Backward Classes.",
-          "ml": "96-ാം ഭേദഗതി (2011) 'ഒറിയ' എന്നത് 'ഒഡിയ' ആക്കി; 102-ാം ഭേദഗതി (2018) ദേശീയ പിന്നാക്ക വിഭാഗ കമ്മീഷന് ഭരണഘടനാ പദവി നൽകി."
+          "ml": "96-ആം ഭേദഗതി (2011) 'ഒറിയ' എന്നത് 'ഒഡിയ' ആക്കി; 102-ആം ഭേദഗതി (2018) ദേശീയ പിന്നാക്ക വിഭാഗ കമ്മീഷന് ഭരണഘടനാ പദവി നൽകി."
         }
       ],
       "memory_tip": null,
@@ -1063,11 +1064,11 @@
       "facts": [
         {
           "en": "The written-advice-of-Cabinet requirement and the one-month approval limit were added by the 44th Amendment (1978).",
-          "ml": "മന്ത്രിസഭയുടെ രേഖാമൂലമുള്ള തീരുമാനം വേണമെന്നതും ഒരു മാസ പരിധിയും 44-ാം ഭേദഗതി (1978) വഴി വന്നു."
+          "ml": "മന്ത്രിസഭയുടെ രേഖാമൂലമുള്ള തീരുമാനം വേണമെന്നതും ഒരു മാസ പരിധിയും 44-ആം ഭേദഗതി (1978) വഴി വന്നു."
         },
         {
           "en": "The 44th Amendment replaced 'internal disturbance' with 'armed rebellion' as a ground for National Emergency.",
-          "ml": "44-ാം ഭേദഗതി 'ആഭ്യന്തര കലാപം' എന്നതിന് പകരം 'സായുധ വിപ്ലവം' എന്നാക്കി."
+          "ml": "44-ആം ഭേദഗതി 'ആഭ്യന്തര കലാപം' എന്നതിന് പകരം 'സായുധ വിപ്ലവം' എന്നാക്കി."
         },
         {
           "en": "Article 356 is President's Rule (approval within two months); Article 360 is Financial Emergency (never declared).",
@@ -1180,7 +1181,7 @@
         },
         {
           "en": "Education, forests and wildlife moved to the Concurrent List by the 42nd Amendment (1976).",
-          "ml": "വിദ്യാഭ്യാസം, വനം, വന്യജീവി എന്നിവ 42-ാം ഭേദഗതി (1976) വഴി കൺകറന്റ് ലിസ്റ്റിലേക്ക് മാറ്റി."
+          "ml": "വിദ്യാഭ്യാസം, വനം, വന്യജീവി എന്നിവ 42-ആം ഭേദഗതി (1976) വഴി കൺകറന്റ് ലിസ്റ്റിലേക്ക് മാറ്റി."
         }
       ],
       "memory_tip": null,
@@ -1224,7 +1225,7 @@
       "facts": [
         {
           "en": "Part XIV-A (Tribunals) was added by the 42nd Amendment.",
-          "ml": "ഭാഗം XIV-A (ട്രിബ്യൂണലുകൾ) 42-ാം ഭേദഗതി വഴി ചേർത്തു."
+          "ml": "ഭാഗം XIV-A (ട്രിബ്യൂണലുകൾ) 42-ആം ഭേദഗതി വഴി ചേർത്തു."
         },
         {
           "en": "Part XII deals with Finance, Property, Contracts and Suits; Part XV with Elections.",
@@ -1463,12 +1464,12 @@
       "deleted": false,
       "explanation": {
         "en": "i and iii. The Justice K. K. Narendran Commission studied the representation of backward classes in Kerala government service; it found shortfalls and recommended special recruitment to fill backlog vacancies and effective implementation of reservation. ii is wrong: 10% EWS reservation came through the 103rd Constitutional Amendment in 2019.",
-        "ml": "i, iii ശരി. പിന്നാക്ക വിഭാഗങ്ങൾക്ക് സർക്കാർ സർവീസിലുള്ള പ്രാതിനിധ്യം പഠിച്ച ജസ്റ്റിസ് കെ. കെ. നരേന്ദ്രൻ കമ്മീഷൻ കുറവുകൾ കണ്ടെത്തി; ബാക്ക്‌ലോഗ് ഒഴിവുകൾ നികത്താൻ പ്രത്യേക നിയമനവും സംവരണത്തിന്റെ ഫലപ്രദമായ നടത്തിപ്പും ശുപാർശ ചെയ്തു. ii തെറ്റ്: 10% EWS സംവരണം 2019-ലെ 103-ാം ഭരണഘടനാ ഭേദഗതി വഴിയാണ് വന്നത്."
+        "ml": "i, iii ശരി. പിന്നാക്ക വിഭാഗങ്ങൾക്ക് സർക്കാർ സർവീസിലുള്ള പ്രാതിനിധ്യം പഠിച്ച ജസ്റ്റിസ് കെ. കെ. നരേന്ദ്രൻ കമ്മീഷൻ കുറവുകൾ കണ്ടെത്തി; ബാക്ക്‌ലോഗ് ഒഴിവുകൾ നികത്താൻ പ്രത്യേക നിയമനവും സംവരണത്തിന്റെ ഫലപ്രദമായ നടത്തിപ്പും ശുപാർശ ചെയ്തു. ii തെറ്റ്: 10% EWS സംവരണം 2019-ലെ 103-ആം ഭരണഘടനാ ഭേദഗതി വഴിയാണ് വന്നത്."
       },
       "facts": [
         {
           "en": "EWS reservation: 103rd Amendment (2019) inserted Articles 15(6) and 16(6); upheld in Janhit Abhiyan v. Union of India (2022).",
-          "ml": "EWS സംവരണം: 103-ാം ഭേദഗതി (2019) അനുച്ഛേദം 15(6), 16(6) ചേർത്തു; 2022-ൽ ജൻഹിത് അഭിയാൻ കേസിൽ സുപ്രീം കോടതി ശരിവച്ചു."
+          "ml": "EWS സംവരണം: 103-ആം ഭേദഗതി (2019) അനുച്ഛേദം 15(6), 16(6) ചേർത്തു; 2022-ൽ ജൻഹിത് അഭിയാൻ കേസിൽ സുപ്രീം കോടതി ശരിവച്ചു."
         },
         {
           "en": "The Mandal Commission (1979) recommended 27% reservation for OBCs at the national level.",
@@ -2091,7 +2092,7 @@
       "deleted": false,
       "explanation": {
         "en": "D. Gukesh, aged 17, won the 2024 Candidates Tournament in Toronto (April 2024), becoming its youngest winner. He went on to beat Ding Liren in December 2024 to become the youngest World Chess Champion.",
-        "ml": "17-ാം വയസ്സിൽ ടൊറന്റോയിൽ നടന്ന 2024 കാൻഡിഡേറ്റ്സ് ടൂർണമെന്റ് (ഏപ്രിൽ 2024) ഡി. ഗുകേഷ് നേടി; ഏറ്റവും പ്രായം കുറഞ്ഞ ജേതാവ്. 2024 ഡിസംബറിൽ ഡിങ് ലിറനെ തോൽപ്പിച്ച് ഏറ്റവും പ്രായം കുറഞ്ഞ ലോക ചെസ് ചാമ്പ്യനായി."
+        "ml": "17-ആം വയസ്സിൽ ടൊറന്റോയിൽ നടന്ന 2024 കാൻഡിഡേറ്റ്സ് ടൂർണമെന്റ് (ഏപ്രിൽ 2024) ഡി. ഗുകേഷ് നേടി; ഏറ്റവും പ്രായം കുറഞ്ഞ ജേതാവ്. 2024 ഡിസംബറിൽ ഡിങ് ലിറനെ തോൽപ്പിച്ച് ഏറ്റവും പ്രായം കുറഞ്ഞ ലോക ചെസ് ചാമ്പ്യനായി."
       },
       "facts": [
         {

@@ -8,6 +8,7 @@
     "medium": "Malayalam",
     "booklet": "A",
     "answer_key_status": "final",
+    "english_prevails": true,
     "sources": {
       "question_paper": "https://www.keralapsc.gov.in/sites/default/files/2025-05/056-2025-M-A.pdf",
       "answer_key": "https://www.keralapsc.gov.in/sites/default/files/2025-06/finalkeyforomr_56_25m.pdf"
@@ -319,12 +320,12 @@
       "deleted": true,
       "explanation": {
         "en": "PSC deleted this question. Likely reason: no option fits cleanly. (iv) is clearly false (Marco Polo and Nicolo Conti were Venetians/Italians; Marco Polo came in the late 13th century and Conti in the 15th). Whether (ii) is false is debatable – Katyayana's Vartika (c. 4th century BCE) is often cited as the earliest Sanskrit reference to Kerala, while some textbooks credit the Arthasastra. Sources also differ on what the Guruvayur records show about Tipu's grant.",
-        "ml": "PSC ഈ ചോദ്യം റദ്ദാക്കി. സാധ്യതയുള്ള കാരണം: ഒരു ഓപ്ഷനും വ്യക്തമായി ശരിയാകുന്നില്ല. (iv) തീർച്ചയായും തെറ്റാണ് (മാർക്കോപോളോയും നിക്കോളോ കോണ്ടിയും വെനീസുകാർ/ഇറ്റലിക്കാർ; മാർക്കോപോളോ 13-ാം നൂറ്റാണ്ടിന്റെ അവസാനവും കോണ്ടി 15-ാം നൂറ്റാണ്ടിലും വന്നു). (ii) തർക്കവിഷയമാണ് – കേരളത്തെക്കുറിച്ചുള്ള ആദ്യ സംസ്കൃത പരാമർശം കാത്യായനന്റെ വാർത്തികത്തിലാണെന്ന് (ബി.സി. 4-ാം നൂറ്റാണ്ട്) പൊതുവെ പറയുന്നു; ചില പാഠപുസ്തകങ്ങൾ അർത്ഥശാസ്ത്രം എന്ന് പറയുന്നു. ടിപ്പുവിന്റെ ഗ്രാന്റിനെക്കുറിച്ചും സ്രോതസ്സുകൾ ഭിന്നമാണ്."
+        "ml": "PSC ഈ ചോദ്യം റദ്ദാക്കി. സാധ്യതയുള്ള കാരണം: ഒരു ഓപ്ഷനും വ്യക്തമായി ശരിയാകുന്നില്ല. (iv) തീർച്ചയായും തെറ്റാണ് (മാർക്കോപോളോയും നിക്കോളോ കോണ്ടിയും വെനീസുകാർ/ഇറ്റലിക്കാർ; മാർക്കോപോളോ 13-ആം നൂറ്റാണ്ടിന്റെ അവസാനവും കോണ്ടി 15-ആം നൂറ്റാണ്ടിലും വന്നു). (ii) തർക്കവിഷയമാണ് – കേരളത്തെക്കുറിച്ചുള്ള ആദ്യ സംസ്കൃത പരാമർശം കാത്യായനന്റെ വാർത്തികത്തിലാണെന്ന് (ബി.സി. 4-ആം നൂറ്റാണ്ട്) പൊതുവെ പറയുന്നു; ചില പാഠപുസ്തകങ്ങൾ അർത്ഥശാസ്ത്രം എന്ന് പറയുന്നു. ടിപ്പുവിന്റെ ഗ്രാന്റിനെക്കുറിച്ചും സ്രോതസ്സുകൾ ഭിന്നമാണ്."
       },
       "facts": [
         {
           "en": "Tuhfat-ul-Mujahideen (Arabic, 16th c.) by Sheikh Zainuddin Makhdoom II describes the Portuguese period and Kunjali Marakkar resistance.",
-          "ml": "ഷെയ്ഖ് സൈനുദ്ദീൻ മഖ്ദൂം രണ്ടാമൻ (16-ാം നൂറ്റാണ്ട്) അറബിയിൽ രചിച്ച തുഹ്ഫത്തുൽ മുജാഹിദീൻ പോർച്ചുഗീസ് കാലവും കുഞ്ഞാലി മരക്കാരുടെ ചെറുത്തുനിൽപ്പും വിവരിക്കുന്നു."
+          "ml": "ഷെയ്ഖ് സൈനുദ്ദീൻ മഖ്ദൂം രണ്ടാമൻ (16-ആം നൂറ്റാണ്ട്) അറബിയിൽ രചിച്ച തുഹ്ഫത്തുൽ മുജാഹിദീൻ പോർച്ചുഗീസ് കാലവും കുഞ്ഞാലി മരക്കാരുടെ ചെറുത്തുനിൽപ്പും വിവരിക്കുന്നു."
         },
         {
           "en": "Kautilya's Arthasastra mentions 'Churni' (Periyar) river and Kerala pearls.",
@@ -332,7 +333,7 @@
         },
         {
           "en": "Ibn Battuta (Moroccan, 14th c.) and Nicolo Conti (Venetian, 15th c.) both described Kollam.",
-          "ml": "ഇബ്നു ബത്തൂത്ത (മൊറോക്കോ, 14-ാം നൂറ്റാണ്ട്), നിക്കോളോ കോണ്ടി (വെനീസ്, 15-ാം നൂറ്റാണ്ട്) എന്നിവർ കൊല്ലത്തെക്കുറിച്ച് എഴുതി."
+          "ml": "ഇബ്നു ബത്തൂത്ത (മൊറോക്കോ, 14-ആം നൂറ്റാണ്ട്), നിക്കോളോ കോണ്ടി (വെനീസ്, 15-ആം നൂറ്റാണ്ട്) എന്നിവർ കൊല്ലത്തെക്കുറിച്ച് എഴുതി."
         }
       ],
       "memory_tip": null,
@@ -1092,12 +1093,12 @@
       "deleted": false,
       "explanation": {
         "en": "The anti-defection law was added by the 52nd Constitutional Amendment Act, 1985 (Rajiv Gandhi government), which inserted the Tenth Schedule. All three statements are correct.",
-        "ml": "1985-ലെ 52-ാം ഭരണഘടനാ ഭേദഗതിയിലൂടെയാണ് (രാജീവ് ഗാന്ധി സർക്കാർ) കൂറുമാറ്റ നിരോധന നിയമം ചേർത്തത്; ഇത് പത്താം പട്ടിക കൂട്ടിച്ചേർത്തു. മൂന്ന് പ്രസ്താവനകളും ശരി."
+        "ml": "1985-ലെ 52-ആം ഭരണഘടനാ ഭേദഗതിയിലൂടെയാണ് (രാജീവ് ഗാന്ധി സർക്കാർ) കൂറുമാറ്റ നിരോധന നിയമം ചേർത്തത്; ഇത് പത്താം പട്ടിക കൂട്ടിച്ചേർത്തു. മൂന്ന് പ്രസ്താവനകളും ശരി."
       },
       "facts": [
         {
           "en": "The 91st Amendment (2003) removed the 'split' exception (one-third) and kept only merger with two-thirds support; it also capped the size of the Council of Ministers at 15%.",
-          "ml": "91-ാം ഭേദഗതി (2003) 'പിളർപ്പ്' (മൂന്നിലൊന്ന്) ഇളവ് ഒഴിവാക്കി, മൂന്നിൽ രണ്ട് പിന്തുണയുള്ള ലയനം മാത്രം അനുവദിച്ചു; മന്ത്രിസഭയുടെ വലിപ്പം 15% ആയി പരിമിതപ്പെടുത്തി."
+          "ml": "91-ആം ഭേദഗതി (2003) 'പിളർപ്പ്' (മൂന്നിലൊന്ന്) ഇളവ് ഒഴിവാക്കി, മൂന്നിൽ രണ്ട് പിന്തുണയുള്ള ലയനം മാത്രം അനുവദിച്ചു; മന്ത്രിസഭയുടെ വലിപ്പം 15% ആയി പരിമിതപ്പെടുത്തി."
         },
         {
           "en": "Disqualification under the Tenth Schedule is decided by the Speaker/Chairman (Kihoto Hollohan case, 1992, made it subject to judicial review).",
@@ -1106,7 +1107,7 @@
       ],
       "memory_tip": {
         "en": "Anti-defection: 52nd Amendment, 1985 → Tenth Schedule.",
-        "ml": "കൂറുമാറ്റ നിരോധനം: 52-ാം ഭേദഗതി, 1985 → പത്താം പട്ടിക."
+        "ml": "കൂറുമാറ്റ നിരോധനം: 52-ആം ഭേദഗതി, 1985 → പത്താം പട്ടിക."
       },
       "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
       "review_status": "unreviewed"
@@ -1203,7 +1204,7 @@
       "facts": [
         {
           "en": "2023 theme (75th anniversary of the UDHR): 'Dignity, Freedom and Justice for All'.",
-          "ml": "2023-ലെ പ്രമേയം (UDHR-ന്റെ 75-ാം വാർഷികം): 'Dignity, Freedom and Justice for All'."
+          "ml": "2023-ലെ പ്രമേയം (UDHR-ന്റെ 75-ആം വാർഷികം): 'Dignity, Freedom and Justice for All'."
         },
         {
           "en": "2021 theme: 'EQUALITY – Reducing inequalities, advancing human rights'.",
@@ -1257,7 +1258,7 @@
       "facts": [
         {
           "en": "The 73rd Amendment (1992) came into force on 24 April 1993 – observed as National Panchayati Raj Day.",
-          "ml": "73-ാം ഭേദഗതി (1992) 1993 ഏപ്രിൽ 24-ന് നിലവിൽ വന്നു – ദേശീയ പഞ്ചായത്തീരാജ് ദിനം."
+          "ml": "73-ആം ഭേദഗതി (1992) 1993 ഏപ്രിൽ 24-ന് നിലവിൽ വന്നു – ദേശീയ പഞ്ചായത്തീരാജ് ദിനം."
         },
         {
           "en": "PESA Act, 1996 extends Panchayat provisions to Fifth Schedule areas with modifications.",
@@ -1377,20 +1378,20 @@
       "deleted": true,
       "explanation": {
         "en": "PSC deleted this question. Likely reason: the standard nickname is 'Mini Constitution' for the 42nd Amendment (1976); 'Mini Revision' is not a settled term, and some writers apply 'revision'-type labels to the 44th Amendment (1978), which undid many 42nd Amendment changes – so the question was ambiguous. Learn: 42nd Amendment = 'Mini Constitution'.",
-        "ml": "PSC ഈ ചോദ്യം റദ്ദാക്കി. സാധ്യതയുള്ള കാരണം: 42-ാം ഭേദഗതിയുടെ (1976) പ്രചാരത്തിലുള്ള വിളിപ്പേര് 'മിനി കോൺസ്റ്റിറ്റ്യൂഷൻ' (ചെറു ഭരണഘടന) ആണ്; 'മിനി റിവിഷൻ' എന്നത് ഉറച്ച പദമല്ല. 42-ാം ഭേദഗതിയിലെ പല മാറ്റങ്ങളും റദ്ദാക്കിയ 44-ാം ഭേദഗതിയെയും (1978) ചിലർ ഇങ്ങനെ വിശേഷിപ്പിക്കുന്നതിനാൽ ചോദ്യം അവ്യക്തമായി. ഓർക്കുക: 42-ാം ഭേദഗതി = 'മിനി കോൺസ്റ്റിറ്റ്യൂഷൻ'."
+        "ml": "PSC ഈ ചോദ്യം റദ്ദാക്കി. സാധ്യതയുള്ള കാരണം: 42-ആം ഭേദഗതിയുടെ (1976) പ്രചാരത്തിലുള്ള വിളിപ്പേര് 'മിനി കോൺസ്റ്റിറ്റ്യൂഷൻ' (ചെറു ഭരണഘടന) ആണ്; 'മിനി റിവിഷൻ' എന്നത് ഉറച്ച പദമല്ല. 42-ആം ഭേദഗതിയിലെ പല മാറ്റങ്ങളും റദ്ദാക്കിയ 44-ആം ഭേദഗതിയെയും (1978) ചിലർ ഇങ്ങനെ വിശേഷിപ്പിക്കുന്നതിനാൽ ചോദ്യം അവ്യക്തമായി. ഓർക്കുക: 42-ആം ഭേദഗതി = 'മിനി കോൺസ്റ്റിറ്റ്യൂഷൻ'."
       },
       "facts": [
         {
           "en": "The 42nd Amendment (1976) added 'Socialist', 'Secular' and 'Integrity' to the Preamble and added Fundamental Duties (Part IVA).",
-          "ml": "42-ാം ഭേദഗതി (1976) ആമുഖത്തിൽ 'സോഷ്യലിസ്റ്റ്', 'മതേതര', 'അഖണ്ഡത' എന്നിവ ചേർത്തു; മൗലിക കർത്തവ്യങ്ങൾ (ഭാഗം IVA) ചേർത്തു."
+          "ml": "42-ആം ഭേദഗതി (1976) ആമുഖത്തിൽ 'സോഷ്യലിസ്റ്റ്', 'മതേതര', 'അഖണ്ഡത' എന്നിവ ചേർത്തു; മൗലിക കർത്തവ്യങ്ങൾ (ഭാഗം IVA) ചേർത്തു."
         },
         {
           "en": "The 44th Amendment (1978) removed the Right to Property from Fundamental Rights and replaced 'internal disturbance' with 'armed rebellion' in Article 352.",
-          "ml": "44-ാം ഭേദഗതി (1978) സ്വത്തവകാശം മൗലികാവകാശങ്ങളിൽ നിന്ന് നീക്കി; ആർട്ടിക്കിൾ 352-ൽ 'ആഭ്യന്തര കലാപം' എന്നതിനു പകരം 'സായുധ കലാപം' ചേർത്തു."
+          "ml": "44-ആം ഭേദഗതി (1978) സ്വത്തവകാശം മൗലികാവകാശങ്ങളിൽ നിന്ന് നീക്കി; ആർട്ടിക്കിൾ 352-ൽ 'ആഭ്യന്തര കലാപം' എന്നതിനു പകരം 'സായുധ കലാപം' ചേർത്തു."
         },
         {
           "en": "The 24th Amendment (1971) affirmed Parliament's power to amend any part including Fundamental Rights; the 25th (1971) curtailed the right to property and added Article 31C.",
-          "ml": "24-ാം ഭേദഗതി (1971) മൗലികാവകാശങ്ങൾ ഉൾപ്പെടെ ഭേദഗതി ചെയ്യാനുള്ള പാർലമെന്റിന്റെ അധികാരം ഉറപ്പിച്ചു; 25-ാം ഭേദഗതി (1971) സ്വത്തവകാശം പരിമിതപ്പെടുത്തി, ആർട്ടിക്കിൾ 31C ചേർത്തു."
+          "ml": "24-ആം ഭേദഗതി (1971) മൗലികാവകാശങ്ങൾ ഉൾപ്പെടെ ഭേദഗതി ചെയ്യാനുള്ള പാർലമെന്റിന്റെ അധികാരം ഉറപ്പിച്ചു; 25-ആം ഭേദഗതി (1971) സ്വത്തവകാശം പരിമിതപ്പെടുത്തി, ആർട്ടിക്കിൾ 31C ചേർത്തു."
         }
       ],
       "memory_tip": null,

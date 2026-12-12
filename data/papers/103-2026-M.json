@@ -10,6 +10,7 @@
     "medium": "Malayalam",
     "booklet": "A",
     "answer_key_status": "provisional",
+    "english_prevails": true,
     "sources": {
       "question_paper": "https://www.keralapsc.gov.in/sites/default/files/2026-12/103-26-M%20-%20%28A%29.pdf",
       "answer_key": "https://www.keralapsc.gov.in/sites/default/files/2026-12/AnswerKeysFromJumpled-M.pdf"
@@ -886,12 +887,12 @@
       "deleted": false,
       "explanation": {
         "en": "For an odd number of terms, the sum is the middle term × the number of terms. The 8th term is the middle one of 15 terms, so the sum = 15 × 15 = 225.",
-        "ml": "പദങ്ങളുടെ എണ്ണം ഒറ്റസംഖ്യയായാൽ തുക = മധ്യപദം × പദങ്ങളുടെ എണ്ണം. 15 പദങ്ങളിൽ 8-ാം പദമാണ് മധ്യപദം. തുക = 15 × 15 = 225."
+        "ml": "പദങ്ങളുടെ എണ്ണം ഒറ്റസംഖ്യയായാൽ തുക = മധ്യപദം × പദങ്ങളുടെ എണ്ണം. 15 പദങ്ങളിൽ 8-ആം പദമാണ് മധ്യപദം. തുക = 15 × 15 = 225."
       },
       "facts": [
         {
           "en": "Check with the formula: S₁₅ = 15/2 × (2a + 14d) = 15 × (a + 7d), and a + 7d is the 8th term.",
-          "ml": "സൂത്രവാക്യം വഴി: S₁₅ = 15/2 × (2a + 14d) = 15 × (a + 7d); a + 7d എന്നത് 8-ാം പദമാണ്."
+          "ml": "സൂത്രവാക്യം വഴി: S₁₅ = 15/2 × (2a + 14d) = 15 × (a + 7d); a + 7d എന്നത് 8-ആം പദമാണ്."
         }
       ],
       "memory_tip": null,
@@ -3102,7 +3103,7 @@
       "facts": [
         {
           "en": "Articles 48A and 51A(g) were added by the 42nd Amendment, 1976.",
-          "ml": "അനുച്ഛേദം 48A, 51A(g) എന്നിവ 1976-ലെ 42-ാം ഭേദഗതിയിലൂടെ ചേർത്തതാണ്."
+          "ml": "അനുച്ഛേദം 48A, 51A(g) എന്നിവ 1976-ലെ 42-ആം ഭേദഗതിയിലൂടെ ചേർത്തതാണ്."
         },
         {
           "en": "Article 48A is a Directive Principle, so a court cannot enforce it directly (Article 37).",

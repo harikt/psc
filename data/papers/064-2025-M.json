@@ -8,6 +8,7 @@
     "medium": "Malayalam",
     "booklet": "A",
     "answer_key_status": "final",
+    "english_prevails": true,
     "sources": {
       "question_paper": "https://www.keralapsc.gov.in/sites/default/files/2025-06/64-25-M%20%28A%29.pdf",
       "answer_key": "https://www.keralapsc.gov.in/sites/default/files/2025-07/finalkeyforomr_malayalam-1.pdf"
@@ -1848,7 +1849,7 @@
       "deleted": false,
       "explanation": {
         "en": "Economic and social planning is Entry 20 of the Concurrent List (List III).",
-        "ml": "സാമ്പത്തിക, സാമൂഹിക ആസൂത്രണം കൺകറന്റ് ലിസ്റ്റിലെ (ലിസ്റ്റ് III) 20-ാം ഇനമാണ്."
+        "ml": "സാമ്പത്തിക, സാമൂഹിക ആസൂത്രണം കൺകറന്റ് ലിസ്റ്റിലെ (ലിസ്റ്റ് III) 20-ആം ഇനമാണ്."
       },
       "facts": [
         {
@@ -1978,12 +1979,12 @@
       "deleted": false,
       "explanation": {
         "en": "(1) True: under Art 358, Article 19 is automatically suspended once a national emergency (on grounds of war or external aggression) is proclaimed. (3) True: after the 44th Amendment (1978) a proclamation of emergency can be challenged in court. (2) False: Art 359 suspends enforcement only of the rights named in a separate Presidential order. (4) False: financial emergency (Art 360) has never been declared.",
-        "ml": "(1) ശരി: യുദ്ധം/ബാഹ്യ ആക്രമണം കാരണം ദേശീയ അടിയന്തരാവസ്ഥ പ്രഖ്യാപിച്ചാൽ അനു. 358 പ്രകാരം അനു. 19 സ്വയമേവ റദ്ദാകും. (3) ശരി: 44-ാം ഭേദഗതിക്ക് (1978) ശേഷം അടിയന്തരാവസ്ഥ പ്രഖ്യാപനം കോടതിയിൽ ചോദ്യം ചെയ്യാം. (2) തെറ്റ്: അനു. 359 പ്രകാരം രാഷ്ട്രപതിയുടെ പ്രത്യേക ഉത്തരവിൽ പറയുന്ന അവകാശങ്ങൾ മാത്രമേ നിർത്തിവയ്ക്കൂ. (4) തെറ്റ്: സാമ്പത്തിക അടിയന്തരാവസ്ഥ (അനു. 360) ഇതുവരെ പ്രഖ്യാപിച്ചിട്ടില്ല."
+        "ml": "(1) ശരി: യുദ്ധം/ബാഹ്യ ആക്രമണം കാരണം ദേശീയ അടിയന്തരാവസ്ഥ പ്രഖ്യാപിച്ചാൽ അനു. 358 പ്രകാരം അനു. 19 സ്വയമേവ റദ്ദാകും. (3) ശരി: 44-ആം ഭേദഗതിക്ക് (1978) ശേഷം അടിയന്തരാവസ്ഥ പ്രഖ്യാപനം കോടതിയിൽ ചോദ്യം ചെയ്യാം. (2) തെറ്റ്: അനു. 359 പ്രകാരം രാഷ്ട്രപതിയുടെ പ്രത്യേക ഉത്തരവിൽ പറയുന്ന അവകാശങ്ങൾ മാത്രമേ നിർത്തിവയ്ക്കൂ. (4) തെറ്റ്: സാമ്പത്തിക അടിയന്തരാവസ്ഥ (അനു. 360) ഇതുവരെ പ്രഖ്യാപിച്ചിട്ടില്ല."
       },
       "facts": [
         {
           "en": "Articles 20 and 21 cannot be suspended even during an emergency (44th Amendment).",
-          "ml": "അടിയന്തരാവസ്ഥയിലും അനു. 20, 21 നിർത്തിവയ്ക്കാനാവില്ല (44-ാം ഭേദഗതി)."
+          "ml": "അടിയന്തരാവസ്ഥയിലും അനു. 20, 21 നിർത്തിവയ്ക്കാനാവില്ല (44-ആം ഭേദഗതി)."
         },
         {
           "en": "National emergency (Art 352) has been proclaimed three times: 1962, 1971 and 1975.",
@@ -2024,7 +2025,7 @@
       "facts": [
         {
           "en": "The 73rd Amendment (1992) came into force on 24 April 1993, now observed as National Panchayati Raj Day.",
-          "ml": "73-ാം ഭേദഗതി (1992) 1993 ഏപ്രിൽ 24-ന് നിലവിൽ വന്നു; ഈ ദിവസം ദേശീയ പഞ്ചായത്തീരാജ് ദിനമായി ആചരിക്കുന്നു."
+          "ml": "73-ആം ഭേദഗതി (1992) 1993 ഏപ്രിൽ 24-ന് നിലവിൽ വന്നു; ഈ ദിവസം ദേശീയ പഞ്ചായത്തീരാജ് ദിനമായി ആചരിക്കുന്നു."
         },
         {
           "en": "Part IX and the Eleventh Schedule (29 subjects) deal with Panchayats.",
@@ -2360,7 +2361,7 @@
       "deleted": false,
       "explanation": {
         "en": "BRICS Summit (13th, virtual, September 2021) → First India-Central Asia Summit (virtual, January 2022) → SCO Summit (virtual, July 2023) → first BIMSTEC Business Summit (New Delhi, August 2024). Order: 2, 3, 4, 1.",
-        "ml": "ബ്രിക്സ് ഉച്ചകോടി (13-ാമത്, വെർച്വൽ, 2021 സെപ്റ്റംബർ) → ആദ്യ ഇന്ത്യ-മധ്യേഷ്യ ഉച്ചകോടി (വെർച്വൽ, 2022 ജനുവരി) → എസ്‌സിഒ ഉച്ചകോടി (വെർച്വൽ, 2023 ജൂലൈ) → ആദ്യ ബിംസ്റ്റെക് ബിസിനസ് ഉച്ചകോടി (ന്യൂഡൽഹി, 2024 ഓഗസ്റ്റ്). ക്രമം: 2, 3, 4, 1."
+        "ml": "ബ്രിക്സ് ഉച്ചകോടി (13-ആമത്, വെർച്വൽ, 2021 സെപ്റ്റംബർ) → ആദ്യ ഇന്ത്യ-മധ്യേഷ്യ ഉച്ചകോടി (വെർച്വൽ, 2022 ജനുവരി) → എസ്‌സിഒ ഉച്ചകോടി (വെർച്വൽ, 2023 ജൂലൈ) → ആദ്യ ബിംസ്റ്റെക് ബിസിനസ് ഉച്ചകോടി (ന്യൂഡൽഹി, 2024 ഓഗസ്റ്റ്). ക്രമം: 2, 3, 4, 1."
       },
       "facts": [
         {
@@ -2510,7 +2511,7 @@
       "facts": [
         {
           "en": "Art. 323A covers only tribunals for service matters of public servants; Art. 323B covers tribunals for taxation, industrial disputes, land reforms, elections etc. Both were added by the 42nd Amendment (1976).",
-          "ml": "Art. 323A സർക്കാർ ജീവനക്കാരുടെ സേവന കാര്യങ്ങൾക്കുള്ള ട്രൈബ്യൂണലുകൾ മാത്രം; നികുതി, വ്യവസായ തർക്കം, ഭൂപരിഷ്കരണം, തിരഞ്ഞെടുപ്പ് തുടങ്ങിയവയ്ക്ക് Art. 323B. രണ്ടും 42-ാം ഭേദഗതിയിലൂടെ (1976) ചേർത്തു."
+          "ml": "Art. 323A സർക്കാർ ജീവനക്കാരുടെ സേവന കാര്യങ്ങൾക്കുള്ള ട്രൈബ്യൂണലുകൾ മാത്രം; നികുതി, വ്യവസായ തർക്കം, ഭൂപരിഷ്കരണം, തിരഞ്ഞെടുപ്പ് തുടങ്ങിയവയ്ക്ക് Art. 323B. രണ്ടും 42-ആം ഭേദഗതിയിലൂടെ (1976) ചേർത്തു."
         },
         {
           "en": "These tribunals are created by different laws, not a single legislation.",
@@ -2693,7 +2694,7 @@
       "deleted": false,
       "explanation": {
         "en": "Parliament amends the Constitution in exercise of its constituent power under Art. 368 (made explicit by the 24th Amendment, 1971). The same amendment added Art. 13(4): nothing in Art. 13 applies to an amendment under Art. 368, so amendments are not 'law' under Art. 13. All three are true.",
-        "ml": "ആർട്ടിക്കിൾ 368 പ്രകാരമുള്ള ഘടക (constituent) അധികാരം ഉപയോഗിച്ചാണ് പാർലമെന്റ് ഭരണഘടന ഭേദഗതി ചെയ്യുന്നത് (24-ാം ഭേദഗതി, 1971 ഇത് വ്യക്തമാക്കി). അതേ ഭേദഗതി Art. 13(4) ചേർത്തു: Art. 368 പ്രകാരമുള്ള ഭേദഗതിക്ക് Art. 13 ബാധകമല്ല; അതിനാൽ ഭേദഗതികൾ Art. 13 പ്രകാരം 'നിയമം' അല്ല. മൂന്നും ശരി."
+        "ml": "ആർട്ടിക്കിൾ 368 പ്രകാരമുള്ള ഘടക (constituent) അധികാരം ഉപയോഗിച്ചാണ് പാർലമെന്റ് ഭരണഘടന ഭേദഗതി ചെയ്യുന്നത് (24-ആം ഭേദഗതി, 1971 ഇത് വ്യക്തമാക്കി). അതേ ഭേദഗതി Art. 13(4) ചേർത്തു: Art. 368 പ്രകാരമുള്ള ഭേദഗതിക്ക് Art. 13 ബാധകമല്ല; അതിനാൽ ഭേദഗതികൾ Art. 13 പ്രകാരം 'നിയമം' അല്ല. മൂന്നും ശരി."
       },
       "facts": [
         {
@@ -2702,7 +2703,7 @@
         },
         {
           "en": "In Golaknath (1967) the Court had held amendments were 'law' under Art. 13; the 24th Amendment reversed this.",
-          "ml": "ഗോലക്നാഥ് (1967) കേസിൽ ഭേദഗതി Art. 13 പ്രകാരം 'നിയമം' ആണെന്ന് കോടതി വിധിച്ചിരുന്നു; 24-ാം ഭേദഗതി ഇത് മറികടന്നു."
+          "ml": "ഗോലക്നാഥ് (1967) കേസിൽ ഭേദഗതി Art. 13 പ്രകാരം 'നിയമം' ആണെന്ന് കോടതി വിധിച്ചിരുന്നു; 24-ആം ഭേദഗതി ഇത് മറികടന്നു."
         }
       ],
       "memory_tip": null,
@@ -2775,7 +2776,7 @@
       "deleted": false,
       "explanation": {
         "en": "Under Art. 359 the President can suspend the right to move courts for enforcing fundamental rights during a national emergency, but since the 44th Amendment (1978) the rights under Art. 20 and Art. 21 can never be suspended. So 'all fundamental rights' (B) is false.",
-        "ml": "ദേശീയ അടിയന്തരാവസ്ഥയിൽ Art. 359 പ്രകാരം മൗലികാവകാശങ്ങൾ നടപ്പാക്കാൻ കോടതിയെ സമീപിക്കാനുള്ള അവകാശം രാഷ്ട്രപതിക്ക് നിർത്തിവയ്ക്കാം; എന്നാൽ 44-ാം ഭേദഗതി (1978) മുതൽ Art. 20, Art. 21 അവകാശങ്ങൾ ഒരിക്കലും നിർത്തിവയ്ക്കാനാവില്ല. അതിനാൽ 'എല്ലാ മൗലികാവകാശങ്ങളും' (B) തെറ്റ്."
+        "ml": "ദേശീയ അടിയന്തരാവസ്ഥയിൽ Art. 359 പ്രകാരം മൗലികാവകാശങ്ങൾ നടപ്പാക്കാൻ കോടതിയെ സമീപിക്കാനുള്ള അവകാശം രാഷ്ട്രപതിക്ക് നിർത്തിവയ്ക്കാം; എന്നാൽ 44-ആം ഭേദഗതി (1978) മുതൽ Art. 20, Art. 21 അവകാശങ്ങൾ ഒരിക്കലും നിർത്തിവയ്ക്കാനാവില്ല. അതിനാൽ 'എല്ലാ മൗലികാവകാശങ്ങളും' (B) തെറ്റ്."
       },
       "facts": [
         {
@@ -2904,7 +2905,7 @@
       "facts": [
         {
           "en": "Fundamental Duties (Art. 51A) were added by the 42nd Amendment (1976) on the Swaran Singh Committee's recommendation.",
-          "ml": "മൗലിക കടമകൾ (Art. 51A) സ്വരൺ സിങ് കമ്മിറ്റിയുടെ ശുപാർശ പ്രകാരം 42-ാം ഭേദഗതിയിലൂടെ (1976) ചേർത്തു."
+          "ml": "മൗലിക കടമകൾ (Art. 51A) സ്വരൺ സിങ് കമ്മിറ്റിയുടെ ശുപാർശ പ്രകാരം 42-ആം ഭേദഗതിയിലൂടെ (1976) ചേർത്തു."
         }
       ],
       "memory_tip": null,
@@ -3366,7 +3367,7 @@
       "deleted": false,
       "explanation": {
         "en": "The first series has odd numbers from 3; the second has multiples of 3. Common terms are odd multiples of 3: 3, 9, 15, ... (d = 6, the LCM of 2 and 3). 100th term = 3 + 99 × 6 = 597.",
-        "ml": "ആദ്യ പരമ്പര 3 മുതലുള്ള ഒറ്റസംഖ്യകൾ; രണ്ടാമത്തേത് 3-ന്റെ ഗുണിതങ്ങൾ. പൊതു പദങ്ങൾ 3-ന്റെ ഒറ്റ ഗുണിതങ്ങൾ: 3, 9, 15, ... (d = 6, 2-ന്റെയും 3-ന്റെയും ല.സാ.ഗു). 100-ാം പദം = 3 + 99 × 6 = 597."
+        "ml": "ആദ്യ പരമ്പര 3 മുതലുള്ള ഒറ്റസംഖ്യകൾ; രണ്ടാമത്തേത് 3-ന്റെ ഗുണിതങ്ങൾ. പൊതു പദങ്ങൾ 3-ന്റെ ഒറ്റ ഗുണിതങ്ങൾ: 3, 9, 15, ... (d = 6, 2-ന്റെയും 3-ന്റെയും ല.സാ.ഗു). 100-ആം പദം = 3 + 99 × 6 = 597."
       },
       "facts": [],
       "memory_tip": {

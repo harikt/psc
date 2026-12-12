@@ -17,6 +17,7 @@
     "medium": "Malayalam",
     "booklet": "A",
     "answer_key_status": "final",
+    "english_prevails": true,
     "sources": {
       "question_paper": "https://www.keralapsc.gov.in/sites/default/files/2026-05/43-26%20M%20%28A%29.pdf",
       "answer_key": "https://www.keralapsc.gov.in/sites/default/files/2026-06/final_answer_key_degree_level__malayalam_.pdf",
@@ -1554,7 +1555,7 @@
       "deleted": false,
       "explanation": {
         "en": "Key: I and III. Kunchan Nambiar (18th century, Killikkurissimangalam) created Thullal and is the 'people's poet' of Malayalam. The list of Thullal works credited to him grew over time; Sahitya Panchanan P.K. Narayana Pillai added 'Sundopasundopakhyanam'. Statement II is wrong per the key – the 'exactly sixty' figure attributed to P. Govinda Pillai's first list is not correct. (The exact count in Govinda Pillai's list could not be confirmed here.)",
-        "ml": "ഉത്തരസൂചിക: I, III. 18-ാം നൂറ്റാണ്ടിലെ കുഞ്ചൻ നമ്പ്യാർ (കിള്ളിക്കുറിശ്ശിമംഗലം) തുള്ളലിന്റെ ഉപജ്ഞാതാവും ജനകീയ കവിയുമാണ്. നമ്പ്യാരുടേതായി കണക്കാക്കുന്ന കൃതികളുടെ എണ്ണം കാലക്രമേണ കൂടി; സാഹിത്യ പഞ്ചാനനൻ പി.കെ. നാരായണപിള്ള 'സുന്ദോപസുന്ദോപാഖ്യാനം' കണ്ടെത്തി ചേർത്തു. ഉത്തരസൂചിക പ്രകാരം II തെറ്റ് – പി. ഗോവിന്ദപിള്ളയുടെ ആദ്യ പട്ടികയിൽ 'കൃത്യം അറുപത്' എന്നത് ശരിയല്ല."
+        "ml": "ഉത്തരസൂചിക: I, III. 18-ആം നൂറ്റാണ്ടിലെ കുഞ്ചൻ നമ്പ്യാർ (കിള്ളിക്കുറിശ്ശിമംഗലം) തുള്ളലിന്റെ ഉപജ്ഞാതാവും ജനകീയ കവിയുമാണ്. നമ്പ്യാരുടേതായി കണക്കാക്കുന്ന കൃതികളുടെ എണ്ണം കാലക്രമേണ കൂടി; സാഹിത്യ പഞ്ചാനനൻ പി.കെ. നാരായണപിള്ള 'സുന്ദോപസുന്ദോപാഖ്യാനം' കണ്ടെത്തി ചേർത്തു. ഉത്തരസൂചിക പ്രകാരം II തെറ്റ് – പി. ഗോവിന്ദപിള്ളയുടെ ആദ്യ പട്ടികയിൽ 'കൃത്യം അറുപത്' എന്നത് ശരിയല്ല."
       },
       "facts": [
         {
@@ -2440,7 +2441,7 @@
       "facts": [
         {
           "en": "nth term of an AP: aₙ = a + (n − 1)d.",
-          "ml": "AP-യുടെ n-ാം പദം: aₙ = a + (n − 1)d."
+          "ml": "AP-യുടെ n-ആം പദം: aₙ = a + (n − 1)d."
         }
       ],
       "memory_tip": {

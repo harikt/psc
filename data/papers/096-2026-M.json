@@ -11,6 +11,7 @@
     "medium": "Malayalam",
     "booklet": "A",
     "answer_key_status": "provisional",
+    "english_prevails": true,
     "sources": {
       "question_paper": "https://www.keralapsc.gov.in/sites/default/files/2026-11/096-2026-M-A.pdf",
       "answer_key": "https://www.keralapsc.gov.in/sites/default/files/2026-11/Answer%20Keys%20Malayalam.pdf"
@@ -868,7 +869,7 @@
       "facts": [
         {
           "en": "Art 38(2): minimise inequalities in income, status, facilities and opportunities (added by the 44th Amendment).",
-          "ml": "അനു. 38(2): വരുമാനം, പദവി, സൗകര്യങ്ങൾ, അവസരങ്ങൾ എന്നിവയിലെ അസമത്വം കുറയ്ക്കുക (44-ാം ഭേദഗതി)."
+          "ml": "അനു. 38(2): വരുമാനം, പദവി, സൗകര്യങ്ങൾ, അവസരങ്ങൾ എന്നിവയിലെ അസമത്വം കുറയ്ക്കുക (44-ആം ഭേദഗതി)."
         },
         {
           "en": "Art 39(b): ownership and control of material resources distributed to serve the common good.",
@@ -876,7 +877,7 @@
         },
         {
           "en": "Art 43A: workers' participation in the management of industries (42nd Amendment, 1976).",
-          "ml": "അനു. 43A: വ്യവസായ മാനേജ്മെന്റിൽ തൊഴിലാളി പങ്കാളിത്തം (42-ാം ഭേദഗതി, 1976)."
+          "ml": "അനു. 43A: വ്യവസായ മാനേജ്മെന്റിൽ തൊഴിലാളി പങ്കാളിത്തം (42-ആം ഭേദഗതി, 1976)."
         }
       ],
       "memory_tip": {
@@ -999,7 +1000,7 @@
       "deleted": false,
       "explanation": {
         "en": "Part XIV-A (Articles 323A and 323B), added by the 42nd Amendment (1976), deals with Tribunals.",
-        "ml": "42-ാം ഭേദഗതി (1976) കൂട്ടിച്ചേർത്ത ഭാഗം XIV-A (അനു. 323A, 323B) ട്രൈബ്യൂണലുകളെക്കുറിച്ചാണ്."
+        "ml": "42-ആം ഭേദഗതി (1976) കൂട്ടിച്ചേർത്ത ഭാഗം XIV-A (അനു. 323A, 323B) ട്രൈബ്യൂണലുകളെക്കുറിച്ചാണ്."
       },
       "facts": [
         {
@@ -1012,12 +1013,12 @@
         },
         {
           "en": "Fundamental Duties: Part IV-A (Art 51A), also added by the 42nd Amendment.",
-          "ml": "മൗലിക കടമകൾ: ഭാഗം IV-A (അനു. 51A), ഇതും 42-ാം ഭേദഗതിയിലൂടെ."
+          "ml": "മൗലിക കടമകൾ: ഭാഗം IV-A (അനു. 51A), ഇതും 42-ആം ഭേദഗതിയിലൂടെ."
         }
       ],
       "memory_tip": {
         "en": "42nd added two 'A' parts: IV-A (duties) and XIV-A (tribunals).",
-        "ml": "42-ാം ഭേദഗതി രണ്ട് 'A' ഭാഗങ്ങൾ ചേർത്തു: IV-A (കടമകൾ), XIV-A (ട്രൈബ്യൂണലുകൾ)."
+        "ml": "42-ആം ഭേദഗതി രണ്ട് 'A' ഭാഗങ്ങൾ ചേർത്തു: IV-A (കടമകൾ), XIV-A (ട്രൈബ്യൂണലുകൾ)."
       },
       "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
       "review_status": "unreviewed"
@@ -1107,7 +1108,7 @@
         },
         {
           "en": "Panchayati Raj was given constitutional status by the 73rd Amendment (1992; in force 24 April 1993).",
-          "ml": "73-ാം ഭേദഗതി (1992; 1993 ഏപ്രിൽ 24-ന് പ്രാബല്യം) പഞ്ചായത്തീരാജിന് ഭരണഘടനാ പദവി നൽകി."
+          "ml": "73-ആം ഭേദഗതി (1992; 1993 ഏപ്രിൽ 24-ന് പ്രാബല്യം) പഞ്ചായത്തീരാജിന് ഭരണഘടനാ പദവി നൽകി."
         }
       ],
       "memory_tip": null,
@@ -1189,20 +1190,20 @@
       "deleted": false,
       "explanation": {
         "en": "The 103rd Amendment (2019) added Articles 15(6) and 16(6), allowing up to 10% reservation for economically weaker sections. The Supreme Court upheld it in Janhit Abhiyan (2022).",
-        "ml": "103-ാം ഭേദഗതി (2019) അനു. 15(6), 16(6) ചേർത്ത് സാമ്പത്തിക പിന്നാക്ക വിഭാഗങ്ങൾക്ക് 10% വരെ സംവരണം അനുവദിച്ചു. ജൻഹിത് അഭിയാൻ കേസിൽ (2022) സുപ്രീം കോടതി ഇത് ശരിവച്ചു."
+        "ml": "103-ആം ഭേദഗതി (2019) അനു. 15(6), 16(6) ചേർത്ത് സാമ്പത്തിക പിന്നാക്ക വിഭാഗങ്ങൾക്ക് 10% വരെ സംവരണം അനുവദിച്ചു. ജൻഹിത് അഭിയാൻ കേസിൽ (2022) സുപ്രീം കോടതി ഇത് ശരിവച്ചു."
       },
       "facts": [
         {
           "en": "91st (2003): limited the Council of Ministers to 15% of the Lok Sabha/Assembly strength; tightened anti-defection.",
-          "ml": "91-ാം ഭേദഗതി (2003): മന്ത്രിസഭയുടെ വലിപ്പം 15% ആയി പരിമിതപ്പെടുത്തി; കൂറുമാറ്റ നിരോധനം ശക്തമാക്കി."
+          "ml": "91-ആം ഭേദഗതി (2003): മന്ത്രിസഭയുടെ വലിപ്പം 15% ആയി പരിമിതപ്പെടുത്തി; കൂറുമാറ്റ നിരോധനം ശക്തമാക്കി."
         },
         {
           "en": "97th (2011): cooperative societies (Part IX-B, Art 43B).",
-          "ml": "97-ാം ഭേദഗതി (2011): സഹകരണ സംഘങ്ങൾ (ഭാഗം IX-B, അനു. 43B)."
+          "ml": "97-ആം ഭേദഗതി (2011): സഹകരണ സംഘങ്ങൾ (ഭാഗം IX-B, അനു. 43B)."
         },
         {
           "en": "102nd (2018): constitutional status for the National Commission for Backward Classes (Art 338B).",
-          "ml": "102-ാം ഭേദഗതി (2018): ദേശീയ പിന്നാക്ക വിഭാഗ കമ്മീഷന് ഭരണഘടനാ പദവി (അനു. 338B)."
+          "ml": "102-ആം ഭേദഗതി (2018): ദേശീയ പിന്നാക്ക വിഭാഗ കമ്മീഷന് ഭരണഘടനാ പദവി (അനു. 338B)."
         }
       ],
       "memory_tip": null,
@@ -2382,7 +2383,7 @@
       "deleted": false,
       "explanation": {
         "en": "For an odd number of terms, the sum = number of terms × middle term. The 8th term is the middle of 15 terms, so S15 = 15 × 24 = 360.",
-        "ml": "ഒറ്റസംഖ്യ പദങ്ങളുടെ തുക = പദങ്ങളുടെ എണ്ണം × മധ്യപദം. 15 പദങ്ങളുടെ മധ്യപദം 8-ാം പദം; S15 = 15 × 24 = 360."
+        "ml": "ഒറ്റസംഖ്യ പദങ്ങളുടെ തുക = പദങ്ങളുടെ എണ്ണം × മധ്യപദം. 15 പദങ്ങളുടെ മധ്യപദം 8-ആം പദം; S15 = 15 × 24 = 360."
       },
       "facts": [
         {
@@ -2392,7 +2393,7 @@
       ],
       "memory_tip": {
         "en": "Sum of (2n − 1) terms = (2n − 1) × nth term.",
-        "ml": "(2n − 1) പദങ്ങളുടെ തുക = (2n − 1) × n-ാം പദം."
+        "ml": "(2n − 1) പദങ്ങളുടെ തുക = (2n − 1) × n-ആം പദം."
       },
       "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
       "review_status": "unreviewed"

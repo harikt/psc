@@ -8,6 +8,7 @@
     "medium": "Malayalam",
     "booklet": "A",
     "answer_key_status": "final",
+    "english_prevails": true,
     "sources": {
       "question_paper": "https://www.keralapsc.gov.in/sites/default/files/2025-06/72-2025-M.pdf",
       "answer_key": "https://www.keralapsc.gov.in/sites/default/files/2025-07/finalkeyforomr_72_25m-1.pdf"
@@ -1045,7 +1046,7 @@
         },
         {
           "en": "The 73rd Amendment (1992, in force 24 April 1993) gave panchayats constitutional status (Part IX).",
-          "ml": "73-ാം ഭേദഗതി (1992; 1993 ഏപ്രിൽ 24 പ്രാബല്യം) പഞ്ചായത്തുകൾക്ക് ഭരണഘടനാ പദവി നൽകി (ഭാഗം IX)."
+          "ml": "73-ആം ഭേദഗതി (1992; 1993 ഏപ്രിൽ 24 പ്രാബല്യം) പഞ്ചായത്തുകൾക്ക് ഭരണഘടനാ പദവി നൽകി (ഭാഗം IX)."
         }
       ],
       "memory_tip": null,
@@ -1093,7 +1094,7 @@
       "facts": [
         {
           "en": "Fundamental Duties were added by the 42nd Amendment (1976) on the Swaran Singh Committee's advice; the 86th Amendment (2002) added the 11th duty on education.",
-          "ml": "സ്വരൺ സിംഗ് കമ്മിറ്റി ശുപാർശ പ്രകാരം 42-ാം ഭേദഗതി (1976) മൗലിക കടമകൾ ചേർത്തു; 86-ാം ഭേദഗതി (2002) 11-ാമത്തെ കടമ (വിദ്യാഭ്യാസം) ചേർത്തു."
+          "ml": "സ്വരൺ സിംഗ് കമ്മിറ്റി ശുപാർശ പ്രകാരം 42-ആം ഭേദഗതി (1976) മൗലിക കടമകൾ ചേർത്തു; 86-ആം ഭേദഗതി (2002) 11-ആമത്തെ കടമ (വിദ്യാഭ്യാസം) ചേർത്തു."
         },
         {
           "en": "They are in Part IVA, Article 51A, borrowed from the USSR constitution.",
@@ -1167,16 +1168,16 @@
       "deleted": false,
       "explanation": {
         "en": "The 52nd Amendment (1985, Rajiv Gandhi government) added the Tenth Schedule — the anti-defection law.",
-        "ml": "52-ാം ഭേദഗതി (1985, രാജീവ് ഗാന്ധി സർക്കാർ) പത്താം പട്ടിക (കൂറുമാറ്റ നിരോധന നിയമം) ചേർത്തു."
+        "ml": "52-ആം ഭേദഗതി (1985, രാജീവ് ഗാന്ധി സർക്കാർ) പത്താം പട്ടിക (കൂറുമാറ്റ നിരോധന നിയമം) ചേർത്തു."
       },
       "facts": [
         {
           "en": "The 91st Amendment (2003) removed the 'one-third split' exception and capped ministry size at 15%.",
-          "ml": "91-ാം ഭേദഗതി (2003) മൂന്നിലൊന്ന് പിളർപ്പ് ഇളവ് ഒഴിവാക്കി; മന്ത്രിസഭയുടെ വലിപ്പം 15% ആയി പരിമിതപ്പെടുത്തി."
+          "ml": "91-ആം ഭേദഗതി (2003) മൂന്നിലൊന്ന് പിളർപ്പ് ഇളവ് ഒഴിവാക്കി; മന്ത്രിസഭയുടെ വലിപ്പം 15% ആയി പരിമിതപ്പെടുത്തി."
         },
         {
           "en": "The 53rd Amendment (1986) conferred statehood on Mizoram.",
-          "ml": "53-ാം ഭേദഗതി (1986) മിസോറാമിന് സംസ്ഥാന പദവി നൽകി."
+          "ml": "53-ആം ഭേദഗതി (1986) മിസോറാമിന് സംസ്ഥാന പദവി നൽകി."
         }
       ],
       "memory_tip": null,
@@ -1247,7 +1248,7 @@
       "deleted": false,
       "explanation": {
         "en": "Article 40 (Directive Principle) asks the State to organise village panchayats; the 73rd Amendment gave this constitutional form.",
-        "ml": "ഗ്രാമപഞ്ചായത്തുകൾ സംഘടിപ്പിക്കണമെന്ന് നിർദ്ദേശിക്കുന്ന നിർദ്ദേശക തത്വമായ അനുച്ഛേദം 40-ൽ നിന്നാണ് 73-ാം ഭേദഗതി ഉരുത്തിരിഞ്ഞത്."
+        "ml": "ഗ്രാമപഞ്ചായത്തുകൾ സംഘടിപ്പിക്കണമെന്ന് നിർദ്ദേശിക്കുന്ന നിർദ്ദേശക തത്വമായ അനുച്ഛേദം 40-ൽ നിന്നാണ് 73-ആം ഭേദഗതി ഉരുത്തിരിഞ്ഞത്."
       },
       "facts": [
         {
@@ -1362,7 +1363,7 @@
       "facts": [
         {
           "en": "Krishnapuram Palace was rebuilt by Marthanda Varma in the 18th century.",
-          "ml": "കൃഷ്ണപുരം കൊട്ടാരം 18-ാം നൂറ്റാണ്ടിൽ മാർത്താണ്ഡവർമ്മ പുനർനിർമ്മിച്ചു."
+          "ml": "കൃഷ്ണപുരം കൊട്ടാരം 18-ആം നൂറ്റാണ്ടിൽ മാർത്താണ്ഡവർമ്മ പുനർനിർമ്മിച്ചു."
         },
         {
           "en": "Mattancherry Palace (Kochi) is famous for its Ramayana murals.",
@@ -2647,7 +2648,7 @@
       "deleted": false,
       "explanation": {
         "en": "Geometric series with a = 5 and r = 1/√5 = 5^(−1/2). nth term = 5 × 5^(−(n−1)/2) = 5^(1 − (n−1)/2). Set equal to 1/625 = 5^(−4): 1 − (n−1)/2 = −4 → n − 1 = 10 → n = 11.",
-        "ml": "a = 5, r = 1/√5 = 5^(−1/2) ആയ ഗുണോത്തരശ്രേണി. n-ാം പദം = 5 × 5^(−(n−1)/2) = 5^(1 − (n−1)/2). ഇത് 1/625 = 5^(−4) ആയാൽ 1 − (n−1)/2 = −4 → n − 1 = 10 → n = 11."
+        "ml": "a = 5, r = 1/√5 = 5^(−1/2) ആയ ഗുണോത്തരശ്രേണി. n-ആം പദം = 5 × 5^(−(n−1)/2) = 5^(1 − (n−1)/2). ഇത് 1/625 = 5^(−4) ആയാൽ 1 − (n−1)/2 = −4 → n − 1 = 10 → n = 11."
       },
       "facts": [],
       "memory_tip": null,
@@ -2705,7 +2706,7 @@
       "deleted": false,
       "explanation": {
         "en": "Arya is 39th from the front, so Sumesh (3 behind Arya) is 42nd and Ramesh (13 behind Sumesh) is 55th from the front. Ramesh is also 19th from the last, so total = 55 + 19 − 1 = 73.",
-        "ml": "ആര്യ മുന്നിൽ നിന്ന് 39-ാമത്; സുമേഷ് (ആര്യയേക്കാൾ 3 പിന്നിൽ) 42-ാമത്; രമേഷ് (സുമേഷിനേക്കാൾ 13 പിന്നിൽ) 55-ാമത്. രമേഷ് പിന്നിൽ നിന്ന് 19-ാമത്, അതിനാൽ ആകെ = 55 + 19 − 1 = 73."
+        "ml": "ആര്യ മുന്നിൽ നിന്ന് 39-ആമത്; സുമേഷ് (ആര്യയേക്കാൾ 3 പിന്നിൽ) 42-ആമത്; രമേഷ് (സുമേഷിനേക്കാൾ 13 പിന്നിൽ) 55-ആമത്. രമേഷ് പിന്നിൽ നിന്ന് 19-ആമത്, അതിനാൽ ആകെ = 55 + 19 − 1 = 73."
       },
       "facts": [],
       "memory_tip": {

@@ -17,6 +17,7 @@
     "medium": "Malayalam",
     "booklet": "A",
     "answer_key_status": "final",
+    "english_prevails": true,
     "sources": {
       "question_paper": "https://www.keralapsc.gov.in/sites/default/files/2026-06/54-2026-M_1.pdf",
       "answer_key": "https://www.keralapsc.gov.in/sites/default/files/2026-07/final_answer_key___malayalam_.pdf",
@@ -1000,7 +1001,7 @@
       "facts": [
         {
           "en": "The Tenth Schedule (anti-defection law, 52nd Amendment 1985) first mentioned political parties in the Constitution.",
-          "ml": "രാഷ്ട്രീയ പാർട്ടികളെ ഭരണഘടനയിൽ ആദ്യം പരാമർശിച്ചത് പത്താം പട്ടികയിലാണ് (കൂറുമാറ്റ നിരോധനം, 52-ാം ഭേദഗതി 1985)."
+          "ml": "രാഷ്ട്രീയ പാർട്ടികളെ ഭരണഘടനയിൽ ആദ്യം പരാമർശിച്ചത് പത്താം പട്ടികയിലാണ് (കൂറുമാറ്റ നിരോധനം, 52-ആം ഭേദഗതി 1985)."
         }
       ],
       "memory_tip": null,
@@ -1181,17 +1182,17 @@
       "deleted": false,
       "explanation": {
         "en": "The 11th Schedule (73rd Amendment, 1992) lists 29 subjects for panchayats, including social forestry (item 6), non-conventional energy sources (15), poverty alleviation programme (16) and maintenance of community assets (29). All four are included.",
-        "ml": "73-ാം ഭേദഗതി (1992) ചേർത്ത 11-ാം പട്ടികയിൽ പഞ്ചായത്തുകൾക്കുള്ള 29 വിഷയങ്ങളുണ്ട്; സാമൂഹ്യ വനവൽക്കരണം (6), പാരമ്പര്യേതര ഊർജ്ജം (15), ദാരിദ്ര്യ നിർമാർജന പരിപാടി (16), സമൂഹ ആസ്തികളുടെ പരിപാലനം (29) എന്നിവ ഉൾപ്പെടെ. നാലും ഉൾപ്പെടുന്നു."
+        "ml": "73-ആം ഭേദഗതി (1992) ചേർത്ത 11-ആം പട്ടികയിൽ പഞ്ചായത്തുകൾക്കുള്ള 29 വിഷയങ്ങളുണ്ട്; സാമൂഹ്യ വനവൽക്കരണം (6), പാരമ്പര്യേതര ഊർജ്ജം (15), ദാരിദ്ര്യ നിർമാർജന പരിപാടി (16), സമൂഹ ആസ്തികളുടെ പരിപാലനം (29) എന്നിവ ഉൾപ്പെടെ. നാലും ഉൾപ്പെടുന്നു."
       },
       "facts": [
         {
           "en": "The 12th Schedule (74th Amendment) lists 18 subjects for municipalities.",
-          "ml": "12-ാം പട്ടിക (74-ാം ഭേദഗതി) നഗരസഭകൾക്കുള്ള 18 വിഷയങ്ങൾ ഉൾക്കൊള്ളുന്നു."
+          "ml": "12-ആം പട്ടിക (74-ആം ഭേദഗതി) നഗരസഭകൾക്കുള്ള 18 വിഷയങ്ങൾ ഉൾക്കൊള്ളുന്നു."
         }
       ],
       "memory_tip": {
         "en": "11th = 29 (panchayat); 12th = 18 (municipality).",
-        "ml": "11-ാം പട്ടിക = 29 (പഞ്ചായത്ത്); 12-ാം പട്ടിക = 18 (നഗരസഭ)."
+        "ml": "11-ആം പട്ടിക = 29 (പഞ്ചായത്ത്); 12-ആം പട്ടിക = 18 (നഗരസഭ)."
       },
       "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
       "review_status": "unreviewed"
@@ -2759,7 +2760,7 @@
       ],
       "memory_tip": {
         "en": "Leap year +28; year after leap +6 then +11; 2nd/3rd year after leap +11.",
-        "ml": "അധിവർഷം +28; അധിവർഷത്തിനു ശേഷമുള്ള 1-ാം വർഷം +6; 2-ാം/3-ാം വർഷം +11."
+        "ml": "അധിവർഷം +28; അധിവർഷത്തിനു ശേഷമുള്ള 1-ആം വർഷം +6; 2-ആം/3-ആം വർഷം +11."
       },
       "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
       "review_status": "unreviewed"

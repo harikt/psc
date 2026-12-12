@@ -17,6 +17,7 @@
     "medium": "Malayalam",
     "booklet": "A",
     "answer_key_status": "final",
+    "english_prevails": true,
     "sources": {
       "question_paper": "https://www.keralapsc.gov.in/sites/default/files/2026-07/069-2026-M-A.pdf",
       "answer_key": "https://www.keralapsc.gov.in/sites/default/files/2026-09/final_answer_key_m.pdf"
@@ -96,8 +97,8 @@
       "answer": "B",
       "deleted": false,
       "explanation": {
-        "en": "'The Zamorins of Calicut' (1938) is the classic history of the Zamorin rulers of Kozhikode by K.V. Krishna Ayyar.",
-        "ml": "കോഴിക്കോട് സാമൂതിരിമാരുടെ ചരിത്രമായ 'The Zamorins of Calicut' (1938) എഴുതിയത് കെ.വി. കൃഷ്ണ അയ്യർ ആണ്."
+        "en": "The book 'The Zamorins of Calicut' (1938), a classic history of the Zamorin rulers of Kozhikode, was written by K.V. Krishna Iyer.",
+        "ml": "കോഴിക്കോട് സാമൂതിരിമാരുടെ ചരിത്രം പറയുന്ന 'The Zamorins of Calicut' (1938) എന്ന പുസ്തകം എഴുതിയത് കെ.വി. കൃഷ്ണ അയ്യർ ആണ്."
       },
       "facts": [
         {
@@ -530,7 +531,7 @@
       "deleted": false,
       "explanation": {
         "en": "Maharashtra was named Best State in the 6th National Water Awards (2024), presented in November 2025. The awards are given by the Union Ministry of Jal Shakti.",
-        "ml": "6-ാമത് ദേശീയ ജല അവാർഡുകളിൽ (2024) 'മികച്ച സംസ്ഥാനം' മഹാരാഷ്ട്ര; 2025 നവംബറിലാണ് സമ്മാനിച്ചത്. കേന്ദ്ര ജലശക്തി മന്ത്രാലയമാണ് അവാർഡ് നൽകുന്നത്."
+        "ml": "6-ആമത് ദേശീയ ജല അവാർഡുകളിൽ (2024) 'മികച്ച സംസ്ഥാനം' മഹാരാഷ്ട്ര; 2025 നവംബറിലാണ് സമ്മാനിച്ചത്. കേന്ദ്ര ജലശക്തി മന്ത്രാലയമാണ് അവാർഡ് നൽകുന്നത്."
       },
       "facts": [
         {
@@ -541,7 +542,7 @@
       "memory_tip": null,
       "current": {
         "en": "Still valid: Maharashtra's Best State win in the 6th National Water Awards (2024, presented 18 November 2025) is the latest result. The Jal Shakti Ministry launched the 7th National Water Awards in July 2026; no 7th-edition winners had been found as of this check.",
-        "ml": "ഇപ്പോഴും ശരി: 6-ാമത് ദേശീയ ജല അവാർഡിലെ (2024, 2025 നവംബർ 18-ന് സമ്മാനിച്ചു) മികച്ച സംസ്ഥാനം മഹാരാഷ്ട്രയാണ് ഏറ്റവും പുതിയ ഫലം. 7-ാമത് ദേശീയ ജല അവാർഡുകൾ 2026 ജൂലൈയിൽ ജലശക്തി മന്ത്രാലയം പ്രഖ്യാപിച്ചു; അതിന്റെ ജേതാക്കളെ ഇതുവരെ പ്രഖ്യാപിച്ചതായി കണ്ടില്ല.",
+        "ml": "ഇപ്പോഴും ശരി: 6-ആമത് ദേശീയ ജല അവാർഡിലെ (2024, 2025 നവംബർ 18-ന് സമ്മാനിച്ചു) മികച്ച സംസ്ഥാനം മഹാരാഷ്ട്രയാണ് ഏറ്റവും പുതിയ ഫലം. 7-ആമത് ദേശീയ ജല അവാർഡുകൾ 2026 ജൂലൈയിൽ ജലശക്തി മന്ത്രാലയം പ്രഖ്യാപിച്ചു; അതിന്റെ ജേതാക്കളെ ഇതുവരെ പ്രഖ്യാപിച്ചതായി കണ്ടില്ല.",
         "as_of": "2026-12-10",
         "changed": false,
         "source_url": "https://newsonair.gov.in/jal-shakti-ministry-launches-7th-national-water-awards/"
@@ -590,7 +591,7 @@
       "facts": [
         {
           "en": "GST Council: Article 279A, added by the 101st Constitutional Amendment (2016); chaired by the Union Finance Minister.",
-          "ml": "GST കൗൺസിൽ: അനുച്ഛേദം 279A, 101-ാം ഭരണഘടനാ ഭേദഗതി (2016); അധ്യക്ഷൻ കേന്ദ്ര ധനമന്ത്രി."
+          "ml": "GST കൗൺസിൽ: അനുച്ഛേദം 279A, 101-ആം ഭരണഘടനാ ഭേദഗതി (2016); അധ്യക്ഷൻ കേന്ദ്ര ധനമന്ത്രി."
         },
         {
           "en": "GST came into force on 1 July 2017.",
@@ -926,7 +927,7 @@
         },
         {
           "en": "The 42nd Amendment (1976) moved education, forests, weights and measures, wildlife protection and administration of justice to the Concurrent List.",
-          "ml": "42-ാം ഭേദഗതി (1976) വിദ്യാഭ്യാസം, വനം, അളവുതൂക്കം, വന്യജീവി സംരക്ഷണം, നീതിനിർവഹണം എന്നിവ കൺകറന്റ് ലിസ്റ്റിലേക്ക് മാറ്റി."
+          "ml": "42-ആം ഭേദഗതി (1976) വിദ്യാഭ്യാസം, വനം, അളവുതൂക്കം, വന്യജീവി സംരക്ഷണം, നീതിനിർവഹണം എന്നിവ കൺകറന്റ് ലിസ്റ്റിലേക്ക് മാറ്റി."
         }
       ],
       "memory_tip": null,
@@ -1010,7 +1011,7 @@
         },
         {
           "en": "'Internal disturbance' in Article 352 was replaced by 'armed rebellion' by the 44th Amendment (1978), not by a court ruling.",
-          "ml": "അനുച്ഛേദം 352-ലെ 'ആഭ്യന്തര അസ്വസ്ഥത' എന്നത് 'സായുധ കലാപം' ആക്കിയത് 44-ാം ഭേദഗതിയാണ് (1978), കോടതി വിധിയല്ല."
+          "ml": "അനുച്ഛേദം 352-ലെ 'ആഭ്യന്തര അസ്വസ്ഥത' എന്നത് 'സായുധ കലാപം' ആക്കിയത് 44-ആം ഭേദഗതിയാണ് (1978), കോടതി വിധിയല്ല."
         },
         {
           "en": "During a national emergency, Article 358 suspends Article 19 automatically (in an emergency declared on grounds of war or external aggression).",
@@ -1043,7 +1044,7 @@
       "deleted": false,
       "explanation": {
         "en": "The 16th Finance Commission, chaired by Arvind Panagariya, was constituted on 31 December 2023 for the award period 2026-27 to 2030-31.",
-        "ml": "അരവിന്ദ് പനഗാരിയ അധ്യക്ഷനായ 16-ാം ധനകാര്യ കമ്മീഷൻ 2023 ഡിസംബർ 31-ന് രൂപീകരിച്ചു; കാലയളവ് 2026-27 മുതൽ 2030-31 വരെ."
+        "ml": "അരവിന്ദ് പനഗാരിയ അധ്യക്ഷനായ 16-ആം ധനകാര്യ കമ്മീഷൻ 2023 ഡിസംബർ 31-ന് രൂപീകരിച്ചു; കാലയളവ് 2026-27 മുതൽ 2030-31 വരെ."
       },
       "facts": [
         {
@@ -1052,13 +1053,13 @@
         },
         {
           "en": "15th FC: N.K. Singh (2020-21 to 2025-26). 14th FC: Y.V. Reddy (2015-20). 1st FC: K.C. Neogy (1951).",
-          "ml": "15-ാം FC: എൻ.കെ. സിംഗ് (2020-21 – 2025-26). 14-ാം FC: വൈ.വി. റെഡ്ഡി (2015-20). ഒന്നാം FC: കെ.സി. നിയോഗി (1951)."
+          "ml": "15-ആം FC: എൻ.കെ. സിംഗ് (2020-21 – 2025-26). 14-ആം FC: വൈ.വി. റെഡ്ഡി (2015-20). ഒന്നാം FC: കെ.സി. നിയോഗി (1951)."
         }
       ],
       "memory_tip": null,
       "current": {
         "en": "Still valid: the 16th Finance Commission (chair Arvind Panagariya) is the current one; its award period, 2026-27 to 2030-31, is now running.",
-        "ml": "ഇപ്പോഴും ശരി: 16-ാം ധനകാര്യ കമ്മീഷനാണ് (അധ്യക്ഷൻ അരവിന്ദ് പനഗാരിയ) നിലവിലുള്ളത്; അതിന്റെ കാലയളവായ 2026-27 മുതൽ 2030-31 വരെ ഇപ്പോൾ നടപ്പിലാണ്.",
+        "ml": "ഇപ്പോഴും ശരി: 16-ആം ധനകാര്യ കമ്മീഷനാണ് (അധ്യക്ഷൻ അരവിന്ദ് പനഗാരിയ) നിലവിലുള്ളത്; അതിന്റെ കാലയളവായ 2026-27 മുതൽ 2030-31 വരെ ഇപ്പോൾ നടപ്പിലാണ്.",
         "as_of": "2026-12-10",
         "changed": false,
         "source_url": "https://en.wikipedia.org/wiki/Finance_Commission_of_India"
@@ -1326,7 +1327,7 @@
       "memory_tip": null,
       "current": {
         "en": "India now has 103 Ramsar sites: Sukhna Wetland (Chandigarh) and Sauj Jheel (UP) were added in October 2026. At exam time the count was 100 (Surha Tal, announced June 2026, was the 100th). Tamil Nadu still has the most (20).",
-        "ml": "ഇന്ത്യയിൽ ഇപ്പോൾ 103 റാംസർ സൈറ്റുകളുണ്ട്: 2026 ഒക്ടോബറിൽ സുഖ്ന തണ്ണീർത്തടവും (ചണ്ഡീഗഢ്) സൗജ് ഝീലും (ഉത്തർപ്രദേശ്) പട്ടികയിൽ ചേർന്നു. പരീക്ഷാസമയത്ത് എണ്ണം 100 ആയിരുന്നു (2026 ജൂണിൽ പ്രഖ്യാപിച്ച സുർഹ താൽ ആയിരുന്നു 100-ാമത്തേത്). ഏറ്റവും കൂടുതൽ സൈറ്റുകൾ ഇപ്പോഴും തമിഴ്നാട്ടിൽ (20).",
+        "ml": "ഇന്ത്യയിൽ ഇപ്പോൾ 103 റാംസർ സൈറ്റുകളുണ്ട്: 2026 ഒക്ടോബറിൽ സുഖ്ന തണ്ണീർത്തടവും (ചണ്ഡീഗഢ്) സൗജ് ഝീലും (ഉത്തർപ്രദേശ്) പട്ടികയിൽ ചേർന്നു. പരീക്ഷാസമയത്ത് എണ്ണം 100 ആയിരുന്നു (2026 ജൂണിൽ പ്രഖ്യാപിച്ച സുർഹ താൽ ആയിരുന്നു 100-ആമത്തേത്). ഏറ്റവും കൂടുതൽ സൈറ്റുകൾ ഇപ്പോഴും തമിഴ്നാട്ടിൽ (20).",
         "as_of": "2026-12-10",
         "changed": true,
         "source_url": "https://newsonair.gov.in/with-inclusion-of-sukhna-lake-and-sauj-jheel-indias-ramsar-tally-reaches-103/"
@@ -1863,7 +1864,7 @@
       "deleted": false,
       "explanation": {
         "en": "The June 2024 UN climate talks (SB60, the 60th sessions of the UNFCCC Subsidiary Bodies) were held in Bonn, Germany, where the UNFCCC secretariat is based. These mid-year sessions are held in Bonn every June.",
-        "ml": "2024 ജൂണിലെ യു.എൻ. കാലാവസ്ഥാ ചർച്ചകൾ (SB60 – UNFCCC സബ്സിഡിയറി ബോഡികളുടെ 60-ാം സമ്മേളനം) നടന്നത് UNFCCC സെക്രട്ടേറിയറ്റ് ആസ്ഥാനമായ ജർമ്മനിയിലെ ബോണിലാണ്. എല്ലാ ജൂണിലും ഈ സമ്മേളനങ്ങൾ ബോണിൽ നടക്കുന്നു."
+        "ml": "2024 ജൂണിലെ യു.എൻ. കാലാവസ്ഥാ ചർച്ചകൾ (SB60 – UNFCCC സബ്സിഡിയറി ബോഡികളുടെ 60-ആം സമ്മേളനം) നടന്നത് UNFCCC സെക്രട്ടേറിയറ്റ് ആസ്ഥാനമായ ജർമ്മനിയിലെ ബോണിലാണ്. എല്ലാ ജൂണിലും ഈ സമ്മേളനങ്ങൾ ബോണിൽ നടക്കുന്നു."
       },
       "facts": [
         {
@@ -1946,8 +1947,8 @@
       "answer": "A",
       "deleted": false,
       "explanation": {
-        "en": "The key gives A. Possible key error / flawed question: all four statements look correct. A light year is the distance light travels in a vacuum in one (Julian) year, about 9.46 × 10¹² km or 5.88 × 10¹² miles. At most, A is less precise because it does not say 'Julian' year. Note: the English booklet's option A says a light year is the 'time taken' by light to travel for one year in vacuum (wrong, since it is a distance), which makes A the incorrect statement, while the Malayalam version of A says 'distance' and is correct.",
-        "ml": "കീ പ്രകാരം ഉത്തരം A. നാല് പ്രസ്താവനകളും ശരിയായി തോന്നുന്നു; ചോദ്യത്തിനോ കീയ്ക്കോ പിശകുണ്ടാകാം. ശൂന്യതയിൽ ഒരു (ജൂലിയൻ) വർഷം കൊണ്ട് പ്രകാശം സഞ്ചരിക്കുന്ന ദൂരമാണ് പ്രകാശവർഷം: ഏകദേശം 9.46 × 10¹² കി.മീ. അഥവാ 5.88 × 10¹² മൈൽ. 'ജൂലിയൻ' വർഷം എന്ന് പറയാത്തതിനാൽ A കൃത്യത കുറഞ്ഞതാണ് എന്ന് മാത്രം. ശ്രദ്ധിക്കുക: ഇംഗ്ലീഷ് പതിപ്പിലെ ഓപ്ഷൻ A പ്രകാശവർഷത്തെ ശൂന്യതയിൽ ഒരു വർഷം സഞ്ചരിക്കാൻ പ്രകാശം എടുക്കുന്ന 'സമയം' എന്ന് പറയുന്നു (ഇത് ദൂരമായതിനാൽ തെറ്റ്), അതിനാൽ ഇംഗ്ലീഷിൽ A ആണ് തെറ്റായ പ്രസ്താവന; മലയാളം പതിപ്പിലെ A 'ദൂരം' എന്ന് പറയുന്നതിനാൽ ശരിയാണ്."
+        "en": "A light year is a distance, not a time. The English option A says 'time taken', so it is the wrong statement and the answer. PSC's Malayalam version of A says 'ദൂരം' (distance), which is correct, so in Malayalam no option is wrong. B, C and D are correct: light travels about 9.46 trillion km (5.88 trillion miles) in one Julian year (365.25 days).",
+        "ml": "പ്രകാശവർഷം ദൂരത്തിന്റെ യൂണിറ്റാണ്, സമയത്തിന്റേതല്ല. ഇംഗ്ലീഷിലെ ഓപ്ഷൻ A-യിൽ 'time taken' (എടുക്കുന്ന സമയം) എന്നാണ്; അതിനാൽ അതാണ് തെറ്റായ പ്രസ്താവന, ഉത്തരവും. PSC-യുടെ മലയാളം പതിപ്പിൽ A 'ദൂരം' എന്ന് ശരിയായി പറയുന്നതിനാൽ മലയാളത്തിൽ തെറ്റായ ഓപ്ഷൻ ഇല്ല. B, C, D ശരിയാണ്: ഒരു ജൂലിയൻ വർഷത്തിൽ (365.25 ദിവസം) പ്രകാശം ഏകദേശം 9.46 ട്രില്യൺ കി.മീ. (5.88 ട്രില്യൺ മൈൽ) സഞ്ചരിക്കുന്നു."
       },
       "facts": [
         {
@@ -1961,7 +1962,11 @@
       ],
       "memory_tip": null,
       "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
-      "review_status": "needs_check"
+      "review_status": "needs_check",
+      "attention": {
+        "en": "PSC's answer A fits only the English version, where A says 'time taken'. The Malayalam A says 'distance' (ദൂരം), which is a correct statement, so the Malayalam question has no wrong option. The booklet says doubts about translation are settled by the English question, so A is the answer.",
+        "ml": "PSC-യുടെ ഉത്തരം A ഇംഗ്ലീഷ് പതിപ്പിന് മാത്രമേ ചേരൂ; അതിൽ A 'എടുക്കുന്ന സമയം' (time taken) എന്നാണ്. മലയാളത്തിൽ A 'ദൂരം' എന്നായതിനാൽ അത് ശരിയായ പ്രസ്താവനയാണ്; മലയാളം ചോദ്യത്തിൽ തെറ്റായ ഓപ്ഷൻ ഇല്ല. പരിഭാഷയിൽ സംശയമുണ്ടെങ്കിൽ ഇംഗ്ലീഷ് ചോദ്യമാണ് അടിസ്ഥാനം എന്ന് ചോദ്യപുസ്തകത്തിൽ പറയുന്നു; അതിനാൽ ഉത്തരം A തന്നെ."
+      }
     },
     {
       "id": "069-2026-M-A-046",
@@ -3024,16 +3029,16 @@
       "deleted": true,
       "explanation": {
         "en": "PSC deleted this question: none of the options was the Chief Justice of India at the time of the exam (July 2026). Justice Surya Kant became the 53rd CJI on 24 November 2025, after Sanjiv Khanna (51st) and B.R. Gavai (52nd).",
-        "ml": "പി.എസ്.സി. ഈ ചോദ്യം ഒഴിവാക്കി: പരീക്ഷാസമയത്ത് (2026 ജൂലൈ) ഓപ്ഷനുകളിലുള്ള ആരും ചീഫ് ജസ്റ്റിസ് ആയിരുന്നില്ല. സഞ്ജീവ് ഖന്ന (51-ാമത്), ബി.ആർ. ഗവായ് (52-ാമത്) എന്നിവർക്കു ശേഷം 2025 നവംബർ 24-ന് ജസ്റ്റിസ് സൂര്യകാന്ത് 53-ാമത് ചീഫ് ജസ്റ്റിസായി."
+        "ml": "പി.എസ്.സി. ഈ ചോദ്യം ഒഴിവാക്കി: പരീക്ഷാസമയത്ത് (2026 ജൂലൈ) ഓപ്ഷനുകളിലുള്ള ആരും ചീഫ് ജസ്റ്റിസ് ആയിരുന്നില്ല. സഞ്ജീവ് ഖന്ന (51-ആമത്), ബി.ആർ. ഗവായ് (52-ആമത്) എന്നിവർക്കു ശേഷം 2025 നവംബർ 24-ന് ജസ്റ്റിസ് സൂര്യകാന്ത് 53-ആമത് ചീഫ് ജസ്റ്റിസായി."
       },
       "facts": [
         {
           "en": "D.Y. Chandrachud was the 50th CJI (Nov 2022 – Nov 2024).",
-          "ml": "ഡി.വൈ. ചന്ദ്രചൂഡ് 50-ാമത് ചീഫ് ജസ്റ്റിസ് (2022 നവം. – 2024 നവം.)."
+          "ml": "ഡി.വൈ. ചന്ദ്രചൂഡ് 50-ആമത് ചീഫ് ജസ്റ്റിസ് (2022 നവം. – 2024 നവം.)."
         },
         {
           "en": "U.U. Lalit was the 49th CJI (Aug – Nov 2022).",
-          "ml": "യു.യു. ലളിത് 49-ാമത് ചീഫ് ജസ്റ്റിസ് (2022 ഓഗ. – നവം.)."
+          "ml": "യു.യു. ലളിത് 49-ആമത് ചീഫ് ജസ്റ്റിസ് (2022 ഓഗ. – നവം.)."
         },
         {
           "en": "Sanjay Kishan Kaul and Hrishikesh Roy were Supreme Court judges who retired without becoming CJI.",
@@ -3047,7 +3052,7 @@
       "memory_tip": null,
       "current": {
         "en": "Justice Surya Kant, the 53rd Chief Justice of India, has held the post since 24 November 2025 and still does.",
-        "ml": "53-ാമത് ചീഫ് ജസ്റ്റിസായ ജസ്റ്റിസ് സൂര്യകാന്ത് 2025 നവംബർ 24 മുതൽ ഈ പദവിയിൽ തുടരുന്നു.",
+        "ml": "53-ആമത് ചീഫ് ജസ്റ്റിസായ ജസ്റ്റിസ് സൂര്യകാന്ത് 2025 നവംബർ 24 മുതൽ ഈ പദവിയിൽ തുടരുന്നു.",
         "as_of": "2026-12-10",
         "changed": false,
         "source_url": "https://en.wikipedia.org/wiki/Chief_Justice_of_India"

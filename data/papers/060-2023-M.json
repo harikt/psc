@@ -8,6 +8,7 @@
     "medium": "Malayalam",
     "booklet": "A",
     "answer_key_status": "final",
+    "english_prevails": true,
     "sources": {
       "question_paper": "https://www.keralapsc.gov.in/sites/default/files/2023-06/qp-60-23-malayalam.pdf",
       "answer_key": "https://www.keralapsc.gov.in/sites/default/files/2023-08/fky-060-2023-m.pdf"
@@ -57,15 +58,15 @@
       "facts": [
         {
           "en": "Tuhfat ul-Mujahideen, written in Arabic in the 16th century, describes the Portuguese in Malabar and the resistance to them.",
-          "ml": "16-ാം നൂറ്റാണ്ടിൽ അറബിയിൽ എഴുതിയ തുഹ്ഫത്തുൽ മുജാഹിദീൻ മലബാറിലെ പോർച്ചുഗീസുകാരെയും അവർക്കെതിരായ ചെറുത്തുനിൽപ്പിനെയും വിവരിക്കുന്നു."
+          "ml": "16-ആം നൂറ്റാണ്ടിൽ അറബിയിൽ എഴുതിയ തുഹ്ഫത്തുൽ മുജാഹിദീൻ മലബാറിലെ പോർച്ചുഗീസുകാരെയും അവർക്കെതിരായ ചെറുത്തുനിൽപ്പിനെയും വിവരിക്കുന്നു."
         },
         {
           "en": "Ludovico di Varthema was an Italian traveller who visited Kerala in the early 16th century.",
-          "ml": "16-ാം നൂറ്റാണ്ടിന്റെ തുടക്കത്തിൽ കേരളം സന്ദർശിച്ച ഇറ്റാലിയൻ സഞ്ചാരിയാണ് ലുഡോവിക്കോ ഡി വാർത്തെമ."
+          "ml": "16-ആം നൂറ്റാണ്ടിന്റെ തുടക്കത്തിൽ കേരളം സന്ദർശിച്ച ഇറ്റാലിയൻ സഞ്ചാരിയാണ് ലുഡോവിക്കോ ഡി വാർത്തെമ."
         },
         {
           "en": "Ibn Battuta was a Moroccan traveller of the 14th century who visited Kozhikode.",
-          "ml": "കോഴിക്കോട് സന്ദർശിച്ച 14-ാം നൂറ്റാണ്ടിലെ മൊറോക്കൻ സഞ്ചാരിയാണ് ഇബ്നു ബത്തൂത്ത."
+          "ml": "കോഴിക്കോട് സന്ദർശിച്ച 14-ആം നൂറ്റാണ്ടിലെ മൊറോക്കൻ സഞ്ചാരിയാണ് ഇബ്നു ബത്തൂത്ത."
         }
       ],
       "memory_tip": null,
@@ -219,7 +220,7 @@
         },
         {
           "en": "Basava led the Veerashaiva (Lingayat) movement in 12th-century Karnataka.",
-          "ml": "12-ാം നൂറ്റാണ്ടിൽ കർണാടകയിൽ വീരശൈവ (ലിംഗായത്ത്) പ്രസ്ഥാനം നയിച്ചത് ബസവയാണ്."
+          "ml": "12-ആം നൂറ്റാണ്ടിൽ കർണാടകയിൽ വീരശൈവ (ലിംഗായത്ത്) പ്രസ്ഥാനം നയിച്ചത് ബസവയാണ്."
         },
         {
           "en": "Ramabai Ranade and G. K. Devadhar founded the Poona Seva Sadan.",
@@ -866,7 +867,7 @@
         },
         {
           "en": "GST was brought in by the Constitution (101st Amendment) Act, 2016.",
-          "ml": "2016-ലെ 101-ാം ഭരണഘടനാ ഭേദഗതിയിലൂടെയാണ് GST കൊണ്ടുവന്നത്."
+          "ml": "2016-ലെ 101-ആം ഭരണഘടനാ ഭേദഗതിയിലൂടെയാണ് GST കൊണ്ടുവന്നത്."
         }
       ],
       "memory_tip": null,
@@ -1071,7 +1072,7 @@
         },
         {
           "en": "The President must give assent to such a bill (24th Amendment, 1971).",
-          "ml": "ഇത്തരം ബില്ലിന് രാഷ്ട്രപതി അനുമതി നൽകിയേ തീരൂ (24-ാം ഭേദഗതി, 1971)."
+          "ml": "ഇത്തരം ബില്ലിന് രാഷ്ട്രപതി അനുമതി നൽകിയേ തീരൂ (24-ആം ഭേദഗതി, 1971)."
         }
       ],
       "memory_tip": null,
@@ -3262,7 +3263,7 @@
         },
         {
           "en": "An ordinance of a Governor is issued under Article 213 of the Constitution.",
-          "ml": "ഗവർണർ ഓർഡിനൻസ് പുറപ്പെടുവിക്കുന്നത് ഭരണഘടനയുടെ 213-ാം അനുച്ഛേദപ്രകാരമാണ്."
+          "ml": "ഗവർണർ ഓർഡിനൻസ് പുറപ്പെടുവിക്കുന്നത് ഭരണഘടനയുടെ 213-ആം അനുച്ഛേദപ്രകാരമാണ്."
         }
       ],
       "memory_tip": null,
@@ -3325,7 +3326,7 @@
       "facts": [
         {
           "en": "nth term = a + (n − 1)d; sum of n terms = n/2 × [2a + (n − 1)d].",
-          "ml": "n-ാം പദം = a + (n − 1)d; n പദങ്ങളുടെ തുക = n/2 × [2a + (n − 1)d]."
+          "ml": "n-ആം പദം = a + (n − 1)d; n പദങ്ങളുടെ തുക = n/2 × [2a + (n − 1)d]."
         }
       ],
       "memory_tip": null,

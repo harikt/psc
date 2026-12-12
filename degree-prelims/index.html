@@ -1,0 +1,390 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#0f6b5c" />
+    <meta name="description" content="Kerala PSC Degree Level Preliminary previous question papers (SI of Police, Excise Inspector, Assistant, KAS) with answers and explanations. Practise full papers or take a free mock test." />
+    <link rel="icon" type="image/png" sizes="32x32" href="/psc/icons/favicon-32.png" />
+    <link rel="apple-touch-icon" href="/psc/icons/apple-touch-icon.png" />
+    <meta name="apple-mobile-web-app-title" content="Utharam" />
+    <title>Degree Level Prelims Previous Question Papers with Answers | Kerala PSC</title>
+    <style>
+/* Colours, shared by the app (styles.css) and the exam landing pages (landing.css). */
+:root {
+  --bg: #f6f4ef;
+  --surface: #ffffff;
+  --text: #1d2330;
+  --muted: #6b7280;
+  --line: #e4e0d6;
+  --accent: #0f6b5c;
+  --accent-soft: #e2f1ee;
+  --ok: #157f3b;
+  --ok-soft: #e3f5e8;
+  --bad: #b42318;
+  --bad-soft: #fde8e6;
+  --warn: #9a6700;
+  --warn-soft: #fff4d6;
+  --radius: 12px;
+  color-scheme: light;
+}
+
+/* Dark theme: chosen explicitly (data-theme="dark"), or by the system when the user picked Auto. */
+:root[data-theme="dark"] {
+  --bg: #14171c;
+  --surface: #1d2128;
+  --text: #e8e6e1;
+  --muted: #9aa1ad;
+  --line: #2e333c;
+  --accent: #4cc3a8;
+  --accent-soft: #1b3530;
+  --ok: #5bd17f;
+  --ok-soft: #173322;
+  --bad: #ff7b6e;
+  --bad-soft: #3a1d1a;
+  --warn: #f2c14e;
+  --warn-soft: #3a3016;
+  color-scheme: dark;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --bg: #14171c;
+    --surface: #1d2128;
+    --text: #e8e6e1;
+    --muted: #9aa1ad;
+    --line: #2e333c;
+    --accent: #4cc3a8;
+    --accent-soft: #1b3530;
+    --ok: #5bd17f;
+    --ok-soft: #173322;
+    --bad: #ff7b6e;
+    --bad-soft: #3a1d1a;
+    --warn: #f2c14e;
+    --warn-soft: #3a3016;
+    color-scheme: dark;
+  }
+}
+/* Exam landing pages (src/landing.ts). Put inside each page after theme.css, so no extra file has to load. */
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--bg); color: var(--text); font: 16px/1.6 "Inter", "Noto Sans Malayalam", system-ui, sans-serif; }
+.page { max-width: 820px; margin: 0 auto; padding: 0 16px 48px; }
+a { color: var(--accent); }
+p { margin: 8px 0; }
+.ml { font-family: "Noto Sans Malayalam", "Inter", sans-serif; }
+.muted { color: var(--muted); font-size: 0.9rem; }
+
+.top { display: flex; justify-content: space-between; align-items: center; gap: 12px; padding: 16px 0; }
+.brand { color: var(--text); text-decoration: none; font-weight: 700; font-size: 1.15rem; }
+.brand span { color: var(--accent); font-size: 0.8em; font-weight: 600; }
+
+h1 { font-size: 1.6rem; line-height: 1.3; margin: 12px 0 16px; }
+h1 .ml { display: block; font-size: 1.15rem; line-height: 1.5; margin-top: 6px; }
+h2 { font-size: 1.2rem; margin: 36px 0 8px; }
+h2 .ml { font-size: 0.95rem; font-weight: 600; color: var(--muted); margin-left: 6px; }
+
+.mock {
+  display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px 24px; margin-top: 20px;
+  background: var(--accent-soft); border-radius: var(--radius); padding: 16px;
+}
+.mock > div { flex: 1 1 300px; }
+.mock h2 { margin: 0; }
+.mock p { margin: 4px 0; }
+.button {
+  background: var(--accent); color: var(--surface); text-decoration: none; font-weight: 600; text-align: center;
+  border-radius: 10px; padding: 12px 20px; flex: 0 1 auto;
+}
+@media (max-width: 560px) { .button { flex: 1 1 100%; } }
+
+ul, ol { padding: 0; margin: 12px 0; list-style: none; }
+h3 { font-size: 1rem; color: var(--muted); margin: 24px 0 8px; }
+.jump { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 20px; }
+.jump a { border: 1px solid var(--line); background: var(--surface); border-radius: 10px; padding: 8px 14px; text-decoration: none; font-weight: 600; font-size: 0.9rem; }
+.papers li { padding: 12px 0; border-top: 1px solid var(--line); }
+.paper { font-weight: 600; }
+.links { font-size: 0.9rem; }
+
+table { width: 100%; border-collapse: collapse; margin-top: 12px; }
+th, td { text-align: left; vertical-align: top; padding: 8px 12px 8px 0; border-top: 1px solid var(--line); }
+thead th { border-top: none; color: var(--muted); font-size: 0.85rem; }
+td a { display: inline-block; }
+td:nth-child(2) { font-variant-numeric: tabular-nums; }
+
+
+.samples > li { background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); padding: 14px 16px; margin: 12px 0; }
+.q { font-weight: 600; }
+.options li { padding: 4px 0 4px 1.6em; text-indent: -1.6em; }
+.options b { display: inline-block; width: 1.6em; text-indent: 0; color: var(--accent); }
+h4 { margin: 16px 0 4px; }
+.facts { list-style: disc; padding-left: 1.2em; margin: 4px 0 12px; }
+.facts li { margin: 8px 0; }
+summary { cursor: pointer; color: var(--accent); font-weight: 600; padding: 8px 0; }
+
+.exams { display: flex; flex-wrap: wrap; gap: 8px 20px; }
+footer { margin-top: 40px; padding-top: 12px; border-top: 1px solid var(--line); }
+</style>
+    <!-- Google Tag Manager (GTM-NH3LJZW7). Google Analytics is set up inside the GTM container. -->
+    <script>
+      (function (w, d, s, l, i) {
+        w[l] = w[l] || [];
+        w[l].push({ "gtm.start": new Date().getTime(), event: "gtm.js" });
+        var f = d.getElementsByTagName(s)[0], j = d.createElement(s), dl = l != "dataLayer" ? "&l=" + l : "";
+        j.async = true;
+        j.src = "https://www.googletagmanager.com/gtm.js?id=" + i + dl;
+        f.parentNode.insertBefore(j, f);
+      })(window, document, "script", "dataLayer", "GTM-NH3LJZW7");
+    </script>
+    <!-- web-only -->
+    <link rel="canonical" href="https://harikt.com/psc/degree-prelims/" />
+    <!-- Google AdSense (same publisher as harikt.com/ads.txt). Ads are placed via Auto ads in the AdSense dashboard. -->
+    <meta name="google-adsense-account" content="ca-pub-7042158324915190" />
+    <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7042158324915190" crossorigin="anonymous"></script>
+    <!-- /web-only -->
+    <script>
+      // Apply the saved theme before the page paints (avoids a light flash in dark mode).
+      try {
+        const t = JSON.parse(localStorage.getItem("psc.theme") || '"auto"');
+        if (t === "light" || t === "dark") document.documentElement.setAttribute("data-theme", t);
+      } catch {}
+    </script>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Noto+Sans+Malayalam:wght@400;600;700&family=Inter:wght@400;600;700&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <div class="page">
+      <header class="top">
+        <a class="brand" href="/psc/">Utharam <span>Kerala PSC</span></a>
+        <a href="/psc/#exam/degree-prelims">Practise by subject</a>
+      </header>
+      <main>
+        <h1>Kerala PSC Degree Prelims Previous Question Papers<span class="ml" lang="ml">കേരള പി.എസ്.സി ഡിഗ്രി പ്രിലിംസ് മുൻവർഷ ചോദ്യപേപ്പറുകൾ</span></h1>
+        <p>Degree Level Preliminary (SI of Police, Excise Inspector, Assistant, KAS etc.) papers set by Kerala PSC, with the official answers and an explanation for each question.</p>
+        <p class="ml" lang="ml">എസ്.ഐ. ഓഫ് പോലീസ്, എക്സൈസ് ഇൻസ്പെക്ടർ, അസിസ്റ്റന്റ്, കെ.എ.എസ് തുടങ്ങിയ ഡിഗ്രി പ്രാഥമിക പരീക്ഷകളുടെ ചോദ്യപേപ്പറുകൾ, ഉത്തരങ്ങളും വിശദീകരണങ്ങളും സഹിതം.</p>
+        <p class="muted">8 papers · 800 questions (37 cancelled by PSC)</p>
+
+        <section class="mock">
+          <div>
+            <h2>Degree Prelims mock test</h2>
+            <p>100 marks · 75 minutes · ⅓ mark lost for each wrong answer</p>
+            <p class="muted">Questions from these papers, in this exam's usual subject mix. Free, no sign-up.</p>
+          </div>
+          <a class="button" href="/psc/#mock/degree-prelims">Start mock test</a>
+        </section>
+
+        <nav class="jump" aria-label="On this page">
+          <a href="#papers">Papers</a> <a href="#topics">Topics</a> <a href="#samples">Sample questions</a>
+        </nav>
+
+        <h2 id="papers">Question papers <span class="ml" lang="ml">ചോദ്യപേപ്പറുകൾ</span></h2>
+
+        <h3>2026</h3>
+        <ul class="papers">
+          <li>
+            <a class="paper" href="/psc/#paper/054-2026-M">Special Branch Assistant, Excise Inspector, SI of Police, Assistant etc.</a>
+            <div class="muted">6 June 2026 · 054/2026-M · 75 minutes</div>
+            <div class="links"><a href="https://www.keralapsc.gov.in/sites/default/files/2026-06/54-2026-M_1.pdf">PSC question paper</a> · <a href="https://www.keralapsc.gov.in/sites/default/files/2026-07/final_answer_key___malayalam_.pdf">PSC answer key</a></div>
+          </li>
+          <li>
+            <a class="paper" href="/psc/#paper/048-2026">Special Branch Assistant, Excise Inspector, SI of Police, Assistant etc.</a>
+            <div class="muted">16 May 2026 · 048/2026 · 75 minutes</div>
+            <div class="links"><a href="https://www.keralapsc.gov.in/sites/default/files/2026-05/048-2026-A.pdf">PSC question paper</a> · <a href="https://www.keralapsc.gov.in/sites/default/files/2026-06/finalkey.pdf">PSC answer key</a></div>
+          </li>
+          <li>
+            <a class="paper" href="/psc/#paper/043-2026-M">Special Branch Assistant, Excise Inspector, SI of Police, Assistant etc.</a>
+            <div class="muted">2 May 2026 · 043/2026-M · 75 minutes</div>
+            <div class="links"><a href="https://www.keralapsc.gov.in/sites/default/files/2026-05/43-26%20M%20%28A%29.pdf">PSC question paper</a> · <a href="https://www.keralapsc.gov.in/sites/default/files/2026-06/final_answer_key_degree_level__malayalam_.pdf">PSC answer key</a></div>
+          </li>
+        </ul>
+        <h3>2025</h3>
+        <ul class="papers">
+          <li>
+            <a class="paper" href="/psc/#paper/072-2025-M">Graduate Level Preliminary (SI of Police, RFO, Excise Inspector etc.) Stage II</a>
+            <div class="muted">28 June 2025 · 72/2025-M · 75 minutes</div>
+            <div class="links"><a href="https://www.keralapsc.gov.in/sites/default/files/2025-06/72-2025-M.pdf">PSC question paper</a> · <a href="https://www.keralapsc.gov.in/sites/default/files/2025-07/finalkeyforomr_72_25m-1.pdf">PSC answer key</a></div>
+          </li>
+          <li>
+            <a class="paper" href="/psc/#paper/065-2025-M">KAS Officer (Junior Time Scale) Trainee, Preliminary Paper II</a>
+            <div class="muted">14 June 2025 · 065/2025-M · 90 minutes</div>
+            <div class="links"><a href="https://www.keralapsc.gov.in/sites/default/files/2025-06/065-2025-M-A.pdf">PSC question paper</a> · <a href="https://www.keralapsc.gov.in/sites/default/files/2025-07/kas_final_key_malayalam_paper2_pdf-1.pdf">PSC answer key</a></div>
+          </li>
+          <li>
+            <a class="paper" href="/psc/#paper/064-2025-M">KAS Officer (Junior Time Scale) Trainee, Preliminary Paper I</a>
+            <div class="muted">14 June 2025 · 064/2025-M · 90 minutes</div>
+            <div class="links"><a href="https://www.keralapsc.gov.in/sites/default/files/2025-06/64-25-M%20%28A%29.pdf">PSC question paper</a> · <a href="https://www.keralapsc.gov.in/sites/default/files/2025-07/finalkeyforomr_malayalam-1.pdf">PSC answer key</a></div>
+          </li>
+          <li>
+            <a class="paper" href="/psc/#paper/056-2025-M">Graduate Level Preliminary (SI of Police, RFO, Excise Inspector etc.) Stage I</a>
+            <div class="muted">24 May 2025 · 56/2025-M · 75 minutes</div>
+            <div class="links"><a href="https://www.keralapsc.gov.in/sites/default/files/2025-05/056-2025-M-A.pdf">PSC question paper</a> · <a href="https://www.keralapsc.gov.in/sites/default/files/2025-06/finalkeyforomr_56_25m.pdf">PSC answer key</a></div>
+          </li>
+          <li>
+            <a class="paper" href="/psc/#paper/050-2025">Divisional Accountant / Divisional Accounts Officer (Preliminary)</a>
+            <div class="muted">10 May 2025 · 050/2025 · 75 minutes</div>
+            <div class="links"><a href="https://www.keralapsc.gov.in/sites/default/files/2025-05/50-2025-A.pdf">PSC question paper</a> · <a href="https://www.keralapsc.gov.in/sites/default/files/2025-05/finalkeyforomr-3.pdf">PSC answer key</a></div>
+          </li>
+        </ul>
+
+        <h2 id="topics">What is asked most <span class="ml" lang="ml">കൂടുതൽ ചോദിക്കുന്ന വിഷയങ്ങൾ</span></h2>
+        <p class="muted">Marks in a typical paper, counted from the 8 papers above. Tap a subject or topic to practise it.</p>
+        <table>
+          <thead><tr><th scope="col">Subject</th><th scope="col">Marks</th><th scope="col">Common topics</th></tr></thead>
+          <tbody>
+            <tr><th scope="row"><a href="/psc/#topic/degree-prelims/Maths%20%26%20Reasoning">Maths &amp; Reasoning</a></th><td>21</td><td><a href="/psc/#topic/degree-prelims/Maths%20%26%20Reasoning/Mensuration">Mensuration</a>, <a href="/psc/#topic/degree-prelims/Maths%20%26%20Reasoning/Number%20System">Number System</a>, <a href="/psc/#topic/degree-prelims/Maths%20%26%20Reasoning/Profit%20and%20Loss">Profit and Loss</a></td></tr>
+            <tr><th scope="row"><a href="/psc/#topic/degree-prelims/English">English</a></th><td>21</td><td><a href="/psc/#topic/degree-prelims/English/Tenses">Tenses</a>, <a href="/psc/#topic/degree-prelims/English/Prepositions">Prepositions</a>, <a href="/psc/#topic/degree-prelims/English/Question%20Tags">Question Tags</a></td></tr>
+            <tr><th scope="row"><a href="/psc/#topic/degree-prelims/History">History</a></th><td>12</td><td><a href="/psc/#topic/degree-prelims/History/Social%20Reform">Social Reform</a>, <a href="/psc/#topic/degree-prelims/History/Travancore">Travancore</a>, <a href="/psc/#topic/degree-prelims/History/Chronology">Chronology</a></td></tr>
+            <tr><th scope="row"><a href="/psc/#topic/degree-prelims/Malayalam">Malayalam</a></th><td>10</td><td><a href="/psc/#topic/degree-prelims/Malayalam/Sandhi">Sandhi</a>, <a href="/psc/#topic/degree-prelims/Malayalam/Synonyms">Synonyms</a>, <a href="/psc/#topic/degree-prelims/Malayalam/Proverbs">Proverbs</a></td></tr>
+            <tr><th scope="row"><a href="/psc/#topic/degree-prelims/Economy">Economy</a></th><td>6</td><td><a href="/psc/#topic/degree-prelims/Economy/National%20Income">National Income</a>, <a href="/psc/#topic/degree-prelims/Economy/Five%20Year%20Plans">Five Year Plans</a>, <a href="/psc/#topic/degree-prelims/Economy/Fiscal%20Policy">Fiscal Policy</a></td></tr>
+            <tr><th scope="row"><a href="/psc/#topic/degree-prelims/Kerala">Kerala</a></th><td>6</td><td><a href="/psc/#topic/degree-prelims/Kerala/Temples">Temples</a>, <a href="/psc/#topic/degree-prelims/Kerala/Novels">Novels</a></td></tr>
+            <tr><th scope="row"><a href="/psc/#topic/degree-prelims/Current%20Affairs">Current Affairs</a></th><td>6</td><td><a href="/psc/#topic/degree-prelims/Current%20Affairs/Olympics">Olympics</a></td></tr>
+            <tr><th scope="row"><a href="/psc/#topic/degree-prelims/Constitution%20%26%20Law">Constitution &amp; Law</a></th><td>6</td><td><a href="/psc/#topic/degree-prelims/Constitution%20%26%20Law/Panchayati%20Raj">Panchayati Raj</a>, <a href="/psc/#topic/degree-prelims/Constitution%20%26%20Law/Emergency%20Provisions">Emergency Provisions</a>, <a href="/psc/#topic/degree-prelims/Constitution%20%26%20Law/Negotiable%20Instruments%20Act">Negotiable Instruments Act</a></td></tr>
+            <tr><th scope="row"><a href="/psc/#topic/degree-prelims/Computer">Computer</a></th><td>5</td><td><a href="/psc/#topic/degree-prelims/Computer/Internet">Internet</a>, <a href="/psc/#topic/degree-prelims/Computer/Networking">Networking</a>, <a href="/psc/#topic/degree-prelims/Computer/Software">Software</a></td></tr>
+            <tr><th scope="row"><a href="/psc/#topic/degree-prelims/Geography">Geography</a></th><td>5</td><td><a href="/psc/#topic/degree-prelims/Geography/Environment">Environment</a>, <a href="/psc/#topic/degree-prelims/Geography/Maps">Maps</a>, <a href="/psc/#topic/degree-prelims/Geography/Atmosphere">Atmosphere</a></td></tr>
+            <tr><th scope="row"><a href="/psc/#topic/degree-prelims/Science%20%26%20Technology">Science &amp; Technology</a></th><td>2</td><td><a href="/psc/#topic/degree-prelims/Science%20%26%20Technology/Energy">Energy</a>, <a href="/psc/#topic/degree-prelims/Science%20%26%20Technology/Space">Space</a>, <a href="/psc/#topic/degree-prelims/Science%20%26%20Technology/Policy">Policy</a></td></tr>
+          </tbody>
+        </table>
+
+        <h2 id="samples">Sample questions <span class="ml" lang="ml">മാതൃകാ ചോദ്യങ്ങൾ</span></h2>
+        <ol class="samples">
+          <li>
+            <p class="q" lang="ml">സംസ്ഥാന പുനഃസംഘടന കമ്മീഷനിൽ എത്ര അംഗങ്ങളുണ്ടായിരുന്നു ?</p>
+            <p class="q" lang="en">The States Reorganisation Commission consisted of how many members ?</p>
+            <ul class="options">
+              <li><b>A</b> <span lang="ml">രണ്ട്</span> <span class="muted">Two</span></li>
+              <li><b>B</b> <span lang="ml">മൂന്ന്</span> <span class="muted">Three</span></li>
+              <li><b>C</b> <span lang="ml">അഞ്ച്</span> <span class="muted">Five</span></li>
+              <li><b>D</b> <span lang="ml">ഏഴ്</span> <span class="muted">Seven</span></li>
+            </ul>
+            <details>
+              <summary>Show answer</summary>
+              <p><b>Answer: B</b> <span lang="ml">മൂന്ന്</span> <span class="muted">Three</span></p>
+              <p class="ml" lang="ml">1953-ലെ സംസ്ഥാന പുനഃസംഘടന കമ്മീഷനിൽ മൂന്ന് അംഗങ്ങൾ: ഫസൽ അലി (അധ്യക്ഷൻ), കെ.എം. പണിക്കർ, എച്ച്.എൻ. കുൻസ്രു.</p>
+              <p>The States Reorganisation Commission (1953) had three members: Fazl Ali (chairman), K.M. Panikkar and H.N. Kunzru.</p>
+              <h4>Also remember <span class="ml" lang="ml">ഇതും ഓർക്കുക</span></h4>
+              <ul class="facts">
+                <li><span class="ml" lang="ml">ഇതിന്റെ ശുപാർശ പ്രകാരം 1956-ലെ സംസ്ഥാന പുനഃസംഘടന നിയമം (14 സംസ്ഥാനങ്ങൾ, 6 കേന്ദ്രഭരണ പ്രദേശങ്ങൾ); കേരളം 1956 നവംബർ 1-ന് രൂപീകൃതമായി.</span><br />Its recommendations led to the States Reorganisation Act, 1956 (14 states, 6 union territories); Kerala formed on 1 November 1956.</li>
+                <li><span class="ml" lang="ml">ജെ.വി.പി. കമ്മിറ്റിയിലും (1948) മൂന്നംഗങ്ങൾ: നെഹ്റു, പട്ടേൽ, പട്ടാഭി സീതാരാമയ്യ.</span><br />The JVP Committee (1948) had three members too: Nehru, Vallabhbhai Patel, Pattabhi Sitaramayya.</li>
+              </ul>
+            </details>
+            <p class="muted">Paper 043/2026-M, question 6 · <a href="/psc/#q/043-2026-M-A-006">Practise this question</a></p>
+          </li>
+          <li>
+            <p class="q" lang="ml">ഭരണഘടനാ സംവിധാനത്തിന്റെ പരാജയത്തിന്റെ പേരിൽ ഒരു സംസ്ഥാനത്ത് രാഷ്ട്രപതി ഭരണം നടപ്പിലാക്കാനുള്ള വകുപ്പ്</p>
+            <p class="q" lang="en">President's rule can be imposed in a state on account of the failure of constitutional machinery under -</p>
+            <ul class="options">
+              <li><b>A</b> <span lang="ml">ആർട്ടിക്കിൾ 352</span> <span class="muted">Article 352</span></li>
+              <li><b>B</b> <span lang="ml">ആർട്ടിക്കിൾ 356</span> <span class="muted">Article 356</span></li>
+              <li><b>C</b> <span lang="ml">ആർട്ടിക്കിൾ 360</span> <span class="muted">Article 360</span></li>
+              <li><b>D</b> <span lang="ml">ആർട്ടിക്കിൾ 368</span> <span class="muted">Article 368</span></li>
+            </ul>
+            <details>
+              <summary>Show answer</summary>
+              <p><b>Answer: B</b> <span lang="ml">ആർട്ടിക്കിൾ 356</span> <span class="muted">Article 356</span></p>
+              <p class="ml" lang="ml">ഒരു സംസ്ഥാനത്ത് ഭരണഘടനാ സംവിധാനം തകരുമ്പോൾ രാഷ്ട്രപതി ഭരണം (സംസ്ഥാന അടിയന്തരാവസ്ഥ) ഏർപ്പെടുത്താനുള്ള വ്യവസ്ഥ ആർട്ടിക്കിൾ 356 ആണ്.</p>
+              <p>Article 356 provides for President's Rule (State Emergency) when the constitutional machinery in a state fails.</p>
+              <h4>Also remember <span class="ml" lang="ml">ഇതും ഓർക്കുക</span></h4>
+              <ul class="facts">
+                <li><span class="ml" lang="ml">ആർട്ടിക്കിൾ 352: ദേശീയ അടിയന്തരാവസ്ഥ (യുദ്ധം, ബാഹ്യ ആക്രമണം, സായുധ കലാപം).</span><br />Article 352: National Emergency (war, external aggression, armed rebellion).</li>
+                <li><span class="ml" lang="ml">ആർട്ടിക്കിൾ 360: സാമ്പത്തിക അടിയന്തരാവസ്ഥ – ഇതുവരെ പ്രഖ്യാപിച്ചിട്ടില്ല.</span><br />Article 360: Financial Emergency – never imposed so far.</li>
+                <li><span class="ml" lang="ml">ആർട്ടിക്കിൾ 368: ഭരണഘടന ഭേദഗതി ചെയ്യാനുള്ള പാർലമെന്റിന്റെ അധികാരം.</span><br />Article 368: Power of Parliament to amend the Constitution.</li>
+              </ul>
+            </details>
+            <p class="muted">Paper 56/2025-M, question 28 · <a href="/psc/#q/056-2025-M-A-028">Practise this question</a></p>
+          </li>
+          <li>
+            <p class="q" lang="ml">പലിശ അടയ്ക്കുന്നതിനേക്കാൾ ധനക്കമ്മി കൂടുതലാകുന്നതിനെ __________ എന്നു വിളിക്കുന്നു.</p>
+            <p class="q" lang="en">The excess of fiscal deficit over the payment of interest is called :</p>
+            <ul class="options">
+              <li><b>A</b> <span lang="ml">ബജറ്റ് കമ്മി</span> <span class="muted">Budget deficit</span></li>
+              <li><b>B</b> <span lang="ml">റവന്യൂ കമ്മി</span> <span class="muted">Revenue deficit</span></li>
+              <li><b>C</b> <span lang="ml">പ്രാഥമിക കമ്മി</span> <span class="muted">Primary deficit</span></li>
+              <li><b>D</b> <span lang="ml">ധനസമ്പാദന കമ്മി</span> <span class="muted">Monetised deficit</span></li>
+            </ul>
+            <details>
+              <summary>Show answer</summary>
+              <p><b>Answer: C</b> <span lang="ml">പ്രാഥമിക കമ്മി</span> <span class="muted">Primary deficit</span></p>
+              <p class="ml" lang="ml">പ്രാഥമിക കമ്മി = ധനക്കമ്മി − പലിശ അടവ്. പഴയ കടത്തിന്റെ പലിശ ഒഴികെയുള്ള ആവശ്യങ്ങൾക്കുള്ള കടമെടുപ്പ് ഇത് കാണിക്കുന്നു.</p>
+              <p>Primary deficit = Fiscal deficit − Interest payments. It shows borrowing needed for current spending, excluding past debt service.</p>
+              <h4>Also remember <span class="ml" lang="ml">ഇതും ഓർക്കുക</span></h4>
+              <ul class="facts">
+                <li><span class="ml" lang="ml">ബജറ്റ് കമ്മി = ആകെ ചെലവ് − ആകെ വരവ്.</span><br />Budget deficit = total expenditure − total receipts.</li>
+                <li><span class="ml" lang="ml">റവന്യൂ കമ്മി = റവന്യൂ ചെലവ് − റവന്യൂ വരവ്.</span><br />Revenue deficit = revenue expenditure − revenue receipts.</li>
+                <li><span class="ml" lang="ml">മോണിറ്റൈസ്ഡ് കമ്മി = RBI-യിൽ നിന്നുള്ള കടമെടുപ്പിലൂടെ നികത്തുന്ന കമ്മി.</span><br />Monetised deficit = the part of the deficit financed by RBI borrowing (net RBI credit to government).</li>
+              </ul>
+            </details>
+            <p class="muted">Paper 048/2026, question 18 · <a href="/psc/#q/048-2026-A-018">Practise this question</a></p>
+          </li>
+          <li>
+            <p class="q" lang="ml">ഹാർഡ് ഡിസ്ക് എന്ന സെക്കന്ററി സ്റ്റോറേജ് ഡിവൈസ്</p>
+            <p class="q" lang="en">The secondary storage device, namely, hard disk is a</p>
+            <ul class="options">
+              <li><b>A</b> <span lang="ml">മാഗ്നെറ്റിക് സ്റ്റോറേജ് ഡിവൈസ് ആണ്</span> <span class="muted">Magnetic Storage Device</span></li>
+              <li><b>B</b> <span lang="ml">ഒപ്റ്റിക്കൽ സ്റ്റോറേജ് ഡിവൈസ് ആണ്</span> <span class="muted">Optical Storage Device</span></li>
+              <li><b>C</b> <span lang="ml">ഫ്ലാഷ് മെമ്മറി ഡിവൈസ് ആണ്</span> <span class="muted">Flash Memory Device</span></li>
+              <li><b>D</b> <span lang="ml">മുകളിൽ പറഞ്ഞവ ഒന്നും അല്ല</span> <span class="muted">None of the above</span></li>
+            </ul>
+            <details>
+              <summary>Show answer</summary>
+              <p><b>Answer: A</b> <span lang="ml">മാഗ്നെറ്റിക് സ്റ്റോറേജ് ഡിവൈസ് ആണ്</span> <span class="muted">Magnetic Storage Device</span></p>
+              <p class="ml" lang="ml">കാന്തിക പദാർത്ഥം പൂശിയ കറങ്ങുന്ന പ്ലാറ്ററുകളിൽ കാന്തികമായി ഡാറ്റ സൂക്ഷിക്കുന്ന ഉപകരണമാണ് ഹാർഡ് ഡിസ്ക്; റീഡ്/റൈറ്റ് ഹെഡുകൾ ഉപയോഗിച്ച് വായിക്കുകയും എഴുതുകയും ചെയ്യുന്നു.</p>
+              <p>A hard disk drive stores data magnetically on spinning platters coated with magnetic material, read and written by moving heads.</p>
+              <h4>Also remember <span class="ml" lang="ml">ഇതും ഓർക്കുക</span></h4>
+              <ul class="facts">
+                <li><span class="ml" lang="ml">ഒപ്റ്റിക്കൽ സ്റ്റോറേജ്: CD, DVD, ബ്ലൂ-റേ (ലേസർ ഉപയോഗിച്ച് വായിക്കുന്നു).</span><br />Optical storage: CD, DVD, Blu-ray (read by laser).</li>
+                <li><span class="ml" lang="ml">ഫ്ലാഷ് മെമ്മറി: പെൻ ഡ്രൈവ്, മെമ്മറി കാർഡ്, SSD (ചലിക്കുന്ന ഭാഗങ്ങളില്ല).</span><br />Flash memory: pen drives, memory cards and SSDs (no moving parts).</li>
+                <li><span class="ml" lang="ml">മാഗ്നറ്റിക് ടേപ്പും ഫ്ലോപ്പി ഡിസ്കും കാന്തിക സംഭരണ ഉപകരണങ്ങളാണ്.</span><br />Magnetic tape and floppy disks are also magnetic storage.</li>
+              </ul>
+            </details>
+            <p class="muted">Paper 56/2025-M, question 42 · <a href="/psc/#q/056-2025-M-A-042">Practise this question</a></p>
+          </li>
+          <li>
+            <p class="q" lang="ml">നാസി ജർമ്മനിയോടുള്ള പ്രീണന നയവുമായി ഏറ്റവും അടുത്ത ബന്ധമുള്ള ബ്രിട്ടീഷ് പ്രധാനമന്ത്രി ആരാണ് ?</p>
+            <p class="q" lang="en">Which British Prime Minister is most closely associated with the policy of appeasement towards Nazi Germany ?</p>
+            <ul class="options">
+              <li><b>A</b> <span lang="ml">റാംസെ മാക്ഡൊണാൾഡ്</span> <span class="muted">Ramsay MacDonald</span></li>
+              <li><b>B</b> <span lang="ml">നെവിൽ ചേംബർലൈൻ</span> <span class="muted">Neville Chamberlain</span></li>
+              <li><b>C</b> <span lang="ml">ക്ലെമന്റ് ആറ്റ്ലി</span> <span class="muted">Clement Attlee</span></li>
+              <li><b>D</b> <span lang="ml">വിൻസ്റ്റൺ ചർച്ചിൽ</span> <span class="muted">Winston Churchill</span></li>
+            </ul>
+            <details>
+              <summary>Show answer</summary>
+              <p><b>Answer: B</b> <span lang="ml">നെവിൽ ചേംബർലൈൻ</span> <span class="muted">Neville Chamberlain</span></p>
+              <p class="ml" lang="ml">1938-ലെ മ്യൂണിക്ക് ഉടമ്പടിയിലൂടെ സുഡെറ്റൻലാൻഡ് ഹിറ്റ്ലർക്ക് വിട്ടുകൊടുത്തത് നെവിൽ ചേംബർലൈനാണ് – പ്രീണന നയത്തിന്റെ പ്രതീകം.</p>
+              <p>Neville Chamberlain signed the Munich Agreement (1938), allowing Hitler to take the Sudetenland – the high point of appeasement.</p>
+              <h4>Also remember <span class="ml" lang="ml">ഇതും ഓർക്കുക</span></h4>
+              <ul class="facts">
+                <li><span class="ml" lang="ml">റാംസെ മാക്ഡൊണാൾഡ്: ആദ്യ ലേബർ പ്രധാനമന്ത്രി; വട്ടമേശ സമ്മേളനങ്ങൾ, കമ്മ്യൂണൽ അവാർഡ് (1932).</span><br />Ramsay MacDonald: first Labour PM; chaired the Round Table Conferences and gave the Communal Award (1932).</li>
+                <li><span class="ml" lang="ml">ഇന്ത്യ സ്വതന്ത്രയായപ്പോൾ ബ്രിട്ടീഷ് പ്രധാനമന്ത്രി ക്ലെമന്റ് ആറ്റ്ലി.</span><br />Clement Attlee was PM when India became independent (1947).</li>
+                <li><span class="ml" lang="ml">ചർച്ചിൽ പ്രീണന നയത്തെ എതിർത്തു; 1940 മുതൽ യുദ്ധകാല പ്രധാനമന്ത്രി.</span><br />Winston Churchill opposed appeasement and led Britain in WWII from 1940.</li>
+              </ul>
+            </details>
+            <p class="muted">Paper 043/2026-M, question 10 · <a href="/psc/#q/043-2026-M-A-010">Practise this question</a></p>
+          </li>
+        </ol>
+
+        <h2>Other exams <span class="ml" lang="ml">മറ്റ് പരീക്ഷകൾ</span></h2>
+        <ul class="exams">
+          <li><a href="/psc/ldc/">LDC / Clerk</a></li>
+          <li><a href="/psc/lgs/">LGS / Attender</a></li>
+          <li><a href="/psc/10th-prelims/">10th Prelims</a></li>
+          <li><a href="/psc/typist/">Typist / Office Assistant</a></li>
+          <li><a href="/psc/junior-assistant/">Junior Assistant</a></li>
+          <li><a href="/psc/police-excise-fire/">Police, Prison, Excise, Fire, Forest</a></li>
+          <li><a href="/psc/driver/">Driver posts</a></li>
+          <li><a href="/psc/degree-mains/">Degree Mains</a></li>
+          <li><a href="/psc/10th-level/">Other 10th-level posts</a></li>
+        </ul>
+      </main>
+      <footer class="muted">
+        <p>
+          This is not an official PSC website. It is not affiliated with or endorsed by the Kerala Public Service Commission or the
+          Government of Kerala. Questions and answers are from the papers and answer keys published at
+          <a href="https://www.keralapsc.gov.in/">keralapsc.gov.in</a>. The explanations are not from PSC.
+        </p>
+        <p><a href="/psc/">All exams</a> · <a href="/psc/privacy.html">Privacy policy</a></p>
+      </footer>
+    </div>
+  </body>
+</html>

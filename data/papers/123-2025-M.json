@@ -8,6 +8,7 @@
     "medium": "Malayalam",
     "booklet": "A",
     "answer_key_status": "final",
+    "english_prevails": true,
     "sources": {
       "question_paper": "https://www.keralapsc.gov.in/sites/default/files/2025-09/123-2025-M-A.pdf",
       "answer_key": "https://www.keralapsc.gov.in/sites/default/files/2025-11/finalkeyforomr123_25_m.pdf"
@@ -307,7 +308,7 @@
       "facts": [
         {
           "en": "MGNREGA (Section 17) makes social audit by the Gram Sabha mandatory.",
-          "ml": "MGNREGA നിയമത്തിലെ 17-ാം വകുപ്പ് ഗ്രാമസഭയുടെ സോഷ്യൽ ഓഡിറ്റ് നിർബന്ധമാക്കുന്നു."
+          "ml": "MGNREGA നിയമത്തിലെ 17-ആം വകുപ്പ് ഗ്രാമസഭയുടെ സോഷ്യൽ ഓഡിറ്റ് നിർബന്ധമാക്കുന്നു."
         },
         {
           "en": "Ombudsman originated in Sweden (1809); in India the Lokpal and Lokayukta play this role.",
@@ -877,7 +878,7 @@
       "deleted": false,
       "explanation": {
         "en": "(ii) is wrong: 'Socialist', 'Secular' (and 'Integrity') were added by the 42nd Amendment, 1976. (iii) Kesavananda Bharati (1973) held the Preamble is part of the Constitution, and (iv) it was amended under Article 368 in 1976 (basic structure cannot be altered).",
-        "ml": "(ii) തെറ്റ്: 'സോഷ്യലിസ്റ്റ്', 'മതേതര', 'അഖണ്ഡത' എന്നിവ 1976-ലെ 42-ാം ഭേദഗതിയിലൂടെയാണ് ചേർത്തത്. ആമുഖം ഭരണഘടനയുടെ ഭാഗമാണെന്ന് കേശവാനന്ദ ഭാരതി കേസിൽ (1973) വിധിച്ചു; ആർട്ടിക്കിൾ 368 പ്രകാരം 1976-ൽ ഭേദഗതി ചെയ്യപ്പെട്ടു (അടിസ്ഥാന ഘടന മാറ്റാനാവില്ല)."
+        "ml": "(ii) തെറ്റ്: 'സോഷ്യലിസ്റ്റ്', 'മതേതര', 'അഖണ്ഡത' എന്നിവ 1976-ലെ 42-ആം ഭേദഗതിയിലൂടെയാണ് ചേർത്തത്. ആമുഖം ഭരണഘടനയുടെ ഭാഗമാണെന്ന് കേശവാനന്ദ ഭാരതി കേസിൽ (1973) വിധിച്ചു; ആർട്ടിക്കിൾ 368 പ്രകാരം 1976-ൽ ഭേദഗതി ചെയ്യപ്പെട്ടു (അടിസ്ഥാന ഘടന മാറ്റാനാവില്ല)."
       },
       "facts": [
         {
@@ -886,12 +887,12 @@
         },
         {
           "en": "The Preamble has been amended only once — by the 42nd Amendment, 1976.",
-          "ml": "ആമുഖം ഒരിക്കൽ മാത്രമേ ഭേദഗതി ചെയ്തിട്ടുള്ളൂ — 1976-ലെ 42-ാം ഭേദഗതി."
+          "ml": "ആമുഖം ഒരിക്കൽ മാത്രമേ ഭേദഗതി ചെയ്തിട്ടുള്ളൂ — 1976-ലെ 42-ആം ഭേദഗതി."
         }
       ],
       "memory_tip": {
         "en": "42nd Amendment added 3 words: Socialist, Secular, Integrity.",
-        "ml": "42-ാം ഭേദഗതി ചേർത്ത 3 വാക്കുകൾ: സോഷ്യലിസ്റ്റ്, മതേതരം, അഖണ്ഡത."
+        "ml": "42-ആം ഭേദഗതി ചേർത്ത 3 വാക്കുകൾ: സോഷ്യലിസ്റ്റ്, മതേതരം, അഖണ്ഡത."
       },
       "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
       "review_status": "unreviewed"
@@ -980,7 +981,7 @@
       "deleted": false,
       "explanation": {
         "en": "(ii) is false: the Governor holds office 'during the pleasure of the President' (Art. 156), so can be removed before 5 years. (i) Art. 155, (iii) Art. 163, and (iv) the 7th Amendment (1956) allows one Governor for two or more states.",
-        "ml": "(ii) തെറ്റ്: ഗവർണർ രാഷ്ട്രപതിയുടെ പ്രീതിയുള്ളിടത്തോളം (ആർട്ടി. 156) പദവി വഹിക്കുന്നു; 5 വർഷത്തിനുമുമ്പ് നീക്കം ചെയ്യാം. (i) ആർട്ടി. 155, (iii) ആർട്ടി. 163, (iv) 1956-ലെ 7-ാം ഭേദഗതി ഒരാളെ രണ്ടോ അതിലധികമോ സംസ്ഥാനങ്ങൾക്ക് ഗവർണറാക്കാൻ അനുവദിക്കുന്നു."
+        "ml": "(ii) തെറ്റ്: ഗവർണർ രാഷ്ട്രപതിയുടെ പ്രീതിയുള്ളിടത്തോളം (ആർട്ടി. 156) പദവി വഹിക്കുന്നു; 5 വർഷത്തിനുമുമ്പ് നീക്കം ചെയ്യാം. (i) ആർട്ടി. 155, (iii) ആർട്ടി. 163, (iv) 1956-ലെ 7-ആം ഭേദഗതി ഒരാളെ രണ്ടോ അതിലധികമോ സംസ്ഥാനങ്ങൾക്ക് ഗവർണറാക്കാൻ അനുവദിക്കുന്നു."
       },
       "facts": [
         {
@@ -1084,12 +1085,12 @@
       "deleted": false,
       "explanation": {
         "en": "(ii) is wrong: Fundamental Duties are in Part IV-A (Article 51A), not Part V. The 42nd Amendment (1976) added 10 duties on the Swaran Singh Committee's advice; the 86th Amendment (2002) added the 11th; they are non-justiciable.",
-        "ml": "(ii) തെറ്റ്: മൗലിക കടമകൾ ഭാഗം IV-A-യിലാണ് (ആർട്ടിക്കിൾ 51A), ഭാഗം V-ൽ അല്ല. സ്വരൺ സിംഗ് കമ്മിറ്റി ശുപാർശ പ്രകാരം 42-ാം ഭേദഗതി (1976) 10 കടമകൾ ചേർത്തു; 86-ാം ഭേദഗതി (2002) 11-ാമത്തേത് ചേർത്തു; ഇവ കോടതി വഴി നടപ്പാക്കാനാവില്ല."
+        "ml": "(ii) തെറ്റ്: മൗലിക കടമകൾ ഭാഗം IV-A-യിലാണ് (ആർട്ടിക്കിൾ 51A), ഭാഗം V-ൽ അല്ല. സ്വരൺ സിംഗ് കമ്മിറ്റി ശുപാർശ പ്രകാരം 42-ആം ഭേദഗതി (1976) 10 കടമകൾ ചേർത്തു; 86-ആം ഭേദഗതി (2002) 11-ആമത്തേത് ചേർത്തു; ഇവ കോടതി വഴി നടപ്പാക്കാനാവില്ല."
       },
       "facts": [
         {
           "en": "The 11th duty (Art. 51A(k)): parents/guardians to provide education to children aged 6–14.",
-          "ml": "11-ാം കടമ (51A(k)): 6–14 വയസ്സുള്ള കുട്ടികൾക്ക് വിദ്യാഭ്യാസം നൽകാൻ രക്ഷിതാക്കൾക്കുള്ള ബാധ്യത."
+          "ml": "11-ആം കടമ (51A(k)): 6–14 വയസ്സുള്ള കുട്ടികൾക്ക് വിദ്യാഭ്യാസം നൽകാൻ രക്ഷിതാക്കൾക്കുള്ള ബാധ്യത."
         },
         {
           "en": "Part V of the Constitution deals with the Union (President, Parliament, Supreme Court etc.).",
@@ -1179,7 +1180,7 @@
       "deleted": false,
       "explanation": {
         "en": "Pratibha Devisingh Patil was the 12th President of India (2007–2012) and the first woman to hold the office.",
-        "ml": "ഇന്ത്യയുടെ 12-ാമത്തെ രാഷ്ട്രപതിയായ പ്രതിഭ ദേവിസിംഗ് പാട്ടീൽ (2007–2012) ഈ പദവിയിലെത്തിയ ആദ്യ വനിതയാണ്."
+        "ml": "ഇന്ത്യയുടെ 12-ആമത്തെ രാഷ്ട്രപതിയായ പ്രതിഭ ദേവിസിംഗ് പാട്ടീൽ (2007–2012) ഈ പദവിയിലെത്തിയ ആദ്യ വനിതയാണ്."
       },
       "facts": [
         {
@@ -1476,7 +1477,7 @@
       "deleted": false,
       "explanation": {
         "en": "After the 44th Amendment (1978), the President's order under Article 359 cannot suspend enforcement of Article 20 (protection in respect of conviction for offences) and Article 21 (life and personal liberty).",
-        "ml": "44-ാം ഭേദഗതിക്ക് (1978) ശേഷം ആർട്ടിക്കിൾ 359 പ്രകാരമുള്ള ഉത്തരവിലൂടെ ആർട്ടിക്കിൾ 20 (കുറ്റകൃത്യങ്ങളിലെ ശിക്ഷാവിധി സംരക്ഷണം), 21 (ജീവനും വ്യക്തിസ്വാതന്ത്ര്യവും) എന്നിവ നടപ്പാക്കുന്നത് നിർത്തിവെക്കാനാവില്ല."
+        "ml": "44-ആം ഭേദഗതിക്ക് (1978) ശേഷം ആർട്ടിക്കിൾ 359 പ്രകാരമുള്ള ഉത്തരവിലൂടെ ആർട്ടിക്കിൾ 20 (കുറ്റകൃത്യങ്ങളിലെ ശിക്ഷാവിധി സംരക്ഷണം), 21 (ജീവനും വ്യക്തിസ്വാതന്ത്ര്യവും) എന്നിവ നടപ്പാക്കുന്നത് നിർത്തിവെക്കാനാവില്ല."
       },
       "facts": [
         {
@@ -1485,7 +1486,7 @@
         },
         {
           "en": "The 44th Amendment replaced 'internal disturbance' with 'armed rebellion' in Article 352.",
-          "ml": "44-ാം ഭേദഗതി ആർട്ടിക്കിൾ 352-ൽ 'ആഭ്യന്തര കലാപം' എന്നത് 'സായുധ കലാപം' എന്നാക്കി."
+          "ml": "44-ആം ഭേദഗതി ആർട്ടിക്കിൾ 352-ൽ 'ആഭ്യന്തര കലാപം' എന്നത് 'സായുധ കലാപം' എന്നാക്കി."
         }
       ],
       "memory_tip": {
@@ -1517,7 +1518,7 @@
       "deleted": false,
       "explanation": {
         "en": "Gyanesh Kumar took charge as the 26th Chief Election Commissioner of India in February 2025, succeeding Rajiv Kumar. He is the first CEC appointed under the 2023 Act.",
-        "ml": "രാജീവ് കുമാറിന്റെ പിൻഗാമിയായി 2025 ഫെബ്രുവരിയിൽ ഗ്യാനേഷ് കുമാർ ഇന്ത്യയുടെ 26-ാമത് മുഖ്യ തിരഞ്ഞെടുപ്പ് കമ്മീഷണറായി ചുമതലയേറ്റു. 2023-ലെ നിയമപ്രകാരം നിയമിതനായ ആദ്യ CEC."
+        "ml": "രാജീവ് കുമാറിന്റെ പിൻഗാമിയായി 2025 ഫെബ്രുവരിയിൽ ഗ്യാനേഷ് കുമാർ ഇന്ത്യയുടെ 26-ആമത് മുഖ്യ തിരഞ്ഞെടുപ്പ് കമ്മീഷണറായി ചുമതലയേറ്റു. 2023-ലെ നിയമപ്രകാരം നിയമിതനായ ആദ്യ CEC."
       },
       "facts": [
         {
@@ -1697,7 +1698,7 @@
       "facts": [
         {
           "en": "GST was introduced by the 101st Constitutional Amendment (2016) and launched on 1 July 2017.",
-          "ml": "101-ാം ഭരണഘടനാ ഭേദഗതി (2016) വഴി GST; 2017 ജൂലൈ 1-ന് നിലവിൽ വന്നു."
+          "ml": "101-ആം ഭരണഘടനാ ഭേദഗതി (2016) വഴി GST; 2017 ജൂലൈ 1-ന് നിലവിൽ വന്നു."
         },
         {
           "en": "In the GST Council the Centre has 1/3 and the States together 2/3 of the voting weight; decisions need a 3/4 majority.",
@@ -1819,7 +1820,7 @@
       "facts": [
         {
           "en": "Kerala's share in the divisible pool of central taxes fell to 1.925% under the 15th Finance Commission.",
-          "ml": "15-ാം ധനകാര്യ കമ്മീഷൻ പ്രകാരം കേന്ദ്ര നികുതി വിഹിതത്തിൽ കേരളത്തിന്റെ പങ്ക് 1.925% ആയി കുറഞ്ഞു."
+          "ml": "15-ആം ധനകാര്യ കമ്മീഷൻ പ്രകാരം കേന്ദ്ര നികുതി വിഹിതത്തിൽ കേരളത്തിന്റെ പങ്ക് 1.925% ആയി കുറഞ്ഞു."
         }
       ],
       "memory_tip": null,
@@ -2654,7 +2655,7 @@
       "deleted": false,
       "explanation": {
         "en": "Kerala's 13th Five-Year Plan (2017-22) ran four Nava Kerala missions: LIFE (housing), Aardram (health), Haritha Keralam (environment) and the Public Education Rejuvenation Mission (school education). Digital India is a central government programme.",
-        "ml": "കേരളത്തിന്റെ 13-ാം പഞ്ചവത്സര പദ്ധതിയിലെ (2017-22) നാല് നവകേരള മിഷനുകൾ: ലൈഫ് (ഭവനം), ആർദ്രം (ആരോഗ്യം), ഹരിത കേരളം (പരിസ്ഥിതി), പൊതുവിദ്യാഭ്യാസ സംരക്ഷണ യജ്ഞം (സ്കൂൾ വിദ്യാഭ്യാസം). ഡിജിറ്റൽ ഇന്ത്യ കേന്ദ്ര പദ്ധതിയാണ്."
+        "ml": "കേരളത്തിന്റെ 13-ആം പഞ്ചവത്സര പദ്ധതിയിലെ (2017-22) നാല് നവകേരള മിഷനുകൾ: ലൈഫ് (ഭവനം), ആർദ്രം (ആരോഗ്യം), ഹരിത കേരളം (പരിസ്ഥിതി), പൊതുവിദ്യാഭ്യാസ സംരക്ഷണ യജ്ഞം (സ്കൂൾ വിദ്യാഭ്യാസം). ഡിജിറ്റൽ ഇന്ത്യ കേന്ദ്ര പദ്ധതിയാണ്."
       },
       "facts": [
         {
@@ -2907,7 +2908,7 @@
       "deleted": false,
       "explanation": {
         "en": "PSC's answer: A, decentralised planning. Kerala's decentralised planning began with the People's Plan Campaign (1996, 9th Plan); in the 13th Plan (2017-22) local-body plans were integrated more systematically with the state plan and the Nava Kerala missions. Note: gender budgeting (D) was also strongly emphasised in the 13th Plan.",
-        "ml": "PSC ഉത്തരം: A, വികേന്ദ്രീകൃത ആസൂത്രണം. 1996-ലെ ജനകീയാസൂത്രണത്തോടെ (9-ാം പദ്ധതി) ആരംഭിച്ച വികേന്ദ്രീകൃത ആസൂത്രണം 13-ാം പദ്ധതിയിൽ (2017-22) തദ്ദേശ സ്ഥാപന പദ്ധതികളെ സംസ്ഥാന പദ്ധതിയുമായും നവകേരള മിഷനുകളുമായും കൂടുതൽ വ്യവസ്ഥാപിതമായി സംയോജിപ്പിച്ചു. ശ്രദ്ധിക്കുക: 13-ാം പദ്ധതിയിൽ ജെൻഡർ ബജറ്റിംഗിനും (D) വലിയ ഊന്നൽ നൽകിയിരുന്നു."
+        "ml": "PSC ഉത്തരം: A, വികേന്ദ്രീകൃത ആസൂത്രണം. 1996-ലെ ജനകീയാസൂത്രണത്തോടെ (9-ആം പദ്ധതി) ആരംഭിച്ച വികേന്ദ്രീകൃത ആസൂത്രണം 13-ആം പദ്ധതിയിൽ (2017-22) തദ്ദേശ സ്ഥാപന പദ്ധതികളെ സംസ്ഥാന പദ്ധതിയുമായും നവകേരള മിഷനുകളുമായും കൂടുതൽ വ്യവസ്ഥാപിതമായി സംയോജിപ്പിച്ചു. ശ്രദ്ധിക്കുക: 13-ആം പദ്ധതിയിൽ ജെൻഡർ ബജറ്റിംഗിനും (D) വലിയ ഊന്നൽ നൽകിയിരുന്നു."
       },
       "facts": [
         {
@@ -2920,7 +2921,7 @@
         },
         {
           "en": "Kudumbashree began in 1998, during the 9th Plan.",
-          "ml": "കുടുംബശ്രീ 1998-ൽ, 9-ാം പദ്ധതിക്കാലത്ത് ആരംഭിച്ചു."
+          "ml": "കുടുംബശ്രീ 1998-ൽ, 9-ആം പദ്ധതിക്കാലത്ത് ആരംഭിച്ചു."
         }
       ],
       "memory_tip": null,

@@ -562,21 +562,21 @@
       "deleted": false,
       "explanation": {
         "en": "The 44th Amendment (1978) removed the Right to Property (Art. 19(1)(f) and 31) from Fundamental Rights; it is now a legal right under Article 300A.",
-        "ml": "1978-ലെ 44-ാം ഭേദഗതിയിലൂടെ സ്വത്തവകാശം മൗലികാവകാശങ്ങളിൽ നിന്ന് നീക്കി; ഇപ്പോൾ അനുച്ഛേദം 300A പ്രകാരം നിയമപരമായ അവകാശം."
+        "ml": "1978-ലെ 44-ആം ഭേദഗതിയിലൂടെ സ്വത്തവകാശം മൗലികാവകാശങ്ങളിൽ നിന്ന് നീക്കി; ഇപ്പോൾ അനുച്ഛേദം 300A പ്രകാരം നിയമപരമായ അവകാശം."
       },
       "facts": [
         {
           "en": "The 74th Amendment (1992) gave constitutional status to urban local bodies (municipalities).",
-          "ml": "74-ാം ഭേദഗതി (1992) നഗരപാലിക സ്ഥാപനങ്ങൾക്ക് ഭരണഘടനാ പദവി നൽകി."
+          "ml": "74-ആം ഭേദഗതി (1992) നഗരപാലിക സ്ഥാപനങ്ങൾക്ക് ഭരണഘടനാ പദവി നൽകി."
         },
         {
           "en": "The 42nd Amendment (1976), the 'Mini Constitution', added Socialist, Secular and Integrity to the Preamble.",
-          "ml": "42-ാം ഭേദഗതി (1976) 'മിനി ഭരണഘടന'; ആമുഖത്തിൽ സോഷ്യലിസ്റ്റ്, മതേതര, അഖണ്ഡത ചേർത്തു."
+          "ml": "42-ആം ഭേദഗതി (1976) 'മിനി ഭരണഘടന'; ആമുഖത്തിൽ സോഷ്യലിസ്റ്റ്, മതേതര, അഖണ്ഡത ചേർത്തു."
         }
       ],
       "memory_tip": {
         "en": "44 → 300A: property moved from Part III to Part XII.",
-        "ml": "44-ാം ഭേദഗതി → അനുച്ഛേദം 300A."
+        "ml": "44-ആം ഭേദഗതി → അനുച്ഛേദം 300A."
       },
       "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
       "review_status": "unreviewed"
@@ -640,7 +640,7 @@
         },
         {
           "en": "Parents to provide education to children aged 6–14: Article 51A(k), added by the 86th Amendment (2002).",
-          "ml": "6–14 വയസ്സുള്ള കുട്ടികൾക്ക് വിദ്യാഭ്യാസ അവസരം – 51A(k), 86-ാം ഭേദഗതി (2002)."
+          "ml": "6–14 വയസ്സുള്ള കുട്ടികൾക്ക് വിദ്യാഭ്യാസ അവസരം – 51A(k), 86-ആം ഭേദഗതി (2002)."
         },
         {
           "en": "Safeguard public property and abjure violence: Article 51A(i).",
@@ -704,7 +704,7 @@
       "deleted": false,
       "explanation": {
         "en": "Article 21A, inserted by the 86th Amendment (2002), guarantees free and compulsory education to all children aged 6 to 14; the RTE Act 2009 gives it effect from 1 April 2010.",
-        "ml": "86-ാം ഭേദഗതി (2002) ചേർത്ത അനുച്ഛേദം 21A, 6 മുതൽ 14 വയസ്സുവരെയുള്ള കുട്ടികൾക്ക് സൗജന്യവും നിർബന്ധിതവുമായ വിദ്യാഭ്യാസം ഉറപ്പാക്കുന്നു; വിദ്യാഭ്യാസ അവകാശ നിയമം 2009 (പ്രാബല്യം 2010 ഏപ്രിൽ 1)."
+        "ml": "86-ആം ഭേദഗതി (2002) ചേർത്ത അനുച്ഛേദം 21A, 6 മുതൽ 14 വയസ്സുവരെയുള്ള കുട്ടികൾക്ക് സൗജന്യവും നിർബന്ധിതവുമായ വിദ്യാഭ്യാസം ഉറപ്പാക്കുന്നു; വിദ്യാഭ്യാസ അവകാശ നിയമം 2009 (പ്രാബല്യം 2010 ഏപ്രിൽ 1)."
       },
       "facts": [
         {
@@ -718,7 +718,7 @@
       ],
       "memory_tip": {
         "en": "One amendment (86th) touched three articles: 21A, 45 and 51A(k).",
-        "ml": "86-ാം ഭേദഗതി: 21A, 45, 51A(k)."
+        "ml": "86-ആം ഭേദഗതി: 21A, 45, 51A(k)."
       },
       "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
       "review_status": "unreviewed"
@@ -3028,7 +3028,7 @@
       "deleted": false,
       "explanation": {
         "en": "PSC's answer: A, slowing down. Section 11 of the Motor Vehicles (Driving) Regulations, 2017 lists hand signals only for stopping (right forearm raised vertically), turning right (right arm stretched out horizontally), turning left (right arm rotated anticlockwise) and letting a following vehicle overtake. There is no hand signal for slowing down in these regulations (the older 1989 Rules of the Road had one).",
-        "ml": "PSC ഉത്തരം: A, വേഗത കുറയ്ക്കാൻ. മോട്ടോർ വാഹന (ഡ്രൈവിംഗ്) ചട്ടങ്ങൾ 2017-ലെ 11-ാം ചട്ടത്തിൽ നിർത്താൻ (വലതു കൈത്തണ്ട ലംബമായി ഉയർത്തുക), വലത്തേക്ക് തിരിയാൻ (വലതു കൈ തിരശ്ചീനമായി നീട്ടുക), ഇടത്തേക്ക് തിരിയാൻ (വലതു കൈ എതിർഘടികാരദിശയിൽ കറക്കുക), പിന്നിലെ വാഹനത്തെ ഓവർടേക്ക് ചെയ്യാൻ അനുവദിക്കാൻ എന്നിവയ്ക്ക് മാത്രമാണ് കൈ സിഗ്നലുകൾ. വേഗത കുറയ്ക്കാനുള്ള കൈ സിഗ്നൽ ഈ ചട്ടങ്ങളിലില്ല (പഴയ 1989-ലെ റോഡ് ചട്ടങ്ങളിൽ ഉണ്ടായിരുന്നു)."
+        "ml": "PSC ഉത്തരം: A, വേഗത കുറയ്ക്കാൻ. മോട്ടോർ വാഹന (ഡ്രൈവിംഗ്) ചട്ടങ്ങൾ 2017-ലെ 11-ആം ചട്ടത്തിൽ നിർത്താൻ (വലതു കൈത്തണ്ട ലംബമായി ഉയർത്തുക), വലത്തേക്ക് തിരിയാൻ (വലതു കൈ തിരശ്ചീനമായി നീട്ടുക), ഇടത്തേക്ക് തിരിയാൻ (വലതു കൈ എതിർഘടികാരദിശയിൽ കറക്കുക), പിന്നിലെ വാഹനത്തെ ഓവർടേക്ക് ചെയ്യാൻ അനുവദിക്കാൻ എന്നിവയ്ക്ക് മാത്രമാണ് കൈ സിഗ്നലുകൾ. വേഗത കുറയ്ക്കാനുള്ള കൈ സിഗ്നൽ ഈ ചട്ടങ്ങളിലില്ല (പഴയ 1989-ലെ റോഡ് ചട്ടങ്ങളിൽ ഉണ്ടായിരുന്നു)."
       },
       "facts": [
         {

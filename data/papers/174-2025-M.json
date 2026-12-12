@@ -11,6 +11,7 @@
     "medium": "Malayalam",
     "booklet": "A",
     "answer_key_status": "final",
+    "english_prevails": true,
     "sources": {
       "question_paper": "https://www.keralapsc.gov.in/sites/default/files/2025-12/174-2025-M-A.pdf",
       "answer_key": "https://www.keralapsc.gov.in/sites/default/files/2026-01/finalkey_malayalam.pdf",
@@ -545,20 +546,20 @@
       "deleted": false,
       "explanation": {
         "en": "The 38th National Games (Jan–Feb 2025) were held in Uttarakhand, with Dehradun as the main venue; Services topped the medal table.",
-        "ml": "38-ാമത് ദേശീയ ഗെയിംസ് (2025 ജനുവരി–ഫെബ്രുവരി) ഉത്തരാഖണ്ഡിൽ (പ്രധാന വേദി ഡെറാഡൂൺ) നടന്നു; സർവീസസ് ഒന്നാമതെത്തി."
+        "ml": "38-ആമത് ദേശീയ ഗെയിംസ് (2025 ജനുവരി–ഫെബ്രുവരി) ഉത്തരാഖണ്ഡിൽ (പ്രധാന വേദി ഡെറാഡൂൺ) നടന്നു; സർവീസസ് ഒന്നാമതെത്തി."
       },
       "facts": [
         {
           "en": "36th National Games (2022): Gujarat.",
-          "ml": "36-ാമത് ദേശീയ ഗെയിംസ് (2022): ഗുജറാത്ത്."
+          "ml": "36-ആമത് ദേശീയ ഗെയിംസ് (2022): ഗുജറാത്ത്."
         },
         {
           "en": "37th National Games (2023): Goa.",
-          "ml": "37-ാമത് ദേശീയ ഗെയിംസ് (2023): ഗോവ."
+          "ml": "37-ആമത് ദേശീയ ഗെയിംസ് (2023): ഗോവ."
         },
         {
           "en": "35th National Games (2015): Kerala.",
-          "ml": "35-ാമത് ദേശീയ ഗെയിംസ് (2015): കേരളം."
+          "ml": "35-ആമത് ദേശീയ ഗെയിംസ് (2015): കേരളം."
         }
       ],
       "memory_tip": {
@@ -797,7 +798,7 @@
       "facts": [
         {
           "en": "GST was introduced by the 101st Constitutional Amendment (2016) and launched on 1 July 2017.",
-          "ml": "101-ാം ഭരണഘടനാ ഭേദഗതി (2016) വഴി ജി.എസ്.ടി. നിലവിൽ വന്നു; 2017 ജൂലൈ 1-ന് നടപ്പാക്കി."
+          "ml": "101-ആം ഭരണഘടനാ ഭേദഗതി (2016) വഴി ജി.എസ്.ടി. നിലവിൽ വന്നു; 2017 ജൂലൈ 1-ന് നടപ്പാക്കി."
         },
         {
           "en": "Special GST rates also exist for gold (3%) and rough diamonds (0.25%).",
@@ -890,12 +891,12 @@
       "deleted": false,
       "explanation": {
         "en": "The 42nd Amendment added 'Socialist', 'Secular' and 'Integrity' (changing 'unity of the Nation' to 'unity and integrity of the Nation'). 'Unity of the Nation' was already in the original Preamble.",
-        "ml": "42-ാം ഭേദഗതി 'സോഷ്യലിസ്റ്റ്', 'മതേതരം', 'അഖണ്ഡത' എന്നിവ ചേർത്തു ('രാഷ്ട്രത്തിന്റെ ഐക്യം' 'ഐക്യവും അഖണ്ഡതയും' ആയി). 'രാഷ്ട്രത്തിന്റെ ഐക്യം' ആദ്യ ആമുഖത്തിൽ തന്നെ ഉണ്ടായിരുന്നു."
+        "ml": "42-ആം ഭേദഗതി 'സോഷ്യലിസ്റ്റ്', 'മതേതരം', 'അഖണ്ഡത' എന്നിവ ചേർത്തു ('രാഷ്ട്രത്തിന്റെ ഐക്യം' 'ഐക്യവും അഖണ്ഡതയും' ആയി). 'രാഷ്ട്രത്തിന്റെ ഐക്യം' ആദ്യ ആമുഖത്തിൽ തന്നെ ഉണ്ടായിരുന്നു."
       },
       "facts": [
         {
           "en": "The Preamble has been amended only once, by the 42nd Amendment (1976), called the 'mini-Constitution'.",
-          "ml": "ആമുഖം ഒരിക്കൽ മാത്രമേ ഭേദഗതി ചെയ്തിട്ടുള്ളൂ - 42-ാം ഭേദഗതി (1976), 'ചെറു ഭരണഘടന' എന്നറിയപ്പെടുന്നു."
+          "ml": "ആമുഖം ഒരിക്കൽ മാത്രമേ ഭേദഗതി ചെയ്തിട്ടുള്ളൂ - 42-ആം ഭേദഗതി (1976), 'ചെറു ഭരണഘടന' എന്നറിയപ്പെടുന്നു."
         },
         {
           "en": "The Preamble was held to be part of the Constitution in Kesavananda Bharati (1973).",
@@ -904,7 +905,7 @@
       ],
       "memory_tip": {
         "en": "42nd added S-S-I: Socialist, Secular, Integrity.",
-        "ml": "42-ാം ഭേദഗതി: സോഷ്യലിസ്റ്റ്, സെക്യുലർ, ഇന്റഗ്രിറ്റി (S-S-I)."
+        "ml": "42-ആം ഭേദഗതി: സോഷ്യലിസ്റ്റ്, സെക്യുലർ, ഇന്റഗ്രിറ്റി (S-S-I)."
       },
       "version_diff": {
         "en": "English: words added 'to the Preamble' (of the Constitution).",
@@ -1057,7 +1058,7 @@
         },
         {
           "en": "The 106th Amendment (2023) added Articles 330A and 332A for one-third reservation for women.",
-          "ml": "106-ാം ഭേദഗതി (2023) വനിതാ സംവരണത്തിനായി 330A, 332A എന്നിവ ചേർത്തു."
+          "ml": "106-ആം ഭേദഗതി (2023) വനിതാ സംവരണത്തിനായി 330A, 332A എന്നിവ ചേർത്തു."
         }
       ],
       "memory_tip": null,
@@ -1549,7 +1550,7 @@
       "deleted": false,
       "explanation": {
         "en": "The 2024 (48th) Vayalar Award went to Ashokan Charuvil for his short-story collection 'Kattoorkadavu'.",
-        "ml": "2024-ലെ (48-ാമത്) വയലാർ അവാർഡ് അശോകൻ ചരുവിലിന്റെ 'കാട്ടൂർക്കടവ്' എന്ന കൃതിക്ക് ലഭിച്ചു."
+        "ml": "2024-ലെ (48-ആമത്) വയലാർ അവാർഡ് അശോകൻ ചരുവിലിന്റെ 'കാട്ടൂർക്കടവ്' എന്ന കൃതിക്ക് ലഭിച്ചു."
       },
       "facts": [
         {
@@ -1919,7 +1920,7 @@
       "facts": [
         {
           "en": "2023 theme: 'Health For All' (WHO's 75th anniversary).",
-          "ml": "2023 പ്രമേയം: 'എല്ലാവർക്കും ആരോഗ്യം' (WHO-യുടെ 75-ാം വാർഷികം)."
+          "ml": "2023 പ്രമേയം: 'എല്ലാവർക്കും ആരോഗ്യം' (WHO-യുടെ 75-ആം വാർഷികം)."
         },
         {
           "en": "2022 theme: 'Our planet, our health'.",
@@ -2928,7 +2929,7 @@
       "deleted": false,
       "explanation": {
         "en": "Article 323A (added by the 42nd Amendment, 1976) lets Parliament set up administrative tribunals for service matters of public servants. The Administrative Tribunals Act, 1985 was made under it; the Central Administrative Tribunal (CAT) was set up in 1985.",
-        "ml": "42-ാം ഭേദഗതി (1976) ചേർത്ത ആർട്ടിക്കിൾ 323A പ്രകാരം സർക്കാർ ജീവനക്കാരുടെ സർവീസ് കാര്യങ്ങൾക്ക് പാർലമെന്റിന് അഡ്മിനിസ്ട്രേറ്റീവ് ട്രൈബ്യൂണലുകൾ സ്ഥാപിക്കാം. ഇതിന്റെ അടിസ്ഥാനത്തിലാണ് 1985-ലെ നിയമം; കേന്ദ്ര അഡ്മിനിസ്ട്രേറ്റീവ് ട്രൈബ്യൂണൽ (CAT) 1985-ൽ നിലവിൽ വന്നു."
+        "ml": "42-ആം ഭേദഗതി (1976) ചേർത്ത ആർട്ടിക്കിൾ 323A പ്രകാരം സർക്കാർ ജീവനക്കാരുടെ സർവീസ് കാര്യങ്ങൾക്ക് പാർലമെന്റിന് അഡ്മിനിസ്ട്രേറ്റീവ് ട്രൈബ്യൂണലുകൾ സ്ഥാപിക്കാം. ഇതിന്റെ അടിസ്ഥാനത്തിലാണ് 1985-ലെ നിയമം; കേന്ദ്ര അഡ്മിനിസ്ട്രേറ്റീവ് ട്രൈബ്യൂണൽ (CAT) 1985-ൽ നിലവിൽ വന്നു."
       },
       "facts": [
         {
@@ -3720,7 +3721,7 @@
       "deleted": false,
       "explanation": {
         "en": "The lines are by Kunchan Nambiar, the 18th-century poet who created Thullal. They warn that even something served with love loses its taste if overdone.",
-        "ml": "തുള്ളലിന്റെ ഉപജ്ഞാതാവായ കുഞ്ചൻ നമ്പ്യാരുടെ (18-ാം നൂറ്റാണ്ട്) വരികളാണിവ. സ്നേഹത്തോടെയാണെങ്കിലും അമിതമായി കോരി വിളമ്പിയാൽ രുചിയില്ലാതാകും എന്ന് ഓർമ്മിപ്പിക്കുന്നു."
+        "ml": "തുള്ളലിന്റെ ഉപജ്ഞാതാവായ കുഞ്ചൻ നമ്പ്യാരുടെ (18-ആം നൂറ്റാണ്ട്) വരികളാണിവ. സ്നേഹത്തോടെയാണെങ്കിലും അമിതമായി കോരി വിളമ്പിയാൽ രുചിയില്ലാതാകും എന്ന് ഓർമ്മിപ്പിക്കുന്നു."
       },
       "facts": [
         {

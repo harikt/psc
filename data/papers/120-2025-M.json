@@ -298,7 +298,7 @@
       "number": 8,
       "topic": "Current Affairs – Film Awards",
       "question_ml": "Which of the following statement/s about the 71st National Film Awards declared on 1st August 2025 is/are incorrect?",
-      "question_tr_ml": "2025 ഓഗസ്റ്റ് 1-ന് പ്രഖ്യാപിച്ച 71-ാമത് ദേശീയ ചലച്ചിത്ര പുരസ്കാരങ്ങളെക്കുറിച്ചുള്ള താഴെ പറയുന്ന പ്രസ്താവനകളിൽ തെറ്റായത് ഏത്/ഏതെല്ലാം?",
+      "question_tr_ml": "2025 ഓഗസ്റ്റ് 1-ന് പ്രഖ്യാപിച്ച 71-ആമത് ദേശീയ ചലച്ചിത്ര പുരസ്കാരങ്ങളെക്കുറിച്ചുള്ള താഴെ പറയുന്ന പ്രസ്താവനകളിൽ തെറ്റായത് ഏത്/ഏതെല്ലാം?",
       "statements": [
         "(i) '12th Fail', the Hindi language biographical film directed by Vidhu Vinod Chopra won the Best Feature Film Award.",
         "(ii) Shah Rukh Khan and Vikrant Massey shared the Best Actor award for their performances in Jawan and 12th Fail respectively.",
@@ -320,7 +320,7 @@
       "facts": [
         {
           "en": "The 71st National Film Awards honoured films certified in 2023.",
-          "ml": "71-ാമത് ദേശീയ ചലച്ചിത്ര പുരസ്കാരങ്ങൾ 2023-ൽ സെൻസർ ചെയ്ത ചിത്രങ്ങൾക്കായിരുന്നു."
+          "ml": "71-ആമത് ദേശീയ ചലച്ചിത്ര പുരസ്കാരങ്ങൾ 2023-ൽ സെൻസർ ചെയ്ത ചിത്രങ്ങൾക്കായിരുന്നു."
         },
         {
           "en": "Rani Mukerji won Best Actress for 'Mrs. Chatterjee vs Norway'.",
@@ -894,7 +894,7 @@
       "number": 28,
       "topic": "Science – Physics",
       "question_ml": "In Newton's rings experiment, diameter of the 5th and 25th rings were 0.562 cm and 0.762 cm. Find the radius of curvature of the plano convex lens if the wavelength of the light used was 662 nm. :",
-      "question_tr_ml": "ന്യൂട്ടന്റെ വലയ പരീക്ഷണത്തിൽ 5-ാമത്തെയും 25-ാമത്തെയും വലയങ്ങളുടെ വ്യാസം 0.562 cm, 0.762 cm ആണ്. ഉപയോഗിച്ച പ്രകാശത്തിന്റെ തരംഗദൈർഘ്യം 662 nm ആണെങ്കിൽ സമതല-ഉത്തല ലെൻസിന്റെ വക്രതാ ആരം കണ്ടെത്തുക.",
+      "question_tr_ml": "ന്യൂട്ടന്റെ വലയ പരീക്ഷണത്തിൽ 5-ആമത്തെയും 25-ആമത്തെയും വലയങ്ങളുടെ വ്യാസം 0.562 cm, 0.762 cm ആണ്. ഉപയോഗിച്ച പ്രകാശത്തിന്റെ തരംഗദൈർഘ്യം 662 nm ആണെങ്കിൽ സമതല-ഉത്തല ലെൻസിന്റെ വക്രതാ ആരം കണ്ടെത്തുക.",
       "options": {
         "A": "0.5 m",
         "B": "0.05 m",
@@ -961,7 +961,7 @@
       "deleted": false,
       "explanation": {
         "en": "Radius of the nth half-period zone: rₙ = √(nbλ) ⇒ n = r²/(bλ) = (2×10⁻²)²/(2 × 500×10⁻⁷) = 4×10⁻⁴/10⁻⁴ = 4.",
-        "ml": "n-ാം അർദ്ധ-ആവർത്തന മേഖലയുടെ ആരം rₙ = √(nbλ) ⇒ n = r²/(bλ) = (2×10⁻²)²/(2 × 500×10⁻⁷) = 4×10⁻⁴/10⁻⁴ = 4."
+        "ml": "n-ആം അർദ്ധ-ആവർത്തന മേഖലയുടെ ആരം rₙ = √(nbλ) ⇒ n = r²/(bλ) = (2×10⁻²)²/(2 × 500×10⁻⁷) = 4×10⁻⁴/10⁻⁴ = 4."
       },
       "facts": [
         {
@@ -2347,7 +2347,7 @@
         },
         {
           "en": "Down syndrome = an extra copy of chromosome 21 (47 chromosomes).",
-          "ml": "ഡൗൺ സിൻഡ്രോം = 21-ാം ക്രോമസോമിന്റെ അധിക പകർപ്പ് (47 ക്രോമസോമുകൾ)."
+          "ml": "ഡൗൺ സിൻഡ്രോം = 21-ആം ക്രോമസോമിന്റെ അധിക പകർപ്പ് (47 ക്രോമസോമുകൾ)."
         }
       ],
       "memory_tip": null,

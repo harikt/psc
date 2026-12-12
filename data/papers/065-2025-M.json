@@ -8,6 +8,7 @@
     "medium": "Malayalam",
     "booklet": "A",
     "answer_key_status": "final",
+    "english_prevails": true,
     "sources": {
       "question_paper": "https://www.keralapsc.gov.in/sites/default/files/2025-06/065-2025-M-A.pdf",
       "answer_key": "https://www.keralapsc.gov.in/sites/default/files/2025-07/kas_final_key_malayalam_paper2_pdf-1.pdf"
@@ -596,7 +597,7 @@
         },
         {
           "en": "The first synchronous census of India was in 1881; the 2011 census was the 15th.",
-          "ml": "ഇന്ത്യയിലെ ആദ്യ സമ്പൂർണ്ണ (synchronous) സെൻസസ് 1881-ൽ; 2011-ലേത് 15-ാമത്തേത്."
+          "ml": "ഇന്ത്യയിലെ ആദ്യ സമ്പൂർണ്ണ (synchronous) സെൻസസ് 1881-ൽ; 2011-ലേത് 15-ആമത്തേത്."
         }
       ],
       "memory_tip": null,
@@ -679,12 +680,12 @@
       "deleted": false,
       "explanation": {
         "en": "Human Development Report 2023/24 (data for 2022): India's HDI 0.644, rank 134 of 193; GDI 0.852; life expectancy at birth 67.7 years. All three are correct.",
-        "ml": "മനുഷ്യ വികസന റിപ്പോർട്ട് 2023/24 (2022-ലെ കണക്ക്): ഇന്ത്യയുടെ HDI 0.644, 193-ൽ 134-ാം സ്ഥാനം; GDI 0.852; ജനനസമയ ആയുർദൈർഘ്യം 67.7 വർഷം. മൂന്നും ശരി."
+        "ml": "മനുഷ്യ വികസന റിപ്പോർട്ട് 2023/24 (2022-ലെ കണക്ക്): ഇന്ത്യയുടെ HDI 0.644, 193-ൽ 134-ആം സ്ഥാനം; GDI 0.852; ജനനസമയ ആയുർദൈർഘ്യം 67.7 വർഷം. മൂന്നും ശരി."
       },
       "facts": [
         {
           "en": "The HDR 2025 (data for 2023) placed India at rank 130 with HDI 0.685.",
-          "ml": "HDR 2025-ൽ (2023-ലെ കണക്ക്) ഇന്ത്യ 0.685 HDI-യോടെ 130-ാം സ്ഥാനത്ത്."
+          "ml": "HDR 2025-ൽ (2023-ലെ കണക്ക്) ഇന്ത്യ 0.685 HDI-യോടെ 130-ആം സ്ഥാനത്ത്."
         },
         {
           "en": "HDI combines health (life expectancy), education (years of schooling) and income (GNI per capita).",
@@ -782,7 +783,7 @@
       "facts": [
         {
           "en": "GST was introduced by the 101st Constitutional Amendment Act, 2016 and came into force on 1 July 2017.",
-          "ml": "101-ാം ഭരണഘടനാ ഭേദഗതി (2016) വഴി GST നിലവിൽ വന്നു; 2017 ജൂലൈ 1 മുതൽ പ്രാബല്യത്തിൽ."
+          "ml": "101-ആം ഭരണഘടനാ ഭേദഗതി (2016) വഴി GST നിലവിൽ വന്നു; 2017 ജൂലൈ 1 മുതൽ പ്രാബല്യത്തിൽ."
         },
         {
           "en": "In the Council the Centre has one-third of the votes and the States two-thirds; decisions need a three-fourths majority.",
@@ -1265,7 +1266,7 @@
       "deleted": false,
       "explanation": {
         "en": "Kerala's 14th Five-Year Plan (2022–27) aims to raise enrolment (gross enrolment ratio) in higher education while improving quality, research and employability, as part of building a knowledge economy.",
-        "ml": "കേരളത്തിന്റെ 14-ാം പഞ്ചവത്സര പദ്ധതി (2022–27) ഉന്നത വിദ്യാഭ്യാസത്തിൽ പ്രവേശനനിരക്ക് (GER) വർദ്ധിപ്പിക്കുകയും ഗുണനിലവാരം, ഗവേഷണം, തൊഴിൽക്ഷമത എന്നിവ മെച്ചപ്പെടുത്തുകയും ചെയ്യുന്നത് ലക്ഷ്യമിടുന്നു; വിജ്ഞാന സമ്പദ്‌വ്യവസ്ഥയാണ് ലക്ഷ്യം."
+        "ml": "കേരളത്തിന്റെ 14-ആം പഞ്ചവത്സര പദ്ധതി (2022–27) ഉന്നത വിദ്യാഭ്യാസത്തിൽ പ്രവേശനനിരക്ക് (GER) വർദ്ധിപ്പിക്കുകയും ഗുണനിലവാരം, ഗവേഷണം, തൊഴിൽക്ഷമത എന്നിവ മെച്ചപ്പെടുത്തുകയും ചെയ്യുന്നത് ലക്ഷ്യമിടുന്നു; വിജ്ഞാന സമ്പദ്‌വ്യവസ്ഥയാണ് ലക്ഷ്യം."
       },
       "facts": [
         {
@@ -1430,7 +1431,7 @@
       "deleted": false,
       "explanation": {
         "en": "Dr. A.P.J. Abdul Kalam led India's Integrated Guided Missile Development Programme (Agni, Prithvi, Akash, Trishul, Nag) and is called the Missile Man of India. He was the 11th President (2002–07).",
-        "ml": "സംയോജിത ഗൈഡഡ് മിസൈൽ വികസന പദ്ധതിക്ക് (അഗ്നി, പൃഥ്വി, ആകാശ്, ത്രിശൂൽ, നാഗ്) നേതൃത്വം നൽകിയ ഡോ. എ.പി.ജെ. അബ്ദുൾ കലാം 'ഇന്ത്യയുടെ മിസൈൽ മാൻ' എന്നറിയപ്പെടുന്നു. 11-ാമത് രാഷ്ട്രപതി (2002–07)."
+        "ml": "സംയോജിത ഗൈഡഡ് മിസൈൽ വികസന പദ്ധതിക്ക് (അഗ്നി, പൃഥ്വി, ആകാശ്, ത്രിശൂൽ, നാഗ്) നേതൃത്വം നൽകിയ ഡോ. എ.പി.ജെ. അബ്ദുൾ കലാം 'ഇന്ത്യയുടെ മിസൈൽ മാൻ' എന്നറിയപ്പെടുന്നു. 11-ആമത് രാഷ്ട്രപതി (2002–07)."
       },
       "facts": [
         {

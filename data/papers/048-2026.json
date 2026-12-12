@@ -17,6 +17,7 @@
     "medium": "Malayalam",
     "booklet": "A",
     "answer_key_status": "final",
+    "english_prevails": true,
     "sources": {
       "question_paper": "https://www.keralapsc.gov.in/sites/default/files/2026-05/048-2026-A.pdf",
       "answer_key": "https://www.keralapsc.gov.in/sites/default/files/2026-06/finalkey.pdf",
@@ -1219,7 +1220,7 @@
       "deleted": true,
       "explanation": {
         "en": "PSC deleted this question. Both statements look correct (the 16th Finance Commission, constituted on 31 Dec 2023 under Article 280, is chaired by Arvind Panagariya), so (C) seems right; a likely reason for deletion is the present tense 'is the Chairperson' after the Commission submitted its report (Nov 2025) for 2026-31.",
-        "ml": "PSC ഈ ചോദ്യം ഒഴിവാക്കി. രണ്ടും ശരിയെന്ന് തോന്നുന്നു (ആർട്ടിക്കിൾ 280 പ്രകാരം 2023 ഡിസംബർ 31-ന് രൂപീകരിച്ച 16-ാം ധനകാര്യ കമ്മീഷന്റെ അധ്യക്ഷൻ അരവിന്ദ് പനഗരിയ), അതിനാൽ (C) ശരിയാകും; 2026-31 കാലത്തേക്കുള്ള റിപ്പോർട്ട് (2025 നവംബർ) സമർപ്പിച്ചശേഷം 'ആണ് ചെയർപേഴ്സൺ' എന്ന വർത്തമാനകാല പ്രയോഗമാകാം ഒഴിവാക്കലിന് കാരണം."
+        "ml": "PSC ഈ ചോദ്യം ഒഴിവാക്കി. രണ്ടും ശരിയെന്ന് തോന്നുന്നു (ആർട്ടിക്കിൾ 280 പ്രകാരം 2023 ഡിസംബർ 31-ന് രൂപീകരിച്ച 16-ആം ധനകാര്യ കമ്മീഷന്റെ അധ്യക്ഷൻ അരവിന്ദ് പനഗരിയ), അതിനാൽ (C) ശരിയാകും; 2026-31 കാലത്തേക്കുള്ള റിപ്പോർട്ട് (2025 നവംബർ) സമർപ്പിച്ചശേഷം 'ആണ് ചെയർപേഴ്സൺ' എന്ന വർത്തമാനകാല പ്രയോഗമാകാം ഒഴിവാക്കലിന് കാരണം."
       },
       "facts": [
         {
@@ -1228,7 +1229,7 @@
         },
         {
           "en": "The 15th Finance Commission (2021-26) was chaired by N.K. Singh.",
-          "ml": "15-ാം ധനകാര്യ കമ്മീഷൻ (2021-26) അധ്യക്ഷൻ എൻ.കെ. സിംഗ്."
+          "ml": "15-ആം ധനകാര്യ കമ്മീഷൻ (2021-26) അധ്യക്ഷൻ എൻ.കെ. സിംഗ്."
         }
       ],
       "memory_tip": null,
@@ -2337,7 +2338,7 @@
       "deleted": false,
       "explanation": {
         "en": "For 11 terms the 6th term is the middle term, and the sum = number of terms × middle term = 11 × 12 = 132.",
-        "ml": "11 പദങ്ങളിൽ 6-ാം പദം നടുവിലെ പദമാണ്. തുക = പദങ്ങളുടെ എണ്ണം × നടുവിലെ പദം = 11 × 12 = 132."
+        "ml": "11 പദങ്ങളിൽ 6-ആം പദം നടുവിലെ പദമാണ്. തുക = പദങ്ങളുടെ എണ്ണം × നടുവിലെ പദം = 11 × 12 = 132."
       },
       "facts": [
         {

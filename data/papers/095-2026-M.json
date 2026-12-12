@@ -12,6 +12,7 @@
     "medium": "Malayalam",
     "booklet": "A",
     "answer_key_status": "provisional",
+    "english_prevails": true,
     "sources": {
       "question_paper": "https://www.keralapsc.gov.in/sites/default/files/2026-11/095-2026-M-A_0.pdf",
       "answer_key": "https://www.keralapsc.gov.in/sites/default/files/2026-11/Malayalam%20Answer%20Key_0.pdf"
@@ -845,12 +846,12 @@
       "deleted": false,
       "explanation": {
         "en": "The 42nd Amendment (1976) added 'Socialist', 'Secular' and 'Integrity' (unity and integrity of the Nation) to the Preamble.",
-        "ml": "42-ാം ഭേദഗതി (1976) ആമുഖത്തിൽ 'സോഷ്യലിസ്റ്റ്', 'മതേതരം', 'അഖണ്ഡത' (രാഷ്ട്രത്തിന്റെ ഐക്യവും അഖണ്ഡതയും) എന്നീ വാക്കുകൾ ചേർത്തു."
+        "ml": "42-ആം ഭേദഗതി (1976) ആമുഖത്തിൽ 'സോഷ്യലിസ്റ്റ്', 'മതേതരം', 'അഖണ്ഡത' (രാഷ്ട്രത്തിന്റെ ഐക്യവും അഖണ്ഡതയും) എന്നീ വാക്കുകൾ ചേർത്തു."
       },
       "facts": [
         {
           "en": "The 42nd Amendment is called the 'Mini Constitution'; it also added Fundamental Duties (Part IVA).",
-          "ml": "42-ാം ഭേദഗതിയെ 'മിനി ഭരണഘടന' എന്ന് വിളിക്കുന്നു; മൗലിക കടമകളും (ഭാഗം IVA) ഇതിലൂടെ ചേർത്തു."
+          "ml": "42-ആം ഭേദഗതിയെ 'മിനി ഭരണഘടന' എന്ന് വിളിക്കുന്നു; മൗലിക കടമകളും (ഭാഗം IVA) ഇതിലൂടെ ചേർത്തു."
         },
         {
           "en": "Justice, Liberty, Equality, Fraternity and Republic were in the original 1950 Preamble.",
@@ -938,7 +939,7 @@
         },
         {
           "en": "Article 45: early childhood care and education for children below six (after the 86th Amendment).",
-          "ml": "അനുച്ഛേദം 45: ആറു വയസ്സിൽ താഴെയുള്ള കുട്ടികളുടെ പരിചരണവും വിദ്യാഭ്യാസവും (86-ാം ഭേദഗതിക്കുശേഷം)."
+          "ml": "അനുച്ഛേദം 45: ആറു വയസ്സിൽ താഴെയുള്ള കുട്ടികളുടെ പരിചരണവും വിദ്യാഭ്യാസവും (86-ആം ഭേദഗതിക്കുശേഷം)."
         }
       ],
       "memory_tip": null,
@@ -967,12 +968,12 @@
       "deleted": false,
       "explanation": {
         "en": "The 43rd Amendment (1977) restored the jurisdiction of the Supreme Court and High Courts curtailed by the 42nd Amendment (it omitted Articles 32A, 131A, 226A etc.). The 44th Amendment (1978) undid other 42nd-Amendment changes (emergency safeguards, right to property).",
-        "ml": "42-ാം ഭേദഗതി വെട്ടിക്കുറച്ച സുപ്രീംകോടതിയുടെയും ഹൈക്കോടതികളുടെയും അധികാരങ്ങൾ 43-ാം ഭേദഗതി (1977) പുനഃസ്ഥാപിച്ചു (അനുച്ഛേദം 32A, 131A, 226A തുടങ്ങിയവ ഒഴിവാക്കി). 42-ാം ഭേദഗതിയിലെ മറ്റ് മാറ്റങ്ങൾ (അടിയന്തരാവസ്ഥാ സുരക്ഷകൾ, സ്വത്തവകാശം) തിരുത്തിയത് 44-ാം ഭേദഗതി (1978)."
+        "ml": "42-ആം ഭേദഗതി വെട്ടിക്കുറച്ച സുപ്രീംകോടതിയുടെയും ഹൈക്കോടതികളുടെയും അധികാരങ്ങൾ 43-ആം ഭേദഗതി (1977) പുനഃസ്ഥാപിച്ചു (അനുച്ഛേദം 32A, 131A, 226A തുടങ്ങിയവ ഒഴിവാക്കി). 42-ആം ഭേദഗതിയിലെ മറ്റ് മാറ്റങ്ങൾ (അടിയന്തരാവസ്ഥാ സുരക്ഷകൾ, സ്വത്തവകാശം) തിരുത്തിയത് 44-ആം ഭേദഗതി (1978)."
       },
       "facts": [
         {
           "en": "The 44th Amendment removed the right to property from Fundamental Rights (made it Article 300A) and replaced 'internal disturbance' with 'armed rebellion' for emergency.",
-          "ml": "44-ാം ഭേദഗതി സ്വത്തവകാശം മൗലികാവകാശങ്ങളിൽ നിന്ന് നീക്കി (അനുച്ഛേദം 300A); അടിയന്തരാവസ്ഥയ്ക്ക് 'ആഭ്യന്തര കലാപം' എന്നതിന് പകരം 'സായുധ കലാപം' ചേർത്തു."
+          "ml": "44-ആം ഭേദഗതി സ്വത്തവകാശം മൗലികാവകാശങ്ങളിൽ നിന്ന് നീക്കി (അനുച്ഛേദം 300A); അടിയന്തരാവസ്ഥയ്ക്ക് 'ആഭ്യന്തര കലാപം' എന്നതിന് പകരം 'സായുധ കലാപം' ചേർത്തു."
         }
       ],
       "memory_tip": {
@@ -1004,7 +1005,7 @@
       "deleted": false,
       "explanation": {
         "en": "Article 51A(k), added by the 86th Amendment (2002), makes it a duty of parents/guardians to provide opportunities for education to their child aged 6 to 14.",
-        "ml": "86-ാം ഭേദഗതി (2002) ചേർത്ത അനുച്ഛേദം 51A(k): 6 മുതൽ 14 വയസ്സുവരെയുള്ള കുട്ടികൾക്ക് വിദ്യാഭ്യാസ അവസരം ഒരുക്കേണ്ടത് മാതാപിതാക്കളുടെ/രക്ഷിതാക്കളുടെ കടമയാണ്."
+        "ml": "86-ആം ഭേദഗതി (2002) ചേർത്ത അനുച്ഛേദം 51A(k): 6 മുതൽ 14 വയസ്സുവരെയുള്ള കുട്ടികൾക്ക് വിദ്യാഭ്യാസ അവസരം ഒരുക്കേണ്ടത് മാതാപിതാക്കളുടെ/രക്ഷിതാക്കളുടെ കടമയാണ്."
       },
       "facts": [
         {
@@ -1022,7 +1023,7 @@
       ],
       "memory_tip": {
         "en": "(k) = Kids' education; it is the 11th and last duty.",
-        "ml": "(k) = കുട്ടികളുടെ വിദ്യാഭ്യാസം; 11-ാമത്തെയും അവസാനത്തെയും കടമ."
+        "ml": "(k) = കുട്ടികളുടെ വിദ്യാഭ്യാസം; 11-ആമത്തെയും അവസാനത്തെയും കടമ."
       },
       "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
       "review_status": "unreviewed"
@@ -1062,7 +1063,7 @@
         },
         {
           "en": "The NJAC (99th Amendment, 2014) was struck down in 2015 (Fourth Judges Case).",
-          "ml": "NJAC (99-ാം ഭേദഗതി, 2014) 2015-ൽ സുപ്രീംകോടതി റദ്ദാക്കി (ഫോർത്ത് ജഡ്ജസ് കേസ്)."
+          "ml": "NJAC (99-ആം ഭേദഗതി, 2014) 2015-ൽ സുപ്രീംകോടതി റദ്ദാക്കി (ഫോർത്ത് ജഡ്ജസ് കേസ്)."
         }
       ],
       "memory_tip": null,
@@ -1345,7 +1346,7 @@
       "deleted": false,
       "explanation": {
         "en": "Kerala State Human Rights Commission – 11 Dec 1998; NHRC – 12 Oct 1993; (non-statutory) Commission for SCs and STs – 21 July 1978; National Commission for Scheduled Tribes – 2004 (after the 89th Amendment split the SC/ST commission); Kerala Women's Commission – 14 March 1996.",
-        "ml": "കേരള സംസ്ഥാന മനുഷ്യാവകാശ കമ്മീഷൻ – 1998 ഡിസം. 11; NHRC – 1993 ഒക്ടോ. 12; പട്ടികജാതി-പട്ടികവർഗ്ഗ കമ്മീഷൻ (നിയമപരമല്ലാത്തത്) – 1978 ജൂലൈ 21; ദേശീയ പട്ടികവർഗ്ഗ കമ്മീഷൻ – 2004 (89-ാം ഭേദഗതി SC/ST കമ്മീഷനെ വിഭജിച്ചശേഷം); കേരള വനിതാ കമ്മീഷൻ – 1996 മാർച്ച് 14."
+        "ml": "കേരള സംസ്ഥാന മനുഷ്യാവകാശ കമ്മീഷൻ – 1998 ഡിസം. 11; NHRC – 1993 ഒക്ടോ. 12; പട്ടികജാതി-പട്ടികവർഗ്ഗ കമ്മീഷൻ (നിയമപരമല്ലാത്തത്) – 1978 ജൂലൈ 21; ദേശീയ പട്ടികവർഗ്ഗ കമ്മീഷൻ – 2004 (89-ആം ഭേദഗതി SC/ST കമ്മീഷനെ വിഭജിച്ചശേഷം); കേരള വനിതാ കമ്മീഷൻ – 1996 മാർച്ച് 14."
       },
       "facts": [
         {
@@ -1399,7 +1400,7 @@
       "deleted": false,
       "explanation": {
         "en": "(1) and (2) are NOT correct: Part XIV-A (Tribunals) was inserted by the 42nd Amendment (1976), not the 44th; and the article on administrative tribunals is Article 323-A, not 324-A (Art. 324 is about the Election Commission). (3) is correct. (4) is correct: Section 19 of the NGT Act, 2010 frees the tribunal from the CPC and binds it to natural justice.",
-        "ml": "(1), (2) ശരിയല്ല: ട്രൈബ്യൂണലുകളെ സംബന്ധിക്കുന്ന Part XIV-A ചേർത്തത് 42-ാം ഭേദഗതിയാണ് (1976), 44-ാം അല്ല; അഡ്മിനിസ്ട്രേറ്റീവ് ട്രൈബ്യൂണലുകളെക്കുറിച്ചുള്ളത് അനുച്ഛേദം 323-A ആണ്, 324-A അല്ല (അനു. 324 തിരഞ്ഞെടുപ്പ് കമ്മീഷൻ). (3) ശരി. (4) ശരി: NGT നിയമം 2010-ലെ സെക്ഷൻ 19 പ്രകാരം ട്രൈബ്യൂണൽ CPC-ക്ക് ബാധ്യസ്ഥമല്ല, സ്വാഭാവിക നീതി പാലിക്കണം."
+        "ml": "(1), (2) ശരിയല്ല: ട്രൈബ്യൂണലുകളെ സംബന്ധിക്കുന്ന Part XIV-A ചേർത്തത് 42-ആം ഭേദഗതിയാണ് (1976), 44-ആം അല്ല; അഡ്മിനിസ്ട്രേറ്റീവ് ട്രൈബ്യൂണലുകളെക്കുറിച്ചുള്ളത് അനുച്ഛേദം 323-A ആണ്, 324-A അല്ല (അനു. 324 തിരഞ്ഞെടുപ്പ് കമ്മീഷൻ). (3) ശരി. (4) ശരി: NGT നിയമം 2010-ലെ സെക്ഷൻ 19 പ്രകാരം ട്രൈബ്യൂണൽ CPC-ക്ക് ബാധ്യസ്ഥമല്ല, സ്വാഭാവിക നീതി പാലിക്കണം."
       },
       "facts": [
         {
@@ -1413,7 +1414,7 @@
       ],
       "memory_tip": {
         "en": "Tribunals: 42nd Amendment, Articles 323-A and 323-B.",
-        "ml": "ട്രൈബ്യൂണലുകൾ: 42-ാം ഭേദഗതി, അനു. 323-A, 323-B."
+        "ml": "ട്രൈബ്യൂണലുകൾ: 42-ആം ഭേദഗതി, അനു. 323-A, 323-B."
       },
       "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
       "review_status": "unreviewed"
@@ -2620,7 +2621,7 @@
         },
         {
           "en": "Today 'Prisons' is Entry 4 of the State List (Seventh Schedule).",
-          "ml": "ഇന്ന് 'ജയിലുകൾ' സംസ്ഥാന ലിസ്റ്റിലെ 4-ാം ഇനമാണ് (ഏഴാം പട്ടിക)."
+          "ml": "ഇന്ന് 'ജയിലുകൾ' സംസ്ഥാന ലിസ്റ്റിലെ 4-ആം ഇനമാണ് (ഏഴാം പട്ടിക)."
         },
         {
           "en": "The Cellular Jail at Port Blair was declared a National Memorial in 1979.",
@@ -3365,12 +3366,12 @@
       "deleted": false,
       "explanation": {
         "en": "Section 43A (compensation by a body corporate that fails to protect sensitive personal data) was inserted by the IT (Amendment) Act (Act 10 of 2009), in force from 27 October 2009. (The amending Act is usually cited as the IT (Amendment) Act, 2008.)",
-        "ml": "സെൻസിറ്റീവ് വ്യക്തിഗത ഡാറ്റ സംരക്ഷിക്കുന്നതിൽ വീഴ്ച വരുത്തുന്ന സ്ഥാപനം നഷ്ടപരിഹാരം നൽകണമെന്ന വകുപ്പ് 43A, ഐ.ടി. (ഭേദഗതി) നിയമം (2009-ലെ 10-ാം നിയമം) വഴി ചേർത്തു; 2009 ഒക്ടോബർ 27 മുതൽ പ്രാബല്യം. (ഭേദഗതി നിയമം സാധാരണയായി ഐ.ടി. (ഭേദഗതി) നിയമം, 2008 എന്നാണ് അറിയപ്പെടുന്നത്.)"
+        "ml": "സെൻസിറ്റീവ് വ്യക്തിഗത ഡാറ്റ സംരക്ഷിക്കുന്നതിൽ വീഴ്ച വരുത്തുന്ന സ്ഥാപനം നഷ്ടപരിഹാരം നൽകണമെന്ന വകുപ്പ് 43A, ഐ.ടി. (ഭേദഗതി) നിയമം (2009-ലെ 10-ആം നിയമം) വഴി ചേർത്തു; 2009 ഒക്ടോബർ 27 മുതൽ പ്രാബല്യം. (ഭേദഗതി നിയമം സാധാരണയായി ഐ.ടി. (ഭേദഗതി) നിയമം, 2008 എന്നാണ് അറിയപ്പെടുന്നത്.)"
       },
       "facts": [
         {
           "en": "The original IT Act, 2000 is Act 21 of 2000 and came into force on 17 October 2000.",
-          "ml": "യഥാർത്ഥ ഐ.ടി. നിയമം 2000-ലെ 21-ാം നിയമമാണ്; 2000 ഒക്ടോബർ 17-ന് പ്രാബല്യത്തിൽ വന്നു."
+          "ml": "യഥാർത്ഥ ഐ.ടി. നിയമം 2000-ലെ 21-ആം നിയമമാണ്; 2000 ഒക്ടോബർ 17-ന് പ്രാബല്യത്തിൽ വന്നു."
         },
         {
           "en": "Section 43A was later omitted by the Digital Personal Data Protection Act, 2023.",

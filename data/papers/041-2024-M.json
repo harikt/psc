@@ -8,6 +8,7 @@
     "medium": "Malayalam",
     "booklet": "A",
     "answer_key_status": "final",
+    "english_prevails": true,
     "sources": {
       "question_paper": "https://www.keralapsc.gov.in/sites/default/files/2024-04/41-24M%20%28A%29.pdf",
       "answer_key": "https://www.keralapsc.gov.in/sites/default/files/2024-05/041_2024m_slxs.pdf"
@@ -300,18 +301,18 @@
       },
       "version_diff": {
         "en": "Statement (i): the English says the exhibition 'marked' the 150th episode; the Malayalam says the exhibition 'was' the 150th episode.",
-        "ml": "പ്രസ്താവന (i): പ്രദർശനം 150-ാം എപ്പിസോഡിനെ അടയാളപ്പെടുത്തി (marked) എന്ന് ഇംഗ്ലീഷിൽ; പ്രദർശനം തന്നെ 150-ാം എപ്പിസോഡായിരുന്നു എന്ന് മലയാളത്തിൽ."
+        "ml": "പ്രസ്താവന (i): പ്രദർശനം 150-ആം എപ്പിസോഡിനെ അടയാളപ്പെടുത്തി (marked) എന്ന് ഇംഗ്ലീഷിൽ; പ്രദർശനം തന്നെ 150-ആം എപ്പിസോഡായിരുന്നു എന്ന് മലയാളത്തിൽ."
       },
       "answer": "A",
       "deleted": false,
       "explanation": {
         "en": "Statement (i) is wrong: the exhibition marked the 100th episode of Mann Ki Baat, not the 150th. By the key, (iv) is also wrong. PIB said the show had works by twelve artists, but the exact number of themes could not be confirmed.",
-        "ml": "പ്രസ്താവന (i) തെറ്റ്: 150-ാം എപ്പിസോഡല്ല, മൻ കി ബാത്തിന്റെ 100-ാം എപ്പിസോഡിനോടനുബന്ധിച്ചായിരുന്നു പ്രദർശനം. ഉത്തരസൂചിക പ്രകാരം (iv)-ഉം തെറ്റാണ്. പന്ത്രണ്ട് കലാകാരന്മാരുടെ സൃഷ്ടികളുണ്ടായിരുന്നു എന്നാണ് PIB പറഞ്ഞത്; തീമുകളുടെ കൃത്യമായ എണ്ണം സ്ഥിരീകരിക്കാനായില്ല."
+        "ml": "പ്രസ്താവന (i) തെറ്റ്: 150-ആം എപ്പിസോഡല്ല, മൻ കി ബാത്തിന്റെ 100-ആം എപ്പിസോഡിനോടനുബന്ധിച്ചായിരുന്നു പ്രദർശനം. ഉത്തരസൂചിക പ്രകാരം (iv)-ഉം തെറ്റാണ്. പന്ത്രണ്ട് കലാകാരന്മാരുടെ സൃഷ്ടികളുണ്ടായിരുന്നു എന്നാണ് PIB പറഞ്ഞത്; തീമുകളുടെ കൃത്യമായ എണ്ണം സ്ഥിരീകരിക്കാനായില്ല."
       },
       "facts": [
         {
           "en": "The 100th episode of Mann Ki Baat was broadcast on 30 April 2023. The programme began on 3 October 2014.",
-          "ml": "മൻ കി ബാത്തിന്റെ 100-ാം എപ്പിസോഡ് 2023 ഏപ്രിൽ 30-ന് പ്രക്ഷേപണം ചെയ്തു. പരിപാടി തുടങ്ങിയത് 2014 ഒക്ടോബർ 3-നാണ്."
+          "ml": "മൻ കി ബാത്തിന്റെ 100-ആം എപ്പിസോഡ് 2023 ഏപ്രിൽ 30-ന് പ്രക്ഷേപണം ചെയ്തു. പരിപാടി തുടങ്ങിയത് 2014 ഒക്ടോബർ 3-നാണ്."
         },
         {
           "en": "The exhibition was curated by Alka Pande. Its themes included Swachhata, water conservation, agriculture, space and Nari Shakti.",
@@ -727,7 +728,7 @@
       "facts": [
         {
           "en": "GST came into force on 1 July 2017 through the 101st Constitutional Amendment.",
-          "ml": "101-ാം ഭരണഘടനാ ഭേദഗതിയിലൂടെ GST 2017 ജൂലൈ 1-ന് നിലവിൽ വന്നു."
+          "ml": "101-ആം ഭരണഘടനാ ഭേദഗതിയിലൂടെ GST 2017 ജൂലൈ 1-ന് നിലവിൽ വന്നു."
         },
         {
           "en": "GSTIN, the GST registration number, has 15 characters.",
@@ -905,7 +906,7 @@
         },
         {
           "en": "The 44th Amendment (1978) removed the right to property from Fundamental Rights. It is now a legal right under Article 300A.",
-          "ml": "44-ാം ഭേദഗതി (1978) സ്വത്തവകാശത്തെ മൗലികാവകാശങ്ങളിൽ നിന്ന് നീക്കി. ഇപ്പോൾ അനുച്ഛേദം 300A പ്രകാരമുള്ള നിയമപരമായ അവകാശമാണ്."
+          "ml": "44-ആം ഭേദഗതി (1978) സ്വത്തവകാശത്തെ മൗലികാവകാശങ്ങളിൽ നിന്ന് നീക്കി. ഇപ്പോൾ അനുച്ഛേദം 300A പ്രകാരമുള്ള നിയമപരമായ അവകാശമാണ്."
         }
       ],
       "memory_tip": {
@@ -954,7 +955,7 @@
       "facts": [
         {
           "en": "The voting age was lowered from 21 to 18 by the 61st Amendment (1988).",
-          "ml": "61-ാം ഭേദഗതി (1988) വോട്ടവകാശ പ്രായം 21-ൽ നിന്ന് 18 ആയി കുറച്ചു."
+          "ml": "61-ആം ഭേദഗതി (1988) വോട്ടവകാശ പ്രായം 21-ൽ നിന്ന് 18 ആയി കുറച്ചു."
         },
         {
           "en": "Article 352 is National Emergency and Article 360 is Financial Emergency.",
@@ -1003,24 +1004,24 @@
       "deleted": false,
       "explanation": {
         "en": "The Anti-defection Law (Tenth Schedule) was added by the 52nd Amendment (1985), so pair (4) is taken as wrong. Doubt: the 91st Amendment (2003) also changed this law by removing the protection for a one-third split, so some may count (4) as correct.",
-        "ml": "കൂറുമാറ്റ വിരുദ്ധ നിയമം (പത്താം പട്ടിക) ചേർത്തത് 52-ാം ഭേദഗതിയാണ് (1985); അതിനാൽ ജോഡി (4) തെറ്റായി കണക്കാക്കുന്നു. സംശയം: മൂന്നിലൊന്ന് പിളർപ്പിനുള്ള സംരക്ഷണം നീക്കി 91-ാം ഭേദഗതിയും (2003) ഈ നിയമത്തിൽ മാറ്റം വരുത്തി; അതിനാൽ (4) ശരിയാണെന്നും വാദിക്കാം."
+        "ml": "കൂറുമാറ്റ വിരുദ്ധ നിയമം (പത്താം പട്ടിക) ചേർത്തത് 52-ആം ഭേദഗതിയാണ് (1985); അതിനാൽ ജോഡി (4) തെറ്റായി കണക്കാക്കുന്നു. സംശയം: മൂന്നിലൊന്ന് പിളർപ്പിനുള്ള സംരക്ഷണം നീക്കി 91-ആം ഭേദഗതിയും (2003) ഈ നിയമത്തിൽ മാറ്റം വരുത്തി; അതിനാൽ (4) ശരിയാണെന്നും വാദിക്കാം."
       },
       "facts": [
         {
           "en": "44th Amendment (1978): right to property stopped being a Fundamental Right.",
-          "ml": "44-ാം ഭേദഗതി (1978): സ്വത്തവകാശം മൗലികാവകാശമല്ലാതായി."
+          "ml": "44-ആം ഭേദഗതി (1978): സ്വത്തവകാശം മൗലികാവകാശമല്ലാതായി."
         },
         {
           "en": "86th Amendment (2002): added Article 21A, free and compulsory education for ages 6 to 14.",
-          "ml": "86-ാം ഭേദഗതി (2002): 6–14 വയസ്സുകാർക്ക് സൗജന്യ നിർബന്ധിത വിദ്യാഭ്യാസം നൽകുന്ന അനുച്ഛേദം 21A ചേർത്തു."
+          "ml": "86-ആം ഭേദഗതി (2002): 6–14 വയസ്സുകാർക്ക് സൗജന്യ നിർബന്ധിത വിദ്യാഭ്യാസം നൽകുന്ന അനുച്ഛേദം 21A ചേർത്തു."
         },
         {
           "en": "42nd Amendment (1976): added Socialist, Secular and Integrity to the Preamble, and the Fundamental Duties.",
-          "ml": "42-ാം ഭേദഗതി (1976): ആമുഖത്തിൽ സോഷ്യലിസ്റ്റ്, സെക്കുലർ, ഇന്റഗ്രിറ്റി എന്നിവയും മൗലിക കർത്തവ്യങ്ങളും ചേർത്തു."
+          "ml": "42-ആം ഭേദഗതി (1976): ആമുഖത്തിൽ സോഷ്യലിസ്റ്റ്, സെക്കുലർ, ഇന്റഗ്രിറ്റി എന്നിവയും മൗലിക കർത്തവ്യങ്ങളും ചേർത്തു."
         },
         {
           "en": "91st Amendment (2003): limited the size of the Council of Ministers to 15% of the strength of the House.",
-          "ml": "91-ാം ഭേദഗതി (2003): മന്ത്രിസഭയുടെ വലുപ്പം സഭയുടെ അംഗബലത്തിന്റെ 15% ആയി പരിമിതപ്പെടുത്തി."
+          "ml": "91-ആം ഭേദഗതി (2003): മന്ത്രിസഭയുടെ വലുപ്പം സഭയുടെ അംഗബലത്തിന്റെ 15% ആയി പരിമിതപ്പെടുത്തി."
         }
       ],
       "memory_tip": null,
@@ -1053,20 +1054,20 @@
       "deleted": false,
       "explanation": {
         "en": "The 106th Amendment Act, 2023 (Nari Shakti Vandan Adhiniyam) reserves one-third of the seats for women in these three houses.",
-        "ml": "106-ാം ഭേദഗതി നിയമം, 2023 (നാരീ ശക്തി വന്ദൻ അധിനിയം) ഈ മൂന്ന് സഭകളിലും മൂന്നിലൊന്ന് സീറ്റ് സ്ത്രീകൾക്ക് സംവരണം ചെയ്യുന്നു."
+        "ml": "106-ആം ഭേദഗതി നിയമം, 2023 (നാരീ ശക്തി വന്ദൻ അധിനിയം) ഈ മൂന്ന് സഭകളിലും മൂന്നിലൊന്ന് സീറ്റ് സ്ത്രീകൾക്ക് സംവരണം ചെയ്യുന്നു."
       },
       "facts": [
         {
           "en": "It was introduced as the 128th Amendment Bill, the first bill passed in the new Parliament building. The reservation starts only after a census and delimitation.",
-          "ml": "128-ാം ഭേദഗതി ബില്ലായാണ് അവതരിപ്പിച്ചത്; പുതിയ പാർലമെന്റ് മന്ദിരത്തിൽ പാസായ ആദ്യ ബിൽ. സെൻസസും മണ്ഡല പുനർനിർണയവും കഴിഞ്ഞേ സംവരണം നടപ്പാകൂ."
+          "ml": "128-ആം ഭേദഗതി ബില്ലായാണ് അവതരിപ്പിച്ചത്; പുതിയ പാർലമെന്റ് മന്ദിരത്തിൽ പാസായ ആദ്യ ബിൽ. സെൻസസും മണ്ഡല പുനർനിർണയവും കഴിഞ്ഞേ സംവരണം നടപ്പാകൂ."
         },
         {
           "en": "104th: extended SC/ST seat reservation by ten years up to 2030 and ended the nomination of Anglo-Indians.",
-          "ml": "104-ാം ഭേദഗതി: SC/ST സീറ്റ് സംവരണം 2030 വരെ പത്ത് വർഷം കൂടി നീട്ടി; ആംഗ്ലോ-ഇന്ത്യൻ നാമനിർദ്ദേശം നിർത്തി."
+          "ml": "104-ആം ഭേദഗതി: SC/ST സീറ്റ് സംവരണം 2030 വരെ പത്ത് വർഷം കൂടി നീട്ടി; ആംഗ്ലോ-ഇന്ത്യൻ നാമനിർദ്ദേശം നിർത്തി."
         },
         {
           "en": "101st: GST. 103rd: 10% reservation for economically weaker sections (EWS).",
-          "ml": "101-ാം ഭേദഗതി: GST. 103-ാം ഭേദഗതി: സാമ്പത്തികമായി പിന്നാക്കം നിൽക്കുന്നവർക്ക് (EWS) 10% സംവരണം."
+          "ml": "101-ആം ഭേദഗതി: GST. 103-ആം ഭേദഗതി: സാമ്പത്തികമായി പിന്നാക്കം നിൽക്കുന്നവർക്ക് (EWS) 10% സംവരണം."
         }
       ],
       "memory_tip": null,
@@ -1457,16 +1458,16 @@
       "deleted": false,
       "explanation": {
         "en": "11th Schedule – panchayat functions (b), 12th Schedule – municipality functions (a), Article 243A – Grama Sabha (d), Article 243K – State Election Commission (c).",
-        "ml": "11-ാം പട്ടിക – പഞ്ചായത്തുകളുടെ ചുമതലകൾ (b), 12-ാം പട്ടിക – നഗരസഭകളുടെ ചുമതലകൾ (a), 243A – ഗ്രാമസഭ (d), 243K – സംസ്ഥാന തിരഞ്ഞെടുപ്പ് കമ്മീഷൻ (c)."
+        "ml": "11-ആം പട്ടിക – പഞ്ചായത്തുകളുടെ ചുമതലകൾ (b), 12-ആം പട്ടിക – നഗരസഭകളുടെ ചുമതലകൾ (a), 243A – ഗ്രാമസഭ (d), 243K – സംസ്ഥാന തിരഞ്ഞെടുപ്പ് കമ്മീഷൻ (c)."
       },
       "facts": [
         {
           "en": "The 11th Schedule has 29 subjects and was added by the 73rd Amendment (1992).",
-          "ml": "11-ാം പട്ടികയിൽ 29 വിഷയങ്ങൾ; 73-ാം ഭേദഗതി (1992) ചേർത്തു."
+          "ml": "11-ആം പട്ടികയിൽ 29 വിഷയങ്ങൾ; 73-ആം ഭേദഗതി (1992) ചേർത്തു."
         },
         {
           "en": "The 12th Schedule has 18 subjects and was added by the 74th Amendment (1992).",
-          "ml": "12-ാം പട്ടികയിൽ 18 വിഷയങ്ങൾ; 74-ാം ഭേദഗതി (1992) ചേർത്തു."
+          "ml": "12-ആം പട്ടികയിൽ 18 വിഷയങ്ങൾ; 74-ആം ഭേദഗതി (1992) ചേർത്തു."
         },
         {
           "en": "Article 243I provides for the State Finance Commission.",
@@ -2873,7 +2874,7 @@
         },
         {
           "en": "Navtej Singh Johar v. Union of India (2018) decriminalised consensual same-sex relations by reading down Section 377 IPC.",
-          "ml": "നവ്തേജ് സിംഗ് ജോഹർ കേസിൽ (2018) ഐ.പി.സി. 377-ാം വകുപ്പ് പരിമിതപ്പെടുത്തി, ഉഭയസമ്മതപ്രകാരമുള്ള സ്വവർഗബന്ധം കുറ്റകരമല്ലാതാക്കി."
+          "ml": "നവ്തേജ് സിംഗ് ജോഹർ കേസിൽ (2018) ഐ.പി.സി. 377-ആം വകുപ്പ് പരിമിതപ്പെടുത്തി, ഉഭയസമ്മതപ്രകാരമുള്ള സ്വവർഗബന്ധം കുറ്റകരമല്ലാതാക്കി."
         },
         {
           "en": "Sharat Babu Digumarti (2016) held that obscene electronic content is to be dealt with under the IT Act, not Section 292 IPC.",
@@ -3338,20 +3339,20 @@
       "deleted": false,
       "explanation": {
         "en": "The 105th Amendment (2021) restored the power of States and Union Territories to prepare and maintain their own lists of socially and educationally backward classes (SEBC/OBC).",
-        "ml": "സാമൂഹികമായും വിദ്യാഭ്യാസപരമായും പിന്നാക്കം നിൽക്കുന്ന വിഭാഗങ്ങളുടെ (SEBC/OBC) സ്വന്തം പട്ടിക തയ്യാറാക്കാനുള്ള സംസ്ഥാനങ്ങളുടെയും കേന്ദ്രഭരണ പ്രദേശങ്ങളുടെയും അധികാരം 105-ാം ഭേദഗതി (2021) പുനഃസ്ഥാപിച്ചു."
+        "ml": "സാമൂഹികമായും വിദ്യാഭ്യാസപരമായും പിന്നാക്കം നിൽക്കുന്ന വിഭാഗങ്ങളുടെ (SEBC/OBC) സ്വന്തം പട്ടിക തയ്യാറാക്കാനുള്ള സംസ്ഥാനങ്ങളുടെയും കേന്ദ്രഭരണ പ്രദേശങ്ങളുടെയും അധികാരം 105-ആം ഭേദഗതി (2021) പുനഃസ്ഥാപിച്ചു."
       },
       "facts": [
         {
           "en": "Option A describes the 102nd Amendment (2018), which gave the National Commission for Backward Classes constitutional status (Article 338B).",
-          "ml": "ഓപ്ഷൻ A: 102-ാം ഭേദഗതി (2018). ദേശീയ പിന്നാക്ക വിഭാഗ കമ്മീഷന് ഭരണഘടനാ പദവി നൽകി (അനുച്ഛേദം 338B)."
+          "ml": "ഓപ്ഷൻ A: 102-ആം ഭേദഗതി (2018). ദേശീയ പിന്നാക്ക വിഭാഗ കമ്മീഷന് ഭരണഘടനാ പദവി നൽകി (അനുച്ഛേദം 338B)."
         },
         {
           "en": "Option C describes the 104th Amendment, in force from January 2020.",
-          "ml": "ഓപ്ഷൻ C: 2020 ജനുവരിയിൽ നിലവിൽ വന്ന 104-ാം ഭേദഗതി."
+          "ml": "ഓപ്ഷൻ C: 2020 ജനുവരിയിൽ നിലവിൽ വന്ന 104-ആം ഭേദഗതി."
         },
         {
           "en": "Option D describes the 103rd Amendment (2019), which added Articles 15(6) and 16(6) for EWS reservation.",
-          "ml": "ഓപ്ഷൻ D: 103-ാം ഭേദഗതി (2019). EWS സംവരണത്തിനായി അനുച്ഛേദം 15(6), 16(6) ചേർത്തു."
+          "ml": "ഓപ്ഷൻ D: 103-ആം ഭേദഗതി (2019). EWS സംവരണത്തിനായി അനുച്ഛേദം 15(6), 16(6) ചേർത്തു."
         }
       ],
       "memory_tip": {

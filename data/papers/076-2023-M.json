@@ -8,6 +8,7 @@
     "medium": "Malayalam",
     "booklet": "A",
     "answer_key_status": "final",
+    "english_prevails": true,
     "sources": {
       "question_paper": "https://www.keralapsc.gov.in/sites/default/files/2023-06/qp__assistant_dlme__malayalam.pdf",
       "answer_key": "https://www.keralapsc.gov.in/sites/default/files/2023-08/076_2023_mslsx.pdf"
@@ -763,7 +764,7 @@
         },
         {
           "en": "GST came into force on 1 July 2017 through the 101st Constitutional Amendment.",
-          "ml": "101-ാം ഭരണഘടനാ ഭേദഗതിയിലൂടെ GST നിലവിൽ വന്നത് 2017 ജൂലൈ 1-നാണ്."
+          "ml": "101-ആം ഭരണഘടനാ ഭേദഗതിയിലൂടെ GST നിലവിൽ വന്നത് 2017 ജൂലൈ 1-നാണ്."
         }
       ],
       "memory_tip": null,
@@ -1077,16 +1078,16 @@
       "deleted": false,
       "explanation": {
         "en": "(i) and (ii) are correct. The 44th Amendment (1978) moved the right to property from the fundamental rights to Article 300A and replaced 'internal disturbance' with 'armed rebellion' in Article 352. (iii) is wrong: it was enacted by the Janata government in 1978, after the Emergency ended in March 1977.",
-        "ml": "(i), (ii) ശരി. 44-ാം ഭേദഗതി (1978) സ്വത്തവകാശത്തെ മൗലികാവകാശങ്ങളിൽ നിന്ന് മാറ്റി അനുഛേദം 300A-യിലാക്കി; അനുഛേദം 352-ൽ 'ആഭ്യന്തര കലഹം' എന്നതിനു പകരം 'സായുധ കലാപം' എന്നാക്കി. (iii) തെറ്റ്: 1977 മാർച്ചിൽ അടിയന്തരാവസ്ഥ അവസാനിച്ച ശേഷം 1978-ൽ ജനതാ സർക്കാരാണ് ഇത് പാസാക്കിയത്."
+        "ml": "(i), (ii) ശരി. 44-ആം ഭേദഗതി (1978) സ്വത്തവകാശത്തെ മൗലികാവകാശങ്ങളിൽ നിന്ന് മാറ്റി അനുഛേദം 300A-യിലാക്കി; അനുഛേദം 352-ൽ 'ആഭ്യന്തര കലഹം' എന്നതിനു പകരം 'സായുധ കലാപം' എന്നാക്കി. (iii) തെറ്റ്: 1977 മാർച്ചിൽ അടിയന്തരാവസ്ഥ അവസാനിച്ച ശേഷം 1978-ൽ ജനതാ സർക്കാരാണ് ഇത് പാസാക്കിയത്."
       },
       "facts": [
         {
           "en": "The amendment enacted during the Emergency was the 42nd (1976), called the 'Mini Constitution'.",
-          "ml": "അടിയന്തരാവസ്ഥക്കാലത്ത് പാസാക്കിയത് 42-ാം ഭേദഗതിയാണ് (1976); ഇത് 'മിനി ഭരണഘടന' എന്നറിയപ്പെടുന്നു."
+          "ml": "അടിയന്തരാവസ്ഥക്കാലത്ത് പാസാക്കിയത് 42-ആം ഭേദഗതിയാണ് (1976); ഇത് 'മിനി ഭരണഘടന' എന്നറിയപ്പെടുന്നു."
         },
         {
           "en": "After the 44th Amendment, Articles 20 and 21 cannot be suspended even during an Emergency.",
-          "ml": "44-ാം ഭേദഗതിക്കു ശേഷം അടിയന്തരാവസ്ഥയിൽപ്പോലും അനുഛേദം 20, 21 റദ്ദാക്കാനാവില്ല."
+          "ml": "44-ആം ഭേദഗതിക്കു ശേഷം അടിയന്തരാവസ്ഥയിൽപ്പോലും അനുഛേദം 20, 21 റദ്ദാക്കാനാവില്ല."
         },
         {
           "en": "It restored the term of the Lok Sabha and the State Assemblies to 5 years from 6.",
@@ -1133,16 +1134,16 @@
       "deleted": false,
       "explanation": {
         "en": "PSC's key takes all three as correct. The 86th Amendment (2002) added Article 21A, and the RTE Act 2009 is the law that gives effect to it. Education is in the Concurrent List. The same amendment added Article 51A(k), the duty of a parent or guardian to provide opportunities for education to a child aged 6 to 14.",
-        "ml": "PSC ഉത്തരസൂചിക മൂന്നും ശരിയായി എടുക്കുന്നു. 86-ാം ഭേദഗതി (2002) അനുഛേദം 21A ചേർത്തു; അത് നടപ്പാക്കാനുള്ള നിയമമാണ് RTE ആക്ട് 2009. വിദ്യാഭ്യാസം കൺകറന്റ് ലിസ്റ്റിലാണ്. 6 മുതൽ 14 വയസ്സുവരെയുള്ള കുട്ടിക്ക് വിദ്യാഭ്യാസത്തിന് അവസരം നൽകേണ്ടത് രക്ഷിതാവിന്റെ കടമയാക്കുന്ന അനുഛേദം 51A(k) ചേർത്തതും ഇതേ ഭേദഗതിയാണ്."
+        "ml": "PSC ഉത്തരസൂചിക മൂന്നും ശരിയായി എടുക്കുന്നു. 86-ആം ഭേദഗതി (2002) അനുഛേദം 21A ചേർത്തു; അത് നടപ്പാക്കാനുള്ള നിയമമാണ് RTE ആക്ട് 2009. വിദ്യാഭ്യാസം കൺകറന്റ് ലിസ്റ്റിലാണ്. 6 മുതൽ 14 വയസ്സുവരെയുള്ള കുട്ടിക്ക് വിദ്യാഭ്യാസത്തിന് അവസരം നൽകേണ്ടത് രക്ഷിതാവിന്റെ കടമയാക്കുന്ന അനുഛേദം 51A(k) ചേർത്തതും ഇതേ ഭേദഗതിയാണ്."
       },
       "facts": [
         {
           "en": "Education was moved from the State List to the Concurrent List by the 42nd Amendment (1976), not the 86th.",
-          "ml": "വിദ്യാഭ്യാസത്തെ സംസ്ഥാന ലിസ്റ്റിൽ നിന്ന് കൺകറന്റ് ലിസ്റ്റിലേക്ക് മാറ്റിയത് 86-ാം ഭേദഗതിയല്ല, 42-ാം ഭേദഗതിയാണ് (1976)."
+          "ml": "വിദ്യാഭ്യാസത്തെ സംസ്ഥാന ലിസ്റ്റിൽ നിന്ന് കൺകറന്റ് ലിസ്റ്റിലേക്ക് മാറ്റിയത് 86-ആം ഭേദഗതിയല്ല, 42-ആം ഭേദഗതിയാണ് (1976)."
         },
         {
           "en": "The 86th Amendment changed Article 45 to cover early childhood care and education for children below 6 years.",
-          "ml": "86-ാം ഭേദഗതി അനുഛേദം 45 മാറ്റി 6 വയസ്സിൽ താഴെയുള്ള കുട്ടികളുടെ പരിചരണവും വിദ്യാഭ്യാസവും ഉൾപ്പെടുത്തി."
+          "ml": "86-ആം ഭേദഗതി അനുഛേദം 45 മാറ്റി 6 വയസ്സിൽ താഴെയുള്ള കുട്ടികളുടെ പരിചരണവും വിദ്യാഭ്യാസവും ഉൾപ്പെടുത്തി."
         },
         {
           "en": "The RTE Act came into force on 1 April 2010.",
@@ -1150,7 +1151,7 @@
         },
         {
           "en": "Article 51A(k) is the 11th Fundamental Duty.",
-          "ml": "11-ാമത്തെ മൗലിക കടമയാണ് അനുഛേദം 51A(k)."
+          "ml": "11-ആമത്തെ മൗലിക കടമയാണ് അനുഛേദം 51A(k)."
         }
       ],
       "memory_tip": null,
@@ -2598,7 +2599,7 @@
       "facts": [
         {
           "en": "Kunchan Nambiar founded Thullal in the 18th century.",
-          "ml": "18-ാം നൂറ്റാണ്ടിൽ കുഞ്ചൻ നമ്പ്യാരാണ് തുള്ളൽ പ്രസ്ഥാനത്തിന് തുടക്കമിട്ടത്."
+          "ml": "18-ആം നൂറ്റാണ്ടിൽ കുഞ്ചൻ നമ്പ്യാരാണ് തുള്ളൽ പ്രസ്ഥാനത്തിന് തുടക്കമിട്ടത്."
         },
         {
           "en": "The three forms are Ottan Thullal, Seethankan Thullal and Parayan Thullal.",
@@ -3399,7 +3400,7 @@
         },
         {
           "en": "N. V. Ramana was the 48th Chief Justice of India and U. U. Lalit the 49th.",
-          "ml": "എൻ.വി. രമണ ഇന്ത്യയുടെ 48-ാമത്തെയും യു.യു. ലളിത് 49-ാമത്തെയും ചീഫ് ജസ്റ്റിസായിരുന്നു."
+          "ml": "എൻ.വി. രമണ ഇന്ത്യയുടെ 48-ആമത്തെയും യു.യു. ലളിത് 49-ആമത്തെയും ചീഫ് ജസ്റ്റിസായിരുന്നു."
         },
         {
           "en": "The NHRC was set up on 12 October 1993. Since the 2019 amendment, any retired Supreme Court judge, not only a former Chief Justice, can be chairperson.",
