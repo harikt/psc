@@ -32,7 +32,11 @@
         const t = JSON.parse(localStorage.getItem("psc.theme") || '"auto"');
         if (t === "light" || t === "dark") document.documentElement.setAttribute("data-theme", t);
         const c = JSON.parse(localStorage.getItem("psc.color") || '"blue"');
-        if (c === "teal" || c === "violet") document.documentElement.setAttribute("data-color", c);
+        const bar = { teal: "#0f6b5c", violet: "#6741b8" }[c]; // --l-accent in src/theme.css
+        if (bar) {
+          document.documentElement.setAttribute("data-color", c);
+          document.querySelector('meta[name="theme-color"]').setAttribute("content", bar);
+        }
       } catch {}
     </script>
     <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -41,8 +45,8 @@
       href="https://fonts.googleapis.com/css2?family=Noto+Sans+Malayalam:wght@400;600;700&family=Inter:wght@400;600;700&display=swap"
       rel="stylesheet"
     />
-    <script type="module" crossorigin src="/psc/assets/index-DzazLlQU.js"></script>
-    <link rel="stylesheet" crossorigin href="/psc/assets/index-BFJOOnFy.css">
+    <script type="module" crossorigin src="/psc/assets/index-5giktcX3.js"></script>
+    <link rel="stylesheet" crossorigin href="/psc/assets/index-D0nsEYbr.css">
   </head>
   <body>
     <div id="root"></div>
