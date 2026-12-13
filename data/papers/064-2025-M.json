@@ -1731,10 +1731,6 @@
         "C": "Thirunelli",
         "D": "Payyanur"
       },
-      "version_diff": {
-        "en": "Asks which PLACE is known for the Bharateshwara temple.",
-        "ml": "Literally 'Which is the Bharateshwara temple in Kerala?' — asks for the temple, though the options are places."
-      },
       "answer": "B",
       "deleted": false,
       "explanation": {
@@ -3521,10 +3517,6 @@
         "B": "Both the Statement and Assertion are true, but the Assertion is not the correct explanation of the Statement",
         "C": "The Statement is true, but the Assertion is false",
         "D": "The Statement is false, but the Assertion is true"
-      },
-      "version_diff": {
-        "en": "The English labels the second sentence 'Assertion'; the Malayalam labels it 'കാരണം' (Reason). The content is the same.",
-        "ml": "ഇംഗ്ലീഷിൽ രണ്ടാമത്തെ വാക്യം 'Assertion' എന്നും മലയാളത്തിൽ 'കാരണം' (Reason) എന്നുമാണ്. ഉള്ളടക്കം ഒന്നുതന്നെ."
       },
       "answer": "A",
       "deleted": false,

@@ -953,10 +953,6 @@
         "C": "The dismissal is valid only if the right under Article 20 has been suspended by a Presidential Order during an Emergency",
         "D": "The dismissal is valid, because the protection against double jeopardy extends only to prosecution and punishment before a court of law or a judicial tribunal, and not to departmental proceedings"
       },
-      "version_diff": {
-        "en": "Option A: the Malayalam adds a second sentence that repeats option B ('invalid because Article 20(2) applies only where the earlier proceeding ended in acquittal'). The English option A has only the first sentence (every second punishment barred, by court or department).",
-        "ml": "ഓപ്ഷൻ A: മലയാളത്തിൽ ഓപ്ഷൻ B ആവർത്തിക്കുന്ന ഒരു രണ്ടാം വാക്യം കൂടിയുണ്ട് ('മുമ്പത്തെ നടപടി കുറ്റവിമുക്തമാക്കലിൽ അവസാനിച്ചാൽ മാത്രം ബാധകം'). ഇംഗ്ലീഷിലെ A-യിൽ ആദ്യ വാക്യം മാത്രമേയുള്ളൂ (കോടതിയോ വകുപ്പോ ചുമത്തുന്ന എല്ലാ രണ്ടാം ശിക്ഷയും തടയുന്നു)."
-      },
       "answer": "D",
       "deleted": false,
       "explanation": {
@@ -1203,10 +1199,6 @@
         "B": "10",
         "C": "12",
         "D": "15"
-      },
-      "version_diff": {
-        "en": "Option A: the English says '6'; the Malayalam says '60'.",
-        "ml": "ഓപ്ഷൻ A: ഇംഗ്ലീഷിൽ '6' എന്നും മലയാളത്തിൽ '60' എന്നുമാണ്."
       },
       "answer": "C",
       "deleted": false,

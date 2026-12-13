@@ -670,10 +670,6 @@
       },
       "answer": "A",
       "deleted": false,
-      "version_diff": {
-        "en": "English: \"how best PRIs could be made effective\".",
-        "ml": "മലയാളം: \"ഏറ്റവും മികച്ച പഞ്ചായത്തീരാജ് സ്ഥാപനങ്ങൾ എങ്ങനെ ഫലപ്രദമാക്കാം\" (\"the best PRIs\" എന്ന അർത്ഥം; \"how best\" എന്നതല്ല)."
-      },
       "explanation": {
         "en": "PSC's answer: A, Gadgil Committee. The Committee on Policy and Programmes, set up in 1988 under V.N. Gadgil, was asked to consider the question of 'how best Panchayati Raj Institutions could be made effective'. It recommended constitutional status for PRIs, a three-tier system, a five-year term and reservation for SCs, STs and women, ideas later taken up in the 73rd Amendment.",
         "ml": "PSC ഉത്തരം: A, ഗാഡ്ഗിൽ കമ്മിറ്റി. വി.എൻ. ഗാഡ്ഗിലിന്റെ അധ്യക്ഷതയിൽ 1988-ൽ രൂപീകരിച്ച നയ-പരിപാടി സമിതിയോടാണ് 'പഞ്ചായത്തീരാജ് സ്ഥാപനങ്ങളെ എങ്ങനെ ഏറ്റവും ഫലപ്രദമാക്കാം' എന്ന ചോദ്യം പരിഗണിക്കാൻ ആവശ്യപ്പെട്ടത്. പഞ്ചായത്തുകൾക്ക് ഭരണഘടനാ പദവി, ത്രിതല സംവിധാനം, അഞ്ചു വർഷ കാലാവധി, പട്ടികജാതി-പട്ടികവർഗ-വനിതാ സംവരണം എന്നിവ ശുപാർശ ചെയ്തു; ഇവ പിന്നീട് 73-ആം ഭേദഗതിയിൽ ഉൾപ്പെടുത്തി."
@@ -830,10 +826,6 @@
       },
       "answer": "B",
       "deleted": false,
-      "version_diff": {
-        "en": "English: \"enabling Kerala to achieve\".",
-        "ml": "മലയാളം: \"കേരളത്തെ സമ്പന്നമാക്കുന്നതിൽ\" (enriching); അർത്ഥത്തിൽ ചെറിയ വ്യത്യാസം, ഉത്തരത്തെ ബാധിക്കില്ല."
-      },
       "explanation": {
         "en": "Key: Kudumbashree-led community health surveillance – PSC credits Kerala's community network (Kudumbashree neighbourhood groups working with local bodies and ASHAs) for its high SDG-3 score. Other options are either national schemes (\"only\") or narrow infrastructure.",
         "ml": "ഉത്തരസൂചിക: കുടുംബശ്രീ നയിക്കുന്ന കമ്മ്യൂണിറ്റി ഹെൽത്ത് സർവൈലൻസ് – തദ്ദേശ സ്ഥാപനങ്ങളോടും ആശാ പ്രവർത്തകരോടും ചേർന്ന് പ്രവർത്തിക്കുന്ന കുടുംബശ്രീ അയൽക്കൂട്ട ശൃംഖലയാണ് SDG-3-ലെ മികച്ച പ്രകടനത്തിന് കാരണമായി PSC കണക്കാക്കുന്നത്."
@@ -1091,10 +1083,6 @@
       },
       "answer": "C",
       "deleted": false,
-      "version_diff": {
-        "en": "English: \"in the Equator province\" (Équateur, a province of DRC).",
-        "ml": "മലയാളം: \"കോംഗോയുടെ ഭൂമധ്യരേഖയിൽ\" (ഭൂമധ്യരേഖാ പ്രദേശം) – പ്രവിശ്യയുടെ പേര് എന്ന അർത്ഥം നഷ്ടപ്പെട്ടു; ഉത്തരത്തെ ബാധിക്കില്ല."
-      },
       "explanation": {
         "en": "Key: malaria. In early 2025 a cluster of unexplained illness and deaths in Équateur province (Basankusu/Bolomba area) was investigated; Ebola and Marburg tests were negative and most samples were positive for malaria, which WHO named as the main factor (alongside possible water contamination).",
         "ml": "ഉത്തരസൂചിക: മലേറിയ. 2025-ന്റെ തുടക്കത്തിൽ കോംഗോയിലെ ഇക്വേറ്റർ (Équateur) പ്രവിശ്യയിൽ ദുരൂഹ രോഗവും മരണങ്ങളും ഉണ്ടായി; എബോള, മാർബർഗ് പരിശോധനകൾ നെഗറ്റീവ് ആയിരുന്നു; ഭൂരിഭാഗം സാമ്പിളുകളിലും മലേറിയ കണ്ടെത്തി, പ്രധാന കാരണമായി WHO മലേറിയ ചൂണ്ടിക്കാട്ടി (ജലമലിനീകരണ സാധ്യതയും പരിഗണിച്ചു)."
@@ -2678,10 +2666,6 @@
         "B": "Internet Privacy Detail Report",
         "C": "Internet Protocol Detail Record",
         "D": "Internal Protocol Data Report"
-      },
-      "version_diff": {
-        "en": "Option C: the English reads 'Internet Protocol Detail Record' (the correct expansion); the Malayalam reads 'ഇന്റർനെറ്റ് പ്രോട്ടോക്കോൾ ഡീറ്റെയിൽ റിപ്പോർട്ട്' (Detail Report).",
-        "ml": "ഓപ്ഷൻ C: ഇംഗ്ലീഷിൽ 'Internet Protocol Detail Record' (ശരിയായ പൂർണ്ണരൂപം); മലയാളത്തിൽ 'ഇന്റർനെറ്റ് പ്രോട്ടോക്കോൾ ഡീറ്റെയിൽ റിപ്പോർട്ട്' (Report)."
       },
       "answer": "C",
       "deleted": false,

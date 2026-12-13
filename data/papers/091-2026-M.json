@@ -1214,10 +1214,6 @@
         "C": "Both 1 and 2",
         "D": "None of the above"
       },
-      "version_diff": {
-        "en": "Statement 1: English gives the maxim 'Nemo Judex in Causa Sua'; Malayalam renders it as 'കോസ സുവയിലെ നെമോ ജുഡെക്സ്' ('Nemo Judex of Causa Sua'), splitting the maxim. The meaning given after the dash is the same.",
-        "ml": "പ്രസ്താവന 1: ഇംഗ്ലീഷിൽ 'Nemo Judex in Causa Sua' എന്ന തത്വം; മലയാളത്തിൽ 'കോസ സുവയിലെ നെമോ ജുഡെക്സ്' എന്ന് തത്വത്തെ മുറിച്ച് എഴുതിയിരിക്കുന്നു. വിശദീകരണ ഭാഗം രണ്ടിലും ഒന്നുതന്നെ."
-      },
       "answer": "D",
       "deleted": false,
       "explanation": {
@@ -1786,10 +1782,6 @@
         "B": "ii",
         "C": "iii",
         "D": "None of the above"
-      },
-      "version_diff": {
-        "en": "English asks for the order of acid 'strength'; Malayalam says കാഠിന്യം, which literally means 'hardness'.",
-        "ml": "ഇംഗ്ലീഷിൽ അമ്ല 'ശക്തി' (strength) എന്നാണ്; മലയാളത്തിൽ 'കാഠിന്യം' (hardness) എന്ന വാക്കാണ് ഉപയോഗിച്ചിരിക്കുന്നത്."
       },
       "answer": "C",
       "deleted": false,
@@ -2892,10 +2884,6 @@
         "B": "Teacher autonomy",
         "C": "Curriculum burden and the overload of learning materials",
         "D": "Decentralization of educational administration"
-      },
-      "version_diff": {
-        "en": "Question: the English asks which 'issue' (one answer) the committee mainly focused on; the Malayalam asks which 'issues' (ഏതെല്ലാം പ്രശ്നങ്ങൾ, possibly more than one).",
-        "ml": "ചോദ്യം: ഇംഗ്ലീഷിൽ കമ്മിറ്റി പ്രധാനമായും ശ്രദ്ധിച്ച 'ഏത് പ്രശ്നം' (ഒന്ന്) എന്നാണ്; മലയാളത്തിൽ 'ഏതെല്ലാം പ്രശ്നങ്ങൾ' (ഒന്നിലധികമാകാം) എന്നും."
       },
       "answer": "C",
       "deleted": false,

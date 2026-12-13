@@ -406,10 +406,6 @@
         "C": "Excessive snowfall blocks river channels",
         "D": "Uniform rainfall throughout the year prevents recharge"
       },
-      "version_diff": {
-        "en": "Option D: 'Uniform rainfall throughout the year prevents recharge'.",
-        "ml": "ഓപ്ഷൻ D: 'വർഷം മുഴുവനും ഒരേപോലെ മഴ പെയ്യുന്നത്' എന്നു മാത്രം; 'റീചാർജ് തടയുന്നു' എന്ന ഭാഗം മലയാളത്തിൽ ഇല്ല."
-      },
       "answer": "B",
       "deleted": false,
       "explanation": {
@@ -2590,10 +2586,6 @@
         "B": "300",
         "C": "270000",
         "D": "30"
-      },
-      "version_diff": {
-        "en": "The English asks for the 'wrong number' in the series; the Malayalam asks for the 'different number' (വ്യത്യസ്തമായ സംഖ്യ). The answer is the same.",
-        "ml": "ഇംഗ്ലീഷിൽ ശ്രേണിയിലെ 'തെറ്റായ സംഖ്യ' (wrong number) ആണ് ചോദിക്കുന്നത്; മലയാളത്തിൽ 'വ്യത്യസ്തമായ സംഖ്യ' എന്നാണ്. ഉത്തരം ഒന്നുതന്നെ."
       },
       "answer": "C",
       "deleted": false,

@@ -662,10 +662,6 @@
         "C": "Land Reforms removed absentee landlordism but failed to integrate with a long-term rural economic strategy",
         "D": "The high literacy rate in rural areas led to large-scale migration, making local development unfeasible"
       },
-      "version_diff": {
-        "en": "Option A: English says the reforms 'lacked' proper enforcement mechanisms; the Malayalam says they 'destroyed' (തകർത്തു) them.",
-        "ml": "ഓപ്ഷൻ A: ഇംഗ്ലീഷിൽ നിർവ്വഹണ സംവിധാനങ്ങൾ 'ഇല്ലായിരുന്നു' (lacked) എന്നാണ്; മലയാളത്തിൽ അവയെ 'തകർത്തു' എന്നാണ്."
-      },
       "answer": "C",
       "deleted": false,
       "explanation": {
@@ -1666,10 +1662,6 @@
         "B": "that what he is doing is wrong",
         "C": "that what he is doing is contrary to law",
         "D": "either (A), (B) or (C)"
-      },
-      "version_diff": {
-        "en": "The English asks about the 'defence of insanity'; the Malayalam says 'ഭ്രാന്തിനെതിരെ പ്രതിരോധം' (defence against insanity). The intended meaning is the same legal defence.",
-        "ml": "ഇംഗ്ലീഷിൽ 'defence of insanity' (ചിത്തഭ്രമം എന്ന പ്രതിരോധം); മലയാളത്തിൽ 'ഭ്രാന്തിനെതിരെ പ്രതിരോധം' എന്നാണ്. ഉദ്ദേശിച്ചത് ഒരേ നിയമപ്രതിരോധം തന്നെ."
       },
       "answer": "D",
       "deleted": false,
@@ -3157,10 +3149,6 @@
         "C": "Affect labeling",
         "D": "Opponent-process theory"
       },
-      "version_diff": {
-        "en": "Option C: 'Affect labeling' (putting feelings into words) is translated as 'ലേബലിംഗിനെ ബാധിക്കുന്നു' ('affects labelling'). Does not change the answer.",
-        "ml": "ഓപ്ഷൻ C: 'Affect labeling' (വികാരങ്ങൾക്ക് വാക്കുകളിൽ പേര് നൽകൽ) എന്നത് മലയാളത്തിൽ 'ലേബലിംഗിനെ ബാധിക്കുന്നു' എന്നാണ്. ഉത്തരത്തെ ബാധിക്കുന്നില്ല."
-      },
       "answer": "A",
       "deleted": false,
       "explanation": {
@@ -3241,10 +3229,6 @@
         "C": "Confirmation bias",
         "D": "Social loafing"
       },
-      "version_diff": {
-        "en": "Option D: 'Social loafing' (putting in less effort in a group) is translated as 'സാമൂഹിക അരാജകത്വം' ('social anarchy'). Does not change the answer.",
-        "ml": "ഓപ്ഷൻ D: 'Social loafing' (കൂട്ടത്തിൽ ജോലി ചെയ്യുമ്പോൾ ശ്രമം കുറയ്ക്കൽ) മലയാളത്തിൽ 'സാമൂഹിക അരാജകത്വം' എന്നാണ്. ഉത്തരത്തെ ബാധിക്കുന്നില്ല."
-      },
       "answer": "A",
       "deleted": false,
       "explanation": {
@@ -3286,10 +3270,6 @@
         "B": "Industry",
         "C": "Initiative",
         "D": "Guilt"
-      },
-      "version_diff": {
-        "en": "Option B: Erikson's 'Industry' (diligence, competence) is translated as 'വ്യവസായം', which usually means manufacturing industry. Does not change the answer.",
-        "ml": "ഓപ്ഷൻ B: എറിക്സന്റെ 'Industry' (ഉത്സാഹം, കാര്യശേഷി) മലയാളത്തിൽ 'വ്യവസായം' എന്നാണ്; അത് സാധാരണ ഫാക്ടറി വ്യവസായത്തെ സൂചിപ്പിക്കുന്നു. ഉത്തരത്തെ ബാധിക്കുന്നില്ല."
       },
       "answer": "A",
       "deleted": false,

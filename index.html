@@ -27,7 +27,7 @@
     <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7042158324915190" crossorigin="anonymous"></script>
     <!-- /web-only -->
     <script>
-      // Apply the saved theme and colour before the page paints (avoids a flash of the wrong ones).
+      // Apply the saved theme, colour and text size before the page paints (avoids a flash of the wrong ones).
       try {
         const t = JSON.parse(localStorage.getItem("psc.theme") || '"auto"');
         if (t === "light" || t === "dark") document.documentElement.setAttribute("data-theme", t);
@@ -37,6 +37,8 @@
           document.documentElement.setAttribute("data-color", c);
           document.querySelector('meta[name="theme-color"]').setAttribute("content", bar);
         }
+        const size = JSON.parse(localStorage.getItem("psc.textSize") || "100"); // useTextSize in src/store.ts
+        if (size !== 100 && size >= 90 && size <= 150) document.documentElement.style.fontSize = size + "%";
       } catch {}
     </script>
     <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -45,8 +47,8 @@
       href="https://fonts.googleapis.com/css2?family=Noto+Sans+Malayalam:wght@400;600;700&family=Inter:wght@400;600;700&display=swap"
       rel="stylesheet"
     />
-    <script type="module" crossorigin src="/psc/assets/index-5giktcX3.js"></script>
-    <link rel="stylesheet" crossorigin href="/psc/assets/index-D0nsEYbr.css">
+    <script type="module" crossorigin src="/psc/assets/index-Bz7trT4G.js"></script>
+    <link rel="stylesheet" crossorigin href="/psc/assets/index-6gwI-WN2.css">
   </head>
   <body>
     <div id="root"></div>

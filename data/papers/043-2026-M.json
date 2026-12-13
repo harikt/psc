@@ -2006,10 +2006,6 @@
         "C": "Reduction in air pollution and fuel cost",
         "D": "Reduced rainfall"
       },
-      "version_diff": {
-        "en": "Asks for 'the most direct benefit'.",
-        "ml": "Asks for 'the most important environmental benefit' (ഏറ്റവും പ്രധാനപ്പെട്ട പരിസ്ഥിതി ഗുണം); also says 'ഒരു മലയോര മേഖലകളിൽ' (in a hill region) instead of 'a hill village'. The answer is the same."
-      },
       "answer": "C",
       "deleted": false,
       "explanation": {

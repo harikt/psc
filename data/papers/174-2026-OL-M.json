@@ -597,10 +597,6 @@
         "C": "I and III",
         "D": "I, II and III"
       },
-      "version_diff": {
-        "en": "Statement II: the English speaks of 97.04% of the value of mineral production; the Malayalam leaves out 'value' and speaks of mineral production only. The answer is not affected.",
-        "ml": "പ്രസ്താവന II: ധാതു ഉൽപാദനത്തിന്റെ മൂല്യത്തിന്റെ 97.04% എന്നാണ് ഇംഗ്ലീഷിൽ; മലയാളത്തിൽ 'മൂല്യം' എന്ന വാക്കില്ല. ഉത്തരത്തെ ബാധിക്കില്ല."
-      },
       "answer": "B",
       "deleted": false,
       "explanation": {
@@ -1212,10 +1208,6 @@
         "B": "A, B & C",
         "C": "C only",
         "D": "None of the above"
-      },
-      "version_diff": {
-        "en": "Pair B: the English says 'child or ward' (ward = a child under one's guardianship); the Malayalam says 'child or children' (കുട്ടിക്കോ കുട്ടികൾക്കോ). The answer is not affected.",
-        "ml": "ജോഡി B: 'child or ward' (ward = സംരക്ഷണയിലുള്ള കുട്ടി) എന്നാണ് ഇംഗ്ലീഷിൽ; 'കുട്ടിക്കോ കുട്ടികൾക്കോ' എന്നാണ് മലയാളത്തിൽ. ഉത്തരത്തെ ബാധിക്കില്ല."
       },
       "answer": "B",
       "deleted": false,

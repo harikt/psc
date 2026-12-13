@@ -907,10 +907,6 @@
         "en": "42nd added S-S-I: Socialist, Secular, Integrity.",
         "ml": "42-ആം ഭേദഗതി: സോഷ്യലിസ്റ്റ്, സെക്യുലർ, ഇന്റഗ്രിറ്റി (S-S-I)."
       },
-      "version_diff": {
-        "en": "English: words added 'to the Preamble' (of the Constitution).",
-        "ml": "Malayalam: 'ആക്ടിന്റെ ആമുഖത്തിൽ ചേർത്ത വാക്കുകൾ' - literally words added to the Act's preamble; does not change the answer."
-      },
       "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
       "review_status": "unreviewed"
     },
@@ -2725,10 +2721,6 @@
         "C": "C++",
         "D": "Rust"
       },
-      "version_diff": {
-        "en": "'has gained the most popularity in 2024' (largest rise in a year)",
-        "ml": "'2024-ൽ ഏറ്റവും പ്രശസ്തമായ' (most popular in 2024). Python is the answer either way."
-      },
       "answer": "A",
       "deleted": false,
       "explanation": {
@@ -3046,10 +3038,6 @@
         "B": "6 days",
         "C": "5 days",
         "D": "8 days"
-      },
-      "version_diff": {
-        "en": "Option D is '8 days'.",
-        "ml": "ഓപ്ഷൻ D '18 ദിവസം' ആണ്. (ഉത്തരം 9 ആയതിനാൽ ബാധിക്കുന്നില്ല.)"
       },
       "answer": "A",
       "deleted": false,

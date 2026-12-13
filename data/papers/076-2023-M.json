@@ -103,10 +103,6 @@
         "C": "1, 2, 3 only",
         "D": "1, 2, 3 and 4"
       },
-      "version_diff": {
-        "en": "Statement 4: \"Minimum levels of learning\"",
-        "ml": "Statement 4: \"പഠനത്തിന്റെ അടിസ്ഥാന തലങ്ങൾ\" (basic levels of learning)"
-      },
       "answer": "D",
       "deleted": false,
       "explanation": {
@@ -1576,10 +1572,6 @@
         "C": "Decided by the finance ministry",
         "D": "Rs. 2"
       },
-      "version_diff": {
-        "en": "\"The disapproval of policy cut\" (the name of a cut motion)",
-        "ml": "\"നയം വെട്ടിക്കുറച്ചതിന്റെ വിസമ്മതം\" (literally, disapproval of the policy having been cut)"
-      },
       "answer": "B",
       "deleted": false,
       "explanation": {
@@ -2082,10 +2074,6 @@
         "C": "List of the species which are formerly endangered but have now recovered and are no longer threatened",
         "D": "List of the species that are likely to become endangered in the near future"
       },
-      "version_diff": {
-        "en": "Option D: \"likely to become endangered in the near future\"",
-        "ml": "Option D: \"സമീപഭാവിയിൽ വംശനാശം സംഭവിക്കാൻ സാധ്യതയുള്ള\" (likely to become extinct in the near future)"
-      },
       "answer": "C",
       "deleted": false,
       "explanation": {
@@ -2306,10 +2294,6 @@
         "B": "The transition of orbital electrons from higher energy levels to the vacancy in the K-shell",
         "C": "The de-excitation of the atoms in the target material",
         "D": "The de-excitation of electrons knocked out from the K-shell by the incident electrons"
-      },
-      "version_diff": {
-        "en": "Option D: the de-excitation of electrons knocked out from the K-shell by the incident electrons",
-        "ml": "Option D: reads as the incident electrons going out of the K-shell because of the de-excitation of electrons"
       },
       "answer": "B",
       "deleted": false,
@@ -3301,10 +3285,6 @@
       },
       "answer": "D",
       "deleted": false,
-      "version_diff": {
-        "en": "Statement (ii): the English says repeated threats to cause physical pain to a person in whom the aggrieved person is interested. The Malayalam says repeated harassment causing physical pain to 'any person'. The answer does not change.",
-        "ml": "പ്രസ്താവന (ii): പീഡിതയ്ക്ക് താൽപ്പര്യമുള്ള വ്യക്തിയെ ശാരീരികമായി വേദനിപ്പിക്കുമെന്ന ആവർത്തിച്ചുള്ള ഭീഷണി എന്നാണ് ഇംഗ്ലീഷിൽ. മലയാളത്തിൽ 'ഏതെങ്കിലും വ്യക്തിക്ക്' വേദനയുണ്ടാക്കുന്ന ആവർത്തിച്ചുള്ള പീഡനം എന്നാണ്. ഉത്തരം മാറുന്നില്ല."
-      },
       "explanation": {
         "en": "All three follow the Act. Section 2(f) includes relationships in the nature of marriage; Section 3 counts such repeated threats as verbal and emotional abuse; and the proviso to Section 2(q) allows a complaint against a relative of the husband or male partner.",
         "ml": "മൂന്നും നിയമത്തിന് അനുസൃതമാണ്. വകുപ്പ് 2(f) വിവാഹസമാന ബന്ധങ്ങളെ ഉൾക്കൊള്ളുന്നു; വകുപ്പ് 3 പ്രകാരം ഇത്തരം ആവർത്തിച്ചുള്ള ഭീഷണി വാചിക-വൈകാരിക പീഡനമാണ്; വകുപ്പ് 2(q) പ്രകാരം ഭർത്താവിന്റെയോ പുരുഷ പങ്കാളിയുടെയോ ബന്ധുവിനെതിരെ പരാതി നൽകാം."

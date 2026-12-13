@@ -630,10 +630,6 @@
         "C": "India's peninsular shape has minimal influence on the monsoon, as the winds are primarily controlled by global factors such as the El Niño-Southern Oscillation (ENSO) and the Intertropical Convergence Zone (ITCZ).",
         "D": "The Thar Desert enhances monsoon strength by creating a high-pressure system that attracts moisture-laden winds, ensuring uniform rainfall across all parts of India."
       },
-      "version_diff": {
-        "en": "Option A: the English says the winds shed moisture 'over the subcontinent'; the Malayalam says 'over river-bank regions' (നദീതീരപ്രദേശങ്ങളിൽ). Option C: English 'minimal influence', Malayalam 'cannot influence earlier/directly' (നേരത്തെ സ്വാധീനിക്കാനാകില്ല).",
-        "ml": "ഓപ്ഷൻ A: ഇംഗ്ലീഷിൽ 'ഉപഭൂഖണ്ഡത്തിൽ' (over the subcontinent) മഴ പെയ്യിക്കുന്നു എന്ന്; മലയാളത്തിൽ 'നദീതീരപ്രദേശങ്ങളിൽ' എന്ന്. ഓപ്ഷൻ C: ഇംഗ്ലീഷിൽ 'വളരെ കുറഞ്ഞ സ്വാധീനം' (minimal influence); മലയാളത്തിൽ 'നേരത്തെ സ്വാധീനിക്കാനാകില്ല'."
-      },
       "answer": "B",
       "deleted": false,
       "explanation": {
@@ -2248,10 +2244,6 @@
         "B": "Artificial muscles, Aptamers, Photocatalytic hydrogen, Triboelectric nanogenerators",
         "C": "Active adsorption, Aerogels, MXenes, Sodium-ion battery",
         "D": "Aerogels, Nanozymes, Sodium-ion battery, Solar fuels"
-      },
-      "version_diff": {
-        "en": "Option D: the English lists 'Nanozymes'; the Malayalam prints 'നാനോസയൻസ്' (nanoscience).",
-        "ml": "ഓപ്ഷൻ D: ഇംഗ്ലീഷിൽ 'Nanozymes' (നാനോസൈമുകൾ); മലയാളത്തിൽ 'നാനോസയൻസ്'."
       },
       "answer": "A",
       "deleted": false,

@@ -640,10 +640,6 @@
         "C": "Escape velocity is independent of the mass of the satellite",
         "D": "Escape velocity is directly proportional to the square of the satellite mass"
       },
-      "version_diff": {
-        "en": "Option B differs. English: escape velocity decreases with the mass of the satellite (heavier satellite, lower velocity). Malayalam: as the mass decreases, escape velocity also decreases. Both are wrong, so the answer does not change.",
-        "ml": "ഓപ്ഷൻ B-യിൽ വ്യത്യാസമുണ്ട്. ഇംഗ്ലീഷ്: പിണ്ഡം കൂടുമ്പോൾ പലായന പ്രവേഗം കുറയുന്നു എന്ന അർത്ഥം. മലയാളം: പിണ്ഡം കുറയുമ്പോൾ പലായന പ്രവേഗവും കുറയുന്നു. രണ്ടും തെറ്റായതിനാൽ ഉത്തരം മാറുന്നില്ല."
-      },
       "answer": "C",
       "deleted": false,
       "explanation": {

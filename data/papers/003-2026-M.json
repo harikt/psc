@@ -904,10 +904,6 @@
         "C": "Government of India Act of 1947",
         "D": "Government of India Act of 1919"
       },
-      "version_diff": {
-        "en": "Option C: the English prints 'Government of India Act of 1947'; the Malayalam says 'Indian Independence Act, 1947' (1947-ലെ ഇന്ത്യൻ ഇൻഡിപെൻഡൻസ് ആക്ട്). The answer (B) is not affected.",
-        "ml": "ഓപ്ഷൻ C: ഇംഗ്ലീഷിൽ 'Government of India Act of 1947' എന്ന്; മലയാളത്തിൽ '1947-ലെ ഇന്ത്യൻ ഇൻഡിപെൻഡൻസ് ആക്ട്' എന്നും. ഉത്തരത്തെ (B) ബാധിക്കില്ല."
-      },
       "answer": "B",
       "deleted": false,
       "explanation": {
@@ -1111,10 +1107,6 @@
         "C": "(i), (ii) and (iii) only",
         "D": "(ii) and (iii) only"
       },
-      "version_diff": {
-        "en": "Option B: the English prints '(iii) and (iv) only'; the Malayalam prints '(ii) and (iv) only'. The answer (C) is not affected.",
-        "ml": "ഓപ്ഷൻ B: ഇംഗ്ലീഷിൽ '(iii) and (iv) only'; മലയാളത്തിൽ '(ii) ഉം (iv) ഉം മാത്രം'. ഉത്തരത്തെ (C) ബാധിക്കില്ല."
-      },
       "answer": "C",
       "deleted": false,
       "explanation": {
@@ -1164,10 +1156,6 @@
         "B": "(i) and (ii) only",
         "C": "(iii) only",
         "D": "(ii) and (iv) only"
-      },
-      "version_diff": {
-        "en": "Statement (ii): the English says 'Parliament (1987)'; the Malayalam says 'Parliament (1967)'. The answer (A) is not affected.",
-        "ml": "പ്രസ്താവന (ii): ഇംഗ്ലീഷിൽ 'Parliament (1987)'; മലയാളത്തിൽ 'പാർലമെന്റ് (1967)'. ഉത്തരത്തെ (A) ബാധിക്കില്ല."
       },
       "answer": "A",
       "deleted": false,
@@ -1664,10 +1652,6 @@
         "C": "Otitis media",
         "D": "Convulsions"
       },
-      "version_diff": {
-        "en": "The Malayalam adds 'in children' (കുട്ടികളിൽ) to the question; option D is 'Convulsions' in English but 'അപസ്മാരം' (epilepsy) in Malayalam.",
-        "ml": "മലയാളം ചോദ്യത്തിൽ 'കുട്ടികളിൽ' എന്ന് അധികമുണ്ട്; ഓപ്ഷൻ D ഇംഗ്ലീഷിൽ 'Convulsions' (കോച്ചിപ്പിടിത്തം), മലയാളത്തിൽ 'അപസ്മാരം'."
-      },
       "answer": "B",
       "deleted": false,
       "explanation": {
@@ -1837,10 +1821,6 @@
         "B": "Unexplained weight gain",
         "C": "Lump or hard area in breast",
         "D": "Change in wart/mole"
-      },
-      "version_diff": {
-        "en": "Option B: English 'Unexplained weight gain', Malayalam 'വേഗത്തിൽ ശരീരഭാരം കൂടുക' (rapid weight gain). Option D: English 'Change in wart/mole', Malayalam 'moles or spots that change colour or grow larger'. The answer is the same.",
-        "ml": "ഓപ്ഷൻ B: ഇംഗ്ലീഷിൽ 'Unexplained weight gain' (കാരണമില്ലാതെ ഭാരം കൂടുക), മലയാളത്തിൽ 'വേഗത്തിൽ ശരീരഭാരം കൂടുക'. ഓപ്ഷൻ D: ഇംഗ്ലീഷിൽ 'Change in wart/mole', മലയാളത്തിൽ കൂടുതൽ വിശദമായി. ഉത്തരം മാറുന്നില്ല."
       },
       "answer": "B",
       "deleted": false,
@@ -2682,10 +2662,6 @@
         "C": "Input, Control, Store, Output",
         "D": "Input and Output only"
       },
-      "version_diff": {
-        "en": "(iii) 'Stores the issue details' – details of the book issue (lending).",
-        "ml": "(iii) 'പ്രശ്ന വിശദാംശങ്ങൾ' means 'problem details', a literal mistranslation of 'issue'. It does not change the answer."
-      },
       "answer": "C",
       "deleted": false,
       "explanation": {
@@ -2812,10 +2788,6 @@
         "B": "Decisions made by the Council of Ministers, including the reasons and the material basis after the decision has been made and the matter is complete.",
         "C": "Information that could jeopardize the competitive market position of companies.",
         "D": "Information that would result in a breach of parliamentary privilege."
-      },
-      "version_diff": {
-        "en": "Option B: decisions, reasons and material basis can be disclosed 'after the decision has been made and the matter is complete'.",
-        "ml": "Option B reads awkwardly as '... after the decision is taken, completing the matters' (കാര്യങ്ങൾ പൂർത്തിയാക്കൽ); the meaning is still recognisable."
       },
       "answer": "B",
       "deleted": false,
@@ -2972,10 +2944,6 @@
         "B": "Clause (a) of Section 14",
         "C": "Article 136 of the Constitution",
         "D": "The Right to Information Act, 2005"
-      },
-      "version_diff": {
-        "en": "Option B: 'Clause (a) of Section 14'.",
-        "ml": "Option B: 'Clause (a) of Sub-section (1) of Section 14' (ഉപവ്യവസ്ഥ (1) added). Also option C uses 'അനുഭവ വ്യവസ്ഥ' (misprint for അനുച്ഛേദം, Article)."
       },
       "answer": "A",
       "deleted": false,

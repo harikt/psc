@@ -1444,10 +1444,6 @@
         "C": "a – 4, b – 1, c – 5, d – 2",
         "D": "a – 4, b – 3, c – 5, d – 2"
       },
-      "version_diff": {
-        "en": "Option (A) reads a – 3, b – 4, c – 5, d – 1.",
-        "ml": "ഓപ്ഷൻ (A): a – 4, b – 3, c – 5, d – 1. (ശരിയുത്തരമായ (B)-യെ ഇത് ബാധിക്കുന്നില്ല.)"
-      },
       "answer": "B",
       "deleted": false,
       "explanation": {
@@ -2291,10 +2287,6 @@
         "B": "2 days",
         "C": "3 days",
         "D": "4 days"
-      },
-      "version_diff": {
-        "en": "The English says 'men'; the Malayalam says മുതിർന്നവർ (adults). This does not change the working.",
-        "ml": "ഇംഗ്ലീഷിൽ 'men' (പുരുഷന്മാർ); മലയാളത്തിൽ 'മുതിർന്നവർ'. കണക്കിനെ ഇത് ബാധിക്കുന്നില്ല."
       },
       "answer": null,
       "deleted": true,

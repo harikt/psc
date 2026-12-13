@@ -1178,10 +1178,6 @@
         "C": "Only (iii & i)",
         "D": "All of the above (i, ii & iii)"
       },
-      "version_diff": {
-        "en": "Statement (iii) differs. English: after retirement he can join only State Service. Malayalam: he can join State service only after retirement. Both are wrong under Article 148(4).",
-        "ml": "പ്രസ്താവന (iii) വ്യത്യസ്തമാണ്. ഇംഗ്ലീഷ്: വിരമിച്ച ശേഷം സംസ്ഥാന സർവീസിൽ മാത്രം ചേരാം. മലയാളം: വിരമിച്ച ശേഷം മാത്രമേ സംസ്ഥാന സർവീസിൽ ചേരാനാകൂ. അനുച്ഛേദം 148(4) പ്രകാരം രണ്ടും തെറ്റാണ്."
-      },
       "answer": "D",
       "deleted": false,
       "explanation": {

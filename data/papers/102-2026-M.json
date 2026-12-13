@@ -352,10 +352,6 @@
         "C": "Only (i), (ii) and (iii) are correct",
         "D": "Only (i), (iii) and (iv) are correct"
       },
-      "version_diff": {
-        "en": "The English asks about a 'table' though only statements are given; the Malayalam says 'statements' (പ്രസ്താവനകൾ). Option D: the English says 'Only (i), (iii) and (iv)'; the Malayalam has no 'only' (മാത്രം).",
-        "ml": "ഇംഗ്ലീഷിൽ 'table' (പട്ടിക) എന്നാണ്, എന്നാൽ നൽകിയിരിക്കുന്നത് പ്രസ്താവനകളാണ്; മലയാളത്തിൽ 'പ്രസ്താവനകൾ' എന്നും. ഓപ്ഷൻ D: ഇംഗ്ലീഷിൽ 'Only (i), (iii), (iv)' എന്നാണ്; മലയാളത്തിൽ 'മാത്രം' ഇല്ല."
-      },
       "answer": "A",
       "deleted": false,
       "explanation": {
@@ -1518,10 +1514,6 @@
         "B": "Supernumerary seats for transgender candidates in law colleges",
         "C": "Reservation of 10% seats for transgender persons in all Kerala universities",
         "D": "A separate transgender bench in Kerala courts"
-      },
-      "version_diff": {
-        "en": "Question: the English says a transgender law 'aspirant' (someone seeking admission); the Malayalam says a transgender law 'student' (നിയമ വിദ്യാർത്ഥിനി, already studying law).",
-        "ml": "ചോദ്യം: ഇംഗ്ലീഷിൽ നിയമപഠനത്തിന് പ്രവേശനം തേടുന്ന ഒരാൾ ('law aspirant') എന്നാണ്; മലയാളത്തിൽ 'നിയമ വിദ്യാർത്ഥിനി' (ഇതിനകം പഠിക്കുന്നയാൾ) എന്നും."
       },
       "answer": "B",
       "deleted": false,
@@ -2905,10 +2897,6 @@
         "B": "Juvenile Justice (Care and Protection of Children) Act, 2015",
         "C": "Protection of Children from Sexual Offences Act, 2012",
         "D": "Maintenance and Welfare of Parents and Senior Citizens Act, 2007"
-      },
-      "version_diff": {
-        "en": "Option A: the English says Protection of Civil Rights Act, '1995'; the Malayalam says '1955'. The Act is of 1955.",
-        "ml": "ഓപ്ഷൻ A: ഇംഗ്ലീഷിൽ പൗരാവകാശ സംരക്ഷണ നിയമം '1995' എന്നും മലയാളത്തിൽ '1955' എന്നുമാണ്. നിയമം 1955-ലേതാണ്."
       },
       "answer": "C",
       "deleted": false,

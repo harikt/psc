@@ -2089,10 +2089,6 @@
         "C": "Less educated workers face the highest unemployment risk",
         "D": "Unemployment rates are evenly spread across groups"
       },
-      "version_diff": {
-        "en": "Table row 2: \"Secondary/Higher secondary\"",
-        "ml": "Table row 2: \"സെക്കൻഡറി/ഹയർ സെക്ഷൻ\" (Secondary/Higher section)"
-      },
       "answer": "A",
       "deleted": false,
       "explanation": {
@@ -2168,10 +2164,6 @@
         "B": "Increasing employment in agriculture",
         "C": "Decline in rainfall patterns",
         "D": "Urbanisation and land-use change impacting food security"
-      },
-      "version_diff": {
-        "en": "English says 'net sown area' (a specific land-use statistic).",
-        "ml": "Malayalam says 'മൊത്തം കൃഷിഭൂമിയുടെ വിസ്തീർണ്ണം' (total cultivated land area); the answer is the same."
       },
       "answer": "D",
       "deleted": false,
@@ -3090,10 +3082,6 @@
         "C": "(2), (3) and (5) only",
         "D": "(1), (2), (3), (4) and (5)"
       },
-      "version_diff": {
-        "en": "English (3) speaks of 'emission reduction goals'.",
-        "ml": "Malayalam (3) says 'മലിനീകരണം കുറയ്ക്കുന്നതിനുള്ള ലക്ഷ്യങ്ങൾ' (pollution reduction goals); the answer is the same."
-      },
       "answer": "B",
       "deleted": false,
       "explanation": {
@@ -3135,10 +3123,6 @@
         "B": "To assess environmental impact and sustainability",
         "C": "To ensure compliance with tax laws",
         "D": "To improve employee moral"
-      },
-      "version_diff": {
-        "en": "English option D reads 'employee moral' (probably 'morale', i.e. motivation).",
-        "ml": "Malayalam option D says 'ജീവനക്കാരുടെ ധാർമ്മികത' (employees' ethics/morality). It is a wrong option either way."
       },
       "answer": "B",
       "deleted": false,
@@ -3227,10 +3211,6 @@
         "B": "(1) and (4) only",
         "C": "(2) and (3) only",
         "D": "(1), (2), (3) and (4)"
-      },
-      "version_diff": {
-        "en": "English (4) says 'Polluter Pays Principle'.",
-        "ml": "Malayalam (4) says 'മലിനീകരണം പേയ്സ് തത്വം' (literally 'pollution pays principle'), a loose rendering of the same principle."
       },
       "answer": "A",
       "deleted": false,
@@ -3493,10 +3473,6 @@
         "C": "Commanding and deploying the NDRF",
         "D": "Developing national-level guidelines for disaster management"
       },
-      "version_diff": {
-        "en": "English option A reads 'Capacity, building and training programs' (stray comma; means capacity building).",
-        "ml": "Malayalam option A splits it into 'ശേഷി, നിർമ്മാണം, പരിശീലന പരിപാടികൾ' (capacity, construction, training programmes). Not the key option."
-      },
       "answer": "C",
       "deleted": false,
       "explanation": {
@@ -3573,10 +3549,6 @@
         "C": "Providing temporary shelters after floods vs. rebuilding permanent housing",
         "D": "Installing warning systems vs. distributing relief materials"
       },
-      "version_diff": {
-        "en": "English option C says 'rebuilding permanent housing'.",
-        "ml": "Malayalam option C says 'സ്ഥിരമായ ഭവന നിർമ്മാണം' (building permanent housing); same idea."
-      },
       "answer": "C",
       "deleted": false,
       "explanation": {
@@ -3652,10 +3624,6 @@
         "B": "Stronger emphasis on proactive risk reduction and resilience building",
         "C": "Exclusive concentration on climate change adaptation",
         "D": "Prioritization of technological disasters over natural disasters"
-      },
-      "version_diff": {
-        "en": "English option C says 'Exclusive concentration on climate change adaptation'.",
-        "ml": "Malayalam option C says 'പ്രത്യേക ശ്രദ്ധ' (special attention), not 'exclusive' concentration. Not the key option."
       },
       "answer": "B",
       "deleted": false,
@@ -3773,10 +3741,6 @@
         "B": "Non-availability of funds for local operations",
         "C": "Lack of clear legal framework for customs clearance, visas and recognition of aid providers",
         "D": "Absence of modern technology in disaster-prone regions"
-      },
-      "version_diff": {
-        "en": "English option A says 'procuring international volunteers' (i.e. obtaining them).",
-        "ml": "Malayalam option A says 'സന്നദ്ധപ്രവർത്തകരെ വാങ്ങുന്നതിലെ' (literally 'buying volunteers'). Not the key option."
       },
       "answer": "C",
       "deleted": false,

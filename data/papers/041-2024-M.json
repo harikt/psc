@@ -885,10 +885,6 @@
         "C": "Right to Property is not a Fundamental Right.",
         "D": "Article 51-A deals with Right to Education."
       },
-      "version_diff": {
-        "en": "Option A: the English says Fundamental Rights are 'justiciable' (enforceable in court); the Malayalam says they are 'just/fair' (ന്യായമാണ്).",
-        "ml": "ഓപ്ഷൻ A: മൗലികാവകാശങ്ങൾ 'justiciable' (കോടതി വഴി നടപ്പാക്കാവുന്നത്) ആണെന്ന് ഇംഗ്ലീഷിൽ; 'ന്യായമാണ്' എന്ന് മലയാളത്തിൽ."
-      },
       "answer": "D",
       "deleted": false,
       "explanation": {
@@ -1540,10 +1536,6 @@
         "B": "Prohibition",
         "C": "Quo-warrento",
         "D": "Certiorari"
-      },
-      "version_diff": {
-        "en": "Option D: the English is the writ 'Certiorari'; the Malayalam prints 'സാക്ഷ്യപത്രം', which means 'certificate'.",
-        "ml": "ഓപ്ഷൻ D: ഇംഗ്ലീഷിൽ 'Certiorari' (സെർഷിയോററി) എന്ന റിട്ട്; മലയാളത്തിൽ 'സാക്ഷ്യപത്രം' (certificate) എന്നാണ് അച്ചടിച്ചത്."
       },
       "answer": "A",
       "deleted": false,
@@ -2430,10 +2422,6 @@
         "B": "Victor George",
         "C": "Dar Yasin",
         "D": "Danish Siddiqui"
-      },
-      "version_diff": {
-        "en": "The English says \"executed by Taliban\"; the Malayalam says only \"killed by the Taliban\" (വധിച്ച). The answer is the same.",
-        "ml": "ഇംഗ്ലീഷിൽ \"executed\" (പിടികൂടി വധശിക്ഷ നടപ്പാക്കി) എന്നാണ്; മലയാളത്തിൽ \"വധിച്ച\" എന്നു മാത്രം. ഉത്തരം ഒന്നുതന്നെ."
       },
       "answer": "D",
       "deleted": false,

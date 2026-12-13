@@ -55,10 +55,6 @@
       },
       "answer": "A",
       "deleted": false,
-      "version_diff": {
-        "en": "Statement (ii) speaks of the fortifications of the 'Travancore Lines' (Nedumkotta).",
-        "ml": "Statement (ii) says 'തിരുവിതാംകൂറിലെ കോട്ടകൾ' (forts of Travancore) in general, without naming the Travancore Lines."
-      },
       "explanation": {
         "en": "(i) is correct: Marthanda Varma defeated the Dutch at Colachel in 1741. (iii) is correct: Hortus Malabaricus was compiled under the Dutch commander of Malabar, Hendrik van Rheede, with the help of the Ezhava physician Itty Achuthan. (ii) is wrong: the Dutch, as a power, were Travancore's enemy; the captured Dutch captain De Lannoy served Travancore later as an individual.",
         "ml": "(i) ശരി: 1741-ൽ കുളച്ചൽ യുദ്ധത്തിൽ മാർത്താണ്ഡവർമ്മ ഡച്ചുകാരെ തോൽപ്പിച്ചു. (iii) ശരി: ഡച്ച് മലബാർ കമാൻഡർ ഹെൻഡ്രിക് വാൻ റീഡ് ഇട്ടി അച്യുതന്റെ സഹായത്തോടെയാണ് ഹോർട്ടസ് മലബാറിക്കസ് തയ്യാറാക്കിയത്. (ii) തെറ്റ്: ഡച്ച് ശക്തി തിരുവിതാംകൂറിന്റെ ശത്രുവായിരുന്നു; പിടികൂടപ്പെട്ട ഡച്ച് ക്യാപ്റ്റൻ ഡിലനോയ് പിന്നീട് വ്യക്തിപരമായി തിരുവിതാംകൂറിനെ സേവിച്ചു."
@@ -613,10 +609,6 @@
       },
       "answer": "D",
       "deleted": false,
-      "version_diff": {
-        "en": "Option (B) is 'Tidal Power'.",
-        "ml": "Option (B) is 'തിരമാല ഊർജ്ജം' (wave energy); tidal energy is usually 'വേലിയേറ്റ ഊർജ്ജം'. Both are renewable, so the answer is unaffected."
-      },
       "explanation": {
         "en": "Atomic (nuclear) power uses uranium or thorium, which are limited minerals, so it is non-renewable. Solar, tidal and hydel power are renewable.",
         "ml": "ആണവോർജ്ജം പരിമിതമായ യുറേനിയം, തോറിയം എന്നിവ ഉപയോഗിക്കുന്നതിനാൽ പുനരുപയോഗിക്കാനാവാത്തതാണ്. സൗരോർജ്ജം, വേലിയേറ്റ ഊർജ്ജം, ജലവൈദ്യുതി എന്നിവ പുനരുപയോഗിക്കാവുന്നവയാണ്."
@@ -952,10 +944,6 @@
       },
       "answer": "C",
       "deleted": false,
-      "version_diff": {
-        "en": "The English asks 'Which principle best justifies...?'",
-        "ml": "The Malayalam renders 'principle' as 'പ്രിൻസിപ്പൽ' (a transliteration that usually means a head/principal); the intended sense is 'തത്ത്വം'."
-      },
       "explanation": {
         "en": "Lokpal and Lokayukta are anti-corruption ombudsmen that inquire into complaints against public servants, so they rest on the principle of institutional accountability.",
         "ml": "പൊതുപ്രവർത്തകർക്കെതിരായ അഴിമതി പരാതികൾ അന്വേഷിക്കുന്ന ഓംബുഡ്സ്മാൻ സ്ഥാപനങ്ങളാണ് ലോക്പാലും ലോകായുക്തയും; അതിനാൽ ഇവയുടെ അടിസ്ഥാനം സ്ഥാപനപരമായ ഉത്തരവാദിത്തമാണ്."
@@ -2016,10 +2004,6 @@
       },
       "answer": "A",
       "deleted": false,
-      "version_diff": {
-        "en": "Option (B) says '500 GW non-fossil energy'.",
-        "ml": "Option (B) says '500 GW അജൈവ ഇന്ധന ഊർജ്ജം' (non-organic fuel energy), a loose rendering of 'non-fossil'."
-      },
       "explanation": {
         "en": "India's 'Panchamrit' at COP-26 (2021) set net zero by 2070, not 2050. The other targets were 500 GW non-fossil capacity by 2030, 50% of energy needs from renewables by 2030, cutting projected emissions by 1 billion tonnes by 2030, and cutting carbon intensity by 45% by 2030.",
         "ml": "COP-26-ൽ (2021) ഇന്ത്യ പ്രഖ്യാപിച്ച 'പഞ്ചാമൃത'ത്തിലെ നെറ്റ് സീറോ ലക്ഷ്യം 2070 ആണ്, 2050 അല്ല. മറ്റ് ലക്ഷ്യങ്ങൾ: 2030-ഓടെ 500 GW ഫോസിൽ ഇതര ശേഷി, ഊർജ്ജാവശ്യത്തിന്റെ 50% പുനരുപയോഗ ഊർജ്ജത്തിൽ നിന്ന്, പ്രതീക്ഷിത ഉത്സർജനം 100 കോടി ടൺ കുറയ്ക്കൽ, കാർബൺ തീവ്രത 45% കുറയ്ക്കൽ."

@@ -2592,10 +2592,6 @@
         "C": "Punish offenders immediately",
         "D": "Warrant Bail"
       },
-      "version_diff": {
-        "en": "Option D: the English prints 'Warrant Bail' (unclear); the Malayalam says 'to grant bail' (ജാമ്യം അനുവദിക്കാൻ).",
-        "ml": "ഓപ്ഷൻ D: ഇംഗ്ലീഷിൽ 'Warrant Bail' എന്ന് (അർത്ഥം വ്യക്തമല്ല); മലയാളത്തിൽ 'ജാമ്യം അനുവദിക്കാൻ' എന്നും."
-      },
       "answer": "B",
       "deleted": false,
       "explanation": {

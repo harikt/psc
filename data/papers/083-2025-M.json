@@ -159,10 +159,6 @@
         "C": "Shenzhen",
         "D": "Hong Kong"
       },
-      "version_diff": {
-        "en": "English says 'in the mid-19th century'.",
-        "ml": "Malayalam says 'until the middle of the 19th century' (മധ്യംവരെ)."
-      },
       "answer": "B",
       "deleted": false,
       "explanation": {

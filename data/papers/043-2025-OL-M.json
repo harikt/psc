@@ -2518,10 +2518,6 @@
         "C": "Only (ii)",
         "D": "Only (iii) and (iv)"
       },
-      "version_diff": {
-        "en": "Statement (i): the English says 'financial assistance'; the Malayalam says 'loans'. The answer is the same.",
-        "ml": "പ്രസ്താവന (i): ഇംഗ്ലീഷിൽ 'സാമ്പത്തിക സഹായം' (financial assistance), മലയാളത്തിൽ 'ലോണുകൾ'. ഉത്തരം മാറുന്നില്ല."
-      },
       "answer": "C",
       "deleted": false,
       "explanation": {
@@ -2869,10 +2865,6 @@
         "B": "Disclosing the personal information of the consumer",
         "C": "All the above",
         "D": "None of the above"
-      },
-      "version_diff": {
-        "en": "Option A: the English says 'providing defective services'; the Malayalam says 'selling a defective product'. Option B: the Malayalam adds 'without their permission', which is not in the English.",
-        "ml": "ഓപ്ഷൻ A: ഇംഗ്ലീഷിൽ 'വികലമായ സേവനം നൽകുക', മലയാളത്തിൽ 'വികലമായ ഉൽപ്പന്നം വില്പന നടത്തുക'. ഓപ്ഷൻ B: 'അനുവാദം ഇല്ലാതെ' എന്നത് മലയാളത്തിൽ മാത്രമേയുള്ളൂ."
       },
       "answer": "C",
       "deleted": false,

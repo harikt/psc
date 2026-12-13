@@ -602,10 +602,6 @@
         }
       ],
       "memory_tip": null,
-      "version_diff": {
-        "en": "Option A: English \"headward erosion\" (erosion backwards towards the source) is given as \"തലകീഴായ\" (upside-down) erosion. Option C: English says the river descends over the scarp; the Malayalam says the scarp forms before the river descends. The answer does not change.",
-        "ml": "ഓപ്ഷൻ A: \"headward erosion\" (ഉത്ഭവസ്ഥാനത്തേക്കുള്ള അപരദനം) എന്നത് മലയാളത്തിൽ \"തലകീഴായ\" മണ്ണൊലിപ്പ് എന്നാണ്. ഓപ്ഷൻ C: ഇംഗ്ലീഷിൽ നദി സ്കാർപ്പിനു മുകളിലൂടെ താഴേക്കിറങ്ങുന്നു; മലയാളത്തിൽ നദി താഴേക്കിറങ്ങുന്നതിന് മുമ്പ് സ്കാർപ്പ് ഉണ്ടാകുന്നു. ഉത്തരം മാറുന്നില്ല."
-      },
       "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
       "review_status": "needs_check"
     },
@@ -648,10 +644,6 @@
         }
       ],
       "memory_tip": null,
-      "version_diff": {
-        "en": "Option C: English \"westerlies\" (winds) is given in Malayalam as \"western regions\". The answer does not change.",
-        "ml": "ഓപ്ഷൻ C: ഇംഗ്ലീഷിലെ \"westerlies\" (പശ്ചിമവാതങ്ങൾ) മലയാളത്തിൽ \"പടിഞ്ഞാറൻ പ്രദേശങ്ങൾ\" എന്നാണ്. ഉത്തരം മാറുന്നില്ല."
-      },
       "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
       "review_status": "unreviewed"
     },
@@ -957,10 +949,6 @@
         }
       ],
       "memory_tip": null,
-      "version_diff": {
-        "en": "Statement C: English says \"procurement\" (സംഭരണം); the Malayalam prints \"സംരംഭം\" (enterprise). The order does not change.",
-        "ml": "പ്രസ്താവന C: ഇംഗ്ലീഷിൽ \"procurement\" (സംഭരണം) എന്നാണ്; മലയാളത്തിൽ \"സംരംഭം\" എന്നാണ് അച്ചടിച്ചത്. ക്രമം മാറുന്നില്ല."
-      },
       "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
       "review_status": "unreviewed"
     },
@@ -4016,10 +4004,6 @@
         "B": "Only II and III",
         "C": "Only III and IV",
         "D": "Only I, II, III and IV"
-      },
-      "version_diff": {
-        "en": "Statement I: the English says 'campus'; the Malayalam says 'ക്യാമ്പ്' (camp).",
-        "ml": "പ്രസ്താവന I: ഇംഗ്ലീഷിൽ 'campus' (കാമ്പസ്) എന്നും മലയാളത്തിൽ 'ക്യാമ്പ്' എന്നുമാണ്."
       },
       "answer": "D",
       "deleted": false,

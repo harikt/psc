@@ -578,10 +578,6 @@
         "C": "Only (i) and (iii)",
         "D": "Only (ii)"
       },
-      "version_diff": {
-        "en": "Statement (ii): the English says IGST is levied on 'all' inter-state supplies; the Malayalam leaves out 'all' (അന്തർ-സംസ്ഥാന വിതരണങ്ങൾക്ക്).",
-        "ml": "പ്രസ്താവന (ii): ഇംഗ്ലീഷിൽ 'എല്ലാ' (all) അന്തർ-സംസ്ഥാന വിതരണങ്ങൾക്കും IGST എന്നാണ്; മലയാളത്തിൽ 'എല്ലാ' എന്ന വാക്കില്ല."
-      },
       "answer": "B",
       "deleted": false,
       "explanation": {
@@ -993,10 +989,6 @@
         "B": "Internal disturbance cannot be a ground to declare emergency under Art 352",
         "C": "State government cannot be suspended on proclamation of emergency",
         "D": "The validity of a proclamation under Art 356 is subject to judicial review"
-      },
-      "version_diff": {
-        "en": "Option C: the English says the State government cannot be 'suspended'; the Malayalam says it cannot be 'dismissed' (പിരിച്ചുവിടാൻ).",
-        "ml": "ഓപ്ഷൻ C: ഇംഗ്ലീഷിൽ സംസ്ഥാന സർക്കാരിനെ 'suspend' ചെയ്യാൻ (താൽക്കാലികമായി നിർത്തിവയ്ക്കാൻ) കഴിയില്ല എന്നാണ്; മലയാളത്തിൽ 'പിരിച്ചുവിടാൻ' കഴിയില്ല എന്നും."
       },
       "answer": "D",
       "deleted": false,

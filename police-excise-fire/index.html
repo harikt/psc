@@ -99,9 +99,12 @@
 
 /* Sun and moon (icons.ts). */
 .icon { width: 1.15em; height: 1.15em; vertical-align: -0.2em; }
+
+/* Powers (powers.ts). Raised without pushing the lines apart. */
+sup { font-size: 0.72em; line-height: 0; white-space: nowrap; }
 /* Exam landing pages (src/landing.ts). Put inside each page after theme.css, so no extra file has to load. */
 * { box-sizing: border-box; }
-body { margin: 0; background: var(--bg); color: var(--text); font: 16px/1.6 "Inter", "Noto Sans Malayalam", system-ui, sans-serif; }
+body { margin: 0; background: var(--bg); color: var(--text); font: 1rem/1.6 "Inter", "Noto Sans Malayalam", system-ui, sans-serif; }
 .page { max-width: 820px; margin: 0 auto; padding: 0 16px 48px; }
 a { color: var(--accent); }
 p { margin: 8px 0; }
@@ -202,7 +205,7 @@ h2[id] { scroll-margin-top: 12px; }
     <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7042158324915190" crossorigin="anonymous"></script>
     <!-- /web-only -->
     <script>
-      // Apply the saved theme and colour before the page paints (avoids a flash of the wrong ones).
+      // Apply the saved theme, colour and text size before the page paints (avoids a flash of the wrong ones).
       try {
         const t = JSON.parse(localStorage.getItem("psc.theme") || '"auto"');
         if (t === "light" || t === "dark") document.documentElement.setAttribute("data-theme", t);
@@ -212,6 +215,8 @@ h2[id] { scroll-margin-top: 12px; }
           document.documentElement.setAttribute("data-color", c);
           document.querySelector('meta[name="theme-color"]').setAttribute("content", bar);
         }
+        const size = JSON.parse(localStorage.getItem("psc.textSize") || "100"); // useTextSize in src/store.ts
+        if (size !== 100 && size >= 90 && size <= 150) document.documentElement.style.fontSize = size + "%";
       } catch {}
     </script>
     <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -255,12 +260,14 @@ h2[id] { scroll-margin-top: 12px; }
             });
           });
           show();
-          // Back from the app, where the choices may have changed. The colour is chosen only there (src/store.ts).
+          // Back from the app, where the choices may have changed. The colour and text size are chosen only there (src/store.ts).
           addEventListener("pageshow", function () {
-            var c = "blue", root = document.documentElement;
+            var c = "blue", size = 100, root = document.documentElement;
             show();
             try { c = JSON.parse(localStorage.getItem("psc.color")) || c; } catch (e) {}
             if (c === "blue") root.removeAttribute("data-color"); else root.setAttribute("data-color", c);
+            try { size = JSON.parse(localStorage.getItem("psc.textSize")) || size; } catch (e) {}
+            root.style.fontSize = size !== 100 && size >= 90 && size <= 150 ? size + "%" : "";
           });
         })();
       </script>

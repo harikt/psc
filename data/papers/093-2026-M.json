@@ -1256,10 +1256,6 @@
         }
       ],
       "memory_tip": null,
-      "version_diff": {
-        "en": "Option D: the English says the 'Union Planning Commission's abolition'; the Malayalam says 'കേന്ദ്ര ആസൂത്രണ ബോർഡ് ഇല്ലാതാക്കിയതിനെ തുടർന്ന്' (Central Planning Board). Option C in Malayalam repeats 'ആസൂത്രണ കമ്മീഷന് ആസൂത്രണ കമ്മീഷനുപകരം'. The answer is not affected.",
-        "ml": "ഓപ്ഷൻ D: ഇംഗ്ലീഷിൽ 'Union Planning Commission's abolition' (കേന്ദ്ര ആസൂത്രണ കമ്മീഷൻ നിർത്തലാക്കൽ); മലയാളത്തിൽ 'കേന്ദ്ര ആസൂത്രണ ബോർഡ്'. ഓപ്ഷൻ C-യിൽ മലയാളത്തിൽ 'ആസൂത്രണ കമ്മീഷന് ആസൂത്രണ കമ്മീഷനുപകരം' എന്ന് ആവർത്തിച്ചിരിക്കുന്നു. ഉത്തരത്തെ ബാധിക്കുന്നില്ല."
-      },
       "explanation_source": "claude-opus-5-5 (draft in Claude Code)",
       "review_status": "unreviewed"
     },
@@ -2186,10 +2182,6 @@
         "B": "Without heating using magnetic separation",
         "C": "After heating followed by sublimation",
         "D": "After heating followed by distillation"
-      },
-      "version_diff": {
-        "en": "Options C and D: the English says heating followed by 'sublimation' (C) and 'distillation' (D); the Malayalam says heating followed by 'evaporation' (ബാഷ്പീകരണം, C) and 'purification' (ശുദ്ധീകരണം, D).",
-        "ml": "ഓപ്ഷൻ C, D: ഇംഗ്ലീഷിൽ ചൂടാക്കിയ ശേഷം 'sublimation' (ഉത്പതനം, C), 'distillation' (സ്വേദനം, D) എന്നാണ്; മലയാളത്തിൽ 'ബാഷ്പീകരണം' (C), 'ശുദ്ധീകരണം' (D) എന്നും."
       },
       "answer": "B",
       "deleted": false,

@@ -1741,10 +1741,6 @@
         "C": "Only (ii) and (iii)",
         "D": "Only (ii) and (iv)"
       },
-      "version_diff": {
-        "en": "English asks which statement \"is/are\" incorrect (one or more). The Malayalam asks \"ഏത് പ്രസ്താവനയാണ് തെറ്റായത്?\" (\"which statement is wrong?\"), in the singular, though every option lists two statements.",
-        "ml": "ഇംഗ്ലീഷിൽ \"is/are incorrect\" (ഒന്നോ അതിലധികമോ) എന്നാണ്. മലയാളത്തിൽ \"ഏത് പ്രസ്താവനയാണ് തെറ്റായത്?\" എന്ന് ഏകവചനത്തിലാണ്, എന്നാൽ എല്ലാ ഓപ്ഷനുകളിലും രണ്ട് പ്രസ്താവനകളുണ്ട്."
-      },
       "answer": "B",
       "deleted": false,
       "explanation": {
@@ -2721,10 +2717,6 @@
         "C": "(i) and (ii) only",
         "D": "(ii) and (iii) only"
       },
-      "version_diff": {
-        "en": "Question: the English says 'Borstal School and Open School'; the Malayalam says 'Borstal School and Open Jail' (ഓപ്പൺ ജയിൽ). Statement (i) in both versions is about an open prison.",
-        "ml": "ചോദ്യം: ഇംഗ്ലീഷിൽ 'ബോർസ്റ്റൽ സ്കൂൾ, ഓപ്പൺ സ്കൂൾ' എന്നാണ്; മലയാളത്തിൽ 'ബോർസ്റ്റൽ സ്കൂൾ, ഓപ്പൺ ജയിൽ' എന്നും. പ്രസ്താവന (i) രണ്ടിലും ഓപ്പൺ ജയിലിനെക്കുറിച്ചാണ്."
-      },
       "answer": "C",
       "deleted": false,
       "explanation": {
@@ -2866,10 +2858,6 @@
         "B": "(ii) and (iii) only",
         "C": "(i), (ii) and (iii) (All the above)",
         "D": "(iii) only"
-      },
-      "version_diff": {
-        "en": "Statement (iii): the English names the 'Kerala Atrocities Activities (Prevention) Act'; the Malayalam says 'Kerala Atrocities Act (prevention of atrocities law)' (കേരളാ അട്രോസിറ്റീസ് ആക്ട്, അതിക്രമങ്ങൾ തടയൽ നിയമം). Neither is the real name; the Act meant is probably the Kerala Anti-Social Activities (Prevention) Act (KAAPA).",
-        "ml": "പ്രസ്താവന (iii): ഇംഗ്ലീഷിൽ 'Kerala Atrocities Activities (Prevention) Act' എന്നാണ്; മലയാളത്തിൽ 'കേരളാ അട്രോസിറ്റീസ് ആക്ട് (അതിക്രമങ്ങൾ തടയൽ നിയമം)' എന്നും. രണ്ടും യഥാർത്ഥ പേരല്ല; ഉദ്ദേശിച്ചത് കേരള സാമൂഹ്യവിരുദ്ധ പ്രവർത്തനങ്ങൾ (തടയൽ) നിയമം (KAAPA) ആകാം."
       },
       "answer": "A",
       "deleted": false,

@@ -45,10 +45,6 @@
         "C": "a – iii, b – iv, c – ii, d – i",
         "D": "a – i, b – iii, c – iv, d – ii"
       },
-      "version_diff": {
-        "en": "List II (ii): the English gives the title 'Itinerario'; the Malayalam translates it as just 'travelogue' (യാത്രാവിവരണം), without the title.",
-        "ml": "List II (ii): ഇംഗ്ലീഷിൽ 'Itinerario' എന്ന ഗ്രന്ഥനാമം; മലയാളത്തിൽ പേരിനു പകരം 'യാത്രാവിവരണം' എന്ന പരിഭാഷ മാത്രം."
-      },
       "answer": "C",
       "deleted": false,
       "explanation": {
@@ -102,10 +98,6 @@
         "B": "Only i",
         "C": "Only i and iii",
         "D": "All of the above (i, ii, iii and iv)"
-      },
-      "version_diff": {
-        "en": "The English asks who was 'actively associated'; the Malayalam asks only who was 'associated'.",
-        "ml": "ഇംഗ്ലീഷിൽ 'സജീവമായി (actively) ബന്ധപ്പെട്ടിരുന്നത്' എന്നും മലയാളത്തിൽ 'ബന്ധപ്പെട്ടിരിക്കുന്നത്' എന്നു മാത്രവും."
       },
       "answer": "D",
       "deleted": false,
@@ -1652,10 +1644,6 @@
         "C": "Only statement 1 is true",
         "D": "Both statements are false"
       },
-      "version_diff": {
-        "en": "Option B: the English says '2 is not the correct reason for 1'; the Malayalam says '1 is not the correct reason for 2'. The answer (C) is not affected.",
-        "ml": "ഓപ്ഷൻ B: ഇംഗ്ലീഷിൽ '1-ന്റെ ശരിയായ കാരണം 2 അല്ല'; മലയാളത്തിൽ '2-ന്റെ ശരിയായ കാരണം 1 അല്ല'. ഉത്തരത്തെ (C) ഇത് ബാധിക്കുന്നില്ല."
-      },
       "answer": "C",
       "deleted": false,
       "explanation": {
@@ -1911,10 +1899,6 @@
         "B": "Low immune escape potential",
         "C": "Low transmissibility",
         "D": "Variant of Interest (VOI)"
-      },
-      "version_diff": {
-        "en": "Option B: the English says 'low immune escape potential' (little ability to evade immunity); the Malayalam says only 'low immunity' (കുറഞ്ഞ പ്രതിരോധശേഷി).",
-        "ml": "ഓപ്ഷൻ B: ഇംഗ്ലീഷിൽ 'പ്രതിരോധത്തെ മറികടക്കാനുള്ള കുറഞ്ഞ ശേഷി' (low immune escape potential); മലയാളത്തിൽ 'കുറഞ്ഞ പ്രതിരോധശേഷി' എന്നു മാത്രം."
       },
       "answer": "A",
       "deleted": false,
@@ -2184,10 +2168,6 @@
         "B": "A/m²",
         "C": "Am²/Kg",
         "D": "Am²"
-      },
-      "version_diff": {
-        "en": "In the English, (H) is the symbol for magnetic field strength. In the Malayalam, (H) is placed after 'unit', as if it were the unit.",
-        "ml": "ഇംഗ്ലീഷിൽ (H) എന്നത് കാന്തികക്ഷേത്ര തീവ്രതയുടെ പ്രതീകമാണ്; മലയാളത്തിൽ അത് 'യൂണിറ്റ്' എന്ന വാക്കിനു ശേഷം വന്നതിനാൽ യൂണിറ്റിന്റെ പ്രതീകമെന്നു തോന്നാം."
       },
       "answer": "A",
       "deleted": false,
