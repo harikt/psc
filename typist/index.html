@@ -193,6 +193,8 @@ footer { margin-top: 40px; padding-top: 12px; border-top: 1px solid var(--line);
 .award table { table-layout: fixed; }
 .award th { width: 34%; font-weight: 600; }
 .award th .muted { font-weight: 400; }
+.award tr[id] { scroll-margin-top: 40vh; }
+.award tr:target > * { background: var(--accent-soft); }
 h2[id] { scroll-margin-top: 12px; }
 .line { display: block; }
 .note { color: var(--muted); font-size: 0.9rem; }
@@ -289,7 +291,7 @@ h2[id] { scroll-margin-top: 12px; }
         <h1><span class="t-en">Kerala PSC Typist and Office Assistant Previous Question Papers</span> <span class="ml t-ml" lang="ml">കേരള പി.എസ്.സി ടൈപ്പിസ്റ്റ്, ഓഫീസ് അസിസ്റ്റന്റ് മുൻവർഷ ചോദ്യപേപ്പറുകൾ</span></h1>
         <p class="t-en">LD Typist, Stenographer and Office Assistant papers set by Kerala PSC, with the official answers and an explanation for each question.</p>
         <p class="ml t-ml" lang="ml">എൽ.ഡി. ടൈപ്പിസ്റ്റ്, സ്റ്റെനോഗ്രാഫർ, ഓഫീസ് അസിസ്റ്റന്റ് പരീക്ഷകളുടെ ചോദ്യപേപ്പറുകൾ, ഉത്തരങ്ങളും വിശദീകരണങ്ങളും സഹിതം.</p>
-        <p class="muted"><span class="not-ml">2 papers · 200 questions (7 cancelled by PSC)</span><span class="ml only-ml" lang="ml">2 ചോദ്യപേപ്പർ · 200 ചോദ്യങ്ങൾ (7 എണ്ണം പി.എസ്.സി. റദ്ദാക്കി)</span></p>
+        <p class="muted"><span class="not-ml">3 papers · 300 questions (7 cancelled by PSC)</span><span class="ml only-ml" lang="ml">3 ചോദ്യപേപ്പർ · 300 ചോദ്യങ്ങൾ (7 എണ്ണം പി.എസ്.സി. റദ്ദാക്കി)</span></p>
 
         <section class="mock">
           <div>
@@ -306,6 +308,14 @@ h2[id] { scroll-margin-top: 12px; }
 
         <h2 id="papers"><span class="t-en">Question papers</span> <span class="ml t-ml" lang="ml">ചോദ്യപേപ്പറുകൾ</span></h2>
 
+        <h3>2026</h3>
+        <ul class="papers">
+          <li>
+            <a class="paper" href="/psc/#paper/106-2026-M">LD Typist / Confidential Assistant / Stenographer</a>
+            <div class="muted">11 December 2026 · 106/2026-M · 90 <span class="not-ml">minutes</span><span class="ml only-ml" lang="ml">മിനിറ്റ്</span></div>
+            <div class="links"><a href="https://www.keralapsc.gov.in/sites/default/files/2026-12/QPM.pdf"><span class="not-ml">PSC question paper</span><span class="ml only-ml" lang="ml">പി.എസ്.സി. ചോദ്യപേപ്പർ</span></a> · <a href="https://www.keralapsc.gov.in/sites/default/files/2026-12/AnswerKeysJumbled%28M%29.pdf"><span class="not-ml">PSC provisional key</span><span class="ml only-ml" lang="ml">പി.എസ്.സി. താൽക്കാലിക ഉത്തരസൂചിക</span></a></div>
+          </li>
+        </ul>
         <h3>2025</h3>
         <ul class="papers">
           <li>
@@ -321,19 +331,18 @@ h2[id] { scroll-margin-top: 12px; }
         </ul>
 
         <h2 id="topics"><span class="t-en">What is asked most</span> <span class="ml t-ml" lang="ml">കൂടുതൽ ചോദിക്കുന്ന വിഷയങ്ങൾ</span></h2>
-        <p class="muted"><span class="not-ml">Marks in a typical paper, counted from the 2 papers above. Tap a subject or topic to practise it.</span><span class="ml only-ml" lang="ml">ഒരു ചോദ്യപേപ്പറിൽ സാധാരണ വരുന്ന മാർക്ക്, മുകളിലെ 2 ചോദ്യപേപ്പറുകളിൽനിന്ന് കണക്കാക്കിയത്. പരിശീലിക്കാൻ വിഷയത്തിൽ തൊടുക.</span></p>
+        <p class="muted"><span class="not-ml">Marks in a typical paper, counted from the 3 papers above. Tap a subject or topic to practise it.</span><span class="ml only-ml" lang="ml">ഒരു ചോദ്യപേപ്പറിൽ സാധാരണ വരുന്ന മാർക്ക്, മുകളിലെ 3 ചോദ്യപേപ്പറുകളിൽനിന്ന് കണക്കാക്കിയത്. പരിശീലിക്കാൻ വിഷയത്തിൽ തൊടുക.</span></p>
         <table class="topics">
           <thead><tr><th scope="col"><span class="not-ml">Subject</span><span class="ml only-ml" lang="ml">വിഷയം</span></th><th scope="col"><span class="not-ml">Marks</span><span class="ml only-ml" lang="ml">മാർക്ക്</span></th><th scope="col"><span class="not-ml">Common topics</span><span class="ml only-ml" lang="ml">പ്രധാന ഭാഗങ്ങൾ</span></th></tr></thead>
           <tbody>
             <tr><th scope="row"><a href="/psc/#topic/typist/Computer"><span class="not-ml">Computer</span><span class="ml only-ml" lang="ml">കമ്പ്യൂട്ടർ</span></a></th><td>40</td><td><a href="/psc/#topic/typist/Computer/Word%20Processing"><span class="not-ml">Word Processing</span><span class="ml only-ml" lang="ml">വേഡ് പ്രോസസിംഗ്</span></a>, <a href="/psc/#topic/typist/Computer/Spreadsheets"><span class="not-ml">Spreadsheets</span><span class="ml only-ml" lang="ml">സ്‌പ്രെഡ്ഷീറ്റ്</span></a>, <a href="/psc/#topic/typist/Computer/Presentations"><span class="not-ml">Presentations</span><span class="ml only-ml" lang="ml">പ്രസന്റേഷൻ</span></a></td></tr>
-            <tr><th scope="row"><a href="/psc/#topic/typist/English"><span class="not-ml">English</span><span class="ml only-ml" lang="ml">ഇംഗ്ലീഷ്</span></a></th><td>20</td><td><a href="/psc/#topic/typist/English/Parts%20of%20Speech"><span class="not-ml">Parts of Speech</span><span class="ml only-ml" lang="ml">Parts of Speech</span></a>, <a href="/psc/#topic/typist/English/Subject%E2%80%93Verb%20Agreement"><span class="not-ml">Subject–Verb Agreement</span><span class="ml only-ml" lang="ml">Subject–Verb Agreement</span></a>, <a href="/psc/#topic/typist/English/Sentences%20%26%20Corrections"><span class="not-ml">Sentences &amp; Corrections</span><span class="ml only-ml" lang="ml">Sentences &amp; Corrections</span></a></td></tr>
-            <tr><th scope="row"><a href="/psc/#topic/typist/Malayalam"><span class="not-ml">Malayalam</span><span class="ml only-ml" lang="ml">മലയാളം</span></a></th><td>20</td><td><a href="/psc/#topic/typist/Malayalam/Idioms%20%26%20Proverbs"><span class="not-ml">Idioms &amp; Proverbs</span><span class="ml only-ml" lang="ml">ശൈലികളും പഴഞ്ചൊല്ലുകളും</span></a>, <a href="/psc/#topic/typist/Malayalam/Sandhi%20%26%20Splitting%20Words"><span class="not-ml">Sandhi &amp; Splitting Words</span><span class="ml only-ml" lang="ml">സന്ധിയും പിരിച്ചെഴുതലും</span></a>, <a href="/psc/#topic/typist/Malayalam/Correct%20Words"><span class="not-ml">Correct Words</span><span class="ml only-ml" lang="ml">പദശുദ്ധി</span></a></td></tr>
-            <tr><th scope="row"><a href="/psc/#topic/typist/Office%20Procedure"><span class="not-ml">Office Procedure</span><span class="ml only-ml" lang="ml">ഓഫീസ് നടപടിക്രമം</span></a></th><td>9</td><td><a href="/psc/#topic/typist/Office%20Procedure/Typewriter"><span class="not-ml">Typewriter</span><span class="ml only-ml" lang="ml">ടൈപ്പ്റൈറ്റർ</span></a></td></tr>
-            <tr><th scope="row"><a href="/psc/#topic/typist/History"><span class="not-ml">History</span><span class="ml only-ml" lang="ml">ചരിത്രം</span></a></th><td>6</td><td><a href="/psc/#topic/typist/History/National%20Movement"><span class="not-ml">National Movement</span><span class="ml only-ml" lang="ml">ഇന്ത്യൻ ദേശീയപ്രസ്ഥാനം</span></a>, <a href="/psc/#topic/typist/History/Kerala%3A%20Social%20Reform%20%26%20Renaissance"><span class="not-ml">Kerala: Social Reform &amp; Renaissance</span><span class="ml only-ml" lang="ml">കേരളം: സാമൂഹിക പരിഷ്കരണവും നവോത്ഥാനവും</span></a></td></tr>
-            <tr><th scope="row"><a href="/psc/#topic/typist/Geography"><span class="not-ml">Geography</span><span class="ml only-ml" lang="ml">ഭൂമിശാസ്ത്രം</span></a></th><td>2</td><td><span class="not-ml">Mixed</span><span class="ml only-ml" lang="ml">പലവക</span></td></tr>
+            <tr><th scope="row"><a href="/psc/#topic/typist/English"><span class="not-ml">English</span><span class="ml only-ml" lang="ml">ഇംഗ്ലീഷ്</span></a></th><td>20</td><td><a href="/psc/#topic/typist/English/Sentences%20%26%20Corrections"><span class="not-ml">Sentences &amp; Corrections</span><span class="ml only-ml" lang="ml">Sentences &amp; Corrections</span></a>, <a href="/psc/#topic/typist/English/Parts%20of%20Speech"><span class="not-ml">Parts of Speech</span><span class="ml only-ml" lang="ml">Parts of Speech</span></a>, <a href="/psc/#topic/typist/English/Active%20%26%20Passive%20Voice"><span class="not-ml">Active &amp; Passive Voice</span><span class="ml only-ml" lang="ml">Active &amp; Passive Voice</span></a></td></tr>
+            <tr><th scope="row"><a href="/psc/#topic/typist/Malayalam"><span class="not-ml">Malayalam</span><span class="ml only-ml" lang="ml">മലയാളം</span></a></th><td>20</td><td><a href="/psc/#topic/typist/Malayalam/Idioms%20%26%20Proverbs"><span class="not-ml">Idioms &amp; Proverbs</span><span class="ml only-ml" lang="ml">ശൈലികളും പഴഞ്ചൊല്ലുകളും</span></a>, <a href="/psc/#topic/typist/Malayalam/Sandhi%20%26%20Splitting%20Words"><span class="not-ml">Sandhi &amp; Splitting Words</span><span class="ml only-ml" lang="ml">സന്ധിയും പിരിച്ചെഴുതലും</span></a>, <a href="/psc/#topic/typist/Malayalam/Synonyms%20%26%20Meanings"><span class="not-ml">Synonyms &amp; Meanings</span><span class="ml only-ml" lang="ml">പര്യായവും അർത്ഥവും</span></a></td></tr>
+            <tr><th scope="row"><a href="/psc/#topic/typist/Office%20Procedure"><span class="not-ml">Office Procedure</span><span class="ml only-ml" lang="ml">ഓഫീസ് നടപടിക്രമം</span></a></th><td>10</td><td><a href="/psc/#topic/typist/Office%20Procedure/Typewriter"><span class="not-ml">Typewriter</span><span class="ml only-ml" lang="ml">ടൈപ്പ്റൈറ്റർ</span></a></td></tr>
+            <tr><th scope="row"><a href="/psc/#topic/typist/History"><span class="not-ml">History</span><span class="ml only-ml" lang="ml">ചരിത്രം</span></a></th><td>7</td><td><a href="/psc/#topic/typist/History/Kerala%3A%20Social%20Reform%20%26%20Renaissance"><span class="not-ml">Kerala: Social Reform &amp; Renaissance</span><span class="ml only-ml" lang="ml">കേരളം: സാമൂഹിക പരിഷ്കരണവും നവോത്ഥാനവും</span></a>, <a href="/psc/#topic/typist/History/National%20Movement"><span class="not-ml">National Movement</span><span class="ml only-ml" lang="ml">ഇന്ത്യൻ ദേശീയപ്രസ്ഥാനം</span></a>, <a href="/psc/#topic/typist/History/Gandhian%20Era"><span class="not-ml">Gandhian Era</span><span class="ml only-ml" lang="ml">ഗാന്ധിയൻ കാലഘട്ടം</span></a></td></tr>
+            <tr><th scope="row"><a href="/psc/#topic/typist/Geography"><span class="not-ml">Geography</span><span class="ml only-ml" lang="ml">ഭൂമിശാസ്ത്രം</span></a></th><td>1</td><td><span class="not-ml">Mixed</span><span class="ml only-ml" lang="ml">പലവക</span></td></tr>
             <tr><th scope="row"><a href="/psc/#topic/typist/Economy"><span class="not-ml">Economy</span><span class="ml only-ml" lang="ml">ധനതത്വശാസ്ത്രം</span></a></th><td>1</td><td><span class="not-ml">Mixed</span><span class="ml only-ml" lang="ml">പലവക</span></td></tr>
             <tr><th scope="row"><a href="/psc/#topic/typist/Current%20Affairs"><span class="not-ml">Current Affairs</span><span class="ml only-ml" lang="ml">ആനുകാലിക വിഷയങ്ങൾ</span></a></th><td>1</td><td><span class="not-ml">Mixed</span><span class="ml only-ml" lang="ml">പലവക</span></td></tr>
-            <tr><th scope="row"><a href="/psc/#topic/typist/Arts%2C%20Sports%2C%20Literature%20%26%20Culture"><span class="not-ml">Arts, Sports, Literature &amp; Culture</span><span class="ml only-ml" lang="ml">കല, കായികം, സാഹിത്യം, സംസ്കാരം</span></a></th><td>1</td><td><span class="not-ml">Mixed</span><span class="ml only-ml" lang="ml">പലവക</span></td></tr>
           </tbody>
         </table>
 
@@ -466,6 +475,7 @@ h2[id] { scroll-margin-top: 12px; }
           <li><a href="/psc/degree-mains/"><span class="not-ml">Degree Mains</span><span class="ml only-ml" lang="ml">ഡിഗ്രി മെയിൻസ്</span></a></li>
           <li><a href="/psc/10th-level/"><span class="not-ml">Other 10th-level posts</span><span class="ml only-ml" lang="ml">മറ്റ് പത്താം ക്ലാസ് തസ്തികകൾ</span></a></li>
           <li><a href="/psc/general-knowledge/"><span class="not-ml">General knowledge: office-holders, awards and sports</span><span class="ml only-ml" lang="ml">പൊതുവിജ്ഞാനം: പദവികൾ, അവാർഡുകൾ, കായികം</span></a></li>
+          <li><a href="/psc/exam-calendar/"><span class="not-ml">Upcoming PSC exams: dates and syllabus</span><span class="ml only-ml" lang="ml">വരാനിരിക്കുന്ന പി.എസ്.സി. പരീക്ഷകൾ: തീയതിയും സിലബസും</span></a></li>
         </ul>
       </main>
       <footer class="muted">
