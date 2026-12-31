@@ -498,7 +498,10 @@ h2[id] { scroll-margin-top: 12px; }
     <script>
       (function () {
         var today = new Date(Date.now() + 198e5).toISOString().slice(0, 10);
-        document.querySelectorAll("[data-date]").forEach(function (x) { x.hidden = x.getAttribute("data-date") < today; });
+        function each(name, hide) { document.querySelectorAll("[" + name + "]").forEach(function (x) { x.hidden = hide(x.getAttribute(name)); }); }
+        each("data-date", function (d) { return d < today; });
+        each("data-on", function (d) { return d !== today; });
+        each("data-after", function (d) { return d >= today; });
       })();
     </script>
   </body>

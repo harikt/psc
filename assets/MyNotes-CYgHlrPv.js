@@ -1,1 +1,0 @@
-import{l as e,n as t}from"./index-Ca7qTuP2.js";import"./App-DM8tSJ1v.js";import{n}from"./dist-CqMReb4b.js";var r=e();n(`Dictation`);var i=t(),a=!1,o=()=>a;(0,r.memo)(({text:e,state:t})=>(0,i.jsx)(`p`,{className:t,"aria-current":t===`now`||void 0,children:e}));export{o as hasUnsaved};
