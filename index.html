@@ -47,10 +47,97 @@
       href="https://fonts.googleapis.com/css2?family=Noto+Sans+Malayalam:wght@400;600;700&family=Inter:wght@400;600;700&display=swap"
       rel="stylesheet"
     />
-    <script type="module" crossorigin src="/psc/assets/index-uP3s0ABj.js"></script>
-    <link rel="stylesheet" crossorigin href="/psc/assets/index-Caxqe01p.css">
+    <script type="module" crossorigin src="/psc/assets/index-Ca7qTuP2.js"></script>
+    <link rel="stylesheet" crossorigin href="/psc/assets/index-DztZYal4.css">
   </head>
   <body>
-    <div id="root"></div>
+    <div id="root">
+      <style>
+        .start ul { list-style: none; padding: 0; } .start li { padding: 12px 0; border-top: 1px solid var(--line); } .start li a { font-weight: 600; }
+        .start h1 { font-size: min(1.6rem, 9vw); line-height: 1.3; } .start:not([data-lang="ml"]) h1 .t-ml { display: block; font-size: 1.15rem; line-height: 1.5; margin-top: 6px; }
+        .start[data-lang="en"] h1 .t-ml { display: none; } .start p { margin: 6px 0; } .start main a { color: var(--accent); } .start .muted { color: var(--muted); font-size: 0.9rem; }
+        .start:not([data-lang="ml"]) .only-ml, .start[data-lang="ml"] :is(.t-en, .not-ml), .start[data-lang="en"] .t-ml { display: none; }
+      </style>
+      <div class="app start" id="start">
+        <script>
+          try {
+            var start = document.getElementById("start");
+            if (location.hash.length > 1) start.hidden = true; // another screen is opening
+            start.dataset.lang = JSON.parse(localStorage.getItem("psc.lang") || '"both"');
+          } catch (e) {}
+        </script>
+        <nav class="site-bar" aria-label="harikt.com"><a href="/"><span class="not-ml">Home</span><span class="ml only-ml" lang="ml">ഹോം</span></a><a href="/about/"><span class="not-ml">About</span><span class="ml only-ml" lang="ml">എന്നെക്കുറിച്ച്</span></a><a href="/blog/"><span class="not-ml">Blog</span><span class="ml only-ml" lang="ml">ബ്ലോഗ്</span></a><a href="/psc/" aria-current="page"><span class="not-ml">PSC Revision</span><span class="ml only-ml" lang="ml">പി.എസ്.സി. പരിശീലനം</span></a><a href="/tags/"><span class="not-ml">Tags</span><span class="ml only-ml" lang="ml">ടാഗുകൾ</span></a><a href="/contact/"><span class="not-ml">Contact</span><span class="ml only-ml" lang="ml">ബന്ധപ്പെടുക</span></a></nav>
+        <main>
+          <h1><span class="t-en">Utharam: Kerala PSC previous questions with answers</span> <span class="ml t-ml" lang="ml">ഉത്തരം: പി.എസ്.സി. മുൻവർഷ ചോദ്യങ്ങളും ഉത്തരങ്ങളും</span></h1>
+          <p class="t-en">Utharam has 126 Kerala PSC question papers with 12,600 questions. Practise a whole paper, one subject or one topic, and see the answer and the explanation after each question. In a test, the marks are counted as in the PSC exam, with ⅓ mark lost for each wrong answer.</p>
+          <p class="ml t-ml" lang="ml">126 പി.എസ്.സി. ചോദ്യപേപ്പറുകളിലെ 12,600 ചോദ്യങ്ങൾ ഇവിടെയുണ്ട്. ഒരു ചോദ്യപേപ്പർ മുഴുവനായോ ഒരു വിഷയം മാത്രമായോ പരിശീലിക്കാം; ഓരോ ചോദ്യത്തിനും ശേഷം ഉത്തരവും വിശദീകരണവും കാണാം. ടെസ്റ്റിൽ പി.എസ്.സി. പരീക്ഷയിലേതുപോലെ ഓരോ തെറ്റുത്തരത്തിനും ⅓ മാർക്ക് കുറയും.</p>
+          <p><span class="not-ml">The website is free and needs no sign-up.</span><span class="ml only-ml" lang="ml">വെബ്സൈറ്റ് സൗജന്യമാണ്; അക്കൗണ്ട് ആവശ്യമില്ല.</span></p>
+          <h2><span class="t-en">Choose your exam</span> <span class="ml t-ml" lang="ml">പരീക്ഷ തിരഞ്ഞെടുക്കുക</span></h2>
+          <ul>
+          <li>
+            <a href="/psc/ldc/"><span class="t-en">LDC / Clerk</span> <span class="ml t-ml" lang="ml">എൽ.ഡി. ക്ലർക്ക്</span></a> <span class="muted"><span class="not-ml">18 papers · 1,800 questions</span><span class="ml only-ml" lang="ml">18 ചോദ്യപേപ്പർ · 1,800 ചോദ്യങ്ങൾ</span></span>
+            <p class="t-en">LD Clerk and other clerk papers set by Kerala PSC, with the official answers and an explanation for each question.</p>
+            <p class="ml t-ml" lang="ml">എൽ.ഡി. ക്ലർക്ക് പരീക്ഷകളുടെ ചോദ്യപേപ്പറുകൾ, ഉത്തരങ്ങളും വിശദീകരണങ്ങളും സഹിതം.</p>
+          </li>
+          <li>
+            <a href="/psc/lgs/"><span class="t-en">LGS / Attender</span> <span class="ml t-ml" lang="ml">ലാസ്റ്റ് ഗ്രേഡ് / അറ്റൻഡർ</span></a> <span class="muted"><span class="not-ml">21 papers · 2,100 questions</span><span class="ml only-ml" lang="ml">21 ചോദ്യപേപ്പർ · 2,100 ചോദ്യങ്ങൾ</span></span>
+            <p class="t-en">Last Grade Servants, Attender, Peon and Watchman papers set by Kerala PSC, with the official answers and an explanation for each question.</p>
+            <p class="ml t-ml" lang="ml">ലാസ്റ്റ് ഗ്രേഡ്, അറ്റൻഡർ, പ്യൂൺ, വാച്ച്മാൻ പരീക്ഷകളുടെ ചോദ്യപേപ്പറുകൾ, ഉത്തരങ്ങളും വിശദീകരണങ്ങളും സഹിതം.</p>
+          </li>
+          <li>
+            <a href="/psc/10th-prelims/"><span class="t-en">10th Prelims</span> <span class="ml t-ml" lang="ml">പത്താം ക്ലാസ് പ്രിലിംസ്</span></a> <span class="muted"><span class="not-ml">7 papers · 700 questions</span><span class="ml only-ml" lang="ml">7 ചോദ്യപേപ്പർ · 700 ചോദ്യങ്ങൾ</span></span>
+            <p class="t-en">10th Level Common Preliminary Examination (LDC, LGS, Storeman etc.) papers set by Kerala PSC, with the official answers and an explanation for each question.</p>
+            <p class="ml t-ml" lang="ml">പത്താം ക്ലാസ് യോഗ്യതയുള്ള എൽ.ഡി.സി, ലാസ്റ്റ് ഗ്രേഡ്, സ്റ്റോർമാൻ തുടങ്ങിയ പൊതു പ്രാഥമിക പരീക്ഷകളുടെ ചോദ്യപേപ്പറുകൾ, ഉത്തരങ്ങളും വിശദീകരണങ്ങളും സഹിതം.</p>
+          </li>
+          <li>
+            <a href="/psc/typist/"><span class="t-en">Typist / Office Assistant</span> <span class="ml t-ml" lang="ml">ടൈപ്പിസ്റ്റ് / ഓഫീസ് അസിസ്റ്റന്റ്</span></a> <span class="muted"><span class="not-ml">3 papers · 300 questions</span><span class="ml only-ml" lang="ml">3 ചോദ്യപേപ്പർ · 300 ചോദ്യങ്ങൾ</span></span>
+            <p class="t-en">LD Typist, Stenographer and Office Assistant papers set by Kerala PSC, with the official answers and an explanation for each question.</p>
+            <p class="ml t-ml" lang="ml">എൽ.ഡി. ടൈപ്പിസ്റ്റ്, സ്റ്റെനോഗ്രാഫർ, ഓഫീസ് അസിസ്റ്റന്റ് പരീക്ഷകളുടെ ചോദ്യപേപ്പറുകൾ, ഉത്തരങ്ങളും വിശദീകരണങ്ങളും സഹിതം.</p>
+          </li>
+          <li>
+            <a href="/psc/junior-assistant/"><span class="t-en">Junior Assistant</span> <span class="ml t-ml" lang="ml">ജൂനിയർ അസിസ്റ്റന്റ്</span></a> <span class="muted"><span class="not-ml">12 papers · 1,200 questions</span><span class="ml only-ml" lang="ml">12 ചോദ്യപേപ്പർ · 1,200 ചോദ്യങ്ങൾ</span></span>
+            <p class="t-en">Junior Assistant and Assistant Grade II papers set by Kerala PSC, with the official answers and an explanation for each question.</p>
+            <p class="ml t-ml" lang="ml">ജൂനിയർ അസിസ്റ്റന്റ്, അസിസ്റ്റന്റ് ഗ്രേഡ് II പരീക്ഷകളുടെ ചോദ്യപേപ്പറുകൾ, ഉത്തരങ്ങളും വിശദീകരണങ്ങളും സഹിതം.</p>
+          </li>
+          <li>
+            <a href="/psc/police-excise-fire/"><span class="t-en">Police, Prison, Excise, Fire, Forest</span> <span class="ml t-ml" lang="ml">പോലീസ്, ജയിൽ, എക്സൈസ്, ഫയർ, ഫോറസ്റ്റ്</span></a> <span class="muted"><span class="not-ml">15 papers · 1,500 questions</span><span class="ml only-ml" lang="ml">15 ചോദ്യപേപ്പർ · 1,500 ചോദ്യങ്ങൾ</span></span>
+            <p class="t-en">Police Constable, Civil Excise Officer, Fire and Rescue Officer, Assistant Prison Officer and Beat Forest Officer papers set by Kerala PSC, with the official answers and an explanation for each question.</p>
+            <p class="ml t-ml" lang="ml">പോലീസ് കോൺസ്റ്റബിൾ, സിവിൽ എക്സൈസ് ഓഫീസർ, ഫയർ ആൻഡ് റെസ്ക്യൂ ഓഫീസർ, അസിസ്റ്റന്റ് പ്രിസൺ ഓഫീസർ, ബീറ്റ് ഫോറസ്റ്റ് ഓഫീസർ പരീക്ഷകളുടെ ചോദ്യപേപ്പറുകൾ, ഉത്തരങ്ങളും വിശദീകരണങ്ങളും സഹിതം.</p>
+          </li>
+          <li>
+            <a href="/psc/driver/"><span class="t-en">Driver posts</span> <span class="ml t-ml" lang="ml">ഡ്രൈവർ തസ്തികകൾ</span></a> <span class="muted"><span class="not-ml">8 papers · 800 questions</span><span class="ml only-ml" lang="ml">8 ചോദ്യപേപ്പർ · 800 ചോദ്യങ്ങൾ</span></span>
+            <p class="t-en">Police Constable Driver, Excise, Fire and Rescue, Prison and other driver papers set by Kerala PSC, with the official answers and an explanation for each question.</p>
+            <p class="ml t-ml" lang="ml">പോലീസ്, എക്സൈസ്, ഫയർ, ജയിൽ തുടങ്ങിയ വകുപ്പുകളിലെ ഡ്രൈവർ പരീക്ഷകളുടെ ചോദ്യപേപ്പറുകൾ, ഉത്തരങ്ങളും വിശദീകരണങ്ങളും സഹിതം.</p>
+          </li>
+          <li>
+            <a href="/psc/degree-prelims/"><span class="t-en">Degree Prelims</span> <span class="ml t-ml" lang="ml">ഡിഗ്രി പ്രിലിംസ്</span></a> <span class="muted"><span class="not-ml">8 papers · 800 questions</span><span class="ml only-ml" lang="ml">8 ചോദ്യപേപ്പർ · 800 ചോദ്യങ്ങൾ</span></span>
+            <p class="t-en">Degree Level Preliminary (SI of Police, Excise Inspector, Assistant, KAS etc.) papers set by Kerala PSC, with the official answers and an explanation for each question.</p>
+            <p class="ml t-ml" lang="ml">എസ്.ഐ. ഓഫ് പോലീസ്, എക്സൈസ് ഇൻസ്പെക്ടർ, അസിസ്റ്റന്റ്, കെ.എ.എസ് തുടങ്ങിയ ഡിഗ്രി പ്രാഥമിക പരീക്ഷകളുടെ ചോദ്യപേപ്പറുകൾ, ഉത്തരങ്ങളും വിശദീകരണങ്ങളും സഹിതം.</p>
+          </li>
+          <li>
+            <a href="/psc/degree-mains/"><span class="t-en">Degree Mains</span> <span class="ml t-ml" lang="ml">ഡിഗ്രി മെയിൻസ്</span></a> <span class="muted"><span class="not-ml">13 papers · 1,300 questions</span><span class="ml only-ml" lang="ml">13 ചോദ്യപേപ്പർ · 1,300 ചോദ്യങ്ങൾ</span></span>
+            <p class="t-en">Degree Level Main (Sub Inspector, Excise Inspector, University Assistant, Assistant Auditor etc.) papers set by Kerala PSC, with the official answers and an explanation for each question.</p>
+            <p class="ml t-ml" lang="ml">സബ് ഇൻസ്പെക്ടർ, എക്സൈസ് ഇൻസ്പെക്ടർ, യൂണിവേഴ്സിറ്റി അസിസ്റ്റന്റ്, അസിസ്റ്റന്റ് ഓഡിറ്റർ തുടങ്ങിയ ഡിഗ്രി മെയിൻ പരീക്ഷകളുടെ ചോദ്യപേപ്പറുകൾ, ഉത്തരങ്ങളും വിശദീകരണങ്ങളും സഹിതം.</p>
+          </li>
+          <li>
+            <a href="/psc/10th-level/"><span class="t-en">Other 10th-level posts</span> <span class="ml t-ml" lang="ml">മറ്റ് പത്താം ക്ലാസ് തസ്തികകൾ</span></a> <span class="muted"><span class="not-ml">24 papers · 2,400 questions</span><span class="ml only-ml" lang="ml">24 ചോദ്യപേപ്പർ · 2,400 ചോദ്യങ്ങൾ</span></span>
+            <p class="t-en">Village Field Assistant, Office Attendant, Sales Assistant, Store Keeper and other 10th-level papers set by Kerala PSC, with the official answers and an explanation for each question.</p>
+            <p class="ml t-ml" lang="ml">വില്ലേജ് ഫീൽഡ് അസിസ്റ്റന്റ്, ഓഫീസ് അറ്റൻഡന്റ്, സെയിൽസ് അസിസ്റ്റന്റ്, സ്റ്റോർ കീപ്പർ തുടങ്ങിയ പരീക്ഷകളുടെ ചോദ്യപേപ്പറുകൾ, ഉത്തരങ്ങളും വിശദീകരണങ്ങളും സഹിതം.</p>
+          </li>
+          <li>
+            <a href="/psc/general-knowledge/"><span class="t-en">General knowledge</span> <span class="ml t-ml" lang="ml">പൊതുവിജ്ഞാനം</span></a>
+            <p class="t-en">Who holds which post, recent winners of the awards PSC asks about most, and the results of the Olympics, other Games and World Cups.</p>
+            <p class="ml t-ml" lang="ml">പ്രധാന പദവികൾ വഹിക്കുന്നവർ, പി.എസ്.സി. കൂടുതൽ ചോദിക്കുന്ന അവാർഡുകളുടെ ജേതാക്കൾ, ഒളിമ്പിക്സ്, മറ്റ് ഗെയിംസുകൾ, ലോകകപ്പുകൾ എന്നിവയുടെ ഫലങ്ങൾ.</p>
+          </li>
+          <li>
+            <a href="/psc/exam-calendar/"><span class="t-en">Upcoming exams</span> <span class="ml t-ml" lang="ml">വരാനിരിക്കുന്ന പരീക്ഷകൾ</span></a>
+            <p class="t-en">The exams PSC has fixed for the coming months, with the time, the day the hall ticket is available and the syllabus.</p>
+            <p class="ml t-ml" lang="ml">വരുന്ന മാസങ്ങളിലേക്ക് പി.എസ്.സി. നിശ്ചയിച്ച പരീക്ഷകൾ: സമയം, ഹാൾ ടിക്കറ്റ് ലഭിക്കുന്ന ദിവസം, സിലബസ് എന്നിവ സഹിതം.</p>
+          </li>
+          </ul>
+          <p class="muted"><span class="not-ml">This is not an official PSC website. It is not affiliated with or endorsed by the Kerala Public Service Commission or the Government of Kerala. Questions are taken from the question papers published at</span><span class="ml only-ml" lang="ml">ഇത് പി.എസ്.സി.യുടെ ഔദ്യോഗിക വെബ്സൈറ്റല്ല. കേരള പബ്ലിക് സർവീസ് കമ്മീഷനുമായോ കേരള സർക്കാരുമായോ ഇതിന് ബന്ധമില്ല; അവരുടെ അംഗീകാരവുമില്ല. ചോദ്യങ്ങൾ എടുത്തിരിക്കുന്ന ചോദ്യപേപ്പറുകൾ പ്രസിദ്ധീകരിച്ചത്:</span> <a href="https://www.keralapsc.gov.in/">keralapsc.gov.in</a>. <a href="/psc/privacy.html"><span class="not-ml">Privacy policy</span><span class="ml only-ml" lang="ml">സ്വകാര്യതാ നയം</span></a> · <a href="/contact/"><span class="not-ml">Contact</span><span class="ml only-ml" lang="ml">ബന്ധപ്പെടുക</span></a> · © 2026 Hari KT</p>
+        </main>
+      </div>
+    </div>
   </body>
 </html>
